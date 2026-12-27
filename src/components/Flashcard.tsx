@@ -26,7 +26,7 @@ interface FlashcardProps {
 }
 
 const gradeButtons: { grade: Grade; label: string; color: string }[] = [
-  { grade: Rating.Again, label: "Oublie", color: "bg-red-600 text-white" },
+  { grade: Rating.Again, label: "Oublié", color: "bg-red-600 text-white" },
   { grade: Rating.Hard, label: "Difficile", color: "bg-amber-700 text-white" },
   { grade: Rating.Good, label: "Correct", color: "bg-sky-700 text-white" },
   { grade: Rating.Easy, label: "Facile", color: "bg-green-700 text-white" },

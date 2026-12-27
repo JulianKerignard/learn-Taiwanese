@@ -20,7 +20,7 @@ import path from "node:path";
 export const LANG = process.env.CORPUS_LANG ?? process.argv.find((a) => a === "zh" || a === "ja") ?? "zh";
 const DIR = `../src/data/${LANG}`;
 
-const { allUnits, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
+const { allUnits, chapters, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
 const { lessons } = await import(`${DIR}/lessons.ts`);
 const { gradedTexts } = await import(`${DIR}/readings.ts`);
 
@@ -67,9 +67,13 @@ export function collectDictionary() {
     }
   };
 
+  // The number shown everywhere else is the position in the path, not the
+  // authoring order (see unitPosition() in src/data/meta.ts).
+  const order = chapters.flatMap((chapter) => chapter.unitIds);
+
   for (const unit of allUnits) {
     const level = getLevelForUnit(unit)?.level;
-    const source = { kind: "course", label: `Unité ${unit.number}` };
+    const source = { kind: "course", label: `Unité ${order.indexOf(unit.id) + 1}` };
     for (const item of unit.vocabulary) add(item, source, level);
   }
 
