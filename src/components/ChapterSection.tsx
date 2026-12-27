@@ -108,9 +108,9 @@ function UnitNode({
   if (completed) {
     circleStyle = "border-success bg-success text-white";
   } else if (isCurrent) {
-    circleStyle = "border-primary bg-primary/10 text-primary ring-2 ring-primary/30";
+    circleStyle = "border-primary bg-primary/10 text-primary-dark ring-2 ring-primary/30";
   } else if (!unlocked) {
-    circleStyle = "border-stone-200 bg-stone-100 text-stone-300";
+    circleStyle = "border-stone-200 bg-stone-100 text-stone-400";
   }
 
   return (
@@ -147,7 +147,7 @@ function UnitNode({
               >
                 Unité {displayNumber} — {unit.title}
               </h3>
-              {!unlocked && !completed && <Lock className="h-4 w-4 text-stone-300" />}
+              {!unlocked && !completed && <Lock className="h-4 w-4 text-stone-400" />}
             </div>
             {unit.titleNative && (
               <p className="chinese text-sm text-stone-500" lang={contentLang}>{unit.titleNative}</p>
@@ -155,13 +155,13 @@ function UnitNode({
             <p
               className={cn(
                 "mt-1 text-sm",
-                !unlocked ? "text-stone-300" : "text-stone-500"
+                !unlocked ? "text-stone-400" : "text-stone-500"
               )}
             >
               {unit.description}
             </p>
             {completed && score !== undefined && (
-              <span className="badge mt-2 bg-success/10 text-success">
+              <span className="badge mt-2 bg-success/10 text-success-ink">
                 Score : {Math.round(score * 100)}%
               </span>
             )}

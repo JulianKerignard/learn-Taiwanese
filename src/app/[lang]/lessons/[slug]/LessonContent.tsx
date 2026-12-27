@@ -121,7 +121,7 @@ export default function LessonContent({
       <div>
         <Link
           href={langHref(lang, "/lessons")}
-          className="mb-4 inline-flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+          className="tap-target mb-4 inline-flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
         >
           <ChevronLeft className="h-4 w-4" /> Retour aux leçons
         </Link>
@@ -155,7 +155,7 @@ export default function LessonContent({
           disabled={completed}
           className={cn(
             "btn-primary gap-2",
-            completed && "bg-success hover:bg-success cursor-not-allowed"
+            completed && "bg-green-700 hover:bg-green-700 cursor-not-allowed"
           )}
         >
           <CheckCircle2 className="h-4 w-4" />
@@ -170,7 +170,7 @@ export default function LessonContent({
             key={t.key}
             onClick={() => setTab(t.key)}
             className={cn(
-              "flex flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
+              "flex min-h-10 flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
               tab === t.key
                 ? "bg-white text-stone-900 shadow-sm"
                 : "text-stone-500 hover:text-stone-700"
