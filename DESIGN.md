@@ -91,7 +91,7 @@ figures, the mistakes with their answers, one way out.
 | `Glyph` | One character in a square, as an icon. |
 | `Question`, `Thumb` | Question left, answer right; `Thumb` pins the next step under the thumb on a phone. |
 | `Choices`, `Choice` | Answers to pick. Keys 1–9 included; states idle, picked, right, wrong, rest. |
-| `Tally` | Progress as squares filled in, up to 60; a gauge beyond. Print the figures beside it. |
+| `Tally` | Progress as squares filled in, up to 60; a gauge beyond. Print the figures beside it, and leave out `label` where they are. |
 | `Stamp`, `TopMark`, `ScoreMark`, `Tick`, `Cross` | The red pen: a day done, a faultless copy (はなまる, 甲上), a grade, a verdict. |
 | `StampCard` | One square per day, stamped. |
 | `AudioButton`, `Speaker` | Hear it. A speaker is the only icon beside a word. |

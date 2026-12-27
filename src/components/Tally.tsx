@@ -15,19 +15,20 @@ export default function Tally({
 }: {
   value: number;
   max: number;
-  /** "5 unités sur 20". Read aloud, and not shown: print it beside the squares. */
-  label: string;
+  /** "5 unités sur 20", read aloud. Leave it out where the same figures are printed beside the squares. */
+  label?: string;
   className?: string;
 }) {
+  const named = label ? ({ role: "img", "aria-label": label } as const) : ({ "aria-hidden": true } as const);
   if (max > COUNTABLE) {
     return (
-      <span role="img" aria-label={label} className={cn("block h-2.5 w-full border border-rule", className)}>
+      <span {...named} className={cn("block h-2.5 w-full border border-rule", className)}>
         <span className="block h-full bg-spot" style={{ width: `${Math.min(100, (value / max) * 100)}%` }} />
       </span>
     );
   }
   return (
-    <span role="img" aria-label={label} className={cn("flex flex-wrap gap-[3px]", className)}>
+    <span {...named} className={cn("flex flex-wrap gap-[3px]", className)}>
       {Array.from({ length: max }, (_, i) => (
         <span key={i} className={cn("size-2.5 border", i < value ? "border-spot bg-spot" : "border-rule")} />
       ))}

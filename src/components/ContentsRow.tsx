@@ -45,7 +45,7 @@ export default function ContentsRow({
   const body = (
     <>
       {number !== undefined && (
-        <span className={cn("w-6 shrink-0 text-sm tabular-nums max-md:hidden", locked ? "text-rule" : "text-soft")}>{number}</span>
+        <span className="w-6 shrink-0 text-sm text-soft tabular-nums max-md:hidden">{number}</span>
       )}
       <Glyph char={glyph} lang={contentLang} tone={tone} />
       <span className="min-w-0 flex-1">
