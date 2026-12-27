@@ -152,7 +152,17 @@ answer also accepts rōmaji.
 
 ### State & Persistence
 
-No external state library. All client state flows through React hooks + localStorage. The `src/lib/storage.ts` module defines a `KEYS` object mapping all storage keys (cards, progress, settings, gamification, favorites, study_time, mistakes). Authenticated users get server sync via `src/lib/sync.ts` (3s debounced, 11 data keys synced, including the kana and kanji mastery maps and the daily kana sessions).
+No external state library. All client state flows through React hooks + localStorage. The `src/lib/storage.ts` module defines a `KEYS` object mapping all storage keys (cards, progress, settings, gamification, favorites, study_time, mistakes). Authenticated users get server sync via `src/lib/sync.ts` (11 data keys synced, including the kana and kanji mastery maps and the daily kana sessions).
+
+`storageGet()` returns the fallback for a value of another shape than it; `withDefaults()` fills the missing fields of a record. Study days (streak, study time) are the learner's **local** days: `localDayKey()`, and `shiftedDayKey()` to step from one to another, never `toISOString()` nor a 24-hour subtraction.
+
+**Sync rules** (`src/lib/sync.ts`, shared by the client and the save route):
+
+- **Both directions merge.** `/api/progress/save` merges what it receives into the stored rows with the same per-key rules as `syncDown()`: two signed-in devices never overwrite each other. Blank values therefore erase nothing.
+- **Both editions travel together**: every pull covers `/taiwan` and `/japon`, whichever is being viewed. Only the keys written since the last save go up (3 s debounce, 20 s at most), or on the way out of the page.
+- **When**: pulled at login, on every page load while signed in, and when a tab comes back after 5 minutes. `/api/progress/load` answers 304 on an unchanged ETag. A pull that changes something fires a `storage` event; read stored state shown as it stands through `useStoredState()` (`use-client-state.ts`) to follow it and the other tabs.
+- **Reset** goes through `resetEdition()`: a per-edition marker (`<prefix>-reset-at`, `reset_at` on the server) tells the server, then the other devices, to drop what predates it. A save from before the marker gets a 409, which triggers a pull.
+- **Accounts sharing a browser**: `sync-owner` names the account the local data belongs to. It outlives the logout; signing in as someone else sets the previous account's keys aside under `account-<id>/…` instead of merging them.
 
 ### Spaced Repetition (FSRS)
 
@@ -165,6 +175,10 @@ for the **calendar day**, not for the sitting — cards carry `introducedOn` (lo
 three sessions in one evening still introduce one day's worth. New cards are interleaved
 through the due ones instead of queued last, and due cards are shuffled: they are all owed
 today, and a stable order lets position become a cue.
+
+A card never graded is new, not due, whatever its `nextReview` says. The quota is counted over
+the whole store, never inside one topic, and the "à réviser" counts (`countToReview()`) are what
+a session would serve: cards owed, plus the new ones the quota still allows.
 
 ### Audio (3-tier fallback)
 
