@@ -126,7 +126,7 @@ export default function KanjiPath({ lessons, byChar, all, words, levelLabels, pr
                     type="button"
                     onClick={() => open(lesson.unitId)}
                     className={cn(
-                      "card flex w-full min-w-0 flex-col gap-2 p-4 text-left sm:p-5",
+                      "card skip-offscreen flex w-full min-w-0 flex-col gap-2 p-4 text-left [--offscreen-size:7.5rem] sm:p-5 sm:[--offscreen-size:6rem]",
                       isNext && "border-primary/40 ring-2 ring-primary/20"
                     )}
                   >

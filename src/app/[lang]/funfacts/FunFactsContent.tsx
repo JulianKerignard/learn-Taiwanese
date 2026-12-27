@@ -159,7 +159,7 @@ export default function FunFactsContent({
             key={fact.id}
             ref={(el) => { cardRefs.current[fact.id] = el; }}
             className={cn(
-              "rounded-xl border p-5 transition-all duration-300",
+              "skip-offscreen rounded-xl border p-5 transition-all duration-300 [--offscreen-size:19rem]",
               colorOf(fact.category).card,
               highlightedId === fact.id && "ring-2 ring-primary ring-offset-2 scale-[1.02]"
             )}

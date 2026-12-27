@@ -149,6 +149,17 @@
     background-repeat: no-repeat, no-repeat;
   }
 
+  /* An item of a long list. Off screen, the browser skips its layout and, above
+     all, does not fetch the CJK font slices its characters need: 60-odd KB
+     each, and half the font weight of a lesson. --offscreen-size stands in for
+     the content's height until it has been laid out once, so set it near the
+     real one. Goes on the element that draws the border: painting inside is
+     clipped to it, its own shadow and focus ring are not. */
+  .skip-offscreen {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto var(--offscreen-size, 8rem);
+  }
+
   /* Visually hidden but exposed to assistive technology. */
   .sr-only {
     position: absolute;

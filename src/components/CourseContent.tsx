@@ -68,7 +68,7 @@ function Callout({
 }) {
   const style = roleStyles[role];
   return (
-    <div className={cn("rounded-lg border p-4", style.box)}>
+    <div className={cn("skip-offscreen rounded-lg border p-4 [--offscreen-size:10rem] sm:[--offscreen-size:7rem]", style.box)}>
       <p className={cn("mb-2 flex items-center gap-2 text-xs font-medium uppercase tracking-wide", style.label)}>
         <span aria-hidden>{icon}</span>
         {label}
@@ -80,7 +80,7 @@ function Callout({
 
 function TextBlock({ block }: { block: ContentBlock }) {
   return (
-    <p className="text-stone-700 leading-relaxed">
+    <p className="skip-offscreen text-stone-700 leading-relaxed [--offscreen-size:14rem] sm:[--offscreen-size:5rem]">
       {parseInlineFormatting(block.content)}
     </p>
   );
