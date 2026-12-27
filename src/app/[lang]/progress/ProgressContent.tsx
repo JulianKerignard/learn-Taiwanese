@@ -20,10 +20,9 @@ import {
   getGamification,
   getStudyTime,
   getMistakes,
-  resetAllData,
-  remoteSyncKey,
   saveSettings,
 } from "@/lib/storage";
+import { resetEdition } from "@/lib/sync";
 import {
   BASIC_HIRAGANA_IDS,
   DEFAULT_DAILY_NEW_CARDS,
@@ -41,14 +40,14 @@ import {
 import { cn } from "@/lib/cn";
 import { LANGUAGES, langHref, type LanguageConfig, type LanguageSegment } from "@/lib/language";
 import { getPathProgress } from "@/lib/progress";
-import { localDayKey } from "@/lib/utils";
+import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import {
   getLevelFromTotalXP,
   xpForLevel,
 } from "@/lib/gamification";
 // Metadata only: the chapter rollup needs unit ids and titles, not lessons.
 import { courseMeta } from "@/data/meta";
-import { useClientState } from "@/lib/use-client-state";
+import { useClientState, useStoredState } from "@/lib/use-client-state";
 import type { UserProgress, UserSettings, XPEvent } from "@/types";
 import type { KanaProgress } from "@/types/kana";
 import type { GamificationData } from "@/types";
@@ -99,7 +98,7 @@ export default function ProgressContent({
   lang: LanguageSegment;
   lessons: LessonRow[];
 }) {
-  const [{ progress, gamification, pathProgress, studyTime, mistakes }, , loaded] = useClientState<{
+  const [{ progress, gamification, pathProgress, studyTime, mistakes }, , loaded] = useStoredState<{
     progress: UserProgress | null;
     gamification: GamificationData | null;
     pathProgress: PathProgress | null;
@@ -147,34 +146,10 @@ export default function ProgressContent({
   const pathHref = langHref(lang, "/path");
 
   async function handleReset() {
-    resetAllData();
-    // Also reset server-side data if logged in
+    // This edition only, here and on the account when signed in.
     try {
-      // Server-side names are scoped per edition, like the localStorage keys:
-      // resetting /japon must not blank the Mandarin rows.
-      const blank: Record<string, unknown> = {
-        cards: [],
-        progress: {},
-        path_progress: { completedUnits: [], unitScores: {}, currentUnit: "unit-01", chapterProgress: {} },
-        gamification: { totalXP: 0, totalReviews: 0, totalTermsLearned: 0, currentStreak: 0, achievements: [], lastSessionPerfect: false, xpHistory: [] },
-        settings: {},
-        speed_record: 0,
-        study_time: {},
-        mistakes: {},
-        kana_progress: {},
-        kanji_progress: {},
-        kana_daily: { minutes: 15, days: {} },
-      };
-      await fetch("/api/progress/save", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(
-          Object.fromEntries(
-            Object.entries(blank).map(([key, value]) => [remoteSyncKey(lang, key), value])
-          )
-        ),
-      });
-    } catch (e) { console.error("Reset server error:", e); }
+      await resetEdition(lang);
+    } catch (e) { console.error("Reset error:", e); }
     setShowReset(false);
     window.location.reload();
   }
@@ -369,13 +344,12 @@ export default function ProgressContent({
           Temps d'étude
         </h2>
         {(() => {
-          const today = new Date().toISOString().split("T")[0];
-          const todayMin = studyTime[today] ?? 0;
           const now = new Date();
-          const startOfWeek = new Date(now);
-          startOfWeek.setDate(now.getDate() - now.getDay());
+          const todayMin = studyTime[localDayKey(now)] ?? 0;
+          // The week starts on Monday, in the reader's own days.
+          const startOfWeek = shiftedDayKey(-((now.getDay() + 6) % 7), now);
           const weekMin = Object.entries(studyTime)
-            .filter(([d]) => d >= startOfWeek.toISOString().split("T")[0])
+            .filter(([d]) => d >= startOfWeek)
             .reduce((sum, [, m]) => sum + m, 0);
           const totalMin = Object.values(studyTime).reduce((sum, m) => sum + m, 0);
           const totalH = Math.floor(totalMin / 60);

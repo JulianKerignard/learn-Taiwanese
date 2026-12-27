@@ -10,7 +10,9 @@ export async function POST(request: NextRequest) {
       return Response.json({ error: "Origine refusée" }, { status: 403 });
     }
 
-    const { username } = await request.json();
+    // Malformed JSON, or a body that is not an object: a missing name, not a crash.
+    const body = await request.json().catch(() => null);
+    const username = body?.username;
     if (!username || typeof username !== "string") {
       return Response.json({ error: "Nom manquant" }, { status: 400 });
     }

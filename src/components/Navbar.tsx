@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { User, LogIn, LogOut, Menu, X } from "lucide-react";
-import { checkUser, login, syncUp, syncDown, setConnected } from "@/lib/sync";
+import { checkUser, connectAccount, flushSync, login, setConnected } from "@/lib/sync";
 import SyncStatus from "@/components/SyncStatus";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { cn } from "@/lib/cn";
@@ -47,7 +47,11 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
   const [drawerLogin, setDrawerLogin] = useState(false);
 
   useEffect(() => {
-    checkUser().then(setUser);
+    checkUser().then((u) => {
+      setUser(u);
+      // Pull on every visit, not at login only: another device may have saved.
+      if (u) void connectAccount(u.id);
+    });
   }, []);
 
   // An open drawer owns the screen: the page behind must not scroll under the
@@ -67,30 +71,30 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
   }, [menuOpen]);
 
   async function handleLogin() {
-    if (!nameInput.trim() || nameInput.trim().length < 3) {
-      setError("3 caractères minimum");
+    // The server's own rule: a two-letter account could not sign back in.
+    if (nameInput.trim().length < 2) {
+      setError("2 caractères minimum");
       return;
     }
     setLoading(true);
     setError("");
-    const u = await login(nameInput.trim());
+    const { user: u, error: reason } = await login(nameInput.trim());
     if (u) {
       setUser(u);
       setShowLogin(false);
       setDrawerLogin(false);
       setNameInput("");
-      setConnected(true);
-      // Sync: if server has data, load it. Otherwise upload local data.
-      const loaded = await syncDown();
-      if (!loaded) await syncUp();
+      await connectAccount(u.id, true);
       window.location.reload();
     } else {
-      setError("Erreur de connexion");
+      setError(reason ?? "Erreur de connexion");
     }
     setLoading(false);
   }
 
   async function handleLogout() {
+    // The last seconds of work are still queued, and need the session to go out.
+    await flushSync();
     await fetch("/api/auth/logout", { method: "POST" });
     setConnected(false);
     setUser(null);

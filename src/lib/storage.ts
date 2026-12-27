@@ -115,6 +115,13 @@ export function allRemoteSyncKeys(): string[] {
   );
 }
 
+/**
+ * When an edition was last reset, in epoch ms: stored beside its keys on both
+ * sides. Saves are merged, so without it the next device to save would bring
+ * back everything the learner just erased. See sync.ts.
+ */
+export const RESET_MARKER = { key: "reset-at", remote: "reset_at" } as const;
+
 // ── Raw access ──────────────────────────────────────────────────────
 
 const shapeOf = (value: unknown) =>
@@ -153,9 +160,12 @@ export function withDefaults<T extends object>(stored: T, defaults: T): T {
 function set<T>(key: string, value: T): void {
   if (!isClient()) return;
   try {
-    localStorage.setItem(storageKey(key), JSON.stringify(value));
+    // Resolved now: by the time the save goes out the learner may have switched
+    // to the other edition.
+    const name = storageKey(key);
+    localStorage.setItem(name, JSON.stringify(value));
     import("@/lib/sync")
-      .then(({ scheduleSync }) => scheduleSync())
+      .then(({ scheduleSync }) => scheduleSync(name))
       .catch(() => {});
   } catch {
     // localStorage full or unavailable
