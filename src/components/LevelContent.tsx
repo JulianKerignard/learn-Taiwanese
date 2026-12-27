@@ -2,16 +2,23 @@
 
 import Link from "next/link";
 import { Fragment } from "react";
-import { ArrowLeft, ChevronRight, Languages } from "lucide-react";
+import { ArrowLeft, ChevronRight, Languages, Lock } from "lucide-react";
 import ProgressBar from "@/components/ProgressBar";
 import { ChapterSection } from "@/components/ChapterSection";
 import { cn } from "@/lib/cn";
 import {
   getPathProgress,
   getLevelCompletedCount,
+  isUnitUnlocked,
   EMPTY_PATH_PROGRESS,
 } from "@/lib/progress";
-import { courseMeta, getLevelBySlug, getLevelUnitMetas } from "@/data/meta";
+import {
+  courseMeta,
+  getLevelBySlug,
+  getLevelUnitMetas,
+  getUnitMetaById,
+  unitPosition,
+} from "@/data/meta";
 import {
   LANGUAGES,
   langHref,
@@ -58,7 +65,7 @@ export default function LevelContent({
   if (level.comingSoon) {
     return (
       <div className="flex flex-col gap-10">
-        <Link href={pathHref} className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors">
+        <Link href={pathHref} className="tap-target flex w-fit items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors">
           <ArrowLeft className="h-4 w-4" />
           Tous les niveaux
         </Link>
@@ -90,6 +97,12 @@ export default function LevelContent({
   const firstUnitId = unitIds[0];
   const globalStartIndex = firstUnitId ? allOrderedIds.indexOf(firstUnitId) : 0;
 
+  // Locked units carry no button, so the page says once how they open — and, on
+  // a level the learner has not reached, where they are instead.
+  const lockedCount = levelUnits.filter((u) => !isUnitUnlocked(u.id, u, progress)).length;
+  const levelLocked = lockedCount === totalCount;
+  const currentUnit = getUnitMetaById(code, progress.currentUnit);
+
   // The level that follows this one in difficulty — one step up the HSK scale,
   // one step down the JLPT one.
   const nextLevel = levels.find((l) => l.level === nextLevelNumber(language, level.level));
@@ -99,7 +112,7 @@ export default function LevelContent({
       {/* Back link */}
       <Link
         href={pathHref}
-        className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+        className="tap-target flex w-fit items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
       >
         <ArrowLeft className="h-4 w-4" />
         Tous les niveaux
@@ -109,13 +122,13 @@ export default function LevelContent({
       <section>
         <div className="flex items-center gap-4">
           <div className={cn(
-            "flex h-14 w-14 items-center justify-center rounded-2xl text-2xl font-bold text-white",
+            "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white",
             level.color.badge
           )}>
             {level.level}
           </div>
-          <div>
-            <h1 className="text-display font-bold text-stone-900">{heading}</h1>
+          <div className="min-w-0">
+            <h1 className="text-display font-bold wrap-break-word text-stone-900 hyphens-auto">{heading}</h1>
             <p className="chinese text-stone-500" lang={language.contentLang}>{level.titleNative}</p>
             <p className="text-sm text-stone-500">{level.secondaryLabel}</p>
           </div>
@@ -137,6 +150,23 @@ export default function LevelContent({
           )}
         </div>
       </section>
+
+      {hydrated && lockedCount > 0 && (
+        <div className="-my-4 flex flex-col gap-3 rounded-xl border border-stone-200 bg-white px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+          <p className="flex items-start gap-2 text-sm text-stone-600">
+            <Lock className="mt-0.5 h-4 w-4 shrink-0 text-stone-400" aria-hidden="true" />
+            {levelLocked
+              ? "Ce niveau est encore verrouillé : les unités s'ouvrent dans l'ordre du parcours, une fois les exercices de la précédente réussis."
+              : "Les unités s'ouvrent dans l'ordre : réussis les exercices d'une unité pour débloquer la suivante."}
+          </p>
+          {levelLocked && currentUnit && (
+            <Link href={langHref(lang, `/path/${currentUnit.id}`)} className="btn-primary shrink-0 gap-1">
+              Aller à mon unité ({unitPosition(code, currentUnit.id)})
+              <ChevronRight className="h-4 w-4" />
+            </Link>
+          )}
+        </div>
+      )}
 
       {/* Chapters within this level */}
       <div className="flex flex-col gap-12">
@@ -166,7 +196,7 @@ export default function LevelContent({
       {/* Level complete or next level CTA */}
       {hydrated && completedCount === totalCount && totalCount > 0 && (
         <div className="card text-center border-success/30 bg-success/5">
-          <p className="text-lg font-bold text-success mb-2">
+          <p className="text-lg font-bold text-success-ink mb-2">
             Niveau {levelName(language, level.level)} terminé !
           </p>
           {nextLevel ? (

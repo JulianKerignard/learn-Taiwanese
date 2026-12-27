@@ -30,7 +30,7 @@ export default function RevisionSession({
     <div className="flex flex-col gap-6">
       <Link
         href={langHref(lang, "/revision")}
-        className="flex items-center gap-1 text-sm text-stone-400 hover:text-primary transition-colors"
+        className="tap-target flex w-fit items-center gap-1 text-sm text-stone-400 hover:text-primary transition-colors"
       >
         <ArrowLeft className="h-4 w-4" />
         Retour à la révision

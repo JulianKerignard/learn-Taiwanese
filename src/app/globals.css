@@ -10,6 +10,13 @@
   --color-warning: #f59e0b;
   --color-danger: #ef4444;
 
+  /* Tailwind's stone-400 is 2.5:1 on white and stone-500 drops under 4.5:1 on
+     every tint, yet both carry real text here: breadcrumbs, counters, glosses.
+     Darkened just enough to clear 4.5:1 on white, surface and stone-100, and
+     for stone-500 on the 10% tints too. */
+  --color-stone-400: #766f6a;
+  --color-stone-500: #68615c;
+
   /* Every tint above is a surface, not a text colour: at 10% over white none of
      them clears 3:1. The paired -ink value is the only one allowed on the tint,
      and each clears 6.4:1 there. */
@@ -33,10 +40,11 @@
   --color-n2: #be123c;
 
   /* Tone colours are pedagogical, not semantic: they must stay distinct from
-     --color-success / --color-danger so a tone is never read as a verdict. */
-  --color-tone-1: #dc2626;
-  --color-tone-2: #d97706;
-  --color-tone-3: #16a34a;
+     --color-success / --color-danger so a tone is never read as a verdict.
+     Each clears 4.5:1 on white and on the -50 ground of its own card. */
+  --color-tone-1: #c81e1e;
+  --color-tone-2: #b45309;
+  --color-tone-3: #15803d;
   --color-tone-4: #2563eb;
   --color-tone-neutral: #78716c;
 
@@ -64,6 +72,8 @@
   body {
     font-family: var(--font-sans);
     @apply bg-surface text-stone-900 antialiased;
+    /* Where hyphens-auto is on, cut only the words too long for a narrow tile. */
+    hyphenate-limit-chars: 14 6 5;
   }
 
   /* Name kept from the Mandarin-only era; it marks text in the language being
@@ -88,6 +98,16 @@
     ruby-align: center;
   }
 
+  /* Neighbouring readings wider than their character would otherwise touch. */
+  ruby > rt {
+    padding-inline: 0.15em;
+  }
+
+  /* An icon beside a label that wraps must not be squeezed to a dot. */
+  .lucide {
+    flex-shrink: 0;
+  }
+
   /* Zhuyin is set vertically to the right of its character, the layout every
      Taiwanese textbook uses. Only Firefox implements inter-character today;
      elsewhere it falls back to ruby above, which is still correct. */
@@ -107,20 +127,43 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50;
+    @apply inline-flex min-h-10 items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary-dark;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 transition-colors hover:bg-stone-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-500/30;
+    @apply inline-flex min-h-10 items-center justify-center rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 transition-colors hover:bg-stone-50;
   }
 
   .badge {
-    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+    @apply inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-xs font-medium;
   }
 
+  /* A badge that filters is a control: it needs a finger-sized target. */
+  button.badge {
+    @apply min-h-10 px-3 sm:min-h-8;
+  }
+
+  /* Gives a line of text or a small icon that is a control a 40px tall target,
+     without moving anything around it. */
+  .tap-target {
+    position: relative;
+  }
+
+  .tap-target::after {
+    content: "";
+    position: absolute;
+    inset: calc(50% - 1.25rem) -0.25rem;
+  }
+
+  /* A term is one line: CJK breaks anywhere, so 大丈夫 used to lose its last
+     character to a second line in a narrow card. Set --term-length to the number
+     of characters and the size follows the nearest @container (3rem is what the
+     audio button beside it takes). */
   .term-display {
+    --term-size: 3rem;
     font-family: var(--font-cjk);
-    @apply text-5xl sm:text-6xl font-normal leading-none;
+    font-size: clamp(1.5rem, (100cqi - 3rem) / var(--term-length, 1), var(--term-size));
+    @apply font-normal leading-none sm:[--term-size:3.75rem];
   }
 
   /* 田字格: the ruled square used to teach stroke placement in China and

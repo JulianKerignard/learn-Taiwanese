@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import {
   BookOpen,
   Languages,
@@ -27,6 +27,7 @@ import { upsertCard, updateStreak, getCards } from "@/lib/storage";
 import { createCard } from "@/lib/fsrs";
 import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
 import type { Chapter, CourseUnit, ProficiencyLevel } from "@/types/course";
+import { unitPosition } from "@/data/meta";
 import { useClientState } from "@/lib/use-client-state";
 
 /** Stable FSRS card id for a unit vocabulary entry. */
@@ -61,6 +62,11 @@ export default function UnitContent({
   levelUnitIds,
 }: UnitContentProps) {
   const [activeTab, setActiveTab] = useState<Tab>("course");
+  // Mounted at the first visit, then only hidden: going back to the lesson to
+  // check a word used to restart the exercises from question 1.
+  const [exercisesOpened, setExercisesOpened] = useState(false);
+  const tabsRef = useRef<HTMLDivElement>(null);
+  const resultRef = useRef<HTMLHeadingElement>(null);
   const [exerciseResult, setExerciseResult] = useState<{
     score: number;
     passed: boolean;
@@ -163,6 +169,18 @@ export default function UnitContent({
     setVocabAdded(true);
   }, [unit, unitId, setVocabAdded]);
 
+  // The runner is replaced by the verdict: move focus (and the view) to it.
+  useEffect(() => {
+    if (exerciseResult) resultRef.current?.focus();
+  }, [exerciseResult]);
+
+  function openTab(tab: Tab) {
+    setActiveTab(tab);
+    if (tab === "exercises") setExercisesOpened(true);
+    // Opened from the foot of the lesson, the tab must start at its top.
+    if (tabsRef.current && tabsRef.current.getBoundingClientRect().top < 0) tabsRef.current.scrollIntoView();
+  }
+
   const handleRetry = () => {
     setExerciseResult(null);
   };
@@ -185,6 +203,7 @@ export default function UnitContent({
     );
   }
 
+  const position = unitPosition(LANGUAGES[lang].code, unitId);
   const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
     { key: "course", label: "Cours", icon: <BookOpen className="h-4 w-4" /> },
     { key: "vocabulary", label: "Vocabulaire", icon: <Languages className="h-4 w-4" /> },
@@ -195,13 +214,13 @@ export default function UnitContent({
     <div className="flex flex-col gap-8">
       {/* Breadcrumb */}
       <nav className="flex items-center gap-2 text-sm text-stone-400">
-        <Link href={langHref(lang, "/path")} className="hover:text-primary transition-colors">
+        <Link href={langHref(lang, "/path")} className="tap-target hover:text-primary transition-colors">
           Parcours
         </Link>
         <ChevronRight className="h-3 w-3" />
         {level && (
           <>
-            <Link href={langHref(lang, `/path/niveau/${level.slug}`)} className="hover:text-primary transition-colors">
+            <Link href={langHref(lang, `/path/niveau/${level.slug}`)} className="tap-target hover:text-primary transition-colors">
               {levelName(LANGUAGES[lang], level.level)}
             </Link>
             <ChevronRight className="h-3 w-3" />
@@ -213,7 +232,7 @@ export default function UnitContent({
             <ChevronRight className="h-3 w-3" />
           </>
         )}
-        <span className="text-stone-700">Unité {unit.number}</span>
+        <span className="text-stone-700">Unité {position}</span>
       </nav>
 
       {/* Header */}
@@ -222,7 +241,7 @@ export default function UnitContent({
           <span className="text-3xl">{unit.icon}</span>
           <div>
             <h1 className="text-display font-bold text-stone-900">
-              Unité {unit.number} — {unit.title}
+              Unité {position} — {unit.title}
             </h1>
             <p className="chinese text-stone-500" lang={LANGUAGES[lang].contentLang}>{unit.titleNative}</p>
           </div>
@@ -231,13 +250,20 @@ export default function UnitContent({
       </header>
 
       {/* Tabs */}
-      <div className="flex gap-1 rounded-lg border border-stone-200 bg-stone-50 p-1">
+      <div
+        ref={tabsRef}
+        role="tablist"
+        aria-label="Sections de l'unité"
+        className="flex scroll-mt-24 gap-1 rounded-lg border border-stone-200 bg-stone-50 p-1"
+      >
         {tabs.map((tab) => (
           <button
             key={tab.key}
-            onClick={() => setActiveTab(tab.key)}
+            role="tab"
+            aria-selected={activeTab === tab.key}
+            onClick={() => openTab(tab.key)}
             className={cn(
-              "flex flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
+              "flex min-h-10 flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
               activeTab === tab.key
                 ? "bg-white text-stone-800 shadow-sm"
                 : "text-stone-500 hover:text-stone-700"
@@ -278,12 +304,24 @@ export default function UnitContent({
               </ul>
             </div>
           )}
+
+          {/* The way on: the only link down here led to the next unit, which
+              stays locked until this one's exercises are passed. */}
+          <div className="flex flex-col gap-3 rounded-lg border border-primary/20 bg-primary/5 p-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-stone-600">
+              Pour valider l&apos;unité, réussis {Math.round(unit.requiredScore * 100)}% des exercices.
+            </p>
+            <button onClick={() => openTab("exercises")} className="btn-primary shrink-0 gap-1">
+              Passer aux exercices
+              <ChevronRight className="h-4 w-4" />
+            </button>
+          </div>
         </div>
       )}
 
       {activeTab === "vocabulary" && (
         <div className="flex flex-col gap-6">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-3">
             <p className="text-sm text-stone-500">
               {unit.vocabulary.length} mot{unit.vocabulary.length > 1 ? "s" : ""} de vocabulaire
             </p>
@@ -316,14 +354,14 @@ export default function UnitContent({
         </div>
       )}
 
-      {activeTab === "exercises" && (
-        <div className="flex flex-col gap-6">
+      {exercisesOpened && (
+        <div className="flex flex-col gap-6" hidden={activeTab !== "exercises"}>
           {exerciseResult ? (
             <div className="card text-center">
               <div className="text-5xl mb-4">
                 {exerciseResult.passed ? "🎉" : "💪"}
               </div>
-              <h3 className="text-xl font-bold text-stone-800 mb-2">
+              <h3 ref={resultRef} tabIndex={-1} className="scroll-mt-40 text-xl font-bold text-stone-800 mb-2 focus-visible:outline-none">
                 {exerciseResult.passed
                   ? "Unité validée !"
                   : "Pas tout à fait..."}
@@ -373,7 +411,7 @@ export default function UnitContent({
       <div className="flex items-center justify-between border-t border-stone-200 pt-6">
         <Link
           href={langHref(lang, level ? `/path/niveau/${level.slug}` : "/path")}
-          className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+          className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />
           {level ? `Retour au ${levelName(LANGUAGES[lang], level.level)}` : "Retour au parcours"}
@@ -381,7 +419,7 @@ export default function UnitContent({
         {nextUnitId && (
           <Link
             href={langHref(lang, `/path/${nextUnitId}`)}
-            className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+            className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
           >
             Unité suivante
             <ChevronRight className="h-4 w-4" />

@@ -1,7 +1,31 @@
-import { storageGet, storageSet, KEYS } from "@/lib/storage";
+import { storageGet, storageKey, storageSet, KEYS } from "@/lib/storage";
 import type { TestResult } from "@/types/test";
 
 const TEST_RESULTS_KEY = KEYS.testResults;
+
+/** A mock test under way: up to 90 minutes of answers that a refresh used to erase. */
+export interface TestDraft {
+  testId: string;
+  /** Answers given, by exercise id. */
+  answers: [string, string][];
+  index: number;
+  timeRemaining: number;
+}
+
+export function getTestDraft(testId: string): TestDraft | null {
+  const draft = storageGet<TestDraft | null>(KEYS.testDraft, null);
+  return draft?.testId === testId && draft.timeRemaining > 0 ? draft : null;
+}
+
+/** Written every second of the test: straight to localStorage, so that it never schedules a sync. */
+export function saveTestDraft(draft: TestDraft | null): void {
+  try {
+    if (draft) localStorage.setItem(storageKey(KEYS.testDraft), JSON.stringify(draft));
+    else localStorage.removeItem(storageKey(KEYS.testDraft));
+  } catch {
+    // localStorage full or unavailable: the test goes on without a safety net.
+  }
+}
 
 export function getTestResults(): TestResult[] {
   return storageGet<TestResult[]>(TEST_RESULTS_KEY, []);

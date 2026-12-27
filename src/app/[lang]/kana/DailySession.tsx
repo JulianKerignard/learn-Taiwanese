@@ -75,6 +75,7 @@ export default function DailySession({
   words,
   progress,
   ready,
+  active,
   onAnswer,
 }: {
   kana: Kana[];
@@ -82,6 +83,8 @@ export default function DailySession({
   words: KanaWord[];
   progress: KanaProgress;
   ready: boolean;
+  /** False while another tab of the page is shown: the session waits, clock stopped. */
+  active: boolean;
   onAnswer: (kanaId: string, correct: boolean) => void;
 }) {
   const [daily, setDaily, dailyReady] = useClientState(readDaily, EMPTY_DAILY);
@@ -127,12 +130,12 @@ export default function DailySession({
   // The session clock only runs while the page is visible: a tab left open
   // over lunch is not practice.
   useEffect(() => {
-    if (!running) return;
+    if (!running || !active) return;
     const tick = setInterval(() => {
       if (document.visibilityState === "visible") setElapsed((s) => s + 1);
     }, 1000);
     return () => clearInterval(tick);
-  }, [running]);
+  }, [running, active]);
 
   // Seconds are saved every half minute, so leaving halfway still counts.
   const savedSeconds = useRef(0);
@@ -313,7 +316,7 @@ export default function DailySession({
 
         {step?.kind === "review" && (
           <StepIntro title="Révision" text="Les signes qui reviennent aujourd'hui, les plus fragiles d'abord.">
-            <QuizRunner key={`review-${stepIndex}`} questions={step.questions} onAnswer={answer} onFinish={advance} />
+            <QuizRunner key={`review-${stepIndex}`} questions={step.questions} active={active} onAnswer={answer} onFinish={advance} />
           </StepIntro>
         )}
         {step?.kind === "discover" && (
@@ -330,7 +333,7 @@ export default function DailySession({
         )}
         {step?.kind === "learn" && (
           <StepIntro title={`Entraîne-toi — ${step.lesson.title}`}>
-            <QuizRunner key={`learn-${stepIndex}`} questions={step.questions} onAnswer={answer} onFinish={advance} />
+            <QuizRunner key={`learn-${stepIndex}`} questions={step.questions} active={active} onAnswer={answer} onFinish={advance} />
           </StepIntro>
         )}
         {step?.kind === "practice" && (
@@ -338,7 +341,7 @@ export default function DailySession({
             title="Consolidation"
             text="Tous les signes que tu as vus, mélangés : lire, reconnaître, écouter, écrire."
           >
-            <QuizRunner key={`practice-${stepIndex}`} questions={step.questions} onAnswer={answer} onFinish={advance} />
+            <QuizRunner key={`practice-${stepIndex}`} questions={step.questions} active={active} onAnswer={answer} onFinish={advance} />
           </StepIntro>
         )}
         {step?.kind === "read" && (
@@ -423,6 +426,13 @@ export default function DailySession({
           </p>
         ) : (
           <ul className="flex flex-col gap-3 text-sm text-stone-700">
+            {todayRecord.answers > 0 && (
+              <li className="rounded-lg bg-accent/10 px-3 py-2 text-accent-ink">
+                Séance commencée : {todayRecord.answers} réponse{todayRecord.answers > 1 ? "s" : ""} déjà
+                enregistrée{todayRecord.answers > 1 ? "s" : ""}{" "}
+                aujourd&rsquo;hui. Voici la suite.
+              </li>
+            )}
             {overview.review.length > 0 && (
               <li className="flex gap-2">
                 <RotateCcw className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />

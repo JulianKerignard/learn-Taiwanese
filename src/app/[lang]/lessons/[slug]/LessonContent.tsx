@@ -37,17 +37,28 @@ export default function LessonContent({
   lang: LanguageSegment;
   lesson: Lesson;
 }) {
-  const [tab, setTab] = useState<Tab>("cours");
+  const hasCourse = lesson.sections && lesson.sections.length > 0;
+  // No Japanese lesson has a course part: opening on that tab showed an empty page.
+  const [tab, setTab] = useState<Tab>(hasCourse ? "cours" : "vocabulary");
   const [quizIndex, setQuizIndex] = useState(0);
   const [quizScore, setQuizScore] = useState(0);
   const [quizFinished, setQuizFinished] = useState(false);
-  const [addedToFlashcards, setAddedToFlashcards] = useState(false);
 
   const language = LANGUAGES[lang];
 
   // Only the progression needs the browser; the lesson came prerendered.
   const [completed, setCompleted] = useClientState(
     () => getProgress().lessonsCompleted.includes(lesson.id),
+    false,
+    lesson.id
+  );
+
+  // Likewise: the button used to offer the same words again on every visit.
+  const [addedToFlashcards, setAddedToFlashcards] = useClientState(
+    () => {
+      const existingIds = new Set(getCards().map((c) => c.id));
+      return lesson.vocabulary.every((item) => existingIds.has(`${lesson.id}-${item.term}`));
+    },
     false,
     lesson.id
   );
@@ -106,8 +117,6 @@ export default function LessonContent({
     }
   }
 
-  const hasCourse = lesson.sections && lesson.sections.length > 0;
-
   const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
     ...(hasCourse ? [{ key: "cours" as Tab, label: "Cours", icon: <BookOpen className="h-4 w-4" /> }] : []),
     { key: "vocabulary", label: "Vocabulaire", icon: <BookOpen className="h-4 w-4" /> },
@@ -121,7 +130,7 @@ export default function LessonContent({
       <div>
         <Link
           href={langHref(lang, "/lessons")}
-          className="mb-4 inline-flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+          className="tap-target mb-4 inline-flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
         >
           <ChevronLeft className="h-4 w-4" /> Retour aux leçons
         </Link>
@@ -155,7 +164,7 @@ export default function LessonContent({
           disabled={completed}
           className={cn(
             "btn-primary gap-2",
-            completed && "bg-success hover:bg-success cursor-not-allowed"
+            completed && "bg-green-700 hover:bg-green-700 cursor-not-allowed"
           )}
         >
           <CheckCircle2 className="h-4 w-4" />
@@ -164,13 +173,15 @@ export default function LessonContent({
       </div>
 
       {/* Tabs */}
-      <div className="flex gap-1 rounded-lg bg-stone-100 p-1">
+      <div role="tablist" aria-label="Sections de la leçon" className="flex gap-1 rounded-lg bg-stone-100 p-1">
         {tabs.map((t) => (
           <button
             key={t.key}
+            role="tab"
+            aria-selected={tab === t.key}
             onClick={() => setTab(t.key)}
             className={cn(
-              "flex flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
+              "flex min-h-10 flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
               tab === t.key
                 ? "bg-white text-stone-900 shadow-sm"
                 : "text-stone-500 hover:text-stone-700"
@@ -231,16 +242,30 @@ export default function LessonContent({
                   ? "Bon travail ! Continue à pratiquer."
                   : "Continue d'apprendre, tu vas progresser !"}
               </p>
-              <button
-                onClick={() => {
-                  setQuizIndex(0);
-                  setQuizScore(0);
-                  setQuizFinished(false);
-                }}
-                className="btn-primary"
-              >
-                Recommencer
-              </button>
+              <div className="flex flex-wrap justify-center gap-3">
+                <button
+                  onClick={() => {
+                    setQuizIndex(0);
+                    setQuizScore(0);
+                    setQuizFinished(false);
+                  }}
+                  className="btn-secondary"
+                >
+                  Recommencer
+                </button>
+                {/* The end of the lesson: the button that says so is a screen
+                    and a half above. */}
+                {completed ? (
+                  <Link href={langHref(lang, "/lessons")} className="btn-primary">
+                    Choisir une autre leçon
+                  </Link>
+                ) : (
+                  <button onClick={handleComplete} className="btn-primary gap-2">
+                    <CheckCircle2 className="h-4 w-4" />
+                    Marquer comme complétée
+                  </button>
+                )}
+              </div>
             </div>
           ) : (
             <div className="flex flex-col gap-4">
