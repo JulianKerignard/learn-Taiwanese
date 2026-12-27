@@ -34,6 +34,22 @@ const gradeButtons: { grade: Grade; label: string; color: string }[] = [
 
 type Option = { text: string; isCorrect: boolean };
 
+/** Ref callback: what an answer brings on screen takes focus, which also scrolls it into view. */
+const focusOnMount = (el: HTMLElement | null) => el?.focus();
+
+/** The verdict of a multiple-choice card, for those who cannot see the colours. */
+function Verdict({ options, selected }: { options: Option[]; selected: number | null }) {
+  return (
+    <div role="status" className="sr-only">
+      {selected === null
+        ? ""
+        : options[selected].isCorrect
+          ? "Bonne réponse"
+          : `Mauvaise réponse. La bonne réponse était : ${options.find((o) => o.isCorrect)?.text}`}
+    </div>
+  );
+}
+
 /**
  * The right answer among three distractors, shuffled. Drawn once per card: the
  * main component remounts the mode on every new card, so no effect has to
@@ -155,6 +171,7 @@ function RecognizeMode({
         <AudioButton text={card.front} size="lg" />
       </div>
 
+      <Verdict options={options} selected={selected} />
       <p className="text-sm text-stone-500">Quelle est la traduction ?</p>
 
       <div className="grid w-full max-w-md grid-cols-2 gap-3">
@@ -275,10 +292,11 @@ function ListeningMode({
   const [answered, setAnswered] = useState(false);
   const [selected, setSelected] = useState<number | null>(null);
   const [audioPlayed, setAudioPlayed] = useState(false);
+  const [silent, setSilent] = useState(false);
 
   async function playAudio() {
     setAudioPlayed(true);
-    await speak(card.front, 0.85);
+    setSilent(!(await speak(card.front, 0.85).catch(() => false)));
   }
 
   function handleSelect(idx: number) {
@@ -292,8 +310,10 @@ function ListeningMode({
     <div className="flex w-full flex-col items-center gap-6">
       <span className="text-xs font-medium text-orange-600 uppercase tracking-wide">Écoute</span>
 
+      <Verdict options={options} selected={selected} />
       <button
         onClick={playAudio}
+        aria-label={audioPlayed ? "Réécouter le mot" : "Écouter le mot"}
         className={cn(
           "flex h-24 w-24 items-center justify-center rounded-full transition-all",
           audioPlayed ? "bg-primary/10 text-primary" : "bg-primary text-white animate-pulse"
@@ -304,6 +324,13 @@ function ListeningMode({
 
       {!audioPlayed && (
         <p className="text-sm text-stone-500">Appuie pour écouter</p>
+      )}
+
+      {/* Without sound the card cannot be answered: read what it would have said. */}
+      {silent && (
+        <p role="alert" className="max-w-md rounded-lg bg-warning/10 px-4 py-2 text-center text-sm text-warning-ink">
+          Son indisponible. Voici ce que tu aurais entendu : <strong>{card.romanization || card.reading}</strong>
+        </p>
       )}
 
       {audioPlayed && (
@@ -457,13 +484,15 @@ function WritingMode({
           <RotateCcw size={14} />
           Effacer
         </button>
-        {hasDrawn && !revealed && (
+        {/* Always there: a learner on a keyboard, or writing on paper, never
+            touches the canvas and had no way past this card. */}
+        {!revealed && (
           <button
             onClick={handleReveal}
             className="flex items-center gap-1 rounded-lg bg-primary px-3 py-1.5 text-sm text-white hover:bg-primary/90"
           >
             <Eye size={14} />
-            Vérifier
+            {hasDrawn ? "Vérifier" : "Voir la réponse"}
           </button>
         )}
       </div>
@@ -500,7 +529,9 @@ function GradeButtons({
 
   return (
     <div className="flex w-full max-w-md flex-col gap-2">
-      <p className="text-center text-sm text-stone-500 mb-1">Comment c&apos;était ?</p>
+      <p ref={focusOnMount} tabIndex={-1} className="scroll-mb-32 text-center text-sm text-stone-500 mb-1 focus-visible:outline-none">
+        Comment c&apos;était ?
+      </p>
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         {gradeButtons.map((btn) => {
           const intervalLabel = preview[btn.grade]?.interval ?? "";
