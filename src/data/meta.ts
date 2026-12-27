@@ -67,3 +67,12 @@ export function getLevelUnitMetas(code: LanguageCode, level: ProficiencyLevel): 
 export function pathOrder(code: LanguageCode): string[] {
   return BY_CODE[code].chapters.flatMap((chapter) => chapter.unitIds);
 }
+
+/**
+ * The number a learner sees on a unit: its position in the path. `unit.number`
+ * is the authoring order — in Mandarin, 50 units of 88 sit elsewhere in the
+ * path, and "Unité 4" opened a page headed "Unité 31".
+ */
+export function unitPosition(code: LanguageCode, unitId: string): number {
+  return pathOrder(code).indexOf(unitId) + 1;
+}

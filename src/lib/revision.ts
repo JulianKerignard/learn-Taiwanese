@@ -2,7 +2,7 @@ import type { SM2Card } from "@/types";
 // Metadata only: grouping needs a unit's number, title and chapter, never its
 // sections or exercises. /revision is a client route, so importing
 // @/data/server here would ship the whole catalogue to the browser.
-import { courseMeta, getUnitMetaById, getLevelForUnit } from "@/data/meta";
+import { courseMeta, getUnitMetaById, getLevelForUnit, unitPosition } from "@/data/meta";
 import {
   getLanguage,
   getLanguageByCode,
@@ -130,7 +130,7 @@ export function groupCardsByUnit(ctx: RevisionContext, cards: SM2Card[]): TopicG
 
     result.push({
       id: key,
-      label: unit ? `Unité ${unit.number} — ${unit.title}` : lesson ? lesson.title : "Autres",
+      label: unit ? `Unité ${unitPosition(ctx.code, unit.id)} — ${unit.title}` : lesson ? lesson.title : "Autres",
       labelNative: unit?.titleNative || lesson?.titleNative,
       cards: groupCards,
       dueCount: groupCards.filter(isDue).length,
@@ -294,7 +294,11 @@ export function filterCardsByTopic(
 export function topicLabel(segment: LanguageSegment, topicId: string): string {
   if (topicId === "all") return "Toutes les cartes";
   if (topicId === "recommended") return "Recommandé";
-  if (topicId.startsWith("unit-")) return `Unité ${parseInt(topicId.replace("unit-", ""))}`;
+  if (topicId.startsWith("unit-")) {
+    const code = getLanguage(segment)?.code;
+    const position = code ? unitPosition(code, topicId) : 0;
+    return position > 0 ? `Unité ${position}` : topicId;
+  }
   if (topicId.startsWith("chapter-")) return `Chapitre ${topicId.replace("chapter-", "")}`;
   if (topicId.startsWith("level-")) {
     const language = getLanguage(segment);

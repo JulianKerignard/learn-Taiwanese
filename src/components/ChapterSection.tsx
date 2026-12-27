@@ -147,7 +147,9 @@ function UnitNode({
               >
                 Unité {displayNumber} — {unit.title}
               </h3>
-              {!unlocked && !completed && <Lock className="h-4 w-4 text-stone-300" />}
+              {!unlocked && !completed && (
+                <Lock className="h-4 w-4 shrink-0 text-stone-400" role="img" aria-label="Verrouillée" />
+              )}
             </div>
             {unit.titleNative && (
               <p className="chinese text-sm text-stone-500" lang={contentLang}>{unit.titleNative}</p>
@@ -179,7 +181,7 @@ function UnitNode({
               {userStateReady
                 ? completed
                   ? "Refaire"
-                  : isCurrent
+                  : isCurrent && progress.completedUnits.length > 0
                     ? "Continuer"
                     : "Commencer"
                 : "Ouvrir"}
