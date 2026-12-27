@@ -11,10 +11,11 @@ import {
   Languages,
 } from "lucide-react";
 import Link from "next/link";
+import EditionPicker from "@/components/EditionPicker";
 import { getProgress, getCards, defaultProgress, storageGet, KEYS } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
 import { getStats } from "@/lib/fsrs";
-import { getUnitMetaById } from "@/data/meta";
+import { getUnitMetaById, unitPosition } from "@/data/meta";
 import {
   getPathProgress,
   getCurrentLevel,
@@ -108,6 +109,7 @@ export default function HomeContent({
           {language.nameNative}
         </p>
         <p className="mt-2 text-lg text-stone-500">{language.tagline}</p>
+        <EditionPicker lang={lang} className="mt-5" />
       </section>
 
       {/* Lire d'abord: the course path assumes the learner can read kana. */}
@@ -247,7 +249,7 @@ function PathCTA({
             {hydrated ? (
               <p className="text-sm text-stone-500">
                 {hasStarted && currentUnit
-                  ? `${levelPrefix}Unité ${currentUnit.number} : ${currentUnit.title}`
+                  ? `${levelPrefix}Unité ${unitPosition(language.code, currentUnit.id)} : ${currentUnit.title}`
                   : hasStarted
                     ? `${pathProgress.completedUnits.length} unités complétées`
                     : "Progresse pas à pas, unité après unité"}
