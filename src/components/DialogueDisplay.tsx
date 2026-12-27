@@ -83,12 +83,12 @@ function DialogueBubble({
       </div>
       <button
         onClick={() => setShowTranslation(!showTranslation)}
-        className="mt-1 text-xs text-stone-400 hover:text-stone-600 transition-colors"
+        className="min-h-10 px-1 text-xs text-stone-400 hover:text-stone-600 transition-colors"
       >
         {showTranslation ? "Masquer la traduction" : "Voir la traduction"}
       </button>
       {showTranslation && (
-        <div className="mt-1">
+        <div className="-mt-1.5 px-1">
           <p className="text-sm text-stone-600">{french}</p>
           {note && (
             <p className="mt-0.5 text-xs text-stone-500 italic">
