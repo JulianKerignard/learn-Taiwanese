@@ -41,8 +41,7 @@
   --color-tone-neutral: #78716c;
 
   /* One value per hierarchical rank so h1/h2/h3 cannot drift page to page.
-     Only 400/500/700 are loaded (layout.tsx): 600 and 900 would be synthesised,
-     so the scale carries weight through font-medium and font-bold only. */
+     The scale carries weight through font-medium and font-bold only. */
   --text-display: 1.875rem;
   --text-display--line-height: 2.25rem;
   --text-title: 1.25rem;
@@ -50,11 +49,14 @@
   --text-subtitle: 1.125rem;
   --text-subtitle--line-height: 1.75rem;
 
-  /* --font-noto-latin, --font-noto-tc and --font-noto-jp are injected by next/font
-     in layout.tsx. The Latin face comes first for the French UI; CJK characters
-     fall through to the edition's face. */
-  --font-sans: var(--font-noto-latin), var(--font-noto-tc), ui-sans-serif, system-ui, -apple-system,
-    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* --font-noto-accents and --font-noto-latin are injected by next/font in
+     layout.tsx. The Latin faces come first for the French UI; CJK characters
+     fall through to the edition's face, whose rules only the pages of that
+     edition load (src/fonts/EditionFont.tsx) under these family names. */
+  --font-noto-tc: "Noto Sans TC", "Noto Sans TC Fallback";
+  --font-noto-jp: "Noto Sans JP", "Noto Sans JP Fallback";
+  --font-sans: var(--font-noto-accents), var(--font-noto-latin), var(--font-noto-tc), ui-sans-serif,
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-cjk: var(--font-noto-tc), "PingFang TC", "Microsoft JhengHei", sans-serif;
 }
 
@@ -77,8 +79,8 @@
     --font-cjk: var(--font-noto-jp), "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
     /* Kana and kanji outside a .chinese element fall through the UI stack too:
        in this edition they must land on the Japanese face, not the TC one. */
-    --font-sans: var(--font-noto-latin), var(--font-noto-jp), ui-sans-serif, system-ui,
-      -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-sans: var(--font-noto-accents), var(--font-noto-latin), var(--font-noto-jp),
+      ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-family: var(--font-sans);
   }
 

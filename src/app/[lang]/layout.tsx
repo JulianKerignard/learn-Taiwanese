@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import ContentLanguageProvider from "@/components/ContentLanguage";
+import EditionFont from "@/fonts/EditionFont";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 
 export function generateStaticParams() {
@@ -31,6 +32,7 @@ export default async function LanguageLayout({
 
   return (
     <ContentLanguageProvider lang={language.segment}>
+      <EditionFont code={language.code} />
       <div data-lang={language.code}>
         <a href="#main-content" className="skip-link">
           Aller au contenu principal
