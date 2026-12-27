@@ -9,6 +9,9 @@ codebase serves both editions: spaced repetition (FSRS), gamification, graded re
 phonology drills and mini-games. The UI is French throughout; the content is Traditional
 Chinese with pinyin/zhuyin, or Japanese with rōmaji/kana.
 
+**`DESIGN.md` is the reference for anything visible**: the idea (a squared exercise book), the
+tokens, the page anatomy, the shared components and the wording. Read it before touching a page.
+
 ## Commands
 
 ```bash
@@ -85,8 +88,8 @@ All data is statically imported TypeScript — no database for content. SQLite (
 asks them to read anything: kana table, lesson-by-lesson introduction (mnemonic + audio,
 then a quiz), drills and reading practice with words made only of signs already taught.
 Everything is gated on `language.readingCourse` (`{ slug: "kana", label: "Kana" }` for
-Japanese, `null` for Mandarin) — the route, the first Navbar link, the home-page "Apprends
-d'abord à lire" card and the path banners. Never test for Japanese directly.
+Japanese, `null` for Mandarin) — the route, the "Kana" tab of the Apprendre pages, the home
+page's first step and the first row of the course path. Never test for Japanese directly.
 
 - **Types** `src/types/kana.ts` (the contract), **data** `src/data/ja/kana.ts` (signs,
   lessons, words — read by server pages through `kanaData()` in `src/data/server.ts`),
@@ -115,7 +118,7 @@ d'abord à lire" card and the path banners. Never test for Japanese directly.
 
 `/japon/kanji` follows the kana course and the course path. Gated on `language.kanjiCourse`
 (`{ slug: "kanji", label: "Kanji" }`, `null` for Mandarin): the route (`generateStaticParams`
-only for editions that have it), the Navbar link right after Kana, and the kana page's
+only for editions that have it), the "Kanji" tab right after Kana, and the kana page's
 "Passe aux kanji" card once 75 % of the hiragana are mastered.
 
 - **Types** `src/types/kanji.ts`, **data** `src/data/ja/kanji.ts` (one entry per kanji the
@@ -251,14 +254,20 @@ SQLite stores users and their synced data in `src/lib/db.ts`.
 
 `src/lib/gamification.ts`: XP per review grade (0–15 pts), hard mode bonus (+5), streak multipliers (up to 2x), leveling (100×N XP per level, max 60), 14 achievements.
 
-### Key Components
+### Navigation and page frame
 
-- **Flashcard.tsx**: Core review component with 4 modes, FSRS integration
-- **AudioButton.tsx**: TTS playback with 3-tier fallback
-- **RubyText.tsx / PinyinDisplay.tsx**: Pinyin/Zhuyin ruby annotations above characters
-- **CourseContent.tsx**: Renders course sections (theory, grammar, culture, practice)
-- **ExerciseRunner.tsx / QuizQuestion.tsx**: Exercise execution and quiz rendering
-- **ReviewSession.tsx**: Full review session manager
+`src/lib/sections.ts` lists the six families (Accueil, Apprendre, Réviser, S'exercer, Dictionnaire,
+Progression) and their sections, per edition. `TopBar` (wide screens), `TabBar` (phones) and
+`Contents` (footer) in `SiteNav.tsx`, and the tabs of `PageHead`, all read it: a new section is
+added there and nowhere else.
+
+`isSitting()` names the routes that are one exercise (a review, a mock test, a game): no tab bar,
+no footer. A sitting inside a page (a kana quiz, a unit's exercises) gets the same by mounting a
+`SittingHead`, which sets `data-sitting` on `<html>` while it lives.
+
+The home page is prerendered as a first visit. An inline script in the root layout sets
+`data-returning` on `<html>` when the edition has stored data, and `.until-ready` keeps the first
+visitor's texts invisible until the learner's own state has been read.
 
 ### Types
 
@@ -276,15 +285,15 @@ In `src/types/`:
 ## Conventions
 
 - Path alias: `@/*` maps to `./src/*`
-- Styling: Tailwind CSS 4 via `@tailwindcss/postcss`. Theme variables in `globals.css`
-  (primary red #e11d48). Component classes: `.card`, `.btn-primary`, `.btn-secondary`,
-  `.badge`, `.term-display`.
-- Fonts: `--font-cjk` resolves to Noto Sans TC, and to Noto Sans JP under
-  `[data-lang="ja"]`, which `src/app/[lang]/layout.tsx` stamps. Noto Sans TC draws shared
-  kanji in their Traditional Chinese forms, so the Japanese edition needs its own face.
-  Each face is some 200 KB of `@font-face` rules: `src/fonts/EditionFont.tsx` loads the one of
-  the edition being read, never both. Pinyin and rōmaji vowels come from a 9 KB subset
-  (`noto-sans-accents.woff2`).
+- Styling: Tailwind CSS 4 via `@tailwindcss/postcss`. Tokens and the few shared classes live in
+  `globals.css`; `DESIGN.md` says when to use which. Two colours come from the edition
+  (`spot`, `rule`…, set by `[data-lang]`, or by `[data-edition]` for a link to the other one):
+  never write a Tailwind palette colour (`stone-500`, `rose-600`).
+- Fonts: `--font-cjk` resolves to Iansui, and to Klee One under `[data-lang="ja"]`, which
+  `src/app/[lang]/layout.tsx` stamps: shared characters are drawn differently in the two countries.
+  Each face is some 120 `@font-face` rules: `src/fonts/EditionFont.tsx` loads the one of the
+  edition being read, never both. French, pinyin and rōmaji are set in Archivo, a 56 KB subset
+  (`src/fonts/archivo.woff2`, regenerated as `src/app/layout.tsx` explains).
 - Links in navigation and long lists are `IntentLink` (`src/components/IntentLink.tsx`), which
   prefetches when the reader reaches for it: every page is static, so `next/link` would download
   each visible destination whole. Keep `next/link` for a page's one obvious next step.
