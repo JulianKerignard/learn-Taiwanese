@@ -119,6 +119,8 @@ export default function HomeContent({
   const unit = units[unitId];
 
   const today = days ? localDayKey(new Date()) : "";
+  // A returning learner's page starts blank rather than as a first visitor's.
+  const wait = ready ? undefined : "until-ready";
   const kanaDone = kanaGoal !== null && katakana >= Math.min(HIRAGANA_READY, kanaGoal.katakana.length);
   const nextText = texts.find((text) => !textsRead.includes(text.id));
 
@@ -162,6 +164,7 @@ export default function HomeContent({
       {readFirst && kanaGoal && language.readingCourse ? (
         <Hero
           lang={lang}
+          className={wait}
           above={ready && hiragana > 0 ? `${hiragana} hiragana sur ${kanaGoal.hiragana.length}` : "Pour commencer"}
           title={ready && hiragana > 0 ? "Continue les hiragana" : "Apprends d’abord à lire"}
           note="Le japonais s’écrit d’abord avec deux jeux de 46 signes. Le parcours suppose que tu sais les lire."
@@ -173,6 +176,7 @@ export default function HomeContent({
         unit && (
           <Hero
             lang={lang}
+            className={wait}
             above={ready && onPath ? `Unité ${unit.position}, ${unit.level}` : "Pour commencer"}
             title={unit.title}
             href={href(`/path/${unitId}`)}
@@ -184,7 +188,7 @@ export default function HomeContent({
       )}
 
       <div className="page grid gap-x-16 gap-y-14 lg:grid-cols-[1.35fr_1fr]">
-        <section>
+        <section className={wait}>
           <h2 className="mb-3 text-xl md:text-2xl">{started ? "Aujourd’hui" : "Comment ça marche"}</h2>
           {started ? (
             <ul className="ruled">
@@ -199,7 +203,7 @@ export default function HomeContent({
 
         <section>
           <div className="mb-3 flex items-baseline justify-between gap-4">
-            <h2 className="text-xl md:text-2xl">
+            <h2 className={cn("text-xl md:text-2xl", wait)}>
               {progress.currentStreak > 1 ? `${progress.currentStreak} jours d’affilée` : "Un tampon par jour"}
             </h2>
             <IntentLink href={href("/progress")} className="link tap-target text-sm">
@@ -253,6 +257,7 @@ function nextSigns(signs: KanaGoal["hiragana"], progress: KanaProgress): string 
  */
 function Hero({
   lang,
+  className,
   above,
   title,
   note,
@@ -262,6 +267,7 @@ function Hero({
   caption,
 }: {
   lang: LanguageSegment;
+  className?: string;
   above: string;
   title: string;
   note?: string;
@@ -274,7 +280,7 @@ function Hero({
   const displayMode = useDisplayMode();
   return (
     <section className="sheet [--cols:4] md:[--cols:10]">
-      <div className="sheet-in md:min-h-[calc(var(--cell)*4)]">
+      <div className={cn("sheet-in md:min-h-[calc(var(--cell)*4)]", className)}>
         <PracticeSheet word={word} lang={contentLang} />
         <div className="flex flex-col items-start px-(--gutter) pt-6 pb-8 md:absolute md:inset-y-0 md:left-0 md:w-[calc(var(--cell)*5.5)] md:justify-center md:px-0 md:py-8">
           <p className="mb-2 text-white/85">{above}</p>

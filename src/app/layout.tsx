@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { LANGUAGES } from "@/lib/language";
 import "./globals.css";
 
 /**
@@ -35,11 +36,24 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
+/**
+ * Runs before the first paint: marks the page of someone who has studied here.
+ * The prerendered home page is a first visitor's; `.until-ready` keeps it from
+ * flashing by before a returning learner's own state has been read.
+ */
+const RETURNING = `try{var p=${JSON.stringify(
+  Object.fromEntries(Object.values(LANGUAGES).map(({ segment, storagePrefix }) => [segment, storagePrefix]))
+)}[location.pathname.split("/")[1]];if(p&&Object.keys(localStorage).some(function(k){return k.indexOf(p+"-")===0}))document.documentElement.dataset.returning=""}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // The interface is French throughout; content carries its own lang attribute.
   return (
-    <html lang="fr" className={archivo.variable}>
-      <body className="min-h-screen">{children}</body>
+    // The script adds an attribute that the server could not know about.
+    <html lang="fr" className={archivo.variable} suppressHydrationWarning>
+      <body className="min-h-screen">
+        <script dangerouslySetInnerHTML={{ __html: RETURNING }} />
+        {children}
+      </body>
     </html>
   );
 }

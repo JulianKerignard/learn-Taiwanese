@@ -17,8 +17,7 @@ import type { LanguageCode } from "@/lib/language";
  * which globals.css refers to; `loading` gives each face its own Suspense
  * boundary, so the page hydrates without waiting for this chunk.
  *
- * "variable" rather than a list of weights: Google serves the same file either
- * way, but a list repeats all 110 rules once per weight.
+ * One weight each: a second one would repeat every rule, and a pen has no bold.
  */
 const FACES: Record<LanguageCode, React.ComponentType> = {
   zh: dynamic(() => import("./FontTC"), { loading: () => null }),

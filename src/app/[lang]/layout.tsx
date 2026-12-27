@@ -3,7 +3,21 @@ import type { Metadata } from "next";
 import { Contents, TabBar, TopBar } from "@/components/SiteNav";
 import ContentLanguageProvider from "@/components/ContentLanguage";
 import EditionFont from "@/fonts/EditionFont";
-import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
+import { LANGUAGE_SEGMENTS, getLanguage, type LanguageCode } from "@/lib/language";
+import jaTouchIcon from "./icons/ja.png";
+import jaIcon from "./icons/ja.svg";
+import zhTouchIcon from "./icons/zh.png";
+import zhIcon from "./icons/zh.svg";
+
+/**
+ * One square of the book per edition: 日, 中. Imported rather than left to the
+ * file convention, so that they are served under /_next, which the vhost already
+ * forwards; the domain's own /favicon.ico belongs to another site.
+ */
+const ICONS: Record<LanguageCode, Metadata["icons"]> = {
+  ja: { icon: { url: jaIcon.src, type: "image/svg+xml" }, apple: jaTouchIcon.src },
+  zh: { icon: { url: zhIcon.src, type: "image/svg+xml" }, apple: zhTouchIcon.src },
+};
 
 export function generateStaticParams() {
   return LANGUAGE_SEGMENTS.map((lang) => ({ lang }));
@@ -16,7 +30,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const language = getLanguage(lang);
-  return language ? { title: language.name, description: language.tagline } : {};
+  return language ? { title: language.name, description: language.tagline, icons: ICONS[language.code] } : {};
 }
 
 export default async function LanguageLayout({
