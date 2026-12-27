@@ -4,7 +4,6 @@ import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import {
   DEFAULT_LANGUAGE,
   LANGUAGES,
-  LANGUAGE_SEGMENTS,
   currentLanguage,
   type LanguageSegment,
 } from "@/lib/language";
@@ -107,13 +106,6 @@ export const SYNCED_KEYS: { key: string; remote: string }[] = [
  */
 export function remoteSyncKey(segment: LanguageSegment, remote: string): string {
   return segment === DEFAULT_LANGUAGE ? remote : `${LANGUAGES[segment].storagePrefix}-${remote}`;
-}
-
-/** Every synced column name across every edition — the server's allow-list. */
-export function allRemoteSyncKeys(): string[] {
-  return LANGUAGE_SEGMENTS.flatMap((segment) =>
-    SYNCED_KEYS.map(({ remote }) => remoteSyncKey(segment, remote))
-  );
 }
 
 /**
