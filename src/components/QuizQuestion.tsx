@@ -6,6 +6,7 @@ import AudioButton from "./AudioButton";
 import { cn } from "@/lib/cn";
 import { shuffleArray } from "@/lib/utils";
 import type { QuizItem } from "@/types";
+import { useContentLang } from "./ContentLanguage";
 
 interface QuizQuestionProps {
   question: QuizItem;
@@ -13,8 +14,10 @@ interface QuizQuestionProps {
 }
 
 export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) {
+  const contentLang = useContentLang();
   const [selected, setSelected] = useState<string | null>(null);
   const [answered, setAnswered] = useState(false);
+  const [leaving, setLeaving] = useState(false);
   const isCorrect = selected === question.correctAnswer;
 
   const shuffledOptions = useMemo(
@@ -26,7 +29,9 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
     if (answered) return;
     setSelected(option);
     setAnswered(true);
-    setTimeout(() => onAnswer(option === question.correctAnswer), 1200);
+    // A right answer moves on by itself; a wrong one waits for the learner to
+    // have read the correction.
+    if (option === question.correctAnswer) setTimeout(() => onAnswer(true), 1200);
   }
 
   return (
@@ -47,7 +52,7 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
         ) : (
           <h3
             className="chinese text-center text-3xl font-medium"
-            lang={question.type === "french-to-term" ? undefined : "zh-Hant-TW"}
+            lang={question.type === "french-to-term" ? undefined : contentLang}
           >
             {question.question}
           </h3>
@@ -71,6 +76,7 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
             <button
               key={option}
               onClick={() => handleSelect(option)}
+              disabled={answered}
               className={cn(
                 "rounded-xl border-2 p-4 text-center text-lg font-medium transition-all",
                 !answered && "border-stone-200 hover:border-primary hover:bg-primary/5",
@@ -81,7 +87,7 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
             >
               <span
                 className={cn(question.type === "french-to-term" && "chinese text-2xl")}
-                lang={question.type === "french-to-term" ? "zh-Hant-TW" : undefined}
+                lang={question.type === "french-to-term" ? contentLang : undefined}
               >
                 {option}
               </span>
@@ -94,6 +100,22 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
           );
         })}
       </div>
+
+      {answered && !isCorrect && (
+        <button
+          type="button"
+          autoFocus
+          disabled={leaving}
+          onClick={() => {
+            // Once only: the next question takes a moment to arrive.
+            setLeaving(true);
+            onAnswer(false);
+          }}
+          className="btn-primary"
+        >
+          Suivant
+        </button>
+      )}
     </div>
   );
 }
