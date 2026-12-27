@@ -353,6 +353,7 @@ function Exercise({
           <p className="text-sm text-stone-500">Écoutez et identifiez la paire de tons</p>
           <button
             onClick={handlePlayAudio}
+            aria-label="Écouter la paire de tons"
             className="flex h-20 w-20 items-center justify-center rounded-full bg-primary text-white shadow-lg transition-all hover:scale-105 hover:shadow-xl active:scale-95"
           >
             <Volume2 size={36} />
@@ -411,7 +412,7 @@ function Exercise({
       {/* Feedback */}
       {selected && (
         <div className="flex flex-col items-center gap-3 w-full max-w-sm">
-          <div className={cn(
+          <div role="status" className={cn(
             "flex items-center gap-2 rounded-lg px-4 py-2 w-full justify-center",
             isCorrect ? "bg-success/10 text-success" : "bg-danger/10 text-danger"
           )}>
