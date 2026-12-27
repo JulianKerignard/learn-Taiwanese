@@ -433,16 +433,25 @@ function collectPayload(): Record<string, unknown> {
   return body;
 }
 
+/**
+ * The save request, gzipped where the browser can. Every pause in a review
+ * session sends the whole state again: 634 KB as JSON for 900 cards, a tenth of
+ * that compressed.
+ */
+async function saveRequest(json: string): Promise<RequestInit> {
+  const headers: Record<string, string> = { "Content-Type": "application/json" };
+  if (typeof CompressionStream === "undefined") return { method: "POST", headers, body: json };
+  headers["Content-Encoding"] = "gzip";
+  const zipped = new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"));
+  return { method: "POST", headers, body: await new Response(zipped).blob() };
+}
+
 export async function syncUp(): Promise<boolean> {
   try {
     const body = collectPayload();
     if (Object.keys(body).length === 0) return true;
     setSyncState({ status: "syncing" });
-    const res = await fetch(`/api/progress/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
+    const res = await fetch(`/api/progress/save`, await saveRequest(JSON.stringify(body)));
     if (!res.ok) {
       setSyncState({ status: "error", message: await failureMessage(res), at: Date.now() });
       return false;

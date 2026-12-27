@@ -1,3 +1,4 @@
+import { gunzipSync } from "node:zlib";
 import { NextRequest } from "next/server";
 import { getDb } from "@/lib/db";
 import { getSessionUserId, isSameOrigin } from "@/lib/auth";
@@ -25,6 +26,23 @@ const ALLOWED_KEYS = new Set(allRemoteSyncKeys());
 const MAX_KEY_BYTES = 2 * 1024 * 1024;
 const MAX_BODY_BYTES = 4 * 1024 * 1024;
 
+/** The body as text, unzipped when the client compressed it, or null when it is over the ceiling. */
+async function readBody(request: NextRequest): Promise<string | null> {
+  const declared = Number(request.headers.get("content-length") ?? 0);
+  if (declared > MAX_BODY_BYTES) return null;
+
+  const bytes = Buffer.from(await request.arrayBuffer());
+  if (bytes.length > MAX_BODY_BYTES) return null;
+  if (request.headers.get("content-encoding") !== "gzip") return bytes.toString("utf8");
+  try {
+    // The ceiling applies to what comes out: a few kilobytes can inflate to gigabytes.
+    return gunzipSync(bytes, { maxOutputLength: MAX_BODY_BYTES }).toString("utf8");
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === "ERR_BUFFER_TOO_LARGE") return null;
+    throw error;
+  }
+}
+
 export async function POST(request: NextRequest) {
   try {
     if (!isSameOrigin(request)) {
@@ -34,15 +52,10 @@ export async function POST(request: NextRequest) {
     const id = await getSessionUserId();
     if (id === null) return Response.json({ error: "Non connecté" }, { status: 401 });
 
-    const declared = Number(request.headers.get("content-length") ?? 0);
-    if (declared > MAX_BODY_BYTES) {
-      return Response.json({ error: "Charge trop volumineuse" }, { status: 413 });
-    }
-
-    const raw = await request.text();
     // Byte budget, not UTF-16 units: CJK text is 3 bytes per character, so
     // String.length let ~3x the stated limit through.
-    if (Buffer.byteLength(raw, "utf8") > MAX_BODY_BYTES) {
+    const raw = await readBody(request);
+    if (raw === null) {
       return Response.json({ error: "Charge trop volumineuse" }, { status: 413 });
     }
 
