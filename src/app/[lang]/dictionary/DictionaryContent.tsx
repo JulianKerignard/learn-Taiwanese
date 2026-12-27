@@ -5,9 +5,10 @@ import { Search, X, Plus, Check, ChevronDown } from "lucide-react";
 import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { cn } from "@/lib/cn";
+import { foldLatin } from "@/lib/utils";
 import { getCards, upsertCard } from "@/lib/storage";
 import { readDisplayMode } from "@/lib/display";
-import type { UserSettings } from "@/types";
+import type { Segment, UserSettings } from "@/types";
 import { createCard } from "@/lib/fsrs";
 import { japaneseCollator } from "@/lib/japanese";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
@@ -35,6 +36,8 @@ export interface DictionaryEntry {
   /** Earliest proficiency level that teaches the word; absent outside the parcours. */
   level?: number;
   example?: { sentence: string; romanization: string; translation: string };
+  /** Furigana split, where the reading alone does not give it (Japanese). */
+  segments?: Segment[];
   sources: DictionarySource[];
 }
 
@@ -110,6 +113,22 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     NO_USER_STATE
   );
 
+  // "nihao" has to find nǐhǎo and "etre" être. Folded once: the list is long and
+  // the search runs on every keystroke.
+  const searchable = useMemo(
+    () =>
+      new Map(
+        entries.map((e) => [
+          e,
+          {
+            romanization: foldLatin(e.romanization).replace(/[\s'-]/g, ""),
+            translations: foldLatin(`${e.french}\n${e.english}`),
+          },
+        ])
+      ),
+    [entries]
+  );
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     let results = entries;
@@ -124,14 +143,17 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     }
 
     if (q) {
-      results = results.filter(
-        (e) =>
+      const translation = foldLatin(q);
+      const romanization = translation.replace(/[\s'-]/g, "");
+      results = results.filter((e) => {
+        const text = searchable.get(e);
+        return (
           e.term.includes(q) ||
-          e.romanization.toLowerCase().includes(q) ||
           e.reading.includes(q) ||
-          e.french.toLowerCase().includes(q) ||
-          e.english.toLowerCase().includes(q)
-      );
+          (romanization !== "" && !!text?.romanization.includes(romanization)) ||
+          !!text?.translations.includes(translation)
+        );
+      });
     }
 
     if (sortMode === "gojuon") {
@@ -150,7 +172,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     // default "romanization" is the order the generated file already carries
 
     return results;
-  }, [query, sortMode, sourceFilter, levelFilter, entries, language]);
+  }, [query, sortMode, sourceFilter, levelFilter, entries, searchable, language]);
 
   // Any change to the search or the filters restarts the list at the first page.
   const filterKey = `${query}|${sortMode}|${sourceFilter}|${levelFilter}`;
@@ -171,6 +193,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       back: entry.french,
       romanization: entry.romanization,
       reading: entry.reading,
+      segments: entry.segments,
       type: "vocabulary",
     });
     upsertCard(card);

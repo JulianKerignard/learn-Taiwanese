@@ -23,6 +23,7 @@ const DIR = `../src/data/${LANG}`;
 const { allUnits, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
 const { lessons } = await import(`${DIR}/lessons.ts`);
 const { gradedTexts } = await import(`${DIR}/readings.ts`);
+const { cardSegments } = await import("../src/lib/display.ts");
 
 export const OUTPUT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -32,6 +33,17 @@ export const OUTPUT = path.resolve(
 // Explicit locale: the sort runs here now, so it must not depend on the machine's
 // default locale, or --check would fail on someone else's laptop.
 const PINYIN_COLLATOR = new Intl.Collator("en");
+
+/**
+ * The furigana split of a word, when a flashcard cannot work it out from the
+ * reading alone: 頭が上がらない came out as one あたまがあ over 頭が上. Left out
+ * otherwise, to keep the list light; Mandarin words carry none.
+ */
+function neededSegments({ term, reading, segments }) {
+  if (!segments) return undefined;
+  const guessed = cardSegments({ front: term, reading });
+  return guessed && JSON.stringify(guessed) !== JSON.stringify(segments) ? segments : undefined;
+}
 
 /**
  * One entry per character, course units first, then lessons, then readings —
@@ -53,6 +65,7 @@ export function collectDictionary() {
         english: item.english ?? "",
         level,
         example: item.example,
+        segments: neededSegments(item),
         sources: [source],
       });
       return;
@@ -109,6 +122,7 @@ function renderEntry(entry) {
         `translation: ${quote(entry.example.translation)} }`
     );
   }
+  if (entry.segments) fields.push(`segments: ${JSON.stringify(entry.segments)}`);
   fields.push(`sources: [${entry.sources.map(renderSource).join(", ")}]`);
 
   return `  { ${fields.join(", ")} },`;
@@ -130,6 +144,8 @@ export function render(entries) {
 // Only the fields /dictionary displays are kept, so the route never has to bundle
 // the sections, dialogues and exercises of the course.
 
+import type { Segment } from "@/types";
+
 export type DictionarySourceKind = "course" | "lesson" | "reading";
 
 /** Where an entry comes from. \`label\` is the badge text shown under the word. */
@@ -147,6 +163,8 @@ export interface DictionaryEntry {
   /** Earliest HSK level that teaches the word; absent outside the course path. */
   level?: number;
   example?: { sentence: string; romanization: string; translation: string };
+  /** Furigana split, only where the reading alone does not give it. */
+  segments?: Segment[];
   sources: DictionarySource[];
 }
 
