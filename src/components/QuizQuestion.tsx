@@ -6,6 +6,7 @@ import AudioButton from "./AudioButton";
 import { cn } from "@/lib/cn";
 import { shuffleArray } from "@/lib/utils";
 import type { QuizItem } from "@/types";
+import { useContentLang } from "./ContentLanguage";
 
 interface QuizQuestionProps {
   question: QuizItem;
@@ -13,6 +14,9 @@ interface QuizQuestionProps {
 }
 
 export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) {
+  const contentLang = useContentLang();
+  // Every type but term-to-french answers with a term of the language learned.
+  const optionLang = question.type === "term-to-french" ? undefined : contentLang;
   const [selected, setSelected] = useState<string | null>(null);
   const [answered, setAnswered] = useState(false);
   const isCorrect = selected === question.correctAnswer;
@@ -47,7 +51,7 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
         ) : (
           <h3
             className="chinese text-center text-3xl font-medium"
-            lang={question.type === "french-to-term" ? undefined : "zh-Hant-TW"}
+            lang={question.type === "french-to-term" ? undefined : contentLang}
           >
             {question.question}
           </h3>
@@ -72,16 +76,16 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
               key={option}
               onClick={() => handleSelect(option)}
               className={cn(
-                "rounded-xl border-2 p-4 text-center text-lg font-medium transition-all",
+                "min-w-0 wrap-break-word rounded-xl border-2 px-2 py-4 text-center font-medium transition-all hyphens-auto sm:px-4 sm:text-lg",
                 !answered && "border-stone-200 hover:border-primary hover:bg-primary/5",
-                answered && isRight && "border-success bg-success/10 text-success",
-                answered && isThis && !isRight && "border-danger bg-danger/10 text-danger",
-                answered && !isThis && !isRight && "border-stone-100 text-stone-300"
+                answered && isRight && "border-success bg-success/10 text-success-ink",
+                answered && isThis && !isRight && "border-danger bg-danger/10 text-red-800",
+                answered && !isThis && !isRight && "border-stone-100 bg-stone-50 text-stone-400"
               )}
             >
               <span
-                className={cn(question.type === "french-to-term" && "chinese text-2xl")}
-                lang={question.type === "french-to-term" ? "zh-Hant-TW" : undefined}
+                className={cn(optionLang && "chinese text-xl sm:text-2xl")}
+                lang={optionLang}
               >
                 {option}
               </span>

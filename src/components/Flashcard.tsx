@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, type CSSProperties } from "react";
 import { RotateCcw, Volume2, Eye } from "lucide-react";
 import AudioButton from "./AudioButton";
 import PinyinDisplay from "./PinyinDisplay";
@@ -26,10 +26,10 @@ interface FlashcardProps {
 }
 
 const gradeButtons: { grade: Grade; label: string; color: string }[] = [
-  { grade: Rating.Again, label: "Oublie", color: "bg-danger text-white" },
-  { grade: Rating.Hard, label: "Difficile", color: "bg-warning text-white" },
-  { grade: Rating.Good, label: "Correct", color: "bg-accent text-white" },
-  { grade: Rating.Easy, label: "Facile", color: "bg-success text-white" },
+  { grade: Rating.Again, label: "Oublie", color: "bg-red-600 text-white" },
+  { grade: Rating.Hard, label: "Difficile", color: "bg-amber-700 text-white" },
+  { grade: Rating.Good, label: "Correct", color: "bg-sky-700 text-white" },
+  { grade: Rating.Easy, label: "Facile", color: "bg-green-700 text-white" },
 ];
 
 type Option = { text: string; isCorrect: boolean };
@@ -49,6 +49,9 @@ function buildOptions(correct: string, wrong: string[], filler: string): Option[
 }
 
 // ------- Term with furigana -------
+
+/** Lets .term-display fit the term on one line of its @container. */
+const termLength = (chars: number) => ({ "--term-length": chars }) as CSSProperties;
 
 const showsReading = (mode: DisplayMode) => mode === "reading" || mode === "both";
 const showsRomanization = (mode: DisplayMode) => mode === "romanization" || mode === "both";
@@ -89,10 +92,18 @@ function CardTerm({
 }) {
   const contentLang = useContentLang();
   if (!segments) {
-    return <span className={className} lang={contentLang}>{card.front}</span>;
+    return (
+      <span className={className} style={termLength([...card.front].length)} lang={contentLang}>
+        {card.front}
+      </span>
+    );
   }
   return (
-    <span className={cn(className, "pt-5 sm:pt-6")} lang={contentLang}>
+    <span
+      className={cn(className, "pt-5 sm:pt-6")}
+      style={termLength([...card.front].length)}
+      lang={contentLang}
+    >
       {segments.map((segment, i) =>
         segment.reading ? (
           <ruby key={i}>
@@ -143,14 +154,14 @@ function RecognizeMode({
   }
 
   return (
-    <div className="flex w-full flex-col items-center gap-6">
+    <div className="@container flex w-full flex-col items-center gap-6">
       <div className="flex flex-col items-center gap-2">
-        <span className="text-xs font-medium text-accent uppercase tracking-wide">Reconnaissance</span>
+        <span className="text-xs font-medium text-accent-ink uppercase tracking-wide">Reconnaissance</span>
         {/* Furigana are a reading aid, not the answer: the question is the
             meaning. The Latin line waits for the answer. */}
         <CardTerm card={card} segments={segments} revealReading={answered || showsReading(displayMode)} />
         {furigana && answered && beside && (
-          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" />
+          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" className="text-center" />
         )}
         <AudioButton text={card.front} size="lg" />
       </div>
@@ -163,10 +174,10 @@ function RecognizeMode({
             key={idx}
             onClick={() => handleSelect(idx)}
             className={cn(
-              "rounded-xl border-2 px-4 py-3 text-sm font-medium transition-all",
+              "min-w-0 wrap-break-word rounded-xl border-2 px-3 py-3 text-sm font-medium transition-all hyphens-auto sm:px-4",
               !answered && "border-stone-200 bg-white hover:border-primary hover:bg-primary/5",
-              answered && opt.isCorrect && "border-success bg-success/10 text-success",
-              answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-danger",
+              answered && opt.isCorrect && "border-success bg-success/10 text-success-ink",
+              answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-red-800",
               answered && selected !== idx && !opt.isCorrect && "border-stone-100 bg-stone-50 text-stone-400"
             )}
             disabled={answered}
@@ -205,6 +216,8 @@ function RecallMode({
     <div className="flex w-full flex-col items-center gap-6">
       <span className="text-xs font-medium text-violet-600 uppercase tracking-wide">Rappel</span>
 
+      {/* Both faces share one grid cell, so a long translation or term makes the
+          card taller instead of spilling out of a fixed height. */}
       {/* A div, not a <button>: the revealed face holds an AudioButton, and a
           button inside a button is invalid — the tap on the speaker flipped the
           card too, and React reports it as a hydration error. */}
@@ -219,24 +232,24 @@ function RecallMode({
             handleFlip();
           }
         }}
-        className="group relative h-72 w-full max-w-md cursor-pointer perspective-1000"
+        className="group grid min-h-72 w-full max-w-md cursor-pointer perspective-1000"
       >
         <div
           className={cn(
-            "absolute inset-0 rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
-            "flex flex-col items-center justify-center gap-3 p-8",
+            "@container [grid-area:1/1] rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
+            "flex flex-col items-center justify-center gap-3 p-6 text-center",
             flipped && "rotate-y-180"
           )}
         >
-          <p className="text-lg font-medium text-stone-700">{card.back}</p>
-          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" />
+          <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
+          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="text-center" />
           <p className="mt-2 text-xs text-stone-400">Cliquer pour révéler le caractère</p>
         </div>
 
         <div
           className={cn(
-            "absolute inset-0 rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
-            "flex flex-col items-center justify-center gap-3 p-8",
+            "@container [grid-area:1/1] rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
+            "flex flex-col items-center justify-center gap-3 p-6 text-center",
             !flipped ? "rotate-y-180" : ""
           )}
         >
@@ -246,11 +259,11 @@ function RecallMode({
             <>
               <CardTerm card={card} segments={segments} revealReading />
               {beside && (
-                <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" />
+                <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" className="text-center" />
               )}
             </>
           )}
-          <p className="text-lg font-medium text-stone-700">{card.back}</p>
+          <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
           <AudioButton text={card.front} size="md" />
         </div>
       </div>
@@ -290,7 +303,7 @@ function ListeningMode({
 
   return (
     <div className="flex w-full flex-col items-center gap-6">
-      <span className="text-xs font-medium text-orange-600 uppercase tracking-wide">Écoute</span>
+      <span className="text-xs font-medium text-orange-700 uppercase tracking-wide">Écoute</span>
 
       <button
         onClick={playAudio}
@@ -316,10 +329,10 @@ function ListeningMode({
                 onClick={() => handleSelect(idx)}
                 lang={contentLang}
                 className={cn(
-                  "rounded-xl border-2 px-4 py-4 text-2xl font-bold transition-all",
+                  "min-w-0 rounded-xl border-2 px-3 py-4 text-xl font-bold transition-all sm:px-4 sm:text-2xl",
                   !answered && "border-stone-200 bg-white hover:border-primary hover:bg-primary/5",
-                  answered && opt.isCorrect && "border-success bg-success/10 text-success",
-                  answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-danger",
+                  answered && opt.isCorrect && "border-success bg-success/10 text-success-ink",
+                  answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-red-800",
                   answered && selected !== idx && !opt.isCorrect && "border-stone-100 bg-stone-50 text-stone-400"
                 )}
                 disabled={answered}
@@ -420,12 +433,12 @@ function WritingMode({
   }
 
   return (
-    <div className="flex w-full flex-col items-center gap-4">
-      <span className="text-xs font-medium text-emerald-600 uppercase tracking-wide">Écriture</span>
+    <div className="@container flex w-full flex-col items-center gap-4">
+      <span className="text-xs font-medium text-emerald-700 uppercase tracking-wide">Écriture</span>
 
       <div className="flex flex-col items-center gap-1">
-        <p className="text-lg font-medium text-stone-700">{card.back}</p>
-        <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" />
+        <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
+        <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="text-center" />
       </div>
 
       <div className="relative">
@@ -452,7 +465,7 @@ function WritingMode({
       <div className="flex gap-2">
         <button
           onClick={clearCanvas}
-          className="flex items-center gap-1 rounded-lg border border-stone-200 px-3 py-1.5 text-sm text-stone-600 hover:bg-stone-50"
+          className="flex min-h-10 items-center gap-1 rounded-lg border border-stone-200 px-3 py-1.5 text-sm text-stone-600 hover:bg-stone-50"
         >
           <RotateCcw size={14} />
           Effacer
@@ -460,7 +473,7 @@ function WritingMode({
         {hasDrawn && !revealed && (
           <button
             onClick={handleReveal}
-            className="flex items-center gap-1 rounded-lg bg-primary px-3 py-1.5 text-sm text-white hover:bg-primary/90"
+            className="flex min-h-10 items-center gap-1 rounded-lg bg-primary px-3 py-1.5 text-sm text-white hover:bg-primary/90"
           >
             <Eye size={14} />
             Vérifier
@@ -474,11 +487,18 @@ function WritingMode({
           {segments ? (
             <CardTerm card={card} segments={segments} revealReading className="term-display text-stone-900" />
           ) : (
+            // One ruled square per character: a single box around a whole word
+            // stacked its characters vertically, over the label above it.
             <span
-              className="term-display term-display--boxed text-stone-900"
+              className="term-display flex flex-wrap justify-center text-stone-900"
+              style={termLength([...card.front].length * 1.5)}
               lang={contentLang}
             >
-              {card.front}
+              {[...card.front].map((char, i) => (
+                <span key={i} className="term-display--boxed">
+                  {char}
+                </span>
+              ))}
             </span>
           )}
           <AudioButton text={card.front} size="md" />
@@ -521,7 +541,7 @@ function GradeButtons({
               )}
             >
               <span>{btn.label}</span>
-              <span className="text-xs opacity-80">{intervalLabel}</span>
+              <span className="text-xs">{intervalLabel}</span>
             </button>
           );
         })}

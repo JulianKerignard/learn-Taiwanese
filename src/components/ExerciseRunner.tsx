@@ -183,7 +183,7 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
         </div>
 
         {(current.hint || current.hintReading) && (
-          <p className="mb-4 rounded-lg bg-accent/5 px-3 py-1.5 text-sm italic text-accent">
+          <p className="mb-4 rounded-lg bg-accent/5 px-3 py-1.5 text-sm italic text-accent-ink">
             {current.hint && <span>{current.hint}</span>}
             {current.hint && current.hintReading && <span className="mx-1.5 text-stone-300">|</span>}
             {current.hintReading && (
@@ -205,7 +205,7 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
                 </span>
               ))}
               {reorderPicked.length === 0 && (
-                <span className="text-sm text-stone-300">Cliquez sur les mots pour former la phrase...</span>
+                <span className="text-sm text-stone-400">Cliquez sur les mots pour former la phrase...</span>
               )}
             </div>
             <div className="flex flex-wrap gap-2">
@@ -218,9 +218,9 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
                     disabled={showFeedback || isUsed}
                     lang={contentLang}
                     className={cn(
-                      "rounded-lg border border-stone-200 px-3 py-1.5 text-sm font-medium chinese transition-colors",
+                      "min-h-10 rounded-lg border border-stone-200 px-3 py-1.5 text-sm font-medium chinese transition-colors",
                       isUsed
-                        ? "bg-stone-100 text-stone-300 cursor-default"
+                        ? "bg-stone-100 text-stone-400 opacity-60 cursor-default"
                         : "bg-white hover:border-primary hover:bg-primary/5 cursor-pointer"
                     )}
                   >
@@ -267,9 +267,9 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
               let optionStyle = "border-stone-200 bg-white hover:border-primary hover:bg-primary/5";
               if (showFeedback) {
                 if (isAnswer) {
-                  optionStyle = "border-success bg-success/10 text-success";
+                  optionStyle = "border-success bg-success/10 text-success-ink";
                 } else if (isSelected && !isAnswer) {
-                  optionStyle = "border-danger bg-danger/10 text-danger";
+                  optionStyle = "border-danger bg-danger/10 text-red-800";
                 } else {
                   optionStyle = "border-stone-100 bg-stone-50 text-stone-400";
                 }
@@ -295,8 +295,8 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
                   >
                     {showFeedback && isAnswer && <Check className="h-4 w-4 shrink-0 text-success" />}
                     {showFeedback && isSelected && !isAnswer && <X className="h-4 w-4 shrink-0 text-danger" />}
-                    <span className="flex-1">
-                      <span lang={hasChinese(option) ? "zh-Hant-TW" : undefined}>{option}</span>
+                    <span className="min-w-0 flex-1 wrap-break-word">
+                      <span lang={hasChinese(option) ? contentLang : undefined}>{option}</span>
                       {hasChinese(option) && (optPinyin || optZhuyin) && (
                         <span className="ml-2 text-xs text-stone-500 italic">
                           {optPinyin}
@@ -311,7 +311,7 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
                     </span>
                   </button>
                   {hasChinese(option) && (
-                    <AudioButton text={option} size="sm" className="mr-2 shrink-0 opacity-60" />
+                    <AudioButton text={option} size="sm" className="mr-2 shrink-0" />
                   )}
                 </div>
               );
@@ -333,7 +333,7 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
                 <X className="h-5 w-5 text-danger" />
               )}
               <div>
-                <span className={cn("text-sm font-medium", isCorrect ? "text-success" : "text-danger")}>
+                <span className={cn("text-sm font-medium", isCorrect ? "text-success-ink" : "text-red-800")}>
                   {isCorrect ? "Correct !" : `La bonne réponse était : ${current.correctAnswer}`}
                 </span>
                 {!isCorrect && hasChinese(current.correctAnswer) && (

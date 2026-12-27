@@ -113,7 +113,7 @@ export default function RevisionContent({
                 key={tab.key}
                 onClick={() => setView(tab.key)}
                 className={cn(
-                  "flex-1 rounded-md px-3 py-1.5 text-xs sm:text-sm font-medium transition-colors",
+                  "min-h-10 flex-1 rounded-md px-1.5 py-1.5 text-xs sm:px-3 sm:text-sm font-medium transition-colors",
                   view === tab.key
                     ? "bg-white text-stone-800 shadow-sm"
                     : "text-stone-500 hover:text-stone-700"
@@ -138,7 +138,7 @@ export default function RevisionContent({
                 </>
               ) : (
                 <div className="card text-center py-8">
-                  <p className="text-lg font-bold text-success mb-2">Tout est à jour !</p>
+                  <p className="text-lg font-bold text-success-ink mb-2">Tout est à jour !</p>
                   <p className="text-stone-500">Aucune carte en retard. Reviens demain ou ajoute du nouveau vocabulaire.</p>
                 </div>
               )}
@@ -212,10 +212,10 @@ function TopicCard({
       <div className="flex items-center gap-4 text-xs text-stone-500">
         <span>{total} carte{total > 1 ? "s" : ""}</span>
         {topic.dueCount > 0 && (
-          <span className="font-medium text-danger">{topic.dueCount} à réviser</span>
+          <span className="font-medium text-red-700">{topic.dueCount} à réviser</span>
         )}
         {topic.weakCount > 0 && (
-          <span className="text-warning">{topic.weakCount} fragile{topic.weakCount > 1 ? "s" : ""}</span>
+          <span className="text-warning-ink">{topic.weakCount} fragile{topic.weakCount > 1 ? "s" : ""}</span>
         )}
       </div>
 
