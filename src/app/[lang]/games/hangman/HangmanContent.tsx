@@ -161,8 +161,8 @@ export default function HangmanContent({
             }`}
           />
         ))}
-        <span className="ml-2 text-sm text-stone-400">
-          {MAX_ERRORS - errors} essais restants
+        <span role="status" className="ml-2 text-sm text-stone-400">
+          {MAX_ERRORS - errors} essai{MAX_ERRORS - errors > 1 ? "s" : ""} restant{MAX_ERRORS - errors > 1 ? "s" : ""}
         </span>
       </div>
 
@@ -191,6 +191,7 @@ export default function HangmanContent({
       {/* Result */}
       {phase !== "playing" && (
         <div
+          role="status"
           className={`mb-6 rounded-xl border p-6 text-center ${
             phase === "won" ? "border-emerald-200 bg-emerald-50" : "border-red-200 bg-red-50"
           }`}
@@ -217,6 +218,7 @@ export default function HangmanContent({
           <AudioButton text={target.term} size="lg" />
           <div className="mt-4">
             <button
+              autoFocus
               onClick={initGame}
               className="rounded-xl bg-primary px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-primary/90"
             >

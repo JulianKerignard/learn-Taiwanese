@@ -193,7 +193,7 @@ export default function MatchingContent({
       <h1 className="text-display font-bold mb-6 text-center text-stone-900">{title}</h1>
 
       {finished ? (
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-8 text-center">
+        <div role="status" className="rounded-2xl border border-emerald-200 bg-emerald-50 p-8 text-center">
           <div className="mb-2 text-4xl" aria-hidden>&#127881;</div>
           <h2 className="text-title font-bold mb-2 text-emerald-700">Bravo !</h2>
           <p className="mb-1 text-stone-600">
@@ -203,6 +203,7 @@ export default function MatchingContent({
             Temps : <strong>{formatTime(elapsed)}</strong>
           </p>
           <button
+            autoFocus
             onClick={initGame}
             className="rounded-xl bg-primary px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-primary/90"
           >
@@ -211,19 +212,27 @@ export default function MatchingContent({
         </div>
       ) : (
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-          {cards.map((card) => (
-            <button
-              key={card.id}
-              onClick={() => handleCardClick(card.id)}
-              className="relative aspect-[3/4] [perspective:600px]"
-            >
+          {cards.map((card, index) => (
+            <div key={card.id} className="relative aspect-[3/4] [perspective:600px]">
+              {/* Under the faces, not around them: the speaker on a revealed card
+                  is a button too, and the text of a hidden card was read aloud. */}
+              <button
+                type="button"
+                onClick={() => handleCardClick(card.id)}
+                aria-label={
+                  card.flipped || card.matched
+                    ? `${card.text}${card.matched ? ", paire trouvée" : ""}`
+                    : `Carte ${index + 1}, face cachée`
+                }
+                className="absolute inset-0 rounded-xl"
+              />
               <div
-                className={`absolute inset-0 transition-transform duration-500 [transform-style:preserve-3d] ${
+                className={`pointer-events-none absolute inset-0 transition-transform duration-500 [transform-style:preserve-3d] ${
                   card.flipped || card.matched ? "[transform:rotateY(180deg)]" : ""
                 }`}
               >
                 {/* Face cachée */}
-                <div className="absolute inset-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary/80 shadow-md [backface-visibility:hidden]">
+                <div aria-hidden="true" className="absolute inset-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary/80 shadow-md [backface-visibility:hidden]">
                   <span className="text-2xl font-bold text-white/80">?</span>
                 </div>
 
@@ -234,6 +243,7 @@ export default function MatchingContent({
                   }`}
                 >
                   <span
+                    aria-hidden="true"
                     className={`text-center font-bold leading-tight ${
                       card.type === "term"
                         ? "chinese text-2xl text-stone-900"
@@ -250,12 +260,12 @@ export default function MatchingContent({
                           {card.word.romanization}
                         </span>
                       )}
-                      <AudioButton text={card.word.term} size="sm" />
+                      <AudioButton text={card.word.term} size="sm" className="pointer-events-auto" />
                     </div>
                   )}
                 </div>
               </div>
-            </button>
+            </div>
           ))}
         </div>
       )}
