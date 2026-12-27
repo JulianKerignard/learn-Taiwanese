@@ -37,7 +37,9 @@ export default function LessonContent({
   lang: LanguageSegment;
   lesson: Lesson;
 }) {
-  const [tab, setTab] = useState<Tab>("cours");
+  const hasCourse = lesson.sections && lesson.sections.length > 0;
+  // No Japanese lesson has a course part: opening on that tab showed an empty page.
+  const [tab, setTab] = useState<Tab>(hasCourse ? "cours" : "vocabulary");
   const [quizIndex, setQuizIndex] = useState(0);
   const [quizScore, setQuizScore] = useState(0);
   const [quizFinished, setQuizFinished] = useState(false);
@@ -114,8 +116,6 @@ export default function LessonContent({
       setCompleted(true);
     }
   }
-
-  const hasCourse = lesson.sections && lesson.sections.length > 0;
 
   const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
     ...(hasCourse ? [{ key: "cours" as Tab, label: "Cours", icon: <BookOpen className="h-4 w-4" /> }] : []),
