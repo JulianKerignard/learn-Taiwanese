@@ -28,7 +28,7 @@ import {
   type LanguageSegment,
 } from "@/lib/language";
 import type { Chapter, PathProgress } from "@/types/course";
-import { useClientState } from "@/lib/use-client-state";
+import { useStoredState } from "@/lib/use-client-state";
 
 /**
  * One level of the parcours, for either edition.
@@ -52,7 +52,7 @@ export default function LevelContent({
   // `hydrated` keeps the two halves apart — chapter and unit copy is build-known
   // and ships in the HTML, while progression, locks and counters wait for
   // localStorage rather than presenting an empty progression as a measurement.
-  const [progress, , hydrated] = useClientState<PathProgress>(getPathProgress, EMPTY_PATH_PROGRESS);
+  const [progress, , hydrated] = useStoredState<PathProgress>(getPathProgress, EMPTY_PATH_PROGRESS);
 
   const language = LANGUAGES[lang];
   const { code } = language;

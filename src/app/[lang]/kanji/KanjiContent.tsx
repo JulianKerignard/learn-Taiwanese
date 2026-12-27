@@ -8,7 +8,7 @@ import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
 import { isMastered, nextBox } from "@/lib/kanji";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
-import { useClientState } from "@/lib/use-client-state";
+import { useStoredState } from "@/lib/use-client-state";
 import type { PathProgress } from "@/types/course";
 import type { KanjiProgress } from "@/types/kanji";
 import type { KanjiCard, KanjiWord, PageLesson } from "./kanji-ui";
@@ -52,8 +52,8 @@ export default function KanjiContent({
 }) {
   const lang = useContentLang();
   const [tab, setTab] = useState<Tab>("path");
-  const [progress, setProgress, ready] = useClientState(readProgress, EMPTY);
-  const [currentUnitId] = useClientState(readCurrentUnit, null);
+  const [progress, setProgress, ready] = useStoredState(readProgress, EMPTY);
+  const [currentUnitId] = useStoredState(readCurrentUnit, null);
 
   const byChar = useMemo(() => new Map(kanji.map((k) => [k.char, k])), [kanji]);
   const currentUnit =
@@ -63,12 +63,12 @@ export default function KanjiContent({
 
   const record = useCallback(
     (char: string, correct: boolean) => {
-      const now = Date.now();
-      setProgress((prev) => {
-        const next = { ...prev, [char]: nextBox(prev[char], correct, now) };
-        storageSet(KEYS.kanjiProgress, next);
-        return next;
-      });
+      // From the store, not from this tab's state: another tab or a sync may
+      // have written since, and its answers would be erased.
+      const stored = readProgress();
+      const next = { ...stored, [char]: nextBox(stored[char], correct, Date.now()) };
+      storageSet(KEYS.kanjiProgress, next);
+      setProgress(next);
     },
     [setProgress]
   );

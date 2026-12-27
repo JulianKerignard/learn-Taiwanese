@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Flashcard from "./Flashcard";
+import { isNewCard } from "@/lib/cards";
 import { composeSession, gradeCard } from "@/lib/fsrs";
 import { calculateXP, checkAchievements, getLevelFromTotalXP, getStreakMultiplier, recordXpEvent } from "@/lib/gamification";
 import {
@@ -22,7 +23,7 @@ import {
   getGamification,
   saveGamification,
 } from "@/lib/storage";
-import { shuffleArray } from "@/lib/utils";
+import { localDayKey, shuffleArray } from "@/lib/utils";
 import { prefetchSpeech } from "@/lib/tts";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { readSettings, usesFurigana } from "@/lib/display";
@@ -35,8 +36,18 @@ function pickMode(index: number): ReviewMode {
   return REVIEW_MODES[index % REVIEW_MODES.length];
 }
 
+/**
+ * Three other cards, none reading like the current one or like each other: the
+ * same word lives in a unit and in a lesson, and two words share a translation.
+ * Its twin among the options was marked wrong.
+ */
 function shuffleForDistractors(cards: SM2Card[], current: SM2Card): SM2Card[] {
-  return shuffleArray(cards.filter((c) => c.id !== current.id)).slice(0, 3);
+  const picked = [current];
+  for (const card of shuffleArray(cards)) {
+    if (picked.length > 3) break;
+    if (picked.every((p) => p.front !== card.front && p.back !== card.back)) picked.push(card);
+  }
+  return picked.slice(1);
 }
 
 interface ReviewSessionProps {
@@ -51,18 +62,25 @@ interface Sitting {
   startTime: number;
   /** When the next card comes back, for the reader who has nothing due. */
   nextDue: string;
+  /** New cards held back by the daily quota. */
+  waiting: number;
 }
 
-const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, nextDue: "" };
+const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, nextDue: "", waiting: 0 };
 
-/** "demain", "vendredi 3 mars" — tomorrow too for new cards held back by the daily quota. */
+/** "aujourd'hui à 14:05", "demain", "vendredi 3 mars" — tomorrow for new cards held back by the daily quota. */
 function nextDueLabel(cards: SM2Card[]): string {
-  const next = Math.min(...cards.map((c) => new Date(c.nextReview).getTime()));
+  const graded = cards.filter((c) => !isNewCard(c));
+  const next = new Date(Math.min(...graded.map((c) => new Date(c.nextReview).getTime())));
+  // A card just learnt comes back within minutes.
+  if (localDayKey(next) === localDayKey(new Date())) {
+    return `aujourd'hui à ${next.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
+  }
   const tomorrow = new Date();
   tomorrow.setDate(tomorrow.getDate() + 1);
   tomorrow.setHours(23, 59, 59);
-  if (!Number.isFinite(next) || next <= tomorrow.getTime()) return "demain";
-  return new Date(next).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  if (graded.length < cards.length || !(next > tomorrow)) return "demain";
+  return next.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
 }
 
 function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
@@ -70,15 +88,16 @@ function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
   const pool = cardFilter ? cardFilter(allStoredCards) : allStoredCards;
   return {
     allCards: pool,
-    queue: composeSession(pool, readSettings().dailyNewCards),
+    queue: composeSession(pool, readSettings().dailyNewCards, allStoredCards),
     startTime: Date.now(),
     nextDue: nextDueLabel(pool),
+    waiting: pool.filter(isNewCard).length,
   };
 }
 
 export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) {
   // Composed once, from localStorage, when the client takes over.
-  const [{ allCards, queue, startTime, nextDue }, , loaded] = useClientState(
+  const [{ allCards, queue, startTime, nextDue, waiting }, , loaded] = useClientState(
     () => composeSitting(cardFilter),
     NO_SITTING
   );
@@ -117,7 +136,6 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       if (card.repetitions === 0) {
         progress.todayNewCards += 1;
       }
-      progress.lastStudyDate = new Date().toISOString().split("T")[0];
       progress.termsLearned = Math.max(
         progress.termsLearned,
         getCards().filter((c) => c.repetitions > 0).length
@@ -154,7 +172,9 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       }
 
       // Check achievements
-      gamData.lastSessionPerfect = allGradesGood && isGoodOrEasy;
+      // A session is perfect once it is over, not after its first right answer.
+      const isLast = currentIndex + 1 >= queue.length;
+      gamData.lastSessionPerfect = isLast && allGradesGood && isGoodOrEasy;
       const earned = checkAchievements(gamData);
       if (earned.length > 0) {
         gamData.achievements.push(...earned);
@@ -167,7 +187,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       saveProgress(progress);
       saveGamification(gamData);
 
-      if (currentIndex + 1 >= queue.length) {
+      if (isLast) {
         const timeSpent = Math.round((Date.now() - startTime) / 1000);
         setSessionResult({
           totalCards: queue.length,
@@ -221,8 +241,10 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         <CheckCircle2 className="h-16 w-16 text-success" />
         <h1 className="text-display font-bold text-stone-800">Tout est à jour !</h1>
         <p className="max-w-md text-stone-500">
-          {allCards.length > 1 ? `Tes ${allCards.length} cartes sont révisées` : "Ta carte est révisée"}{" "}
-          pour aujourd&apos;hui. Prochaine révision : {nextDue}.
+          {waiting > 0
+            ? `Tu as vu tes nouvelles cartes du jour, ${waiting} attend${waiting > 1 ? "ent" : ""} encore. Le quota se règle dans la page Progression.`
+            : `${allCards.length > 1 ? `Tes ${allCards.length} cartes sont révisées` : "Ta carte est révisée"} pour aujourd'hui.`}{" "}
+          Prochaine révision : {nextDue}.
         </p>
         <Link href={langHref(lang, "/path")} className="btn-primary">
           Continuer le parcours

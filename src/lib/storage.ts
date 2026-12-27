@@ -1,5 +1,6 @@
 import type { SM2Card, UserProgress, UserSettings, GamificationData } from "@/types";
 import { getDefaultGamificationData } from "@/lib/gamification";
+import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import {
   DEFAULT_LANGUAGE,
   LANGUAGES,
@@ -115,24 +116,57 @@ export function allRemoteSyncKeys(): string[] {
   );
 }
 
+/**
+ * When an edition was last reset, in epoch ms: stored beside its keys on both
+ * sides. Saves are merged, so without it the next device to save would bring
+ * back everything the learner just erased. See sync.ts.
+ */
+export const RESET_MARKER = { key: "reset-at", remote: "reset_at" } as const;
+
 // ── Raw access ──────────────────────────────────────────────────────
 
+const shapeOf = (value: unknown) =>
+  value === null ? "null" : Array.isArray(value) ? "array" : typeof value;
+
+/**
+ * A stored value of another shape than its fallback (a `null`, an object where
+ * a list belongs) is treated as absent: every caller goes on to index it. A
+ * `null` fallback says the caller takes whatever is there.
+ */
 function get<T>(key: string, fallback: T): T {
   if (!isClient()) return fallback;
   try {
     const raw = localStorage.getItem(storageKey(key));
-    return raw ? JSON.parse(raw) : fallback;
+    if (!raw) return fallback;
+    const value = JSON.parse(raw);
+    return fallback === null || shapeOf(value) === shapeOf(fallback) ? value : fallback;
   } catch {
     return fallback;
   }
 }
 
+/**
+ * The stored record with every default field present and of the right shape. A
+ * reset used to store `{}` on the server, which came back down at the next
+ * login and crashed the first page to read `lessonsCompleted.length`.
+ */
+export function withDefaults<T extends object>(stored: T, defaults: T): T {
+  const out = { ...defaults, ...stored };
+  for (const field of Object.keys(defaults) as (keyof T)[]) {
+    if (shapeOf(out[field]) !== shapeOf(defaults[field])) out[field] = defaults[field];
+  }
+  return out;
+}
+
 function set<T>(key: string, value: T): void {
   if (!isClient()) return;
   try {
-    localStorage.setItem(storageKey(key), JSON.stringify(value));
+    // Resolved now: by the time the save goes out the learner may have switched
+    // to the other edition.
+    const name = storageKey(key);
+    localStorage.setItem(name, JSON.stringify(value));
     import("@/lib/sync")
-      .then(({ scheduleSync }) => scheduleSync())
+      .then(({ scheduleSync }) => scheduleSync(name))
       .catch(() => {});
   } catch {
     // localStorage full or unavailable
@@ -150,7 +184,7 @@ export function storageSet<T>(key: string, value: T): void {
 
 // Cards
 export function getCards(): SM2Card[] {
-  return get<SM2Card[]>(KEYS.cards, []);
+  return get<SM2Card[]>(KEYS.cards, []).filter((card) => typeof card?.id === "string");
 }
 
 export function saveCards(cards: SM2Card[]): void {
@@ -201,15 +235,26 @@ export const defaultProgress: UserProgress = {
   level: 1,
 };
 
+/**
+ * Study days are the learner's own calendar days. They used to be UTC days,
+ * which run ahead of the local one west of Greenwich: a date equal to tomorrow
+ * is one of those, and means today.
+ */
+function studiedToday(progress: UserProgress): boolean {
+  return progress.lastStudyDate === localDayKey(new Date()) || progress.lastStudyDate === shiftedDayKey(1);
+}
+
 export function getProgress(): UserProgress {
   // Copy the defaults: updateStreak() and completeUnit() mutate what they receive,
   // and the exported object is also the pre-hydration render seed.
-  const progress = get<UserProgress>(KEYS.progress, { ...defaultProgress, lessonsCompleted: [] });
+  const blank = { ...defaultProgress, lessonsCompleted: [] };
+  const progress = withDefaults(get<UserProgress>(KEYS.progress, blank), blank);
   // Reset daily counters if new day
-  const today = new Date().toISOString().split("T")[0];
-  if (progress.lastStudyDate !== today) {
+  if (!studiedToday(progress)) {
     progress.todayNewCards = 0;
     progress.todayReviewedCards = 0;
+    // A streak missed yesterday is over now, not at the next review.
+    if (progress.lastStudyDate !== shiftedDayKey(-1)) progress.currentStreak = 0;
   }
   return progress;
 }
@@ -220,21 +265,20 @@ export function saveProgress(progress: UserProgress): void {
 
 export function updateStreak(): UserProgress {
   const progress = getProgress();
-  const today = new Date().toISOString().split("T")[0];
-  const yesterday = new Date(Date.now() - 86400000).toISOString().split("T")[0];
+  if (studiedToday(progress)) return progress;
 
-  if (progress.lastStudyDate === today) return progress;
-
-  if (progress.lastStudyDate === yesterday) {
-    progress.currentStreak += 1;
-  } else if (progress.lastStudyDate !== today) {
-    progress.currentStreak = 1;
-  }
-
+  // getProgress() has already zeroed a streak that yesterday does not continue.
+  progress.currentStreak += 1;
   progress.longestStreak = Math.max(progress.longestStreak, progress.currentStreak);
-  progress.lastStudyDate = today;
+  progress.lastStudyDate = localDayKey(new Date());
   progress.totalStudyDays += 1;
   saveProgress(progress);
+
+  // The streak badges read the gamification copy, which only a flashcard review
+  // used to refresh: a learner of the course path or the kana never earned one.
+  const gamification = getGamification();
+  gamification.currentStreak = progress.currentStreak;
+  saveGamification(gamification);
   return progress;
 }
 
@@ -257,7 +301,8 @@ export function saveSettings(settings: UserSettings): void {
 
 // Gamification
 export function getGamification(): GamificationData {
-  return get<GamificationData>(KEYS.gamification, getDefaultGamificationData());
+  const blank = getDefaultGamificationData();
+  return withDefaults(get<GamificationData>(KEYS.gamification, blank), blank);
 }
 
 export function saveGamification(data: GamificationData): void {
@@ -271,7 +316,7 @@ export function getStudyTime(): Record<string, number> {
 
 export function addStudyTime(minutes: number): void {
   const data = getStudyTime();
-  const today = new Date().toISOString().split("T")[0];
+  const today = localDayKey(new Date());
   data[today] = (data[today] || 0) + minutes;
   set(KEYS.studyTime, data);
 }

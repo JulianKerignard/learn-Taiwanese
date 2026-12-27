@@ -14,7 +14,7 @@ import Link from "next/link";
 import EditionPicker from "@/components/EditionPicker";
 import IntentLink from "@/components/IntentLink";
 import { getProgress, getCards, defaultProgress, storageGet, KEYS } from "@/lib/storage";
-import { useClientState } from "@/lib/use-client-state";
+import { useStoredState } from "@/lib/use-client-state";
 import { getStats } from "@/lib/cards";
 import {
   getPathProgress,
@@ -28,7 +28,7 @@ import {
 import { isMastered } from "@/lib/kana";
 // The same threshold weans the rōmaji: the home page stops leading with "learn
 // to read" exactly when the cards stop showing it.
-import { HIRAGANA_READY } from "@/lib/display";
+import { HIRAGANA_READY, readSettings } from "@/lib/display";
 import type { UserProgress } from "@/types";
 import type { KanaProgress } from "@/types/kana";
 import type { PathProgress } from "@/types/course";
@@ -87,10 +87,10 @@ export default function HomeContent({
   // Anything that describes the reader — counters, streak, "commence ton
   // parcours", the resume link — waits for `hydrated`: an empty localStorage at
   // build time is an absence of data, not a user with zero progress.
-  const [{ progress, cardStats, pathProgress, kanaProgress }, , hydrated] = useClientState(
+  const [{ progress, cardStats, pathProgress, kanaProgress }, , hydrated] = useStoredState(
     () => ({
       progress: getProgress(),
-      cardStats: getStats(getCards()),
+      cardStats: getStats(getCards(), readSettings().dailyNewCards),
       pathProgress: getPathProgress(),
       kanaProgress: kanaGoal ? storageGet<KanaProgress>(KEYS.kanaProgress, {}) : {},
     }),

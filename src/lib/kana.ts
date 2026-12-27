@@ -5,6 +5,7 @@
 // word the drill can read and grade).
 
 import { splitMora } from "@/lib/japanese";
+import { shiftedDayKey } from "@/lib/utils";
 import type { Kana, KanaDaily, KanaLesson, KanaMastery, KanaProgress, KanaWord } from "@/types/kana";
 
 // ── Segmentation ──────────────────────────────────────────────────────
@@ -348,10 +349,14 @@ function normalizeTyped(text: string): string {
   return text.normalize("NFKC").toLowerCase().replace(ANSWER_NOISE, "");
 }
 
-/** Hiragana with ー spelt out as the vowel it lengthens: コーヒー → こおひい. */
+/**
+ * Hiragana with ー spelt out as the vowel it lengthens (コーヒー → こおひい), and ぢ, づ
+ * merged with the じ, ず they sound like: Hepburn writes both "ji" and "zu", so
+ * "tsuzuku" cannot say it means つづく.
+ */
 function phonetic(kana: string): string {
   let out = "";
-  for (const char of toHiragana(kana)) {
+  for (const char of toHiragana(kana).replaceAll("ぢ", "じ").replaceAll("づ", "ず")) {
     if (char === CHOUON) {
       const vowel = kanaToRomaji(out).slice(-1);
       out += SYLLABLES_BY_VOWEL[vowel] ?? CHOUON;
@@ -694,18 +699,13 @@ export function dayKey(time: number): string {
  * streak is not shown as lost in the morning before today's session.
  */
 export function dailyStreak(daily: KanaDaily, now: number): number {
-  const doneOn = (time: number) => daily.days[dayKey(time)]?.done === true;
-  let cursor = doneOn(now) ? now : now - DAY_MS;
+  // Counted in calendar days, so a DST change never skips or repeats one.
+  const doneOn = (offset: number) => daily.days[shiftedDayKey(offset, new Date(now))]?.done === true;
+  let offset = doneOn(0) ? 0 : -1;
   let streak = 0;
-  // Step by calendar day at noon, so a DST change never skips or repeats a day.
-  const noon = new Date(cursor);
-  noon.setHours(12, 0, 0, 0);
-  cursor = noon.getTime();
-  while (doneOn(cursor)) {
+  while (doneOn(offset)) {
     streak++;
-    const previous = new Date(cursor);
-    previous.setDate(previous.getDate() - 1);
-    cursor = previous.getTime();
+    offset--;
   }
   return streak;
 }

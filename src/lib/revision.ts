@@ -1,4 +1,5 @@
 import type { SM2Card } from "@/types";
+import { countToReview, newCardsLeftToday } from "@/lib/cards";
 // Metadata only: grouping needs a unit's number, title and chapter, never its
 // sections or exercises. /revision is a client route, so importing
 // @/data/server here would ship the whole catalogue to the browser.
@@ -33,6 +34,8 @@ export interface LessonRef {
 export interface RevisionContext {
   code: LanguageCode;
   lessons: LessonRef[];
+  /** The learner's quota of new cards a day: a count of cards to review stops there. */
+  dailyNewCards: number;
 }
 
 // ── Card source parsing ─────────────────────────────────────────────
@@ -82,10 +85,6 @@ function getCardSource(ctx: RevisionContext, card: SM2Card): CardSource {
   return result;
 }
 
-function isDue(card: SM2Card): boolean {
-  return new Date(card.nextReview) <= new Date();
-}
-
 function isWeak(card: SM2Card): boolean {
   const fsrs = card.fsrs;
   if (!fsrs) return card.interval < 5;
@@ -114,6 +113,7 @@ export interface RevisionTopic extends TopicGroup {
 
 export function groupCardsByUnit(ctx: RevisionContext, cards: SM2Card[]): TopicGroup[] {
   const groups = new Map<string, SM2Card[]>();
+  const newLeft = newCardsLeftToday(cards, ctx.dailyNewCards);
 
   for (const card of cards) {
     const source = getCardSource(ctx, card);
@@ -133,7 +133,7 @@ export function groupCardsByUnit(ctx: RevisionContext, cards: SM2Card[]): TopicG
       label: unit ? `Unité ${unitPosition(ctx.code, unit.id)} — ${unit.title}` : lesson ? lesson.title : "Autres",
       labelNative: unit?.titleNative || lesson?.titleNative,
       cards: groupCards,
-      dueCount: groupCards.filter(isDue).length,
+      dueCount: countToReview(groupCards, newLeft),
       weakCount: groupCards.filter(isWeak).length,
       masteredCount: groupCards.filter((c) => c.interval >= 21).length,
     });
@@ -144,6 +144,7 @@ export function groupCardsByUnit(ctx: RevisionContext, cards: SM2Card[]): TopicG
 
 export function groupCardsByChapter(ctx: RevisionContext, cards: SM2Card[]): TopicGroup[] {
   const groups = new Map<number, SM2Card[]>();
+  const newLeft = newCardsLeftToday(cards, ctx.dailyNewCards);
 
   for (const card of cards) {
     const source = getCardSource(ctx, card);
@@ -163,7 +164,7 @@ export function groupCardsByChapter(ctx: RevisionContext, cards: SM2Card[]): Top
       label: chapter ? `Chapitre ${chapter.number} — ${chapter.title}` : "Leçons indépendantes",
       labelNative: chapter?.titleNative,
       cards: groupCards,
-      dueCount: groupCards.filter(isDue).length,
+      dueCount: countToReview(groupCards, newLeft),
       weakCount: groupCards.filter(isWeak).length,
       masteredCount: groupCards.filter((c) => c.interval >= 21).length,
     });
@@ -184,6 +185,7 @@ export function groupCardsByChapter(ctx: RevisionContext, cards: SM2Card[]): Top
  */
 export function groupCardsByLevel(ctx: RevisionContext, cards: SM2Card[]): TopicGroup[] {
   const groups = new Map<number, SM2Card[]>();
+  const newLeft = newCardsLeftToday(cards, ctx.dailyNewCards);
 
   for (const card of cards) {
     const source = getCardSource(ctx, card);
@@ -205,7 +207,7 @@ export function groupCardsByLevel(ctx: RevisionContext, cards: SM2Card[]): Topic
         : "Leçons indépendantes",
       labelNative: level?.titleNative,
       cards: groupCards,
-      dueCount: groupCards.filter(isDue).length,
+      dueCount: countToReview(groupCards, newLeft),
       weakCount: groupCards.filter(isWeak).length,
       masteredCount: groupCards.filter((c) => c.interval >= 21).length,
     });
@@ -232,26 +234,30 @@ export function getRecommendedTopics(
   const unitGroups = groupCardsByUnit(ctx, cards);
 
   const scored: RevisionTopic[] = unitGroups
-    .filter((g) => g.cards.length > 0)
+    // Nothing to serve, nothing to recommend: a tiebreaker on the card count used
+    // to list every topic, up to date or not.
+    .filter((g) => g.dueCount > 0)
     .map((g) => ({
       ...g,
       type: g.id.startsWith("unit-") ? "unit" as const : "lesson" as const,
       // Score: due cards matter most, then weak cards, then total cards for tiebreaking
       score: g.dueCount * 3 + g.weakCount * 2 + Math.min(g.cards.length, 5),
     }))
-    .filter((g) => g.score > 0)
     .sort((a, b) => b.score - a.score);
 
-  // Diversify: avoid 2 consecutive topics from same chapter
+  if (scored.length <= maxTopics) return scored;
+
+  // Diversify: avoid 2 consecutive topics from same chapter — as long as there
+  // is another one to pick. A lesson outside the parcours has no chapter to repeat.
   const selected: RevisionTopic[] = [];
   let lastChapter: number | undefined;
+  const chapterOf = (topic: RevisionTopic) => getCardSource(ctx, topic.cards[0]).chapterNum;
 
-  for (const topic of scored) {
-    if (selected.length >= maxTopics) break;
-    const source = getCardSource(ctx, topic.cards[0]);
-    if (source.chapterNum === lastChapter && scored.length > maxTopics) continue;
+  while (selected.length < maxTopics) {
+    const other = scored.findIndex((t) => lastChapter === undefined || chapterOf(t) !== lastChapter);
+    const [topic] = scored.splice(Math.max(0, other), 1);
     selected.push(topic);
-    lastChapter = source.chapterNum;
+    lastChapter = chapterOf(topic);
   }
 
   return selected;
@@ -278,22 +284,27 @@ export function filterCardsByTopic(
 
   if (topicId.startsWith("chapter-")) {
     const num = parseInt(topicId.replace("chapter-", ""));
-    return cards.filter((c) => getCardSource(ctx, c).chapterNum === num);
+    return cards.filter((c) => (getCardSource(ctx, c).chapterNum ?? 0) === num);
   }
 
   if (topicId.startsWith("level-")) {
     const num = parseInt(topicId.replace("level-", ""));
-    return cards.filter((c) => getCardSource(ctx, c).level === num);
+    return cards.filter((c) => (getCardSource(ctx, c).level ?? 0) === num);
   }
 
-  // Lesson slug
-  return cards.filter((c) => getCardSource(ctx, c).lessonSlug === topicId);
+  // Lesson slug, "__reading__" or "__other__": the key groupCardsByUnit gave it.
+  return cards.filter((c) => {
+    const source = getCardSource(ctx, c);
+    return !source.unitId && (source.lessonSlug ?? "__other__") === topicId;
+  });
 }
 
 /** Label of a revision topic id, for a heading. Mirrors the ids built above. */
 export function topicLabel(segment: LanguageSegment, topicId: string): string {
   if (topicId === "all") return "Toutes les cartes";
   if (topicId === "recommended") return "Recommandé";
+  if (topicId === "chapter-0" || topicId === "level-0") return "Leçons indépendantes";
+  if (topicId === "__other__" || topicId === "__reading__") return "Autres";
   if (topicId.startsWith("unit-")) {
     const code = getLanguage(segment)?.code;
     const position = code ? unitPosition(code, topicId) : 0;

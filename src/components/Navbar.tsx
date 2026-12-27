@@ -4,18 +4,16 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { User, LogIn, LogOut, Menu, X } from "lucide-react";
-import { checkUser, login, syncUp, syncDown, setConnected } from "@/lib/sync";
+import { checkUser, connectAccount, flushSync, login, setConnected } from "@/lib/sync";
 import IntentLink from "@/components/IntentLink";
 import SyncStatus, { SyncErrorDetail } from "@/components/SyncStatus";
 import LanguageSwitcher, { swapSegment } from "@/components/LanguageSwitcher";
 import { cn } from "@/lib/cn";
 import { EDITION_COOKIE, LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/lib/language";
 
-/** login() only says yes or no: work out the likeliest reason, so there is something to act on. */
-function loginFailureReason(name: string): string {
+/** The server states its own refusals; this one is for when it said nothing. */
+function unreachableReason(): string {
   if (!navigator.onLine) return "Pas de connexion internet. Ta progression reste dans ce navigateur.";
-  if (name.length > 32) return "Nom trop long (32 caractères maximum)";
-  if (!/^[\p{L}\p{N}_-]+$/u.test(name)) return "Lettres, chiffres, tiret et souligné uniquement, sans espace";
   return "Le serveur ne répond pas. Réessaie dans un instant.";
 }
 
@@ -60,7 +58,11 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
   const loginRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    checkUser().then(setUser);
+    checkUser().then((u) => {
+      setUser(u);
+      // Pull on every visit, not at login only: another device may have saved.
+      if (u) void connectAccount(u.id);
+    });
   }, []);
 
   // The root page reopens the edition last used.
@@ -116,31 +118,31 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
   }, [menuOpen]);
 
   async function handleLogin() {
-    if (!nameInput.trim() || nameInput.trim().length < 3) {
-      setError("3 caractères minimum");
+    // The server's own rule: a two-letter account could not sign back in.
+    if (nameInput.trim().length < 2) {
+      setError("2 caractères minimum");
       return;
     }
     setLoading(true);
     setError("");
-    const u = await login(nameInput.trim());
+    const { user: u, error: reason } = await login(nameInput.trim());
     if (u) {
       setUser(u);
       setShowLogin(false);
       setDrawerLogin(false);
       setNameInput("");
-      setConnected(true);
-      // Sync: if server has data, load it. Otherwise upload local data.
-      const loaded = await syncDown();
-      if (!loaded) await syncUp();
+      await connectAccount(u.id, true);
       window.location.reload();
     } else {
-      setError(loginFailureReason(nameInput.trim()));
+      setError(reason ?? unreachableReason());
     }
     setLoading(false);
   }
 
   async function handleLogout() {
     setLogoutError("");
+    // The last seconds of work are still queued, and need the session to go out.
+    await flushSync();
     try {
       const res = await fetch("/api/auth/logout", { method: "POST" });
       if (!res.ok) throw new Error(String(res.status));

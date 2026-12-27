@@ -6,6 +6,7 @@ import { type GameWord } from "@/lib/game-data";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";
+import { shuffleArray } from "@/lib/utils";
 
 type Phase = "ready" | "playing" | "result";
 
@@ -20,13 +21,12 @@ function generateQuestion(allWords: GameWord[], usedSet: Set<string>): Question 
   if (available.length === 0) return null;
 
   const word = available[Math.floor(Math.random() * available.length)];
-  const distractors = allWords
-    .filter((w) => w.term !== word.term)
-    .sort(() => Math.random() - 0.5)
-    .slice(0, 3)
-    .map((w) => w.french);
+  // Distinct translations only: 紅 and 紅色 are both « Rouge », and of two
+  // identical options only the first counted as right.
+  const others = new Set(allWords.map((w) => w.french).filter((french) => french !== word.french));
+  const distractors = shuffleArray([...others]).slice(0, 3);
 
-  const options = [...distractors, word.french].sort(() => Math.random() - 0.5);
+  const options = shuffleArray([...distractors, word.french]);
   const correctIndex = options.indexOf(word.french);
 
   return { word, options, correctIndex };
@@ -180,7 +180,7 @@ export default function SpeedQuizContent({
   }
 
   if (phase === "result") {
-    const isNewRecord = score >= bestRecord && score > 0;
+    const isNewRecord = score > record;
     return (
       <div className="w-full mx-auto max-w-xl py-4 text-center">
         <div role="status" className="rounded-2xl border border-amber-200 bg-amber-50 p-8">

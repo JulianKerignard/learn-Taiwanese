@@ -11,7 +11,7 @@ import {
   type Grade,
 } from "ts-fsrs";
 import type { SM2Card, FSRSCardState } from "@/types";
-import { isDue } from "@/lib/cards";
+import { isDue, isNewCard, newCardsLeftToday } from "@/lib/cards";
 import { localDayKey, shuffleArray } from "@/lib/utils";
 
 /**
@@ -117,14 +117,10 @@ function gradeCardFSRS(card: SM2Card, grade: Grade): SM2Card {
   return {
     ...card,
     ...fsrsCardToSM2Fields(result.card),
-    introducedOn: card.introducedOn ?? localDayKey(now),
+    // Only a card never graded before is introduced today: stamping an older
+    // card that predates this field would eat today's quota of new cards.
+    introducedOn: card.introducedOn ?? (isNewCard(card) ? localDayKey(now) : undefined),
   };
-}
-
-/** Cards first graded today, whatever their state since. */
-export function countIntroducedToday(cards: SM2Card[]): number {
-  const today = localDayKey(new Date());
-  return cards.filter((c) => c.introducedOn === today).length;
 }
 
 /**
@@ -160,14 +156,13 @@ function interleave(due: SM2Card[], fresh: SM2Card[]): SM2Card[] {
  * Due cards are shuffled rather than kept in `nextReview` order — they are all
  * owed today, and a stable order lets position itself become a cue.
  */
-export function composeSession(cards: SM2Card[], dailyNewCards: number): SM2Card[] {
+export function composeSession(
+  cards: SM2Card[],
+  dailyNewCards: number,
+  allCards: SM2Card[] = cards
+): SM2Card[] {
   const due = shuffleArray(cards.filter(isDue));
-  const dueIds = new Set(due.map((c) => c.id));
-
-  const remaining = Math.max(0, dailyNewCards - countIntroducedToday(cards));
-  const fresh = cards
-    .filter((c) => c.repetitions === 0 && !dueIds.has(c.id))
-    .slice(0, remaining);
+  const fresh = cards.filter(isNewCard).slice(0, newCardsLeftToday(allCards, dailyNewCards));
 
   return interleave(due, fresh);
 }

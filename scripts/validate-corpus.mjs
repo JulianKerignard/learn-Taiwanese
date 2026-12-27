@@ -57,6 +57,7 @@ const {
   render: renderDictionary,
   OUTPUT: DICTIONARY_FILE,
 } = await import("./generate-dictionary.mjs");
+const { splitListening } = await import("../src/lib/utils.ts");
 const readGeneratedFile = readFileSync;
 
 const errors = [];
@@ -192,6 +193,16 @@ for (const unit of allUnits) {
     }
     if (new Set(options).size !== options.length) {
       warn("exercises", `${label}: options dupliquées`);
+    }
+    if (exercise.type === "listen") {
+      // The voice reads what splitListening extracts: no French in it.
+      if (/\p{Script=Latin}{3}/u.test(splitListening(exercise.question).spoken)) {
+        err("exercises", `${label}: la voix lirait du français — « ${exercise.question} »`);
+      }
+      // "Quel ton entendez-vous ?" next to "mǎi" is not a listening question.
+      if (/quel ton/i.test(exercise.question) && /[\u0300-\u030c]/.test((exercise.hint ?? "").normalize("NFD"))) {
+        err("exercises", `${label}: l'indice « ${exercise.hint} » donne le ton demandé`);
+      }
     }
     if (exercise.optionsHint && exercise.optionsHint.length !== options.length) {
       warn("exercises", `${label}: ${exercise.optionsHint.length} hints pour ${options.length} options`);

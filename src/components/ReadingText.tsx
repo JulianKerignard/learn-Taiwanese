@@ -594,7 +594,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
           <h3 className="text-sm font-bold text-stone-500 uppercase tracking-wider mb-3">
             Vocabulaire
           </h3>
-          <div className="grid gap-2 sm:grid-cols-2 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-3">
             {reading.vocabulary.map((v) => (
               <div
                 key={v.term}

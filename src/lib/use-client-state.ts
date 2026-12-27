@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState, useSyncExternalStore, type Dispatch, type SetStateAction } from "react";
+import { KEYS } from "@/lib/storage";
 
 const subscribeNever = () => () => {};
 
@@ -53,4 +54,34 @@ export function useClientState<T>(
   }, []);
 
   return [current.value, setValue, current.key !== null];
+}
+
+let storageVersion = 0;
+const storageListeners = new Set<() => void>();
+if (typeof window !== "undefined") {
+  // Fired by the browser for a write made in another tab, and by sync.ts when a
+  // pull changed this one. A tab's own writes never trigger it.
+  window.addEventListener("storage", (event) => {
+    // Saved every second of a mock test, and shown nowhere else.
+    if (event.key?.endsWith(KEYS.testDraft)) return;
+    storageVersion += 1;
+    for (const listener of storageListeners) listener();
+  });
+}
+
+function subscribeStorage(listener: () => void): () => void {
+  storageListeners.add(listener);
+  return () => {
+    storageListeners.delete(listener);
+  };
+}
+
+/**
+ * useClientState for a value read from localStorage and shown as it stands:
+ * read again when a sync or another tab changes the store. Not for a sitting in
+ * progress (a review queue, a quiz), which must not be redrawn mid-way.
+ */
+export function useStoredState<T>(read: () => T, fallback: T) {
+  const version = useSyncExternalStore(subscribeStorage, () => storageVersion, () => 0);
+  return useClientState(read, fallback, String(version));
 }

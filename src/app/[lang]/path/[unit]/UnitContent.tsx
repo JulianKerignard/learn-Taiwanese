@@ -106,15 +106,25 @@ export default function UnitContent({
       }
     }
 
-    document.addEventListener("visibilitychange", onVisibilityChange);
-
-    return () => {
-      document.removeEventListener("visibilitychange", onVisibilityChange);
+    // Closing or reloading the tab never unmounts the page: without pagehide
+    // the time of that visit was lost. Counted once, whichever comes first.
+    function save() {
       if (visible) {
         activeTime += Date.now() - lastTick;
+        lastTick = Date.now();
       }
       const minutes = Math.round(activeTime / 60000);
       if (minutes > 0) addStudyTime(minutes);
+      activeTime = 0;
+    }
+
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    window.addEventListener("pagehide", save);
+
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      window.removeEventListener("pagehide", save);
+      save();
     };
   }, [unitId]);
 
