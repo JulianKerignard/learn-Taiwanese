@@ -159,7 +159,7 @@ No external state library. All client state flows through React hooks + localSto
 **Sync rules** (`src/lib/sync.ts`, shared by the client and the save route):
 
 - **Both directions merge.** `/api/progress/save` merges what it receives into the stored rows with the same per-key rules as `syncDown()`: two signed-in devices never overwrite each other. Blank values therefore erase nothing.
-- **Both editions travel together**: every pull covers `/taiwan` and `/japon`, whichever is being viewed. Only the keys written since the last save go up (3 s debounce, 20 s at most), or on the way out of the page.
+- **Both editions travel together**: every pull covers `/taiwan` and `/japon`, whichever is being viewed. Only the keys written since the last save go up (3 s debounce, 20 s at most), or on the way out of the page. Saves are gzipped (the server caps the inflated size), except a last save under 60 KB, sent as it is because the page may not outlive the compression.
 - **When**: pulled at login, on every page load while signed in, and when a tab comes back after 5 minutes. `/api/progress/load` answers 304 on an unchanged ETag. A pull that changes something fires a `storage` event; read stored state shown as it stands through `useStoredState()` (`use-client-state.ts`) to follow it and the other tabs.
 - **Reset** goes through `resetEdition()`, the account first and nothing at all if it refuses: a per-edition marker (`<prefix>-reset-at`, `reset_at` on the server) tells the server, then the other devices, to drop what predates it. A save from before the marker gets a 409, which triggers a pull.
 - **Accounts sharing a browser**: `sync-owner` names the account the local data belongs to. It outlives the logout; signing in as someone else sets the previous account's keys aside under `account-<id>/…` instead of merging them. A key added to `KEYS` follows by itself.
@@ -168,8 +168,9 @@ Mock test drafts (`KEYS.testDraft`, one per test id) are written every second, s
 
 ### Spaced Repetition (FSRS)
 
-Implemented in `src/lib/fsrs.ts` using ts-fsrs. Config: 90% retention target, 365-day max
-interval. Four review modes: recognize, recall, listening, writing. Includes SM-2 → FSRS
+Implemented in `src/lib/fsrs.ts` using ts-fsrs. Creating and counting cards live in
+`src/lib/cards.ts`, which does not load the scheduler: only the review session should.
+Config: 90% retention target, 365-day max interval. Four review modes: recognize, recall, listening, writing. Includes SM-2 → FSRS
 migration path.
 
 `composeSession()` builds the queue for one sitting. `settings.dailyNewCards` is a quota
@@ -281,6 +282,15 @@ In `src/types/`:
 - Fonts: `--font-cjk` resolves to Noto Sans TC, and to Noto Sans JP under
   `[data-lang="ja"]`, which `src/app/[lang]/layout.tsx` stamps. Noto Sans TC draws shared
   kanji in their Traditional Chinese forms, so the Japanese edition needs its own face.
+  Each face is some 200 KB of `@font-face` rules: `src/fonts/EditionFont.tsx` loads the one of
+  the edition being read, never both. Pinyin and rōmaji vowels come from a 9 KB subset
+  (`noto-sans-accents.woff2`).
+- Links in navigation and long lists are `IntentLink` (`src/components/IntentLink.tsx`), which
+  prefetches when the reader reaches for it: every page is static, so `next/link` would download
+  each visible destination whole. Keep `next/link` for a page's one obvious next step.
+- Items of a long list take `SKIP_OFFSCREEN` (`src/lib/offscreen.ts`) and an `--offscreen-size`
+  near their real height: off screen, neither their layout nor their font slices are paid for.
+  Call `layOutEverything()` before a programmatic scroll through such a list.
 - `lang` on a fragment of target-language text comes from `useContentLang()`
   (`src/components/ContentLanguage.tsx`), never from a literal: `currentLanguage()` reads
   `window.location` and resolves to the default edition during SSR.
