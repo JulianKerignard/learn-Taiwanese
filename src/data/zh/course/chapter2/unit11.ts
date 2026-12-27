@@ -8,7 +8,7 @@ export const unit11: CourseUnit = {
   chapter: 2,
   description:
     "Maîtrisez le MRT, le bus, le taxi jaune et le TGV taiwanais pour vous déplacer partout sur l'île.",
-  icon: "🚇",
+  icon: "車",
 
   sections: [
     {

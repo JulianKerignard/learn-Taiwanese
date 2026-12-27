@@ -414,7 +414,7 @@ const survivalLesson: Lesson = {
   titleNative: "日常生存",
   description:
     "Apprenez à vous présenter, demander votre chemin et gérer les situations d'urgence à Taiwan.",
-  icon: "🆘",
+  icon: "救",
   category: "survival",
   order: 2,
   sections,

@@ -8,7 +8,7 @@ export const unit68: CourseUnit = {
   chapter: 2,
   description:
     "Entraînez-vous à survivre en taiwanais dans trois situations incontournables : commander au restaurant, vous débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
-  icon: "🎭",
+  icon: "話",
 
   sections: [
     {

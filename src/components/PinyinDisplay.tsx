@@ -44,9 +44,9 @@ export default function PinyinDisplay({
   const composed = showZhuyin && !!native;
 
   return (
-    <span className={cn("text-stone-500", sizeClass, className)}>
-      {showReading && <span className="italic">{romanization}</span>}
-      {showReading && showZhuyin && <span className="mx-1.5 text-stone-400">·</span>}
+    <span className={cn("text-soft", sizeClass, className)}>
+      {showReading && romanization}
+      {showReading && showZhuyin && "\u2003"}
       {showZhuyin &&
         (composed ? (
           <RubyText

@@ -285,7 +285,7 @@ const restaurantLesson: Lesson = {
   titleNative: "在餐廳",
   description:
     "Apprenez à commander, lire un menu et payer dans les restaurants et marchés de nuit taiwanais.",
-  icon: "🍜",
+  icon: "吃",
   category: "daily",
   order: 3,
   sections,

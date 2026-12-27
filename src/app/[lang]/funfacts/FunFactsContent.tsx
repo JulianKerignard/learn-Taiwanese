@@ -101,7 +101,7 @@ export default function FunFactsContent({
           </div>
           <div>
             <h1 className="text-display font-bold text-stone-900">
-              Fun Facts <span aria-hidden="true">{language.flag}</span>
+              Fun Facts
             </h1>
             <p className="text-sm text-stone-500">
               Des anecdotes pour briller en société

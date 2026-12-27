@@ -8,7 +8,7 @@ export const unit23: CourseUnit = {
   chapter: 5,
   description:
     "Apprenez les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvrez la culture du travail à Taiwan.",
-  icon: "💼",
+  icon: "工",
 
   sections: [
     {

@@ -1,0 +1,92 @@
+import type { CSSProperties } from "react";
+import Link from "next/link";
+import { cn } from "@/lib/cn";
+
+/** Past this many the squares are thinner than their borders. */
+const COUNTABLE = 60;
+/** Past this many a phone fills its squares in instead of writing in them. */
+const LEGIBLE_ON_PHONE = 22;
+
+/**
+ * The top of a sitting (a review, a quiz, a mock test): the way out, what is
+ * being done, and a line of practice squares, written in one answer at a time.
+ */
+export default function SittingHead({
+  title,
+  exit,
+  written,
+  total,
+  lang,
+}: {
+  title: string;
+  /** Where "Quitter" leads, or what it does. */
+  exit: string | (() => void);
+  /** What each finished question leaves in its square: a character of its answer. */
+  written: string[];
+  total: number;
+  /** The contentLang of the characters. */
+  lang: string;
+}) {
+  const quit = "tap-target -ml-2 flex shrink-0 cursor-pointer items-center gap-1.5 pr-2 font-semibold hover:underline hover:underline-offset-4";
+  const quitLabel = (
+    <>
+      <svg viewBox="0 0 24 24" className="size-6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </svg>
+      Quitter
+    </>
+  );
+  return (
+    <header className="bg-spot text-white [&_:focus-visible]:outline-white">
+      <div className="mx-auto w-full max-w-[calc(70rem+2*var(--gutter))] px-(--gutter) pt-3 pb-4 md:pt-5 md:pb-6">
+        <div className="flex items-center gap-4">
+          {typeof exit === "string" ? (
+            <Link href={exit} className={quit}>
+              {quitLabel}
+            </Link>
+          ) : (
+            <button type="button" onClick={exit} className={quit}>
+              {quitLabel}
+            </button>
+          )}
+          <h1 className="min-w-0 flex-1 truncate text-base font-bold [font-stretch:100%]">{title}</h1>
+          {total > 0 && (
+            <p className="shrink-0 tabular-nums">
+              <span className="sr-only">Question </span>
+              {Math.min(written.length + 1, total)}
+              <span aria-hidden="true"> / </span>
+              <span className="sr-only"> sur </span>
+              {total}
+            </p>
+          )}
+        </div>
+        <div className="mt-3 h-(--line) [container-type:inline-size]" style={{ "--line": total > COUNTABLE ? "0.75rem" : `min(3rem, (100vw - 2 * var(--gutter)) / ${total || 1})` } as CSSProperties} aria-hidden="true">
+          {total > COUNTABLE ? (
+            <div className="h-full border border-white/50">
+              <div className="h-full bg-white" style={{ width: `${(written.length / total) * 100}%` }} />
+            </div>
+          ) : (
+            <div
+              lang={lang}
+              className="chinese flex border-l border-white/45 leading-none"
+              style={{ "--cell": `min(3rem, 100cqw / ${total || 1})`, fontSize: "calc(var(--cell) * 0.74)" } as CSSProperties}
+            >
+              {Array.from({ length: total }, (_, i) => (
+                <span
+                  key={i}
+                  className={cn(
+                    "grid size-(--cell) shrink-0 place-items-center overflow-hidden border border-l-0 border-white/45",
+                    i === written.length && "bg-white/25",
+                    i < written.length && total > LEGIBLE_ON_PHONE && "max-md:bg-white max-md:text-transparent"
+                  )}
+                >
+                  {written[i]}
+                </span>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+}

@@ -8,7 +8,7 @@ export const unit20: CourseUnit = {
   chapter: 4,
   description:
     "Maîtrisez les niveaux de politesse en chinois, apprenez à vous excuser correctement et découvrez le concept fondamental de 面子 (la face).",
-  icon: "🎎",
+  icon: "禮",
 
   sections: [
     {

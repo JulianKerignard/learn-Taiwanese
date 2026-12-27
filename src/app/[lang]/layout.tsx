@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
+import { Contents, TabBar, TopBar } from "@/components/SiteNav";
 import ContentLanguageProvider from "@/components/ContentLanguage";
 import EditionFont from "@/fonts/EditionFont";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
@@ -37,10 +37,13 @@ export default async function LanguageLayout({
         <a href="#main-content" className="skip-link">
           Aller au contenu principal
         </a>
-        <Navbar lang={language.segment} />
-        <main id="main-content" className="mx-auto max-w-6xl px-4 py-8">
+        <TopBar lang={language.segment} />
+        {/* Full width: a page opens with a PageHead, then sets its text in `.page`. */}
+        <main id="main-content" className="min-h-[70vh]">
           {children}
         </main>
+        <Contents lang={language.segment} />
+        <TabBar lang={language.segment} />
       </div>
     </ContentLanguageProvider>
   );

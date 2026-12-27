@@ -7,7 +7,7 @@ export const basics: Lesson = {
   titleNative: "きほんのことば",
   description:
     "La boîte à outils minimale : dire qu'on n'a pas compris, demander de répéter, exprimer un goût, poser une question. Une quinzaine de mots qui débloquent tout le reste.",
-  icon: "🌱",
+  icon: "基",
   category: "basics",
   order: 1,
 

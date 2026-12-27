@@ -8,7 +8,7 @@ export const unit45: CourseUnit = {
   chapter: 2,
   description:
     "Parler de sa famille, des liens familiaux et des proches. Apprendre les termes de parenté, utiliser 有/沒有 pour exprimer la possession et 幾個 pour poser des questions de quantité.",
-  icon: "👨‍👩‍👧‍👦",
+  icon: "家",
 
   sections: [
     {

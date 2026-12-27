@@ -1,7 +1,5 @@
 "use client";
 
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import ReviewSession from "@/components/ReviewSession";
 import {
   filterCardsByTopic,
@@ -10,7 +8,7 @@ import {
   type RevisionContext,
 } from "@/lib/revision";
 import { readSettings } from "@/lib/display";
-import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import type { SM2Card } from "@/types";
 
 export default function RevisionSession({
@@ -33,21 +31,5 @@ export default function RevisionSession({
           return filterCardsByTopic(ctx, cards, topicId);
         };
 
-  return (
-    <div className="flex flex-col gap-6">
-      <Link
-        href={langHref(lang, "/revision")}
-        className="tap-target flex w-fit items-center gap-1 text-sm text-stone-400 hover:text-primary transition-colors"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        Retour à la révision
-      </Link>
-
-      <div className="text-center mb-2">
-        <p className="text-sm text-stone-500">Révision — {label}</p>
-      </div>
-
-      <ReviewSession lang={lang} cardFilter={filter} />
-    </div>
-  );
+  return <ReviewSession lang={lang} title={label} cardFilter={filter} />;
 }

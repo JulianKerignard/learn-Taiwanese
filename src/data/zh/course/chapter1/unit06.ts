@@ -8,7 +8,7 @@ export const unit06: CourseUnit = {
   chapter: 1,
   description:
     "Approfondissement des classificateurs avec 15+ mots de mesure organisés par catégorie. Comprenez la logique derrière chaque classificateur et utilisez-les naturellement.",
-  icon: "📦",
+  icon: "個",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit62: CourseUnit = {
   chapter: 2,
   description:
     "Parler de la météo, comprendre les prévisions et décrire le temps qu'il fait. Apprendre les structures 今天+météo, 會+verbe pour les prédictions et 越來越 pour exprimer un changement progressif.",
-  icon: "🌤️",
+  icon: "雨",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit56: CourseUnit = {
   chapter: 1,
   description:
     "Apprendre le vocabulaire des animaux courants et de la nature, les classificateurs pour les animaux, et découvrir la place des animaux dans la culture taiwanaise",
-  icon: "🐕",
+  icon: "狗",
 
   sections: [
     {

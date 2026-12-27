@@ -8,7 +8,7 @@ export const unit71: CourseUnit = {
   chapter: 2,
   description:
     "Examen final couvrant l'intégralité du niveau HSK 1 : compréhension orale, compréhension écrite et production. Réussissez ce test pour valider votre niveau et passer au HSK 2.",
-  icon: "🏆",
+  icon: "複",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit84: CourseUnit = {
   chapter: 5,
   description:
     "Pratiquez la lecture avec des textes courts et réalistes du quotidien taïwanais : messages LINE, annonces d'appartement et avis de restaurant. Chaque texte est suivi de questions de compréhension pour vérifier votre compréhension.",
-  icon: "📖",
+  icon: "篇",
 
   sections: [
     {

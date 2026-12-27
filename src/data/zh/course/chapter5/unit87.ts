@@ -8,7 +8,7 @@ export const unit87: CourseUnit = {
   chapter: 5,
   description:
     "Récapitulatif complet de toutes les structures grammaticales du HSK 2 : les 10 structures essentielles, les pièges courants des francophones, et des exercices croisés mélangeant toutes les structures.",
-  icon: "📝",
+  icon: "法",
 
   sections: [
     {

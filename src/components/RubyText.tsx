@@ -2,6 +2,7 @@
 
 import { cn } from "@/lib/cn";
 import { useContentLang } from "./ContentLanguage";
+import { SideReading } from "./Squares";
 import type { Segment } from "@/types";
 
 interface RubyTextProps {
@@ -18,37 +19,33 @@ interface RubyTextProps {
   charSize?: string;
   /**
    * "romanization" sets the reading above the term; "reading" sets it vertically
-   * to its right (ruby-position: inter-term), the way every Taiwanese
-   * textbook does. Browsers without inter-term fall back to "over", which
-   * is still a correct annotation.
+   * to its right, the way every Taiwanese textbook does.
    */
   mode?: "romanization" | "reading";
   className?: string;
 }
 
+const HAN = /[\u4e00-\u9fff\u3400-\u4dbf]/;
+/** Punctuation that may not start a line: kept with the character before it. */
+const CLOSING = /[，。！？、；：」』）…]/;
+
 /**
  * Splits a reading into syllables aligned with Chinese characters.
  * Pinyin and reading are both whitespace-separated, one syllable per term.
  */
-function alignReadingToChars(native: string, reading: string): string[] {
+function alignReadingToChars(native: string, reading: string): { char: string; reading: string; closing: string }[] {
   const syllables = reading
     .replace(/[，。！？、；：""''（）…—]/g, "")
     .split(/[\s]+/)
     .filter(Boolean);
 
-  const chars = [...native];
-  const result: string[] = [];
-  let syllableIdx = 0;
-
-  for (const char of chars) {
-    if (/[\u4e00-\u9fff\u3400-\u4dbf]/.test(char)) {
-      result.push(syllableIdx < syllables.length ? syllables[syllableIdx] : "");
-      syllableIdx++;
-    } else {
-      result.push("");
-    }
+  const result: { char: string; reading: string; closing: string }[] = [];
+  let next = 0;
+  for (const char of native) {
+    const last = result.at(-1);
+    if (last?.reading && CLOSING.test(char)) last.closing += char;
+    else result.push({ char, reading: HAN.test(char) ? (syllables[next++] ?? "") : "", closing: "" });
   }
-
   return result;
 }
 
@@ -63,11 +60,11 @@ export default function RubyText({
   className,
 }: RubyTextProps) {
   const contentLang = useContentLang();
-  const rtSize = {
-    xs: "text-[10px]",
-    sm: "text-xs",
-    md: "text-sm",
-  }[readingSize];
+  const rt = cn(
+    { xs: "text-[0.6875rem]", sm: "text-xs", md: "text-sm" }[readingSize],
+    "font-normal text-soft transition-opacity duration-200",
+    showReading ? "opacity-100" : "opacity-0"
+  );
 
   if (segments?.length) {
     return (
@@ -76,15 +73,7 @@ export default function RubyText({
           segment.reading ? (
             <ruby key={i} className={charSize}>
               {segment.text}
-              <rt
-                className={cn(
-                  rtSize,
-                  "chinese font-normal text-stone-500 transition-opacity duration-200",
-                  showReading ? "opacity-100" : "opacity-0"
-                )}
-              >
-                {segment.reading}
-              </rt>
+              <rt className={cn(rt, "chinese")}>{segment.reading}</rt>
             </ruby>
           ) : (
             <span key={i} className={charSize}>
@@ -96,37 +85,30 @@ export default function RubyText({
     );
   }
 
-  const aligned = alignReadingToChars(native, romanization);
-  const chars = [...native];
-  const isZhuyin = mode === "reading";
-
+  const zhuyin = mode === "reading";
   return (
     <span className={cn("inline", className)} lang={contentLang}>
-      {chars.map((char, i) => {
-        const isChinese = /[\u4e00-\u9fff\u3400-\u4dbf]/.test(char);
-
-        if (!isChinese) {
+      {alignReadingToChars(native, romanization).map(({ char, reading, closing }, i) => {
+        if (!reading) {
           return (
             <span key={i} className={charSize}>
               {char}
             </span>
           );
         }
-
-        return (
-          <ruby key={i} className={cn(charSize, isZhuyin && "ruby-reading")}>
+        const annotated = (
+          <ruby key={i} className={cn(charSize, zhuyin && "ruby-reading")}>
             {char}
-            <rt
-              className={cn(
-                rtSize,
-                isZhuyin && "chinese",
-                "font-normal text-stone-500 transition-opacity duration-200",
-                showReading ? "opacity-100" : "opacity-0"
-              )}
-            >
-              {aligned[i]}
-            </rt>
+            <rt className={rt}>{zhuyin ? <SideReading reading={reading} /> : reading}</rt>
           </ruby>
+        );
+        return closing ? (
+          <span key={i} className="whitespace-nowrap">
+            {annotated}
+            <span className={charSize}>{closing}</span>
+          </span>
+        ) : (
+          annotated
         );
       })}
     </span>

@@ -8,7 +8,7 @@ export const unit41: CourseUnit = {
   chapter: 2,
   description:
     "Les phrases que tu diras et entendras 50 fois par jour à Taiwan. Répondre, réagir, gagner du temps et survivre en tant que débutant — tout est là.",
-  icon: "💬",
+  icon: "說",
 
   sections: [
     {

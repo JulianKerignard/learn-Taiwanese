@@ -8,7 +8,7 @@ export const unit24: CourseUnit = {
   chapter: 5,
   description:
     "Apprenez les structures conditionnelles, le vocabulaire météo, et découvrez le climat subtropical unique de Taiwan.",
-  icon: "🌦️",
+  icon: "季",
 
   sections: [
     {

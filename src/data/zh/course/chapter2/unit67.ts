@@ -8,7 +8,7 @@ export const unit67: CourseUnit = {
   chapter: 2,
   description:
     "Faire ses achats dans un convenience store taiwanais. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
-  icon: "🏪",
+  icon: "店",
 
   sections: [
     {

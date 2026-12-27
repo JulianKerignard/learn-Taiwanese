@@ -8,7 +8,7 @@ export const unit78: CourseUnit = {
   chapter: 4,
   description:
     "Commander sur 蝦皮 Shopee, PChome ou momo, payer, suivre son colis et retirer au conbini avec 超商取貨. Apprenez aussi à lire les avis, profiter des promotions et résoudre un problème de commande.",
-  icon: "🛒",
+  icon: "網",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit08: CourseUnit = {
   chapter: 2,
   description:
     "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, vous saluez selon l'heure, vous remerciez au bon degré de politesse et vous abordez un inconnu sans hésiter.",
-  icon: "🙇",
+  icon: "礼",
 
   sections: [
     {

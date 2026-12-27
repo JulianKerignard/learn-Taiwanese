@@ -8,7 +8,7 @@ export const unit54: CourseUnit = {
   chapter: 4,
   description:
     "Planifier un voyage, réserver un hôtel et se déplacer à Taiwan. Apprenez à utiliser 先...再... pour séquencer des actions, 從A到B pour exprimer un trajet, et découvrez les incontournables du voyage à Taïwan : la haute vitesse ferroviaire, les plages de Kenting et le lac du Soleil et de la Lune.",
-  icon: "✈️",
+  icon: "旅",
 
   sections: [
     {

@@ -7,7 +7,7 @@ export const work: Lesson = {
   titleNative: "しごとのことば",
   description:
     "Les formules qui rythment une journée de bureau, la hiérarchie, les réunions, les congés et la recherche d'emploi. De l'entretien d'embauche au 「お先に失礼します」 du soir.",
-  icon: "💼",
+  icon: "働",
   category: "daily",
   order: 8,
 

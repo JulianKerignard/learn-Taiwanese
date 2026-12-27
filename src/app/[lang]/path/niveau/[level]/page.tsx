@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import LevelContent from "@/components/LevelContent";
+import PathContent from "../../PathContent";
 import { courseMeta } from "@/data/meta";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 
@@ -33,5 +33,5 @@ export default async function LevelPage({
   if (!language) notFound();
   if (!courseMeta(language.code).levels.some((l) => l.slug === level)) notFound();
 
-  return <LevelContent lang={language.segment} slug={level} />;
+  return <PathContent lang={language.segment} slug={level} />;
 }

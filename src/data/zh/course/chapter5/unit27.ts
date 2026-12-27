@@ -8,7 +8,7 @@ export const unit27: CourseUnit = {
   chapter: 5,
   description:
     "Apprenez à raconter une séquence d'événements en combinant les particules d'aspect (了, 過, 會) et les connecteurs temporels. Découvrez la salutation culturelle 你吃了嗎？ et maîtrisez l'aspect progressif avec 正在.",
-  icon: "📅",
+  icon: "天",
 
   sections: [
     {

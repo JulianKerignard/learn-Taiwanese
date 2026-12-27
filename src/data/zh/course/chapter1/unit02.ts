@@ -8,7 +8,7 @@ export const unit02: CourseUnit = {
   chapter: 1,
   description:
     "Maîtrisez les quatre tons du mandarin et le ton neutre. Les tons changent le sens des mots : sans eux, vous parlez une autre langue.",
-  icon: "🎵",
+  icon: "聲",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit01: CourseUnit = {
   chapter: 1,
   description:
     "Découvrez les bases du chinois mandarin : une langue sans conjugaison, sans alphabet, mais avec une logique imparable.",
-  icon: "🧩",
+  icon: "文",
 
   sections: [
     {

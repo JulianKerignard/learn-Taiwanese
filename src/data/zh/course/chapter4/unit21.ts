@@ -8,7 +8,7 @@ export const unit21: CourseUnit = {
   chapter: 4,
   description:
     "Découvrez le deuxième type de 了 : en fin de phrase, il signale un changement de situation. Maîtrisez le pattern 太...了 et apprenez à gérer les phrases avec deux 了.",
-  icon: "🔄",
+  icon: "了",
 
   sections: [
     {

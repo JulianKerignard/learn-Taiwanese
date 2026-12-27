@@ -8,7 +8,7 @@ export const unit83: CourseUnit = {
   chapter: 4,
   description:
     "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taiwan est le coeur de l'industrie mondiale des semi-conducteurs avec TSMC.",
-  icon: "💻",
+  icon: "電",
 
   sections: [
     {

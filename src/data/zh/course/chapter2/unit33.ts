@@ -8,7 +8,7 @@ export const unit33: CourseUnit = {
   chapter: 2,
   description:
     "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduisez, remettez en ordre, et produisez des phrases dans trois situations concrètes de la vie quotidienne à Taiwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
-  icon: "🎯",
+  icon: "練",
 
   sections: [
     {

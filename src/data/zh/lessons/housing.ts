@@ -149,7 +149,7 @@ const housingLesson: Lesson = {
   titleNative: "住房",
   description:
     "Trouvez un appartement, gérez votre quotidien et communiquez avec votre propriétaire à Taiwan.",
-  icon: "🏠",
+  icon: "住",
   category: "daily",
   order: 6,
   sections,

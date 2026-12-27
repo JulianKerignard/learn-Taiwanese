@@ -8,7 +8,7 @@ export const unit65: CourseUnit = {
   chapter: 2,
   description:
     "Apprendre les mots de position (上面, 下面, 裡面...) et les lieux courants. Maîtriser les structures 在+lieu, 從...到... et 離...很近/很遠 pour décrire les emplacements et les distances, et découvrir le système d'adresses taiwanais avec ses 巷 et 弄.",
-  icon: "📍",
+  icon: "在",
 
   sections: [
     {

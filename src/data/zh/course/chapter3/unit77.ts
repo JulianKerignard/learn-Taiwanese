@@ -8,7 +8,7 @@ export const unit77: CourseUnit = {
   chapter: 3,
   description:
     "Approfondissez l'expression du temps en chinois : l'action en cours avec 在/正在...呢, la duree avec verbe + 了 + duree + 了, et les marqueurs temporels 快要...了 (sur le point de) et 剛/剛才 (vient de).",
-  icon: "⏳",
+  icon: "著",
 
   sections: [
     {

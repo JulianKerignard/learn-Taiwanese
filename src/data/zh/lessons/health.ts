@@ -159,7 +159,7 @@ const healthLesson: Lesson = {
   titleNative: "健康",
   description:
     "Naviguez le système de santé taiwanais, décrivez vos symptômes et gérez les urgences.",
-  icon: "🏥",
+  icon: "醫",
   category: "survival",
   order: 9,
   sections,

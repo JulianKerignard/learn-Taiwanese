@@ -7,7 +7,7 @@ export const restaurant: Lesson = {
   titleNative: "たべものとのみもの",
   description:
     "Entrer dans un izakaya, lire un distributeur de tickets, dire ce qu'on ne peut pas manger et repartir sans laisser de pourboire. Le vocabulaire de la table, au-delà des sushis.",
-  icon: "🍜",
+  icon: "食",
   category: "daily",
   order: 3,
 

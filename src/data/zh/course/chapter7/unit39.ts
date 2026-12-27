@@ -8,7 +8,7 @@ export const unit39: CourseUnit = {
   chapter: 8,
   description:
     "Test de simulation au format TOCFL Band A. 20 exercices couvrant écoute, lecture, grammaire et production pour évaluer ton niveau réel.",
-  icon: "📝",
+  icon: "試",
 
   sections: [
     {

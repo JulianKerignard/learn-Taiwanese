@@ -8,7 +8,7 @@ export const unit25: CourseUnit = {
   chapter: 5,
   description:
     "Apprenez à exprimer la fréquence et la participation, découvrez les grandes fêtes taiwanaises et l'univers des temples.",
-  icon: "🏮",
+  icon: "節",
 
   sections: [
     {

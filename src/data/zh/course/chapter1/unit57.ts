@@ -8,7 +8,7 @@ export const unit57: CourseUnit = {
   chapter: 1,
   description:
     "Apprendre le vocabulaire de l'école et de la classe, la structure 在+lieu+verbe, les expressions 上課/下課, et découvrir le système scolaire taiwanais",
-  icon: "🏫",
+  icon: "校",
 
   sections: [
     {

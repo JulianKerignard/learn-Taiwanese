@@ -8,7 +8,7 @@ export const unit05: CourseUnit = {
   chapter: 1,
   description:
     "Comptez de 1 à 100, découvrez les classificateurs et apprenez à parler de l'heure et des jours de la semaine.",
-  icon: "🔢",
+  icon: "數",
 
   sections: [
     {

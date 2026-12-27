@@ -8,7 +8,7 @@ export const unit82: CourseUnit = {
   chapter: 4,
   description:
     "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taiwan et les 紅包. Apprenez aussi à parler de votre famille.",
-  icon: "👨‍👩‍👧‍👦",
+  icon: "親",
 
   sections: [
     {

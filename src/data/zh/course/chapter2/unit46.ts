@@ -8,7 +8,7 @@ export const unit46: CourseUnit = {
   chapter: 2,
   description:
     "Exprimer les dates, les jours de la semaine et prendre des rendez-vous. Apprendre à utiliser 幾月幾號, 星期幾 et les expressions de temps comme 早上, 下午, 晚上.",
-  icon: "📅",
+  icon: "日",
 
   sections: [
     {

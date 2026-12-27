@@ -8,7 +8,7 @@ export const unit86: CourseUnit = {
   chapter: 5,
   description:
     "Exercices intensifs de traduction du français vers le chinois. Trois niveaux de difficulté : phrases simples (SVO, questions, négation), phrases intermédiaires (了/過/會, comparaisons, 把), et phrases complexes (résultatifs, passif, conjonctions avancées).",
-  icon: "🔄",
+  icon: "譯",
 
   sections: [
     {

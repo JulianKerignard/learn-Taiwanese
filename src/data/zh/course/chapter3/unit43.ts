@@ -8,7 +8,7 @@ export const unit43: CourseUnit = {
   chapter: 3,
   description:
     "Unite de revision pure. Aucun nouveau contenu : on revise les tons, la structure SVO, les classificateurs, les questions et le vocabulaire de survie des chapitres 1 et 2.",
-  icon: "🔄",
+  icon: "複",
 
   sections: [
     {

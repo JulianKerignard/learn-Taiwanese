@@ -8,7 +8,7 @@ export const unit42: CourseUnit = {
   chapter: 2,
   description:
     "Les particules modales sont le sel du mandarin taiwanais. Sans elles, tu parles comme un robot. Avec elles, tu sonnes comme un local. Découvre 吧, 啊, 嘛, 耶, 啦 et les interjections qui rendent le mandarin de Taiwan si vivant.",
-  icon: "🗣️",
+  icon: "啦",
 
   sections: [
     {

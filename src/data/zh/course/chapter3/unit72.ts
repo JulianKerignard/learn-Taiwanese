@@ -8,7 +8,7 @@ export const unit72: CourseUnit = {
   chapter: 3,
   description:
     "Decouvrez les complements de resultat : comment le chinois exprime non seulement l'action, mais son resultat. 看到 (voir → apercevoir), 聽懂 (ecouter → comprendre), 找到 (chercher → trouver). Puis les formes potentielles V得/V不 pour dire si on PEUT obtenir le resultat.",
-  icon: "🎯",
+  icon: "完",
 
   sections: [
     {

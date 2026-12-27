@@ -8,7 +8,7 @@ export const unit12: CourseUnit = {
   chapter: 2,
   description:
     "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité vous demandez et vous comprenez où se trouve quelque chose dans une gare japonaise.",
-  icon: "📍",
+  icon: "所",
 
   sections: [
     {

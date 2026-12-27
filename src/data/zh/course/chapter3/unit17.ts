@@ -8,7 +8,7 @@ export const unit17: CourseUnit = {
   chapter: 3,
   description:
     "Apprenez le vocabulaire et les structures pour chercher un appartement, visiter un logement et comprendre les spécificités du marché locatif taiwanais.",
-  icon: "🏠",
+  icon: "租",
 
   sections: [
     {

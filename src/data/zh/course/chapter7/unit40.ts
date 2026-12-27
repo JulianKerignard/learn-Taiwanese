@@ -8,7 +8,7 @@ export const unit40: CourseUnit = {
   chapter: 8,
   description:
     "Examen final renforcé couvrant l'intégralité du parcours. 25 exercices difficiles pour certifier ton niveau TOCFL Band A.",
-  icon: "🎓",
+  icon: "畢",
 
   sections: [
     {

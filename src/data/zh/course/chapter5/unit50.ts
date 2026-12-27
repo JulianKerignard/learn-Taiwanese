@@ -8,7 +8,7 @@ export const unit50: CourseUnit = {
   chapter: 5,
   description:
     "Révision complète de la grammaire et du vocabulaire du niveau HSK 2",
-  icon: "🏆",
+  icon: "複",
 
   sections: [
     {

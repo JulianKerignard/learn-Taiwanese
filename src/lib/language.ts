@@ -12,15 +12,58 @@ export type LanguageSegment = (typeof LANGUAGE_SEGMENTS)[number];
 /** Directory name under src/data and public/audio. */
 export type LanguageCode = "zh" | "ja";
 
+/**
+ * A word printed in the practice squares of a heading: its characters, and the
+ * reading of each one (furigana or zhuyin, empty for a kana).
+ */
+export interface Sign {
+  text: string;
+  readings: string[];
+}
+
+/** Everything the navigation can name. One word of the language stands for each. */
+export type SignKey =
+  | "path"
+  | "lessons"
+  | "kana"
+  | "kanji"
+  | "phonology"
+  | "revision"
+  | "reading"
+  | "games"
+  | "tests"
+  | "funfacts"
+  | "dictionary"
+  | "progress";
+
+/** The entries of the main navigation, each shown with one character in place of an icon. */
+export type FamilyKey = "home" | "learn" | "review" | "practice" | "dictionary" | "progress";
+
 export interface LanguageConfig {
   segment: LanguageSegment;
   code: LanguageCode;
 
-  /** Shown in the language switcher and the page title. */
+  /** Shown in the page title. */
   name: string;
+  /** On the tab that switches editions, beside `glyph`. */
+  shortName: string;
   /** The language written in itself. */
   nameNative: string;
-  flag: string;
+  /** The character that stands for the edition. */
+  glyph: string;
+
+  /** The word for each section, printed in its heading. */
+  signs: Record<SignKey, Sign>;
+  /** The character for each entry of the navigation. */
+  navGlyphs: Record<FamilyKey, string>;
+  /** What a teacher of the country stamps or writes on a page of homework. */
+  marks: {
+    /** The seal of a day's work: 済 (done), 閱 (read by the teacher). */
+    stamp: string;
+    /** The mark of a faultless copy, drawn as a flower in Japan, written 甲上 in Taiwan. */
+    top: "hanamaru" | "甲上";
+    topMeaning: string;
+  };
 
   /** `lang` attribute for content in this language. The UI stays French. */
   contentLang: string;
@@ -84,8 +127,29 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
     segment: "taiwan",
     code: "zh",
     name: "Mandarin taïwanais",
+    shortName: "Mandarin",
     nameNative: "中文",
-    flag: "🇹🇼",
+    glyph: "中",
+    signs: {
+      path: { text: "學習", readings: ["ㄒㄩㄝˊ", "ㄒㄧˊ"] },
+      lessons: { text: "生活", readings: ["ㄕㄥ", "ㄏㄨㄛˊ"] },
+      kana: { text: "注音", readings: ["ㄓㄨˋ", "ㄧㄣ"] },
+      kanji: { text: "漢字", readings: ["ㄏㄢˋ", "ㄗˋ"] },
+      phonology: { text: "聲調", readings: ["ㄕㄥ", "ㄉㄧㄠˋ"] },
+      revision: { text: "複習", readings: ["ㄈㄨˋ", "ㄒㄧˊ"] },
+      reading: { text: "閱讀", readings: ["ㄩㄝˋ", "ㄉㄨˊ"] },
+      games: { text: "遊戲", readings: ["ㄧㄡˊ", "ㄒㄧˋ"] },
+      tests: { text: "考試", readings: ["ㄎㄠˇ", "ㄕˋ"] },
+      funfacts: { text: "趣聞", readings: ["ㄑㄩˋ", "ㄨㄣˊ"] },
+      dictionary: { text: "字典", readings: ["ㄗˋ", "ㄉㄧㄢˇ"] },
+      progress: { text: "成績", readings: ["ㄔㄥˊ", "ㄐㄧ"] },
+    },
+    navGlyphs: { home: "家", learn: "學", review: "複", practice: "練", dictionary: "典", progress: "績" },
+    marks: {
+      stamp: "閱",
+      top: "甲上",
+      topMeaning: "la meilleure note des instituteurs taïwanais",
+    },
     contentLang: "zh-Hant-TW",
     storagePrefix: "taiwan",
     tts: {
@@ -112,8 +176,29 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
     segment: "japon",
     code: "ja",
     name: "Japonais",
+    shortName: "Japonais",
     nameNative: "日本語",
-    flag: "🇯🇵",
+    glyph: "日",
+    signs: {
+      path: { text: "学習", readings: ["がく", "しゅう"] },
+      lessons: { text: "生活", readings: ["せい", "かつ"] },
+      kana: { text: "かな", readings: ["", ""] },
+      kanji: { text: "漢字", readings: ["かん", "じ"] },
+      phonology: { text: "高低", readings: ["こう", "てい"] },
+      revision: { text: "復習", readings: ["ふく", "しゅう"] },
+      reading: { text: "読書", readings: ["どく", "しょ"] },
+      games: { text: "遊び", readings: ["あそ", ""] },
+      tests: { text: "試験", readings: ["し", "けん"] },
+      funfacts: { text: "雑学", readings: ["ざつ", "がく"] },
+      dictionary: { text: "辞書", readings: ["じ", "しょ"] },
+      progress: { text: "成績", readings: ["せい", "せき"] },
+    },
+    navGlyphs: { home: "家", learn: "学", review: "復", practice: "練", dictionary: "辞", progress: "績" },
+    marks: {
+      stamp: "済",
+      top: "hanamaru",
+      topMeaning: "la fleur que les instituteurs japonais dessinent sur une copie parfaite",
+    },
     contentLang: "ja",
     storagePrefix: "japon",
     tts: {
@@ -191,6 +276,11 @@ export function levelName(language: LanguageConfig, level: number): string {
   return language.levels.ascending
     ? `${language.levels.code} ${level}`
     : `${language.levels.code} N${level}`;
+}
+
+/** "HSK 1", "N5": where the page has already said which exam it is about. */
+export function levelShortName(language: LanguageConfig, level: number): string {
+  return language.levels.ascending ? `${language.levels.code} ${level}` : `N${level}`;
 }
 
 /**

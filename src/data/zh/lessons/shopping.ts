@@ -204,7 +204,7 @@ const shoppingLesson: Lesson = {
   titleNative: "購物",
   description:
     "Apprenez à négocier, payer et faire vos achats dans les marchés et magasins taiwanais.",
-  icon: "🛍️",
+  icon: "買",
   category: "daily",
   order: 5,
   sections,

@@ -1,17 +1,13 @@
 "use client";
 
-import { useState, useCallback, useEffect, useMemo, useRef } from "react";
-import {
-  CheckCircle2,
-  RotateCcw,
-  Sparkles,
-  BookOpen,
-  Trophy,
-  Flame,
-  Zap,
-} from "lucide-react";
+import { useState, useCallback, useEffect, useMemo, useRef, type ReactNode } from "react";
 import Link from "next/link";
+import AudioButton from "./AudioButton";
 import Flashcard from "./Flashcard";
+import PageHead from "./PageHead";
+import RubyText from "./RubyText";
+import SittingHead from "./SittingHead";
+import { ScoreMark, Stamp, TopMark } from "./RedPen";
 import { isNewCard } from "@/lib/cards";
 import { composeSession, gradeCard } from "@/lib/fsrs";
 import { calculateXP, checkAchievements, getLevelFromTotalXP, getStreakMultiplier, recordXpEvent } from "@/lib/gamification";
@@ -26,7 +22,7 @@ import {
 import { localDayKey, shuffleArray } from "@/lib/utils";
 import { prefetchSpeech } from "@/lib/tts";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { readSettings, usesFurigana } from "@/lib/display";
+import { cardSegments, readSettings, usesFurigana } from "@/lib/display";
 import { useClientState } from "@/lib/use-client-state";
 import type { SM2Card, SM2Grade, ReviewMode, SessionResult, Achievement } from "@/types";
 
@@ -52,6 +48,8 @@ function shuffleForDistractors(cards: SM2Card[], current: SM2Card): SM2Card[] {
 
 interface ReviewSessionProps {
   lang: LanguageSegment;
+  /** What is being reviewed: "Toutes les cartes", a unit, a theme. */
+  title: string;
   cardFilter?: (cards: SM2Card[]) => SM2Card[];
 }
 
@@ -95,7 +93,9 @@ function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
   };
 }
 
-export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) {
+export default function ReviewSession({ lang, title, cardFilter }: ReviewSessionProps) {
+  const language = LANGUAGES[lang];
+  const { contentLang } = language;
   // Composed once, from localStorage, when the client takes over.
   const [{ allCards, queue, startTime, nextDue, waiting }, , loaded] = useClientState(
     () => composeSitting(cardFilter),
@@ -116,7 +116,8 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
   const [sessionXP, setSessionXP] = useState(0);
   const [reviewed, setReviewed] = useState(0);
   const [newLearned, setNewLearned] = useState(0);
-  const [allGradesGood, setAllGradesGood] = useState(true);
+  /** Graded "Oublié" or "Difficile": the corrections of the copy handed back. */
+  const [missed, setMissed] = useState<SM2Card[]>([]);
   const [newAchievements, setNewAchievements] = useState<Achievement[]>([]);
 
   const handleGrade = useCallback(
@@ -153,7 +154,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       // Track grade quality
       const isGoodOrEasy = grade >= 3;
       if (!isGoodOrEasy) {
-        setAllGradesGood(false);
+        setMissed((prev) => [...prev, card]);
       }
 
       // Update mode accuracy
@@ -174,7 +175,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       // Check achievements
       // A session is perfect once it is over, not after its first right answer.
       const isLast = currentIndex + 1 >= queue.length;
-      gamData.lastSessionPerfect = isLast && allGradesGood && isGoodOrEasy;
+      gamData.lastSessionPerfect = isLast && missed.length === 0 && isGoodOrEasy;
       const earned = checkAchievements(gamData);
       if (earned.length > 0) {
         gamData.achievements.push(...earned);
@@ -209,7 +210,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         setCurrentIndex((i) => i + 1);
       }
     },
-    [queue, startTime, currentIndex, reviewed, newLearned, sessionXP, modeAccuracy, allGradesGood, newAchievements]
+    [queue, startTime, currentIndex, reviewed, newLearned, sessionXP, modeAccuracy, missed, newAchievements]
   );
 
   // Hooks must run before any conditional return: the early exits below change
@@ -237,206 +238,198 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
   // Cards, but none due: not the same thing as having none.
   if (queue.length === 0 && allCards.length > 0) {
     return (
-      <div className="flex flex-col items-center gap-6 py-20 text-center">
-        <CheckCircle2 className="h-16 w-16 text-success" />
-        <h1 className="text-display font-bold text-stone-800">Tout est à jour !</h1>
-        <p className="max-w-md text-stone-500">
-          {waiting > 0
-            ? `Tu as vu tes nouvelles cartes du jour, ${waiting} attend${waiting > 1 ? "ent" : ""} encore. Le quota se règle dans la page Progression.`
-            : `${allCards.length > 1 ? `Tes ${allCards.length} cartes sont révisées` : "Ta carte est révisée"} pour aujourd'hui.`}{" "}
-          Prochaine révision : {nextDue}.
-        </p>
-        <Link href={langHref(lang, "/path")} className="btn-primary">
-          Continuer le parcours
-        </Link>
-      </div>
+      <Nothing lang={lang} title="Tout est à jour" href="/path" action="Continuer le parcours">
+        {waiting > 0
+          ? `Tu as vu tes nouvelles cartes du jour, ${waiting} attend${waiting > 1 ? "ent" : ""} encore. Leur nombre par jour se règle dans Progression.`
+          : `${allCards.length > 1 ? `Tes ${allCards.length} cartes sont révisées` : "Ta carte est révisée"} pour aujourd’hui.`}{" "}
+        Prochaine révision : {nextDue}.
+      </Nothing>
     );
   }
 
-  // No cards
   if (queue.length === 0) {
     return (
-      <div className="flex flex-col items-center gap-6 py-20 text-center">
-        <BookOpen className="h-16 w-16 text-stone-300" />
-        <h1 className="text-display font-bold text-stone-800">Rien à réviser !</h1>
-        <p className="max-w-md text-stone-500">
-          Il n&apos;y a pas encore de carte ici. Ajoute du vocabulaire depuis une leçon ou une unité du
-          parcours pour commencer tes révisions.
-        </p>
-        <Link href={langHref(lang, "/lessons")} className="btn-primary gap-2">
-          <BookOpen className="h-4 w-4" />
-          Voir les leçons
-        </Link>
+      <Nothing lang={lang} title="Rien à réviser" href="/lessons" action="Voir les thèmes">
+        Il n’y a pas encore de carte ici. Ajoute du vocabulaire depuis un thème ou une unité du parcours : il reviendra
+        au bon moment.
+      </Nothing>
+    );
+  }
+
+  if (sessionDone && sessionResult) {
+    return (
+      <div ref={stageRef} tabIndex={-1} className="focus-visible:outline-none">
+        <Copy lang={lang} result={sessionResult} missed={missed} achievements={newAchievements} />
       </div>
     );
   }
 
-  // Session complete
-  if (sessionDone && sessionResult) {
-    const gamData = getGamification();
-    const levelInfo = getLevelFromTotalXP(gamData.totalXP);
-    const streakMult = getStreakMultiplier(gamData.currentStreak);
-    const minutes = Math.floor(sessionResult.timeSpent / 60);
-    const seconds = sessionResult.timeSpent % 60;
-
-    return (
+  return (
+    <>
+      <SittingHead
+        title={title}
+        exit={langHref(lang, "/revision")}
+        written={queue.slice(0, currentIndex).map((c) => [...c.front][0])}
+        total={queue.length}
+        lang={contentLang}
+      />
       <div
         ref={stageRef}
         tabIndex={-1}
-        className="w-full mx-auto flex max-w-md scroll-mt-20 flex-col items-center gap-6 py-12 focus-visible:outline-none"
+        className="page scroll-mt-4 pb-40 focus-visible:outline-none md:pt-12"
+        // Focus lands here on each new card: Space turns it over.
+        onKeyDown={(e) => {
+          if (e.target !== e.currentTarget || (e.key !== " " && e.key !== "Enter")) return;
+          e.preventDefault();
+          e.currentTarget.querySelector<HTMLButtonElement>("[data-reveal]")?.click();
+        }}
       >
-        <CheckCircle2 className="h-16 w-16 text-success" />
-        <h1 className="text-display font-bold text-stone-800">Session terminée !</h1>
-
-        {/* XP and Level */}
-        <div className="w-full rounded-xl border border-stone-200 bg-gradient-to-r from-primary/5 to-accent/5 p-4">
-          <div className="flex items-center justify-between mb-2">
-            <div className="flex items-center gap-2">
-              <Zap className="h-5 w-5 text-primary" />
-              <span className="font-bold text-stone-800">+{sessionResult.xpEarned} XP</span>
-              {streakMult > 1 && (
-                <span className="text-xs text-primary">(x{streakMult})</span>
-              )}
-            </div>
-            <span className="text-sm font-medium text-stone-600">
-              Niveau {levelInfo.level}
-            </span>
-          </div>
-          <div className="h-2 w-full overflow-hidden rounded-full bg-stone-200">
-            <div
-              className="h-full rounded-full bg-primary transition-all"
-              style={{ width: `${levelInfo.progress * 100}%` }}
-            />
-          </div>
-          <p className="mt-1 text-xs text-stone-500 text-right">
-            {Math.round(levelInfo.currentLevelXP)}/{Math.round(levelInfo.currentLevelXP + levelInfo.xpToNextLevel)} XP
-          </p>
-        </div>
-
-        {/* Stats grid */}
-        <div className="grid w-full grid-cols-4 gap-3">
-          <div className="flex flex-col items-center gap-1 rounded-lg border border-stone-100 bg-white p-3">
-            <RotateCcw className="h-4 w-4 text-accent" />
-            <p className="text-lg font-bold text-stone-800">{sessionResult.reviewed}</p>
-            <p className="text-[10px] text-stone-500">Revues</p>
-          </div>
-          <div className="flex flex-col items-center gap-1 rounded-lg border border-stone-100 bg-white p-3">
-            <Sparkles className="h-4 w-4 text-warning" />
-            <p className="text-lg font-bold text-stone-800">{sessionResult.newLearned}</p>
-            <p className="text-[10px] text-stone-500">Nouvelles</p>
-          </div>
-          <div className="flex flex-col items-center gap-1 rounded-lg border border-stone-100 bg-white p-3">
-            <Flame className="h-4 w-4 text-danger" />
-            <p className="text-lg font-bold text-stone-800">{gamData.currentStreak}</p>
-            <p className="text-[10px] text-stone-500">Streak</p>
-          </div>
-          <div className="flex flex-col items-center gap-1 rounded-lg border border-stone-100 bg-white p-3">
-            <Trophy className="h-4 w-4 text-primary" />
-            <p className="text-lg font-bold text-stone-800">
-              {minutes > 0 ? `${minutes}m` : ""}{seconds}s
-            </p>
-            <p className="text-[10px] text-stone-500">Temps</p>
-          </div>
-        </div>
-
-        {/* Accuracy per mode */}
-        <div className="w-full rounded-xl border border-stone-100 bg-white p-4">
-          <h3 className="text-sm font-bold text-stone-700 mb-3">Précision par mode</h3>
-          <div className="space-y-2">
-            {(["recognize", "recall", "listening", "writing"] as ReviewMode[]).map((m) => {
-              const data = sessionResult.accuracy[m];
-              if (data.total === 0) return null;
-              const pct = Math.round((data.correct / data.total) * 100);
-              const label = {
-                recognize: "Reconnaissance",
-                recall: "Rappel",
-                listening: "Écoute",
-                writing: "Écriture",
-              }[m];
-
-              return (
-                <div key={m} className="flex items-center gap-3">
-                  <span className="w-28 text-xs text-stone-600">{label}</span>
-                  <div className="flex-1 h-2 rounded-full bg-stone-100 overflow-hidden">
-                    <div
-                      className="h-full rounded-full bg-primary transition-all"
-                      style={{ width: `${pct}%` }}
-                    />
-                  </div>
-                  <span className="text-xs font-medium text-stone-700 w-10 text-right">{pct}%</span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* New achievements */}
-        {newAchievements.length > 0 && (
-          <div className="w-full rounded-xl border border-warning/30 bg-warning/5 p-4">
-            <h3 className="text-sm font-bold text-warning-ink mb-2 flex items-center gap-1">
-              <Trophy className="h-4 w-4" />
-              Nouveau(x) succès !
-            </h3>
-            <div className="space-y-1">
-              {newAchievements.map((a) => (
-                <p key={a.id} className="text-sm text-stone-700">
-                  <span className="font-medium">{a.name}</span> - {a.description}
-                </p>
-              ))}
-            </div>
-          </div>
-        )}
-
-        <div className="flex gap-3">
-          <Link href={langHref(lang)} className="btn-secondary">
-            Accueil
-          </Link>
-          <Link href={langHref(lang, "/lessons")} className="btn-primary">
-            Continuer à apprendre
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  // Active session
-  const mode = pickMode(currentIndex);
-
-  return (
-    <div
-      ref={stageRef}
-      tabIndex={-1}
-      className="w-full mx-auto flex max-w-lg scroll-mt-20 flex-col gap-6 focus-visible:outline-none"
-    >
-      <div>
-        <h1 className="text-display font-bold text-stone-900">Révision</h1>
-        <p className="text-sm text-stone-500">
-          Carte {currentIndex + 1} sur {queue.length}
-        </p>
-      </div>
-
-      <div className="h-1.5 w-full overflow-hidden rounded-full bg-stone-100">
-        <div
-          className="h-full rounded-full bg-primary transition-all duration-300"
-          style={{
-            width: `${((currentIndex + 1) / queue.length) * 100}%`,
-          }}
+        <Flashcard
+          card={card}
+          mode={pickMode(currentIndex)}
+          onGrade={handleGrade}
+          furigana={usesFurigana(language)}
+          distractors={distractors}
         />
       </div>
+    </>
+  );
+}
 
-      <Flashcard
-        card={card}
-        mode={mode}
-        onGrade={handleGrade}
-        furigana={usesFurigana(LANGUAGES[lang])}
-        distractors={distractors}
-      />
-
-      <div className="flex justify-center gap-4 text-xs text-stone-400">
-        <span>Revues : {reviewed}</span>
-        <span>Nouvelles : {newLearned}</span>
-        <span>XP : +{sessionXP}</span>
+function Nothing({
+  lang,
+  title,
+  href,
+  action,
+  children,
+}: {
+  lang: LanguageSegment;
+  title: string;
+  href: string;
+  action: string;
+  children: ReactNode;
+}) {
+  return (
+    <>
+      <PageHead lang={lang} title={title} sign="revision" />
+      <div className="page">
+        <p className="max-w-[58ch]">{children}</p>
+        <Link href={langHref(lang, href)} className="btn-primary mt-6">
+          {action}
+        </Link>
       </div>
-    </div>
+    </>
+  );
+}
+
+const MODE_LABELS: Record<ReviewMode, string> = {
+  recognize: "Comprendre",
+  recall: "Retrouver l’écriture",
+  listening: "Reconnaître à l’oreille",
+  writing: "Écrire",
+};
+
+/** The sitting, handed back marked: the grade in red, then the corrections. */
+function Copy({
+  lang,
+  result,
+  missed,
+  achievements,
+}: {
+  lang: LanguageSegment;
+  result: SessionResult;
+  missed: SM2Card[];
+  achievements: Achievement[];
+}) {
+  const language = LANGUAGES[lang];
+  const { contentLang } = language;
+  const gamification = getGamification();
+  const level = getLevelFromTotalXP(gamification.totalXP);
+  const multiplier = getStreakMultiplier(gamification.currentStreak);
+  const minutes = Math.floor(result.timeSpent / 60);
+  const good = result.reviewed - missed.length;
+
+  const lines: [string, string][] = [
+    ...REVIEW_MODES.filter((mode) => result.accuracy[mode].total > 0).map((mode): [string, string] => [
+      MODE_LABELS[mode],
+      `${result.accuracy[mode].correct} / ${result.accuracy[mode].total}`,
+    ]),
+    ["Mots nouveaux", String(result.newLearned)],
+    ["Temps", `${minutes > 0 ? `${minutes} min ` : ""}${result.timeSpent % 60} s`],
+    [multiplier > 1 ? `Points (× ${String(multiplier).replace(".", ",")} pour ta série)` : "Points", `+${result.xpEarned}`],
+    [`Niveau ${level.level}`, `encore ${Math.round(level.xpToNextLevel)} points`],
+  ];
+
+  return (
+    <>
+      <PageHead lang={lang} title="Révision terminée" sign="revision" />
+      <div className="page">
+        <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
+          <div className="flex flex-col items-start gap-8">
+            {missed.length === 0 ? (
+              <TopMark language={language} />
+            ) : (
+              <ScoreMark value={good} total={result.reviewed} lang={contentLang} />
+            )}
+            <div className="flex items-center gap-4">
+              <Stamp char={language.marks.stamp} lang={contentLang} size="3.5rem" fresh />
+              <p>
+                <strong className="block">Journée tamponnée</strong>
+                {gamification.currentStreak > 1 ? `${gamification.currentStreak} jours d’affilée` : "Reviens demain pour le suivant"}
+              </p>
+            </div>
+            <Link href={langHref(lang)} className="btn-primary">
+              Retour à l’accueil
+            </Link>
+          </div>
+          <dl className="ruled self-start">
+            {lines.map(([label, value]) => (
+              <div key={label} className="flex justify-between gap-6 py-3">
+                <dt>{label}</dt>
+                <dd className="font-bold tabular-nums">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        {achievements.length > 0 && (
+          <section className="mt-14">
+            <h2 className="mb-3 text-xl md:text-2xl">{achievements.length > 1 ? "Nouveaux succès" : "Nouveau succès"}</h2>
+            <ul className="ruled">
+              {achievements.map((achievement) => (
+                <li key={achievement.id} className="py-3">
+                  <strong>{achievement.name}</strong>
+                  <span className="block text-sm text-soft">{achievement.description}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {missed.length > 0 && (
+          <section className="mt-14">
+            <h2 className="mb-3 text-xl md:text-2xl">{missed.length > 1 ? "Les mots à reprendre" : "Le mot à reprendre"}</h2>
+            <ul className="ruled">
+              {missed.map((card) => (
+                <li key={card.id} className="flex items-center gap-4 py-3">
+                  <AudioButton text={card.front} />
+                  <span className="min-w-0 flex-1 md:grid md:grid-cols-2 md:items-center md:gap-8">
+                    <span className="chinese block text-2xl leading-relaxed">
+                      <RubyText
+                        native={card.front}
+                        romanization={card.romanization}
+                        segments={usesFurigana(language) ? cardSegments(card) : null}
+                        showReading
+                      />
+                    </span>
+                    <span className="block">{card.back}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </>
   );
 }

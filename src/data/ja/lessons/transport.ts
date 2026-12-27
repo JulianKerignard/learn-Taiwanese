@@ -7,7 +7,7 @@ export const transport: Lesson = {
   titleNative: "でかけることば",
   description:
     "Réserver une place dans un shinkansen, comprendre un plan de lignes, indiquer une direction à un chauffeur de taxi et ne pas rater le dernier train.",
-  icon: "🚄",
+  icon: "駅",
   category: "daily",
   order: 4,
 

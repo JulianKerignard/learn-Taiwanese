@@ -8,7 +8,7 @@ export const unit52: CourseUnit = {
   chapter: 1,
   description:
     "Apprendre les couleurs, décrire des personnes et des objets avec des adjectifs de base",
-  icon: "🎨",
+  icon: "色",
 
   sections: [
     {

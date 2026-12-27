@@ -7,7 +7,7 @@ export const social: Lesson = {
   titleNative: "ひととのつきあい",
   description:
     "Parler de sa famille, échanger une carte de visite, accepter une invitation au izakaya et comprendre ce que cache un « ちょっと… ». Le japonais des relations.",
-  icon: "🍻",
+  icon: "友",
   category: "social",
   order: 7,
 

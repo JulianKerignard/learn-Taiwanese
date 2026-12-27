@@ -5,19 +5,15 @@ import { LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/
 import { cn } from "@/lib/cn";
 import IntentLink from "@/components/IntentLink";
 
-/**
- * Sélecteur d'édition 🇹🇼 / 🇯🇵.
- *
- * Chaque bouton mène à la même page dans l'autre édition : seul le premier
- * segment du chemin change. Les deux corpus ne couvrent pas les mêmes unités ni
- * les mêmes leçons, donc une route qui n'a pas d'équivalent (une unité, une
- * leçon, un test, la page de phonologie qui diffère en nature) renvoie vers la
- * racine de l'autre édition plutôt que vers une URL morte.
- */
-
 /** Routes whose remaining segments name a corpus entry, not a shared view. */
 const CORPUS_ROUTES = new Set(["path", "lessons", "tests", "revision"]);
 
+/**
+ * The same page in the other edition: only the first segment changes. The two
+ * corpora do not cover the same units or lessons, so a route without a
+ * counterpart (a unit, a lesson, a test, a course one edition does not have)
+ * leads to its section or to the edition's home rather than to a dead URL.
+ */
 export function swapSegment(pathname: string | null, target: LanguageSegment): string {
   const segments = (pathname ?? "").split("/").filter(Boolean);
   const [first, ...rest] = segments;
@@ -52,36 +48,36 @@ export function swapSegment(pathname: string | null, target: LanguageSegment): s
   return langHref(target, rest.length ? `/${rest.join("/")}` : "/");
 }
 
-export default function LanguageSwitcher() {
+/**
+ * The two languages, named, on every page: index tabs, each in the colour of
+ * its book. The open one leads home, the other to the same page over there.
+ */
+export default function EditionTabs({ lang }: { lang: LanguageSegment }) {
   const pathname = usePathname();
-  const current = (pathname ?? "").split("/").filter(Boolean)[0];
-
   return (
-    <div
-      className="flex items-center rounded-lg border border-stone-200 p-0.5"
-      role="group"
-      aria-label="Choisir la langue"
-    >
+    <nav aria-label="Langue à apprendre" className="flex shrink-0 items-end gap-1 self-end">
       {LANGUAGE_SEGMENTS.map((segment) => {
-        const lang = LANGUAGES[segment];
-        const active = current === segment;
+        const edition = LANGUAGES[segment];
+        const active = segment === lang;
         return (
           <IntentLink
             key={segment}
-            href={swapSegment(pathname, segment)}
-            title={lang.name}
+            href={active ? langHref(segment) : swapSegment(pathname, segment)}
+            data-edition={edition.code}
             aria-current={active ? "true" : undefined}
+            aria-label={active ? `${edition.name}, accueil` : `Passer au ${edition.name.toLowerCase()}`}
             className={cn(
-              "tap-target flex h-8 w-10 items-center justify-center rounded-md text-base leading-none transition-colors hover:bg-stone-100 xl:w-9",
-              active ? "bg-stone-900 text-white" : "text-stone-400"
+              "flex min-h-11 items-center gap-1.5 rounded-t-md px-3 text-sm font-semibold transition-colors",
+              active ? "bg-spot text-white" : "text-soft hover:bg-wash hover:text-spot-ink"
             )}
           >
-            <span role="img" aria-label={lang.name}>
-              {lang.flag}
+            <span aria-hidden="true" className="chinese text-xl leading-none">
+              {edition.glyph}
             </span>
+            {edition.shortName}
           </IntentLink>
         );
       })}
-    </div>
+    </nav>
   );
 }

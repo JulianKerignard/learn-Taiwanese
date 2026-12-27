@@ -8,7 +8,7 @@ export const unit09: CourseUnit = {
   chapter: 2,
   description:
     "Commandez à manger, découvrez la cuisine taiwanaise incontournable et survivez aux marchés de nuit.",
-  icon: "🍜",
+  icon: "餐",
 
   sections: [
     {

@@ -7,7 +7,7 @@ export const shopping: Lesson = {
   titleNative: "かいもののことば",
   description:
     "Demander un prix, une taille ou une autre couleur, essayer un vêtement, payer et refuser le sac. Lire une étiquette taxe comprise et profiter de la détaxe sans se tromper.",
-  icon: "🛍️",
+  icon: "買",
   category: "daily",
   order: 5,
 

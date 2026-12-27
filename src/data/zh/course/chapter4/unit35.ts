@@ -8,7 +8,7 @@ export const unit35: CourseUnit = {
   chapter: 4,
   description:
     "Lecture guidée de textes authentiques simplifiés : messages LINE, annonces de colocation, posts Instagram et emails professionnels.",
-  icon: "📖",
+  icon: "讀",
 
   sections: [
     {

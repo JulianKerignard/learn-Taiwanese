@@ -8,7 +8,7 @@ export const unit51: CourseUnit = {
   chapter: 1,
   description:
     "Vérifie ta maîtrise des tons, de la prononciation, des nombres, des classificateurs et des premières structures grammaticales.",
-  icon: "🏁",
+  icon: "檢",
 
   sections: [
     {

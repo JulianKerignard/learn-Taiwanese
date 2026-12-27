@@ -8,7 +8,7 @@ export const unit30: CourseUnit = {
   chapter: 7,
   description:
     "Examen final couvrant l'ensemble du parcours : tons, classificateurs, particules aspectuelles, grammaire et vocabulaire. Prêt pour le TOCFL Level 1 !",
-  icon: "🎓",
+  icon: "考",
 
   sections: [
     {

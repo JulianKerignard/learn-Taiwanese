@@ -1,97 +1,144 @@
 @import "tailwindcss";
 
-@theme {
-  --color-primary: #e11d48;
-  --color-primary-light: #fb7185;
-  --color-primary-dark: #be123c;
-  --color-surface: #fafaf9;
-  --color-accent: #0ea5e9;
-  --color-success: #22c55e;
-  --color-warning: #f59e0b;
-  --color-danger: #ef4444;
+/* The exercise book.
+ *
+ * Every page is printed in two inks, black and the edition's colour (blue for
+ * Japanese, green for Taiwan, the two classic colours of squared exercise
+ * books), and corrected with one red pen. DESIGN.md explains how to use this.
+ *
+ * `inline`: the utilities carry var(--spot) itself, resolved where they are
+ * used, because the edition is only known from [data-lang] downwards. */
+@theme inline {
+  --color-ink: #15171c;
+  --color-soft: #555b66;
+  --color-spot: var(--spot);
+  --color-spot-ink: var(--spot-ink);
+  --color-rule: var(--rule);
+  --color-wash: var(--wash);
 
-  /* Tailwind's stone-400 is 2.5:1 on white and stone-500 drops under 4.5:1 on
-     every tint, yet both carry real text here: breadcrumbs, counters, glosses.
-     Darkened just enough to clear 4.5:1 on white, surface and stone-100, and
-     for stone-500 on the 10% tints too. */
-  --color-stone-400: #766f6a;
-  --color-stone-500: #68615c;
-
-  /* Every tint above is a surface, not a text colour: at 10% over white none of
-     them clears 3:1. The paired -ink value is the only one allowed on the tint,
-     and each clears 6.4:1 there. */
-  --color-accent-ink: #075985;
-  --color-success-ink: #166534;
-  --color-warning-ink: #92400e;
-
-  /* One hue per HSK level, declared once and carried by the level data itself
-     (HSKLevel.color). Each clears 4.5:1 both as text on white and as the ground
-     under white text, so the same token serves the badge and the label. */
-  --color-hsk-1: #0f766e;
-  --color-hsk-2: #0369a1;
-  --color-hsk-3: #6d28d9;
-  --color-hsk-4: #be123c;
-  /* Same hues for JLPT, easiest first (N5 → N2). The level data has always
-     used bg-n5 … bg-n2, but the tokens were never declared: the badges came
-     out white on white. */
-  --color-n5: #0f766e;
-  --color-n4: #0369a1;
-  --color-n3: #6d28d9;
-  --color-n2: #be123c;
+  /* The teacher's pen: marks, stamps, wrong answers. Never decoration. */
+  --color-pen: #c62a1b;
+  --color-pen-wash: #fdefec;
+  --color-ok: #12773c;
+  --color-ok-wash: #e8f5ec;
 
   /* Tone colours are pedagogical, not semantic: they must stay distinct from
-     --color-success / --color-danger so a tone is never read as a verdict.
-     Each clears 4.5:1 on white and on the -50 ground of its own card. */
-  --color-tone-1: #c81e1e;
-  --color-tone-2: #b45309;
-  --color-tone-3: #15803d;
-  --color-tone-4: #2563eb;
-  --color-tone-neutral: #78716c;
+     --color-ok / --color-pen so a tone is never read as a verdict. Each clears
+     4.5:1 on white and on the wash. */
+  --color-tone-1: #b3202c;
+  --color-tone-2: #a85505;
+  --color-tone-3: #15764a;
+  --color-tone-4: #2453c9;
+  --color-tone-neutral: #6b6f78;
 
-  /* One value per hierarchical rank so h1/h2/h3 cannot drift page to page.
-     The scale carries weight through font-medium and font-bold only. */
-  --text-display: 1.875rem;
-  --text-display--line-height: 2.25rem;
-  --text-title: 1.25rem;
-  --text-title--line-height: 1.75rem;
-  --text-subtitle: 1.125rem;
-  --text-subtitle--line-height: 1.75rem;
+  /* Nothing is set below 13px, and running text is 17px. */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.55;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.4;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 1.2;
+  --text-2xl: 1.875rem;
+  --text-2xl--line-height: 1.12;
+  --text-3xl: 2.375rem;
+  --text-3xl--line-height: 1.06;
+  --text-4xl: 3.25rem;
+  --text-4xl--line-height: 1.02;
 
-  /* --font-noto-accents and --font-noto-latin are injected by next/font in
-     layout.tsx. The Latin faces come first for the French UI; CJK characters
-     fall through to the edition's face, whose rules only the pages of that
-     edition load (src/fonts/EditionFont.tsx) under these family names. */
-  --font-noto-tc: "Noto Sans TC", "Noto Sans TC Fallback";
-  --font-noto-jp: "Noto Sans JP", "Noto Sans JP Fallback";
-  --font-sans: var(--font-noto-accents), var(--font-noto-latin), var(--font-noto-tc), ui-sans-serif,
-    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-cjk: var(--font-noto-tc), "PingFang TC", "Microsoft JhengHei", sans-serif;
+  /* Paper is cut square. */
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+
+  /* --font-archivo is injected by next/font in the root layout. French comes
+     first; the characters fall through to the edition's face, whose rules only
+     the pages of that edition load (src/fonts/EditionFont.tsx). */
+  --font-sans: var(--font-archivo), var(--font-pen), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-cjk: var(--font-pen), sans-serif;
 }
 
 @layer base {
+  /* --font-pen is the school hand each country teaches children to copy, so
+     the shapes on screen are the shapes to write: Iansui follows the strokes of
+     Taiwan's Ministry of Education, Klee One those of Japanese textbooks. */
+  /* data-edition alone: the colours of an edition, without its handwriting
+     (a link to the other one, which only loads the face it is read in). */
+  :root,
+  [data-lang="zh"],
+  [data-edition="zh"] {
+    --spot: #00744c;
+    --spot-ink: #004d32;
+    --rule: #b5d8c9;
+    --wash: #edf6f2;
+  }
+
+  [data-lang="ja"],
+  [data-edition="ja"] {
+    --spot: #2348c4;
+    --spot-ink: #142d86;
+    --rule: #c4cef1;
+    --wash: #eff2fc;
+  }
+
+  :root,
+  [data-lang="zh"] {
+    --font-pen: "Iansui", "Iansui Fallback", "PingFang TC", "Microsoft JhengHei";
+    --pen-weight: 400;
+  }
+
+  [data-lang="ja"] {
+    --font-pen: "Klee One", "Klee One Fallback", "Hiragino Sans", "Yu Gothic", Meiryo;
+    --pen-weight: 600;
+  }
+
+  :root {
+    /* What the tab bar covers at the bottom of the screen. */
+    --bar: 0px;
+    --gutter: 1.25rem;
+    @variant md {
+      --gutter: 2rem;
+    }
+  }
+
   body {
-    font-family: var(--font-sans);
-    @apply bg-surface text-stone-900 antialiased;
+    @apply bg-white font-sans text-base text-ink antialiased;
     /* Where hyphens-auto is on, cut only the words too long for a narrow tile. */
     hyphenate-limit-chars: 14 6 5;
   }
 
-  /* Name kept from the Mandarin-only era; it marks text in the language being
-     learned, whichever edition renders it. */
-  .chinese {
-    font-family: var(--font-cjk);
+  :root:has(.tab-bar) {
+    @media (width < 64rem) {
+      --bar: calc(4rem + env(safe-area-inset-bottom));
+    }
   }
 
-  /* Noto Sans TC draws shared kanji in their Traditional Chinese forms — 直, 令,
-     海 and some 600 others differ from the shapes a Japanese learner must
-     memorise, so the face has to follow the edition. */
-  [data-lang="ja"] {
-    --font-cjk: var(--font-noto-jp), "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
-    /* Kana and kanji outside a .chinese element fall through the UI stack too:
-       in this edition they must land on the Japanese face, not the TC one. */
-    --font-sans: var(--font-noto-accents), var(--font-noto-latin), var(--font-noto-jp),
-      ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  [data-lang] {
     font-family: var(--font-sans);
+    /* The handwritten faces come in one weight, and none is slanted. */
+    font-synthesis: none;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 750;
+    font-stretch: 88%;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+
+  /* Text in the language being learned, whichever edition renders it (the name
+     dates from the Mandarin-only era). One weight exists: never embolden it. */
+  .chinese {
+    font-family: var(--font-cjk);
+    font-weight: var(--pen-weight);
+    font-stretch: 100%;
+    letter-spacing: 0;
   }
 
   ruby {
@@ -108,42 +155,206 @@
     flex-shrink: 0;
   }
 
-  /* Zhuyin is set vertically to the right of its character, the layout every
-     Taiwanese textbook uses. Only Firefox implements inter-character today;
-     elsewhere it falls back to ruby above, which is still correct. */
-  .ruby-reading {
-    ruby-position: inter-character;
+  ::selection {
+    background: color-mix(in oklab, var(--spot) 22%, transparent);
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-primary);
+    outline: 3px solid var(--spot);
     outline-offset: 2px;
   }
 }
 
 @layer components {
-  .card {
-    @apply rounded-xl border border-stone-200 bg-white p-6 shadow-sm transition-shadow hover:shadow-md;
+  /* ── The page ─────────────────────────────────────────────── */
+
+  .page {
+    width: 100%;
+    max-width: calc(70rem + 2 * var(--gutter));
+    margin-inline: auto;
+    padding: 2rem var(--gutter) 5rem;
+    @variant md {
+      padding-block: 3rem 7rem;
+    }
+  }
+
+  /* A field of the edition's colour, ruled in practice squares from edge to
+     edge. Desktop: the squares are the ten columns of the page, so whatever is
+     --cell wide lands on them. Phone: --cols squares across the screen. */
+  .sheet {
+    --cols: 6;
+    --page: 100cqw;
+    --cell: calc(var(--page) / var(--cols));
+    container-type: inline-size;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    background: var(--spot);
+    color: #fff;
+    @variant md {
+      --cols: 10;
+      --page: min(70rem, 100cqw - 2 * var(--gutter));
+    }
+  }
+
+  .sheet ::selection {
+    background: rgb(255 255 255 / 0.3);
+  }
+
+  .sheet :focus-visible {
+    outline-color: #fff;
+  }
+
+  .sheet::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    /* Quieter on the left, where the title is set. */
+    background: linear-gradient(to right, rgb(255 255 255 / 0.16), rgb(255 255 255 / 0.34) 70%);
+    --square-origin: calc((100cqw - var(--page)) / 2) 0;
+  }
+
+  .sheet::before,
+  .squares > *::before {
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23000' vector-effect='non-scaling-stroke'%3E%3Cpath d='M0 0H100M0 0V100' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M50 3V100M3 50H100' stroke-opacity='.6' stroke-dasharray='3 4' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E")
+      var(--square-origin, 0 0) / var(--cell) var(--cell);
+  }
+
+  .sheet-in {
+    position: relative;
+    width: 100%;
+    max-width: 70rem;
+    margin-inline: auto;
+    @variant md {
+      width: var(--page);
+    }
+  }
+
+  /* ── Practice squares ─────────────────────────────────────── */
+
+  /* One character per square, with the dashed cross that shows where strokes
+     sit. The block is a container: the squares shrink so that a word always
+     fits on one line. --n is the number of characters, --size the largest cell. */
+  .squares-fit {
+    container-type: inline-size;
+    width: 100%;
+  }
+
+  .squares {
+    --cell: min(var(--size, 6rem), calc((100cqw - 2px) / var(--n, 1)));
+    display: inline-flex;
+    vertical-align: top;
+    border: solid var(--rule);
+    border-width: 0 1px 1px 0;
+  }
+
+  .squares > * {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: var(--cell);
+    height: var(--cell);
+    font-family: var(--font-cjk);
+    font-weight: var(--pen-weight);
+    font-size: calc(var(--cell) * 0.78);
+    line-height: 1;
+  }
+
+  .squares > *::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--rule);
+  }
+
+  /* Printed on a sheet, which already draws the squares. */
+  .squares-bare {
+    border: 0;
+  }
+
+  .squares-bare > *::before {
+    content: none;
+  }
+
+  /* A character and its reading in the narrow column to its right, the layout
+     of every squared exercise book in both countries. */
+  .square-read {
+    grid-template-columns: 1fr auto;
+    justify-items: center;
+    padding-inline: 4% 3%;
+    font-size: calc(var(--cell) * 0.66) !important;
+  }
+
+  /* ── Readings ─────────────────────────────────────────────── */
+
+  /* Zhuyin stands to the right of its character. Only Firefox lays ruby out
+     that way (inter-character), so the ruby box is a row here, everywhere. */
+  .ruby-reading {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: baseline;
+  }
+
+  .ruby-reading > rt {
+    padding: 0;
+  }
+
+  .zhuyin {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--font-cjk);
+    font-weight: var(--pen-weight);
+    line-height: 1;
+  }
+
+  .zhuyin > span:first-child {
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    line-height: 1;
+  }
+
+  /* The mark sits beside the last symbols, not under them. */
+  .zhuyin > span + span {
+    align-self: center;
+    margin-left: -0.18em;
+    margin-right: -0.2em;
+  }
+
+  /* ── Controls ─────────────────────────────────────────────── */
+
+  .btn,
+  .btn-primary,
+  .btn-secondary {
+    @apply inline-flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-md px-5 py-2 text-center text-base font-bold transition-colors disabled:cursor-default disabled:opacity-40;
   }
 
   .btn-primary {
-    @apply inline-flex min-h-10 items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary-dark;
+    @apply bg-spot text-white hover:bg-spot-ink;
   }
 
   .btn-secondary {
-    @apply inline-flex min-h-10 items-center justify-center rounded-lg border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 transition-colors hover:bg-stone-50;
+    @apply bg-white text-spot-ink ring-[1.5px] ring-spot ring-inset hover:bg-wash;
   }
 
-  .badge {
-    @apply inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-xs font-medium;
+  .sheet .btn-primary {
+    @apply bg-white text-spot-ink hover:bg-wash;
   }
 
-  /* A badge that filters is a control: it needs a finger-sized target. */
-  button.badge {
-    @apply min-h-10 px-3 sm:min-h-8;
+  .sheet .btn-secondary {
+    @apply bg-transparent text-white ring-white/70 hover:bg-white/15;
   }
 
-  /* Gives a line of text or a small icon that is a control a 40px tall target,
+  /* A link or a button set as text. */
+  .link {
+    @apply cursor-pointer font-semibold text-spot underline decoration-1 underline-offset-4 hover:text-spot-ink hover:decoration-2;
+  }
+
+  .field {
+    @apply min-h-12 w-full rounded-md border-[1.5px] border-soft bg-white px-3.5 text-base text-ink placeholder:text-soft focus-visible:border-spot;
+  }
+
+  /* Gives a line of text or a small icon that is a control a 44px tall target,
      without moving anything around it. */
   .tap-target {
     position: relative;
@@ -152,44 +363,18 @@
   .tap-target::after {
     content: "";
     position: absolute;
-    inset: calc(50% - 1.25rem) -0.25rem;
+    inset: calc(50% - 1.375rem) -0.25rem;
   }
 
-  /* A term is one line: CJK breaks anywhere, so 大丈夫 used to lose its last
-     character to a second line in a narrow card. Set --term-length to the number
-     of characters and the size follows the nearest @container (3rem is what the
-     audio button beside it takes). */
-  .term-display {
-    --term-size: 3rem;
-    font-family: var(--font-cjk);
-    font-size: clamp(1.5rem, (100cqi - 3rem) / var(--term-length, 1), var(--term-size));
-    @apply font-normal leading-none sm:[--term-size:3.75rem];
+  /* ── Lists ────────────────────────────────────────────────── */
+
+  /* Rows on ruled paper: what a list is here, instead of a grid of cards. */
+  .ruled > * {
+    border-bottom: 1px solid var(--rule);
   }
 
-  /* 田字格: the ruled square used to teach stroke placement in China and
-     Taiwan. Two gradients, no assets. */
-  .term-display--boxed {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 1.5em;
-    height: 1.5em;
-    border: 1px solid var(--color-stone-300, #d6d3d1);
-    border-radius: 0.375rem;
-    background-image:
-      repeating-linear-gradient(
-        to bottom,
-        var(--color-stone-300, #d6d3d1) 0 6px,
-        transparent 6px 12px
-      ),
-      repeating-linear-gradient(
-        to right,
-        var(--color-stone-300, #d6d3d1) 0 6px,
-        transparent 6px 12px
-      );
-    background-size: 1px 100%, 100% 1px;
-    background-position: center, center;
-    background-repeat: no-repeat, no-repeat;
+  .ruled > :first-child {
+    border-top: 1px solid var(--rule);
   }
 
   /* An item of a long list. Off screen, the browser skips its layout and, above
@@ -208,7 +393,29 @@
     content-visibility: visible;
   }
 
-  /* Visually hidden but exposed to assistive technology. */
+  /* ── Red pen ──────────────────────────────────────────────── */
+
+  @keyframes stamp {
+    from {
+      transform: rotate(var(--tilt, 0deg)) scale(1.7);
+      opacity: 0;
+    }
+  }
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  /* Paths carry pathLength="1". */
+  .drawn {
+    stroke-dasharray: 1;
+    animation: draw 900ms cubic-bezier(0.5, 0, 0.2, 1) backwards;
+  }
+
+  /* ── Accessibility ────────────────────────────────────────── */
+
   .sr-only {
     position: absolute;
     width: 1px;
@@ -227,13 +434,10 @@
     left: 0.5rem;
     top: -4rem;
     z-index: 100;
-    border-radius: 0.5rem;
-    background-color: var(--color-primary);
-    padding: 0.5rem 1rem;
-    font-size: 0.875rem;
-    font-weight: 500;
+    background-color: var(--color-ink);
+    padding: 0.75rem 1rem;
+    font-weight: 700;
     color: #fff;
-    transition: top 150ms ease-in-out;
   }
 
   .skip-link:focus {
@@ -241,17 +445,11 @@
   }
 }
 
-/* 3D flip animation for flashcards */
-.perspective-1000 {
-  perspective: 1000px;
-}
-
-.rotate-y-180 {
-  transform: rotateY(180deg);
-}
-
-.backface-hidden {
-  backface-visibility: hidden;
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -263,4 +461,68 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ── Names of the previous design ─────────────────────────────
+   Only what is still unconverted uses them. To be deleted with the last one. */
+@theme inline {
+  --color-primary: var(--spot);
+  --color-primary-light: var(--rule);
+  --color-primary-dark: var(--spot-ink);
+  --color-surface: #fff;
+  --color-accent: var(--spot);
+  --color-success: #12773c;
+  --color-warning: #a85505;
+  --color-danger: #c62a1b;
+  --color-accent-ink: var(--spot-ink);
+  --color-success-ink: #12773c;
+  --color-warning-ink: #8a4604;
+  --color-hsk-1: var(--spot);
+  --color-hsk-2: var(--spot);
+  --color-hsk-3: var(--spot);
+  --color-hsk-4: var(--spot);
+  --color-n5: var(--spot);
+  --color-n4: var(--spot);
+  --color-n3: var(--spot);
+  --color-n2: var(--spot);
+  --text-display: 2.375rem;
+  --text-display--line-height: 1.06;
+  --text-title: 1.5rem;
+  --text-title--line-height: 1.2;
+  --text-subtitle: 1.25rem;
+  --text-subtitle--line-height: 1.4;
+}
+
+@layer components {
+  /* An unconverted page is one block, with no heading sheet of its own. */
+  main > :only-child:not(.page, .sheet, :has(.sheet)) {
+    max-width: calc(70rem + 2 * var(--gutter));
+    margin-inline: auto;
+    padding: 2rem var(--gutter) 5rem;
+  }
+  .card {
+    @apply rounded-md border border-rule bg-white p-6;
+  }
+  .badge {
+    @apply inline-flex items-center whitespace-nowrap rounded-sm px-2 py-0.5 text-xs font-semibold;
+  }
+  button.badge {
+    @apply min-h-10 px-3;
+  }
+  .term-display {
+    --term-size: 3rem;
+    font-family: var(--font-cjk);
+    font-weight: var(--pen-weight);
+    font-size: clamp(1.5rem, (100cqi - 3rem) / var(--term-length, 1), var(--term-size));
+    @apply leading-none sm:[--term-size:3.75rem];
+  }
+}
+.perspective-1000 {
+  perspective: 1000px;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+.backface-hidden {
+  backface-visibility: hidden;
 }

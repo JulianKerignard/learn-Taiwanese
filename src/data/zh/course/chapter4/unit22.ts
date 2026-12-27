@@ -8,7 +8,7 @@ export const unit22: CourseUnit = {
   chapter: 4,
   description:
     "Checkpoint de révision couvrant les concepts complexes des chapitres 3 et 4 : particules aspectuelles, opinions, comparaisons et vocabulaire social.",
-  icon: "🏁",
+  icon: "測",
 
   sections: [
     {

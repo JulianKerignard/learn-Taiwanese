@@ -396,7 +396,7 @@ const basicsLesson: Lesson = {
   titleNative: "基礎",
   description:
     "Apprenez les salutations essentielles, les pronoms et les nombres en chinois mandarin taiwanais.",
-  icon: "👋",
+  icon: "好",
   category: "basics",
   order: 1,
   sections,

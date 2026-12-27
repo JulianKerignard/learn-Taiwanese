@@ -8,7 +8,7 @@ export const unit32: CourseUnit = {
   chapter: 1,
   description:
     "Les caractères chinois ne sont pas des dessins aléatoires : ils sont construits à partir de composants logiques (les radicaux) et s'écrivent selon des règles précises (l'ordre des traits). Comprendre cette structure, c'est la clé pour mémoriser et reconnaître les caractères.",
-  icon: "✍️",
+  icon: "筆",
 
   sections: [
     {

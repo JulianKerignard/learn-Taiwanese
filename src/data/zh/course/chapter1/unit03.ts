@@ -8,7 +8,7 @@ export const unit03: CourseUnit = {
   chapter: 1,
   description:
     "Pratique intensive des tone pairs et des règles de sandhi tonal. En mandarin, les tons isolés sont faciles — le vrai défi, c'est de les enchaîner.",
-  icon: "🔊",
+  icon: "變",
 
   sections: [
     {

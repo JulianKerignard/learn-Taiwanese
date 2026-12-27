@@ -138,7 +138,7 @@ const cultureLesson: Lesson = {
   titleNative: "台灣文化",
   description:
     "Plongez dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taiwan.",
-  icon: "🏯",
+  icon: "廟",
   category: "culture",
   order: 10,
   sections,

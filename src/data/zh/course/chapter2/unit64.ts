@@ -8,7 +8,7 @@ export const unit64: CourseUnit = {
   chapter: 2,
   description:
     "Aller au-delà de 你好 : maîtriser les salutations du quotidien, les formules de politesse essentielles et les expressions courantes. Apprendre à utiliser 請+verbe pour les requêtes polies et 可以嗎 pour demander la permission, et découvrir comment les Taiwanais se saluent réellement.",
-  icon: "👋",
+  icon: "你",
 
   sections: [
     {

@@ -1,207 +1,206 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronRight, Check, Lock, Languages } from "lucide-react";
-import ProgressBar from "@/components/ProgressBar";
+import ContentsRow from "@/components/ContentsRow";
+import IntentLink from "@/components/IntentLink";
+import PageHead from "@/components/PageHead";
+import { Stamp } from "@/components/RedPen";
+import Tally from "@/components/Tally";
+// Metadata only: @/data/server here would drag every unit module into this
+// route's bundle.
+import {
+  courseMeta,
+  getChapterUnitMetas,
+  getLevelBySlug,
+  getLevelForUnit,
+  getLevelUnitMetas,
+  getUnitMetaById,
+  unitPosition,
+} from "@/data/meta";
 import { cn } from "@/lib/cn";
-import {
-  getPathProgress,
-  getLevelCompletedCount,
-  EMPTY_PATH_PROGRESS,
-} from "@/lib/progress";
-// Metadata only: a level card shows a title, a unit count and a lock state.
-// @/data/server here would drag every unit module into this route's bundle.
-import { courseMeta, getLevelForUnit, getLevelUnitMetas, getUnitMetaById } from "@/data/meta";
-import {
-  LANGUAGES,
-  langHref,
-  levelHeading,
-  type LanguageSegment,
-} from "@/lib/language";
-import type { PathProgress } from "@/types/course";
+import { LANGUAGES, langHref, levelName, levelShortName, nextLevelNumber, type LanguageSegment } from "@/lib/language";
+import { EMPTY_PATH_PROGRESS, getLevelCompletedCount, getPathProgress, isUnitUnlocked } from "@/lib/progress";
 import { useStoredState } from "@/lib/use-client-state";
+import type { Chapter, CourseUnitMeta, PathProgress, ProficiencyLevel } from "@/types/course";
 
-export default function PathContent({ lang }: { lang: LanguageSegment }) {
-  // The level cards — titles, descriptions, unit totals — are known at build
-  // time and stay in the prerendered HTML. The counters, the percentages and the
-  // "En cours" badge describe the reader, so they wait for `hydrated` instead of
-  // rendering an empty progression as if it were a measured zero.
-  const [progress, , hydrated] = useStoredState<PathProgress>(getPathProgress, EMPTY_PATH_PROGRESS);
-
+/**
+ * The course as a table of contents, one level at a time: the one asked for, or
+ * the learner's own.
+ *
+ * Everything the corpus knows is in the prerendered HTML. What describes the
+ * reader (scores, locks, counters) waits for `ready`: an empty progress drawn as
+ * a fact would tell every visitor that 39 units out of 40 are closed to them.
+ */
+export default function PathContent({ lang, slug }: { lang: LanguageSegment; slug?: string }) {
+  const [progress, , ready] = useStoredState<PathProgress>(getPathProgress, EMPTY_PATH_PROGRESS);
   const language = LANGUAGES[lang];
   const { code } = language;
-  const { levels, allUnitMetas } = courseMeta(code);
-  const totalUnits = allUnitMetas.length;
+  const { levels, chapters, allUnitMetas } = courseMeta(code);
 
-  const completedCount = progress.completedUnits.length;
-  // No unit yet: the entry level is the first of the table, which each edition
-  // orders by progression — HSK 1 going up, JLPT N5 going down.
   const currentUnit = getUnitMetaById(code, progress.currentUnit);
-  const currentLevel = currentUnit ? getLevelForUnit(code, currentUnit) : levels[0];
+  const level =
+    (slug ? getLevelBySlug(code, slug) : currentUnit && getLevelForUnit(code, currentUnit)) ?? levels[0];
+  const units = getLevelUnitMetas(code, level);
+  const completed = getLevelCompletedCount(units.map((unit) => unit.id), progress);
+  const closed = ready && units.length > 0 && units.every((unit) => !isUnitUnlocked(unit.id, unit, progress));
+  const next = levels.find((l) => l.level === nextLevelNumber(language, level.level));
 
   return (
-    <div className="flex flex-col gap-10">
-      {/* Header */}
-      <section className="text-center">
-        <h1 className="text-display font-bold text-stone-900">Ton parcours</h1>
-        <p className="mt-1 text-stone-500">
-          Choisis ton niveau et progresse à ton rythme
-        </p>
-        <div className="w-full mx-auto mt-4 max-w-md">
-          {hydrated ? (
-            <ProgressBar
-              value={completedCount}
-              max={totalUnits}
-              label={`${completedCount}/${totalUnits} unités complétées`}
-            />
-          ) : (
-            // Same two rows and same heights as ProgressBar: the total is a fact
-            // about the corpus, the share completed is a fact about the reader.
-            <div className="w-full">
-              <div className="mb-1 flex justify-between text-xs text-stone-500">
-                <span>{totalUnits} unités au total</span>
-                <span className="block h-4 w-8 animate-pulse rounded bg-stone-100" aria-hidden />
-              </div>
-              <div className="h-2 w-full animate-pulse rounded-full bg-stone-100" />
-            </div>
+    <>
+      <PageHead lang={lang} title={slug ? `Parcours ${levelName(language, level.level)}` : "Ton parcours"} sign="path">
+        {allUnitMetas.length} unités à suivre dans l’ordre. Réussis les exercices de l’une pour ouvrir la suivante.
+      </PageHead>
+
+      <div className="page">
+        <nav aria-label="Niveaux" className="grid grid-cols-4 gap-2 md:gap-6">
+          {levels.map((item) => (
+            <LevelTab key={item.slug} lang={lang} level={item} active={item === level} progress={progress} ready={ready} />
+          ))}
+        </nav>
+
+        <div className="mt-8 max-w-[62ch]">
+          <h2 className="sr-only">{levelName(language, level.level)}</h2>
+          <p>{level.description}</p>
+          {level.comingSoon && <p className="mt-3 font-bold">Ce niveau est en préparation.</p>}
+          {closed && !level.comingSoon && currentUnit && (
+            <p className="mt-3">
+              Ce niveau s’ouvrira à la fin du précédent.{" "}
+              <Link href={langHref(lang, `/path/${currentUnit.id}`)} className="link">
+                Reprendre l’unité {unitPosition(code, currentUnit.id)}
+              </Link>
+            </p>
           )}
         </div>
-      </section>
 
-      {/* The first level opens with "Les kana et les sons": point at the course
-          that actually drills them, for an edition that has one. */}
-      {language.readingCourse && (
-        <Link
-          href={langHref(lang, `/${language.readingCourse.slug}`)}
-          className="group -my-4 flex items-center justify-between gap-3 rounded-xl border border-primary/20 bg-primary/5 px-4 py-3 transition-colors hover:border-primary/40"
-        >
-          <span className="flex items-center gap-3">
-            <Languages className="h-5 w-5 shrink-0 text-primary" />
-            <span>
-              <span className="block text-sm font-medium text-stone-800 group-hover:text-primary transition-colors">
-                Entraîne-toi à lire les kana
-              </span>
-              <span className="block text-xs text-stone-500">
-                Hiragana et katakana d&apos;abord : le parcours suppose que tu sais les lire
-              </span>
-            </span>
-          </span>
-          <ChevronRight className="h-4 w-4 shrink-0 text-stone-400 group-hover:text-primary" />
-        </Link>
-      )}
-
-      {/* Level cards */}
-      <div className="grid gap-6 sm:grid-cols-2">
-        {levels.map((level) => {
-          const units = getLevelUnitMetas(code, level);
-          const unitIds = units.map((u) => u.id);
-          const completed = getLevelCompletedCount(unitIds, progress);
-          const total = units.length;
-          const isCurrent = hydrated && currentLevel?.level === level.level && !level.comingSoon;
-          const isComplete = hydrated && completed === total && total > 0;
-          const colors = level.color;
-          // "HSK 1 — Les bases" or "JLPT N5 — …", per the edition's scale.
-          const heading = levelHeading(language, level);
-
-          if (level.comingSoon) {
-            return (
-              <div
-                key={level.level}
-                className="card relative overflow-hidden bg-stone-50 shadow-none hover:shadow-none cursor-not-allowed"
-              >
-                <div className="flex items-start gap-4">
-                  <div className={cn(
-                    "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm opacity-50",
-                    colors.badge
-                  )}>
-                    {level.level}
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-2">
-                      <h2 className="text-title font-bold text-stone-500">{heading}</h2>
-                      <Lock className="h-4 w-4 text-stone-400" />
-                    </div>
-                    <p className="chinese text-sm text-stone-500" lang={language.contentLang}>
-                      {level.titleNative}
-                    </p>
-                    <p className="mt-1 text-sm text-stone-500">{level.description}</p>
-                    <p className="mt-1 text-xs font-medium text-stone-500">
-                      {level.secondaryLabel}
-                    </p>
-                  </div>
-                </div>
-                <div className="mt-4 flex items-center justify-between text-xs text-stone-500">
-                  <span>{total > 0 ? `${total} unités` : "Contenu en préparation"}</span>
-                  <span className="badge bg-stone-100 text-stone-500">Bientôt disponible</span>
-                </div>
-              </div>
-            );
-          }
-
-          return (
-            <Link
-              key={level.level}
-              href={langHref(lang, `/path/niveau/${level.slug}`)}
-              className={cn(
-                "card group relative overflow-hidden transition-all hover:shadow-lg hover:-translate-y-0.5",
-                isCurrent && "ring-2 ring-primary/40"
-              )}
-            >
-              <div className="flex items-start gap-4">
-                <div className={cn(
-                  "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm",
-                  colors.badge
-                )}>
-                  {isComplete ? <Check className="h-7 w-7" /> : level.level}
-                </div>
-                <div className="flex-1 min-w-0">
-                  <div className="flex flex-wrap items-center gap-x-2">
-                    <h2 className="text-title font-bold text-stone-800 group-hover:text-primary transition-colors">
-                      {heading}
-                    </h2>
-                    {isCurrent && (
-                      <span className="badge bg-primary/10 text-primary-dark text-xs">En cours</span>
-                    )}
-                  </div>
-                  <p className="chinese text-sm text-stone-500" lang={language.contentLang}>
-                    {level.titleNative}
-                  </p>
-                  <p className="mt-1 text-sm text-stone-500">{level.description}</p>
-                  <p className={cn("mt-1 text-xs font-medium", colors.text)}>
-                    {level.secondaryLabel}
-                  </p>
-                </div>
-                <ChevronRight className="h-5 w-5 shrink-0 text-stone-300 group-hover:text-primary transition-colors mt-1" />
-              </div>
-
-              <div className="mt-4">
-                <div className="flex items-center justify-between text-xs text-stone-500 mb-1">
-                  <span>{hydrated ? `${completed}/${total} unités` : `${total} unités`}</span>
-                  {hydrated ? (
-                    <span>{total > 0 ? Math.round((completed / total) * 100) : 0}%</span>
-                  ) : (
-                    <span className="block h-4 w-8 animate-pulse rounded bg-stone-100" aria-hidden />
-                  )}
-                </div>
-                <div
-                  className={cn(
-                    "h-2 w-full overflow-hidden rounded-full",
-                    colors.surface,
-                    !hydrated && "animate-pulse"
-                  )}
-                >
-                  {hydrated && (
-                    <div
-                      className={cn("h-full rounded-full transition-all", colors.badge)}
-                      style={{ width: `${total > 0 ? (completed / total) * 100 : 0}%` }}
-                    />
-                  )}
-                </div>
-              </div>
-            </Link>
-          );
+        {level.chapterNumbers.map((number) => {
+          const chapter = chapters.find((c) => c.number === number);
+          return chapter && <ChapterContents key={number} lang={lang} chapter={chapter} progress={progress} ready={ready} />;
         })}
+
+        {ready && units.length > 0 && completed === units.length && (
+          <div className="mt-12 flex items-center gap-5">
+            <Stamp char={language.marks.stamp} lang={language.contentLang} size="4.5rem" />
+            <div>
+              <p className="text-xl font-bold">{levelName(language, level.level)} terminé</p>
+              {next && !next.comingSoon && (
+                <Link href={langHref(lang, `/path/niveau/${next.slug}`)} className="btn-primary mt-3">
+                  Passer au {levelName(language, next.level)}
+                </Link>
+              )}
+            </div>
+          </div>
+        )}
       </div>
-    </div>
+    </>
+  );
+}
+
+function LevelTab({
+  lang,
+  level,
+  active,
+  progress,
+  ready,
+}: {
+  lang: LanguageSegment;
+  level: ProficiencyLevel;
+  active: boolean;
+  progress: PathProgress;
+  ready: boolean;
+}) {
+  const language = LANGUAGES[lang];
+  const ids = getLevelUnitMetas(language.code, level).map((unit) => unit.id);
+  const done = ready ? getLevelCompletedCount(ids, progress) : 0;
+  return (
+    <IntentLink
+      href={langHref(lang, `/path/niveau/${level.slug}`)}
+      scroll={false}
+      aria-current={active ? "page" : undefined}
+      className={cn("group block border-t-4 pt-2.5", active ? "border-spot" : "border-rule hover:border-spot")}
+    >
+      <span className={cn("block text-xl leading-none font-extrabold [font-stretch:88%] md:text-3xl", !active && "text-soft group-hover:text-ink")}>
+        {levelShortName(language, level.level)}
+      </span>
+      <Tally value={done} max={ids.length} label="" className="mt-3 max-md:hidden" />
+      <span className="mt-2 block text-sm text-soft tabular-nums">
+        {done > 0 ? `${done} / ${ids.length}` : ids.length > 0 ? `${ids.length} unités` : "bientôt"}
+      </span>
+    </IntentLink>
+  );
+}
+
+function ChapterContents({
+  lang,
+  chapter,
+  progress,
+  ready,
+}: {
+  lang: LanguageSegment;
+  chapter: Chapter;
+  progress: PathProgress;
+  ready: boolean;
+}) {
+  const language = LANGUAGES[lang];
+  return (
+    <section className="mt-12 grid gap-x-12 gap-y-4 md:grid-cols-[17rem_1fr]">
+      <div className="md:sticky md:top-20 md:self-start">
+        <p className="text-sm text-soft">Chapitre {chapter.number}</p>
+        <h2 className="text-xl md:text-2xl">{chapter.title}</h2>
+        <p className="chinese mt-1 text-lg text-soft" lang={language.contentLang}>
+          {chapter.titleNative}
+        </p>
+      </div>
+      <ol className="ruled">
+        {/* This chapter explains the kana; the reading course is where they are
+            drilled until they read without thinking. */}
+        {chapter.number === 1 && language.readingCourse && (
+          <li>
+            <ContentsRow
+              href={langHref(lang, `/${language.readingCourse.slug}`)}
+              glyph={language.signs.kana.text[0]}
+              contentLang={language.contentLang}
+              title="Avant tout, apprends à lire"
+              note="Les kana, signe par signe : le parcours suppose que tu les connais."
+            />
+          </li>
+        )}
+        {getChapterUnitMetas(language.code, chapter.number).map((unit) => (
+          <UnitRow key={unit.id} lang={lang} unit={unit} progress={progress} ready={ready} />
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+function UnitRow({
+  lang,
+  unit,
+  progress,
+  ready,
+}: {
+  lang: LanguageSegment;
+  unit: CourseUnitMeta;
+  progress: PathProgress;
+  ready: boolean;
+}) {
+  const { code, contentLang } = LANGUAGES[lang];
+  const done = ready && progress.completedUnits.includes(unit.id);
+  const locked = ready && !isUnitUnlocked(unit.id, unit, progress);
+  const current = ready && !done && progress.currentUnit === unit.id;
+  const score = done ? progress.unitScores[unit.id] : undefined;
+  return (
+    <li className={cn(current && "bg-wash max-md:-mx-(--gutter) max-md:px-(--gutter)")}>
+      <ContentsRow
+        number={unitPosition(code, unit.id)}
+        href={langHref(lang, `/path/${unit.id}`)}
+        glyph={unit.icon}
+        contentLang={contentLang}
+        title={unit.title}
+        native={unit.titleNative}
+        tone={done ? "done" : locked ? "locked" : "open"}
+        action={current ? (progress.completedUnits.length > 0 ? "Continuer" : "Commencer") : undefined}
+        aside={score !== undefined && `${Math.round(score * 100)} %`}
+      />
+    </li>
   );
 }

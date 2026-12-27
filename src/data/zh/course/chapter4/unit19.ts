@@ -8,7 +8,7 @@ export const unit19: CourseUnit = {
   chapter: 4,
   description:
     "Maîtrisez le vocabulaire tech du quotidien, apprenez à acheter un forfait téléphone, et découvrez pourquoi LINE est l'application indispensable pour vivre à Taiwan.",
-  icon: "📱",
+  icon: "機",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit60: CourseUnit = {
   chapter: 1,
   description:
     "Maîtriser les adjectifs fondamentaux du quotidien, la structure 很+adjectif, la négation avec 不, et les comparaisons de base avec 比",
-  icon: "📝",
+  icon: "大",
 
   sections: [
     {

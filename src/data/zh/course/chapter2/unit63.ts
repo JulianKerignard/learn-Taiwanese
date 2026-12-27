@@ -8,7 +8,7 @@ export const unit63: CourseUnit = {
   chapter: 2,
   description:
     "Nommer les parties du corps, décrire des douleurs et des sensations physiques. Apprendre les structures 用+partie du corps+verbe et 我的+partie du corps+adjectif, et découvrir la médecine traditionnelle chinoise et la culture du massage à Taiwan.",
-  icon: "🫀",
+  icon: "身",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit70: CourseUnit = {
   chapter: 2,
   description:
     "Bilan intermédiaire couvrant toute la grammaire de base, le vocabulaire thématique et les situations de communication pratique du niveau HSK 1.",
-  icon: "🏁",
+  icon: "檢",
 
   sections: [
     {

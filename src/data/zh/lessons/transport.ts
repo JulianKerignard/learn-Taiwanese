@@ -348,7 +348,7 @@ const transportLesson: Lesson = {
   titleNative: "交通",
   description:
     "Maîtrisez le vocabulaire du MRT, bus, taxi et train pour vous déplacer facilement à Taiwan.",
-  icon: "🚇",
+  icon: "車",
   category: "daily",
   order: 4,
   sections,

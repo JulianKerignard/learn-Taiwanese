@@ -8,7 +8,7 @@ export const unit75: CourseUnit = {
   chapter: 3,
   description:
     "Apprenez la voix passive avec 被 (souvent negative), les constructions causatives avec 讓 (laisser/permettre) et 叫 (ordonner/faire faire), et approfondissez la structure 把 avec des cas complexes.",
-  icon: "🔄",
+  icon: "被",
 
   sections: [
     {

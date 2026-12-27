@@ -8,7 +8,7 @@ export const unit88: CourseUnit = {
   chapter: 5,
   description:
     "Test final du niveau HSK 2. Bilan de tout ce que vous maîtrisez : ~1000 mots, grammaire intermédiaire, lecture de textes simples, conversation quotidienne fluide. Ressources pour la suite et message de félicitations.",
-  icon: "🎓",
+  icon: "考",
 
   sections: [
     {

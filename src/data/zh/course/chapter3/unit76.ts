@@ -8,7 +8,7 @@ export const unit76: CourseUnit = {
   chapter: 3,
   description:
     "Maitrisez les conjonctions avancees du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et consequence (由於...所以, 既然...就, 越...越).",
-  icon: "🔗",
+  icon: "因",
 
   sections: [
     {

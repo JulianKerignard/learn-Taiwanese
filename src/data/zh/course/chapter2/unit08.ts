@@ -8,7 +8,7 @@ export const unit08: CourseUnit = {
   chapter: 2,
   description:
     "Apprenez les directions, demandez où se trouvent les choses et naviguez dans le MRT de Taipei comme un local.",
-  icon: "🧭",
+  icon: "路",
 
   sections: [
     {

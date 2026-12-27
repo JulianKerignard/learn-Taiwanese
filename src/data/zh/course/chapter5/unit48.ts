@@ -8,7 +8,7 @@ export const unit48: CourseUnit = {
   chapter: 5,
   description:
     "Exprimer ses émotions, comprendre les sentiments et réagir avec empathie. Apprenez à utiliser 覺得 pour exprimer un ressenti, 讓 pour décrire ce qui cause une émotion, et découvrez comment les Taïwanais expriment (ou retiennent) leurs émotions au quotidien.",
-  icon: "💭",
+  icon: "心",
 
   sections: [
     {

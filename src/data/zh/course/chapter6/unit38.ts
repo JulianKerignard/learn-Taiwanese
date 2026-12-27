@@ -8,7 +8,7 @@ export const unit38: CourseUnit = {
   chapter: 6,
   description:
     "Maîtrisez la structure 把, les compléments directionnels, les compléments de degré avec 得, et les résultatifs courants.",
-  icon: "🔧",
+  icon: "把",
 
   sections: [
     {

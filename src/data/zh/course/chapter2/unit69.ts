@@ -8,7 +8,7 @@ export const unit69: CourseUnit = {
   chapter: 2,
   description:
     "Réactivez et croisez le vocabulaire appris dans les unités précédentes : nourriture, météo, corps, vêtements, famille, adjectifs, couleurs. Pas de nouveau vocabulaire — l'objectif est d'ancrer les mots dans des situations concrètes et variées.",
-  icon: "🧩",
+  icon: "詞",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit34: CourseUnit = {
   chapter: 3,
   description:
     "Unité de pratique intensive centrée sur la production. Vous allez traduire et construire des phrases avec 了/過/會, les comparaisons (比/更/最), et les connecteurs (因為/所以, 可是, 先/然後). Aucune nouvelle grammaire — que de l'entraînement.",
-  icon: "✏️",
+  icon: "句",
 
   sections: [
     {

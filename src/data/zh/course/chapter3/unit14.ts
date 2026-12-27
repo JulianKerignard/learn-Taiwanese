@@ -8,7 +8,7 @@ export const unit14: CourseUnit = {
   chapter: 3,
   description:
     "Apprenez à dire ce que vous aimez, ce que vous pensez, et à comparer les choses entre elles. Découvrez aussi pourquoi les Taiwanais préfèrent la communication indirecte.",
-  icon: "💬",
+  icon: "喜",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit13: CourseUnit = {
   chapter: 2,
   description:
     "Récapitulatif complet de la grammaire, des tons et des classificateurs des unités 1 à 12. Exercices intensifs de révision pour consolider les acquis.",
-  icon: "🏁",
+  icon: "檢",
 
   sections: [
     {

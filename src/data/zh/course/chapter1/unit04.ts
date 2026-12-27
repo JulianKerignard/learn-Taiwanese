@@ -8,7 +8,7 @@ export const unit04: CourseUnit = {
   chapter: 1,
   description:
     "Apprenez à vous présenter, dire votre nom, votre nationalité et poser des questions sur les autres.",
-  icon: "🤝",
+  icon: "我",
 
   sections: [
     {

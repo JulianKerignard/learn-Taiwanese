@@ -1,54 +1,43 @@
 "use client";
 
-import { useState, useRef, type CSSProperties } from "react";
-import { RotateCcw, Volume2, Eye } from "lucide-react";
-import AudioButton from "./AudioButton";
-import PinyinDisplay from "./PinyinDisplay";
-import { speak } from "@/lib/tts";
-import { cn } from "@/lib/cn";
-import { Rating, previewScheduling } from "@/lib/fsrs";
-import { shuffleArray } from "@/lib/utils";
-import type { SM2Card, SM2Grade, ReviewMode } from "@/types";
+import { useRef, useState, type ReactNode } from "react";
 import type { Grade } from "ts-fsrs";
+import AudioButton, { Speaker } from "./AudioButton";
+import { Choice, Choices, type ChoiceState } from "./Choices";
 import { useContentLang } from "./ContentLanguage";
+import PinyinDisplay from "./PinyinDisplay";
+import Question, { Thumb } from "./Question";
+import RubyText from "./RubyText";
+import Squares, { SQUARES_PER_LINE } from "./Squares";
+import { cn } from "@/lib/cn";
 import { cardSegments, useDisplayMode, type DisplayMode } from "@/lib/display";
+import { Rating, previewScheduling } from "@/lib/fsrs";
 import { hasKanji } from "@/lib/japanese";
+import { speak } from "@/lib/tts";
+import { shuffleArray } from "@/lib/utils";
+import type { ReviewMode, Segment, SM2Card, SM2Grade } from "@/types";
 
 interface FlashcardProps {
   card: SM2Card;
   mode: ReviewMode;
   onGrade: (grade: SM2Grade) => void;
-  /** Overrides the learner's effective mode (useDisplayMode) when given. */
-  displayMode?: DisplayMode;
   /** The edition glosses its kanji with furigana (usesFurigana). */
   furigana?: boolean;
   distractors?: SM2Card[];
 }
 
-const gradeButtons: { grade: Grade; label: string; color: string }[] = [
-  { grade: Rating.Again, label: "Oublié", color: "bg-red-600 text-white" },
-  { grade: Rating.Hard, label: "Difficile", color: "bg-amber-700 text-white" },
-  { grade: Rating.Good, label: "Correct", color: "bg-sky-700 text-white" },
-  { grade: Rating.Easy, label: "Facile", color: "bg-green-700 text-white" },
+/** `value`: the SM-2 grade the stored history is written in. */
+const GRADES: { grade: Grade; value: SM2Grade; label: string }[] = [
+  { grade: Rating.Again, value: 0, label: "Oublié" },
+  { grade: Rating.Hard, value: 2, label: "Difficile" },
+  { grade: Rating.Good, value: 3, label: "Correct" },
+  { grade: Rating.Easy, value: 5, label: "Facile" },
 ];
 
 type Option = { text: string; isCorrect: boolean };
 
 /** Ref callback: what an answer brings on screen takes focus, which also scrolls it into view. */
 const focusOnMount = (el: HTMLElement | null) => el?.focus();
-
-/** The verdict of a multiple-choice card, for those who cannot see the colours. */
-function Verdict({ options, selected }: { options: Option[]; selected: number | null }) {
-  return (
-    <div role="status" className="sr-only">
-      {selected === null
-        ? ""
-        : options[selected].isCorrect
-          ? "Bonne réponse"
-          : `Mauvaise réponse. La bonne réponse était : ${options.find((o) => o.isCorrect)?.text}`}
-    </div>
-  );
-}
 
 /**
  * The right answer among three distractors, shuffled. Drawn once per card: the
@@ -64,595 +53,411 @@ function buildOptions(correct: string, wrong: string[], filler: string): Option[
   return shuffleArray([{ text: correct, isCorrect: true }, ...wrongAnswers]);
 }
 
-// ------- Term with furigana -------
-
-/** Lets .term-display fit the term on one line of its @container. */
-const termLength = (chars: number) => ({ "--term-length": chars }) as CSSProperties;
+// ── The word ──────────────────────────────────────────────────────────
 
 const showsReading = (mode: DisplayMode) => mode === "reading" || mode === "both";
-const showsRomanization = (mode: DisplayMode) => mode === "romanization" || mode === "both";
 
 /**
- * How a card's term is annotated in a furigana edition. `segments` is null when
- * the term has no kanji or no reading to gloss it with. `carriesReading` is true
- * when the term already shows the kana — as furigana, or because it is written
- * in kana — so the annotation beside it only needs the Latin line.
+ * How a card's term is annotated: in its squares (furigana, or a zhuyin syllable
+ * per character), and on the line under them for what the squares do not carry.
  */
-function termAnnotation(card: SM2Card, furigana: boolean, mode: DisplayMode) {
-  const segments = furigana ? cardSegments(card) : null;
-  const carriesReading = furigana && (segments !== null || !hasKanji(card.front));
-  // null: nothing left to show beside the term.
-  const beside: DisplayMode | null = !carriesReading
-    ? mode
-    : showsRomanization(mode)
-      ? "romanization"
-      : null;
-  return { segments, beside };
+interface Annotation {
+  segments: Segment[] | null;
+  syllables?: string[];
+  /** Null when the squares say everything. */
+  line: DisplayMode | null;
 }
 
-/**
- * The term as a heading, with its furigana when it has segments. A hidden
- * reading keeps its space (visibility, not display) so revealing it does not
- * shift the card, and stays out of the accessibility tree until then.
- */
-function CardTerm({
+function annotate(card: SM2Card, furigana: boolean, mode: DisplayMode): Annotation {
+  const segments = furigana ? cardSegments(card) : null;
+  const syllables = !furigana && showsReading(mode) ? card.reading?.trim().split(/\s+/) : undefined;
+  const aligned = syllables?.length === [...card.front].length ? syllables : undefined;
+  const carried = segments !== null || aligned !== undefined || (furigana && !hasKanji(card.front));
+  return { segments, syllables: aligned, line: !carried ? mode : mode === "reading" ? null : "romanization" };
+}
+
+function Term({
   card,
-  segments,
-  revealReading,
-  className = "term-display",
+  annotation,
+  showReading,
+  blank,
 }: {
   card: SM2Card;
-  segments: ReturnType<typeof cardSegments>;
-  revealReading: boolean;
-  className?: string;
+  annotation: Annotation;
+  showReading: boolean;
+  blank?: boolean;
 }) {
   const contentLang = useContentLang();
-  if (!segments) {
+  const { segments, syllables } = annotation;
+  // A phrase with furigana is set as a line of text, where they can wrap.
+  if (segments && !blank && [...card.front].length > SQUARES_PER_LINE) {
     return (
-      <span className={className} style={termLength([...card.front].length)} lang={contentLang}>
-        {card.front}
-      </span>
+      <p className="chinese text-3xl leading-[1.9] md:text-4xl md:leading-[1.8]">
+        <RubyText native={card.front} romanization={card.reading ?? ""} segments={segments} showReading={showReading} readingSize="md" />
+      </p>
     );
   }
   return (
-    <span
-      className={cn(className, "pt-5 sm:pt-6")}
-      style={termLength([...card.front].length)}
+    <Squares
+      text={card.front}
       lang={contentLang}
-    >
-      {segments.map((segment, i) =>
-        segment.reading ? (
-          <ruby key={i}>
-            {segment.text}
-            <rt
-              className={cn(
-                "chinese text-sm font-normal text-stone-500 sm:text-base",
-                !revealReading && "invisible"
-              )}
-            >
-              {segment.reading}
-            </rt>
-          </ruby>
-        ) : (
-          <span key={i}>{segment.text}</span>
-        )
-      )}
-    </span>
+      segments={segments}
+      readings={syllables}
+      showReading={showReading}
+      blank={blank}
+      size="9rem"
+    />
   );
 }
 
-// ------- Recognize Mode -------
-function RecognizeMode({
-  card,
-  distractors,
-  displayMode,
-  furigana,
-  onAnswer,
-}: {
+/** The speaker, and what the squares leave unsaid. */
+function Spoken({ card, line }: { card: SM2Card; line: DisplayMode | null }) {
+  return (
+    <div className="-ml-1.5 flex min-h-11 items-center gap-2">
+      <AudioButton text={card.front} />
+      {line && <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={line} size="lg" />}
+    </div>
+  );
+}
+
+/** What a card gives when the word itself is the answer. */
+function Prompt({ card, displayMode }: { card: SM2Card; displayMode: DisplayMode }) {
+  return (
+    <div>
+      <p className="text-2xl leading-tight font-bold wrap-break-word md:text-3xl">{card.back}</p>
+      <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="mt-2 block md:text-lg" />
+    </div>
+  );
+}
+
+// ── The four modes ────────────────────────────────────────────────────
+
+interface ModeProps {
   card: SM2Card;
-  distractors: SM2Card[];
   displayMode: DisplayMode;
   furigana: boolean;
-  onAnswer: (correct: boolean) => void;
-}) {
-  const { segments, beside } = termAnnotation(card, furigana, displayMode);
-  const [options] = useState(() =>
-    buildOptions(card.back, distractors.filter((d) => d.id !== card.id).map((d) => d.back), "---")
-  );
-  const [answered, setAnswered] = useState(false);
+}
+
+function Options({ options, lang, onAnswer }: { options: Option[]; lang?: string; onAnswer: (correct: boolean) => void }) {
   const [selected, setSelected] = useState<number | null>(null);
-
-  function handleSelect(idx: number) {
-    if (answered) return;
-    setSelected(idx);
-    setAnswered(true);
-    onAnswer(options[idx].isCorrect);
-  }
-
+  const answered = selected !== null;
+  const stateOf = (option: Option, i: number): ChoiceState => {
+    if (!answered) return "idle";
+    if (option.isCorrect) return "right";
+    return i === selected ? "wrong" : "rest";
+  };
   return (
-    <div className="@container flex w-full flex-col items-center gap-6">
-      <div className="flex flex-col items-center gap-2">
-        <span className="text-xs font-medium text-accent-ink uppercase tracking-wide">Reconnaissance</span>
-        {/* Furigana are a reading aid, not the answer: the question is the
-            meaning. The Latin line waits for the answer. */}
-        <CardTerm card={card} segments={segments} revealReading={answered || showsReading(displayMode)} />
-        {furigana && answered && beside && (
-          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" className="text-center" />
-        )}
-        <AudioButton text={card.front} size="lg" />
-      </div>
-
-      <Verdict options={options} selected={selected} />
-      <p className="text-sm text-stone-500">Quelle est la traduction ?</p>
-
-      <div className="grid w-full max-w-md grid-cols-2 gap-3">
-        {options.map((opt, idx) => (
-          <button
-            key={idx}
-            onClick={() => handleSelect(idx)}
-            className={cn(
-              "min-w-0 wrap-break-word rounded-xl border-2 px-3 py-3 text-sm font-medium transition-all hyphens-auto sm:px-4",
-              !answered && "border-stone-200 bg-white hover:border-primary hover:bg-primary/5",
-              answered && opt.isCorrect && "border-success bg-success/10 text-success-ink",
-              answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-red-800",
-              answered && selected !== idx && !opt.isCorrect && "border-stone-100 bg-stone-50 text-stone-400"
-            )}
+    <>
+      {/* The verdict, for those who cannot see the colours. */}
+      <p role="status" className="sr-only">
+        {answered &&
+          (options[selected].isCorrect
+            ? "Bonne réponse"
+            : `Mauvaise réponse. La bonne réponse était : ${options.find((o) => o.isCorrect)?.text}`)}
+      </p>
+      <Choices>
+        {options.map((option, i) => (
+          <Choice
+            key={i}
+            digit={i + 1}
+            lang={lang}
+            state={stateOf(option, i)}
             disabled={answered}
+            onClick={() => {
+              setSelected(i);
+              onAnswer(option.isCorrect);
+            }}
           >
-            {opt.text}
-          </button>
+            {option.text}
+          </Choice>
         ))}
-      </div>
-    </div>
+      </Choices>
+    </>
   );
 }
 
-// ------- Recall Mode -------
-function RecallMode({
-  card,
-  displayMode,
-  furigana,
-  onRevealed,
-}: {
-  card: SM2Card;
-  displayMode: DisplayMode;
-  furigana: boolean;
-  onRevealed: () => void;
-}) {
-  const { segments, beside } = termAnnotation(card, furigana, displayMode);
-  const [flipped, setFlipped] = useState(false);
-
-  function handleFlip() {
-    if (!flipped) {
-      setFlipped(true);
-      onRevealed();
-    }
-  }
-
+function RecognizeMode({ card, displayMode, furigana, distractors, answered, onAnswer, children }: ModeProps & ChoiceModeProps) {
+  const annotation = annotate(card, furigana, displayMode);
+  const [options] = useState(() => buildOptions(card.back, distractors.map((d) => d.back), "---"));
   return (
-    <div className="flex w-full flex-col items-center gap-6">
-      <span className="text-xs font-medium text-violet-600 uppercase tracking-wide">Rappel</span>
-
-      {/* Both faces share one grid cell, so a long translation or term makes the
-          card taller instead of spilling out of a fixed height. */}
-      {/* A div, not a <button>: the revealed face holds an AudioButton, and a
-          button inside a button is invalid — the tap on the speaker flipped the
-          card too, and React reports it as a hydration error. */}
-      <div
-        role="button"
-        tabIndex={0}
-        aria-pressed={flipped}
-        onClick={handleFlip}
-        onKeyDown={(e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            handleFlip();
-          }
-        }}
-        className="group grid min-h-72 w-full max-w-md cursor-pointer perspective-1000"
-      >
-        <div
-          className={cn(
-            "@container [grid-area:1/1] rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
-            "flex flex-col items-center justify-center gap-3 p-6 text-center",
-            flipped && "rotate-y-180"
-          )}
-        >
-          <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
-          <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="text-center" />
-          <p className="mt-2 text-xs text-stone-400">Cliquer pour révéler le caractère</p>
-        </div>
-
-        <div
-          className={cn(
-            "@container [grid-area:1/1] rounded-2xl border border-stone-200 bg-white shadow-lg transition-transform duration-500 backface-hidden",
-            "flex flex-col items-center justify-center gap-3 p-6 text-center",
-            !flipped ? "rotate-y-180" : ""
-          )}
-        >
-          {/* The answer face: rendered only once flipped, so the term and its
-              furigana are not in the page while the prompt is asked. */}
-          {flipped && (
-            <>
-              <CardTerm card={card} segments={segments} revealReading />
-              {beside && (
-                <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={beside} size="lg" className="text-center" />
-              )}
-            </>
-          )}
-          <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
-          <AudioButton text={card.front} size="md" />
-        </div>
-      </div>
-    </div>
+    <Question
+      title="Que veut dire ce mot ?"
+      answer={
+        <>
+          <Options options={options} onAnswer={onAnswer} />
+          {children}
+        </>
+      }
+    >
+      {/* Furigana are a reading aid, not the answer: the question is the
+          meaning. What the squares do not carry waits for the answer. */}
+      <Term card={card} annotation={annotation} showReading={answered || showsReading(displayMode)} />
+      <Spoken card={card} line={answered ? annotation.line : null} />
+    </Question>
   );
 }
 
-// ------- Listening Mode -------
-function ListeningMode({
-  card,
-  distractors,
-  onAnswer,
-}: {
-  card: SM2Card;
+interface ChoiceModeProps {
   distractors: SM2Card[];
+  answered: boolean;
   onAnswer: (correct: boolean) => void;
-}) {
+  /** The grades, once answered. */
+  children: ReactNode;
+}
+
+function ListeningMode({ card, distractors, onAnswer, children }: ChoiceModeProps & { card: SM2Card }) {
   const contentLang = useContentLang();
-  const [options] = useState(() =>
-    buildOptions(card.front, distractors.filter((d) => d.id !== card.id).map((d) => d.front), "?")
-  );
-  const [answered, setAnswered] = useState(false);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [audioPlayed, setAudioPlayed] = useState(false);
+  const [options] = useState(() => buildOptions(card.front, distractors.map((d) => d.front), "?"));
+  const [played, setPlayed] = useState(false);
+  const [playing, setPlaying] = useState(false);
   const [silent, setSilent] = useState(false);
 
-  async function playAudio() {
-    setAudioPlayed(true);
+  async function play() {
+    setPlayed(true);
+    setPlaying(true);
     setSilent(!(await speak(card.front, 0.85).catch(() => false)));
-  }
-
-  function handleSelect(idx: number) {
-    if (answered) return;
-    setSelected(idx);
-    setAnswered(true);
-    onAnswer(options[idx].isCorrect);
+    setPlaying(false);
   }
 
   return (
-    <div className="flex w-full flex-col items-center gap-6">
-      <span className="text-xs font-medium text-orange-700 uppercase tracking-wide">Écoute</span>
-
-      <Verdict options={options} selected={selected} />
+    <Question
+      title="Quel mot entends-tu ?"
+      answer={
+        played && (
+          <>
+            <Options options={options} lang={contentLang} onAnswer={onAnswer} />
+            {children}
+          </>
+        )
+      }
+    >
       <button
-        onClick={playAudio}
-        aria-label={audioPlayed ? "Réécouter le mot" : "Écouter le mot"}
+        type="button"
+        data-reveal=""
+        onClick={play}
+        aria-label={played ? "Réécouter le mot" : "Écouter le mot"}
         className={cn(
-          "flex h-24 w-24 items-center justify-center rounded-full transition-all",
-          audioPlayed ? "bg-primary/10 text-primary" : "bg-primary text-white animate-pulse"
+          "grid size-36 cursor-pointer place-items-center rounded-md transition-colors",
+          played ? "text-spot ring-[1.5px] ring-spot ring-inset hover:bg-wash" : "bg-spot text-white hover:bg-spot-ink"
         )}
       >
-        <Volume2 size={40} />
+        <Speaker playing={playing} className="size-16" />
       </button>
-
-      {!audioPlayed && (
-        <p className="text-sm text-stone-500">Appuie pour écouter</p>
-      )}
-
+      {!played && <p className="text-soft">Appuie pour écouter.</p>}
       {/* Without sound the card cannot be answered: read what it would have said. */}
       {silent && (
-        <p role="alert" className="max-w-md rounded-lg bg-warning/10 px-4 py-2 text-center text-sm text-warning-ink">
+        <p role="alert">
           Son indisponible. Voici ce que tu aurais entendu : <strong>{card.romanization || card.reading}</strong>
         </p>
       )}
-
-      {audioPlayed && (
-        <>
-          <p className="text-sm text-stone-500">Quel caractère entends-tu ?</p>
-          <div className="grid w-full max-w-md grid-cols-2 gap-3">
-            {options.map((opt, idx) => (
-              <button
-                key={idx}
-                onClick={() => handleSelect(idx)}
-                lang={contentLang}
-                className={cn(
-                  "min-w-0 rounded-xl border-2 px-3 py-4 text-xl font-bold transition-all sm:px-4 sm:text-2xl",
-                  !answered && "border-stone-200 bg-white hover:border-primary hover:bg-primary/5",
-                  answered && opt.isCorrect && "border-success bg-success/10 text-success-ink",
-                  answered && selected === idx && !opt.isCorrect && "border-danger bg-danger/10 text-red-800",
-                  answered && selected !== idx && !opt.isCorrect && "border-stone-100 bg-stone-50 text-stone-400"
-                )}
-                disabled={answered}
-              >
-                {opt.text}
-              </button>
-            ))}
-          </div>
-        </>
-      )}
-    </div>
+    </Question>
   );
 }
 
-// ------- Writing Mode -------
-function WritingMode({
-  card,
-  displayMode,
-  furigana,
-  onRevealed,
-}: {
-  card: SM2Card;
-  displayMode: DisplayMode;
-  furigana: boolean;
-  onRevealed: () => void;
-}) {
-  const { segments } = termAnnotation(card, furigana, displayMode);
+interface RevealModeProps extends ModeProps {
+  revealed: boolean;
+  onReveal: () => void;
+  children: ReactNode;
+}
+
+function RecallMode({ card, displayMode, furigana, revealed, onReveal, children }: RevealModeProps) {
+  const annotation = annotate(card, furigana, displayMode);
+  return (
+    <Question
+      title="Comment s’écrit ce mot ?"
+      answer={
+        <>
+          <Term card={card} annotation={annotation} showReading blank={!revealed} />
+          {revealed ? (
+            <Spoken card={card} line={null} />
+          ) : (
+            <button type="button" data-reveal="" onClick={onReveal} className="btn-primary self-start max-md:w-full">
+              Voir la réponse
+            </button>
+          )}
+          {children}
+        </>
+      }
+    >
+      <Prompt card={card} displayMode={displayMode} />
+    </Question>
+  );
+}
+
+function WritingMode({ card, displayMode, revealed, onReveal, children }: Omit<RevealModeProps, "furigana">) {
+  const [strokes, setStrokes] = useState(0);
+  const [sheet, setSheet] = useState(0);
+  return (
+    <Question
+      title="Écris ce mot"
+      answer={
+        <>
+          <WritingPad key={sheet} text={card.front} corrected={revealed} onStroke={() => setStrokes((n) => n + 1)} />
+          {revealed ? (
+            <Spoken card={card} line={null} />
+          ) : (
+            <div className="flex gap-3">
+              {/* Always there: a learner on a keyboard, or writing on paper,
+                  never touches the squares and had no way past this card. */}
+              <button type="button" data-reveal="" onClick={onReveal} className="btn-primary max-md:flex-1">
+                {strokes > 0 ? "Vérifier" : "Voir la réponse"}
+              </button>
+              <button
+                type="button"
+                disabled={strokes === 0}
+                onClick={() => {
+                  setStrokes(0);
+                  setSheet((n) => n + 1);
+                }}
+                className="btn-secondary"
+              >
+                Effacer
+              </button>
+            </div>
+          )}
+          {children}
+        </>
+      }
+    >
+      <Prompt card={card} displayMode={displayMode} />
+    </Question>
+  );
+}
+
+/**
+ * Squares to write in. Corrected, the model appears in red under the strokes,
+ * the way a teacher would write it over them.
+ */
+function WritingPad({ text, corrected, onStroke }: { text: string; corrected: boolean; onStroke: () => void }) {
   const contentLang = useContentLang();
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const [drawing, setDrawing] = useState(false);
-  const [revealed, setRevealed] = useState(false);
-  const [hasDrawn, setHasDrawn] = useState(false);
+  const from = useRef<{ x: number; y: number } | null>(null);
 
-  function getPos(e: React.MouseEvent | React.TouchEvent, canvas: HTMLCanvasElement) {
-    const rect = canvas.getBoundingClientRect();
-    const scaleX = canvas.width / rect.width;
-    const scaleY = canvas.height / rect.height;
-
-    if ("touches" in e) {
-      return {
-        x: (e.touches[0].clientX - rect.left) * scaleX,
-        y: (e.touches[0].clientY - rect.top) * scaleY,
-      };
+  function point(e: React.PointerEvent<HTMLCanvasElement>) {
+    const canvas = e.currentTarget;
+    const box = canvas.getBoundingClientRect();
+    // Sized on the first stroke, in device pixels: sharp lines on every screen.
+    if (!canvas.dataset.sized) {
+      canvas.width = box.width * devicePixelRatio;
+      canvas.height = box.height * devicePixelRatio;
+      canvas.dataset.sized = "true";
     }
     return {
-      x: (e.clientX - rect.left) * scaleX,
-      y: (e.clientY - rect.top) * scaleY,
+      x: ((e.clientX - box.left) / box.width) * canvas.width,
+      y: ((e.clientY - box.top) / box.height) * canvas.height,
     };
   }
 
-  function startDraw(e: React.MouseEvent | React.TouchEvent) {
-    e.preventDefault();
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
+  function draw(e: React.PointerEvent<HTMLCanvasElement>) {
+    if (!from.current) return;
+    const to = point(e);
+    const ctx = e.currentTarget.getContext("2d");
     if (!ctx) return;
-
-    setDrawing(true);
-    setHasDrawn(true);
-    const pos = getPos(e, canvas);
-    ctx.beginPath();
-    ctx.moveTo(pos.x, pos.y);
-  }
-
-  function draw(e: React.MouseEvent | React.TouchEvent) {
-    if (!drawing) return;
-    e.preventDefault();
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    const pos = getPos(e, canvas);
-    ctx.lineWidth = 4;
+    ctx.lineWidth = 5 * devicePixelRatio;
     ctx.lineCap = "round";
-    ctx.strokeStyle = "#1c1917";
-    ctx.lineTo(pos.x, pos.y);
+    ctx.strokeStyle = "#15171c";
+    ctx.beginPath();
+    ctx.moveTo(from.current.x, from.current.y);
+    ctx.lineTo(to.x, to.y);
     ctx.stroke();
-  }
-
-  function stopDraw() {
-    setDrawing(false);
-  }
-
-  function clearCanvas() {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    if (ctx) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-    }
-    setHasDrawn(false);
-  }
-
-  function handleReveal() {
-    setRevealed(true);
-    onRevealed();
+    from.current = to;
   }
 
   return (
-    <div className="@container flex w-full flex-col items-center gap-4">
-      <span className="text-xs font-medium text-emerald-700 uppercase tracking-wide">Écriture</span>
-
-      <div className="flex flex-col items-center gap-1">
-        <p className="text-center text-lg font-medium text-stone-700">{card.back}</p>
-        <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="text-center" />
-      </div>
-
-      <div className="relative">
-        <canvas
-          ref={canvasRef}
-          width={240}
-          height={240}
-          className="rounded-xl border-2 border-dashed border-stone-300 bg-white touch-none"
-          onMouseDown={startDraw}
-          onMouseMove={draw}
-          onMouseUp={stopDraw}
-          onMouseLeave={stopDraw}
-          onTouchStart={startDraw}
-          onTouchMove={draw}
-          onTouchEnd={stopDraw}
-        />
-        {/* Grid overlay */}
-        <div className="pointer-events-none absolute inset-0 rounded-xl">
-          <div className="absolute left-1/2 top-0 h-full w-px bg-stone-200/50" />
-          <div className="absolute left-0 top-1/2 h-px w-full bg-stone-200/50" />
-        </div>
-      </div>
-
-      <div className="flex gap-2">
-        <button
-          onClick={clearCanvas}
-          className="flex min-h-10 items-center gap-1 rounded-lg border border-stone-200 px-3 py-1.5 text-sm text-stone-600 hover:bg-stone-50"
-        >
-          <RotateCcw size={14} />
-          Effacer
-        </button>
-        {/* Always there: a learner on a keyboard, or writing on paper, never
-            touches the canvas and had no way past this card. */}
-        {!revealed && (
-          <button
-            onClick={handleReveal}
-            className="flex min-h-10 items-center gap-1 rounded-lg bg-primary px-3 py-1.5 text-sm text-white hover:bg-primary/90"
-          >
-            <Eye size={14} />
-            {hasDrawn ? "Vérifier" : "Voir la réponse"}
-          </button>
-        )}
-      </div>
-
-      {revealed && (
-        <div className="flex flex-col items-center gap-2 rounded-xl border border-stone-200 bg-stone-50 p-4">
-          <p className="text-xs text-stone-500">Caractère correct :</p>
-          {segments ? (
-            <CardTerm card={card} segments={segments} revealReading className="term-display text-stone-900" />
-          ) : (
-            // One ruled square per character: a single box around a whole word
-            // stacked its characters vertically, over the label above it.
-            <span
-              className="term-display flex flex-wrap justify-center text-stone-900"
-              style={termLength([...card.front].length * 1.5)}
-              lang={contentLang}
-            >
-              {[...card.front].map((char, i) => (
-                <span key={i} className="term-display--boxed">
-                  {char}
-                </span>
-              ))}
-            </span>
-          )}
-          <AudioButton text={card.front} size="md" />
-        </div>
-      )}
+    <div className="relative">
+      <Squares text={text} lang={contentLang} blank={!corrected} size="9rem" className="text-pen/55" />
+      <canvas
+        aria-hidden="true"
+        className={cn("absolute inset-0 size-full touch-none", corrected ? "pointer-events-none" : "cursor-crosshair")}
+        onPointerDown={(e) => {
+          e.currentTarget.setPointerCapture(e.pointerId);
+          from.current = point(e);
+          draw(e);
+          onStroke();
+        }}
+        onPointerMove={draw}
+        onPointerUp={() => (from.current = null)}
+        onPointerCancel={() => (from.current = null)}
+      />
     </div>
   );
 }
 
-// ------- Grade Buttons (shared) -------
-function GradeButtons({
-  card,
-  onGrade,
-}: {
-  card: SM2Card;
-  onGrade: (grade: SM2Grade) => void;
-}) {
+// ── The grade ─────────────────────────────────────────────────────────
+
+function Grades({ card, suggested, onGrade }: { card: SM2Card; suggested?: Grade; onGrade: (grade: SM2Grade) => void }) {
   const preview = previewScheduling(card);
-
   return (
-    <div className="flex w-full max-w-md flex-col gap-2">
-      <p ref={focusOnMount} tabIndex={-1} className="scroll-mb-32 text-center text-sm text-stone-500 mb-1 focus-visible:outline-none">
-        Comment c&apos;était ?
+    <Thumb>
+      <p ref={focusOnMount} tabIndex={-1} className="mb-2 scroll-mb-32 text-sm focus-visible:outline-none md:text-base">
+        <strong>C’était comment ?</strong> Le mot reviendra dans :
       </p>
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        {gradeButtons.map((btn) => {
-          const intervalLabel = preview[btn.grade]?.interval ?? "";
-          // Map FSRS grade to SM2Grade for backward compat
-          const sm2Grade = (
-            btn.grade === Rating.Again ? 0 :
-            btn.grade === Rating.Hard ? 2 :
-            btn.grade === Rating.Good ? 3 : 5
-          ) as SM2Grade;
-
-          return (
-            <button
-              key={btn.grade}
-              onClick={() => onGrade(sm2Grade)}
-              className={cn(
-                "flex flex-col items-center rounded-lg px-3 py-2 text-sm font-medium transition-transform hover:scale-105",
-                btn.color
-              )}
-            >
-              <span>{btn.label}</span>
-              <span className="text-xs">{intervalLabel}</span>
-            </button>
-          );
-        })}
-      </div>
-    </div>
+      <Choices className="grid-cols-4 gap-2">
+        {GRADES.map(({ grade, value, label }) => (
+          <button
+            key={grade}
+            type="button"
+            data-choice=""
+            onClick={() => onGrade(value)}
+            className={cn(
+              "flex min-h-14 cursor-pointer flex-col items-center justify-center rounded-md border-[1.5px] px-1 text-sm leading-tight font-bold transition-colors",
+              grade === suggested ? "border-spot bg-spot text-white hover:bg-spot-ink" : "border-soft/50 hover:border-spot hover:bg-wash"
+            )}
+          >
+            {label}
+            <span className="text-xs font-normal">{preview[grade]?.interval}</span>
+          </button>
+        ))}
+      </Choices>
+    </Thumb>
   );
 }
-
-// ------- Main Flashcard Component -------
 
 /**
- * Every piece of per-card state — the shuffled options, the flip, the drawing,
- * the grade buttons — belongs to one card in one mode. Keying on both remounts
- * the whole card instead of resetting each piece from an effect.
+ * Every piece of per-card state — the shuffled options, the strokes, the answer —
+ * belongs to one card in one mode. Keying on both remounts the whole card
+ * instead of resetting each piece from an effect.
  */
 export default function Flashcard(props: FlashcardProps) {
   return <FlashcardView key={`${props.card.id}:${props.mode}`} {...props} />;
 }
 
-function FlashcardView({
-  card,
-  mode,
-  onGrade,
-  displayMode: displayModeOverride,
-  furigana = false,
-  distractors = [],
-}: FlashcardProps) {
-  const learnerMode = useDisplayMode();
-  const displayMode = displayModeOverride ?? learnerMode;
-  const [showGrade, setShowGrade] = useState(false);
+function FlashcardView({ card, mode, onGrade, furigana = false, distractors = [] }: FlashcardProps) {
+  const displayMode = useDisplayMode();
+  /** Null until answered; `true` for a card the learner checks on their own. */
+  const [correct, setCorrect] = useState<boolean | null>(null);
+  const answered = correct !== null;
+  const byChoice = mode === "recognize" || mode === "listening";
 
-  function handleMultipleChoiceAnswer() {
-    setShowGrade(true);
-  }
-
-  function handleRevealed() {
-    setShowGrade(true);
-  }
-
-  function handleGrade(grade: SM2Grade) {
-    setShowGrade(false);
-    onGrade(grade);
-  }
-
-  return (
-    <div className="flex w-full flex-col items-center gap-6">
-      {mode === "recognize" && (
-        <RecognizeMode
-          card={card}
-          distractors={distractors}
-          displayMode={displayMode}
-          furigana={furigana}
-          onAnswer={handleMultipleChoiceAnswer}
-        />
-      )}
-      {mode === "recall" && (
-        <RecallMode
-          card={card}
-          displayMode={displayMode}
-          furigana={furigana}
-          onRevealed={handleRevealed}
-        />
-      )}
-      {mode === "listening" && (
-        <ListeningMode
-          card={card}
-          distractors={distractors}
-          onAnswer={handleMultipleChoiceAnswer}
-        />
-      )}
-      {mode === "writing" && (
-        <WritingMode
-          card={card}
-          displayMode={displayMode}
-          furigana={furigana}
-          onRevealed={handleRevealed}
-        />
-      )}
-
-      {showGrade && <GradeButtons card={card} onGrade={handleGrade} />}
-    </div>
+  const others = distractors.filter((d) => d.id !== card.id);
+  const grades = answered && (
+    <Grades card={card} suggested={!byChoice ? undefined : correct ? Rating.Good : Rating.Again} onGrade={onGrade} />
   );
+  const shared = { card, displayMode, furigana };
+
+  switch (mode) {
+    case "recognize":
+      return (
+        <RecognizeMode {...shared} distractors={others} answered={answered} onAnswer={setCorrect}>
+          {grades}
+        </RecognizeMode>
+      );
+    case "listening":
+      return (
+        <ListeningMode card={card} distractors={others} answered={answered} onAnswer={setCorrect}>
+          {grades}
+        </ListeningMode>
+      );
+    case "recall":
+      return (
+        <RecallMode {...shared} revealed={answered} onReveal={() => setCorrect(true)}>
+          {grades}
+        </RecallMode>
+      );
+    case "writing":
+      return (
+        <WritingMode card={card} displayMode={displayMode} revealed={answered} onReveal={() => setCorrect(true)}>
+          {grades}
+        </WritingMode>
+      );
+  }
 }

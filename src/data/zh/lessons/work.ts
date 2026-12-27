@@ -139,7 +139,7 @@ const workLesson: Lesson = {
   titleNative: "工作",
   description:
     "Découvrez la culture du travail taiwanaise, la communication professionnelle et le vocabulaire du bureau.",
-  icon: "💼",
+  icon: "工",
   category: "daily",
   order: 8,
   sections,

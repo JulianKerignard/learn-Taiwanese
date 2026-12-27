@@ -8,7 +8,7 @@ export const unit58: CourseUnit = {
   chapter: 1,
   description:
     "Apprendre le vocabulaire de la maison, des pièces et du mobilier, et savoir décrire où se trouvent les choses",
-  icon: "🏠",
+  icon: "房",
 
   sections: [
     {

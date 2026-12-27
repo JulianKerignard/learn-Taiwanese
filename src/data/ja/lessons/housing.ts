@@ -7,7 +7,7 @@ export const housing: Lesson = {
   titleNative: "すまいのことば",
   description:
     "Lire une annonce immobilière, comprendre ce qu'on paie avant d'emménager, visiter un appartement et se présenter aux voisins. Le vocabulaire de la maison, du 1K au tatami.",
-  icon: "🏠",
+  icon: "住",
   category: "daily",
   order: 6,
 

@@ -8,7 +8,7 @@ export const unit81: CourseUnit = {
   chapter: 4,
   description:
     "Décrire l'apparence physique de quelqu'un avec 他長得很..., le vocabulaire des vêtements et des couleurs, et faire du shopping aux marchés de 五分埔. Attention : commenter le physique est normal à Taiwan !",
-  icon: "👕",
+  icon: "穿",
 
   sections: [
     {

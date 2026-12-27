@@ -7,7 +7,7 @@ export const culture: Lesson = {
   titleNative: "文化とマナー",
   description:
     "Les gestes qu'on ne vous expliquera jamais parce qu'ils vont de soi : quand se déchausser, ce qu'on dit en entrant, pourquoi on refuse deux fois avant d'accepter. Le vocabulaire qui accompagne ces situations.",
-  icon: "⛩️",
+  icon: "祭",
   category: "culture",
   order: 10,
 

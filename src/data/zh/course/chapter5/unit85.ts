@@ -8,7 +8,7 @@ export const unit85: CourseUnit = {
   chapter: 5,
   description:
     "Huit situations de jeu de rôle couvrant la vie sociale, pratique et professionnelle à Taïwan. Pratiquez des dialogues réalistes pour inviter, refuser, complimenter, négocier, commander et vous présenter au travail.",
-  icon: "🎭",
+  icon: "談",
 
   sections: [
     {

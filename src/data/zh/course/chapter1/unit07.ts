@@ -8,7 +8,7 @@ export const unit07: CourseUnit = {
   chapter: 1,
   description:
     "Maîtrisez les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taiwan.",
-  icon: "❓",
+  icon: "問",
 
   sections: [
     {

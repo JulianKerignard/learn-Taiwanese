@@ -8,7 +8,7 @@ export const unit55: CourseUnit = {
   chapter: 5,
   description:
     "Vocabulaire du corps humain, décrire des symptômes et consulter un médecin. Apprenez à utiliser 哪裡不舒服 pour demander ce qui ne va pas, 多久了 pour la durée d'un état, et 應該 pour donner des conseils. Découvrez le système de santé taïwanais, reconnu comme l'un des meilleurs au monde.",
-  icon: "🏥",
+  icon: "健",
 
   sections: [
     {

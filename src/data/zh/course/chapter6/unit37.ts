@@ -8,7 +8,7 @@ export const unit37: CourseUnit = {
   chapter: 6,
   description:
     "Lecture de documents réels de la vie à Taiwan : menus de restaurant, annonces immobilières, horaires de train et reçus de convenience store.",
-  icon: "🍜",
+  icon: "菜",
 
   sections: [
     {

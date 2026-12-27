@@ -8,7 +8,7 @@ export const unit73: CourseUnit = {
   chapter: 3,
   description:
     "Apprenez les complements directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figures (想起來 = se souvenir). Le locuteur est toujours le point de reference.",
-  icon: "🧭",
+  icon: "來",
 
   sections: [
     {

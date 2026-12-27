@@ -7,7 +7,7 @@ export const health: Lesson = {
   titleNative: "からだとけんこう",
   description:
     "Décrire ses symptômes, passer l'accueil d'une clinique, comprendre une ordonnance et acheter le bon médicament en pharmacie. Ce qu'il faut savoir pour être soigné au Japon sans parler couramment.",
-  icon: "🏥",
+  icon: "医",
   category: "survival",
   order: 9,
 

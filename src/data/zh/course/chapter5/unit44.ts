@@ -8,7 +8,7 @@ export const unit44: CourseUnit = {
   chapter: 5,
   description:
     "Unite de revision pure. On revise la grammaire des chapitres 3 et 4 : 了₁, 了₂, 過, 會, les comparaisons (比/更/最), la face (面子) et la politesse.",
-  icon: "🔄",
+  icon: "複",
 
   sections: [
     {

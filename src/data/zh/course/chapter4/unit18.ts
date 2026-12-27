@@ -8,7 +8,7 @@ export const unit18: CourseUnit = {
   chapter: 4,
   description:
     "Apprenez à parler de vous en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taiwan.",
-  icon: "🤝",
+  icon: "友",
 
   sections: [
     {

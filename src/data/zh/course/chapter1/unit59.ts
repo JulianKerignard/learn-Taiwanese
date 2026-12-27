@@ -8,7 +8,7 @@ export const unit59: CourseUnit = {
   chapter: 1,
   description:
     "Apprendre le vocabulaire des vêtements, les verbes 穿 et 戴, et les classificateurs pour les habits",
-  icon: "👕",
+  icon: "衣",
 
   sections: [
     {

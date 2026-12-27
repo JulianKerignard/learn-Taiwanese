@@ -8,7 +8,7 @@ export const unit28: CourseUnit = {
   chapter: 6,
   description:
     "Maîtrisez 30+ classificateurs courants, apprenez à les utiliser dans des situations réelles à Taiwan, et testez vos connaissances.",
-  icon: "🎯",
+  icon: "量",
 
   sections: [
     {

@@ -211,7 +211,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     titleNative: "モーラとアクセント",
     description:
       "La synthèse sonore du japonais : compter les mores d'un mot sans hésiter, et entendre la chute de hauteur qui sépare あめ (la pluie) de あめ (le bonbon).",
-    icon: "🎵",
+    icon: "拍",
     requiredScore: 0.6,
     prerequisites: ["unit-06"],
   },
@@ -223,7 +223,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     titleNative: "あいさつとありがとう",
     description:
       "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, vous saluez selon l'heure, vous remerciez au bon degré de politesse et vous abordez un inconnu sans hésiter.",
-    icon: "🙇",
+    icon: "礼",
     requiredScore: 0.6,
     prerequisites: ["unit-07"],
   },
@@ -271,7 +271,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     titleNative: "あります・います と 場所のことば",
     description:
       "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité vous demandez et vous comprenez où se trouve quelque chose dans une gare japonaise.",
-    icon: "📍",
+    icon: "所",
     requiredScore: 0.6,
     prerequisites: ["unit-11"],
   },

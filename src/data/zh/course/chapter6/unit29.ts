@@ -8,7 +8,7 @@ export const unit29: CourseUnit = {
   chapter: 7,
   description:
     "Révisez toute la grammaire apprise en 20 unités, découvrez les ressources pour continuer, et apprenez les expressions taiwanaises (台語) les plus courantes.",
-  icon: "🎓",
+  icon: "步",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit16: CourseUnit = {
   chapter: 3,
   description:
     "Après avoir maîtrisé 了 (action accomplie), distinguez maintenant 過 (expérience de vie) et 會 (futur/capacité). Apprenez à choisir la bonne particule selon votre intention.",
-  icon: "🔮",
+  icon: "過",
 
   sections: [
     {

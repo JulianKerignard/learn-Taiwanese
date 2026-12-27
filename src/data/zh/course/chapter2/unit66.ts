@@ -8,7 +8,7 @@ export const unit66: CourseUnit = {
   chapter: 2,
   description:
     "Décrire sa routine quotidienne, les actions du matin au soir. Apprendre les verbes d'activités journalières, utiliser 先...然後... pour exprimer une séquence, 每天/每個星期 pour la fréquence, et l'ordre temps + verbe en chinois.",
-  icon: "⏰",
+  icon: "早",
 
   sections: [
     {

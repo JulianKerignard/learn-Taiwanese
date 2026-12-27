@@ -8,7 +8,7 @@ export const unit12: CourseUnit = {
   chapter: 2,
   description:
     "Apprenez les phrases essentielles pour les urgences, consultez un médecin et découvrez l'excellent système de santé taiwanais.",
-  icon: "🏥",
+  icon: "急",
 
   sections: [
     {

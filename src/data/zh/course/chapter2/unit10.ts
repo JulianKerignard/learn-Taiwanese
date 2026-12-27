@@ -8,7 +8,7 @@ export const unit10: CourseUnit = {
   chapter: 2,
   description:
     "Négociez les prix, payez de différentes manières et découvrez pourquoi les convenience stores sont le centre de la vie taiwanaise.",
-  icon: "🛒",
+  icon: "買",
 
   sections: [
     {

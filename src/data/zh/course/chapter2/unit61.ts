@@ -8,7 +8,7 @@ export const unit61: CourseUnit = {
   chapter: 2,
   description:
     "Apprendre le vocabulaire des aliments et boissons, commander avec 要/想要, exprimer les quantités, et découvrir la culture culinaire taiwanaise au quotidien",
-  icon: "🍜",
+  icon: "飯",
 
   sections: [
     {

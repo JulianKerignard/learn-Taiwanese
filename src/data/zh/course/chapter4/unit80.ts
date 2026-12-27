@@ -8,7 +8,7 @@ export const unit80: CourseUnit = {
   chapter: 4,
   description:
     "Films, séries, musique et réseaux sociaux à Taiwan. Découvrez l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taiwanais, et apprenez à recommander un film ou parler de vos goûts.",
-  icon: "🎬",
+  icon: "影",
 
   sections: [
     {

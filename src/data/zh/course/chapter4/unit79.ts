@@ -8,7 +8,7 @@ export const unit79: CourseUnit = {
   chapter: 4,
   description:
     "Découvrez la nature spectaculaire de Taiwan — ses montagnes, ses mers et ses parcs nationaux. Apprenez le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taiwan.",
-  icon: "🌿",
+  icon: "山",
 
   sections: [
     {

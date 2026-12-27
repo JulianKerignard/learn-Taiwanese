@@ -8,7 +8,7 @@ export const unit15: CourseUnit = {
   chapter: 3,
   description:
     "Maîtrisez le premier usage de 了 : marquer l'accomplissement d'une action. Comprenez pourquoi 了 n'est PAS un passé composé et apprenez à le placer correctement dans vos phrases.",
-  icon: "✅",
+  icon: "了",
 
   sections: [
     {

@@ -8,7 +8,7 @@ export const unit36: CourseUnit = {
   chapter: 6,
   description:
     "Mets-toi en situation : chez le médecin, en échange linguistique, ou en visite d'appartement. Construis tes phrases en chinois pour des situations réelles.",
-  icon: "🎭",
+  icon: "演",
 
   sections: [
     {

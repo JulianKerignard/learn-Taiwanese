@@ -139,7 +139,7 @@ const socialLesson: Lesson = {
   titleNative: "社交生活",
   description:
     "Faites des amis, découvrez les sorties populaires et maîtrisez les codes sociaux taiwanais.",
-  icon: "🎉",
+  icon: "友",
   category: "social",
   order: 7,
   sections,

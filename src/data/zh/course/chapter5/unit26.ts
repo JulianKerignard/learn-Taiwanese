@@ -8,7 +8,7 @@ export const unit26: CourseUnit = {
   chapter: 5,
   description:
     "Maintenant que vous avez du vocabulaire, revisitez les tons en contexte réel : tons dans les phrases complètes, erreurs typiques des francophones, et pratique intensive.",
-  icon: "🎵",
+  icon: "調",
 
   sections: [
     {

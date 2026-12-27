@@ -8,7 +8,7 @@ export const unit07: CourseUnit = {
   chapter: 1,
   description:
     "La synthèse sonore du japonais : compter les mores d'un mot sans hésiter, et entendre la chute de hauteur qui sépare あめ (la pluie) de あめ (le bonbon).",
-  icon: "🎵",
+  icon: "拍",
 
   sections: [
     {

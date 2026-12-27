@@ -1,62 +1,81 @@
 import { notFound } from "next/navigation";
-import HomeContent, { type KanaGoal, type LessonCard } from "./HomeContent";
-import { kanaData, lessonsData } from "@/data/server";
+import HomeContent, { type HomeText, type HomeTheme, type HomeUnit, type KanaGoal } from "./HomeContent";
+import { courseData, kanaData, lessonsData, readingsData } from "@/data/server";
 import { courseMeta, getLevelForUnit, pathOrder } from "@/data/meta";
 import { getLanguage, levelName } from "@/lib/language";
+import type { VocabularyItem } from "@/types";
 
-/** How many lesson cards the home page shows. */
-const FEATURED_LESSONS = 5;
+/**
+ * The word a unit prints on the sheet: one it teaches, that fills the squares.
+ * Four characters is a full line on a phone and a full column on a desktop.
+ */
+function sheetWord(vocabulary: VocabularyItem[]) {
+  const long = (item: VocabularyItem) => [...item.term].length;
+  const word =
+    vocabulary.find((item) => long(item) === 4) ??
+    vocabulary.find((item) => long(item) === 3) ??
+    vocabulary.find((item) => long(item) === 2) ??
+    vocabulary[0];
+  return word && { term: word.term, reading: word.reading, romanization: word.romanization, french: word.french };
+}
 
-export default async function HomePage({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}) {
+export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
   const language = getLanguage(lang);
   if (!language) notFound();
 
-  // The lesson corpus is resolved here and reduced to what a card renders. Were
-  // HomeContent to import it itself, both editions' lessons would ship to the
-  // browser on the first page every visitor sees.
-  const { lessons } = await lessonsData(language.code);
-  const featured: LessonCard[] = lessons
-    .slice(0, FEATURED_LESSONS)
-    .map(({ id, slug, title, titleNative, description, icon }) => ({
-      id,
-      slug,
-      title,
-      titleNative,
-      description,
-      icon,
-    }));
+  // The corpora are resolved here and reduced to what the page prints. Were
+  // HomeContent to import them itself, both editions would ship to the browser
+  // on the first page every visitor sees.
+  const [{ lessons }, { gradedTexts }, { getUnitById }, kanaCourse] = await Promise.all([
+    lessonsData(language.code),
+    readingsData(language.code),
+    courseData(language.code),
+    language.readingCourse ? kanaData(language.code) : null,
+  ]);
 
-  // Every unit's label, since only the browser knows which one is current.
-  // "HSK 3" going up, "JLPT N3" going down — the scale comes from the registry.
+  const themes: HomeTheme[] = lessons.map(({ id, slug, title, titleNative, icon, vocabulary }) => ({
+    id,
+    slug,
+    title,
+    titleNative,
+    glyph: icon,
+    words: vocabulary.length,
+  }));
+
+  // Every unit, since only the browser knows which one is current.
   const order = pathOrder(language.code);
-  const unitLabels = Object.fromEntries(
+  const units: Record<string, HomeUnit> = Object.fromEntries(
     courseMeta(language.code).allUnitMetas.map((unit) => {
       const level = getLevelForUnit(language.code, unit);
-      const prefix = level ? `${levelName(language, level.level)} — ` : "";
-      return [unit.id, `${prefix}Unité ${order.indexOf(unit.id) + 1} : ${unit.title}`];
+      return [
+        unit.id,
+        {
+          position: order.indexOf(unit.id) + 1,
+          title: unit.title,
+          level: level ? levelName(language, level.level) : "",
+          word: sheetWord(getUnitById(unit.id)?.vocabulary ?? []),
+        },
+      ];
     })
   );
 
-  // The "learn to read first" card counts mastered signs against the basic
-  // table. The ids are resolved here: the kana module stays out of the bundle.
-  const kanaCourse = language.readingCourse ? await kanaData(language.code) : null;
-  const kanaGoal: KanaGoal | null = kanaCourse
-    ? {
-        hiragana: kanaCourse.kana
-          .filter((k) => k.script === "hiragana" && k.group === "basic")
-          .map((k) => k.id),
-        katakana: kanaCourse.kana
-          .filter((k) => k.script === "katakana" && k.group === "basic")
-          .map((k) => k.id),
-      }
-    : null;
+  const texts: HomeText[] = gradedTexts.map((text) => ({ id: text.id, title: text.titleFr }));
+
+  // The signs the reading course teaches, in its order: the module itself, with
+  // its mnemonics and its words, stays out of the bundle.
+  const basic = (script: string) =>
+    kanaCourse?.kana.filter((k) => k.script === script && k.group === "basic").map((k) => ({ id: k.id, char: k.char })) ?? [];
+  const kanaGoal: KanaGoal | null = kanaCourse ? { hiragana: basic("hiragana"), katakana: basic("katakana") } : null;
 
   return (
-    <HomeContent lang={language.segment} lessons={featured} unitLabels={unitLabels} kanaGoal={kanaGoal} />
+    <HomeContent
+      lang={language.segment}
+      firstUnit={order[0]}
+      units={units}
+      themes={themes}
+      texts={texts}
+      kanaGoal={kanaGoal}
+    />
   );
 }

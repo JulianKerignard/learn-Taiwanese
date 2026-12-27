@@ -7,7 +7,7 @@ export const survival: Lesson = {
   titleNative: "こまったときのことば",
   description:
     "Les mots qu'on espère ne jamais utiliser et qu'il faut connaître avant d'en avoir besoin : douleur, police, objets perdus, secousses. Vocabulaire d'urgence et panneaux à savoir lire.",
-  icon: "🆘",
+  icon: "助",
   category: "survival",
   order: 2,
 

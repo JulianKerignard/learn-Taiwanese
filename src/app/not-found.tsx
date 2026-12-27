@@ -14,7 +14,6 @@ export default function NotFound() {
       <div className="flex w-full flex-col gap-2">
         {LANGUAGE_SEGMENTS.map((segment) => (
           <Link key={segment} href={langHref(segment)} className="btn-secondary gap-2 py-3">
-            <span aria-hidden="true">{LANGUAGES[segment].flag}</span>
             {LANGUAGES[segment].name}
           </Link>
         ))}

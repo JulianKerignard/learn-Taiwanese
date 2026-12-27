@@ -8,7 +8,7 @@ export const unit49: CourseUnit = {
   chapter: 5,
   description:
     "Parler de ses projets, de ses rêves et faire des plans pour l'avenir. Apprenez à utiliser 打算 pour les intentions, 希望 pour les souhaits, et la structure conditionnelle 如果...就... pour envisager des possibilités.",
-  icon: "🎯",
+  icon: "想",
 
   sections: [
     {

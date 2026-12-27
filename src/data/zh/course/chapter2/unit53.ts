@@ -8,7 +8,7 @@ export const unit53: CourseUnit = {
   chapter: 2,
   description:
     "Parler de ses activités quotidiennes, loisirs et passe-temps",
-  icon: "⚽",
+  icon: "玩",
 
   sections: [
     {
