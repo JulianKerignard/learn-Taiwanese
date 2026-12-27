@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Check, ChevronRight, MapPin, Sparkles } from "lu
 import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
 import { isLessonMastered, lessonMastery } from "@/lib/kanji";
+import { useHashView } from "@/lib/use-hash-view";
 import type { KanjiProgress } from "@/types/kanji";
 import { buildLessonQuiz, type KanjiCard, type KanjiWord, type PageLesson, type Question } from "./kanji-ui";
 import KanjiQuiz, { QuizSummary, type QuizResult } from "./KanjiQuiz";
@@ -61,7 +62,8 @@ function groupsOf(lessons: PageLesson[], levelLabels: Record<number, string>): G
  */
 export default function KanjiPath({ lessons, byChar, all, words, levelLabels, progress, currentUnit, ready, onAnswer }: Props) {
   const lang = useContentLang();
-  const [openId, setOpenId] = useState<string | null>(null);
+  // In the URL: Back closes the lesson instead of leaving the page.
+  const [openId, open] = useHashView();
   const groups = useMemo(() => groupsOf(lessons, levelLabels), [lessons, levelLabels]);
 
   const reached = currentUnit
@@ -71,11 +73,6 @@ export default function KanjiPath({ lessons, byChar, all, words, levelLabels, pr
     ? (reached.find((lesson) => !isLessonMastered(lesson, progress)) ??
         lessons.find((lesson) => !isLessonMastered(lesson, progress)))?.unitId
     : undefined;
-
-  function open(id: string | null) {
-    setOpenId(id);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
 
   const openIndex = lessons.findIndex((lesson) => lesson.unitId === openId);
   if (openIndex >= 0) {

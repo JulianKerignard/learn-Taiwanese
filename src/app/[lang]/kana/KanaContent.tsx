@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { Route, Grid3x3, Dumbbell, BookOpen, ArrowRight, CalendarCheck } from "lucide-react";
@@ -11,6 +11,7 @@ import { isMastered, nextBox } from "@/lib/kana";
 import { getLanguage, langHref } from "@/lib/language";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
+import { currentHashView } from "@/lib/use-hash-view";
 import type { Kana, KanaLesson, KanaProgress, KanaScript, KanaWord } from "@/types/kana";
 import LessonPath from "./LessonPath";
 import DailySession from "./DailySession";
@@ -49,8 +50,10 @@ export default function KanaContent({
   const lang = useContentLang();
   // The daily session is the front door: learning a syllabary is a habit of a
   // few minutes a day, and the session decides what those minutes hold.
-  const [tab, setTab] = useState<Tab>("today");
-  const [script, setScript] = useState<KanaScript>("hiragana");
+  // A lesson named in the URL (refresh, shared link) opens on its own tab.
+  const linkedLesson = () => lessons.find((lesson) => lesson.id === currentHashView());
+  const [tab, setTab] = useClientState<Tab>(() => (linkedLesson() ? "path" : "today"), "today");
+  const [script, setScript] = useClientState<KanaScript>(() => linkedLesson()?.script ?? "hiragana", "hiragana");
   const [progress, setProgress, ready] = useClientState(readProgress, EMPTY);
 
   const record = useCallback(
@@ -188,16 +191,19 @@ export default function KanaContent({
       </div>
 
       <div id="kana-panel" role="tabpanel" aria-labelledby={`kana-tab-${tab}`}>
-        {tab === "today" && (
+        {/* Hidden, not unmounted: looking a sign up in the chart in the middle
+            of a session used to throw the session away. */}
+        <div hidden={tab !== "today"}>
           <DailySession
             kana={kana}
             lessons={lessons}
             words={words}
             progress={progress}
             ready={ready}
+            active={tab === "today"}
             onAnswer={record}
           />
-        )}
+        </div>
         {tab === "path" && (
           <LessonPath
             key={script}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Check, X, ArrowRight, Volume2 } from "lucide-react";
 import ProgressBar from "@/components/ProgressBar";
 import { useContentLang } from "@/components/ContentLanguage";
@@ -39,10 +39,13 @@ const spoken = (q: Question) => (q.kind === "word" ? q.word.term : q.target.char
  */
 export default function QuizRunner({
   questions,
+  active = true,
   onAnswer,
   onFinish,
 }: {
   questions: Question[];
+  /** False while the quiz is hidden behind another tab: its shortcuts must not answer. */
+  active?: boolean;
   onAnswer: (kanaId: string, correct: boolean) => void;
   onFinish: (results: QuizResult[]) => void;
 }) {
@@ -54,6 +57,8 @@ export default function QuizRunner({
   const nextRef = useRef<HTMLButtonElement>(null);
 
   const question = questions[index];
+  /** The sign to recognise by ear could not be played. */
+  const [silent, setSilent] = useState(false);
   const answered = picked !== null;
   const lastCorrect = answered ? results[results.length - 1]?.correct : false;
 
@@ -85,6 +90,7 @@ export default function QuizRunner({
     setIndex(index + 1);
     setPicked(null);
     setTyped("");
+    setSilent(false);
   }
 
   // The sign is heard after answering, and the next question may speak as it
@@ -99,16 +105,22 @@ export default function QuizRunner({
     if (answered) nextRef.current?.focus();
   }, [answered]);
 
+  const playTarget = useCallback((char: string) => {
+    speak(char)
+      .catch(() => false)
+      .then((heard) => setSilent(!heard));
+  }, []);
+
   // A listening question speaks as it appears.
   useEffect(() => {
-    if (question?.kind === "choice" && question.mode === "listen") speak(question.target.char).catch(() => {});
-  }, [question]);
+    if (question?.kind === "choice" && question.mode === "listen") playTarget(question.target.char);
+  }, [question, playTarget]);
 
   // Digits pick an option. Enter only when focus is on nothing interactive:
   // a focused button or input already handles it natively.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!active || e.metaKey || e.ctrlKey || e.altKey) return;
       const target = e.target as HTMLElement | null;
       const tag = target?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
@@ -157,12 +169,18 @@ export default function QuizRunner({
         {isListen && (
           <button
             type="button"
-            onClick={() => speak(question.target.char).catch(() => {})}
+            onClick={() => playTarget(question.target.char)}
             className="flex h-20 w-20 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors hover:bg-primary/20"
             aria-label="Réécouter le signe"
           >
             <Volume2 className="h-9 w-9" />
           </button>
+        )}
+        {/* Without sound the question has no answer: write what it would have said. */}
+        {isListen && silent && (
+          <p role="alert" className="rounded-lg bg-warning/10 px-4 py-2 text-sm text-warning-ink">
+            Son indisponible. Voici ce que tu aurais entendu : <strong>{question.target.romaji}</strong>
+          </p>
         )}
 
         {question.kind === "type" ? (
