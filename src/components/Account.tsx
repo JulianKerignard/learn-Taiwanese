@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from "react";
 import { checkUser, connectAccount, flushSync, login, setConnected } from "@/lib/sync";
 import IntentLink from "@/components/IntentLink";
 import SyncStatus, { SyncErrorDetail } from "@/components/SyncStatus";
-import { cn } from "@/lib/cn";
 import { langHref, type LanguageSegment } from "@/lib/language";
 
 /** The server states its own refusals; this one is for when it said nothing. */
@@ -88,7 +87,7 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
   }
 
   return (
-    <div ref={root} className="relative flex items-center">
+    <div ref={root} className="relative flex min-w-0 items-center">
       <button
         type="button"
         onClick={() => {
@@ -97,12 +96,12 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
         }}
         aria-expanded={open}
         aria-controls="account"
-        className="tap-target flex cursor-pointer items-center gap-1.5 text-sm font-semibold text-ink hover:text-spot"
+        className="group tap-target flex min-w-0 cursor-pointer items-center gap-1.5 text-sm font-semibold text-ink hover:text-spot"
       >
         {user ? (
           <>
-            {/* Names run to 32 characters. */}
-            <span className="max-w-[6.5rem] truncate">{user.username}</span>
+            {/* Names run to 32 characters. On a phone, a save that failed takes the name's place. */}
+            <span className="max-w-[6.5rem] min-w-0 truncate group-has-data-failed:max-sm:hidden">{user.username}</span>
             <SyncStatus />
           </>
         ) : (
@@ -145,10 +144,12 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
                 onChange={(e) => setName(e.target.value)}
                 autoComplete="username"
                 autoCapitalize="none"
-                aria-describedby="login-help"
+                aria-describedby={error ? "login-error login-help" : "login-help"}
+                aria-invalid={error ? true : undefined}
                 className="field"
                 autoFocus
               />
+              {error && <Refusal id="login-error">{error}</Refusal>}
               <button type="submit" disabled={loading} className="btn-primary mt-3 w-full">
                 {loading ? "Connexion…" : "Retrouver ma progression"}
               </button>
@@ -158,13 +159,17 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
               </p>
             </form>
           )}
-          {error && (
-            <p role="alert" className={cn("text-sm font-semibold text-pen", user ? "mt-2" : "mt-3")}>
-              {error}
-            </p>
-          )}
+          {user && error && <Refusal>{error}</Refusal>}
         </div>
       )}
     </div>
+  );
+}
+
+function Refusal({ id, children }: { id?: string; children: string }) {
+  return (
+    <p id={id} role="alert" className="mt-2 text-sm font-semibold text-pen">
+      {children}
+    </p>
   );
 }
