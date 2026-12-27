@@ -64,7 +64,8 @@ export default function HangmanContent({
   const copy = COPY[language.code];
 
   const unitsOf = useCallback(
-    (word: GameWord) => (isJapanese ? splitMora(word.reading) : [...word.term]),
+    // Letters only: 你從哪裡來？ asked for its question mark too.
+    (word: GameWord) => (isJapanese ? splitMora(word.reading) : [...word.term].filter((c) => /\p{L}/u.test(c))),
     [isJapanese]
   );
 

@@ -365,7 +365,6 @@ function Exercise({
             <span className="chinese text-2xl text-stone-800" lang={contentLang}>{currentWord.native}</span>
             <AudioButton text={currentWord.native} size="sm" />
           </div>
-          <p className="text-xs text-stone-500 italic">{currentWord.romanization}</p>
         </div>
       ) : (
         <div className="flex flex-col items-center gap-3">
