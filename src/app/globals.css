@@ -152,8 +152,10 @@
     -webkit-text-stroke: var(--pen-stroke) currentColor;
   }
 
-  /* Inherited as a length: a reading would take the outline of its character. */
+  /* Pinyin or rōmaji over a character: printed, not written. */
   rt:not(.chinese) {
+    font-family: var(--font-sans);
+    font-weight: 400;
     -webkit-text-stroke-width: 0;
   }
 
