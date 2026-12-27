@@ -1,4 +1,4 @@
-import Link from "next/link";
+import IntentLink from "@/components/IntentLink";
 import { LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/lib/language";
 import { cn } from "@/lib/cn";
 
@@ -17,7 +17,7 @@ export default function EditionPicker({ lang, className }: { lang: LanguageSegme
           const edition = LANGUAGES[segment];
           const active = segment === lang;
           return (
-            <Link
+            <IntentLink
               key={segment}
               href={langHref(segment)}
               aria-current={active ? "true" : undefined}
@@ -30,7 +30,7 @@ export default function EditionPicker({ lang, className }: { lang: LanguageSegme
                 <span aria-hidden="true">{edition.flag}</span> {edition.name}
               </span>
               <span className="text-xs text-stone-500">{active ? "Édition ouverte" : "Ouvrir cette édition"}</span>
-            </Link>
+            </IntentLink>
           );
         })}
       </div>
