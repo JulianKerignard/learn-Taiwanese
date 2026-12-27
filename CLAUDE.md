@@ -161,8 +161,10 @@ No external state library. All client state flows through React hooks + localSto
 - **Both directions merge.** `/api/progress/save` merges what it receives into the stored rows with the same per-key rules as `syncDown()`: two signed-in devices never overwrite each other. Blank values therefore erase nothing.
 - **Both editions travel together**: every pull covers `/taiwan` and `/japon`, whichever is being viewed. Only the keys written since the last save go up (3 s debounce, 20 s at most), or on the way out of the page.
 - **When**: pulled at login, on every page load while signed in, and when a tab comes back after 5 minutes. `/api/progress/load` answers 304 on an unchanged ETag. A pull that changes something fires a `storage` event; read stored state shown as it stands through `useStoredState()` (`use-client-state.ts`) to follow it and the other tabs.
-- **Reset** goes through `resetEdition()`: a per-edition marker (`<prefix>-reset-at`, `reset_at` on the server) tells the server, then the other devices, to drop what predates it. A save from before the marker gets a 409, which triggers a pull.
-- **Accounts sharing a browser**: `sync-owner` names the account the local data belongs to. It outlives the logout; signing in as someone else sets the previous account's keys aside under `account-<id>/…` instead of merging them.
+- **Reset** goes through `resetEdition()`, the account first and nothing at all if it refuses: a per-edition marker (`<prefix>-reset-at`, `reset_at` on the server) tells the server, then the other devices, to drop what predates it. A save from before the marker gets a 409, which triggers a pull.
+- **Accounts sharing a browser**: `sync-owner` names the account the local data belongs to. It outlives the logout; signing in as someone else sets the previous account's keys aside under `account-<id>/…` instead of merging them. A key added to `KEYS` follows by itself.
+
+Mock test drafts (`KEYS.testDraft`, one per test id) are written every second, straight to localStorage: never synced.
 
 ### Spaced Repetition (FSRS)
 
@@ -234,7 +236,7 @@ save compares against it and ignores request headers entirely. Without it the ch
 `x-forwarded-host` then `host` — which still works behind a proxy that rewrites `Host`, but is looser.
 
 Also enforced: `sameSite: "strict"` plus the Origin check above (login-CSRF), `/api/progress/save`
-caps each key at 2 MB and the body at 4 MB measured in **bytes**, and
+caps each key at 2 MB (once merged) and the body at 4 MB measured in **bytes**, and
 `db.pragma("foreign_keys = ON")` — off by default in SQLite, which made the `user_data` foreign key
 decorative.
 
