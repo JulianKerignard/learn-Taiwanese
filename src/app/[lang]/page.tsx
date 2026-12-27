@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import HomeContent, { type KanaGoal, type LessonCard } from "./HomeContent";
 import { kanaData, lessonsData } from "@/data/server";
-import { getLanguage } from "@/lib/language";
+import { courseMeta, getLevelForUnit, pathOrder } from "@/data/meta";
+import { getLanguage, levelName } from "@/lib/language";
 
 /** How many lesson cards the home page shows. */
 const FEATURED_LESSONS = 5;
@@ -30,6 +31,17 @@ export default async function HomePage({
       icon,
     }));
 
+  // Every unit's label, since only the browser knows which one is current.
+  // "HSK 3" going up, "JLPT N3" going down — the scale comes from the registry.
+  const order = pathOrder(language.code);
+  const unitLabels = Object.fromEntries(
+    courseMeta(language.code).allUnitMetas.map((unit) => {
+      const level = getLevelForUnit(language.code, unit);
+      const prefix = level ? `${levelName(language, level.level)} — ` : "";
+      return [unit.id, `${prefix}Unité ${order.indexOf(unit.id) + 1} : ${unit.title}`];
+    })
+  );
+
   // The "learn to read first" card counts mastered signs against the basic
   // table. The ids are resolved here: the kana module stays out of the bundle.
   const kanaCourse = language.readingCourse ? await kanaData(language.code) : null;
@@ -44,5 +56,7 @@ export default async function HomePage({
       }
     : null;
 
-  return <HomeContent lang={language.segment} lessons={featured} kanaGoal={kanaGoal} />;
+  return (
+    <HomeContent lang={language.segment} lessons={featured} unitLabels={unitLabels} kanaGoal={kanaGoal} />
+  );
 }

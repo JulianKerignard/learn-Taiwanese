@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 import { getCards, upsertCard } from "@/lib/storage";
 import { cardSegments, readDisplayMode, usesFurigana } from "@/lib/display";
 import type { UserSettings } from "@/types";
-import { createCard } from "@/lib/fsrs";
+import { createCard } from "@/lib/cards";
 import { japaneseCollator } from "@/lib/japanese";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";

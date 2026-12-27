@@ -6,7 +6,7 @@ import { RotateCcw, Layers, ChevronRight, Sparkles, BookOpen, GraduationCap } fr
 import ProgressBar from "@/components/ProgressBar";
 import { cn } from "@/lib/cn";
 import { getCards } from "@/lib/storage";
-import { getStats } from "@/lib/fsrs";
+import { getStats } from "@/lib/cards";
 import {
   getRecommendedTopics,
   groupCardsByUnit,

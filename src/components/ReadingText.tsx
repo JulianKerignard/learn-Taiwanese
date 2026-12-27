@@ -3,7 +3,7 @@
 import { useState, useEffect, useLayoutEffect, useRef, useCallback, useMemo } from "react";
 import { cn } from "@/lib/cn";
 import { speak } from "@/lib/tts";
-import { createCard } from "@/lib/fsrs";
+import { createCard } from "@/lib/cards";
 import { getCards, upsertCard, storageGet, storageSet, KEYS } from "@/lib/storage";
 import { useDisplayMode } from "@/lib/display";
 import AudioButton from "@/components/AudioButton";

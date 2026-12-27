@@ -23,11 +23,10 @@ import { cn } from "@/lib/cn";
 import {
   completeUnit,
 } from "@/lib/progress";
-import { upsertCard, updateStreak, getCards } from "@/lib/storage";
-import { createCard } from "@/lib/fsrs";
+import { addNewCards, updateStreak, getCards } from "@/lib/storage";
+import { createCard } from "@/lib/cards";
 import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
 import type { Chapter, CourseUnit, ProficiencyLevel } from "@/types/course";
-import { unitPosition } from "@/data/meta";
 import { useClientState } from "@/lib/use-client-state";
 
 /** Stable FSRS card id for a unit vocabulary entry. */
@@ -44,6 +43,8 @@ interface UnitContentProps {
   /** The route param — the address, even when nothing is found at it. */
   unitId: string;
   unit?: CourseUnit;
+  /** Its number in the path. Resolved by the server: the catalogue is 20 KB of JavaScript. */
+  position: number;
   /** The whole parcours in order: completing a unit advances through it. */
   chapters: Chapter[];
   level?: ProficiencyLevel;
@@ -57,6 +58,7 @@ export default function UnitContent({
   lang,
   unitId,
   unit,
+  position,
   chapters,
   level,
   levelUnitIds,
@@ -149,23 +151,20 @@ export default function UnitContent({
 
   const handleAddAllVocab = useCallback(() => {
     if (!unit) return;
-    // Skip cards already in the store: re-adding would reset their FSRS history.
-    const existingIds = new Set(getCards().map((c) => c.id));
-    for (const item of unit.vocabulary) {
-      const id = vocabCardId(unitId, item.term);
-      if (existingIds.has(id)) continue;
-      const card = createCard({
-        id,
-        front: item.term,
-        back: item.french,
-        romanization: item.romanization,
-        reading: item.reading,
-        segments: item.segments,
-        type: "vocabulary",
-        lessonId: unitId,
-      });
-      upsertCard(card);
-    }
+    addNewCards(
+      unit.vocabulary.map((item) =>
+        createCard({
+          id: vocabCardId(unitId, item.term),
+          front: item.term,
+          back: item.french,
+          romanization: item.romanization,
+          reading: item.reading,
+          segments: item.segments,
+          type: "vocabulary",
+          lessonId: unitId,
+        })
+      )
+    );
     setVocabAdded(true);
   }, [unit, unitId, setVocabAdded]);
 
@@ -203,7 +202,6 @@ export default function UnitContent({
     );
   }
 
-  const position = unitPosition(LANGUAGES[lang].code, unitId);
   const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
     { key: "course", label: "Cours", icon: <BookOpen className="h-4 w-4" /> },
     { key: "vocabulary", label: "Vocabulaire", icon: <Languages className="h-4 w-4" /> },

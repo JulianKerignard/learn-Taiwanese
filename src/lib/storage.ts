@@ -168,6 +168,23 @@ export function upsertCard(card: SM2Card): void {
   saveCards(cards);
 }
 
+/**
+ * Adds the cards the store does not have yet (an existing one keeps its review
+ * history) and returns the store. One read and one write for the lot: a lesson's
+ * vocabulary added card by card rewrote the whole store twenty times over.
+ */
+export function addNewCards(cards: SM2Card[]): SM2Card[] {
+  const stored = getCards();
+  const known = new Set(stored.map((c) => c.id));
+  for (const card of cards) {
+    if (known.has(card.id)) continue;
+    known.add(card.id);
+    stored.push(card);
+  }
+  saveCards(stored);
+  return stored;
+}
+
 // Progress
 /** Shape a page can render from before localStorage is read. */
 export const defaultProgress: UserProgress = {

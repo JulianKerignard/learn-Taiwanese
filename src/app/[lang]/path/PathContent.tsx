@@ -7,12 +7,11 @@ import { cn } from "@/lib/cn";
 import {
   getPathProgress,
   getLevelCompletedCount,
-  getCurrentLevel,
   EMPTY_PATH_PROGRESS,
 } from "@/lib/progress";
 // Metadata only: a level card shows a title, a unit count and a lock state.
 // @/data/server here would drag every unit module into this route's bundle.
-import { courseMeta, getLevelUnitMetas } from "@/data/meta";
+import { courseMeta, getLevelForUnit, getLevelUnitMetas, getUnitMetaById } from "@/data/meta";
 import {
   LANGUAGES,
   langHref,
@@ -35,7 +34,10 @@ export default function PathContent({ lang }: { lang: LanguageSegment }) {
   const totalUnits = allUnitMetas.length;
 
   const completedCount = progress.completedUnits.length;
-  const currentLevel = getCurrentLevel(code, progress);
+  // No unit yet: the entry level is the first of the table, which each edition
+  // orders by progression — HSK 1 going up, JLPT N5 going down.
+  const currentUnit = getUnitMetaById(code, progress.currentUnit);
+  const currentLevel = currentUnit ? getLevelForUnit(code, currentUnit) : levels[0];
 
   return (
     <div className="flex flex-col gap-10">

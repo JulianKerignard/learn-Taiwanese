@@ -15,17 +15,14 @@ import EditionPicker from "@/components/EditionPicker";
 import IntentLink from "@/components/IntentLink";
 import { getProgress, getCards, defaultProgress, storageGet, KEYS } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
-import { getStats } from "@/lib/fsrs";
-import { getUnitMetaById, unitPosition } from "@/data/meta";
+import { getStats } from "@/lib/cards";
 import {
   getPathProgress,
-  getCurrentLevel,
   EMPTY_PATH_PROGRESS,
 } from "@/lib/progress";
 import {
   LANGUAGES,
   langHref,
-  levelName,
   type LanguageSegment,
 } from "@/lib/language";
 import { isMastered } from "@/lib/kana";
@@ -75,10 +72,13 @@ const EMPTY_HOME: {
 export default function HomeContent({
   lang,
   lessons,
+  unitLabels,
   kanaGoal,
 }: {
   lang: LanguageSegment;
   lessons: LessonCard[];
+  /** "HSK 1 — Unité 4 : …" by unit id, for the resume card: the catalogue it comes from is 20 KB of JavaScript. */
+  unitLabels: Record<string, string>;
   /** Null for an edition without a reading course. */
   kanaGoal: KanaGoal | null;
 }) {
@@ -124,7 +124,7 @@ export default function HomeContent({
       )}
 
       {/* Parcours */}
-      <PathCTA lang={lang} pathProgress={pathProgress} hydrated={hydrated} />
+      <PathCTA lang={lang} unitLabels={unitLabels} pathProgress={pathProgress} hydrated={hydrated} />
 
       {/* Stats rapides */}
       <section className="grid grid-cols-2 gap-4 md:grid-cols-4">
@@ -220,21 +220,20 @@ export default function HomeContent({
 
 function PathCTA({
   lang,
+  unitLabels,
   pathProgress,
   hydrated,
 }: {
   lang: LanguageSegment;
+  unitLabels: Record<string, string>;
   pathProgress: PathProgress;
   hydrated: boolean;
 }) {
-  const language = LANGUAGES[lang];
-  const currentUnit = getUnitMetaById(language.code, pathProgress.currentUnit);
+  const currentUnit = pathProgress.currentUnit;
+  const currentLabel: string | undefined = unitLabels[currentUnit];
   const hasStarted = pathProgress.completedUnits.length > 0;
-  const currentLevel = getCurrentLevel(language.code, pathProgress);
   const pathHref = langHref(lang, "/path");
-  const resumeHref = hasStarted && currentUnit ? langHref(lang, `/path/${currentUnit.id}`) : pathHref;
-  // "HSK 3" going up, "JLPT N3" going down — the scale comes from the registry.
-  const levelPrefix = currentLevel ? `${levelName(language, currentLevel.level)} — ` : "";
+  const resumeHref = hasStarted && currentLabel ? langHref(lang, `/path/${currentUnit}`) : pathHref;
 
   return (
     <section>
@@ -249,8 +248,8 @@ function PathCTA({
             </p>
             {hydrated ? (
               <p className="text-sm text-stone-500">
-                {hasStarted && currentUnit
-                  ? `${levelPrefix}Unité ${unitPosition(language.code, currentUnit.id)} : ${currentUnit.title}`
+                {hasStarted && currentLabel
+                  ? currentLabel
                   : hasStarted
                     ? `${pathProgress.completedUnits.length} unités complétées`
                     : "Progresse pas à pas, unité après unité"}

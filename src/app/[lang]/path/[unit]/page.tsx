@@ -51,6 +51,7 @@ export default async function UnitPage({
       lang={language.segment}
       unitId={unitId}
       unit={unit}
+      position={unitPosition(language.code, unitId)}
       chapters={chapters}
       level={level}
       levelUnitIds={level ? getLevelUnitMetas(language.code, level).map((u) => u.id) : []}

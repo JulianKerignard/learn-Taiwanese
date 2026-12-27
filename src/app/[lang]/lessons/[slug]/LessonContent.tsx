@@ -16,11 +16,11 @@ import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import QuizQuestion from "@/components/QuizQuestion";
 import CourseContent from "@/components/CourseContent";
-import { createCard } from "@/lib/fsrs";
-import { getCards, upsertCard, getProgress, saveProgress } from "@/lib/storage";
+import { createCard } from "@/lib/cards";
+import { addNewCards, getCards, getProgress, saveProgress } from "@/lib/storage";
 import { cn } from "@/lib/cn";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import type { Lesson, FlashcardData } from "@/types";
+import type { Lesson } from "@/types";
 import { useClientState } from "@/lib/use-client-state";
 
 type Tab = "cours" | "vocabulary" | "phrases" | "quiz";
@@ -79,14 +79,10 @@ export default function LessonContent({
   );
 
   function handleAddFlashcards() {
-    const existingCards = getCards();
-    const existingIds = new Set(existingCards.map((c) => c.id));
-
-    for (const item of lesson.vocabulary) {
-      const id = `${lesson.id}-${item.term}`;
-      if (!existingIds.has(id)) {
-        const data: FlashcardData = {
-          id,
+    const stored = addNewCards(
+      lesson.vocabulary.map((item) =>
+        createCard({
+          id: `${lesson.id}-${item.term}`,
           front: item.term,
           back: item.french,
           romanization: item.romanization,
@@ -94,15 +90,14 @@ export default function LessonContent({
           segments: item.segments,
           type: "vocabulary",
           lessonId: lesson.id,
-        };
-        upsertCard(createCard(data));
-      }
-    }
+        })
+      )
+    );
 
     const progress = getProgress();
     progress.termsLearned = Math.max(
       progress.termsLearned,
-      getCards().filter((c) => c.repetitions > 0).length
+      stored.filter((c) => c.repetitions > 0).length
     );
     saveProgress(progress);
     setAddedToFlashcards(true);

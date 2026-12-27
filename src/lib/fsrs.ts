@@ -10,7 +10,8 @@ import {
   type FSRSParameters,
   type Grade,
 } from "ts-fsrs";
-import type { FlashcardData, SM2Card, FSRSCardState } from "@/types";
+import type { SM2Card, FSRSCardState } from "@/types";
+import { isDue } from "@/lib/cards";
 import { localDayKey, shuffleArray } from "@/lib/utils";
 
 /**
@@ -103,31 +104,6 @@ function fsrsCardToSM2Fields(
   };
 }
 
-export function createCard(data: FlashcardData): SM2Card {
-  const emptyCard = createEmptyCard(new Date());
-  const fsrsState: FSRSCardState = {
-    due: emptyCard.due.toISOString(),
-    stability: emptyCard.stability,
-    difficulty: emptyCard.difficulty,
-    elapsed_days: emptyCard.elapsed_days,
-    scheduled_days: emptyCard.scheduled_days,
-    learning_steps: emptyCard.learning_steps,
-    reps: emptyCard.reps,
-    lapses: emptyCard.lapses,
-    state: emptyCard.state,
-    last_review: undefined,
-  };
-
-  return {
-    ...data,
-    easeFactor: emptyCard.difficulty,
-    interval: 0,
-    repetitions: 0,
-    nextReview: emptyCard.due.toISOString(),
-    fsrs: fsrsState,
-  } as SM2Card;
-}
-
 export function gradeCard(card: SM2Card, grade: number): SM2Card {
   const fsrsGrade = sm2GradeToFSRS(grade);
   return gradeCardFSRS(card, fsrsGrade);
@@ -143,10 +119,6 @@ function gradeCardFSRS(card: SM2Card, grade: Grade): SM2Card {
     ...fsrsCardToSM2Fields(result.card),
     introducedOn: card.introducedOn ?? localDayKey(now),
   };
-}
-
-function isDue(card: SM2Card): boolean {
-  return new Date(card.nextReview) <= new Date();
 }
 
 /** Cards first graded today, whatever their state since. */
@@ -198,15 +170,6 @@ export function composeSession(cards: SM2Card[], dailyNewCards: number): SM2Card
     .slice(0, remaining);
 
   return interleave(due, fresh);
-}
-
-export function getStats(cards: SM2Card[]) {
-  const due = cards.filter(isDue).length;
-  const learned = cards.filter((c) => c.repetitions > 0).length;
-  const mature = cards.filter((c) => c.interval >= 21).length;
-  const newCards = cards.filter((c) => c.repetitions === 0).length;
-
-  return { total: cards.length, due, learned, mature, newCards };
 }
 
 /**

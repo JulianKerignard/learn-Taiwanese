@@ -1,9 +1,7 @@
-import type { PathProgress, CourseUnitMeta, Chapter, ProficiencyLevel } from "@/types/course";
-// Metadata only: unlock rules read prerequisites and requiredScore, never the
-// lesson itself. Importing @/data/server here would pull every unit module into
-// every client bundle that tracks progress.
-import { courseMeta, getUnitMetaById } from "@/data/meta";
-import type { LanguageCode } from "@/lib/language";
+import type { PathProgress, CourseUnitMeta, Chapter } from "@/types/course";
+// No catalogue here, not even the metadata: every page that records progress
+// imports this module, and both editions' metadata weigh 20 KB gzipped. Callers
+// pass the unit and the chapters in.
 import { storageGet, storageSet, KEYS } from "@/lib/storage";
 
 // A logical name: storage.ts scopes it to the edition being viewed, so the two
@@ -106,16 +104,3 @@ export function getChapterProgress(chapter: Chapter, progress: PathProgress): nu
 export function getLevelCompletedCount(unitIds: string[], progress: PathProgress): number {
   return unitIds.filter((id) => progress.completedUnits.includes(id)).length;
 }
-
-export function getCurrentLevel(
-  code: LanguageCode,
-  progress: PathProgress
-): ProficiencyLevel | undefined {
-  const { levels } = courseMeta(code);
-  const currentUnit = getUnitMetaById(code, progress.currentUnit);
-  // No unit yet: the entry level is the first of the table, which each edition
-  // orders by progression — HSK 1 going up, JLPT N5 going down.
-  if (!currentUnit) return levels[0];
-  return levels.find((l) => l.chapterNumbers.includes(currentUnit.chapter));
-}
-
