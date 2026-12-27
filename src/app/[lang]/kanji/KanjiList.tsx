@@ -104,7 +104,7 @@ export default function KanjiList({
             autoCapitalize="none"
             spellCheck={false}
             // 16px: iOS zooms into any smaller field on focus.
-            className="w-full rounded-lg border border-stone-300 bg-white py-2.5 pr-3 pl-9 text-base outline-none focus:border-primary"
+            className="w-full rounded-lg border border-stone-300 bg-white py-2.5 pr-3 pl-9 text-base focus-visible:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/20"
           />
         </div>
         <div role="radiogroup" aria-label="Regrouper" className="flex gap-1 rounded-lg border border-stone-200 bg-stone-50 p-1">
@@ -116,7 +116,7 @@ export default function KanjiList({
               aria-checked={grouping === g.key}
               onClick={() => setGrouping(g.key)}
               className={cn(
-                "flex-1 rounded-md px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors",
+                "min-h-10 flex-1 rounded-md px-3 py-1.5 text-sm font-medium whitespace-nowrap transition-colors",
                 grouping === g.key ? "bg-white text-stone-800 shadow-sm" : "text-stone-500 hover:text-stone-700"
               )}
             >
@@ -198,7 +198,7 @@ export default function KanjiList({
               <button
                 type="button"
                 onClick={() => setSelected(null)}
-                className="absolute top-3 right-3 z-10 rounded-full p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
+                className="tap-target absolute top-3 right-3 z-10 rounded-full p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
                 aria-label="Fermer le détail"
               >
                 <X className="h-5 w-5" />

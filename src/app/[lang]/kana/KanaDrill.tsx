@@ -155,7 +155,7 @@ export default function KanaDrill({
               disabled={q.count === 0}
               onClick={() => setSource(activeSource === q.key ? "lessons" : q.key)}
               className={cn(
-                "rounded-full border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-40",
+                "min-h-10 rounded-full border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-40",
                 activeSource === q.key
                   ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"

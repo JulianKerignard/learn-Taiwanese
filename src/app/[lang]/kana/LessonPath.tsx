@@ -202,7 +202,7 @@ function LessonView({
         </button>
         <div className="min-w-0">
           <p className="text-xs text-stone-500">Leçon {number}</p>
-          <h2 className="truncate text-title font-bold text-stone-900">{lesson.title}</h2>
+          <h2 className="text-title font-bold text-stone-900">{lesson.title}</h2>
         </div>
       </div>
 
@@ -397,7 +397,7 @@ export function Discover({
         )}
       </div>
       {!last && (
-        <button type="button" onClick={onDone} className="self-center text-sm text-stone-500 underline hover:text-stone-700">
+        <button type="button" onClick={onDone} className="tap-target self-center text-sm text-stone-500 underline hover:text-stone-700">
           Passer directement à l&rsquo;entraînement
         </button>
       )}
