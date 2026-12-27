@@ -1,10 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import { Eye, EyeOff, X } from "lucide-react";
 import AudioButton from "@/components/AudioButton";
 import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
+import { useDismissSheet } from "@/lib/use-dismiss-sheet";
 import { lessonOf } from "@/lib/kana";
 import { speak } from "@/lib/tts";
 import type { Kana, KanaLesson, KanaProgress, KanaScript } from "@/types/kana";
@@ -85,6 +86,7 @@ export default function KanaChart({
   const byId = useMemo(() => new Map(kana.map((k) => [k.id, k])), [kana]);
   const selected = selectedId ? byId.get(selectedId) : undefined;
   const current = selected?.script === script ? selected : undefined;
+  const [sheetRef, close] = useDismissSheet(!!current, useCallback(() => setSelectedId(null), []));
 
   function select(k: Kana) {
     setSelectedId(k.id);
@@ -168,6 +170,7 @@ export default function KanaChart({
         </div>
 
         <aside
+          ref={sheetRef}
           aria-live="polite"
           className={
             current
@@ -181,7 +184,7 @@ export default function KanaChart({
               byId={byId}
               lesson={lessonOf(lessons, current.id)}
               progress={progress}
-              onClose={() => setSelectedId(null)}
+              onClose={close}
               onSelect={select}
             />
           ) : (
