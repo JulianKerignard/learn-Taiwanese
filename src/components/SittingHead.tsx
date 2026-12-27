@@ -1,4 +1,6 @@
-import type { CSSProperties } from "react";
+"use client";
+
+import { useEffect, type CSSProperties } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
 
@@ -10,6 +12,8 @@ const LEGIBLE_ON_PHONE = 22;
 /**
  * The top of a sitting (a review, a quiz, a mock test): the way out, what is
  * being done, and a line of practice squares, written in one answer at a time.
+ * While it is on screen, the tab bar, the footer and a phone's top bar are not:
+ * a quiz inside a page (the kana) gets the same quiet as one with its own route.
  */
 export default function SittingHead({
   title,
@@ -27,6 +31,14 @@ export default function SittingHead({
   /** The contentLang of the characters. */
   lang: string;
 }) {
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.sitting = "";
+    return () => {
+      delete root.dataset.sitting;
+    };
+  }, []);
+
   const quit = "tap-target -ml-2 flex shrink-0 cursor-pointer items-center gap-1.5 pr-2 font-semibold hover:underline hover:underline-offset-4";
   const quitLabel = (
     <>

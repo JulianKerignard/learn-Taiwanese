@@ -38,7 +38,7 @@ export default function PageHead({
       <div
         className={cn(
           "sheet-in flex min-h-[calc(var(--cell)*2)] flex-col justify-end pt-6 pb-6 pl-(--gutter) md:pt-10 md:pb-8 md:pl-0",
-          word ? "pr-[calc(var(--cell)+1rem)]" : "pr-(--gutter) md:pr-0"
+          !word ? "pr-(--gutter) md:pr-0" : [...word.text].length === 1 ? "pr-[calc(var(--cell)+1rem)] md:pr-[calc(var(--cell)*2+1rem)]" : "pr-[calc(var(--cell)+1rem)]"
         )}
       >
         {word && <SheetSign sign={word} lang={language.contentLang} className="absolute top-0 right-0" />}

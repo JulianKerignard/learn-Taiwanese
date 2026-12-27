@@ -125,11 +125,19 @@ export function Glyph({
   );
 }
 
-/** The word of a section, top to bottom in the squares of its sheet. */
+/**
+ * A word printed on a sheet, top to bottom in its last column. A single
+ * character (a unit's) takes four squares on a wide screen.
+ */
 export function SheetSign({ sign, lang, className }: { sign: Sign; lang: string; className?: string }) {
+  const chars = [...sign.text];
   return (
-    <span aria-hidden="true" lang={lang} className={cn("squares squares-bare flex-col", className)}>
-      {[...sign.text].map((char, i) => (
+    <span
+      aria-hidden="true"
+      lang={lang}
+      className={cn("squares squares-bare flex-col", chars.length === 1 && "md:[&>*]:size-[calc(var(--cell)*2)] md:[&>*]:text-[length:calc(var(--cell)*1.6)]", className)}
+    >
+      {chars.map((char, i) => (
         <span key={i} className={cn(sign.readings[i] && "square-read")}>
           {char}
           {sign.readings[i] && <SideReading reading={sign.readings[i]} className="text-[0.25em] opacity-90" />}

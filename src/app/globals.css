@@ -111,7 +111,7 @@
     hyphenate-limit-chars: 14 6 5;
   }
 
-  :root:has(.tab-bar) {
+  :root:not([data-sitting]):has(.tab-bar) {
     @media (width < 64rem) {
       --bar: calc(4rem + env(safe-area-inset-bottom));
     }
@@ -166,6 +166,17 @@
 }
 
 @layer components {
+  /* See SittingHead: nothing but the question within reach of the thumb. */
+  :root[data-sitting] :is(.tab-bar, .site-contents) {
+    display: none;
+  }
+
+  @media (width < 64rem) {
+    :root[data-sitting] .top-bar {
+      display: none;
+    }
+  }
+
   /* ── The page ─────────────────────────────────────────────── */
 
   .page {

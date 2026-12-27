@@ -25,7 +25,7 @@ export function TopBar({ lang }: { lang: LanguageSegment }) {
   }, [lang]);
 
   return (
-    <header className={cn("relative z-50 bg-white", isSitting(lang, pathname) ? "max-lg:hidden" : "lg:sticky lg:top-0")}>
+    <header className={cn("top-bar relative z-50 bg-white", isSitting(lang, pathname) ? "max-lg:hidden" : "lg:sticky lg:top-0")}>
       <div className="mx-auto flex h-14 max-w-[calc(70rem+2*var(--gutter))] items-center gap-6 pr-(--gutter) pl-[calc(var(--gutter)-0.75rem)] md:pl-(--gutter)">
         <EditionTabs lang={lang} />
         <nav aria-label="Navigation principale" className="hidden flex-1 items-center gap-5 self-end pl-4 lg:flex">
@@ -111,7 +111,7 @@ export function Contents({ lang }: { lang: LanguageSegment }) {
   const alone = all.filter((family) => family.sections.length === 0);
   const link = "tap-target block w-fit py-1.5 hover:text-spot hover:underline hover:underline-offset-4";
   return (
-    <footer className="border-t border-rule bg-wash pb-(--bar)">
+    <footer className="site-contents border-t border-rule bg-wash pb-(--bar)">
       <nav
         aria-label="Sommaire"
         className="mx-auto grid max-w-[calc(70rem+2*var(--gutter))] grid-cols-2 gap-x-6 gap-y-8 px-(--gutter) py-10 md:grid-cols-4"
