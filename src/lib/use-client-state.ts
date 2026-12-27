@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useState, useSyncExternalStore, type Dispatch, type SetStateAction } from "react";
+import { KEYS } from "@/lib/storage";
 
 const subscribeNever = () => () => {};
 
@@ -60,7 +61,9 @@ const storageListeners = new Set<() => void>();
 if (typeof window !== "undefined") {
   // Fired by the browser for a write made in another tab, and by sync.ts when a
   // pull changed this one. A tab's own writes never trigger it.
-  window.addEventListener("storage", () => {
+  window.addEventListener("storage", (event) => {
+    // Saved every second of a mock test, and shown nowhere else.
+    if (event.key?.endsWith(KEYS.testDraft)) return;
     storageVersion += 1;
     for (const listener of storageListeners) listener();
   });

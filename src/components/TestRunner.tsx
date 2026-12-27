@@ -110,7 +110,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     };
 
     saveTestResult(testResult);
-    saveTestDraft(null);
+    saveTestDraft(test.id, null);
     setResult(testResult);
     setPhase("results");
   }, [test]);
@@ -141,7 +141,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   // Kept as the test goes: Back, a refresh or a closed tab only pauses it.
   useEffect(() => {
     if (phase !== "testing" || timeRemaining === 0) return;
-    saveTestDraft({ testId: test.id, answers: [...answers], index: currentIndex, timeRemaining });
+    saveTestDraft(test.id, { answers: [...answers], index: currentIndex, timeRemaining });
   }, [phase, test.id, answers, currentIndex, timeRemaining]);
 
   // Each phase starts at its top: the button that opens it sits at the bottom
