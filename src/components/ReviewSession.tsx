@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Flashcard from "./Flashcard";
-import { composeSession, gradeCard } from "@/lib/fsrs";
+import { composeSession, gradeCard, isNewCard } from "@/lib/fsrs";
 import { calculateXP, checkAchievements, getLevelFromTotalXP, getStreakMultiplier, recordXpEvent } from "@/lib/gamification";
 import {
   getCards,
@@ -35,8 +35,18 @@ function pickMode(index: number): ReviewMode {
   return REVIEW_MODES[index % REVIEW_MODES.length];
 }
 
+/**
+ * Three other cards, none reading like the current one or like each other: the
+ * same word lives in a unit and in a lesson, and two words share a translation.
+ * Its twin among the options was marked wrong.
+ */
 function shuffleForDistractors(cards: SM2Card[], current: SM2Card): SM2Card[] {
-  return shuffleArray(cards.filter((c) => c.id !== current.id)).slice(0, 3);
+  const picked = [current];
+  for (const card of shuffleArray(cards)) {
+    if (picked.length > 3) break;
+    if (picked.every((p) => p.front !== card.front && p.back !== card.back)) picked.push(card);
+  }
+  return picked.slice(1);
 }
 
 interface ReviewSessionProps {
@@ -49,23 +59,26 @@ interface Sitting {
   allCards: SM2Card[];
   queue: SM2Card[];
   startTime: number;
+  /** New cards held back by the daily quota: what an empty queue has to explain. */
+  waiting: number;
 }
 
-const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0 };
+const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, waiting: 0 };
 
 function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
   const allStoredCards = getCards();
   const pool = cardFilter ? cardFilter(allStoredCards) : allStoredCards;
   return {
     allCards: pool,
-    queue: composeSession(pool, readSettings().dailyNewCards),
+    queue: composeSession(pool, readSettings().dailyNewCards, allStoredCards),
     startTime: Date.now(),
+    waiting: pool.filter(isNewCard).length,
   };
 }
 
 export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) {
   // Composed once, from localStorage, when the client takes over.
-  const [{ allCards, queue, startTime }, , loaded] = useClientState(
+  const [{ allCards, queue, startTime, waiting }, , loaded] = useClientState(
     () => composeSitting(cardFilter),
     NO_SITTING
   );
@@ -104,7 +117,6 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       if (card.repetitions === 0) {
         progress.todayNewCards += 1;
       }
-      progress.lastStudyDate = new Date().toISOString().split("T")[0];
       progress.termsLearned = Math.max(
         progress.termsLearned,
         getCards().filter((c) => c.repetitions > 0).length
@@ -141,7 +153,9 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       }
 
       // Check achievements
-      gamData.lastSessionPerfect = allGradesGood && isGoodOrEasy;
+      // A session is perfect once it is over, not after its first right answer.
+      const isLast = currentIndex + 1 >= queue.length;
+      gamData.lastSessionPerfect = isLast && allGradesGood && isGoodOrEasy;
       const earned = checkAchievements(gamData);
       if (earned.length > 0) {
         gamData.achievements.push(...earned);
@@ -154,7 +168,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
       saveProgress(progress);
       saveGamification(gamData);
 
-      if (currentIndex + 1 >= queue.length) {
+      if (isLast) {
         const timeSpent = Math.round((Date.now() - startTime) / 1000);
         setSessionResult({
           totalCards: queue.length,
@@ -201,8 +215,11 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         <BookOpen className="h-16 w-16 text-stone-300" />
         <h1 className="text-display font-bold text-stone-800">Rien à réviser !</h1>
         <p className="max-w-md text-stone-500">
-          Ajoute du vocabulaire depuis les leçons pour commencer tes sessions de
-          révision.
+          {waiting > 0
+            ? `Tu as vu tes nouvelles cartes du jour. ${waiting} autre${waiting > 1 ? "s" : ""} t'attend${waiting > 1 ? "ent" : ""} : reviens demain, ou augmente ton quota dans la page Progression.`
+            : allCards.length > 0
+              ? "Tout est à jour ici. Tes cartes reviendront quand il sera temps de les revoir."
+              : "Ajoute du vocabulaire depuis les leçons pour commencer tes sessions de révision."}
         </p>
         <Link href={langHref(lang, "/lessons")} className="btn-primary gap-2">
           <BookOpen className="h-4 w-4" />

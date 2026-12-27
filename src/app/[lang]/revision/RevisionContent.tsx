@@ -19,7 +19,8 @@ import {
 } from "@/lib/revision";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import type { SM2Card } from "@/types";
-import { useClientState } from "@/lib/use-client-state";
+import { useStoredState } from "@/lib/use-client-state";
+import { readSettings } from "@/lib/display";
 
 type ViewMode = "recommended" | "unit" | "chapter" | "level";
 
@@ -39,15 +40,16 @@ export default function RevisionContent({
   lang: LanguageSegment;
   lessons: LessonRef[];
 }) {
-  const [cards, , loaded] = useClientState<SM2Card[]>(getCards, NO_CARDS);
+  const [cards, , loaded] = useStoredState<SM2Card[]>(getCards, NO_CARDS);
   const [view, setView] = useState<ViewMode>("recommended");
 
   if (!loaded) return null;
 
   const language = LANGUAGES[lang];
-  const ctx: RevisionContext = { code: language.code, lessons };
+  const { dailyNewCards } = readSettings();
+  const ctx: RevisionContext = { code: language.code, lessons, dailyNewCards };
 
-  const stats = getStats(cards);
+  const stats = getStats(cards, dailyNewCards);
   const recommended = getRecommendedTopics(ctx, cards);
 
   const groupedData: TopicGroup[] =
