@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback, useRef, type CSSProperties } from "react";
 import Link from "next/link";
 import { type GameWord } from "@/lib/game-data";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
@@ -152,7 +152,7 @@ export default function SpeedQuizContent({
       <div className="w-full mx-auto max-w-xl py-4 text-center">
         <Link
           href={langHref(lang, "/games")}
-          className="mb-8 inline-block text-sm text-stone-400 hover:text-stone-600 transition-colors"
+          className="tap-target mb-8 inline-block text-sm text-stone-400 hover:text-stone-600 transition-colors"
         >
           &larr; Retour aux jeux
         </Link>
@@ -172,7 +172,7 @@ export default function SpeedQuizContent({
         <button
           onClick={startGame}
           disabled={allWords.length === 0}
-          className="rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 px-10 py-4 text-lg font-bold text-white shadow-lg transition-transform hover:scale-105 disabled:opacity-50"
+          className="rounded-2xl bg-gradient-to-r from-amber-700 to-orange-700 px-10 py-4 text-lg font-bold text-white shadow-lg transition-transform hover:scale-105 disabled:opacity-50"
         >
           Commencer
         </button>
@@ -189,7 +189,7 @@ export default function SpeedQuizContent({
           <h2 className="text-title font-bold mb-4 text-amber-700">Temps écoulé !</h2>
           <div className="mb-6 text-5xl font-bold text-stone-900">{score} pts</div>
           {isNewRecord && (
-            <p className="mb-4 text-lg font-bold text-amber-600">Nouveau record !</p>
+            <p className="mb-4 text-lg font-bold text-amber-700">Nouveau record !</p>
           )}
           <div className="mb-6 flex justify-center gap-8 text-sm text-stone-600">
             <div>
@@ -206,7 +206,7 @@ export default function SpeedQuizContent({
           </p>
           <button
             onClick={startGame}
-            className="rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 px-8 py-3 font-medium text-white transition-transform hover:scale-105"
+            className="rounded-xl bg-gradient-to-r from-amber-700 to-orange-700 px-8 py-3 font-medium text-white transition-transform hover:scale-105"
           >
             Rejouer
           </button>
@@ -239,8 +239,12 @@ export default function SpeedQuizContent({
 
       {question && (
         <>
-          <div className="mb-8 text-center">
-            <span className="term-display text-stone-900" lang={language.contentLang}>
+          <div className="@container mb-8 text-center">
+            <span
+              className="term-display text-stone-900"
+              style={{ "--term-length": [...question.word.term].length } as CSSProperties}
+              lang={language.contentLang}
+            >
               {question.word.term}
             </span>
             {showRomanization && (
@@ -251,14 +255,14 @@ export default function SpeedQuizContent({
           <div className="grid grid-cols-2 gap-3">
             {question.options.map((option, i) => {
               let cls =
-                "rounded-xl border-2 border-stone-200 bg-white px-4 py-4 text-center font-medium text-stone-700 transition-all hover:border-primary hover:bg-primary/5";
+                "rounded-xl border-2 border-stone-200 bg-white px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-stone-700 transition-all hover:border-primary hover:bg-primary/5";
               if (feedback !== null) {
                 if (i === question.correctIndex) {
                   cls =
-                    "rounded-xl border-2 border-emerald-400 bg-emerald-50 px-4 py-4 text-center font-medium text-emerald-700";
+                    "rounded-xl border-2 border-emerald-400 bg-emerald-50 px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-emerald-700";
                 } else if (i === feedback && i !== question.correctIndex) {
                   cls =
-                    "rounded-xl border-2 border-red-400 bg-red-50 px-4 py-4 text-center font-medium text-red-700";
+                    "rounded-xl border-2 border-red-400 bg-red-50 px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-red-700";
                 }
               }
               return (

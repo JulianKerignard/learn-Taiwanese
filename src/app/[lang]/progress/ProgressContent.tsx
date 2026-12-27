@@ -271,22 +271,22 @@ export default function ProgressContent({
 
             return (
               <div key={chapter.number} className="flex flex-col gap-2">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <span className="text-sm font-bold text-stone-700">
+                <div className="flex items-baseline justify-between gap-3">
+                  <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
+                    <span className="text-sm font-bold whitespace-nowrap text-stone-700">
                       Chapitre {chapter.number}
                     </span>
                     <span className="text-sm text-stone-500">
                       {chapter.title}
                     </span>
                     {loaded && isCurrent && (
-                      <span className="badge bg-primary/10 text-primary text-xs">
+                      <span className="badge bg-primary/10 text-primary-dark text-xs">
                         En cours
                       </span>
                     )}
                   </div>
                   {/* The chapter size is build-known; the share done is not. */}
-                  <span className="text-xs text-stone-400">
+                  <span className="shrink-0 text-xs text-stone-400">
                     {loaded
                       ? `${completedInChapter}/${totalInChapter}`
                       : `${totalInChapter} unités`}
@@ -314,7 +314,7 @@ export default function ProgressContent({
 
         <Link
           href={pathHref}
-          className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
+          className="tap-target mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary hover:underline"
         >
           <Map className="h-4 w-4" />
           Voir le parcours complet
@@ -381,7 +381,7 @@ export default function ProgressContent({
           const totalH = Math.floor(totalMin / 60);
           const totalRest = totalMin % 60;
           return (
-            <div className="grid grid-cols-3 gap-4">
+            <div className="grid grid-cols-3 gap-2 sm:gap-4">
               <StudyTimeCard
                 value={`${todayMin}`}
                 label="min aujourd'hui"
@@ -435,7 +435,7 @@ export default function ProgressContent({
                   <span className="text-sm font-medium text-stone-700 chinese" lang={language.contentLang}>
                     {word}
                   </span>
-                  <span className="text-xs text-danger font-medium">{count} erreur{count > 1 ? "s" : ""}</span>
+                  <span className="text-xs text-red-700 font-medium">{count} erreur{count > 1 ? "s" : ""}</span>
                 </li>
               ))}
             </ul>
@@ -533,7 +533,7 @@ export default function ProgressContent({
                 {!loaded ? (
                   <span className="block h-5 w-16 animate-pulse rounded-full bg-stone-100" aria-hidden />
                 ) : done ? (
-                  <span className="badge bg-success/10 text-success text-xs">
+                  <span className="badge bg-success/10 text-success-ink text-xs">
                     Complétée
                   </span>
                 ) : (
@@ -585,7 +585,7 @@ export default function ProgressContent({
         {!showReset ? (
           <button
             onClick={() => setShowReset(true)}
-            className="inline-flex items-center gap-2 rounded-lg border border-danger/30 px-4 py-2 text-sm font-medium text-danger transition-colors hover:bg-danger/5"
+            className="inline-flex items-center gap-2 rounded-lg border border-danger/30 px-4 py-2 text-sm font-medium text-red-700 transition-colors hover:bg-danger/5"
           >
             <Trash2 className="h-4 w-4" />
             Réinitialiser toute la progression
@@ -603,7 +603,7 @@ export default function ProgressContent({
             <div className="flex gap-3">
               <button
                 onClick={handleReset}
-                className="rounded-lg bg-danger px-4 py-2 text-sm font-medium text-white hover:bg-red-600"
+                className="rounded-lg bg-red-700 px-4 py-2 text-sm font-medium text-white hover:bg-red-800"
               >
                 Confirmer la réinitialisation
               </button>
@@ -684,7 +684,7 @@ function SettingsPanel({ language }: { language: LanguageConfig }) {
                 className={cn(
                   "rounded-lg border-2 px-2 py-2 text-sm font-medium transition-colors disabled:opacity-60",
                   active
-                    ? "border-primary bg-primary/5 text-primary"
+                    ? "border-primary bg-primary/5 text-primary-dark"
                     : "border-stone-200 text-stone-600 hover:border-primary/40"
                 )}
               >
@@ -757,7 +757,7 @@ function SettingsPanel({ language }: { language: LanguageConfig }) {
           value={settings.dailyNewCards}
           disabled={!ready}
           onChange={(e) => update({ dailyNewCards: clampDailyNewCards(Number(e.target.value)) })}
-          className="w-full accent-primary"
+          className="-my-2 h-10 w-full accent-primary"
         />
         <p className="text-xs text-stone-500">
           Le quota vaut pour la journée entière, même si tu fais plusieurs séances.
@@ -777,11 +777,11 @@ function StudyTimeCard({
   pending?: boolean;
 }) {
   return (
-    <div className="card text-center">
+    <div className="card px-2 py-4 text-center sm:p-6">
       {pending ? (
         <span className="mx-auto block h-8 w-12 animate-pulse rounded bg-stone-100" aria-hidden />
       ) : (
-        <p className="text-2xl font-bold text-stone-800">{value}</p>
+        <p className="text-2xl font-bold whitespace-nowrap text-stone-800">{value}</p>
       )}
       <p className="text-xs text-stone-500">{label}</p>
     </div>

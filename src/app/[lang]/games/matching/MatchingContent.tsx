@@ -167,7 +167,7 @@ export default function MatchingContent({
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <Link
           href={langHref(lang, "/games")}
-          className="text-sm text-stone-400 hover:text-stone-600 transition-colors"
+          className="tap-target text-sm text-stone-400 hover:text-stone-600 transition-colors"
         >
           &larr; Retour aux jeux
         </Link>
@@ -234,10 +234,10 @@ export default function MatchingContent({
                   }`}
                 >
                   <span
-                    className={`text-center font-bold leading-tight ${
+                    className={`max-w-full px-1.5 text-center font-bold leading-tight wrap-break-word hyphens-auto ${
                       card.type === "term"
-                        ? "chinese text-2xl text-stone-900"
-                        : "text-sm text-stone-700"
+                        ? "chinese text-xl text-stone-900 sm:text-2xl"
+                        : "text-xs text-stone-700 sm:text-sm"
                     }`}
                     lang={card.type === "term" ? language.contentLang : undefined}
                   >

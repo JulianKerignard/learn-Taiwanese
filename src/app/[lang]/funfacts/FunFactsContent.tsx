@@ -94,7 +94,7 @@ export default function FunFactsContent({
       {/* Header */}
       <div>
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
             <Sparkles className="text-primary" size={22} />
           </div>
           <div>
@@ -115,7 +115,7 @@ export default function FunFactsContent({
           className={cn(
             "badge border transition-colors",
             activeCategory === null
-              ? "border-primary bg-primary/10 text-primary"
+              ? "border-primary bg-primary/10 text-primary-dark"
               : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
           )}
         >
@@ -144,7 +144,7 @@ export default function FunFactsContent({
           </span>
           <button
             onClick={handleRandom}
-            className="flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:border-primary hover:text-primary"
+            className="flex min-h-10 items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:border-primary hover:text-primary"
           >
             <Shuffle size={14} />
             Fait aléatoire
