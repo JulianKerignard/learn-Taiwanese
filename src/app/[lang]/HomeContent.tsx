@@ -180,7 +180,7 @@ export default function HomeContent({
       <section>
         <div className="mb-4 flex items-center justify-between">
           <h2 className="text-title font-bold text-stone-800">Leçons</h2>
-          <Link href={href("/lessons")} className="text-sm font-medium text-primary hover:underline">
+          <Link href={href("/lessons")} className="tap-target text-sm font-medium text-primary hover:underline">
             Voir tout
           </Link>
         </div>
@@ -204,7 +204,7 @@ export default function HomeContent({
                     </p>
                     <p className="mt-1 text-sm text-stone-500 line-clamp-2">{lesson.description}</p>
                     {hydrated && completed && (
-                      <span className="badge mt-2 bg-success/10 text-success">Complétée</span>
+                      <span className="badge mt-2 bg-success/10 text-success-ink">Complétée</span>
                     )}
                   </div>
                 </div>
@@ -340,7 +340,7 @@ function ReadingCTA({
               l&apos;audio. Le parcours suppose que tu sais les lire.
             </p>
             {hydrated ? (
-              <p className="mt-1 text-sm font-medium text-primary">
+              <p className="mt-1 text-sm font-medium text-primary-dark">
                 {hiragana > 0
                   ? `${hiragana}/${goal.hiragana.length} hiragana maîtrisés`
                   : `${goal.hiragana.length} hiragana puis ${goal.katakana.length} katakana`}

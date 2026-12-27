@@ -132,7 +132,7 @@ function ToneOverview({ onStart }: { onStart: () => void }) {
           return (
             <div key={tone} className={cn("card flex flex-col items-center gap-3 p-5", toneBgColor(tone).split(" ")[0])}>
               <ToneVisual tone={tone} size={56} />
-              <h3 className={cn("text-lg font-bold", toneColor(tone))}>{toneName(tone)}</h3>
+              <h3 className={cn("text-center text-lg font-bold", toneColor(tone))}>{toneName(tone)}</h3>
               <div className="flex items-center gap-2">
                 <span className="chinese text-3xl" lang={contentLang}>{ex.char}</span>
                 <AudioButton text={ex.char} size="sm" />
@@ -387,9 +387,9 @@ function Exercise({
           const correctAnswer = mode === "listen" ? `${pair.tone1}+${pair.tone2}` : currentWord.native;
           let btnClass = "border-stone-200 bg-white hover:border-primary hover:bg-primary/5";
           if (selected) {
-            if (option === correctAnswer) btnClass = "border-success bg-success/10 text-success";
-            else if (option === selected && !isCorrect) btnClass = "border-danger bg-danger/10 text-danger";
-            else btnClass = "border-stone-100 bg-stone-50 text-stone-300";
+            if (option === correctAnswer) btnClass = "border-success bg-success/10 text-success-ink";
+            else if (option === selected && !isCorrect) btnClass = "border-danger bg-danger/10 text-red-800";
+            else btnClass = "border-stone-100 bg-stone-50 text-stone-400";
           }
 
           return (
@@ -414,7 +414,7 @@ function Exercise({
         <div className="flex flex-col items-center gap-3 w-full max-w-sm">
           <div role="status" className={cn(
             "flex items-center gap-2 rounded-lg px-4 py-2 w-full justify-center",
-            isCorrect ? "bg-success/10 text-success" : "bg-danger/10 text-danger"
+            isCorrect ? "bg-success/10 text-success-ink" : "bg-danger/10 text-red-800"
           )}>
             {isCorrect ? <CheckCircle size={18} /> : <XCircle size={18} />}
             <span className="text-sm font-medium">
@@ -601,13 +601,13 @@ export default function ToneContent({
               key={tab.key}
               onClick={() => { setView(tab.key); setSelectedPair(null); }}
               className={cn(
-                "flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-xs sm:text-sm font-medium transition-colors",
+                "flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs sm:text-sm font-medium transition-colors",
                 view === tab.key || (view === "exercise" && tab.key === "grid")
                   ? "bg-white text-stone-800 shadow-sm"
                   : "text-stone-500 hover:text-stone-700"
               )}
             >
-              {tab.icon}
+              <span className="hidden sm:inline">{tab.icon}</span>
               {tab.label}
             </button>
           ))}
@@ -641,7 +641,7 @@ export default function ToneContent({
           <div className="flex items-center justify-between">
             <button
               onClick={handleBackToGrid}
-              className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+              className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
             >
               <ChevronLeft size={18} />
               Retour à la grille
@@ -669,7 +669,7 @@ export default function ToneContent({
             <button
               onClick={() => setExerciseMode("listen")}
               className={cn(
-                "flex items-center gap-1.5 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
+                "flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium transition-colors sm:flex-none sm:px-4 sm:text-sm",
                 exerciseMode === "listen" ? "bg-primary text-white" : "bg-stone-100 text-stone-600 hover:bg-stone-200"
               )}
             >
@@ -679,7 +679,7 @@ export default function ToneContent({
             <button
               onClick={() => setExerciseMode("reverse")}
               className={cn(
-                "flex items-center gap-1.5 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
+                "flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-medium transition-colors sm:flex-none sm:px-4 sm:text-sm",
                 exerciseMode === "reverse" ? "bg-primary text-white" : "bg-stone-100 text-stone-600 hover:bg-stone-200"
               )}
             >

@@ -108,9 +108,9 @@ function UnitNode({
   if (completed) {
     circleStyle = "border-success bg-success text-white";
   } else if (isCurrent) {
-    circleStyle = "border-primary bg-primary/10 text-primary ring-2 ring-primary/30";
+    circleStyle = "border-primary bg-primary/10 text-primary-dark ring-2 ring-primary/30";
   } else if (!unlocked) {
-    circleStyle = "border-stone-200 bg-stone-100 text-stone-300";
+    circleStyle = "border-stone-200 bg-stone-100 text-stone-400";
   }
 
   return (
@@ -157,13 +157,13 @@ function UnitNode({
             <p
               className={cn(
                 "mt-1 text-sm",
-                !unlocked ? "text-stone-300" : "text-stone-500"
+                !unlocked ? "text-stone-400" : "text-stone-500"
               )}
             >
               {unit.description}
             </p>
             {completed && score !== undefined && (
-              <span className="badge mt-2 bg-success/10 text-success">
+              <span className="badge mt-2 bg-success/10 text-success-ink">
                 Score : {Math.round(score * 100)}%
               </span>
             )}

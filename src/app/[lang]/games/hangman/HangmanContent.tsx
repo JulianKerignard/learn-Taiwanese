@@ -120,7 +120,7 @@ export default function HangmanContent({
       <div className="mb-6 flex items-center justify-between">
         <Link
           href={langHref(lang, "/games")}
-          className="text-sm text-stone-400 hover:text-stone-600 transition-colors"
+          className="tap-target text-sm text-stone-400 hover:text-stone-600 transition-colors"
         >
           &larr; Retour aux jeux
         </Link>

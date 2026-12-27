@@ -1,5 +1,6 @@
 "use client";
 
+import type { CSSProperties } from "react";
 import AudioButton from "./AudioButton";
 import PinyinDisplay from "./PinyinDisplay";
 import { cn } from "@/lib/cn";
@@ -21,9 +22,13 @@ export default function CharacterCard({
 }: CharacterCardProps) {
   const contentLang = useContentLang();
   return (
-    <div className={cn("card flex flex-col items-center gap-2 p-4", className)}>
+    <div className={cn("card @container flex flex-col items-center gap-2 p-4", className)}>
       <div className="flex items-center gap-1">
-        <span className="term-display" lang={contentLang}>
+        <span
+          className="term-display"
+          style={{ "--term-length": [...item.term].length } as CSSProperties}
+          lang={contentLang}
+        >
           {item.term}
         </span>
         <AudioButton text={item.term} size="md" />

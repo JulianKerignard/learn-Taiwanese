@@ -102,6 +102,7 @@ interface TooltipData {
   term: string;
   romanization: string;
   reading?: string;
+  segments?: Segment[];
   french: string;
   x: number;
   y: number;
@@ -161,6 +162,7 @@ function CharTooltip({
               <RubyText
                 native={data.term}
                 romanization={data.reading}
+                segments={data.segments}
                 showReading
                 mode="reading"
                 readingSize="sm"
@@ -177,7 +179,7 @@ function CharTooltip({
         <p className="text-sm text-stone-700">{data.french}</p>
         <button
           onClick={() => onAddFlashcard(data.term, data.romanization, data.french)}
-          className="mt-2 flex items-center gap-1 rounded bg-primary/10 px-2 py-1 text-xs font-medium text-primary hover:bg-primary/20 transition-colors"
+          className="mt-2 flex min-h-10 items-center gap-1 rounded-lg bg-primary/10 px-3 py-1 text-xs font-medium text-primary-dark hover:bg-primary/20 transition-colors"
         >
           <Plus size={12} />
           Ajouter aux flashcards
@@ -250,6 +252,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
         term: match.term,
         romanization: match.romanization,
         reading: match.reading,
+        segments: match.segments,
         french: match.french,
         x: rect.left,
         y: rect.bottom + 8,
@@ -367,19 +370,19 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
   return (
     <div className="rounded-xl border border-stone-200 bg-white">
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-stone-100 px-6 py-4">
+      <div className="flex flex-col gap-3 border-b border-stone-100 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <div className="flex items-center gap-3">
           {onClose && (
             <button
               onClick={onClose}
               aria-label="Retour à la liste des textes"
-              className="rounded-lg p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-600 transition-colors"
+              className="-ml-2 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-stone-400 hover:bg-stone-100 hover:text-stone-600 transition-colors"
             >
               <ChevronLeft size={20} />
             </button>
           )}
           <div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <h2 className="text-title font-bold chinese text-stone-900" lang={language.contentLang}>
                 {reading.title}
               </h2>
@@ -414,7 +417,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
       </div>
 
       {/* Content */}
-      <div className="relative px-6 py-6">
+      <div className="relative px-4 py-6 sm:px-6">
         {/* Notice, pinned to the screen: the word tapped is often far
             below the top of the text. */}
         <div role="status" className="pointer-events-none fixed inset-x-4 bottom-6 z-[110] flex justify-center">
@@ -449,15 +452,22 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                 <RubyText
                   native={reading.sentences[currentSentence].native}
                   romanization={reading.sentences[currentSentence].romanization}
+                  segments={reading.sentences[currentSentence].segments}
                   showReading={showReading}
                   readingSize="sm"
                   charSize="text-2xl"
                 />
               </div>
+              {/* The ruby above then carries the furigana, not the romanization. */}
+              {showReading && reading.sentences[currentSentence].segments && (
+                <p className="mt-2 text-sm italic text-stone-500">
+                  {reading.sentences[currentSentence].romanization}
+                </p>
+              )}
 
               <button
                 onClick={() => toggleTranslation(currentSentence)}
-                className="mt-4 text-sm text-stone-400 hover:text-stone-600 transition-colors"
+                className="mt-2 min-h-10 text-left text-sm text-stone-400 hover:text-stone-600 transition-colors"
               >
                 {revealedTranslations.has(currentSentence)
                   ? reading.sentences[currentSentence].french
@@ -469,20 +479,22 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
               <button
                 onClick={() => setCurrentSentence(Math.max(0, currentSentence - 1))}
                 disabled={currentSentence === 0}
-                className="btn-secondary text-xs disabled:opacity-30"
+                className="btn-secondary px-3 text-xs disabled:opacity-40"
               >
                 <ChevronLeft size={16} />
                 Précédent
               </button>
-              <div className="flex gap-1">
+              {/* The counter above says the same: on a phone the dots pushed
+                  "Suivant" out of the card. */}
+              <div className="hidden flex-wrap justify-center gap-2 sm:flex">
                 {reading.sentences.map((_, i) => (
                   <button
                     key={i}
                     onClick={() => setCurrentSentence(i)}
                     aria-label={`Phrase ${i + 1}`}
                     className={cn(
-                      "h-2 w-2 rounded-full transition-colors",
-                      i === currentSentence ? "bg-primary" : "bg-stone-200"
+                      "tap-target h-2 w-2 rounded-full transition-colors",
+                      i === currentSentence ? "bg-primary" : "bg-stone-300"
                     )}
                   />
                 ))}
@@ -492,7 +504,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                   setCurrentSentence(Math.min(reading.sentences.length - 1, currentSentence + 1))
                 }
                 disabled={currentSentence === reading.sentences.length - 1}
-                className="btn-secondary text-xs disabled:opacity-30"
+                className="btn-secondary px-3 text-xs disabled:opacity-40"
               >
                 Suivant
                 <ChevronRight size={16} />
@@ -566,7 +578,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                     )}
                     <button
                       onClick={() => toggleTranslation(i)}
-                      className="mt-1 text-sm text-stone-400 hover:text-stone-600 transition-colors"
+                      className="-mb-2 min-h-10 text-left text-sm text-stone-400 hover:text-stone-600 transition-colors"
                     >
                       {revealedTranslations.has(i) ? s.french : "Voir la traduction..."}
                     </button>
@@ -582,7 +594,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
           <h3 className="text-sm font-bold text-stone-500 uppercase tracking-wider mb-3">
             Vocabulaire
           </h3>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <div className="grid gap-2 sm:grid-cols-2 md:grid-cols-3">
             {reading.vocabulary.map((v) => (
               <div
                 key={v.term}
@@ -600,6 +612,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                       <RubyText
                         native={v.term}
                         romanization={v.reading}
+                        segments={v.segments}
                         showReading
                         mode="reading"
                         readingSize="sm"
@@ -616,7 +629,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                 {v.isNew && !knownWords.has(v.term) && (
                   <button
                     onClick={() => handleAddFlashcard(v.term, v.romanization, v.french)}
-                    className="shrink-0 rounded p-1 text-primary hover:bg-primary/10 transition-colors"
+                    className="-my-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-primary hover:bg-primary/10 transition-colors"
                     title="Ajouter aux flashcards"
                     aria-label={`Ajouter ${v.term} aux flashcards`}
                   >

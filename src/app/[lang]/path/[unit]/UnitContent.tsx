@@ -214,13 +214,13 @@ export default function UnitContent({
     <div className="flex flex-col gap-8">
       {/* Breadcrumb */}
       <nav className="flex items-center gap-2 text-sm text-stone-400">
-        <Link href={langHref(lang, "/path")} className="hover:text-primary transition-colors">
+        <Link href={langHref(lang, "/path")} className="tap-target hover:text-primary transition-colors">
           Parcours
         </Link>
         <ChevronRight className="h-3 w-3" />
         {level && (
           <>
-            <Link href={langHref(lang, `/path/niveau/${level.slug}`)} className="hover:text-primary transition-colors">
+            <Link href={langHref(lang, `/path/niveau/${level.slug}`)} className="tap-target hover:text-primary transition-colors">
               {levelName(LANGUAGES[lang], level.level)}
             </Link>
             <ChevronRight className="h-3 w-3" />
@@ -263,7 +263,7 @@ export default function UnitContent({
             aria-selected={activeTab === tab.key}
             onClick={() => openTab(tab.key)}
             className={cn(
-              "flex flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
+              "flex min-h-10 flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
               activeTab === tab.key
                 ? "bg-white text-stone-800 shadow-sm"
                 : "text-stone-500 hover:text-stone-700"
@@ -321,7 +321,7 @@ export default function UnitContent({
 
       {activeTab === "vocabulary" && (
         <div className="flex flex-col gap-6">
-          <div className="flex items-center justify-between">
+          <div className="flex items-center justify-between gap-3">
             <p className="text-sm text-stone-500">
               {unit.vocabulary.length} mot{unit.vocabulary.length > 1 ? "s" : ""} de vocabulaire
             </p>
@@ -411,7 +411,7 @@ export default function UnitContent({
       <div className="flex items-center justify-between border-t border-stone-200 pt-6">
         <Link
           href={langHref(lang, level ? `/path/niveau/${level.slug}` : "/path")}
-          className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+          className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
         >
           <ArrowLeft className="h-4 w-4" />
           {level ? `Retour au ${levelName(LANGUAGES[lang], level.level)}` : "Retour au parcours"}
@@ -419,7 +419,7 @@ export default function UnitContent({
         {nextUnitId && (
           <Link
             href={langHref(lang, `/path/${nextUnitId}`)}
-            className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+            className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
           >
             Unité suivante
             <ChevronRight className="h-4 w-4" />

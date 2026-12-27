@@ -235,7 +235,7 @@ function SignDetail({
         <button
           type="button"
           onClick={onClose}
-          className="rounded-full p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
+          className="tap-target rounded-full p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-700"
           aria-label="Fermer le détail"
         >
           <X className="h-5 w-5" />

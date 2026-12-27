@@ -26,10 +26,10 @@ export interface LessonSummary {
 }
 
 const categoryLabels: Record<string, { label: string; color: string }> = {
-  basics: { label: "Bases", color: "bg-primary/10 text-primary" },
-  survival: { label: "Survie", color: "bg-warning/10 text-warning" },
-  daily: { label: "Quotidien", color: "bg-accent/10 text-accent" },
-  social: { label: "Social", color: "bg-success/10 text-success" },
+  basics: { label: "Bases", color: "bg-primary/10 text-primary-dark" },
+  survival: { label: "Survie", color: "bg-warning/10 text-warning-ink" },
+  daily: { label: "Quotidien", color: "bg-accent/10 text-accent-ink" },
+  social: { label: "Social", color: "bg-success/10 text-success-ink" },
   culture: { label: "Culture", color: "bg-purple-100 text-purple-700" },
 };
 
@@ -71,7 +71,7 @@ export default function LessonsContent({
               <div className="flex items-start justify-between">
                 <span className="text-4xl">{lesson.icon}</span>
                 {completed && (
-                  <span className="badge bg-success/10 text-success">Complétée</span>
+                  <span className="badge bg-success/10 text-success-ink">Complétée</span>
                 )}
               </div>
 

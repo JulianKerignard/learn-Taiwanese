@@ -76,7 +76,7 @@ export default function ReadingContent({
       {/* Header */}
       <div>
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
             <BookOpen className="text-primary" size={22} />
           </div>
           <div>
@@ -132,7 +132,7 @@ export default function ReadingContent({
               return (
                 <button
                   onClick={() => setActiveReading(suggestion.id)}
-                  className="flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
+                  className="tap-target flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
                 >
                   Texte suivant
                   <ChevronRight size={14} />
@@ -144,7 +144,7 @@ export default function ReadingContent({
               aria-pressed={readTexts.has(activeText.id)}
               className={cn(
                 "btn-secondary gap-1.5",
-                readTexts.has(activeText.id) && "border-success text-success"
+                readTexts.has(activeText.id) && "border-success text-success-ink"
               )}
             >
               <Check size={16} />
@@ -155,7 +155,7 @@ export default function ReadingContent({
       ) : (
         <>
           {/* Filters */}
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Filter size={16} className="text-stone-400" />
             <button
               onClick={() => setSelectedLevel(null)}
@@ -163,7 +163,7 @@ export default function ReadingContent({
               className={cn(
                 "badge border transition-colors",
                 selectedLevel === null
-                  ? "border-primary bg-primary/10 text-primary"
+                  ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
               )}
             >
@@ -204,7 +204,7 @@ export default function ReadingContent({
                       Niveau {text.level}
                     </span>
                     {isRead && (
-                      <span className="flex items-center gap-1 text-xs text-success">
+                      <span className="flex items-center gap-1 text-xs text-success-ink">
                         <Check size={12} />
                         Lu
                       </span>
@@ -220,7 +220,7 @@ export default function ReadingContent({
                     <span>{text.text.length} caractères</span>
                   </div>
                   {text.vocabulary.filter((v) => v.isNew).length > 0 && (
-                    <div className="mt-2 text-xs text-amber-600">
+                    <div className="mt-2 text-xs text-warning-ink">
                       {text.vocabulary.filter((v) => v.isNew).length} mots nouveaux
                     </div>
                   )}

@@ -351,7 +351,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         {/* New achievements */}
         {newAchievements.length > 0 && (
           <div className="w-full rounded-xl border border-warning/30 bg-warning/5 p-4">
-            <h3 className="text-sm font-bold text-warning mb-2 flex items-center gap-1">
+            <h3 className="text-sm font-bold text-warning-ink mb-2 flex items-center gap-1">
               <Trophy className="h-4 w-4" />
               Nouveau(x) succès !
             </h3>

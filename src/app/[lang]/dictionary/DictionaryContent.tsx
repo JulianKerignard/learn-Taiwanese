@@ -6,7 +6,7 @@ import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { cn } from "@/lib/cn";
 import { getCards, upsertCard } from "@/lib/storage";
-import { readDisplayMode } from "@/lib/display";
+import { cardSegments, readDisplayMode, usesFurigana } from "@/lib/display";
 import type { UserSettings } from "@/types";
 import { createCard } from "@/lib/fsrs";
 import { japaneseCollator } from "@/lib/japanese";
@@ -227,13 +227,13 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
         <p className="mt-1 text-stone-500">
           {entries.length} {copy.terms} — Tout le vocabulaire du parcours, des leçons et des lectures
         </p>
-        <div className="mt-2 flex flex-wrap gap-2 text-xs text-stone-400">
+        <div className="mt-2 flex flex-wrap gap-x-2 gap-y-1 text-xs text-stone-400">
           {levelCounts.map(({ level, count }, i) => (
             <span key={level} className="flex gap-2">
-              {i > 0 && <span aria-hidden>·</span>}
               <span>
                 {levelName(language, level)} : {count} {copy.terms}
               </span>
+              {i < levelCounts.length - 1 && <span aria-hidden>·</span>}
             </span>
           ))}
         </div>
@@ -255,7 +255,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           <button
             onClick={() => clearSearch(false)}
             aria-label="Effacer la recherche"
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600"
+            className="absolute right-0.5 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-lg text-stone-400 hover:text-stone-600"
           >
             <X className="h-4 w-4" />
           </button>
@@ -279,7 +279,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
               className={cn(
                 "badge border transition-colors",
                 sourceFilter === f.key
-                  ? "border-primary bg-primary/10 text-primary"
+                  ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
               )}
             >
@@ -288,7 +288,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           ))}
         </div>
 
-        <div className="h-4 w-px bg-stone-200" />
+        <div className="hidden h-4 w-px bg-stone-200 sm:block" />
 
         {/* Proficiency level filter */}
         <div className="flex flex-wrap gap-1">
@@ -300,7 +300,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
               className={cn(
                 "badge border transition-colors",
                 levelFilter === level
-                  ? "border-primary bg-primary/10 text-primary"
+                  ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
               )}
             >
@@ -309,14 +309,14 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           ))}
         </div>
 
-        <div className="h-4 w-px bg-stone-200" />
+        <div className="hidden h-4 w-px bg-stone-200 sm:block" />
 
         {/* Sort */}
         <select
           value={sortMode}
           onChange={(e) => setSortMode(e.target.value as SortMode)}
           aria-label="Ordre de tri"
-          className="rounded-lg border border-stone-200 bg-white px-2 py-1 text-base text-stone-600 focus:border-primary sm:text-xs"
+          className="min-h-10 rounded-lg border border-stone-200 bg-white px-2 py-1 sm:min-h-8 text-base text-stone-600 focus:border-primary sm:text-xs"
         >
           {sortOptions.map((option) => (
             <option key={option.value} value={option.value}>
@@ -356,7 +356,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                 >
                   {/* Term */}
                   <span
-                    className="chinese text-2xl font-medium text-stone-900 w-16 text-center shrink-0"
+                    className="chinese w-26 shrink-0 text-center text-xl leading-tight font-medium text-stone-900 sm:w-32 sm:text-2xl"
                     lang={language.contentLang}
                   >
                     {entry.term}
@@ -364,7 +364,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
 
                   {/* Info */}
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-x-2">
                       <PinyinDisplay romanization={entry.romanization} reading={entry.reading} mode={displayMode} size="sm" />
                       {entry.level && (
                         <span className="badge bg-stone-100 text-stone-500 text-[10px]">
@@ -402,6 +402,11 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                             native={entry.term}
                             romanization={entry.romanization}
                             reading={entry.reading}
+                            segments={
+                              usesFurigana(language)
+                                ? cardSegments({ front: entry.term, reading: entry.reading })
+                                : undefined
+                            }
                             mode="reading"
                             size="lg"
                             className="text-stone-900"
@@ -426,20 +431,20 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                       </div>
                     )}
 
-                    <div className="mt-3 flex items-center justify-between">
-                      <div className="flex flex-wrap gap-1">
+                    <div className="mt-3 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
+                      <div className="flex min-w-0 flex-wrap gap-1">
                         {entry.sources.map((s) => (
-                          <span key={s.label} className="badge bg-stone-100 text-stone-400 text-[10px]">{s.label}</span>
+                          <span key={s.label} className="badge whitespace-normal bg-stone-100 text-stone-400 text-[10px]">{s.label}</span>
                         ))}
                       </div>
                       <button
                         onClick={(e) => { e.stopPropagation(); handleAddToFlashcards(entry); }}
                         disabled={isInFlashcards}
                         className={cn(
-                          "flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors",
+                          "flex min-h-10 shrink-0 items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors",
                           isInFlashcards
-                            ? "bg-success/10 text-success cursor-default"
-                            : "bg-primary/10 text-primary hover:bg-primary/20"
+                            ? "bg-success/10 text-success-ink cursor-default"
+                            : "bg-primary/10 text-primary-dark hover:bg-primary/20"
                         )}
                       >
                         {isInFlashcards ? <Check size={12} /> : <Plus size={12} />}

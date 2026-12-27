@@ -177,11 +177,11 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
 
         <p className="mb-6 text-center text-stone-600">{test.description}</p>
 
-        <div className="mb-6 flex justify-center gap-4 text-sm text-stone-500">
+        <div className="mb-6 flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm whitespace-nowrap text-stone-500">
           <span>{test.totalQuestions} questions</span>
-          <span>·</span>
+          <span className="hidden sm:inline" aria-hidden>·</span>
           <span>{test.timeLimitMinutes} minutes</span>
-          <span>·</span>
+          <span className="hidden sm:inline" aria-hidden>·</span>
           <span>{Math.round(test.passingScore * 100)}% pour réussir</span>
         </div>
 
@@ -251,7 +251,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
         <div className="mb-6 flex items-center justify-between gap-4">
           <div
             className={cn(
-              "flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium",
+              "flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium tabular-nums",
               timeRemaining > 300
                 ? "bg-stone-100 text-stone-700"
                 : timeRemaining > 60
@@ -262,10 +262,10 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             <Clock size={16} />
             {timeStr}
           </div>
-          <span className="text-sm text-stone-500">
+          <span className="text-sm whitespace-nowrap text-stone-500">
             Question {currentIndex + 1}/{test.totalQuestions}
           </span>
-          <span className="text-sm font-medium text-stone-600">{current.sectionTitle}</span>
+          <span className="text-right text-sm font-medium text-stone-600">{current.sectionTitle}</span>
         </div>
 
         {/* Question */}
@@ -300,7 +300,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
                 }}
                 aria-pressed={selectedAnswer === option}
                 className={cn(
-                  "rounded-lg border-2 px-4 py-3 text-left text-sm transition-colors",
+                  "min-w-0 wrap-break-word rounded-lg border-2 px-3 py-3 text-left text-sm transition-colors sm:px-4",
                   selectedAnswer === option
                     ? "border-primary bg-primary/5 font-medium"
                     : "border-stone-200 hover:border-stone-300",
@@ -343,7 +343,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             onClick={() => goTo(Math.max(0, currentIndex - 1))}
             disabled={currentIndex === 0}
             className={cn(
-              "flex items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
+              "flex min-h-10 items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
               currentIndex === 0
                 ? "cursor-not-allowed text-stone-300"
                 : "text-stone-600 hover:bg-stone-100"
@@ -376,7 +376,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
           {currentIndex < flatExercises.length - 1 ? (
             <button
               onClick={() => goTo(currentIndex + 1)}
-              className="flex items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-100"
+              className="flex min-h-10 items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-100"
             >
               Suivant
               <ChevronRight size={16} />
@@ -384,7 +384,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
           ) : (
             <button
               onClick={() => (unanswered > 0 ? setConfirmSubmit(true) : handleSubmit())}
-              className="flex items-center gap-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary/90"
+              className="flex min-h-10 items-center gap-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary/90"
             >
               <Check size={16} />
               Terminer

@@ -180,7 +180,7 @@ export default function KanaContent({
             aria-controls="kana-panel"
             onClick={() => setTab(t.key)}
             className={cn(
-              "flex min-w-0 flex-1 flex-col items-center justify-center gap-0.5 rounded-md px-1 py-1.5 text-[11px] font-medium transition-colors sm:flex-row sm:gap-2 sm:px-4 sm:py-2 sm:text-sm",
+              "flex min-w-0 flex-auto flex-col items-center justify-center gap-0.5 rounded-md px-0.5 py-1.5 text-[11px] font-medium transition-colors sm:flex-1 sm:flex-row sm:gap-2 sm:px-2 sm:py-2 sm:text-sm",
               tab === t.key ? "bg-white text-stone-800 shadow-sm" : "text-stone-500 hover:text-stone-700"
             )}
           >

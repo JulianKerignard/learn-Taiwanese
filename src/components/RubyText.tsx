@@ -2,12 +2,18 @@
 
 import { cn } from "@/lib/cn";
 import { useContentLang } from "./ContentLanguage";
+import type { Segment } from "@/types";
 
 interface RubyTextProps {
   native: string;
   /** Reading to annotate with: romanization syllables, or reading in "reading" mode. */
   romanization: string;
   showReading: boolean;
+  /**
+   * Where each reading goes, for a term whose reading does not split into one
+   * syllable per character (furigana). Takes precedence over `romanization`.
+   */
+  segments?: Segment[] | null;
   readingSize?: "xs" | "sm" | "md";
   charSize?: string;
   /**
@@ -50,21 +56,48 @@ export default function RubyText({
   native,
   romanization,
   showReading,
+  segments,
   readingSize = "xs",
   charSize,
   mode = "romanization",
   className,
 }: RubyTextProps) {
   const contentLang = useContentLang();
-  const aligned = alignReadingToChars(native, romanization);
-  const chars = [...native];
-
   const rtSize = {
     xs: "text-[10px]",
     sm: "text-xs",
     md: "text-sm",
   }[readingSize];
 
+  if (segments?.length) {
+    return (
+      <span className={cn("inline", className)} lang={contentLang}>
+        {segments.map((segment, i) =>
+          segment.reading ? (
+            <ruby key={i} className={charSize}>
+              {segment.text}
+              <rt
+                className={cn(
+                  rtSize,
+                  "chinese font-normal text-stone-500 transition-opacity duration-200",
+                  showReading ? "opacity-100" : "opacity-0"
+                )}
+              >
+                {segment.reading}
+              </rt>
+            </ruby>
+          ) : (
+            <span key={i} className={charSize}>
+              {segment.text}
+            </span>
+          )
+        )}
+      </span>
+    );
+  }
+
+  const aligned = alignReadingToChars(native, romanization);
+  const chars = [...native];
   const isZhuyin = mode === "reading";
 
   return (

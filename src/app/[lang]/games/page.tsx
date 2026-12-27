@@ -105,7 +105,7 @@ export default async function GamesPage({
             </div>
             <h2 className="text-title font-bold mb-1 text-stone-900">{game.name}</h2>
             <p className="text-sm text-stone-500">{game.description}</p>
-            <div className="mt-4 text-sm font-medium text-stone-400 transition-colors group-hover:text-stone-600">
+            <div className="mt-4 text-sm font-medium text-stone-600 transition-colors group-hover:text-stone-900">
               Jouer &rarr;
             </div>
           </Link>
