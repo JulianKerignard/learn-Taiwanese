@@ -1,7 +1,17 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import LessonsContent, { type LessonSummary } from "./LessonsContent";
 import { lessonsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const language = getLanguage((await params).lang);
+  return language ? { title: `Leçons — ${language.name}` } : {};
+}
 
 export default async function LessonsPage({
   params,

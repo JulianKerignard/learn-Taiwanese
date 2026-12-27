@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback, useEffect, useMemo } from "react";
+import { useState, useCallback, useEffect, useMemo, useRef } from "react";
 import {
   CheckCircle2,
   RotateCcw,
@@ -59,11 +59,23 @@ interface Sitting {
   allCards: SM2Card[];
   queue: SM2Card[];
   startTime: number;
-  /** New cards held back by the daily quota: what an empty queue has to explain. */
+  /** When the next card comes back, for the reader who has nothing due. */
+  nextDue: string;
+  /** New cards held back by the daily quota. */
   waiting: number;
 }
 
-const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, waiting: 0 };
+const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, nextDue: "", waiting: 0 };
+
+/** "demain", "vendredi 3 mars" — tomorrow too for new cards held back by the daily quota. */
+function nextDueLabel(cards: SM2Card[]): string {
+  const next = Math.min(...cards.map((c) => new Date(c.nextReview).getTime()));
+  const tomorrow = new Date();
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  tomorrow.setHours(23, 59, 59);
+  if (!Number.isFinite(next) || next <= tomorrow.getTime()) return "demain";
+  return new Date(next).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+}
 
 function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
   const allStoredCards = getCards();
@@ -72,13 +84,14 @@ function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
     allCards: pool,
     queue: composeSession(pool, readSettings().dailyNewCards, allStoredCards),
     startTime: Date.now(),
+    nextDue: nextDueLabel(pool),
     waiting: pool.filter(isNewCard).length,
   };
 }
 
 export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) {
   // Composed once, from localStorage, when the client takes over.
-  const [{ allCards, queue, startTime, waiting }, , loaded] = useClientState(
+  const [{ allCards, queue, startTime, nextDue, waiting }, , loaded] = useClientState(
     () => composeSitting(cardFilter),
     NO_SITTING
   );
@@ -206,7 +219,33 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
     [allCards, queue, card]
   );
 
+  // The grade buttons leave with their card: move focus to the next one, or to
+  // the summary, instead of dropping it at the top of the page.
+  const stageRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (currentIndex > 0 || sessionDone) stageRef.current?.focus();
+  }, [currentIndex, sessionDone]);
+
   if (!loaded) return null;
+
+  // Cards, but none due: not the same thing as having none.
+  if (queue.length === 0 && allCards.length > 0) {
+    return (
+      <div className="flex flex-col items-center gap-6 py-20 text-center">
+        <CheckCircle2 className="h-16 w-16 text-success" />
+        <h1 className="text-display font-bold text-stone-800">Tout est à jour !</h1>
+        <p className="max-w-md text-stone-500">
+          {waiting > 0
+            ? `Tu as vu tes nouvelles cartes du jour, ${waiting} attend${waiting > 1 ? "ent" : ""} encore. Le quota se règle dans la page Progression.`
+            : `${allCards.length > 1 ? `Tes ${allCards.length} cartes sont révisées` : "Ta carte est révisée"} pour aujourd'hui.`}{" "}
+          Prochaine révision : {nextDue}.
+        </p>
+        <Link href={langHref(lang, "/path")} className="btn-primary">
+          Continuer le parcours
+        </Link>
+      </div>
+    );
+  }
 
   // No cards
   if (queue.length === 0) {
@@ -215,11 +254,8 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         <BookOpen className="h-16 w-16 text-stone-300" />
         <h1 className="text-display font-bold text-stone-800">Rien à réviser !</h1>
         <p className="max-w-md text-stone-500">
-          {waiting > 0
-            ? `Tu as vu tes nouvelles cartes du jour. ${waiting} autre${waiting > 1 ? "s" : ""} t'attend${waiting > 1 ? "ent" : ""} : reviens demain, ou augmente ton quota dans la page Progression.`
-            : allCards.length > 0
-              ? "Tout est à jour ici. Tes cartes reviendront quand il sera temps de les revoir."
-              : "Ajoute du vocabulaire depuis les leçons pour commencer tes sessions de révision."}
+          Il n&apos;y a pas encore de carte ici. Ajoute du vocabulaire depuis une leçon ou une unité du
+          parcours pour commencer tes révisions.
         </p>
         <Link href={langHref(lang, "/lessons")} className="btn-primary gap-2">
           <BookOpen className="h-4 w-4" />
@@ -238,7 +274,11 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
     const seconds = sessionResult.timeSpent % 60;
 
     return (
-      <div className="w-full mx-auto flex max-w-md flex-col items-center gap-6 py-12">
+      <div
+        ref={stageRef}
+        tabIndex={-1}
+        className="w-full mx-auto flex max-w-md scroll-mt-20 flex-col items-center gap-6 py-12 focus-visible:outline-none"
+      >
         <CheckCircle2 className="h-16 w-16 text-success" />
         <h1 className="text-display font-bold text-stone-800">Session terminée !</h1>
 
@@ -327,7 +367,7 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
         {/* New achievements */}
         {newAchievements.length > 0 && (
           <div className="w-full rounded-xl border border-warning/30 bg-warning/5 p-4">
-            <h3 className="text-sm font-bold text-warning mb-2 flex items-center gap-1">
+            <h3 className="text-sm font-bold text-warning-ink mb-2 flex items-center gap-1">
               <Trophy className="h-4 w-4" />
               Nouveau(x) succès !
             </h3>
@@ -357,7 +397,11 @@ export default function ReviewSession({ lang, cardFilter }: ReviewSessionProps) 
   const mode = pickMode(currentIndex);
 
   return (
-    <div className="w-full mx-auto flex max-w-lg flex-col gap-6">
+    <div
+      ref={stageRef}
+      tabIndex={-1}
+      className="w-full mx-auto flex max-w-lg scroll-mt-20 flex-col gap-6 focus-visible:outline-none"
+    >
       <div>
         <h1 className="text-display font-bold text-stone-900">Révision</h1>
         <p className="text-sm text-stone-500">

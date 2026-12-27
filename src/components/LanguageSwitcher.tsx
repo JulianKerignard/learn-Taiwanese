@@ -18,7 +18,7 @@ import { cn } from "@/lib/cn";
 /** Routes whose remaining segments name a corpus entry, not a shared view. */
 const CORPUS_ROUTES = new Set(["path", "lessons", "tests", "revision"]);
 
-function swapSegment(pathname: string | null, target: LanguageSegment): string {
+export function swapSegment(pathname: string | null, target: LanguageSegment): string {
   const segments = (pathname ?? "").split("/").filter(Boolean);
   const [first, ...rest] = segments;
   if (!(LANGUAGE_SEGMENTS as readonly string[]).includes(first)) return langHref(target);
@@ -70,9 +70,9 @@ export default function LanguageSwitcher() {
             key={segment}
             href={swapSegment(pathname, segment)}
             title={lang.name}
-            aria-pressed={active}
+            aria-current={active ? "true" : undefined}
             className={cn(
-              "rounded-md px-2 py-1 text-base leading-none transition-colors hover:bg-stone-100",
+              "tap-target flex h-8 w-10 items-center justify-center rounded-md text-base leading-none transition-colors hover:bg-stone-100 xl:w-9",
               active ? "bg-stone-900 text-white" : "text-stone-400"
             )}
           >

@@ -24,7 +24,7 @@ const PATTERN_ORDER: PitchPattern[] = ["heiban", "atamadaka", "nakadaka", "odaka
  */
 const PATTERN_COLOR: Record<PitchPattern, string> = {
   heiban: "#0f766e",
-  atamadaka: "#b45309",
+  atamadaka: "#a34a07",
   nakadaka: "#6d28d9",
   odaka: "#0369a1",
 };
@@ -162,7 +162,7 @@ function PatternBadge({ pattern }: { pattern: PitchPattern }) {
   const label = PITCH_LABELS[pattern];
   return (
     <span
-      className="badge gap-1.5"
+      className="badge w-fit gap-1.5"
       style={{ color: PATTERN_COLOR[pattern], backgroundColor: patternTint(pattern) }}
     >
       <Jp>{label.ja}</Jp>
@@ -282,8 +282,8 @@ function AccentDrill({ words }: { words: AccentWord[] }) {
             const isPicked = pattern === picked;
             let style = "border-stone-200 bg-white hover:border-primary hover:bg-primary/5";
             if (picked) {
-              if (isAnswer) style = "border-success bg-success/10 text-success";
-              else if (isPicked) style = "border-danger bg-danger/10 text-danger";
+              if (isAnswer) style = "border-success bg-success/10 text-success-ink";
+              else if (isPicked) style = "border-danger bg-danger/10 text-red-800";
               else style = "border-stone-100 bg-stone-50 text-stone-500";
             }
             return (
@@ -376,11 +376,11 @@ export default function PitchAccentContent({
             key={t.key}
             onClick={() => setTab(t.key)}
             className={cn(
-              "flex flex-1 items-center justify-center gap-1 rounded-md px-2 py-1.5 text-xs font-medium transition-colors sm:gap-2 sm:px-4 sm:py-2 sm:text-sm",
+              "flex min-h-10 flex-1 items-center justify-center gap-1 rounded-md px-2 py-1.5 text-xs font-medium transition-colors sm:gap-2 sm:px-4 sm:py-2 sm:text-sm",
               tab === t.key ? "bg-white text-stone-800 shadow-sm" : "text-stone-500 hover:text-stone-700"
             )}
           >
-            {t.icon}
+            <span className="hidden sm:inline">{t.icon}</span>
             {t.label}
           </button>
         ))}

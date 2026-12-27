@@ -1,14 +1,20 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { User, LogIn, LogOut, Menu, X } from "lucide-react";
 import { checkUser, connectAccount, flushSync, login, setConnected } from "@/lib/sync";
-import SyncStatus from "@/components/SyncStatus";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+import SyncStatus, { SyncErrorDetail } from "@/components/SyncStatus";
+import LanguageSwitcher, { swapSegment } from "@/components/LanguageSwitcher";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { EDITION_COOKIE, LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/lib/language";
+
+/** The server states its own refusals; this one is for when it said nothing. */
+function unreachableReason(): string {
+  if (!navigator.onLine) return "Pas de connexion internet. Ta progression reste dans ce navigateur.";
+  return "Le serveur ne répond pas. Réessaie dans un instant.";
+}
 
 /** Every link carries the edition it belongs to: a bare href leaves the tree. */
 export default function Navbar({ lang }: { lang: LanguageSegment }) {
@@ -45,6 +51,10 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
   const [error, setError] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [drawerLogin, setDrawerLogin] = useState(false);
+  const [logoutError, setLogoutError] = useState("");
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const drawerRef = useRef<HTMLDivElement>(null);
+  const loginRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     checkUser().then((u) => {
@@ -54,19 +64,55 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
     });
   }, []);
 
+  // The root page reopens the edition last used.
+  useEffect(() => {
+    document.cookie = `${EDITION_COOKIE}=${lang}; path=/; max-age=31536000; samesite=lax`;
+  }, [lang]);
+
+  // The login popover closes like any popover: Escape, or a press elsewhere.
+  useEffect(() => {
+    if (!showLogin) return;
+    const root = loginRef.current;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setShowLogin(false);
+      root?.querySelector("button")?.focus();
+    };
+    const onPointerDown = (e: PointerEvent) => {
+      if (!root?.contains(e.target as Node)) setShowLogin(false);
+    };
+    window.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointerDown);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointerDown);
+    };
+  }, [showLogin]);
+
   // An open drawer owns the screen: the page behind must not scroll under the
-  // finger, and Escape closes it like any dialog.
+  // finger, focus stays inside it, and Escape closes it like any dialog.
   useEffect(() => {
     if (!menuOpen) return;
+    const menuButton = menuButtonRef.current;
+    const focusable = () => [...(drawerRef.current?.querySelectorAll<HTMLElement>("a[href], button, input") ?? [])];
+    focusable()[0]?.focus();
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setMenuOpen(false);
+      if (e.key !== "Tab") return;
+      const items = focusable();
+      const edge = e.shiftKey ? items[0] : items[items.length - 1];
+      if (document.activeElement === edge) {
+        e.preventDefault();
+        (e.shiftKey ? items[items.length - 1] : items[0]).focus();
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = previous;
       window.removeEventListener("keydown", onKey);
+      menuButton?.focus();
     };
   }, [menuOpen]);
 
@@ -87,15 +133,22 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
       await connectAccount(u.id, true);
       window.location.reload();
     } else {
-      setError(reason ?? "Erreur de connexion");
+      setError(reason ?? unreachableReason());
     }
     setLoading(false);
   }
 
   async function handleLogout() {
+    setLogoutError("");
     // The last seconds of work are still queued, and need the session to go out.
     await flushSync();
-    await fetch("/api/auth/logout", { method: "POST" });
+    try {
+      const res = await fetch("/api/auth/logout", { method: "POST" });
+      if (!res.ok) throw new Error(String(res.status));
+    } catch {
+      setLogoutError("Déconnexion impossible : le serveur ne répond pas. Tu es toujours connecté.");
+      return;
+    }
     setConnected(false);
     setUser(null);
     window.location.reload();
@@ -125,9 +178,13 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
         className="mb-2 w-full rounded-lg border border-stone-200 px-3 py-2 text-base focus:border-primary sm:text-sm"
         autoFocus
       />
-      {error && <p className="mb-2 text-xs text-danger">{error}</p>}
+      {error && (
+        <p role="alert" className="mb-2 text-xs text-red-700">
+          {error}
+        </p>
+      )}
       <button type="submit" disabled={loading} className={cn("btn-primary w-full", loading && "opacity-50")}>
-        {loading ? "..." : "C'est parti !"}
+        {loading ? "Connexion…" : "C'est parti !"}
       </button>
       <p className="mt-2 text-xs text-stone-500">Ta progression sera sauvegardée</p>
     </form>
@@ -139,7 +196,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
         <div className="w-full mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
           <Link
             href={langHref(lang, "/")}
-            className="flex shrink-0 items-center gap-2 whitespace-nowrap text-lg font-bold text-stone-900"
+            className="tap-target flex shrink-0 items-center gap-2 whitespace-nowrap text-lg font-bold text-stone-900"
           >
             <span className="chinese text-2xl text-primary" lang={language.contentLang}>
               {language.nameNative.slice(0, 1)}
@@ -175,7 +232,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
             <LanguageSwitcher />
 
             {/* Auth desktop */}
-            <div className="relative">
+            <div className="relative" ref={loginRef}>
               {user ? (
                 <div className="flex items-center gap-2">
                   {/* Names run to 32 characters; uncapped, a long one pushed
@@ -190,7 +247,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                   <SyncStatus />
                   <button
                     onClick={handleLogout}
-                    className="rounded p-1 text-stone-400 hover:text-stone-600"
+                    className="tap-target rounded p-1 text-stone-400 hover:text-stone-600"
                     title="Déconnexion"
                     aria-label="Déconnexion"
                   >
@@ -208,6 +265,15 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                 </button>
               )}
 
+              {logoutError && (
+                <p
+                  role="alert"
+                  className="absolute right-0 top-full z-50 mt-2 w-64 rounded-xl border border-stone-200 bg-white p-3 text-xs text-danger shadow-lg"
+                >
+                  {logoutError}
+                </p>
+              )}
+
               {showLogin && !user && (
                 <div className="absolute right-0 top-full z-50 mt-2 w-64 rounded-xl border border-stone-200 bg-white p-4 shadow-lg">
                   {loginForm("login-desktop")}
@@ -217,8 +283,11 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
           </div>
 
           <div className="flex items-center gap-2 xl:hidden">
+            {/* A failed save has to show here too: the drawer is closed most of the time. */}
+            {user && <SyncStatus />}
             <LanguageSwitcher />
             <button
+              ref={menuButtonRef}
               className="flex h-10 w-10 items-center justify-center rounded-lg text-stone-600 transition-colors hover:bg-stone-100"
               onClick={() => setMenuOpen(true)}
               aria-label="Ouvrir le menu"
@@ -234,7 +303,13 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
           makes it the containing block of any fixed descendant, which pinned the
           drawer to the 64px bar and spilled the links over the page. */}
       {menuOpen && (
-        <div className="fixed inset-0 z-[60] xl:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+        <div
+          ref={drawerRef}
+          className="fixed inset-0 z-[60] xl:hidden"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Menu"
+        >
           <div className="absolute inset-0 bg-black/30" onClick={() => setMenuOpen(false)} />
           <div className="absolute right-0 top-0 flex h-full w-72 max-w-[85vw] flex-col bg-white shadow-xl">
             <div className="flex items-center justify-between border-b border-stone-200 px-4 py-3">
@@ -256,33 +331,49 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                   aria-current={link.active ? "page" : undefined}
                   className={cn(
                     "rounded-lg px-3 py-2.5 text-sm font-medium transition-colors hover:bg-stone-100",
-                    link.active ? "bg-primary/5 text-primary" : "text-stone-700"
+                    link.active ? "bg-primary/5 text-primary-dark" : "text-stone-700"
                   )}
                 >
                   {link.label}
                 </Link>
               ))}
+              <p className="mt-3 border-t border-stone-200 px-3 pt-3 text-xs text-stone-500">Apprendre une autre langue</p>
+              {LANGUAGE_SEGMENTS.filter((segment) => segment !== lang).map((segment) => (
+                <Link
+                  key={segment}
+                  href={swapSegment(pathname, segment)}
+                  onClick={() => setMenuOpen(false)}
+                  className="rounded-lg px-3 py-2.5 text-sm font-medium text-stone-700 transition-colors hover:bg-stone-100"
+                >
+                  <span aria-hidden="true">{LANGUAGES[segment].flag}</span> {LANGUAGES[segment].name}
+                </Link>
+              ))}
             </div>
             <div className="border-t border-stone-200 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
               {user ? (
-                <div className="flex items-center justify-between">
-                  <span className="flex items-center gap-1.5 text-sm font-medium text-primary">
-                    <User className="h-4 w-4" />
-                    {user.username}
-                    <SyncStatus />
-                  </span>
-                  <button
-                    onClick={() => {
-                      handleLogout();
-                      setMenuOpen(false);
-                    }}
-                    className="flex h-10 w-10 items-center justify-center rounded-lg text-stone-400 hover:text-stone-600"
-                    title="Déconnexion"
-                    aria-label="Déconnexion"
-                  >
-                    <LogOut className="h-4 w-4" />
-                  </button>
-                </div>
+                <>
+                  <div className="flex items-center justify-between">
+                    <span className="flex items-center gap-1.5 text-sm font-medium text-primary">
+                      <User className="h-4 w-4" />
+                      {user.username}
+                      <SyncStatus />
+                    </span>
+                    <button
+                      onClick={handleLogout}
+                      className="flex h-10 w-10 items-center justify-center rounded-lg text-stone-400 hover:text-stone-600"
+                      title="Déconnexion"
+                      aria-label="Déconnexion"
+                    >
+                      <LogOut className="h-4 w-4" />
+                    </button>
+                  </div>
+                  <SyncErrorDetail />
+                  {logoutError && (
+                    <p role="alert" className="mt-2 text-xs text-danger">
+                      {logoutError}
+                    </p>
+                  )}
+                </>
               ) : drawerLogin ? (
                 loginForm("login-drawer")
               ) : (

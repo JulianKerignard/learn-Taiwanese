@@ -58,7 +58,7 @@ export default function ReadingPractice({
                 setShown(PAGE);
               }}
               className={cn(
-                "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                "min-h-10 rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
                 filter === f.key ? "bg-white text-stone-800 shadow-sm" : "text-stone-500 hover:text-stone-700"
               )}
             >

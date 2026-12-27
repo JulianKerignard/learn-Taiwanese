@@ -42,7 +42,7 @@ export async function POST(request: NextRequest) {
       }
       if (!/^[\p{L}\p{N}_-]+$/u.test(name)) {
         return Response.json(
-          { error: "Lettres, chiffres, tiret et souligné uniquement" },
+          { error: "Lettres, chiffres, tiret et souligné uniquement, sans espace" },
           { status: 400 }
         );
       }

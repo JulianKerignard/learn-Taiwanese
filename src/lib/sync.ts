@@ -424,7 +424,7 @@ export interface SyncState {
 }
 
 /**
- * A failed save used to be swallowed: syncUp returned false and nobody looked.
+ * A failed save used to be swallowed: it returned false and nobody looked.
  * The user kept revising, convinced their progress was safe. The state below is
  * what SyncStatus renders, so a rejected save is impossible to miss.
  */
@@ -487,6 +487,8 @@ export async function login(username: string): Promise<{ user?: Account; error?:
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ username }),
     });
+    // A failure of the server is no answer; a refusal says why.
+    if (res.status >= 500) return {};
     const data = await res.json();
     return res.ok && data.user ? { user: data.user } : { error: data.error };
   } catch {
@@ -556,14 +558,8 @@ const KEEPALIVE_BYTES = 60_000;
 /** Local names written since they last reached the server. */
 const dirty = new Set<string>();
 
-/**
- * Sends the named keys, one request per edition. `resets` lists the editions
- * whose reset marker must go out even with nothing left to send beside it.
- */
-async function push(
-  names: Iterable<string>,
-  { resets = [], leaving = false }: { resets?: LanguageSegment[]; leaving?: boolean } = {}
-): Promise<boolean> {
+/** Sends the named keys, one request per edition. */
+async function push(names: Iterable<string>, leaving = false): Promise<boolean> {
   const wanted = new Set(names);
   // Snapshot every key at once, so an await cannot interleave a write.
   const bodies = LANGUAGE_SEGMENTS.flatMap((segment) => {
@@ -572,7 +568,7 @@ async function push(
       const value = readLocal(local);
       if (value !== undefined) body[remote] = value;
     }
-    if (Object.keys(body).length === 0 && !resets.includes(segment)) return [];
+    if (Object.keys(body).length === 0) return [];
     const marker = localMarker(segment);
     if (marker > 0) body[markerKey(segment).remote] = marker;
     return [JSON.stringify(body)];
@@ -620,7 +616,6 @@ let lastPull = 0;
  */
 export async function syncDown(claiming = false): Promise<boolean> {
   const outdated: string[] = [];
-  const resets: LanguageSegment[] = [];
   try {
     const res = await fetch(`/api/progress/load`);
     if (!res.ok) {
@@ -642,7 +637,6 @@ export async function syncDown(claiming = false): Promise<boolean> {
         localStorage.setItem(marker.local, String(theirs));
         changed = true;
       }
-      if (ours > theirs) resets.push(segment);
 
       for (const { local, remote, merge } of keys) {
         const incoming = ours > theirs ? undefined : data[remote];
@@ -666,7 +660,7 @@ export async function syncDown(claiming = false): Promise<boolean> {
     return false;
   }
 
-  if (outdated.length > 0 || resets.length > 0) await push(outdated, { resets });
+  if (outdated.length > 0) await push(outdated);
   else setSyncState({ status: "synced", at: Date.now() });
   return true;
 }
@@ -708,7 +702,7 @@ export async function flushSync(leaving = false): Promise<void> {
     }
     isConnected = account !== null;
   }
-  if (isConnected && !(await push([...dirty], { leaving }))) isConnected = null;
+  if (isConnected && !(await push([...dirty], leaving))) isConnected = null;
 }
 
 // Whatever is queued leaves with the page; what does not fit in a last request
@@ -735,16 +729,26 @@ export function setConnected(connected: boolean): void {
 }
 
 /**
- * Erases one edition, here and on the account. Saves are merged, so blank
+ * Erases one edition, on the account then here. Saves are merged, so blank
  * values would change nothing: the marker is what tells the server, and then
  * the other devices, to drop what they hold from before it.
+ *
+ * Throws, with nothing erased, when the account's copy could not be: erased
+ * here only, the next pull would bring everything back.
  */
 export async function resetEdition(segment: LanguageSegment): Promise<void> {
-  const connected = isConnected ?? (await fetchAccount());
-  const marker = Math.max(localMarker(segment) + 1, Date.now());
+  const account = await fetchAccount();
+  if (account === undefined) throw new Error("unreachable");
+  if (account) {
+    const { local, remote } = markerKey(segment);
+    const marker = Math.max(localMarker(segment) + 1, Date.now());
+    const res = await fetch(`/api/progress/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ [remote]: marker }),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    localStorage.setItem(local, String(marker));
+  }
   resetAllData();
-  // Signed out, only this browser is erased: the account keeps its copy.
-  if (!connected) return;
-  localStorage.setItem(markerKey(segment).local, String(marker));
-  await push([], { resets: [segment] });
 }

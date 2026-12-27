@@ -6,6 +6,7 @@ import AudioButton from "@/components/AudioButton";
 import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
 import { prefetchSpeech } from "@/lib/tts";
+import { useHashView } from "@/lib/use-hash-view";
 import { isLessonMastered, lessonMastery, readableWords, wordKanaIds } from "@/lib/kana";
 import type { Kana, KanaLesson, KanaProgress, KanaScript, KanaWord } from "@/types/kana";
 import QuizRunner, { QuizSummary, type QuizResult } from "./QuizRunner";
@@ -25,7 +26,8 @@ interface Props {
 /** The lessons of one script as a vertical path; opening one runs its three steps. */
 export default function LessonPath({ script, kana, lessons, words, progress, ready, onAnswer }: Props) {
   const lang = useContentLang();
-  const [openId, setOpenId] = useState<string | null>(null);
+  // In the URL: Back closes the lesson instead of leaving the page.
+  const [openId, open] = useHashView();
   const byId = useMemo(() => new Map(kana.map((k) => [k.id, k])), [kana]);
   const scriptLessons = useMemo(() => lessonsOf(lessons, script), [lessons, script]);
 
@@ -33,11 +35,6 @@ export default function LessonPath({ script, kana, lessons, words, progress, rea
   // stored progress is read, so the prerender does not recommend lesson 1 to
   // someone who finished it.
   const nextId = ready ? scriptLessons.find((lesson) => !isLessonMastered(lesson, progress))?.id : undefined;
-
-  function open(id: string | null) {
-    setOpenId(id);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
 
   const openIndex = scriptLessons.findIndex((lesson) => lesson.id === openId);
   if (openIndex >= 0) {
@@ -202,7 +199,7 @@ function LessonView({
         </button>
         <div className="min-w-0">
           <p className="text-xs text-stone-500">Leçon {number}</p>
-          <h2 className="truncate text-title font-bold text-stone-900">{lesson.title}</h2>
+          <h2 className="text-title font-bold text-stone-900">{lesson.title}</h2>
         </div>
       </div>
 
@@ -397,7 +394,7 @@ export function Discover({
         )}
       </div>
       {!last && (
-        <button type="button" onClick={onDone} className="self-center text-sm text-stone-500 underline hover:text-stone-700">
+        <button type="button" onClick={onDone} className="tap-target self-center text-sm text-stone-500 underline hover:text-stone-700">
           Passer directement à l&rsquo;entraînement
         </button>
       )}

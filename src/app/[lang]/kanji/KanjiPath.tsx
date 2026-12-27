@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Check, ChevronRight, MapPin, Sparkles } from "lu
 import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
 import { isLessonMastered, lessonMastery } from "@/lib/kanji";
+import { useHashView } from "@/lib/use-hash-view";
 import type { KanjiProgress } from "@/types/kanji";
 import { buildLessonQuiz, type KanjiCard, type KanjiWord, type PageLesson, type Question } from "./kanji-ui";
 import KanjiQuiz, { QuizSummary, type QuizResult } from "./KanjiQuiz";
@@ -61,7 +62,8 @@ function groupsOf(lessons: PageLesson[], levelLabels: Record<number, string>): G
  */
 export default function KanjiPath({ lessons, byChar, all, words, levelLabels, progress, currentUnit, ready, onAnswer }: Props) {
   const lang = useContentLang();
-  const [openId, setOpenId] = useState<string | null>(null);
+  // In the URL: Back closes the lesson instead of leaving the page.
+  const [openId, open] = useHashView();
   const groups = useMemo(() => groupsOf(lessons, levelLabels), [lessons, levelLabels]);
 
   const reached = currentUnit
@@ -71,11 +73,6 @@ export default function KanjiPath({ lessons, byChar, all, words, levelLabels, pr
     ? (reached.find((lesson) => !isLessonMastered(lesson, progress)) ??
         lessons.find((lesson) => !isLessonMastered(lesson, progress)))?.unitId
     : undefined;
-
-  function open(id: string | null) {
-    setOpenId(id);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
 
   const openIndex = lessons.findIndex((lesson) => lesson.unitId === openId);
   if (openIndex >= 0) {
@@ -126,7 +123,7 @@ export default function KanjiPath({ lessons, byChar, all, words, levelLabels, pr
                     type="button"
                     onClick={() => open(lesson.unitId)}
                     className={cn(
-                      "card flex w-full min-w-0 flex-col gap-2 p-4 text-left sm:p-5",
+                      "card flex h-full w-full min-w-0 flex-col gap-2 p-4 text-left sm:p-5",
                       isNext && "border-primary/40 ring-2 ring-primary/20"
                     )}
                   >
@@ -250,7 +247,7 @@ function LessonView({
           <p className="text-xs text-stone-500">
             {lesson.path ? `Unité ${lesson.unitNumber}` : "Hors parcours"} · {cards.length} kanji
           </p>
-          <h2 className="truncate text-title font-bold text-stone-900">{lesson.unitTitle}</h2>
+          <h2 className="text-title font-bold text-stone-900">{lesson.unitTitle}</h2>
         </div>
       </div>
 
@@ -307,7 +304,7 @@ function LessonView({
             )}
           </div>
           {kanjiIndex + 1 < cards.length && (
-            <button type="button" onClick={startQuiz} className="self-center text-sm text-stone-500 underline hover:text-stone-700">
+            <button type="button" onClick={startQuiz} className="tap-target self-center text-sm text-stone-500 underline hover:text-stone-700">
               Passer directement à l&rsquo;entraînement
             </button>
           )}

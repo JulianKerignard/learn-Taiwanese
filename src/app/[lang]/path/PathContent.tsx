@@ -105,7 +105,7 @@ export default function PathContent({ lang }: { lang: LanguageSegment }) {
             return (
               <div
                 key={level.level}
-                className="card relative overflow-hidden opacity-60 cursor-not-allowed"
+                className="card relative overflow-hidden bg-stone-50 shadow-none hover:shadow-none cursor-not-allowed"
               >
                 <div className="flex items-start gap-4">
                   <div className={cn(
@@ -153,12 +153,12 @@ export default function PathContent({ lang }: { lang: LanguageSegment }) {
                   {isComplete ? <Check className="h-7 w-7" /> : level.level}
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-x-2">
                     <h2 className="text-title font-bold text-stone-800 group-hover:text-primary transition-colors">
                       {heading}
                     </h2>
                     {isCurrent && (
-                      <span className="badge bg-primary/10 text-primary text-xs">En cours</span>
+                      <span className="badge bg-primary/10 text-primary-dark text-xs">En cours</span>
                     )}
                   </div>
                   <p className="chinese text-sm text-stone-500" lang={language.contentLang}>

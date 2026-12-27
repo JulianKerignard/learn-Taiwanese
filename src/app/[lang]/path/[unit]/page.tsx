@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import UnitContent from "./UnitContent";
 import { courseData } from "@/data/server";
-import { courseMeta, getLevelForUnit, getLevelUnitMetas } from "@/data/meta";
+import { courseMeta, getLevelForUnit, getLevelUnitMetas, getUnitMetaById, unitPosition } from "@/data/meta";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 
 export function generateStaticParams() {
@@ -12,6 +13,19 @@ export function generateStaticParams() {
       unit: u.id,
     }));
   });
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string; unit: string }>;
+}): Promise<Metadata> {
+  const { lang, unit: unitId } = await params;
+  const language = getLanguage(lang);
+  const unit = language && getUnitMetaById(language.code, unitId);
+  return unit
+    ? { title: `Unité ${unitPosition(language.code, unitId)} : ${unit.title}`, description: unit.description }
+    : {};
 }
 
 export default async function UnitPage({

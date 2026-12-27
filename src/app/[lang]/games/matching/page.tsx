@@ -4,7 +4,7 @@ import MatchingContent from "./MatchingContent";
 import { gameWordsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
-const TITLES = { zh: "Matching", ja: "Associations" } as const;
+const TITLE = "Associations";
 
 export async function generateMetadata({
   params,
@@ -13,7 +13,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const language = getLanguage(lang);
-  return language ? { title: TITLES[language.code] } : {};
+  return language ? { title: TITLE } : {};
 }
 
 export default async function MatchingPage({
@@ -30,6 +30,6 @@ export default async function MatchingPage({
   const { gameWords } = await gameWordsData(language.code);
 
   return (
-    <MatchingContent lang={language.segment} title={TITLES[language.code]} words={gameWords} />
+    <MatchingContent lang={language.segment} title={TITLE} words={gameWords} />
   );
 }

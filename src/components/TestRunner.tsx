@@ -12,13 +12,17 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import type { MockTest, TestSectionResult, TestResult } from "@/types/test";
-import { saveTestResult } from "@/lib/test-storage";
+import { getTestDraft, saveTestDraft, saveTestResult, type TestDraft } from "@/lib/test-storage";
 import AudioButton from "@/components/AudioButton";
 import ProgressBar from "@/components/ProgressBar";
 import { cn } from "@/lib/cn";
 import { hasChinese, shuffleArray } from "@/lib/utils";
 import { hasJapanese } from "@/lib/japanese";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { useClientState } from "@/lib/use-client-state";
+
+const formatClock = (seconds: number) =>
+  `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
 
 /** Called from event handlers and the timer only; a module function keeps the render pure. */
 const clock = () => Date.now();
@@ -41,6 +45,10 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   const [answers, setAnswers] = useState<Map<string, string>>(new Map());
   const [timeRemaining, setTimeRemaining] = useState(test.timeLimitMinutes * 60);
   const [result, setResult] = useState<TestResult | null>(null);
+  /** The attempt left unfinished on an earlier visit, offered on the intro. */
+  const [draft, setDraft] = useClientState<TestDraft | null>(() => getTestDraft(test.id), null, test.id);
+  const [confirmSubmit, setConfirmSubmit] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   // Wall clock, not ticks: a background tab only ticks once a minute.
@@ -102,16 +110,21 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     };
 
     saveTestResult(testResult);
+    saveTestDraft(null);
     setResult(testResult);
     setPhase("results");
   }, [test]);
 
-  function startTest() {
+  function startTest(from: TestDraft | null = null) {
     const limit = test.timeLimitMinutes * 60;
+    const available = from?.timeRemaining ?? limit;
     setPhase("testing");
-    setTimeRemaining(limit);
+    setAnswers(new Map(from?.answers));
+    setCurrentIndex(from ? Math.min(from.index, flatExercises.length - 1) : 0);
+    setTimeRemaining(available);
     setShownOptions(new Map(flatExercises.map((ex) => [ex.id, shuffleArray(ex.options ?? [])])));
-    startedAt.current = clock();
+    // A resumed test started that long ago: the pause does not count.
+    startedAt.current = clock() - (limit - available) * 1000;
     timerRef.current = setInterval(() => {
       const left = Math.max(0, limit - Math.floor((clock() - startedAt.current) / 1000));
       setTimeRemaining(left);
@@ -125,7 +138,30 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     };
   }, []);
 
+  // Kept as the test goes: Back, a refresh or a closed tab only pauses it.
+  useEffect(() => {
+    if (phase !== "testing" || timeRemaining === 0) return;
+    saveTestDraft({ testId: test.id, answers: [...answers], index: currentIndex, timeRemaining });
+  }, [phase, test.id, answers, currentIndex, timeRemaining]);
+
+  // Each phase starts at its top: the button that opens it sits at the bottom
+  // of the previous one, and disappears with it.
+  const shownPhase = useRef(phase);
+  useEffect(() => {
+    if (shownPhase.current === phase) return;
+    shownPhase.current = phase;
+    window.scrollTo(0, 0);
+    rootRef.current?.focus({ preventScroll: true });
+  }, [phase]);
+
+  function goTo(index: number) {
+    setConfirmSubmit(false);
+    setCurrentIndex(index);
+  }
+
   function resetTest() {
+    setDraft(null);
+    setConfirmSubmit(false);
     setPhase("intro");
     setCurrentIndex(0);
     setAnswers(new Map());
@@ -133,14 +169,13 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     setResult(null);
   }
 
-  const minutes = Math.floor(timeRemaining / 60);
-  const seconds = timeRemaining % 60;
-  const timeStr = `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  const timeStr = formatClock(timeRemaining);
+  const unanswered = flatExercises.filter((ex) => !answers.has(ex.id)).length;
 
   // ---------- INTRO ----------
   if (phase === "intro") {
     return (
-      <div className="w-full card mx-auto max-w-2xl p-6">
+      <div ref={rootRef} tabIndex={-1} className="w-full card mx-auto max-w-2xl p-6 focus-visible:outline-none">
         <div className="mb-6 text-center">
           <span className="mb-2 inline-block text-4xl">{test.icon}</span>
           <h1 className="text-display font-bold">{test.title}</h1>
@@ -149,11 +184,11 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
 
         <p className="mb-6 text-center text-stone-600">{test.description}</p>
 
-        <div className="mb-6 flex justify-center gap-4 text-sm text-stone-500">
+        <div className="mb-6 flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm whitespace-nowrap text-stone-500">
           <span>{test.totalQuestions} questions</span>
-          <span>·</span>
+          <span className="hidden sm:inline" aria-hidden>·</span>
           <span>{test.timeLimitMinutes} minutes</span>
-          <span>·</span>
+          <span className="hidden sm:inline" aria-hidden>·</span>
           <span>{Math.round(test.passingScore * 100)}% pour réussir</span>
         </div>
 
@@ -178,12 +213,27 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             Règles
           </div>
           Pas de feedback immédiat — les résultats sont affichés à la fin. Tu peux naviguer
-          librement entre les questions.
+          librement entre les questions. Si tu quittes le test en route, tu pourras le reprendre.
         </div>
 
-        <button onClick={startTest} className="btn-primary w-full">
-          Commencer le test
-        </button>
+        {draft ? (
+          <div className="flex flex-col gap-3">
+            <p className="text-center text-sm text-stone-600">
+              Test en pause : {draft.answers.length} réponse{draft.answers.length > 1 ? "s" : ""} sur{" "}
+              {test.totalQuestions}, {formatClock(draft.timeRemaining)} restantes.
+            </p>
+            <button onClick={() => startTest(draft)} className="btn-primary w-full">
+              Reprendre le test
+            </button>
+            <button onClick={() => startTest()} className="btn-secondary w-full">
+              Recommencer à zéro
+            </button>
+          </div>
+        ) : (
+          <button onClick={() => startTest()} className="btn-primary w-full">
+            Commencer le test
+          </button>
+        )}
       </div>
     );
   }
@@ -194,12 +244,21 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     const selectedAnswer = answers.get(current.id);
 
     return (
-      <div className="w-full mx-auto max-w-2xl">
+      <div ref={rootRef} tabIndex={-1} className="w-full mx-auto max-w-2xl focus-visible:outline-none">
+        {/* Announced twice, not every second */}
+        <div role="status" className="sr-only">
+          {timeRemaining <= 60
+            ? "Il reste moins d'une minute"
+            : timeRemaining <= 300
+              ? "Il reste moins de cinq minutes"
+              : ""}
+        </div>
+
         {/* Top bar */}
         <div className="mb-6 flex items-center justify-between gap-4">
           <div
             className={cn(
-              "flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium",
+              "flex shrink-0 items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium tabular-nums",
               timeRemaining > 300
                 ? "bg-stone-100 text-stone-700"
                 : timeRemaining > 60
@@ -210,10 +269,10 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             <Clock size={16} />
             {timeStr}
           </div>
-          <span className="text-sm text-stone-500">
+          <span className="text-sm whitespace-nowrap text-stone-500">
             Question {currentIndex + 1}/{test.totalQuestions}
           </span>
-          <span className="text-sm font-medium text-stone-600">{current.sectionTitle}</span>
+          <span className="text-right text-sm font-medium text-stone-600">{current.sectionTitle}</span>
         </div>
 
         {/* Question */}
@@ -246,8 +305,9 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
                   next.set(current.id, option);
                   setAnswers(next);
                 }}
+                aria-pressed={selectedAnswer === option}
                 className={cn(
-                  "rounded-lg border-2 px-4 py-3 text-left text-sm transition-colors",
+                  "min-w-0 wrap-break-word rounded-lg border-2 px-3 py-3 text-left text-sm transition-colors sm:px-4",
                   selectedAnswer === option
                     ? "border-primary bg-primary/5 font-medium"
                     : "border-stone-200 hover:border-stone-300",
@@ -261,14 +321,36 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
           </div>
         </div>
 
+        {/* Above the buttons: under the question grid, a phone never showed it. */}
+        {confirmSubmit && (
+          <div role="alert" className="mb-4 flex flex-col gap-3 rounded-lg border border-warning/40 bg-warning/10 p-4">
+            <p className="text-sm text-stone-700">
+              {unanswered} question{unanswered > 1 ? "s" : ""} sans réponse : elle{unanswered > 1 ? "s" : ""}{" "}
+              {unanswered > 1 ? "seront comptées fausses" : "sera comptée fausse"}.
+            </p>
+            <div className="flex flex-wrap gap-3">
+              <button
+                autoFocus
+                onClick={() => goTo(flatExercises.findIndex((ex) => !answers.has(ex.id)))}
+                className="btn-primary"
+              >
+                Y répondre
+              </button>
+              <button onClick={handleSubmit} className="btn-secondary">
+                Terminer quand même
+              </button>
+            </div>
+          </div>
+        )}
+
         {/* Navigation. On a phone the question grid gets its own row below the
             two buttons: squeezed between them it collapsed to two columns. */}
         <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 sm:flex-nowrap">
           <button
-            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+            onClick={() => goTo(Math.max(0, currentIndex - 1))}
             disabled={currentIndex === 0}
             className={cn(
-              "flex items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
+              "flex min-h-10 items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium transition-colors",
               currentIndex === 0
                 ? "cursor-not-allowed text-stone-300"
                 : "text-stone-600 hover:bg-stone-100"
@@ -282,7 +364,9 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             {flatExercises.map((_, i) => (
               <button
                 key={i}
-                onClick={() => setCurrentIndex(i)}
+                onClick={() => goTo(i)}
+                aria-label={`Question ${i + 1}${answers.has(flatExercises[i].id) ? ", répondue" : ""}`}
+                aria-current={i === currentIndex ? "step" : undefined}
                 className={cn(
                   "flex h-8 w-8 items-center justify-center rounded-full text-xs font-medium transition-colors sm:h-7 sm:w-7",
                   answers.has(flatExercises[i].id)
@@ -298,16 +382,16 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
 
           {currentIndex < flatExercises.length - 1 ? (
             <button
-              onClick={() => setCurrentIndex((i) => i + 1)}
-              className="flex items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-100"
+              onClick={() => goTo(currentIndex + 1)}
+              className="flex min-h-10 items-center gap-1 rounded-lg px-4 py-2 text-sm font-medium text-stone-600 transition-colors hover:bg-stone-100"
             >
               Suivant
               <ChevronRight size={16} />
             </button>
           ) : (
             <button
-              onClick={handleSubmit}
-              className="flex items-center gap-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary/90"
+              onClick={() => (unanswered > 0 ? setConfirmSubmit(true) : handleSubmit())}
+              className="flex min-h-10 items-center gap-1 rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary/90"
             >
               <Check size={16} />
               Terminer
@@ -322,9 +406,16 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   if (phase === "results" && result) {
     const timeUsedMin = Math.floor(result.timeUsedSeconds / 60);
     const timeUsedSec = result.timeUsedSeconds % 60;
+    const missed = flatExercises.filter((ex) => answers.get(ex.id) !== ex.correctAnswer);
 
     return (
-      <div className="w-full mx-auto max-w-2xl space-y-6">
+      <div ref={rootRef} tabIndex={-1} className="w-full mx-auto max-w-2xl space-y-6 focus-visible:outline-none">
+        {timeRemaining === 0 && (
+          <p role="status" className="rounded-lg border border-stone-200 bg-stone-50 px-4 py-3 text-center text-sm text-stone-700">
+            Temps écoulé : le test s&apos;est terminé avec les réponses déjà données.
+          </p>
+        )}
+
         {/* Score */}
         <div
           className={cn(
@@ -378,6 +469,42 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
             </div>
           ))}
         </div>
+
+        {/* The rules promise no feedback before the end: here it is. */}
+        {missed.length > 0 && (
+          <details className="card p-6">
+            <summary className="cursor-pointer text-title font-bold text-stone-700">
+              Revoir mes erreurs ({missed.length})
+            </summary>
+            <ul className="mt-4 flex flex-col gap-3">
+              {missed.map((ex) => {
+                const given = answers.get(ex.id);
+                return (
+                  <li key={ex.id} className="rounded-lg bg-stone-50 px-4 py-3 text-sm">
+                    <p className="flex items-center gap-2 font-medium text-stone-800">
+                      {ex.type === "listen" && <AudioButton text={ex.question} size="sm" />}
+                      <span lang={isContent(ex.question) ? language.contentLang : undefined}>{ex.question}</span>
+                    </p>
+                    <p className="mt-1 text-red-800">
+                      Ta réponse :{" "}
+                      {given ? (
+                        <span lang={isContent(given) ? language.contentLang : undefined}>{given}</span>
+                      ) : (
+                        "aucune"
+                      )}
+                    </p>
+                    <p className="text-success-ink">
+                      Bonne réponse :{" "}
+                      <span lang={isContent(ex.correctAnswer) ? language.contentLang : undefined}>
+                        {ex.correctAnswer}
+                      </span>
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        )}
 
         {/* Actions */}
         <div className="flex gap-3">

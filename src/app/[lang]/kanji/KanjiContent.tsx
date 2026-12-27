@@ -92,7 +92,7 @@ export default function KanjiContent({
             mots seuls. Apprends-les dans les mots du parcours, au rythme de tes unités.
           </p>
           {kanaHref && (
-            <Link href={kanaHref} className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+            <Link href={kanaHref} className="tap-target mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Revoir les kana
             </Link>

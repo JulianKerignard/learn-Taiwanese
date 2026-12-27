@@ -1,13 +1,12 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useRef } from "react";
 import { Search, X, Plus, Check, ChevronDown } from "lucide-react";
 import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { cn } from "@/lib/cn";
-import { foldLatin } from "@/lib/utils";
 import { getCards, upsertCard } from "@/lib/storage";
-import { readDisplayMode } from "@/lib/display";
+import { cardSegments, readDisplayMode, usesFurigana } from "@/lib/display";
 import type { Segment, UserSettings } from "@/types";
 import { createCard } from "@/lib/fsrs";
 import { japaneseCollator } from "@/lib/japanese";
@@ -65,6 +64,16 @@ const NO_USER_STATE = {
   existingCardTerms: new Set<string>(),
 };
 
+/**
+ * What a French keyboard can type: no tone marks and, in a hurry, no accents.
+ * "nihao" has to find "nǐ hǎo", and "ecole" "école".
+ */
+const foldAccents = (value: string) =>
+  value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+/** Syllables may or may not be spaced: "ni hao", "nihao", "xi'an". */
+const joinSyllables = (value: string) => value.toLowerCase().replace(/[\s'’]/g, "");
+const foldSyllables = (value: string) => joinSyllables(foldAccents(value));
+
 /** Called from a click handler only: the timestamp keeps re-added terms distinct. */
 function dictionaryCardId(term: string): string {
   return `dict-${term}-${Date.now()}`;
@@ -113,17 +122,13 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     NO_USER_STATE
   );
 
-  // "nihao" has to find nǐhǎo and "etre" être. Folded once: the list is long and
-  // the search runs on every keystroke.
-  const searchable = useMemo(
+  // Folded once per edition rather than at every keystroke.
+  const folded = useMemo(
     () =>
       new Map(
         entries.map((e) => [
           e,
-          {
-            romanization: foldLatin(e.romanization).replace(/[\s'-]/g, ""),
-            translations: foldLatin(`${e.french}\n${e.english}`),
-          },
+          { romanization: foldSyllables(e.romanization), meanings: foldAccents(`${e.french}|${e.english}`) },
         ])
       ),
     [entries]
@@ -143,17 +148,20 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     }
 
     if (q) {
-      const translation = foldLatin(q);
-      const romanization = translation.replace(/[\s'-]/g, "");
-      results = results.filter((e) => {
-        const text = searchable.get(e);
-        return (
+      // Accents typed are accents meant: "nǐ" must not return every "ni".
+      const plain = q.normalize("NFD") === q;
+      const syllables = foldSyllables(q);
+      results = results.filter(
+        (e) =>
           e.term.includes(q) ||
+          (syllables !== "" && joinSyllables(e.romanization).includes(joinSyllables(q))) ||
           e.reading.includes(q) ||
-          (romanization !== "" && !!text?.romanization.includes(romanization)) ||
-          !!text?.translations.includes(translation)
-        );
-      });
+          e.french.toLowerCase().includes(q) ||
+          e.english.toLowerCase().includes(q) ||
+          (plain &&
+            syllables !== "" &&
+            (folded.get(e)?.romanization.includes(syllables) || folded.get(e)?.meanings.includes(q)))
+      );
     }
 
     if (sortMode === "gojuon") {
@@ -172,7 +180,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     // default "romanization" is the order the generated file already carries
 
     return results;
-  }, [query, sortMode, sourceFilter, levelFilter, entries, searchable, language]);
+  }, [query, sortMode, sourceFilter, levelFilter, entries, folded, language]);
 
   // Any change to the search or the filters restarts the list at the first page.
   const filterKey = `${query}|${sortMode}|${sourceFilter}|${levelFilter}`;
@@ -184,6 +192,16 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
 
   const visible = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount]);
   const remaining = filtered.length - visible.length;
+
+  const searchRef = useRef<HTMLInputElement>(null);
+  function clearSearch(filtersToo: boolean) {
+    setQuery("");
+    if (filtersToo) {
+      setSourceFilter("all");
+      setLevelFilter(null);
+    }
+    searchRef.current?.focus();
+  }
 
   function handleAddToFlashcards(entry: DictionaryEntry) {
     if (existingCardTerms.has(entry.term) || addedCards.has(entry.term)) return;
@@ -213,13 +231,13 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
         <p className="mt-1 text-stone-500">
           {entries.length} {copy.terms} — Tout le vocabulaire du parcours, des leçons et des lectures
         </p>
-        <div className="mt-2 flex flex-wrap gap-2 text-xs text-stone-400">
+        <div className="mt-2 flex flex-wrap gap-x-2 gap-y-1 text-xs text-stone-400">
           {levelCounts.map(({ level, count }, i) => (
             <span key={level} className="flex gap-2">
-              {i > 0 && <span aria-hidden>·</span>}
               <span>
                 {levelName(language, level)} : {count} {copy.terms}
               </span>
+              {i < levelCounts.length - 1 && <span aria-hidden>·</span>}
             </span>
           ))}
         </div>
@@ -229,7 +247,9 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       <div className="relative">
         <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" />
         <input
+          ref={searchRef}
           type="text"
+          aria-label="Rechercher dans le dictionnaire"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={`Rechercher un ${copy.term}, un ${copy.readingPrimary}, un ${copy.readingSecondary} ou une traduction…`}
@@ -237,9 +257,9 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
         />
         {query && (
           <button
-            onClick={() => setQuery("")}
+            onClick={() => clearSearch(false)}
             aria-label="Effacer la recherche"
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600"
+            className="absolute right-0.5 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-lg text-stone-400 hover:text-stone-600"
           >
             <X className="h-4 w-4" />
           </button>
@@ -263,7 +283,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
               className={cn(
                 "badge border transition-colors",
                 sourceFilter === f.key
-                  ? "border-primary bg-primary/10 text-primary"
+                  ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
               )}
             >
@@ -272,7 +292,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           ))}
         </div>
 
-        <div className="h-4 w-px bg-stone-200" />
+        <div className="hidden h-4 w-px bg-stone-200 sm:block" />
 
         {/* Proficiency level filter */}
         <div className="flex flex-wrap gap-1">
@@ -284,7 +304,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
               className={cn(
                 "badge border transition-colors",
                 levelFilter === level
-                  ? "border-primary bg-primary/10 text-primary"
+                  ? "border-primary bg-primary/10 text-primary-dark"
                   : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
               )}
             >
@@ -293,14 +313,14 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           ))}
         </div>
 
-        <div className="h-4 w-px bg-stone-200" />
+        <div className="hidden h-4 w-px bg-stone-200 sm:block" />
 
         {/* Sort */}
         <select
           value={sortMode}
           onChange={(e) => setSortMode(e.target.value as SortMode)}
           aria-label="Ordre de tri"
-          className="rounded-lg border border-stone-200 bg-white px-2 py-1 text-base text-stone-600 focus:border-primary sm:text-xs"
+          className="min-h-10 rounded-lg border border-stone-200 bg-white px-2 py-1 sm:min-h-8 text-base text-stone-600 focus:border-primary sm:text-xs"
         >
           {sortOptions.map((option) => (
             <option key={option.value} value={option.value}>
@@ -311,7 +331,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       </div>
 
       {/* Results count */}
-      <p className="text-sm text-stone-500">
+      <p role="status" className="text-sm text-stone-500">
         {filtered.length} résultat{filtered.length !== 1 ? "s" : ""}
         {query && ` pour "${query}"`}
         {remaining > 0 && (
@@ -340,7 +360,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                 >
                   {/* Term */}
                   <span
-                    className="chinese text-2xl font-medium text-stone-900 w-16 text-center shrink-0"
+                    className="chinese w-26 shrink-0 text-center text-xl leading-tight font-medium text-stone-900 sm:w-32 sm:text-2xl"
                     lang={language.contentLang}
                   >
                     {entry.term}
@@ -348,7 +368,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
 
                   {/* Info */}
                   <div className="flex-1 min-w-0">
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-x-2">
                       <PinyinDisplay romanization={entry.romanization} reading={entry.reading} mode={displayMode} size="sm" />
                       {entry.level && (
                         <span className="badge bg-stone-100 text-stone-500 text-[10px]">
@@ -386,6 +406,11 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                             native={entry.term}
                             romanization={entry.romanization}
                             reading={entry.reading}
+                            segments={
+                              usesFurigana(language)
+                                ? cardSegments({ front: entry.term, reading: entry.reading })
+                                : undefined
+                            }
                             mode="reading"
                             size="lg"
                             className="text-stone-900"
@@ -410,20 +435,20 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                       </div>
                     )}
 
-                    <div className="mt-3 flex items-center justify-between">
-                      <div className="flex flex-wrap gap-1">
+                    <div className="mt-3 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
+                      <div className="flex min-w-0 flex-wrap gap-1">
                         {entry.sources.map((s) => (
-                          <span key={s.label} className="badge bg-stone-100 text-stone-400 text-[10px]">{s.label}</span>
+                          <span key={s.label} className="badge whitespace-normal bg-stone-100 text-stone-400 text-[10px]">{s.label}</span>
                         ))}
                       </div>
                       <button
                         onClick={(e) => { e.stopPropagation(); handleAddToFlashcards(entry); }}
                         disabled={isInFlashcards}
                         className={cn(
-                          "flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors",
+                          "flex min-h-10 shrink-0 items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-medium transition-colors",
                           isInFlashcards
-                            ? "bg-success/10 text-success cursor-default"
-                            : "bg-primary/10 text-primary hover:bg-primary/20"
+                            ? "bg-success/10 text-success-ink cursor-default"
+                            : "bg-primary/10 text-primary-dark hover:bg-primary/20"
                         )}
                       >
                         {isInFlashcards ? <Check size={12} /> : <Plus size={12} />}
@@ -452,6 +477,9 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           <p className="text-sm text-stone-400">
             Essaie avec un autre terme ou retire les filtres.
           </p>
+          <button type="button" onClick={() => clearSearch(true)} className="btn-secondary">
+            {sourceFilter !== "all" || levelFilter ? "Effacer la recherche et les filtres" : "Effacer la recherche"}
+          </button>
         </div>
       )}
     </div>

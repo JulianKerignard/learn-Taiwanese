@@ -138,6 +138,9 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
 
 export const DEFAULT_LANGUAGE: LanguageSegment = "taiwan";
 
+/** Cookie holding the segment of the edition last opened, read by the root page. */
+export const EDITION_COOKIE = "edition";
+
 export function isLanguageSegment(value: string | undefined): value is LanguageSegment {
   return value !== undefined && (LANGUAGE_SEGMENTS as readonly string[]).includes(value);
 }

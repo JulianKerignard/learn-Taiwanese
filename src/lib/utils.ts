@@ -7,11 +7,6 @@ export function shuffleArray<T>(arr: T[]): T[] {
   return s;
 }
 
-/** Latin text as people type it in a search box: no accent, no tone mark, no ligature, no capital. */
-export function foldLatin(text: string): string {
-  return text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replaceAll("œ", "oe");
-}
-
 export function hasChinese(str: string): boolean {
   return /[\u4e00-\u9fff\u3400-\u4dbf]/.test(str);
 }

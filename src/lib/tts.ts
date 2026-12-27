@@ -294,8 +294,13 @@ export function prefetchSpeech(texts: string[], rate = 0.85): void {
 
 // ── Main speak function ───────────────────────────────────────────────
 
-export async function speak(text: string, rate = 0.85): Promise<void> {
-  if (typeof window === "undefined") return;
+/**
+ * Resolves once the clip is over. False when nothing could be heard — offline
+ * with no voice installed, typically — so the caller can say so; a request
+ * overtaken by a newer one counts as heard.
+ */
+export async function speak(text: string, rate = 0.85): Promise<boolean> {
+  if (typeof window === "undefined") return true;
 
   // Everything up to the first await runs inside the tap that called us: that
   // is where the audio context may be resumed (iOS allows it nowhere else).
@@ -306,14 +311,14 @@ export async function speak(text: string, rate = 0.85): Promise<void> {
 
   // 1. Pre-generated audio (instant, zero latency)
   const manifest = await getManifest();
-  if (id !== requestId) return;
+  if (id !== requestId) return true;
   const audioFile = manifest[text];
-  if (audioFile && (await playUrl(`/audio/${currentLanguageCode()}/${audioFile}`, id))) return;
-  if (id !== requestId) return;
+  if (audioFile && (await playUrl(`/audio/${currentLanguageCode()}/${audioFile}`, id))) return true;
+  if (id !== requestId) return true;
 
   // 2. Edge TTS API (high quality, slight latency)
-  if (await playUrl(apiUrl(text, rate), id)) return;
-  if (id !== requestId) return;
+  if (await playUrl(apiUrl(text, rate), id)) return true;
+  if (id !== requestId) return true;
 
   // 3. Web Speech API fallback
   return speakFallback(text, rate, id);
@@ -326,10 +331,10 @@ export async function speak(text: string, rate = 0.85): Promise<void> {
  */
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 
-function speakFallback(text: string, rate: number, id: number): Promise<void> {
+function speakFallback(text: string, rate: number, id: number): Promise<boolean> {
   return new Promise((resolve) => {
     if (!window.speechSynthesis || id !== requestId) {
-      resolve();
+      resolve(id !== requestId);
       return;
     }
 
@@ -345,16 +350,28 @@ function speakFallback(text: string, rate: number, id: number): Promise<void> {
       undefined
     );
     if (match) utterance.voice = match;
+    else if (voices.length > 0) {
+      // Voices, but none for this language: a French one skips the characters.
+      resolve(false);
+      return;
+    }
 
     // iOS Safari does not always fire onend: a ceiling scaled on the text
     // keeps the caller from waiting forever.
+    let started = false;
     const timeout = setTimeout(() => finish(), 3000 + text.length * 400);
     const finish = track(() => {
       clearTimeout(timeout);
       if (activeUtterance === utterance) activeUtterance = null;
-      resolve();
+      resolve(started || id !== requestId);
     });
-    utterance.onend = finish;
+    utterance.onstart = () => {
+      started = true;
+    };
+    utterance.onend = () => {
+      started = true;
+      finish();
+    };
     utterance.onerror = finish;
     activeUtterance = utterance;
     window.speechSynthesis.speak(utterance);

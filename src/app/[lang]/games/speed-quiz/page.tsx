@@ -4,7 +4,7 @@ import SpeedQuizContent from "./SpeedQuizContent";
 import { gameWordsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
-const TITLES = { zh: "Speed Quiz", ja: "Quiz éclair" } as const;
+const TITLE = "Quiz éclair";
 
 export async function generateMetadata({
   params,
@@ -13,7 +13,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const language = getLanguage(lang);
-  return language ? { title: TITLES[language.code] } : {};
+  return language ? { title: TITLE } : {};
 }
 
 export default async function SpeedQuizPage({
@@ -30,6 +30,6 @@ export default async function SpeedQuizPage({
   const { gameWords } = await gameWordsData(language.code);
 
   return (
-    <SpeedQuizContent lang={language.segment} title={TITLES[language.code]} words={gameWords} />
+    <SpeedQuizContent lang={language.segment} title={TITLE} words={gameWords} />
   );
 }
