@@ -107,7 +107,7 @@ export default function TestsContent({ lang, tests, upcoming }: TestsContentProp
                     Meilleur score : {best.percentage}%
                   </span>
                   {best.passed && (
-                    <span className="badge bg-success/10 text-success text-xs ml-auto">Réussi</span>
+                    <span className="badge bg-success/10 text-success-ink text-xs ml-auto">Réussi</span>
                   )}
                 </div>
               )}
@@ -116,10 +116,10 @@ export default function TestsContent({ lang, tests, upcoming }: TestsContentProp
         })}
 
         {upcoming.map((level) => (
-          <div key={level.slug} className="card relative overflow-hidden opacity-60">
+          <div key={level.slug} className="card relative overflow-hidden bg-stone-50 shadow-none hover:shadow-none">
             <div className="flex items-start gap-4">
               <div className={cn(
-                "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm",
+                "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm opacity-50",
                 level.color.badge
               )}>
                 {level.icon}
