@@ -7,6 +7,7 @@ import ReadingText, { type GradedText } from "@/components/ReadingText";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import { BookOpen, Check, ChevronRight, Filter } from "lucide-react";
 import { useClientState } from "@/lib/use-client-state";
+import { useHashView } from "@/lib/use-hash-view";
 
 const READ_KEY = KEYS.readingCompleted;
 
@@ -41,7 +42,8 @@ export default function ReadingContent({
   gradedTexts: GradedText[];
 }) {
   const [selectedLevel, setSelectedLevel] = useState<1 | 2 | 3 | null>(null);
-  const [activeReading, setActiveReading] = useState<string | null>(null);
+  // In the URL: Back returns to the list, a refresh stays on the text.
+  const [activeReading, setActiveReading] = useHashView();
   const [readTexts, setReadTexts] = useClientState<Set<string>>(getReadTexts, NO_TEXTS_READ);
 
   const language = LANGUAGES[lang];
@@ -106,6 +108,9 @@ export default function ReadingContent({
       {activeText ? (
         <div className="space-y-4">
           <ReadingText
+            // One instance per text: the sentence reached in a long text does
+            // not exist in a shorter one, and crashed the page.
+            key={activeText.id}
             lang={lang}
             reading={activeText}
             onClose={() => setActiveReading(null)}
@@ -113,8 +118,11 @@ export default function ReadingContent({
           <div className="flex items-center justify-between">
             {/* Suggest next text */}
             {(() => {
-              const sameLevel = gradedTexts.filter(
-                (t) => t.level === activeText.level && t.id !== activeText.id && !readTexts.has(t.id)
+              // From the text after this one, then around: always starting at the
+              // first sent the reader back and forth between the same two texts.
+              const at = gradedTexts.indexOf(activeText);
+              const sameLevel = [...gradedTexts.slice(at + 1), ...gradedTexts.slice(0, at)].filter(
+                (t) => t.level === activeText.level && !readTexts.has(t.id)
               );
               const nextLevel = gradedTexts.filter(
                 (t) => t.level === activeText.level + 1 && !readTexts.has(t.id)
@@ -133,6 +141,7 @@ export default function ReadingContent({
             })()}
             <button
               onClick={() => markAsRead(activeText.id)}
+              aria-pressed={readTexts.has(activeText.id)}
               className={cn(
                 "btn-secondary gap-1.5",
                 readTexts.has(activeText.id) && "border-success text-success"
@@ -150,6 +159,7 @@ export default function ReadingContent({
             <Filter size={16} className="text-stone-400" />
             <button
               onClick={() => setSelectedLevel(null)}
+              aria-pressed={selectedLevel === null}
               className={cn(
                 "badge border transition-colors",
                 selectedLevel === null
@@ -163,6 +173,7 @@ export default function ReadingContent({
               <button
                 key={level}
                 onClick={() => setSelectedLevel(selectedLevel === level ? null : level)}
+                aria-pressed={selectedLevel === level}
                 className={cn(
                   "badge border transition-colors",
                   selectedLevel === level

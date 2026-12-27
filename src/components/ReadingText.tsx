@@ -56,7 +56,7 @@ export interface GradedText {
 
 const KNOWN_WORDS_KEY = KEYS.readingKnownWords;
 const TOOLTIP_DISMISS_MS = 200;
-const FLASHCARD_TOAST_MS = 2000;
+const TOAST_MS = 3000;
 const SPEECH_RATE = 0.75;
 
 // ─── localStorage helpers ───
@@ -205,7 +205,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
   const [revealedTranslations, setRevealedTranslations] = useState<Set<number>>(new Set());
   const [knownWords, setKnownWords] = useClientState(getKnownWords, NO_KNOWN_WORDS);
   const [tooltip, setTooltip] = useState<TooltipData | null>(null);
-  const [flashcardAdded, setFlashcardAdded] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
   const tooltipTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const language = LANGUAGES[lang];
@@ -311,6 +311,13 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
     };
   }, [tooltipOpen]);
 
+  const noticeTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const notify = useCallback((message: string) => {
+    if (noticeTimeout.current) clearTimeout(noticeTimeout.current);
+    setNotice(message);
+    noticeTimeout.current = setTimeout(() => setNotice(null), TOAST_MS);
+  }, []);
+
   const handleAddFlashcard = useCallback(
     (term: string, romanization: string, french: string) => {
       const vocab = vocabMap.get(term) || charIndex.get(term);
@@ -323,11 +330,10 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
         updated.add(term);
         setKnownWords(updated);
         saveKnownWords(updated);
-        setFlashcardAdded(term);
-        setTimeout(() => setFlashcardAdded(null), FLASHCARD_TOAST_MS);
       }
+      notify(added ? `${term} ajouté aux flashcards` : `${term} est déjà dans tes flashcards`);
     },
-    [knownWords, setKnownWords, vocabMap, charIndex]
+    [knownWords, setKnownWords, vocabMap, charIndex, notify]
   );
 
   const toggleTranslation = useCallback((idx: number) => {
@@ -366,6 +372,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
           {onClose && (
             <button
               onClick={onClose}
+              aria-label="Retour à la liste des textes"
               className="rounded-lg p-1.5 text-stone-400 hover:bg-stone-100 hover:text-stone-600 transition-colors"
             >
               <ChevronLeft size={20} />
@@ -394,6 +401,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
           </button>
           <button
             onClick={() => setShowReading(!showReading)}
+            aria-pressed={showReading}
             className={cn(
               "btn-secondary gap-1.5 text-xs",
               showReading && "border-primary text-primary"
@@ -407,12 +415,15 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
 
       {/* Content */}
       <div className="relative px-6 py-6">
-        {/* Flash notification */}
-        {flashcardAdded && (
-          <div className="absolute top-2 right-6 rounded-lg bg-success/10 px-3 py-1.5 text-sm font-medium text-success">
-            {flashcardAdded} ajouté aux flashcards
-          </div>
-        )}
+        {/* Notice, pinned to the screen: the word tapped is often far
+            below the top of the text. */}
+        <div role="status" className="pointer-events-none fixed inset-x-4 bottom-6 z-[110] flex justify-center">
+          {notice && (
+            <span className="rounded-lg bg-stone-900 px-4 py-2 text-sm font-medium text-white shadow-lg">
+              {notice}
+            </span>
+          )}
+        </div>
 
         {sentenceMode ? (
           /* ─── Sentence mode ─── */
@@ -422,7 +433,10 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                 Phrase {currentSentence + 1} / {reading.sentences.length}
               </span>
               <button
-                onClick={() => speak(reading.sentences[currentSentence].native, SPEECH_RATE)}
+                onClick={async () => {
+                  const heard = await speak(reading.sentences[currentSentence].native, SPEECH_RATE).catch(() => false);
+                  if (!heard) notify("Son indisponible. Vérifie ta connexion, puis réessaie.");
+                }}
                 className="btn-secondary gap-1.5 text-xs"
               >
                 <Volume2 size={14} />
@@ -604,6 +618,7 @@ export default function ReadingText({ lang, reading, onClose }: ReadingTextProps
                     onClick={() => handleAddFlashcard(v.term, v.romanization, v.french)}
                     className="shrink-0 rounded p-1 text-primary hover:bg-primary/10 transition-colors"
                     title="Ajouter aux flashcards"
+                    aria-label={`Ajouter ${v.term} aux flashcards`}
                   >
                     <Plus size={14} />
                   </button>
