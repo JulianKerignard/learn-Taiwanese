@@ -116,6 +116,8 @@ export default function ProgressContent({
     NOTHING_LOADED
   );
   const [showReset, setShowReset] = useState(false);
+  const [resetting, setResetting] = useState(false);
+  const [resetError, setResetError] = useState(false);
   // /api/users returns the signed-in user's own synced stats only: the account
   // directory it used to expose was half of an account takeover.
   const [syncedStats, setSyncedStats] = useState<{
@@ -147,8 +149,10 @@ export default function ProgressContent({
   const pathHref = langHref(lang, "/path");
 
   async function handleReset() {
-    resetAllData();
-    // Also reset server-side data if logged in
+    setResetting(true);
+    setResetError(false);
+    // The account's copy first: erased here only, the next login merged it back
+    // and undid the reset without a word.
     try {
       // Server-side names are scoped per edition, like the localStorage keys:
       // resetting /japon must not blank the Mandarin rows.
@@ -165,7 +169,7 @@ export default function ProgressContent({
         kanji_progress: {},
         kana_daily: { minutes: 15, days: {} },
       };
-      await fetch("/api/progress/save", {
+      const res = await fetch("/api/progress/save", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(
@@ -174,7 +178,14 @@ export default function ProgressContent({
           )
         ),
       });
-    } catch (e) { console.error("Reset server error:", e); }
+      // 401: nobody is signed in, there is no other copy.
+      if (!res.ok && res.status !== 401) throw new Error(String(res.status));
+    } catch {
+      setResetting(false);
+      setResetError(true);
+      return;
+    }
+    resetAllData();
     setShowReset(false);
     window.location.reload();
   }
@@ -600,12 +611,18 @@ export default function ProgressContent({
                 {language.name} seront supprimées.
               </p>
             </div>
+            {resetError && (
+              <p role="alert" className="text-sm font-medium text-danger">
+                Le serveur ne répond pas : rien n&apos;a été effacé, ni ici ni sur ton compte. Réessaie plus tard.
+              </p>
+            )}
             <div className="flex gap-3">
               <button
                 onClick={handleReset}
+                disabled={resetting}
                 className="rounded-lg bg-danger px-4 py-2 text-sm font-medium text-white hover:bg-red-600"
               >
-                Confirmer la réinitialisation
+                {resetting ? "Effacement…" : "Confirmer la réinitialisation"}
               </button>
               <button
                 onClick={() => setShowReset(false)}
@@ -665,6 +682,7 @@ function SettingsPanel({ language }: { language: LanguageConfig }) {
       <h2 id="settings-title" className="text-title font-bold text-stone-800 flex items-center gap-2">
         <Settings2 className="h-5 w-5 text-stone-500" />
         Réglages
+        <span className="ml-auto text-xs font-normal text-stone-500">Enregistrés automatiquement</span>
       </h2>
 
       <fieldset className="flex flex-col gap-2" disabled={!ready}>
