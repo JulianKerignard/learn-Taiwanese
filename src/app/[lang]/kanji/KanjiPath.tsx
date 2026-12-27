@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, ChevronRight, MapPin, Sparkles } from "lucide-react";
 import { useContentLang } from "@/components/ContentLanguage";
 import { cn } from "@/lib/cn";
+import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { isLessonMastered, lessonMastery } from "@/lib/kanji";
 import { useHashView } from "@/lib/use-hash-view";
 import type { KanjiProgress } from "@/types/kanji";
@@ -123,7 +124,8 @@ export default function KanjiPath({ lessons, byChar, all, words, levelLabels, pr
                     type="button"
                     onClick={() => open(lesson.unitId)}
                     className={cn(
-                      "card skip-offscreen flex h-full w-full min-w-0 flex-col gap-2 p-4 text-left [--offscreen-size:7.5rem] sm:p-5 sm:[--offscreen-size:6rem]",
+                      SKIP_OFFSCREEN,
+                      "card flex h-full w-full min-w-0 flex-col gap-2 p-4 text-left [--offscreen-size:7.8rem] sm:p-5 sm:[--offscreen-size:6rem]",
                       isNext && "border-primary/40 ring-2 ring-primary/20"
                     )}
                   >

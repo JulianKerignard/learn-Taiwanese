@@ -203,6 +203,11 @@
     contain-intrinsic-block-size: auto var(--offscreen-size, 8rem);
   }
 
+  /* While a scroll has to land exactly: see src/lib/offscreen.ts. */
+  .lay-out-everything .skip-offscreen {
+    content-visibility: visible;
+  }
+
   /* Visually hidden but exposed to assistive technology. */
   .sr-only {
     position: absolute;

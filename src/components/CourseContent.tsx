@@ -3,6 +3,7 @@
 import AudioButton from "./AudioButton";
 import type { CourseSection, ContentBlock } from "@/types/course";
 import { cn } from "@/lib/cn";
+import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { useContentLang } from "./ContentLanguage";
 
 interface CourseContentProps {
@@ -68,7 +69,7 @@ function Callout({
 }) {
   const style = roleStyles[role];
   return (
-    <div className={cn("skip-offscreen rounded-lg border p-4 [--offscreen-size:10rem] sm:[--offscreen-size:7rem]", style.box)}>
+    <div className={cn(SKIP_OFFSCREEN, "rounded-lg border p-4 [--offscreen-size:12rem] sm:[--offscreen-size:7.5rem]", style.box)}>
       <p className={cn("mb-2 flex items-center gap-2 text-xs font-medium uppercase tracking-wide", style.label)}>
         <span aria-hidden>{icon}</span>
         {label}
@@ -80,7 +81,7 @@ function Callout({
 
 function TextBlock({ block }: { block: ContentBlock }) {
   return (
-    <p className="skip-offscreen text-stone-700 leading-relaxed [--offscreen-size:14rem] sm:[--offscreen-size:5rem]">
+    <p className={cn(SKIP_OFFSCREEN, "text-stone-700 leading-relaxed [--offscreen-size:17rem] sm:[--offscreen-size:7rem]")}>
       {parseInlineFormatting(block.content)}
     </p>
   );

@@ -3,6 +3,7 @@
 import { useState, useRef, useCallback, useMemo } from "react";
 import { cn } from "@/lib/cn";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import { layOutEverything, SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { Sparkles, Shuffle } from "lucide-react";
 
 /**
@@ -84,6 +85,7 @@ export default function FunFactsContent({
     setHighlightedId(pick.id);
     const el = cardRefs.current[pick.id];
     if (el) {
+      layOutEverything();
       el.scrollIntoView({ behavior: "smooth", block: "center" });
     }
     setTimeout(() => setHighlightedId(null), 2000);
@@ -159,7 +161,8 @@ export default function FunFactsContent({
             key={fact.id}
             ref={(el) => { cardRefs.current[fact.id] = el; }}
             className={cn(
-              "skip-offscreen rounded-xl border p-5 transition-all duration-300 [--offscreen-size:19rem]",
+              SKIP_OFFSCREEN,
+              "rounded-xl border p-5 transition-all duration-300 [--offscreen-size:19rem]",
               colorOf(fact.category).card,
               highlightedId === fact.id && "ring-2 ring-primary ring-offset-2 scale-[1.02]"
             )}

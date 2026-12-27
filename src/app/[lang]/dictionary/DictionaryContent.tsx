@@ -5,6 +5,7 @@ import { Search, X, Plus, Check, ChevronDown } from "lucide-react";
 import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { cn } from "@/lib/cn";
+import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { getCards, upsertCard } from "@/lib/storage";
 import { cardSegments, readDisplayMode, usesFurigana } from "@/lib/display";
 import type { UserSettings } from "@/types";
@@ -348,7 +349,8 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
                   onClick={() => setExpandedEntry(isExpanded ? null : entry.term)}
                   aria-expanded={isExpanded}
                   className={cn(
-                    "skip-offscreen flex w-full items-center gap-3 rounded-lg border px-4 py-3 text-left transition-all [--offscreen-size:2.3rem]",
+                    SKIP_OFFSCREEN,
+                    "flex w-full items-center gap-3 rounded-lg border px-4 py-3 text-left transition-all [--offscreen-size:2.3rem]",
                     isExpanded
                       ? "border-primary/30 bg-white shadow-sm"
                       : "border-stone-100 bg-white hover:border-stone-200"
