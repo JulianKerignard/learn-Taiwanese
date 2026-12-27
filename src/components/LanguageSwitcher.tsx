@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/lib/language";
 import { cn } from "@/lib/cn";
+import IntentLink from "@/components/IntentLink";
 
 /**
  * Sélecteur d'édition 🇹🇼 / 🇯🇵.
@@ -66,7 +66,7 @@ export default function LanguageSwitcher() {
         const lang = LANGUAGES[segment];
         const active = current === segment;
         return (
-          <Link
+          <IntentLink
             key={segment}
             href={swapSegment(pathname, segment)}
             title={lang.name}
@@ -79,7 +79,7 @@ export default function LanguageSwitcher() {
             <span role="img" aria-label={lang.name}>
               {lang.flag}
             </span>
-          </Link>
+          </IntentLink>
         );
       })}
     </div>

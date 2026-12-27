@@ -11,6 +11,7 @@ import {
   Languages,
 } from "lucide-react";
 import Link from "next/link";
+import IntentLink from "@/components/IntentLink";
 import { getProgress, getCards, defaultProgress, storageGet, KEYS } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
 import { getStats } from "@/lib/fsrs";
@@ -186,7 +187,7 @@ export default function HomeContent({
           {lessons.map((lesson) => {
             const completed = progress.lessonsCompleted.includes(lesson.id);
             return (
-              <Link
+              <IntentLink
                 key={lesson.id}
                 href={href(`/lessons/${lesson.slug}`)}
                 className="card group cursor-pointer"
@@ -206,7 +207,7 @@ export default function HomeContent({
                     )}
                   </div>
                 </div>
-              </Link>
+              </IntentLink>
             );
           })}
         </div>

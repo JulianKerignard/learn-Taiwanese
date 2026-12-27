@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Check, Lock, ChevronRight } from "lucide-react";
+import IntentLink from "@/components/IntentLink";
 import ProgressBar from "@/components/ProgressBar";
 import { cn } from "@/lib/cn";
 import {
@@ -103,6 +104,8 @@ function UnitNode({
   const unlocked = !userStateReady || isUnitUnlocked(unit.id, unit, progress);
   const isCurrent = userStateReady && progress.currentUnit === unit.id;
   const score = userStateReady ? progress.unitScores[unit.id] : undefined;
+  // Prefetched on sight for the unit to resume, on reach for the thirty others.
+  const UnitLink = isCurrent ? Link : IntentLink;
 
   let circleStyle = "border-stone-300 bg-white text-stone-400";
   if (completed) {
@@ -168,7 +171,7 @@ function UnitNode({
           </div>
 
           {unlocked && (
-            <Link
+            <UnitLink
               href={langHref(lang, `/path/${unit.id}`)}
               className={cn(
                 "shrink-0",
@@ -184,7 +187,7 @@ function UnitNode({
                     : "Commencer"
                 : "Ouvrir"}
               <ChevronRight className="h-4 w-4" />
-            </Link>
+            </UnitLink>
           )}
         </div>
       </div>

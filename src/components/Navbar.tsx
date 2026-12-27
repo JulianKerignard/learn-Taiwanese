@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { User, LogIn, LogOut, Menu, X } from "lucide-react";
 import { checkUser, login, syncUp, syncDown, setConnected } from "@/lib/sync";
+import IntentLink from "@/components/IntentLink";
 import SyncStatus from "@/components/SyncStatus";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { cn } from "@/lib/cn";
@@ -155,7 +156,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
               the breakpoint moved or links grouped. */}
           <div className="hidden items-center gap-3 xl:flex">
             {links.map((link) => (
-              <Link
+              <IntentLink
                 key={link.path}
                 href={link.href}
                 aria-current={link.active ? "page" : undefined}
@@ -165,7 +166,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                 )}
               >
                 {link.label}
-              </Link>
+              </IntentLink>
             ))}
 
             <LanguageSwitcher />
@@ -245,7 +246,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
             </div>
             <div className="flex flex-1 flex-col gap-1 overflow-y-auto overscroll-contain p-4">
               {links.map((link) => (
-                <Link
+                <IntentLink
                   key={link.path}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
@@ -256,7 +257,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                   )}
                 >
                   {link.label}
-                </Link>
+                </IntentLink>
               ))}
             </div>
             <div className="border-t border-stone-200 p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">

@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { BookOpen } from "lucide-react";
+import IntentLink from "@/components/IntentLink";
 import { getProgress } from "@/lib/storage";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import type { UserProgress } from "@/types";
@@ -63,7 +63,7 @@ export default function LessonsContent({
           };
 
           return (
-            <Link
+            <IntentLink
               key={lesson.id}
               href={langHref(lang, `/lessons/${lesson.slug}`)}
               className="card group cursor-pointer flex flex-col gap-3"
@@ -93,7 +93,7 @@ export default function LessonsContent({
                   {lesson.termCount} mots
                 </span>
               </div>
-            </Link>
+            </IntentLink>
           );
         })}
       </div>
