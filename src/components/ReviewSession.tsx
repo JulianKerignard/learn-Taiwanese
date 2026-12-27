@@ -22,7 +22,7 @@ import {
   getGamification,
   saveGamification,
 } from "@/lib/storage";
-import { shuffleArray } from "@/lib/utils";
+import { localDayKey, shuffleArray } from "@/lib/utils";
 import { prefetchSpeech } from "@/lib/tts";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { readSettings, usesFurigana } from "@/lib/display";
@@ -67,14 +67,19 @@ interface Sitting {
 
 const NO_SITTING: Sitting = { allCards: [], queue: [], startTime: 0, nextDue: "", waiting: 0 };
 
-/** "demain", "vendredi 3 mars" — tomorrow too for new cards held back by the daily quota. */
+/** "aujourd'hui à 14:05", "demain", "vendredi 3 mars" — tomorrow for new cards held back by the daily quota. */
 function nextDueLabel(cards: SM2Card[]): string {
-  const next = Math.min(...cards.map((c) => new Date(c.nextReview).getTime()));
+  const graded = cards.filter((c) => !isNewCard(c));
+  const next = new Date(Math.min(...graded.map((c) => new Date(c.nextReview).getTime())));
+  // A card just learnt comes back within minutes.
+  if (localDayKey(next) === localDayKey(new Date())) {
+    return `aujourd'hui à ${next.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
+  }
   const tomorrow = new Date();
   tomorrow.setDate(tomorrow.getDate() + 1);
   tomorrow.setHours(23, 59, 59);
-  if (!Number.isFinite(next) || next <= tomorrow.getTime()) return "demain";
-  return new Date(next).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  if (graded.length < cards.length || !(next > tomorrow)) return "demain";
+  return next.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
 }
 
 function composeSitting(cardFilter: ReviewSessionProps["cardFilter"]): Sitting {
