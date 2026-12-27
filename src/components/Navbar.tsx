@@ -121,7 +121,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
         className="mb-2 w-full rounded-lg border border-stone-200 px-3 py-2 text-base focus:border-primary sm:text-sm"
         autoFocus
       />
-      {error && <p className="mb-2 text-xs text-danger">{error}</p>}
+      {error && <p className="mb-2 text-xs text-red-700">{error}</p>}
       <button type="submit" disabled={loading} className={cn("btn-primary w-full", loading && "opacity-50")}>
         {loading ? "..." : "C'est parti !"}
       </button>
@@ -135,7 +135,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
         <div className="w-full mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
           <Link
             href={langHref(lang, "/")}
-            className="flex shrink-0 items-center gap-2 whitespace-nowrap text-lg font-bold text-stone-900"
+            className="tap-target flex shrink-0 items-center gap-2 whitespace-nowrap text-lg font-bold text-stone-900"
           >
             <span className="chinese text-2xl text-primary" lang={language.contentLang}>
               {language.nameNative.slice(0, 1)}
@@ -186,7 +186,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                   <SyncStatus />
                   <button
                     onClick={handleLogout}
-                    className="rounded p-1 text-stone-400 hover:text-stone-600"
+                    className="tap-target rounded p-1 text-stone-400 hover:text-stone-600"
                     title="Déconnexion"
                     aria-label="Déconnexion"
                   >
@@ -252,7 +252,7 @@ export default function Navbar({ lang }: { lang: LanguageSegment }) {
                   aria-current={link.active ? "page" : undefined}
                   className={cn(
                     "rounded-lg px-3 py-2.5 text-sm font-medium transition-colors hover:bg-stone-100",
-                    link.active ? "bg-primary/5 text-primary" : "text-stone-700"
+                    link.active ? "bg-primary/5 text-primary-dark" : "text-stone-700"
                   )}
                 >
                   {link.label}

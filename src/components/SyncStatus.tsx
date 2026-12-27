@@ -24,7 +24,7 @@ export default function SyncStatus() {
         role="status"
         aria-live="polite"
         title={state.message ?? "La progression n'est plus sauvegardée sur le serveur"}
-        className="flex items-center gap-1 text-xs font-medium text-danger"
+        className="flex items-center gap-1 text-xs font-medium text-red-700"
       >
         <AlertTriangle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
         Non synchronisé

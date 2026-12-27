@@ -72,7 +72,7 @@ export default function LanguageSwitcher() {
             title={lang.name}
             aria-pressed={active}
             className={cn(
-              "rounded-md px-2 py-1 text-base leading-none transition-colors hover:bg-stone-100",
+              "tap-target flex h-8 w-10 items-center justify-center rounded-md text-base leading-none transition-colors hover:bg-stone-100 xl:w-9",
               active ? "bg-stone-900 text-white" : "text-stone-400"
             )}
           >
