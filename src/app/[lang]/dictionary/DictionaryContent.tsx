@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useRef } from "react";
 import { Search, X, Plus, Check, ChevronDown } from "lucide-react";
 import AudioButton from "@/components/AudioButton";
 import PinyinDisplay from "@/components/PinyinDisplay";
@@ -62,6 +62,15 @@ const NO_USER_STATE = {
   existingCardTerms: new Set<string>(),
 };
 
+/**
+ * What a French keyboard can type: no tone marks and, in a hurry, no accents.
+ * "nihao" has to find "nǐ hǎo", and "ecole" "école".
+ */
+const foldAccents = (value: string) =>
+  value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+/** Syllables may or may not be spaced: "ni hao", "nihao", "xi'an". */
+const foldSyllables = (value: string) => foldAccents(value).replace(/[\s'’]/g, "");
+
 /** Called from a click handler only: the timestamp keeps re-added terms distinct. */
 function dictionaryCardId(term: string): string {
   return `dict-${term}-${Date.now()}`;
@@ -110,6 +119,18 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     NO_USER_STATE
   );
 
+  // Folded once per edition rather than at every keystroke.
+  const folded = useMemo(
+    () =>
+      new Map(
+        entries.map((e) => [
+          e,
+          { romanization: foldSyllables(e.romanization), meanings: foldAccents(`${e.french}|${e.english}`) },
+        ])
+      ),
+    [entries]
+  );
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     let results = entries;
@@ -124,13 +145,19 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     }
 
     if (q) {
+      // Accents typed are accents meant: "nǐ" must not return every "ni".
+      const plain = q.normalize("NFD") === q;
+      const syllables = foldSyllables(q);
       results = results.filter(
         (e) =>
           e.term.includes(q) ||
           e.romanization.toLowerCase().includes(q) ||
           e.reading.includes(q) ||
           e.french.toLowerCase().includes(q) ||
-          e.english.toLowerCase().includes(q)
+          e.english.toLowerCase().includes(q) ||
+          (plain &&
+            syllables !== "" &&
+            (folded.get(e)?.romanization.includes(syllables) || folded.get(e)?.meanings.includes(q)))
       );
     }
 
@@ -150,7 +177,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
     // default "romanization" is the order the generated file already carries
 
     return results;
-  }, [query, sortMode, sourceFilter, levelFilter, entries, language]);
+  }, [query, sortMode, sourceFilter, levelFilter, entries, folded, language]);
 
   // Any change to the search or the filters restarts the list at the first page.
   const filterKey = `${query}|${sortMode}|${sourceFilter}|${levelFilter}`;
@@ -162,6 +189,16 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
 
   const visible = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount]);
   const remaining = filtered.length - visible.length;
+
+  const searchRef = useRef<HTMLInputElement>(null);
+  function clearSearch(filtersToo: boolean) {
+    setQuery("");
+    if (filtersToo) {
+      setSourceFilter("all");
+      setLevelFilter(null);
+    }
+    searchRef.current?.focus();
+  }
 
   function handleAddToFlashcards(entry: DictionaryEntry) {
     if (existingCardTerms.has(entry.term) || addedCards.has(entry.term)) return;
@@ -206,7 +243,9 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       <div className="relative">
         <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" />
         <input
+          ref={searchRef}
           type="text"
+          aria-label="Rechercher dans le dictionnaire"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={`Rechercher un ${copy.term}, un ${copy.readingPrimary}, un ${copy.readingSecondary} ou une traduction…`}
@@ -214,7 +253,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
         />
         {query && (
           <button
-            onClick={() => setQuery("")}
+            onClick={() => clearSearch(false)}
             aria-label="Effacer la recherche"
             className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-600"
           >
@@ -288,7 +327,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       </div>
 
       {/* Results count */}
-      <p className="text-sm text-stone-500">
+      <p role="status" className="text-sm text-stone-500">
         {filtered.length} résultat{filtered.length !== 1 ? "s" : ""}
         {query && ` pour "${query}"`}
         {remaining > 0 && (
@@ -429,6 +468,9 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
           <p className="text-sm text-stone-400">
             Essaie avec un autre terme ou retire les filtres.
           </p>
+          <button type="button" onClick={() => clearSearch(true)} className="btn-secondary">
+            {sourceFilter !== "all" || levelFilter ? "Effacer la recherche et les filtres" : "Effacer la recherche"}
+          </button>
         </div>
       )}
     </div>
