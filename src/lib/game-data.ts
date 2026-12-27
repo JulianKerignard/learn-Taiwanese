@@ -23,12 +23,23 @@ export interface GameWord {
   french: string;
 }
 
-/** A shuffled slice of `words`. The input array is never mutated. */
+/**
+ * A shuffled draw from `words`, which is never mutated. No two share a term or a
+ * translation: the matching game showed two identical cards (えき and 駅, both
+ * « La gare ») of which only one was accepted.
+ */
 export function getRandomWords(words: readonly GameWord[], count: number): GameWord[] {
   const shuffled = [...words];
   for (let i = shuffled.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  return shuffled.slice(0, count);
+  const seen = new Set<string>();
+  return shuffled
+    .filter((word) => {
+      const fresh = !seen.has(word.term) && !seen.has(word.french);
+      seen.add(word.term).add(word.french);
+      return fresh;
+    })
+    .slice(0, count);
 }

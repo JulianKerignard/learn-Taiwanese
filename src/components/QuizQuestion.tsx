@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { Check, X } from "lucide-react";
 import AudioButton from "./AudioButton";
 import { cn } from "@/lib/cn";
@@ -17,6 +17,11 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
   const [answered, setAnswered] = useState(false);
   const isCorrect = selected === question.correctAnswer;
 
+  // Left before the verdict (another tab of the lesson), the question comes back
+  // unanswered: a verdict still in flight counted it twice and ran past the end.
+  const verdict = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(verdict.current), []);
+
   const shuffledOptions = useMemo(
     () => shuffleArray(question.options),
     [question.options]
@@ -26,7 +31,7 @@ export default function QuizQuestion({ question, onAnswer }: QuizQuestionProps) 
     if (answered) return;
     setSelected(option);
     setAnswered(true);
-    setTimeout(() => onAnswer(option === question.correctAnswer), 1200);
+    verdict.current = setTimeout(() => onAnswer(option === question.correctAnswer), 1200);
   }
 
   return (

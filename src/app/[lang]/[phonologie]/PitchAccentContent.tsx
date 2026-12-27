@@ -176,6 +176,14 @@ function PatternBadge({ pattern }: { pattern: PitchPattern }) {
 
 const DRILL_LENGTH = 10;
 
+/**
+ * The drill plays the word alone, where 平板 and 尾高 are the same melody: the
+ * drop of an odaka word falls on the particle that follows. Either is right.
+ */
+const FLAT_ALONE: PitchPattern[] = ["heiban", "odaka"];
+const soundsLike = (a: PitchPattern, b: PitchPattern) =>
+  a === b || (FLAT_ALONE.includes(a) && FLAT_ALONE.includes(b));
+
 function AccentDrill({ words }: { words: AccentWord[] }) {
   const [queue, setQueue] = useState(() => shuffleArray(words).slice(0, DRILL_LENGTH));
   const [index, setIndex] = useState(0);
@@ -190,7 +198,7 @@ function AccentDrill({ words }: { words: AccentWord[] }) {
     (pattern: PitchPattern) => {
       if (picked || !answer) return;
       setPicked(pattern);
-      if (pattern === answer) setScore((s) => s + 1);
+      if (soundsLike(pattern, answer)) setScore((s) => s + 1);
     },
     [picked, answer]
   );
@@ -259,12 +267,18 @@ function AccentDrill({ words }: { words: AccentWord[] }) {
             <p className="text-sm text-stone-500">
               {current.romanization} — {current.french}
             </p>
+            {FLAT_ALONE.includes(answer) && (
+              <p className="max-w-md text-center text-sm text-stone-500">
+                Ici : {PITCH_LABELS[answer].fr.toLowerCase()}. Prononcés seuls, un mot plat et un mot aigu final ont
+                la même mélodie : les deux réponses comptent.
+              </p>
+            )}
           </div>
         )}
 
         <div className="grid w-full gap-2 sm:grid-cols-2">
           {PATTERN_ORDER.map((pattern) => {
-            const isAnswer = pattern === answer;
+            const isAnswer = soundsLike(pattern, answer);
             const isPicked = pattern === picked;
             let style = "border-stone-200 bg-white hover:border-primary hover:bg-primary/5";
             if (picked) {
@@ -295,7 +309,7 @@ function AccentDrill({ words }: { words: AccentWord[] }) {
 
         <div role="status" aria-live="polite" className="sr-only">
           {picked
-            ? picked === answer
+            ? soundsLike(picked, answer)
               ? "Correct"
               : `Incorrect, la réponse était ${PITCH_LABELS[answer].fr}`
             : ""}

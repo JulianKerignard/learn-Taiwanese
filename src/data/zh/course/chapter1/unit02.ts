@@ -487,7 +487,7 @@ export const unit02: CourseUnit = {
         "Ton 3 (descendant puis remontant)",
         "Ton 4 (descendant brusque)",
       ],
-      hint: "mǎi",
+      hint: "mai",
     },
     {
       id: "unit-02-ex8",
@@ -500,7 +500,7 @@ export const unit02: CourseUnit = {
         "Ton 3 (descendant puis remontant)",
         "Ton 4 (descendant brusque)",
       ],
-      hint: "tāng",
+      hint: "tang",
     },
     {
       id: "unit-02-ex9",

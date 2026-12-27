@@ -6,7 +6,8 @@ import AudioButton from "./AudioButton";
 import type { Exercise } from "@/types/course";
 import { addMistake } from "@/lib/storage";
 import { cn } from "@/lib/cn";
-import { shuffleArray, hasChinese, stripPunctuation as strip } from "@/lib/utils";
+import { shuffleArray, hasChinese, splitListening, stripPunctuation as strip } from "@/lib/utils";
+import { hasJapanese } from "@/lib/japanese";
 import ProgressBar from "./ProgressBar";
 import { useContentLang } from "./ContentLanguage";
 import { currentLanguage } from "@/lib/language";
@@ -138,6 +139,7 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
 
   const isCorrect = selectedAnswer !== null && isAnswerCorrect(current, selectedAnswer);
   const hasOptions = shuffledData.length > 0;
+  const listening = splitListening(current.question);
 
   return (
     <div className={cn("flex flex-col gap-6", className)}>
@@ -166,10 +168,13 @@ export default function ExerciseRunner({ exercises, onComplete, className }: Exe
           {exerciseTypeLabel(current.type)}
         </p>
         <div className="mb-6">
-          {current.type === "listen" && hasChinese(current.question) ? (
+          {/* Kana count too: a word written in kana only used to be printed, not played. */}
+          {current.type === "listen" && (hasChinese(current.question) || hasJapanese(current.question)) ? (
             <div className="flex flex-col items-center gap-3">
-              <AudioButton text={current.question} size="lg" />
-              <p className="text-sm text-stone-400">Écoutez et choisissez la bonne réponse</p>
+              <AudioButton text={listening.spoken} size="lg" />
+              <p className="text-sm text-stone-400">
+                {listening.prompt ?? "Écoutez et choisissez la bonne réponse"}
+              </p>
             </div>
           ) : (
             <p className="text-lg font-medium text-stone-800">

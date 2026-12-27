@@ -164,7 +164,7 @@ function ToneOverview({ onStart }: { onStart: () => void }) {
           Pratiquer les paires de tons
         </button>
         <p className="mt-2 text-xs text-stone-400">
-          16 combinaisons à maîtriser pour parler naturellement
+          16 combinaisons, plus 4 avec le ton neutre, à maîtriser pour parler naturellement
         </p>
       </div>
     </div>
@@ -293,7 +293,10 @@ function drawQuestion(
 
   if (mode === "listen") {
     const correctAnswer = `${pair.tone1}+${pair.tone2}`;
-    const distractors = shuffleArray(others.map((p) => `${p.tone1}+${p.tone2}`)).slice(0, 3);
+    // 3+3 is pronounced 2+3 (sandhi): offered together, no ear can tell them apart.
+    const heard = (p: TonePair) => (p.tone1 === 3 && p.tone2 === 3 ? "2+3" : `${p.tone1}+${p.tone2}`);
+    const audible = others.filter((p) => heard(p) !== heard(pair));
+    const distractors = shuffleArray(audible.map((p) => `${p.tone1}+${p.tone2}`)).slice(0, 3);
     return { word, options: shuffleArray([...distractors, correctAnswer]) };
   }
 
