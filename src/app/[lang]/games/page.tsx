@@ -46,8 +46,8 @@ const STYLE = {
 // written out per edition rather than composed from the domain nouns.
 const COPY: Record<LanguageCode, Record<keyof typeof STYLE, { name: string; description: string }>> = {
   zh: {
-    matching: { name: "Matching", description: "Relie les caractères à leur traduction" },
-    speedQuiz: { name: "Speed Quiz", description: "Traduis le plus de mots en 60 secondes" },
+    matching: { name: "Associations", description: "Relie les caractères à leur traduction" },
+    speedQuiz: { name: "Quiz éclair", description: "Traduis le plus de mots en 60 secondes" },
     hangman: { name: "Pendu chinois", description: "Devine le caractère chinois" },
   },
   ja: {
