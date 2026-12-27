@@ -5,6 +5,21 @@ import { LANGUAGES } from "@/lib/language";
 const audioCache = new Map<string, ArrayBuffer>();
 const MAX_CACHE = 500;
 
+/**
+ * edge-tts-universal waits for its socket to open and never for it to fail: a
+ * refused connection left the request pending for good, and the learner's
+ * button pulsing instead of falling back to the browser's voice.
+ */
+const SYNTHESIS_TIMEOUT_MS = 8000;
+
+function withTimeout<T>(work: Promise<T>): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>;
+  const expired = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new Error("Edge TTS timed out")), SYNTHESIS_TIMEOUT_MS);
+  });
+  return Promise.race([work, expired]).finally(() => clearTimeout(timer));
+}
+
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
   const text = searchParams.get("text");
@@ -42,7 +57,7 @@ export async function GET(request: NextRequest) {
     const rateStr = ratePercent >= 0 ? `+${ratePercent}%` : `${ratePercent}%`;
 
     const tts = new EdgeTTS(text, safeVoice, { rate: rateStr });
-    const result = await tts.synthesize();
+    const result = await withTimeout(tts.synthesize());
     const arrayBuffer = await result.audio.arrayBuffer();
 
     if (audioCache.size >= MAX_CACHE) {
