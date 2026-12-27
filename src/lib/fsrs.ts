@@ -141,18 +141,41 @@ function gradeCardFSRS(card: SM2Card, grade: Grade): SM2Card {
   return {
     ...card,
     ...fsrsCardToSM2Fields(result.card),
-    introducedOn: card.introducedOn ?? localDayKey(now),
+    // Only a card never graded before is introduced today: stamping an older
+    // card that predates this field would eat today's quota of new cards.
+    introducedOn: card.introducedOn ?? (isNewCard(card) ? localDayKey(now) : undefined),
   };
 }
 
+/** Never graded yet. Its `nextReview` is its creation date: it says nothing about being owed. */
+export function isNewCard(card: SM2Card): boolean {
+  return !(card.repetitions > 0) && !card.lastReview;
+}
+
+/** A card already in rotation and owed now. An unreadable date counts as owed: hidden, it would never come back. */
 function isDue(card: SM2Card): boolean {
-  return new Date(card.nextReview) <= new Date();
+  if (isNewCard(card)) return false;
+  const at = Date.parse(card.nextReview);
+  return Number.isNaN(at) || at <= Date.now();
 }
 
 /** Cards first graded today, whatever their state since. */
 export function countIntroducedToday(cards: SM2Card[]): number {
   const today = localDayKey(new Date());
   return cards.filter((c) => c.introducedOn === today).length;
+}
+
+/**
+ * New cards still allowed today. `allCards` is the whole store, never a topic:
+ * counting inside one topic handed out a fresh quota per topic.
+ */
+export function newCardsLeftToday(allCards: SM2Card[], dailyNewCards: number): number {
+  return Math.max(0, dailyNewCards - countIntroducedToday(allCards));
+}
+
+/** What a session over `cards` would serve: the cards owed, plus the new ones the quota still allows. */
+export function countToReview(cards: SM2Card[], newLeft: number): number {
+  return cards.filter(isDue).length + Math.min(newLeft, cards.filter(isNewCard).length);
 }
 
 /**
@@ -188,20 +211,20 @@ function interleave(due: SM2Card[], fresh: SM2Card[]): SM2Card[] {
  * Due cards are shuffled rather than kept in `nextReview` order — they are all
  * owed today, and a stable order lets position itself become a cue.
  */
-export function composeSession(cards: SM2Card[], dailyNewCards: number): SM2Card[] {
+export function composeSession(
+  cards: SM2Card[],
+  dailyNewCards: number,
+  allCards: SM2Card[] = cards
+): SM2Card[] {
   const due = shuffleArray(cards.filter(isDue));
-  const dueIds = new Set(due.map((c) => c.id));
-
-  const remaining = Math.max(0, dailyNewCards - countIntroducedToday(cards));
-  const fresh = cards
-    .filter((c) => c.repetitions === 0 && !dueIds.has(c.id))
-    .slice(0, remaining);
+  const fresh = cards.filter(isNewCard).slice(0, newCardsLeftToday(allCards, dailyNewCards));
 
   return interleave(due, fresh);
 }
 
-export function getStats(cards: SM2Card[]) {
-  const due = cards.filter(isDue).length;
+/** `due` is what today's session serves, so the count on a button matches the session it opens. */
+export function getStats(cards: SM2Card[], dailyNewCards: number) {
+  const due = countToReview(cards, newCardsLeftToday(cards, dailyNewCards));
   const learned = cards.filter((c) => c.repetitions > 0).length;
   const mature = cards.filter((c) => c.interval >= 21).length;
   const newCards = cards.filter((c) => c.repetitions === 0).length;

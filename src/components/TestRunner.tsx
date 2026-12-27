@@ -16,13 +16,16 @@ import { getTestDraft, saveTestDraft, saveTestResult, type TestDraft } from "@/l
 import AudioButton from "@/components/AudioButton";
 import ProgressBar from "@/components/ProgressBar";
 import { cn } from "@/lib/cn";
-import { hasChinese } from "@/lib/utils";
+import { hasChinese, shuffleArray } from "@/lib/utils";
 import { hasJapanese } from "@/lib/japanese";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";
 
 const formatClock = (seconds: number) =>
   `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+
+/** Called from event handlers and the timer only; a module function keeps the render pure. */
+const clock = () => Date.now();
 
 interface TestRunnerProps {
   /** Edition being examined: it decides the back link and the content language. */
@@ -48,6 +51,10 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   const rootRef = useRef<HTMLDivElement>(null);
 
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  // Wall clock, not ticks: a background tab only ticks once a minute.
+  const startedAt = useRef(0);
+  /** Options as shown. The tests list the right answer first: in that order, always clicking there scored 100 %. */
+  const [shownOptions, setShownOptions] = useState<Map<string, string[]>>(new Map());
   // The countdown submits from an interval set up when the test started, so it
   // reads the answers through a ref, synced after each commit rather than mid-render.
   const answersRef = useRef(answers);
@@ -64,14 +71,14 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   );
 
   const handleSubmit = useCallback(() => {
-    if (timerRef.current) {
-      clearInterval(timerRef.current);
-      timerRef.current = null;
-    }
+    // The timer lives exactly as long as the attempt: without it, already submitted.
+    if (!timerRef.current) return;
+    clearInterval(timerRef.current);
+    timerRef.current = null;
 
     const currentAnswers = answersRef.current;
     const totalTime = test.timeLimitMinutes * 60;
-    const timeUsed = totalTime - timeRemaining;
+    const timeUsed = Math.min(totalTime, Math.round((clock() - startedAt.current) / 1000));
 
     const sectionResults: TestSectionResult[] = test.sections.map((section) => {
       const correct = section.exercises.filter(
@@ -103,25 +110,25 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
     };
 
     saveTestResult(testResult);
-    saveTestDraft(null);
+    saveTestDraft(test.id, null);
     setResult(testResult);
     setPhase("results");
-  }, [test, timeRemaining]);
+  }, [test]);
 
   function startTest(from: TestDraft | null = null) {
+    const limit = test.timeLimitMinutes * 60;
+    const available = from?.timeRemaining ?? limit;
     setPhase("testing");
     setAnswers(new Map(from?.answers));
     setCurrentIndex(from ? Math.min(from.index, flatExercises.length - 1) : 0);
-    setTimeRemaining(from?.timeRemaining ?? test.timeLimitMinutes * 60);
+    setTimeRemaining(available);
+    setShownOptions(new Map(flatExercises.map((ex) => [ex.id, shuffleArray(ex.options ?? [])])));
+    // A resumed test started that long ago: the pause does not count.
+    startedAt.current = clock() - (limit - available) * 1000;
     timerRef.current = setInterval(() => {
-      setTimeRemaining((prev) => {
-        if (prev <= 1) {
-          if (timerRef.current) clearInterval(timerRef.current);
-          handleSubmit();
-          return 0;
-        }
-        return prev - 1;
-      });
+      const left = Math.max(0, limit - Math.floor((clock() - startedAt.current) / 1000));
+      setTimeRemaining(left);
+      if (left === 0) handleSubmit();
     }, 1000);
   }
 
@@ -134,7 +141,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
   // Kept as the test goes: Back, a refresh or a closed tab only pauses it.
   useEffect(() => {
     if (phase !== "testing" || timeRemaining === 0) return;
-    saveTestDraft({ testId: test.id, answers: [...answers], index: currentIndex, timeRemaining });
+    saveTestDraft(test.id, { answers: [...answers], index: currentIndex, timeRemaining });
   }, [phase, test.id, answers, currentIndex, timeRemaining]);
 
   // Each phase starts at its top: the button that opens it sits at the bottom
@@ -290,7 +297,7 @@ export default function TestRunner({ lang, test }: TestRunnerProps) {
 
           {/* Options grid */}
           <div className="grid grid-cols-2 gap-3">
-            {(current.options ?? []).map((option, i) => (
+            {(shownOptions.get(current.id) ?? []).map((option, i) => (
               <button
                 key={i}
                 onClick={() => {

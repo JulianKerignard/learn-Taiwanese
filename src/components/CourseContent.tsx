@@ -3,6 +3,7 @@
 import AudioButton from "./AudioButton";
 import type { CourseSection, ContentBlock } from "@/types/course";
 import { cn } from "@/lib/cn";
+import { LANGUAGES } from "@/lib/language";
 import { useContentLang } from "./ContentLanguage";
 
 interface CourseContentProps {
@@ -131,6 +132,10 @@ function TipBlock({ block }: { block: ContentBlock }) {
   );
 }
 
+/** The taught language's French name, whichever edition renders the block. */
+const languageNameOf = (contentLang: string) =>
+  Object.values(LANGUAGES).find((l) => l.contentLang === contentLang)?.name;
+
 function ComparisonBlock({ block }: { block: ContentBlock }) {
   const contentLang = useContentLang();
   // With a chinese field the block is a two-column contrast: content=FR, chinese=ZH.
@@ -145,7 +150,9 @@ function ComparisonBlock({ block }: { block: ContentBlock }) {
             </p>
           </div>
           <div>
-            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-accent-ink">Chinois</p>
+            <p className="mb-1 text-xs font-medium uppercase tracking-wide text-accent-ink">
+              {languageNameOf(contentLang)}
+            </p>
             <p
               className="chinese text-sm text-stone-700 leading-relaxed whitespace-pre-line"
               lang={contentLang}

@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 import { isMastered, nextBox } from "@/lib/kana";
 import { getLanguage, langHref } from "@/lib/language";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
-import { useClientState } from "@/lib/use-client-state";
+import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { currentHashView } from "@/lib/use-hash-view";
 import type { Kana, KanaLesson, KanaProgress, KanaScript, KanaWord } from "@/types/kana";
 import LessonPath from "./LessonPath";
@@ -54,16 +54,16 @@ export default function KanaContent({
   const linkedLesson = () => lessons.find((lesson) => lesson.id === currentHashView());
   const [tab, setTab] = useClientState<Tab>(() => (linkedLesson() ? "path" : "today"), "today");
   const [script, setScript] = useClientState<KanaScript>(() => linkedLesson()?.script ?? "hiragana", "hiragana");
-  const [progress, setProgress, ready] = useClientState(readProgress, EMPTY);
+  const [progress, setProgress, ready] = useStoredState(readProgress, EMPTY);
 
   const record = useCallback(
     (kanaId: string, correct: boolean) => {
-      const now = Date.now();
-      setProgress((prev) => {
-        const next = { ...prev, [kanaId]: nextBox(prev[kanaId], correct, now) };
-        storageSet(KEYS.kanaProgress, next);
-        return next;
-      });
+      // From the store, not from this tab's state: another tab or a sync may
+      // have written since, and its answers would be erased.
+      const stored = readProgress();
+      const next = { ...stored, [kanaId]: nextBox(stored[kanaId], correct, Date.now()) };
+      storageSet(KEYS.kanaProgress, next);
+      setProgress(next);
     },
     [setProgress]
   );

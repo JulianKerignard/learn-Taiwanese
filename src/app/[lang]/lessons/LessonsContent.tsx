@@ -5,7 +5,7 @@ import { BookOpen } from "lucide-react";
 import { getProgress } from "@/lib/storage";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import type { UserProgress } from "@/types";
-import { useClientState } from "@/lib/use-client-state";
+import { useStoredState } from "@/lib/use-client-state";
 
 /**
  * Everything a lesson card shows, and nothing more.
@@ -41,7 +41,7 @@ export default function LessonsContent({
   lessons: LessonSummary[];
 }) {
   // localStorage after hydration only: the cards themselves come prerendered.
-  const [progress] = useClientState<UserProgress | null>(getProgress, null);
+  const [progress] = useStoredState<UserProgress | null>(getProgress, null);
 
   const language = LANGUAGES[lang];
 

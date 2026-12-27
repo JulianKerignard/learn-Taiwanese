@@ -5,7 +5,6 @@ const TEST_RESULTS_KEY = KEYS.testResults;
 
 /** A mock test under way: up to 90 minutes of answers that a refresh used to erase. */
 export interface TestDraft {
-  testId: string;
   /** Answers given, by exercise id. */
   answers: [string, string][];
   index: number;
@@ -13,15 +12,18 @@ export interface TestDraft {
 }
 
 export function getTestDraft(testId: string): TestDraft | null {
-  const draft = storageGet<TestDraft | null>(KEYS.testDraft, null);
-  return draft?.testId === testId && draft.timeRemaining > 0 ? draft : null;
+  const draft = storageGet<Record<string, TestDraft>>(KEYS.testDraft, {})[testId];
+  return draft?.timeRemaining > 0 ? draft : null;
 }
 
-/** Written every second of the test: straight to localStorage, so that it never schedules a sync. */
-export function saveTestDraft(draft: TestDraft | null): void {
+/**
+ * One draft per test: opening another one must not erase the one paused. Written
+ * every second of the test: straight to localStorage, so that it never schedules a sync.
+ */
+export function saveTestDraft(testId: string, draft: TestDraft | null): void {
   try {
-    if (draft) localStorage.setItem(storageKey(KEYS.testDraft), JSON.stringify(draft));
-    else localStorage.removeItem(storageKey(KEYS.testDraft));
+    const { [testId]: _previous, ...others } = storageGet<Record<string, TestDraft>>(KEYS.testDraft, {});
+    localStorage.setItem(storageKey(KEYS.testDraft), JSON.stringify(draft ? { ...others, [testId]: draft } : others));
   } catch {
     // localStorage full or unavailable: the test goes on without a safety net.
   }

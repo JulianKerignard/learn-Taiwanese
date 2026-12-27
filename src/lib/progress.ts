@@ -4,7 +4,7 @@ import type { PathProgress, CourseUnitMeta, Chapter, ProficiencyLevel } from "@/
 // every client bundle that tracks progress.
 import { courseMeta, getUnitMetaById } from "@/data/meta";
 import type { LanguageCode } from "@/lib/language";
-import { storageGet, storageSet, KEYS } from "@/lib/storage";
+import { storageGet, storageSet, withDefaults, KEYS } from "@/lib/storage";
 
 // A logical name: storage.ts scopes it to the edition being viewed, so the two
 // parcours never share a progression.
@@ -33,12 +33,8 @@ export const EMPTY_PATH_PROGRESS: PathProgress = {
 export function getPathProgress(): PathProgress {
   // Copy: completeUnit() pushes into the object it is given, and the exported
   // default doubles as the pre-hydration render seed.
-  return storageGet<PathProgress>(STORAGE_KEY, {
-    ...defaultProgress,
-    completedUnits: [],
-    unitScores: {},
-    chapterProgress: {},
-  });
+  const blank = { ...defaultProgress, completedUnits: [], unitScores: {}, chapterProgress: {} };
+  return withDefaults(storageGet<PathProgress>(STORAGE_KEY, blank), blank);
 }
 
 export function savePathProgress(progress: PathProgress): void {
@@ -58,14 +54,14 @@ export function isUnitCompleted(unitId: string, progress: PathProgress): boolean
   return progress.completedUnits.includes(unitId);
 }
 
-// Find the next unit in chapter order (not by number)
-function findNextUnitId(unitId: string, chapters: Chapter[]): string | null {
+// Find the next unit still to do, in chapter order (not by number). Units
+// already completed are stepped over: redoing unit 3 after unit 29 must not
+// send the learner back to unit 4.
+function findNextUnitId(unitId: string, chapters: Chapter[], completed: string[]): string | null {
   const allOrderedIds = chapters.flatMap((ch) => ch.unitIds);
   const idx = allOrderedIds.indexOf(unitId);
-  if (idx >= 0 && idx < allOrderedIds.length - 1) {
-    return allOrderedIds[idx + 1];
-  }
-  return null;
+  if (idx < 0) return null;
+  return allOrderedIds.slice(idx + 1).find((id) => !completed.includes(id)) ?? null;
 }
 
 export function completeUnit(
@@ -86,7 +82,7 @@ export function completeUnit(
   progress.unitScores[unitId] = Math.max(prev, score);
 
   if (score >= unit.requiredScore && chapters) {
-    const nextId = findNextUnitId(unitId, chapters);
+    const nextId = findNextUnitId(unitId, chapters, progress.completedUnits);
     if (nextId) {
       progress.currentUnit = nextId;
     }

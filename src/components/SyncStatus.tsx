@@ -2,11 +2,11 @@
 
 import { useSyncExternalStore } from "react";
 import { AlertTriangle, Check, RefreshCw } from "lucide-react";
-import { getSyncState, subscribeSyncState, syncUp } from "@/lib/sync";
+import { getSyncState, subscribeSyncState, syncDown } from "@/lib/sync";
 
 /**
  * Makes a failed save impossible to miss. The client used to ignore the result
- * of syncUp entirely, so a server that refused the payload (a "cards" key over
+ * of a save entirely, so a server that refused the payload (a "cards" key over
  * the per-key ceiling, an expired session) left the user revising against a
  * backup that had silently stopped updating.
  *
@@ -59,7 +59,7 @@ export function SyncErrorDetail() {
   return (
     <p className="mt-2 text-xs text-stone-600">
       {state.message ?? "La progression n'est plus sauvegardée sur le serveur"}.{" "}
-      <button type="button" onClick={() => syncUp()} className="font-medium text-primary underline">
+      <button type="button" onClick={() => void syncDown()} className="font-medium text-primary underline">
         Réessayer
       </button>
     </p>

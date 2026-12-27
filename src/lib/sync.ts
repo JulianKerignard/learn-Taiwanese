@@ -1,5 +1,5 @@
-import { KEYS, SYNCED_KEYS, remoteSyncKey, storageKey } from "@/lib/storage";
-import { currentLanguage } from "@/lib/language";
+import { KEYS, RESET_MARKER, SYNCED_KEYS, remoteSyncKey, resetAllData } from "@/lib/storage";
+import { LANGUAGES, LANGUAGE_SEGMENTS, type LanguageSegment } from "@/lib/language";
 import { MAX_XP_HISTORY } from "@/lib/gamification";
 
 /**
@@ -11,6 +11,10 @@ import { MAX_XP_HISTORY } from "@/lib/gamification";
  * session, so on the next deploy every user is logged out. Anyone who keeps
  * revising while logged out and then logs back in would have handed the server's
  * older snapshot the last word.
+ *
+ * The ascent had the same flaw the other way round: a save replaced the row, so
+ * two signed-in devices erased each other's work. The save route now applies the
+ * very rules below, with the incoming value as "local" and the row as "remote".
  *
  * There is no common ancestor to diff against, so the merge below is a set of
  * per-key rules, in order of preference:
@@ -136,6 +140,24 @@ const MONOTONIC_PROGRESS = [
 /** Counters that only mean something next to `lastStudyDate`. */
 const DAY_SCOPED_PROGRESS = ["currentStreak", "todayNewCards", "todayReviewedCards"] as const;
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * Two devices used on alternate days each see half of the same streak. A streak
+ * of n ending on day d is the days d-n+1..d: when the two runs touch or overlap
+ * the days add up to one run; when they do not, the more recent one stands.
+ */
+function mergeStreaks(local: Record<string, Json>, remote: Record<string, Json>): number {
+  const [last, first] = [local, remote]
+    .map((side) => {
+      const end = Math.round(time(side.lastStudyDate) / DAY_MS);
+      return { end, start: end - (asNumber(side.currentStreak) ?? 0) + 1 };
+    })
+    .sort((a, b) => b.end - a.end);
+  const touching = first.end >= first.start && first.end >= last.start - 1;
+  return last.end - (touching ? Math.min(first.start, last.start) : last.start) + 1;
+}
+
 function mergeProgress(local: Json, remote: Json): Json {
   if (!isRecord(local)) return isRecord(remote) ? remote : local;
   if (!isRecord(remote)) return local;
@@ -156,6 +178,10 @@ function mergeProgress(local: Json, remote: Json): Json {
   for (const field of DAY_SCOPED_PROGRESS) {
     out[field] = localDay === remoteDay ? maxOf(local[field], remote[field]) : fresher[field];
   }
+  if (localDay > 0 && remoteDay > 0) {
+    out.currentStreak = mergeStreaks(local, remote);
+    out.longestStreak = maxOf(out.longestStreak, out.currentStreak);
+  }
 
   return out;
 }
@@ -166,9 +192,19 @@ function mergePathProgress(local: Json, remote: Json): Json {
   if (!isRecord(local)) return isRecord(remote) ? remote : local;
   if (!isRecord(remote)) return local;
 
-  // `currentUnit` is a cursor, not a fact: it keeps the local value by spread.
+  // `currentUnit` is a cursor, not a fact: it keeps the local value by spread —
+  // unless it points at a unit the merge shows as done and the other side's does
+  // not. A new device starts at unit-01 and would pull the parcours back there.
   const out: Record<string, Json> = { ...remote, ...local };
-  out.completedUnits = unionStrings(local.completedUnits, remote.completedUnits);
+  const completed = unionStrings(local.completedUnits, remote.completedUnits);
+  out.completedUnits = completed;
+  if (
+    typeof remote.currentUnit === "string" &&
+    completed.includes(String(local.currentUnit)) &&
+    !completed.includes(remote.currentUnit)
+  ) {
+    out.currentUnit = remote.currentUnit;
+  }
   out.unitScores = maxPerEntry(local.unitScores, remote.unitScores);
   out.chapterProgress = maxPerEntry(local.chapterProgress, remote.chapterProgress);
   return out;
@@ -238,7 +274,15 @@ function mergeGamification(local: Json, remote: Json): Json {
   const out: Record<string, Json> = { ...remote, ...local };
   for (const field of MONOTONIC_GAMIFICATION) out[field] = maxOf(local[field], remote[field]);
   out.achievements = mergeAchievements(local.achievements, remote.achievements);
-  out.xpHistory = mergeXpHistory(local.xpHistory, remote.xpHistory);
+  const history = mergeXpHistory(local.xpHistory, remote.xpHistory);
+  out.xpHistory = history;
+  // Every gain is in the history, so the union of the two histories counts what
+  // two devices earned apart; the larger total alone would drop one side's.
+  if (Array.isArray(history)) {
+    const earned = history.reduce((sum: number, event) => sum + (isRecord(event) ? asNumber(event.total) ?? 0 : 0), 0);
+    out.totalXP = maxOf(out.totalXP, earned);
+    out.totalReviews = maxOf(out.totalReviews, history.length);
+  }
 
   // `currentStreak` and `lastSessionPerfect` are snapshots rather than counters.
   // Nothing dates them directly, so trust the side that earned XP most recently.
@@ -326,20 +370,46 @@ const MERGE_BY_KEY: Record<string, MergeFn> = {
   [KEYS.kanaDaily]: mergeKanaDaily,
 };
 
+interface SyncKey {
+  segment: LanguageSegment;
+  local: string;
+  remote: string;
+  merge: MergeFn;
+}
+
 /**
- * The eleven pairs, resolved for the edition currently being viewed.
- *
- * Both sides are scoped, not just the local one: the two editions are separate
- * card stores, and a shared column name would have a /japon session overwrite
- * the Mandarin rows on its first save.
+ * The eleven pairs, for every edition. One account covers them all: resolving
+ * only the edition being viewed meant a login on /taiwan left /japon unmerged,
+ * and the first answer there replaced the server's copy with a near-empty one.
  */
-function syncKeys(): { local: string; remote: string; merge: MergeFn }[] {
-  const { segment } = currentLanguage();
-  return SYNCED_KEYS.map(({ key, remote }) => ({
-    local: storageKey(key),
+const SYNC_KEYS: SyncKey[] = LANGUAGE_SEGMENTS.flatMap((segment) =>
+  SYNCED_KEYS.map(({ key, remote }) => ({
+    segment,
+    local: `${LANGUAGES[segment].storagePrefix}-${key}`,
     remote: remoteSyncKey(segment, remote),
     merge: MERGE_BY_KEY[key],
-  }));
+  }))
+);
+
+const markerKey = (segment: LanguageSegment) => ({
+  local: `${LANGUAGES[segment].storagePrefix}-${RESET_MARKER.key}`,
+  remote: remoteSyncKey(segment, RESET_MARKER.remote),
+});
+
+/** What the server keeps when `incoming` reaches a row that already holds `stored`. */
+export function mergeSaved(remoteKey: string, incoming: unknown, stored: unknown): unknown {
+  const entry = SYNC_KEYS.find((k) => k.remote === remoteKey);
+  return entry && stored !== undefined ? entry.merge(incoming, stored) : incoming;
+}
+
+/** Serialised without regard to field or list order: every synced list is a set. */
+function canonical(value: Json): string {
+  if (Array.isArray(value)) return `[${value.map(canonical).sort().join()}]`;
+  if (isRecord(value)) {
+    const fields = Object.keys(value).filter((k) => value[k] !== undefined).sort();
+    return `{${fields.map((k) => `${JSON.stringify(k)}:${canonical(value[k])}`).join()}}`;
+  }
+  return JSON.stringify(value) ?? "null";
 }
 
 // ── Visible sync state ──────────────────────────────────────────────
@@ -354,7 +424,7 @@ export interface SyncState {
 }
 
 /**
- * A failed save used to be swallowed: syncUp returned false and nobody looked.
+ * A failed save used to be swallowed: it returned false and nobody looked.
  * The user kept revising, convinced their progress was safe. The state below is
  * what SyncStatus renders, so a rejected save is impossible to miss.
  */
@@ -392,75 +462,160 @@ async function failureMessage(res: Response): Promise<string> {
 
 // ── Session ─────────────────────────────────────────────────────────
 
-export async function checkUser(): Promise<{ id: number; username: string } | null> {
+type Account = { id: number; username: string };
+
+/** The signed-in account, null when signed out, undefined when nobody answered. */
+async function fetchAccount(): Promise<Account | null | undefined> {
   try {
     const res = await fetch(`/api/auth/me`);
-    if (!res.ok) return null;
+    if (!res.ok) return undefined;
     const data = await res.json();
     return data.user || null;
-  } catch { return null; }
+  } catch {
+    return undefined;
+  }
 }
 
-export async function login(username: string): Promise<{ id: number; username: string } | null> {
+export async function checkUser(): Promise<Account | null> {
+  return (await fetchAccount()) ?? null;
+}
+
+export async function login(username: string): Promise<{ user?: Account; error?: string }> {
   try {
     const res = await fetch(`/api/auth/login`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ username }),
     });
-    if (!res.ok) return null;
+    // A failure of the server is no answer; a refusal says why.
+    if (res.status >= 500) return {};
     const data = await res.json();
-    return data.user || null;
-  } catch { return null; }
-}
-
-// ── Transfer ────────────────────────────────────────────────────────
-
-/** Parsed local value, or undefined when the key was never written. */
-function readLocal(key: string): Json {
-  const raw = localStorage.getItem(key);
-  if (raw === null) return undefined;
-  try { return JSON.parse(raw); } catch { return raw; }
-}
-
-/** Snapshot every synced key at once, so an await cannot interleave a write. */
-function collectPayload(): Record<string, unknown> {
-  const body: Record<string, unknown> = {};
-  for (const { local, remote } of syncKeys()) {
-    const value = readLocal(local);
-    if (value !== undefined) body[remote] = value;
-  }
-  return body;
-}
-
-export async function syncUp(): Promise<boolean> {
-  try {
-    const body = collectPayload();
-    if (Object.keys(body).length === 0) return true;
-    setSyncState({ status: "syncing" });
-    const res = await fetch(`/api/progress/save`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-    });
-    if (!res.ok) {
-      setSyncState({ status: "error", message: await failureMessage(res), at: Date.now() });
-      return false;
-    }
-    setSyncState({ status: "synced", at: Date.now() });
-    return true;
+    return res.ok && data.user ? { user: data.user } : { error: data.error };
   } catch {
-    setSyncState({ status: "error", message: "Serveur injoignable — progression locale seulement", at: Date.now() });
-    return false;
+    return {};
+  }
+}
+
+/** Account the data in this browser belongs to. Outlives the logout on purpose. */
+const OWNER_KEY = "sync-owner";
+
+/**
+ * Puts the previous account's data aside and brings back the new one's. Without
+ * this, signing in as someone else merged the first person's cards and streak
+ * into the second one's account, for good. Kept rather than cleared: what was
+ * studied while signed out has never reached the server.
+ */
+function swapAccountData(from: string, to: string): void {
+  dirty.clear();
+  for (const segment of LANGUAGE_SEGMENTS) {
+    for (const key of [...Object.values(KEYS), RESET_MARKER.key]) {
+      const name = `${LANGUAGES[segment].storagePrefix}-${key}`;
+      const theirs = localStorage.getItem(name);
+      const mine = localStorage.getItem(`account-${to}/${name}`);
+      // Removed before it is written again: the two copies may not fit at once.
+      localStorage.removeItem(name);
+      localStorage.removeItem(`account-${to}/${name}`);
+      if (theirs !== null) localStorage.setItem(`account-${from}/${name}`, theirs);
+      if (mine !== null) localStorage.setItem(name, mine);
+    }
   }
 }
 
 /**
- * Pulls the server copy and MERGES it into localStorage (see the rules at the
- * top of this file), then pushes the result back so both sides converge.
- * Returns false only when the server copy could not be read at all.
+ * Ties this browser to the signed-in account and pulls its progress. `signingIn`
+ * tells a login from a page load: only at login can the data already here be
+ * anonymous, and join the account instead of answering to it.
  */
-export async function syncDown(): Promise<boolean> {
+export async function connectAccount(userId: number, signingIn = false): Promise<boolean> {
+  let owner: string | null;
+  try {
+    owner = localStorage.getItem(OWNER_KEY);
+    if (owner !== null && owner !== String(userId)) swapAccountData(owner, String(userId));
+    localStorage.setItem(OWNER_KEY, String(userId));
+  } catch {
+    // localStorage full or unavailable: nothing to protect, nothing to sync.
+    return false;
+  }
+  isConnected = true;
+  return syncDown(signingIn && owner === null);
+}
+
+// ── Transfer ────────────────────────────────────────────────────────
+
+/** Parsed local value; undefined when never written, or unreadable — never pushed as is. */
+function readLocal(key: string): Json {
+  const raw = localStorage.getItem(key);
+  if (raw === null) return undefined;
+  try { return JSON.parse(raw); } catch { return undefined; }
+}
+
+const localMarker = (segment: LanguageSegment) => asNumber(readLocal(markerKey(segment).local)) ?? 0;
+
+const UNREACHABLE = "Serveur injoignable — progression locale seulement";
+/** Browsers drop a `keepalive` request over 64 Ko, body included. */
+const KEEPALIVE_BYTES = 60_000;
+
+/** Local names written since they last reached the server. */
+const dirty = new Set<string>();
+
+/** Sends the named keys, one request per edition. */
+async function push(names: Iterable<string>, leaving = false): Promise<boolean> {
+  const wanted = new Set(names);
+  // Snapshot every key at once, so an await cannot interleave a write.
+  const bodies = LANGUAGE_SEGMENTS.flatMap((segment) => {
+    const body: Record<string, Json> = {};
+    for (const { local, remote } of SYNC_KEYS.filter((k) => k.segment === segment && wanted.has(k.local))) {
+      const value = readLocal(local);
+      if (value !== undefined) body[remote] = value;
+    }
+    if (Object.keys(body).length === 0) return [];
+    const marker = localMarker(segment);
+    if (marker > 0) body[markerKey(segment).remote] = marker;
+    return [JSON.stringify(body)];
+  });
+  for (const name of wanted) dirty.delete(name);
+  if (bodies.length === 0) return true;
+
+  const failed = (message: string) => {
+    for (const name of wanted) dirty.add(name);
+    setSyncState({ status: "error", message, at: Date.now() });
+    return false;
+  };
+  setSyncState({ status: "syncing" });
+  try {
+    const answers = await Promise.all(
+      bodies.map((body) =>
+        fetch(`/api/progress/save`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body,
+          keepalive: leaving && new Blob([body]).size <= KEEPALIVE_BYTES,
+        })
+      )
+    );
+    const refused = answers.find((res) => !res.ok);
+    // 409: the edition was reset elsewhere since. Pulling settles it.
+    if (refused?.status === 409) return syncDown();
+    if (refused) return failed(await failureMessage(refused));
+  } catch {
+    return failed(UNREACHABLE);
+  }
+  setSyncState({ status: "synced", at: Date.now() });
+  return true;
+}
+
+let lastPull = 0;
+
+/**
+ * Pulls the server copy and MERGES it into localStorage (see the rules at the
+ * top of this file), then pushes back what the server lacks so both sides
+ * converge. Returns false only when the server copy could not be read at all.
+ *
+ * An edition reset elsewhere since the last pull is emptied here first —
+ * except when `claiming` anonymous data, which that reset was never about.
+ */
+export async function syncDown(claiming = false): Promise<boolean> {
+  const outdated: string[] = [];
   try {
     const res = await fetch(`/api/progress/load`);
     if (!res.ok) {
@@ -469,67 +624,131 @@ export async function syncDown(): Promise<boolean> {
     }
     const data: unknown = await res.json();
     if (!isRecord(data)) return false;
+    lastPull = Date.now();
 
     let changed = false;
-    for (const { local, remote, merge } of syncKeys()) {
-      const incoming = data[remote];
-      if (incoming === undefined) continue; // Server has nothing: keep local.
-
-      const existing = readLocal(local);
-      const next = existing === undefined ? incoming : merge(existing, incoming);
-      const serialized = JSON.stringify(next);
-      if (serialized === undefined) continue;
-      if (existing === undefined || serialized !== JSON.stringify(existing)) {
-        localStorage.setItem(local, serialized);
+    for (const segment of LANGUAGE_SEGMENTS) {
+      const keys = SYNC_KEYS.filter((k) => k.segment === segment);
+      const marker = markerKey(segment);
+      const theirs = asNumber(data[marker.remote]) ?? 0;
+      const ours = localMarker(segment);
+      if (theirs > ours) {
+        if (!claiming) for (const { local } of keys) localStorage.removeItem(local);
+        localStorage.setItem(marker.local, String(theirs));
         changed = true;
       }
+
+      for (const { local, remote, merge } of keys) {
+        const incoming = ours > theirs ? undefined : data[remote];
+        const existing = readLocal(local);
+        const next =
+          existing === undefined ? incoming : incoming === undefined ? existing : merge(existing, incoming);
+        if (next === undefined) continue;
+        const merged = canonical(next);
+        if (existing === undefined || merged !== canonical(existing)) {
+          localStorage.setItem(local, JSON.stringify(next));
+          changed = true;
+        }
+        // Local-only cards, local settings: the server has never seen them.
+        if (incoming === undefined || merged !== canonical(incoming)) outdated.push(local);
+      }
     }
-    if (changed && typeof window !== "undefined") {
-      // Pages hydrate from localStorage: tell the ones already mounted to re-read.
-      window.dispatchEvent(new Event("storage"));
-    }
+    // Pages read localStorage once: tell the ones already mounted to re-read.
+    if (changed) window.dispatchEvent(new Event("storage"));
   } catch {
-    setSyncState({ status: "error", message: "Serveur injoignable — progression locale seulement", at: Date.now() });
+    setSyncState({ status: "error", message: UNREACHABLE, at: Date.now() });
     return false;
   }
 
-  // The merge can produce a state the server has never seen (local-only cards,
-  // local settings). Push it, or the next login would merge the same gap again.
-  await syncUp();
+  if (outdated.length > 0) await push(outdated);
+  else setSyncState({ status: "synced", at: Date.now() });
   return true;
 }
 
+const SAVE_DELAY_MS = 3000;
+/** Steady activity keeps pushing the debounce back: past this, save anyway. */
+const SAVE_MAX_WAIT_MS = 20_000;
+/** A tab coming back after this long catches up with the other devices. */
+const PULL_AFTER_MS = 5 * 60 * 1000;
+
 let saveTimeout: ReturnType<typeof setTimeout> | null = null;
+let waitingSince = 0;
+/** null: not known yet, or the last answer was a failure. */
 let isConnected: boolean | null = null;
 
-export function scheduleSync(): void {
+/** Queues a localStorage name (already scoped to its edition) for the next save. */
+export function scheduleSync(name: string): void {
+  if (!SYNC_KEYS.some((k) => k.local === name)) return;
+  if (dirty.size === 0 || waitingSince === 0) waitingSince = Date.now();
+  dirty.add(name);
   if (saveTimeout) clearTimeout(saveTimeout);
-  saveTimeout = setTimeout(async () => {
-    // Check connection status once, then cache it
-    if (isConnected === null) {
-      const user = await checkUser();
-      isConnected = user !== null;
-    }
-    if (isConnected) {
-      const ok = await syncUp();
-      if (!ok) isConnected = null; // Reset on failure
-    }
-  }, 3000);
+  const left = Math.max(0, waitingSince + SAVE_MAX_WAIT_MS - Date.now());
+  saveTimeout = setTimeout(() => void flushSync(), Math.min(SAVE_DELAY_MS, left));
 }
 
-// Ensure final sync before page close
+/** Sends what is queued without waiting for the delay. */
+export async function flushSync(leaving = false): Promise<void> {
+  if (saveTimeout) clearTimeout(saveTimeout);
+  saveTimeout = null;
+  waitingSince = 0;
+  if (dirty.size === 0) return;
+  if (isConnected === null && !leaving) {
+    const account = await fetchAccount();
+    // No answer is not "signed out": caching it as such stopped every later
+    // save of the visit. The keys stay queued for the next attempt.
+    if (account === undefined) {
+      setSyncState({ status: "error", message: UNREACHABLE, at: Date.now() });
+      return;
+    }
+    isConnected = account !== null;
+  }
+  if (isConnected && !(await push([...dirty], leaving))) isConnected = null;
+}
+
+// Whatever is queued leaves with the page; what does not fit in a last request
+// is found missing, and sent, by the pull of the next visit.
 if (typeof window !== "undefined") {
-  window.addEventListener("beforeunload", () => {
-    if (isConnected) {
-      navigator.sendBeacon(
-        `/api/progress/save`,
-        new Blob([JSON.stringify(collectPayload())], { type: "application/json" })
-      );
+  window.addEventListener("pagehide", () => void flushSync(true));
+  window.addEventListener("online", () => void flushSync());
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") void flushSync(true);
+    else if (isConnected && Date.now() - lastPull > PULL_AFTER_MS) void syncDown();
+  });
+  // Another tab signed in as someone else: this one still shows, and would save,
+  // the previous account's progress.
+  window.addEventListener("storage", (event) => {
+    if (event.key === OWNER_KEY && event.oldValue !== null && event.oldValue !== event.newValue) {
+      window.location.reload();
     }
   });
 }
 
-// Call this when user logs in
+// Call this when user logs out
 export function setConnected(connected: boolean): void {
   isConnected = connected;
+}
+
+/**
+ * Erases one edition, on the account then here. Saves are merged, so blank
+ * values would change nothing: the marker is what tells the server, and then
+ * the other devices, to drop what they hold from before it.
+ *
+ * Throws, with nothing erased, when the account's copy could not be: erased
+ * here only, the next pull would bring everything back.
+ */
+export async function resetEdition(segment: LanguageSegment): Promise<void> {
+  const account = await fetchAccount();
+  if (account === undefined) throw new Error("unreachable");
+  if (account) {
+    const { local, remote } = markerKey(segment);
+    const marker = Math.max(localMarker(segment) + 1, Date.now());
+    const res = await fetch(`/api/progress/save`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ [remote]: marker }),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    localStorage.setItem(local, String(marker));
+  }
+  resetAllData();
 }

@@ -15,8 +15,9 @@ import {
   type DailyGoal,
   type DailyPlan,
 } from "@/lib/kana";
-import { KEYS, addStudyTime, storageGet, storageSet, updateStreak } from "@/lib/storage";
-import { useClientState } from "@/lib/use-client-state";
+import { checkAchievements } from "@/lib/gamification";
+import { KEYS, addStudyTime, getGamification, saveGamification, storageGet, storageSet, updateStreak } from "@/lib/storage";
+import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
 import { prefetchSpeech } from "@/lib/tts";
 import type { Kana, KanaDaily, KanaDay, KanaLesson, KanaProgress, KanaWord } from "@/types/kana";
@@ -87,7 +88,7 @@ export default function DailySession({
   active: boolean;
   onAnswer: (kanaId: string, correct: boolean) => void;
 }) {
-  const [daily, setDaily, dailyReady] = useClientState(readDaily, EMPTY_DAILY);
+  const [daily, setDaily, dailyReady] = useStoredState(readDaily, EMPTY_DAILY);
   // The clock as of hydration: the overview is a snapshot, refreshed when a
   // session ends.
   const [now, setNow] = useClientState(() => Date.now(), 0);
@@ -110,11 +111,10 @@ export default function DailySession({
 
   const saveDaily = useCallback(
     (update: (prev: KanaDaily) => KanaDaily) => {
-      setDaily((prev) => {
-        const next = update(prev);
-        storageSet(KEYS.kanaDaily, next);
-        return next;
-      });
+      // From the store, like KanaContent's record(): another tab may have written.
+      const next = update(readDaily());
+      storageSet(KEYS.kanaDaily, next);
+      setDaily(next);
     },
     [setDaily]
   );
@@ -262,7 +262,12 @@ export default function DailySession({
     updateToday((day) => ({ ...day, seconds: day.seconds + Math.max(0, delta), done: day.done || !extraOnly }));
     // The kana session is study like any other: it counts for the app's streak
     // and the study time shown on the progress page.
-    if (!extraOnly) updateStreak();
+    if (!extraOnly) {
+      updateStreak();
+      const gam = getGamification();
+      const earned = checkAchievements(gam);
+      if (earned.length > 0) saveGamification({ ...gam, achievements: [...gam.achievements, ...earned] });
+    }
     addStudyTime(Math.max(1, Math.round(elapsed / 60)));
     setFinished(true);
     setNow(at);

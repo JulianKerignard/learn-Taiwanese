@@ -7,7 +7,7 @@ import PinyinDisplay from "@/components/PinyinDisplay";
 import { cn } from "@/lib/cn";
 import { getCards, upsertCard } from "@/lib/storage";
 import { cardSegments, readDisplayMode, usesFurigana } from "@/lib/display";
-import type { UserSettings } from "@/types";
+import type { Segment, UserSettings } from "@/types";
 import { createCard } from "@/lib/fsrs";
 import { japaneseCollator } from "@/lib/japanese";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
@@ -35,6 +35,8 @@ export interface DictionaryEntry {
   /** Earliest proficiency level that teaches the word; absent outside the parcours. */
   level?: number;
   example?: { sentence: string; romanization: string; translation: string };
+  /** Furigana split, where the reading alone does not give it (Japanese). */
+  segments?: Segment[];
   sources: DictionarySource[];
 }
 
@@ -69,7 +71,8 @@ const NO_USER_STATE = {
 const foldAccents = (value: string) =>
   value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 /** Syllables may or may not be spaced: "ni hao", "nihao", "xi'an". */
-const foldSyllables = (value: string) => foldAccents(value).replace(/[\s'’]/g, "");
+const joinSyllables = (value: string) => value.toLowerCase().replace(/[\s'’]/g, "");
+const foldSyllables = (value: string) => joinSyllables(foldAccents(value));
 
 /** Called from a click handler only: the timestamp keeps re-added terms distinct. */
 function dictionaryCardId(term: string): string {
@@ -151,7 +154,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       results = results.filter(
         (e) =>
           e.term.includes(q) ||
-          e.romanization.toLowerCase().includes(q) ||
+          (syllables !== "" && joinSyllables(e.romanization).includes(joinSyllables(q))) ||
           e.reading.includes(q) ||
           e.french.toLowerCase().includes(q) ||
           e.english.toLowerCase().includes(q) ||
@@ -208,6 +211,7 @@ export default function DictionaryContent({ lang, entries, levels }: DictionaryC
       back: entry.french,
       romanization: entry.romanization,
       reading: entry.reading,
+      segments: entry.segments,
       type: "vocabulary",
     });
     upsertCard(card);

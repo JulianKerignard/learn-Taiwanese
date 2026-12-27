@@ -8,6 +8,8 @@
 // Only the fields /dictionary displays are kept, so the route never has to bundle
 // the sections, dialogues and exercises of the course.
 
+import type { Segment } from "@/types";
+
 export type DictionarySourceKind = "course" | "lesson" | "reading";
 
 /** Where an entry comes from. `label` is the badge text shown under the word. */
@@ -25,6 +27,8 @@ export interface DictionaryEntry {
   /** Earliest HSK level that teaches the word; absent outside the course path. */
   level?: number;
   example?: { sentence: string; romanization: string; translation: string };
+  /** Furigana split, only where the reading alone does not give it. */
+  segments?: Segment[];
   sources: DictionarySource[];
 }
 
