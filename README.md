@@ -96,7 +96,7 @@ npm install
 npm run dev
 ```
 
-L'application est accessible sur `http://localhost:3000` : `/` redirige vers `/taiwan`, l'édition japonaise est sur `/japon`.
+L'application est accessible sur `http://localhost:3000` : `/` rouvre la dernière édition utilisée (`/taiwan` par défaut), l'édition japonaise est sur `/japon`.
 
 ### Commandes
 
