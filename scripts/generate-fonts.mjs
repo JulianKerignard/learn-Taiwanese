@@ -40,6 +40,9 @@ const range = (from, to) => Array.from({ length: to - from + 1 }, (_, i) => Stri
 const ZHUYIN = [...range(0x3105, 0x3129), ..."ˇˊˋ˙"];
 const KANA = [...range(0x3041, 0x3096), ...range(0x30a1, 0x30fc)];
 const PUNCTUATION = [..."。、，！？「」『』（）：；・〜"];
+/** What the pen writes beside the characters: a mark ("18 / 20"), then "N5" or "T恤". Never the space, which would call the file everywhere. */
+const FIGURES = [..."0123456789/?!+-.,:%"];
+const LETTERS = [...range(0x21, 0x7e), ..."àâçèéêëîïôùûÀÉœ’—…"];
 /** Written by the pages themselves, outside the data and the registry: the quiz's seconds, the names of the accents. */
 const PAGES = { zh: "秒", ja: "秒尾板" };
 
@@ -60,6 +63,8 @@ export async function characterGroups(code) {
   const titles = [...lessons, ...gradedTexts, ...chapters, ...levels, ...mockTests].map(({ title, titleNative, icon }) => [title, titleNative, icon]);
   return [
     [...native([signs, navGlyphs, marks, nameNative, Object.values(LANGUAGES).map((l) => l.glyph)]), ...PAGES[code], ...PUNCTUATION, ...(code === "zh" ? ZHUYIN : [])],
+    FIGURES,
+    LETTERS,
     code === "ja" ? KANA : [],
     native(titles),
     native(allUnits.map((unit) => unit.icon)),
@@ -111,8 +116,8 @@ async function generate(code) {
   for (const [i, group] of (await characterGroups(code)).entries()) {
     const fresh = [...new Set(group)].filter((c) => !seen.has(c));
     fresh.forEach((c) => seen.add(c));
-    // The first two groups are read whole or not at all: one file each.
-    const size = i < 2 ? fresh.length : SLICE;
+    // The first four groups are read whole or not at all: one file each.
+    const size = i < 4 ? fresh.length : SLICE;
     for (let at = 0; at < fresh.length; at += size) slices.push(fresh.slice(at, at + size));
   }
 
