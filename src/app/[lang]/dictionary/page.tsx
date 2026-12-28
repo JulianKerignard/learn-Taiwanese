@@ -13,7 +13,7 @@ export async function generateMetadata({
   const { lang } = await params;
   const language = getLanguage(lang);
   return language
-    ? { title: `Dictionnaire — ${language.name}`, description: `Tous les mots du parcours, des thèmes et des lectures en ${language.name.toLowerCase()}.` }
+    ? { title: "Dictionnaire", description: `Tous les mots du parcours, des thèmes et des lectures en ${language.name.toLowerCase()}.` }
     : {};
 }
 
