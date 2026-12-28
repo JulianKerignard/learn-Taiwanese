@@ -6,9 +6,10 @@ import PageHead from "@/components/PageHead";
 import { getStats, reviewMinutes } from "@/lib/cards";
 import { cn } from "@/lib/cn";
 import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
-import { count, duration } from "@/lib/french";
+import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { getPathProgress } from "@/lib/progress";
+import { comingDays, composition, nextReturn, reviewTitle, returning } from "@/lib/schedule";
 import { getCards, getProgress } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import type { SM2Card } from "@/types";
@@ -16,7 +17,6 @@ import DeckList from "./DeckList";
 import NextUnit from "./NextUnit";
 import WeekAhead from "./WeekAhead";
 import type { DeckLesson } from "./lessonRefs";
-import { comingDays, nextReturn, returning } from "./schedule";
 
 /** A sitting of this many minutes is no longer done in one go. */
 const LONG = 20;
@@ -70,12 +70,12 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
   const back = due - today.fresh;
   const later = today.back - back;
   const next = nextReturn(cards, dailyNewCards);
-  const minutes = reviewMinutes(due);
+  const minutes = reviewMinutes(due, today.fresh);
 
   return (
     <>
       {due > 0 ? (
-        <PageHead lang={lang} title={`${minutes < 60 ? count(minutes, "minute") : duration(minutes)} de révision`} sign="revision">
+        <PageHead lang={lang} title={reviewTitle(minutes)} sign="revision">
           <p>
             {composition(back, today.fresh)}
             {later > 0 && ` ${later > 1 ? `${later} autres reviennent` : "Une autre revient"} plus tard dans la journée.`}
@@ -106,13 +106,6 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
       </div>
     </>
   );
-}
-
-/** What the sitting is made of. The button below gives the total. */
-function composition(back: number, fresh: number): string {
-  if (fresh === 0) return "Des mots que tu allais oublier.";
-  if (back === 0) return "Des mots que tu n’as encore jamais vus en révision.";
-  return `${count(back, "carte")} que tu allais oublier et ${count(fresh, "nouvelle")}.`;
 }
 
 /** Where cards come from, for someone who has none. */

@@ -59,10 +59,10 @@ export async function characterGroups(code) {
   for (const document of documents) for (const c of new Set(native(document))) spread.set(c, (spread.get(c) ?? 0) + 1);
   const common = [...spread].filter(([, n]) => n >= COMMON * documents.length).sort((a, b) => b[1] - a[1]);
 
-  const { signs, navGlyphs, marks, nameNative } = language;
+  const { signs, navGlyphs, marks, nameNative, farewell } = language;
   const titles = [...lessons, ...gradedTexts, ...chapters, ...levels, ...mockTests].map(({ title, titleNative, icon }) => [title, titleNative, icon]);
   return [
-    [...native([signs, navGlyphs, marks, nameNative, Object.values(LANGUAGES).map((l) => l.glyph)]), ...PAGES[code], ...PUNCTUATION, ...(code === "zh" ? ZHUYIN : [])],
+    [...native([signs, navGlyphs, marks, nameNative, farewell.term, Object.values(LANGUAGES).map((l) => l.glyph)]), ...PAGES[code], ...PUNCTUATION, ...(code === "zh" ? ZHUYIN : [])],
     FIGURES,
     LETTERS,
     code === "ja" ? KANA : [],

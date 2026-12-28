@@ -82,6 +82,16 @@ function maxPerEntry(local: Json, remote: Json): Json {
   return out;
 }
 
+/** When each thing first happened, as local day keys: the earlier day is the one on which it did. */
+function earliestPerEntry(local: Json, remote: Json): Record<string, Json> {
+  const out: Record<string, Json> = isRecord(remote) ? { ...remote } : {};
+  for (const [key, day] of Object.entries(isRecord(local) ? local : {})) {
+    const other = out[key];
+    if (typeof day === "string" && !(typeof other === "string" && other < day)) out[key] = day;
+  }
+  return out;
+}
+
 /** Rule 4 as an explicit strategy: the server never wins this key. */
 function keepLocal(local: Json, remote: Json): Json {
   return local === undefined ? remote : local;
@@ -206,6 +216,7 @@ function mergePathProgress(local: Json, remote: Json): Json {
     out.currentUnit = remote.currentUnit;
   }
   out.unitScores = maxPerEntry(local.unitScores, remote.unitScores);
+  if (local.completedOn || remote.completedOn) out.completedOn = earliestPerEntry(local.completedOn, remote.completedOn);
   out.chapterProgress = maxPerEntry(local.chapterProgress, remote.chapterProgress);
   return out;
 }
@@ -455,9 +466,9 @@ async function failureMessage(res: Response): Promise<string> {
   } catch {
     // Non-JSON error body: the status code carries the message instead.
   }
-  if (res.status === 401) return "Session expirée — reconnecte-toi pour sauvegarder";
-  if (res.status === 413) return detail || "Données trop volumineuses pour le serveur";
-  return detail || `Sauvegarde refusée par le serveur (${res.status})`;
+  if (res.status === 401) return "Tu n’es plus connecté : ta progression reste dans ce navigateur";
+  if (res.status === 413) return detail || "Ta progression est trop volumineuse pour le serveur";
+  return detail || `Le serveur a refusé ta progression (${res.status})`;
 }
 
 // ── Session ─────────────────────────────────────────────────────────
@@ -480,17 +491,18 @@ export async function checkUser(): Promise<Account | null> {
   return (await fetchAccount()) ?? null;
 }
 
-export async function login(username: string): Promise<{ user?: Account; error?: string }> {
+/** `create`: opens the account when no one has that name. Without it, the answer is `unknown`, the name as it would be kept. */
+export async function login(username: string, create = false): Promise<{ user?: Account; error?: string; unknown?: string }> {
   try {
     const res = await fetch(`/api/auth/login`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ username }),
+      body: JSON.stringify({ username, create }),
     });
     // A failure of the server is no answer; a refusal says why.
     if (res.status >= 500) return {};
     const data = await res.json();
-    return res.ok && data.user ? { user: data.user } : { error: data.error };
+    return res.ok && data.user ? { user: data.user } : { error: data.error, unknown: data.unknown };
   } catch {
     return {};
   }
@@ -551,7 +563,7 @@ function readLocal(key: string): Json {
 
 const localMarker = (segment: LanguageSegment) => asNumber(readLocal(markerKey(segment).local)) ?? 0;
 
-const UNREACHABLE = "Serveur injoignable — progression locale seulement";
+const UNREACHABLE = "Le serveur ne répond pas : ta progression reste dans ce navigateur";
 /** Browsers drop a `keepalive` request over 64 Ko, body included. */
 const KEEPALIVE_BYTES = 60_000;
 

@@ -3,9 +3,9 @@ import PageHead from "@/components/PageHead";
 import { readSettings } from "@/lib/display";
 import { langHref, type LanguageSegment } from "@/lib/language";
 import { getPathProgress } from "@/lib/progress";
+import { nextReturn, returning } from "@/lib/schedule";
 import type { SM2Card } from "@/types";
 import NextUnit from "../NextUnit";
-import { nextReturn, returning } from "../schedule";
 
 /** A deck with no card to review: up to date, or empty. */
 export default function NothingDue({ lang, deck }: { lang: LanguageSegment; deck: SM2Card[] }) {

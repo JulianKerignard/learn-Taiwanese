@@ -3,6 +3,7 @@ import type { PathProgress, CourseUnitMeta, Chapter } from "@/types/course";
 // imports this module, and both editions' metadata weigh 20 KB gzipped. Callers
 // pass the unit and the chapters in.
 import { storageGet, storageSet, withDefaults, KEYS } from "@/lib/storage";
+import { localDayKey } from "@/lib/utils";
 
 // A logical name: storage.ts scopes it to the edition being viewed, so the two
 // parcours never share a progression.
@@ -73,6 +74,7 @@ export function completeUnit(
   if (score >= unit.requiredScore) {
     if (!progress.completedUnits.includes(unitId)) {
       progress.completedUnits.push(unitId);
+      progress.completedOn = { ...progress.completedOn, [unitId]: localDayKey(new Date()) };
     }
   }
 

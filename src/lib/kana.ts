@@ -141,6 +141,18 @@ export function kanaIdsThrough(lessons: KanaLesson[], lessonId: string): Set<str
   return new Set(lessons.slice(0, end + 1).flatMap((lesson) => lesson.kana));
 }
 
+/** The syllables of a lesson written on one line of `squares`: what the home page prints, and says. */
+export function lessonLine(lesson: KanaLesson, kana: Kana[], squares: number): string {
+  let line = "";
+  for (const id of lesson.kana) {
+    const sign = kana.find((k) => k.id === id);
+    if (!sign || sign.group === "special") continue;
+    if ([...line, ...sign.char].length > squares) break;
+    line += sign.char;
+  }
+  return line;
+}
+
 /** The kana ids a term is written with, or null if one unit is not a taught sign. */
 export function wordKanaIds(term: string, index: Map<string, Kana>): string[] | null {
   const ids: string[] = [];

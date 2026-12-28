@@ -46,6 +46,10 @@ export async function POST(request: NextRequest) {
           { status: 400 }
         );
       }
+      // A typo used to open a second, empty account: creating one is asked for.
+      if (body.create !== true) {
+        return Response.json({ error: "Aucun compte à ce nom", unknown: name }, { status: 404 });
+      }
       db.prepare("INSERT OR IGNORE INTO users (username) VALUES (?)").run(name);
       row = db
         .prepare("SELECT id, username FROM users WHERE username = ?")

@@ -21,6 +21,14 @@ export interface Sign {
   readings: string[];
 }
 
+/** A phrase of the interface in the language, with what a learner needs to read it. */
+export interface Phrase {
+  term: string;
+  reading: string;
+  romanization: string;
+  french: string;
+}
+
 /** Everything the navigation can name. One word of the language stands for each. */
 export type SignKey =
   | "path"
@@ -65,6 +73,9 @@ export interface LanguageConfig {
     topMeaning: string;
   };
 
+  /** What the home page says once the day's work is done. */
+  farewell: Phrase;
+
   /** Squares the country's schools leave blank on manuscript paper, before a title and before a paragraph. */
   manuscript: { title: number; paragraph: number };
 
@@ -87,6 +98,8 @@ export interface LanguageConfig {
     code: string;
     /** True when a higher number means a harder level (HSK), false for JLPT. */
     ascending: boolean;
+    /** What the scale is, for someone who has never heard of it. */
+    about: string;
   };
 
   /** Route segment and label of the phonology page, which differs in kind. */
@@ -103,6 +116,8 @@ export interface LanguageConfig {
   readingCourse: {
     slug: string;
     label: string;
+    /** Why it comes first, for someone who opens the site for the first time. */
+    why: string;
   } | null;
 
   /**
@@ -153,6 +168,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       top: "甲上",
       topMeaning: "la meilleure note des instituteurs taïwanais",
     },
+    farewell: { term: "明天見", reading: "ㄇㄧㄥˊ ㄊㄧㄢ ㄐㄧㄢˋ", romanization: "míngtiān jiàn", french: "À demain" },
     manuscript: { title: 4, paragraph: 2 },
     contentLang: "zh-Hant-TW",
     storagePrefix: "taiwan",
@@ -162,7 +178,11 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       speechLang: "zh-TW",
       voicePrefixes: ["zh-TW", "zh-Hant", "zh"],
     },
-    levels: { code: "HSK", ascending: true },
+    levels: {
+      code: "HSK",
+      ascending: true,
+      about: "Les niveaux suivent le HSK, l’examen officiel de mandarin : 1 est le plus simple. Taïwan a aussi le sien, le TOCFL.",
+    },
     // The slug is the route, not the label: /taiwan/tones is the URL the
     // Mandarin edition already had, and the merge must not move it.
     phonology: { slug: "tones", label: "Tons" },
@@ -203,6 +223,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       top: "hanamaru",
       topMeaning: "la fleur que les instituteurs japonais dessinent sur une copie parfaite",
     },
+    farewell: { term: "また明日", reading: "またあした", romanization: "mata ashita", french: "À demain" },
     manuscript: { title: 3, paragraph: 1 },
     contentLang: "ja",
     storagePrefix: "japon",
@@ -212,9 +233,17 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       speechLang: "ja-JP",
       voicePrefixes: ["ja-JP", "ja"],
     },
-    levels: { code: "JLPT", ascending: false },
+    levels: {
+      code: "JLPT",
+      ascending: false,
+      about: "Les niveaux suivent le JLPT, l’examen officiel de japonais : N5 est le plus simple, N1 le plus avancé.",
+    },
     phonology: { slug: "accent", label: "Accent" },
-    readingCourse: { slug: "kana", label: "Kana" },
+    readingCourse: {
+      slug: "kana",
+      label: "Kana",
+      why: "Le japonais s’écrit d’abord avec 46 signes, les hiragana. Tu en apprends cinq par leçon, avec leur son.",
+    },
     kanjiCourse: { slug: "kanji", label: "Kanji" },
     copy: {
       term: "mot",

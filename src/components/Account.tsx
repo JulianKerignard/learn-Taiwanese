@@ -17,6 +17,8 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
   const [user, setUser] = useState<{ id: number; username: string } | null>(null);
   const [open, setOpen] = useState(false);
   const [name, setName] = useState("");
+  /** The name no account has, once the server has said so. */
+  const [unknown, setUnknown] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const root = useRef<HTMLDivElement>(null);
@@ -49,7 +51,7 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
     };
   }, [open]);
 
-  async function handleLogin() {
+  async function handleLogin(create = false) {
     // The server's own rule: a two-letter account could not sign back in.
     if (name.trim().length < 2) {
       setError("2 caractères minimum");
@@ -57,13 +59,15 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
     }
     setLoading(true);
     setError("");
-    const { user: u, error: reason } = await login(name.trim());
+    const { user: u, error: reason, unknown: free } = await login(name.trim(), create);
     if (u) {
       setUser(u);
       setOpen(false);
       setName("");
       await connectAccount(u.id, true);
       window.location.reload();
+    } else if (free) {
+      setUnknown(free);
     } else {
       setError(reason ?? unreachableReason());
     }
@@ -87,12 +91,13 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
   }
 
   return (
-    <div ref={root} className="relative flex min-w-0 items-center">
+    <div ref={root} className="flex min-w-0 items-center sm:relative">
       <button
         type="button"
         onClick={() => {
           setOpen(!open);
           setError("");
+          setUnknown("");
         }}
         aria-expanded={open}
         aria-controls="account"
@@ -112,7 +117,8 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
       {open && (
         <div
           id="account"
-          className="absolute top-[calc(100%+0.5rem)] right-0 z-50 w-76 max-w-[calc(100vw-2*var(--gutter))] rounded-md border-[1.5px] border-ink bg-white p-5"
+          // Unfolds from the bar: as wide as a phone, a corner of a wider screen.
+          className="absolute top-full right-0 z-50 border-ink bg-white p-5 max-sm:left-0 max-sm:border-b-[1.5px] sm:w-84 sm:rounded-md sm:border-[1.5px]"
         >
           {user ? (
             <>
@@ -120,10 +126,27 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
               <SyncErrorDetail />
               <div className="ruled mt-3">
                 <IntentLink href={langHref(lang, "/progress")} onClick={() => setOpen(false)} className="block py-3 font-semibold hover:text-spot">
-                  Ma progression
+                  Ta progression
+                </IntentLink>
+                <IntentLink href={langHref(lang, "/progress#reglages")} onClick={() => setOpen(false)} className="block py-3 font-semibold hover:text-spot">
+                  Réglages
                 </IntentLink>
                 <button type="button" onClick={handleLogout} className="block w-full cursor-pointer py-3 text-left font-semibold hover:text-spot">
                   Se déconnecter
+                </button>
+              </div>
+            </>
+          ) : unknown ? (
+            <>
+              <p className="font-bold wrap-break-word">Aucun compte ne s’appelle « {unknown} ».</p>
+              <p className="mt-1">S’il est nouveau, crée-le : ce que tu as fait dans ce navigateur y sera enregistré.</p>
+              {error && <Refusal>{error}</Refusal>}
+              <div className="mt-4 flex flex-wrap gap-3">
+                <button type="button" autoFocus disabled={loading} onClick={() => void handleLogin(true)} className="btn-primary">
+                  {loading ? "Création…" : "Créer ce compte"}
+                </button>
+                <button type="button" onClick={() => setUnknown("")} className="btn-secondary">
+                  Corriger le nom
                 </button>
               </div>
             </>
@@ -135,7 +158,7 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
               }}
             >
               <label htmlFor="login-name" className="mb-1.5 block font-bold">
-                Ton prénom
+                Ton nom de compte
               </label>
               <input
                 id="login-name"
@@ -151,11 +174,11 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
               />
               {error && <Refusal id="login-error">{error}</Refusal>}
               <button type="submit" disabled={loading} className="btn-primary mt-3 w-full">
-                {loading ? "Connexion…" : "Retrouver ma progression"}
+                {loading ? "Connexion…" : "Me connecter"}
               </button>
               <p id="login-help" className="mt-3 text-sm text-soft">
-                Un nouveau prénom crée un compte. Il n’y a pas de mot de passe : quiconque connaît ce prénom peut ouvrir le
-                compte.
+                Pour retrouver ta progression sur tous tes appareils. Pas encore de compte ? Choisis un nom. Il n’y a pas de mot
+                de passe : quiconque connaît ce nom peut ouvrir le compte.
               </p>
             </form>
           )}

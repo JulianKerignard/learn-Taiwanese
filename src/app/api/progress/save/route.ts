@@ -144,6 +144,6 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     if (error instanceof TooLarge) return Response.json({ error: error.message }, { status: 413 });
     console.error("Save error:", error);
-    return Response.json({ error: "Erreur sauvegarde" }, { status: 500 });
+    return Response.json({ error: "Le serveur n’a pas pu enregistrer ta progression" }, { status: 500 });
   }
 }

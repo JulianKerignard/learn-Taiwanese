@@ -4,6 +4,7 @@ import type { LanguageConfig } from "@/lib/language";
 import { localDayKey, shiftedDayKey } from "@/lib/utils";
 
 const WEEKDAYS = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"];
+const MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
 
 /**
  * One square per day, stamped when the learner studied: the attendance card a
@@ -61,7 +62,15 @@ export default function StampCard({
                         <span className="sr-only">{Number(day.slice(8))}, étudié</span>
                       </>
                     ) : (
-                      day && Number(day.slice(8))
+                      day && (
+                        <span className="text-center leading-tight">
+                          {Number(day.slice(8))}
+                          {/* Where the card begins, and where a month does. */}
+                          {((week === 0 && i === 0) || day.endsWith("-01")) && (
+                            <span className="block text-xs">{MONTHS[Number(day.slice(5, 7)) - 1]}</span>
+                          )}
+                        </span>
+                      )
                     )}
                   </span>
                 </td>

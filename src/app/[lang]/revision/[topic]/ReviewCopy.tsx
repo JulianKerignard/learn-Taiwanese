@@ -6,10 +6,10 @@ import RubyText from "@/components/RubyText";
 import { cardSegments, readSettings, usesFurigana } from "@/lib/display";
 import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageConfig, type LanguageSegment } from "@/lib/language";
+import { nextReturn, returning, when } from "@/lib/schedule";
 import { getCards } from "@/lib/storage";
 import { formatDuration } from "@/lib/utils";
 import type { SM2Card } from "@/types";
-import { nextReturn, returning, when } from "../schedule";
 import type { Review } from "./useReview";
 
 /** Waited three weeks or more: known for good, as far as a card can tell. */

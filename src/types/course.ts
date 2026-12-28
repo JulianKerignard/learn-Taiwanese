@@ -89,5 +89,7 @@ export interface PathProgress {
   completedUnits: string[];
   unitScores: Record<string, number>;
   currentUnit: string;
+  /** The local day each unit was first passed. Units passed before this was kept have none. */
+  completedOn?: Record<string, string>;
   chapterProgress: Record<number, number>;
 }

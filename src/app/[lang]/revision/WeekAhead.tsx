@@ -3,7 +3,7 @@ import IntentLink from "@/components/IntentLink";
 import { Stamp } from "@/components/RedPen";
 import { count, longDay } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import type { ComingDay } from "./schedule";
+import type { ComingDay } from "@/lib/schedule";
 
 /** How many cards come back each day of the week: what missing a day costs. */
 export default function WeekAhead({

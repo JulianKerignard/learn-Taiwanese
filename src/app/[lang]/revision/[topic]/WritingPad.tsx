@@ -42,7 +42,7 @@ export default function WritingPad({ text, corrected, onStroke }: { text: string
 
   return (
     <div className="relative w-fit max-w-full">
-      <Squares text={text} lang={contentLang} blank={!corrected} size="9rem" className="w-[calc(100vw-2*var(--gutter))] max-w-xl text-spot/55" />
+      <Squares text={text} lang={contentLang} blank={!corrected} size="9rem" className="w-[calc(100vw-2*var(--gutter))] max-w-xl text-[color-mix(in_srgb,var(--spot)_55%,white)]" />
       <canvas
         aria-hidden="true"
         className={cn("absolute inset-0 size-full touch-none", corrected ? "pointer-events-none" : "cursor-crosshair")}

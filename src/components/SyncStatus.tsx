@@ -19,13 +19,13 @@ export default function SyncStatus() {
   if (state.status === "idle") return null;
 
   const failed = state.status === "error";
-  const label = failed ? "Non sauvegardé" : state.status === "syncing" ? "Sauvegarde…" : "Progression sauvegardée";
+  const label = failed ? "Non enregistré" : state.status === "syncing" ? "Enregistrement…" : "Progression enregistrée";
   return (
     <span
       role="status"
       aria-live="polite"
       data-failed={failed || undefined}
-      title={failed ? (state.message ?? "La progression n'est plus sauvegardée sur le serveur") : label}
+      title={failed ? (state.message ?? "Ta progression n’est plus enregistrée sur le serveur") : label}
       className={cn("flex items-center text-xs", failed ? "text-right font-bold text-pen sm:whitespace-nowrap" : "shrink-0 text-ok")}
     >
       {failed ? label : <span className="sr-only">{label}</span>}
@@ -43,7 +43,7 @@ export function SyncErrorDetail() {
   if (state.status !== "error") return null;
   return (
     <p className="mt-1 text-sm">
-      {state.message ?? "La progression n'est plus sauvegardée sur le serveur"}.{" "}
+      {state.message ?? "Ta progression n’est plus enregistrée sur le serveur"}.{" "}
       <button type="button" onClick={() => void syncDown()} className="link">
         Réessayer
       </button>

@@ -38,6 +38,6 @@ export async function GET(request: Request) {
     });
   } catch (error) {
     console.error("Load error:", error);
-    return Response.json({ error: "Erreur chargement" }, { status: 500 });
+    return Response.json({ error: "Le serveur n’a pas pu lire ta progression" }, { status: 500 });
   }
 }

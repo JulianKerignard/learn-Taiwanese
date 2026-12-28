@@ -1,5 +1,5 @@
 import { isDue, isNewCard, newCardsLeftToday } from "@/lib/cards";
-import { count, longDay } from "@/lib/french";
+import { count, duration, longDay } from "@/lib/french";
 import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import type { SM2Card } from "@/types";
 
@@ -68,4 +68,15 @@ export function returning({ at, cards }: Return): string {
     return cards > 1 ? `${some} reviennent aujourd’hui à partir de ${when(at).slice(2)}.` : `${some} revient aujourd’hui ${when(at)}.`;
   }
   return `${some} ${cards > 1 ? "t’attendent" : "t’attend"} ${when(at)}.`;
+}
+
+/** "5 minutes de révision". */
+export const reviewTitle = (minutes: number): string =>
+  `${minutes < 60 ? count(minutes, "minute") : duration(minutes)} de révision`;
+
+/** What the sitting is made of. The button below gives the total. */
+export function composition(back: number, fresh: number): string {
+  if (fresh === 0) return "Des mots que tu allais oublier.";
+  if (back === 0) return "Des mots que tu n’as encore jamais vus en révision.";
+  return `${count(back, "carte")} que tu allais oublier et ${count(fresh, "nouvelle")}.`;
 }

@@ -201,7 +201,9 @@ today, and a stable order lets position become a cue.
 
 A card never graded is new, not due, whatever its `nextReview` says. The quota is counted over
 the whole store, never inside one topic, and the "à réviser" counts (`countToReview()`) are what
-a session would serve: cards owed, plus the new ones the quota still allows.
+a session would serve: cards owed, plus the new ones the quota still allows. `src/lib/schedule.ts` turns
+those counts into words (the week ahead, "5 minutes de révision", "17 cartes, dont 10 nouvelles"),
+so the home page, the review page and the end of a sitting never disagree.
 
 A sitting (`revision/[topic]/`, its plan in `src/lib/review.ts`, pure but for `recordAnswer()`):
 `planSitting()` shows a new word before asking it, four screens later. A card owed again within
@@ -273,6 +275,8 @@ decorative.
 
 Login looks an account up **before** validating the character set, so an account created under the
 older, laxer rules (a space, an apostrophe) can still sign in; the stricter rules apply to new names.
+A name nobody has gets a 404 with `unknown`, and an account only with `create: true`, once the
+learner has confirmed: a typo used to open a second, empty account.
 
 API routes: `/api/auth/{login,logout,me}`, `/api/progress/{load,save}`, `/api/users`.
 SQLite stores users and their synced data in `src/lib/db.ts`.
@@ -295,6 +299,12 @@ the cover of a test keeps its navigation.
 The home page is prerendered as a first visit. An inline script in the root layout sets
 `data-returning` on `<html>` when the edition has stored data, and `.until-ready` keeps the first
 visitor's texts invisible until the learner's own state has been read.
+
+`src/app/[lang]/today.ts` (pure) decides what the home page proposes: `planToday()` lists the
+day's steps in one fixed order (review, kana session, unit, a text to read "en plus") and the
+first one left makes the headline, with the page's only primary button. What is done today stays
+in the list, circled. `PathProgress.completedOn` (local day per unit) is how it knows that a unit
+was finished today.
 
 ### Types
 

@@ -99,9 +99,12 @@ async function extractChineseTexts() {
   // `w(term, …)`), which no regex reads reliably: the module itself is loaded.
   const kanaFile = join(ROOT, `src/data/${LANG}/kana.ts`);
   if (existsSync(kanaFile)) {
-    const { kana, kanaWords } = await import(`../src/data/${LANG}/kana.ts`);
+    const { kana, kanaLessons, kanaWords } = await import(`../src/data/${LANG}/kana.ts`);
     kana.forEach((k) => add(texts, k.char));
     kanaWords.forEach((w) => add(texts, w.term));
+    // The line of signs to learn next, said in one go on the home page.
+    const { lessonLine } = await import("../src/lib/kana.ts");
+    kanaLessons.forEach((lesson) => add(texts, lessonLine(lesson, kana, 5)));
   }
 
   // The accent page also says each word with が after it: a voice that falls
@@ -116,6 +119,9 @@ async function extractChineseTexts() {
   const { funFacts } = await import(`../src/data/${LANG}/funfacts.ts`);
   const { parseFactWord } = await import("../src/lib/fact-word.ts");
   funFacts.forEach((fact) => fact.native && add(texts, parseFactWord(fact.native).spoken));
+
+  const { LANGUAGES } = await import("../src/lib/language.ts");
+  Object.values(LANGUAGES).forEach((l) => l.code === LANG && add(texts, l.farewell.term));
 
   (EXTRAS[LANG] ?? []).forEach((text) => add(texts, text));
 

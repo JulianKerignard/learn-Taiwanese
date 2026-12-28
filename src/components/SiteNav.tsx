@@ -80,7 +80,7 @@ export function TabBar({ lang }: { lang: LanguageSegment }) {
               href={langHref(lang, family.path)}
               aria-current={family === current ? "page" : undefined}
               className={cn(
-                "flex min-h-16 flex-col items-center justify-center gap-1 text-[0.75rem] leading-none font-semibold",
+                "flex min-h-16 flex-col items-center justify-center gap-1 text-xs leading-none font-semibold",
                 family === current ? "text-ink" : "text-soft"
               )}
             >
@@ -102,16 +102,32 @@ export function TabBar({ lang }: { lang: LanguageSegment }) {
   );
 }
 
-/** Everything the site holds, at the end of each page. */
+/**
+ * The end of each page: everything the site holds, or, above a tab bar that
+ * already leads there, only what the bar leaves out.
+ */
 export function Contents({ lang }: { lang: LanguageSegment }) {
   const all = families(lang);
   const alone = all.filter((family) => family.sections.length === 0);
   const link = "tap-target block w-fit py-1.5 hover:text-spot hover:underline hover:underline-offset-4";
   return (
     <footer className="site-contents border-t border-rule bg-wash pb-(--bar)">
+      <nav aria-label="Autres pages" className="flex flex-wrap gap-x-7 px-(--gutter) py-5 lg:hidden">
+        <IntentLink href={langHref(lang, "/progress")} className={link}>
+          Progression
+        </IntentLink>
+        <IntentLink href={langHref(lang, "/progress#reglages")} className={link}>
+          Réglages
+        </IntentLink>
+        {LANGUAGE_SEGMENTS.filter((segment) => segment !== lang).map((segment) => (
+          <IntentLink key={segment} href={langHref(segment)} className={link}>
+            {LANGUAGES[segment].name}
+          </IntentLink>
+        ))}
+      </nav>
       <nav
         aria-label="Sommaire"
-        className="mx-auto grid max-w-[calc(70rem+2*var(--gutter))] grid-cols-2 gap-x-6 gap-y-8 px-(--gutter) py-10 md:grid-cols-4"
+        className="mx-auto hidden max-w-[calc(70rem+2*var(--gutter))] grid-cols-4 gap-x-6 gap-y-8 px-(--gutter) py-10 lg:grid"
       >
         {all
           .filter((family) => family.sections.length > 0)
