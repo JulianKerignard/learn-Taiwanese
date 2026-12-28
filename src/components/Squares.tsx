@@ -57,7 +57,8 @@ export default function Squares({
       <span className="sr-only">{blank ? `${chars.length} cases vides` : text}</span>
       <span
         aria-hidden="true"
-        className="inline-flex flex-col"
+        // On the baseline, empty squares would stand lower than written ones.
+        className="inline-flex flex-col align-top"
         style={{ "--n": perLine, "--size": size } as CSSProperties}
       >
         {annotated && (

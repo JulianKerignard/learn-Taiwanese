@@ -88,7 +88,8 @@ export default function AudioButton({ text, rate = 0.85, size = "md", className 
         createPortal(
           <p
             role="alert"
-            className="fixed inset-x-4 bottom-[calc(var(--bar)+1.5rem)] z-[110] mx-auto w-fit rounded-md bg-ink px-4 py-3 text-center text-sm font-semibold text-white"
+            // On a phone, above the action pinned under the thumb.
+            className="fixed inset-x-4 bottom-[calc(var(--bar)+1.5rem)] max-md:bottom-[calc(var(--bar)+5.5rem)] z-[110] mx-auto w-fit rounded-md bg-ink px-4 py-3 text-center text-sm font-semibold text-white"
           >
             Son indisponible. Vérifie ta connexion, puis réessaie.
           </p>,
