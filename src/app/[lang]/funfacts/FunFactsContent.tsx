@@ -1,19 +1,23 @@
 "use client";
 
-import { useState, useRef, useCallback, useMemo } from "react";
+import { useRef, useState } from "react";
+import Mixed from "@/components/Mixed";
+import PageHead from "@/components/PageHead";
+import { Thumb } from "@/components/Question";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, type LanguageSegment } from "@/lib/language";
-import { layOutEverything, SKIP_OFFSCREEN } from "@/lib/offscreen";
-import { Sparkles, Shuffle } from "lucide-react";
+import type { LanguageSegment } from "@/lib/language";
+import { useClientState } from "@/lib/use-client-state";
+import { useHashView } from "@/lib/use-hash-view";
+import FactIndex from "./FactIndex";
+import FactWord from "./FactWord";
 
 /**
  * One anecdote, as both corpora expose it. `category` is a plain string here:
- * the two editions define different sets of them — Taipei and nature on one
- * side, écriture and histoire on the other — so nothing may enumerate them.
+ * the two editions define different sets of them (Taipei and nature on one
+ * side, écriture and histoire on the other), so nothing may enumerate them.
  */
 export interface FunFactView {
   id: string;
-  emoji: string;
   title: string;
   text: string;
   native?: string;
@@ -24,27 +28,21 @@ export interface FunFactView {
 export interface FunFactCategoryView {
   key: string;
   label: string;
-  emoji: string;
 }
 
 /**
- * Card and badge tints, assigned by the category's rank in its edition's own
- * list rather than by its name. A palette keyed by name would have to know both
- * editions' categories, and would leave a third one colourless.
+ * The page of the day, the same until midnight. The stride is a prime: every
+ * anecdote has its day before one comes back, and two days running are far
+ * apart in a list that goes by category.
  */
-const PALETTE = [
-  { card: "bg-blue-50 border-blue-200", badge: "bg-blue-100 text-blue-700 border-blue-200" },
-  { card: "bg-purple-50 border-purple-200", badge: "bg-purple-100 text-purple-700 border-purple-200" },
-  { card: "bg-amber-50 border-amber-200", badge: "bg-amber-100 text-amber-700 border-amber-200" },
-  { card: "bg-rose-50 border-rose-200", badge: "bg-rose-100 text-rose-700 border-rose-200" },
-  { card: "bg-emerald-50 border-emerald-200", badge: "bg-emerald-100 text-emerald-700 border-emerald-200" },
-  { card: "bg-orange-50 border-orange-200", badge: "bg-orange-100 text-orange-700 border-orange-200" },
-  { card: "bg-cyan-50 border-cyan-200", badge: "bg-cyan-100 text-cyan-700 border-cyan-200" },
-  { card: "bg-stone-50 border-stone-200", badge: "bg-stone-100 text-stone-700 border-stone-200" },
-];
+function today(facts: readonly FunFactView[]) {
+  const now = new Date();
+  const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000;
+  const date = now.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  return { fact: facts[(day * 1009) % facts.length], date: date.replace(/\b1 /, "1er ") };
+}
 
-const NEUTRAL = PALETTE[PALETTE.length - 1];
-
+/** An almanac: the page of the day, then any other. */
 export default function FunFactsContent({
   lang,
   funFacts,
@@ -54,149 +52,76 @@ export default function FunFactsContent({
   funFacts: readonly FunFactView[];
   categories: readonly FunFactCategoryView[];
 }) {
-  const [activeCategory, setActiveCategory] = useState<string | null>(null);
-  const [highlightedId, setHighlightedId] = useState<string | null>(null);
-  const cardRefs = useRef<Record<string, HTMLDivElement | null>>({});
+  const [{ fact: ofTheDay, date }, , ready] = useClientState(() => today(funFacts), { fact: funFacts[0], date: "" });
+  const [hash, open] = useHashView();
+  const [category, setCategory] = useState<string | null>(null);
+  const [read, setRead] = useState<string[]>([]);
+  const page = useRef<HTMLElement>(null);
 
-  const language = LANGUAGES[lang];
+  const fact = funFacts.find((f) => f.id === hash) ?? ofTheDay;
 
-  const colorOf = useMemo(() => {
-    const byKey = new Map(
-      categories.map((cat, i) => [cat.key, PALETTE[i % PALETTE.length]])
-    );
-    return (key: string) => byKey.get(key) ?? NEUTRAL;
-  }, [categories]);
+  function show(id: string) {
+    const start = page.current!.getBoundingClientRect().top + window.scrollY - 16;
+    const position = Math.min(window.scrollY, start);
+    setRead([...read, fact.id]);
+    // Goes back to the top of the window. The reader who had scrolled down to
+    // the anecdote finds the next one in its place.
+    open(id);
+    window.scrollTo(0, position);
+  }
 
-  const labelOf = useMemo(() => {
-    const byKey = new Map(categories.map((cat) => [cat.key, cat.label]));
-    return (key: string) => byKey.get(key) ?? key;
-  }, [categories]);
-
-  const filtered = activeCategory
-    ? funFacts.filter((f) => f.category === activeCategory)
-    : funFacts;
-
-  const handleRandom = useCallback(() => {
-    const pool = activeCategory
-      ? funFacts.filter((f) => f.category === activeCategory)
-      : funFacts;
-    if (pool.length === 0) return;
-    const pick = pool[Math.floor(Math.random() * pool.length)];
-    setHighlightedId(pick.id);
-    const el = cardRefs.current[pick.id];
-    if (el) {
-      layOutEverything();
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-    setTimeout(() => setHighlightedId(null), 2000);
-  }, [activeCategory, funFacts]);
+  function another() {
+    const pool = funFacts.filter((f) => f.id !== fact.id && (!category || f.category === category));
+    const unread = pool.filter((f) => !read.includes(f.id));
+    // All read: they start again.
+    const from = unread.length ? unread : pool;
+    show(from[Math.floor(Math.random() * from.length)].id);
+  }
 
   return (
-    <div className="space-y-8">
-      {/* Header */}
-      <div>
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
-            <Sparkles className="text-primary" size={22} />
-          </div>
-          <div>
-            <h1 className="text-display font-bold text-stone-900">
-              Fun Facts
-            </h1>
-            <p className="text-sm text-stone-500">
-              Des anecdotes pour briller en société
-            </p>
-          </div>
+    <>
+      <PageHead lang={lang} title="Anecdotes" sign="funfacts">
+        <p>Une par jour, ou les {funFacts.length} d’affilée.</p>
+      </PageHead>
+      <div className="page grid gap-x-12 gap-y-10 max-md:pb-40 md:grid-cols-[17rem_1fr]">
+        <div className="flex flex-col gap-8 max-md:order-last">
+          <Thumb>
+            <button type="button" onClick={another} className="btn-primary w-full">
+              {category ? "Une autre de cette rubrique" : "Une autre anecdote"}
+            </button>
+          </Thumb>
+          <FactIndex
+            facts={funFacts}
+            categories={categories}
+            category={category}
+            current={ready ? fact.id : undefined}
+            onCategory={setCategory}
+            onOpen={(id) => {
+              show(id);
+              page.current?.focus({ preventScroll: true });
+            }}
+          />
         </div>
+        {/* The prerender knows neither the day nor the address: it only holds the place. */}
+        <article ref={page} tabIndex={-1} className={cn("min-w-0 focus-visible:outline-none", !ready && "invisible")}>
+          <p className="mb-6 flex justify-between gap-4 border-b border-rule pb-2 text-sm text-soft">
+            <span>{categories.find((c) => c.key === fact.category)?.label}</span>
+            <span className="tabular-nums">
+              {fact === ofTheDay ? `L’anecdote du ${date}` : `${funFacts.indexOf(fact) + 1} / ${funFacts.length}`}
+            </span>
+          </p>
+          {fact.native && <FactWord lang={lang} native={fact.native} romanization={fact.romanization} />}
+          <h2 className="mt-6 max-w-[26ch] text-2xl text-balance md:text-3xl">
+            <Mixed>{fact.title}</Mixed>
+          </h2>
+          <p className="mt-4 max-w-[60ch] md:text-lg md:leading-relaxed">
+            <Mixed>{fact.text}</Mixed>
+          </p>
+        </article>
+        <p role="status" className="sr-only">
+          {read.length > 0 && fact.title}
+        </p>
       </div>
-
-      {/* Filters + Counter + Random */}
-      <div className="flex flex-wrap items-center gap-2">
-        <button
-          onClick={() => setActiveCategory(null)}
-          className={cn(
-            "badge border transition-colors",
-            activeCategory === null
-              ? "border-primary bg-primary/10 text-primary-dark"
-              : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
-          )}
-        >
-          Tous
-        </button>
-        {categories.map((cat) => (
-          <button
-            key={cat.key}
-            onClick={() =>
-              setActiveCategory(activeCategory === cat.key ? null : cat.key)
-            }
-            className={cn(
-              "badge border transition-colors",
-              activeCategory === cat.key
-                ? colorOf(cat.key).badge
-                : "border-stone-200 bg-white text-stone-500 hover:border-stone-300"
-            )}
-          >
-            {cat.emoji} {cat.label}
-          </button>
-        ))}
-
-        <div className="flex w-full items-center gap-3 sm:w-auto sm:ml-auto">
-          <span className="text-xs text-stone-400">
-            {filtered.length} / {funFacts.length} faits
-          </span>
-          <button
-            onClick={handleRandom}
-            className="flex min-h-10 items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-sm font-medium text-stone-600 transition-colors hover:border-primary hover:text-primary"
-          >
-            <Shuffle size={14} />
-            Fait aléatoire
-          </button>
-        </div>
-      </div>
-
-      {/* Grid */}
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((fact) => (
-          <div
-            key={fact.id}
-            ref={(el) => { cardRefs.current[fact.id] = el; }}
-            className={cn(
-              SKIP_OFFSCREEN,
-              "rounded-xl border p-5 transition-all duration-300 [--offscreen-size:19rem]",
-              colorOf(fact.category).card,
-              highlightedId === fact.id && "ring-2 ring-primary ring-offset-2 scale-[1.02]"
-            )}
-          >
-            <div className="flex items-start justify-between">
-              <span className="text-3xl">{fact.emoji}</span>
-              <span
-                className={cn(
-                  "badge border text-[10px]",
-                  colorOf(fact.category).badge
-                )}
-              >
-                {labelOf(fact.category)}
-              </span>
-            </div>
-            <h3 className="mt-3 text-base font-bold text-stone-900">
-              {fact.title}
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-stone-700">
-              {fact.text}
-            </p>
-            {fact.native && (
-              <div className="mt-3 inline-flex items-center gap-2 rounded-lg border border-stone-200 bg-white/60 px-3 py-1.5">
-                <span className="chinese text-lg font-bold text-stone-900" lang={language.contentLang}>
-                  {fact.native}
-                </span>
-                {fact.romanization && (
-                  <span className="text-xs text-stone-500">{fact.romanization}</span>
-                )}
-              </div>
-            )}
-          </div>
-        ))}
-      </div>
-    </div>
+    </>
   );
 }

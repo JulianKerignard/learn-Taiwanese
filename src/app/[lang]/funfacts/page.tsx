@@ -10,7 +10,7 @@ export async function generateMetadata({
   params: Promise<{ lang: string }>;
 }): Promise<Metadata> {
   const language = getLanguage((await params).lang);
-  return language ? { title: `Fun Facts — ${language.name}` } : {};
+  return language ? { title: `Anecdotes — ${language.name}` } : {};
 }
 
 export default async function FunFactsPage({
