@@ -3,9 +3,11 @@
 import { useEffect } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
+import { Cross } from "@/components/RedPen";
 import { DEFAULT_LANGUAGE, isLanguageSegment, langHref } from "@/lib/language";
+import SpoiltPage from "./SpoiltPage";
 
-/** A page that crashed. The navbar survives it; answers already given are in localStorage. */
+/** A page that crashed. The navigation survives it; answers already given are in localStorage. */
 export default function ErrorPage({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
   const { lang } = useParams<{ lang: string }>();
   const segment = isLanguageSegment(lang) ? lang : DEFAULT_LANGUAGE;
@@ -15,19 +17,30 @@ export default function ErrorPage({ error, reset }: { error: Error & { digest?: 
   }, [error]);
 
   return (
-    <div role="alert" className="flex flex-col items-center gap-4 py-16 text-center">
-      <h1 className="text-display font-bold text-stone-900">Cette page a planté</h1>
-      <p className="max-w-md text-stone-600">
-        L&apos;erreur vient de l&apos;application, pas de toi. Ta progression enregistrée n&apos;est pas touchée.
-      </p>
-      <div className="flex flex-wrap justify-center gap-3">
-        <button type="button" onClick={reset} className="btn-primary">
-          Réessayer
-        </button>
-        <Link href={langHref(segment)} className="btn-secondary">
-          Accueil
-        </Link>
-      </div>
+    <div role="alert">
+      <SpoiltPage
+        lang={segment}
+        title="Cette page a planté"
+        corrected={(char) => (
+          <>
+            {char}
+            <Cross className="absolute inset-0 m-auto size-[84%] stroke-1 text-pen" />
+          </>
+        )}
+      >
+        <p className="text-pretty">
+          L’erreur vient de l’application, pas de toi. Ta progression s’enregistre à chaque réponse{"\u00a0"}: au pire, la séance en cours est à
+          refaire.
+        </p>
+        <p className="mt-6 flex flex-wrap gap-3">
+          <button type="button" onClick={reset} className="btn-primary">
+            Réessayer
+          </button>
+          <Link href={langHref(segment)} className="btn-secondary">
+            Aller à l’accueil
+          </Link>
+        </p>
+      </SpoiltPage>
     </div>
   );
 }

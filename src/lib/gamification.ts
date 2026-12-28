@@ -95,22 +95,22 @@ export function calculateXP(
   };
 }
 
-// Achievement definitions
-const ACHIEVEMENT_DEFS: Omit<Achievement, "unlockedAt">[] = [
+/** What can be earned, in the order it is shown. Named at the end of a session and on the progress page. */
+export const ACHIEVEMENT_DEFS: Omit<Achievement, "unlockedAt">[] = [
   { id: "first_char", name: "Premier pas", description: "Apprendre son premier {term}", icon: "sparkles", condition: "characters_1" },
   { id: "char_10", name: "Débutant", description: "Apprendre 10 {terms}", icon: "book", condition: "characters_10" },
   { id: "char_50", name: "Apprenti", description: "Apprendre 50 {terms}", icon: "trophy", condition: "characters_50" },
   { id: "char_100", name: "Centurion", description: "Apprendre 100 {terms}", icon: "star", condition: "characters_100" },
   { id: "char_500", name: "Érudit", description: "Apprendre 500 {terms}", icon: "crown", condition: "characters_500" },
-  { id: "streak_7", name: "Semaine parfaite", description: "Streak de 7 jours", icon: "flame", condition: "streak_7" },
-  { id: "streak_30", name: "Mois dédié", description: "Streak de 30 jours", icon: "flame", condition: "streak_30" },
-  { id: "streak_100", name: "Centenaire", description: "Streak de 100 jours", icon: "flame", condition: "streak_100" },
+  { id: "streak_7", name: "Semaine parfaite", description: "7 jours d’affilée", icon: "flame", condition: "streak_7" },
+  { id: "streak_30", name: "Mois dédié", description: "30 jours d’affilée", icon: "flame", condition: "streak_30" },
+  { id: "streak_100", name: "Centenaire", description: "100 jours d’affilée", icon: "flame", condition: "streak_100" },
   { id: "level_5", name: "Niveau 5", description: "Atteindre le niveau 5", icon: "zap", condition: "level_5" },
   { id: "level_10", name: "Niveau 10", description: "Atteindre le niveau 10", icon: "zap", condition: "level_10" },
   { id: "level_20", name: "Niveau 20", description: "Atteindre le niveau 20", icon: "zap", condition: "level_20" },
-  { id: "review_100", name: "Reviseur", description: "100 revisions au total", icon: "repeat", condition: "reviews_100" },
-  { id: "review_1000", name: "Marathonien", description: "1000 revisions au total", icon: "repeat", condition: "reviews_1000" },
-  { id: "perfect_session", name: "Sans faute", description: "Session parfaite (tout Good ou Easy)", icon: "check-circle", condition: "perfect_session" },
+  { id: "review_100", name: "Réviseur", description: "100 cartes révisées", icon: "repeat", condition: "reviews_100" },
+  { id: "review_1000", name: "Marathonien", description: "1\u00a0000 cartes révisées", icon: "repeat", condition: "reviews_1000" },
+  { id: "perfect_session", name: "Sans faute", description: "Une révision où chaque carte est sue", icon: "check-circle", condition: "perfect_session" },
 ];
 
 /** An edition teaches caractères or mots; the badges have to say which. */
