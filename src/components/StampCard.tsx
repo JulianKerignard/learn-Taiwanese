@@ -47,6 +47,7 @@ export default function StampCard({
               return (
                 <td
                   key={i}
+                  aria-current={day && day === today ? "date" : undefined}
                   className={cn(
                     "border border-rule p-0 text-sm tabular-nums",
                     offset > 0 ? "text-rule" : "text-soft",

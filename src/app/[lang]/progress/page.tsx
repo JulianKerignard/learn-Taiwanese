@@ -50,7 +50,7 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
     .flatMap((id) => getUnitById(id)?.vocabulary ?? [])
     .find(({ term }) => TWO_CHARACTERS.test(term));
   const sample: SampleWord | null = word
-    ? { term: word.term, reading: word.reading, romanization: word.romanization, segments: word.segments }
+    ? { term: word.term, reading: word.reading, romanization: word.romanization }
     : null;
 
   return <ProgressContent lang={language.segment} course={course} sample={sample} />;

@@ -21,7 +21,7 @@ import {
 import type { LanguageConfig } from "@/lib/language";
 import { saveSettings } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
-import type { Segment, UserSettings } from "@/types";
+import type { UserSettings } from "@/types";
 import type { KanaProgress } from "@/types/kana";
 
 /** A word of the course, to show what an annotation looks like. */
@@ -29,7 +29,6 @@ export interface SampleWord {
   term: string;
   reading: string;
   romanization: string;
-  segments?: Segment[];
 }
 
 const NOTHING_READ: { settings: UserSettings; kana: KanaProgress } = {

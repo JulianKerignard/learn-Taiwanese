@@ -85,7 +85,7 @@ function DeckRow({ lang, deck, numbered }: { lang: LanguageSegment; deck: Deck; 
       note={
         <span className="flex flex-wrap items-center gap-x-3">
           <span aria-hidden="true" className="max-md:hidden">
-            <Tally value={mature} max={total} label="" className={total > 60 ? "w-72" : undefined} />
+            <Tally value={mature} max={total} className={total > 60 ? "w-72" : undefined} />
           </span>
           {unseen === total ? count(total, "carte jamais vue", "cartes jamais vues") : `${count(mature, "acquise")} sur ${total}`}
           {unseen > 0 && unseen < total && `, ${count(unseen, "jamais vue", "jamais vues")}`}
