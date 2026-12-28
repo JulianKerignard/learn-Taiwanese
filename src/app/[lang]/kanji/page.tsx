@@ -21,7 +21,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: getLanguage(lang)?.kanjiCourse?.label };
+  const course = getLanguage(lang)?.kanjiCourse;
+  if (!course) notFound();
+  return { title: course.label };
 }
 
 /** Examples per kanji: enough to see its readings at work, few enough to stay compact. */

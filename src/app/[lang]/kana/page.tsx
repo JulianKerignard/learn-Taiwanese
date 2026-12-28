@@ -16,7 +16,9 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: getLanguage(lang)?.readingCourse?.label };
+  const course = getLanguage(lang)?.readingCourse;
+  if (!course) notFound();
+  return { title: course.label };
 }
 
 export default async function KanaPage({ params }: { params: Promise<{ lang: string }> }) {
