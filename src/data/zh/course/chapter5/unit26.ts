@@ -90,7 +90,7 @@ export const unit26: CourseUnit = {
         {
           type: "warning",
           content:
-            "Les tons ne sont pas optionnels. Même si les Taiwanais sont patients, un mauvais ton peut créer de vrais malentendus : 買 (mǎi³, acheter) vs 賣 (mài⁴, vendre), 問 (wèn⁴, demander) vs 吻 (wěn³, embrasser).",
+            "Les tons ne sont pas optionnels. Même si les Taïwanais sont patients, un mauvais ton peut créer de vrais malentendus : 買 (mǎi³, acheter) vs 賣 (mài⁴, vendre), 問 (wèn⁴, demander) vs 吻 (wěn³, embrasser).",
         },
       ],
     },
@@ -116,22 +116,22 @@ export const unit26: CourseUnit = {
         {
           type: "tip",
           content:
-            "Vous voyez ? Même trier les tons est un exercice difficile. C'est normal. L'important est de PRATIQUER : écoutez des Taiwanais sur YouTube (志祺七七, 阿滴英文) et imitez leur rythme. Ne cherchez pas la perfection ton par ton — cherchez le flux naturel.",
+            "Vous voyez ? Même trier les tons est un exercice difficile. C'est normal. L'important est de PRATIQUER : écoutez des Taïwanais sur YouTube (志祺七七, 阿滴英文) et imitez leur rythme. Ne cherchez pas la perfection ton par ton — cherchez le flux naturel.",
         },
         {
           type: "text",
           content:
-            "Le mandarin taiwanais a une prosodie distinctive : plus douce, plus mélodique, moins 'coupante' que le mandarin de Pékin. Les tons 3 sont souvent prononcés très bas sans remontée (半三聲 half-third). Le ton 2 est parfois plus plat qu'en mandarin standard. Le rythme général est plus lent et plus 'chantant'. Pour sonner naturel à Taiwan, ne prononcez pas les tons de manière trop marquée — l'exagération sonne 'continental' (大陸腔).",
+            "Le mandarin taïwanais a une prosodie distinctive : plus douce, plus mélodique, moins 'coupante' que le mandarin de Pékin. Les tons 3 sont souvent prononcés très bas sans remontée (半三聲 half-third). Le ton 2 est parfois plus plat qu'en mandarin standard. Le rythme général est plus lent et plus 'chantant'. Pour sonner naturel à Taïwan, ne prononcez pas les tons de manière trop marquée — l'exagération sonne 'continental' (大陸腔).",
         },
         {
           type: "text",
           content:
-            "Exercice avancé — les tons dans les phrases longues : dans une phrase de 10+ syllabes, les tons individuels se 'compressent'. Le ton 1 reste haut mais moins intense. Les tons 2 et 3 se neutralisent dans les syllabes non-accentuées. Seul le dernier mot de chaque groupe rythmique garde son ton plein. Écoutez un podcast taiwanais et essayez de suivre le contour tonal : vous remarquerez que ça ne ressemble PAS à des tons isolés enchaînés.",
+            "Exercice avancé — les tons dans les phrases longues : dans une phrase de 10+ syllabes, les tons individuels se 'compressent'. Le ton 1 reste haut mais moins intense. Les tons 2 et 3 se neutralisent dans les syllabes non-accentuées. Seul le dernier mot de chaque groupe rythmique garde son ton plein. Écoutez un podcast taïwanais et essayez de suivre le contour tonal : vous remarquerez que ça ne ressemble PAS à des tons isolés enchaînés.",
         },
         {
           type: "text",
           content:
-            "Astuce finale : les podcasts et YouTube sont vos meilleurs alliés pour les tons. Recommandations taiwanaises :\n- 志祺七七 (Shasha77) : actualité, rythme naturel\n- 阿滴英文 (Ray Du English) : contenu bilingue\n- 台灣吧 Taiwan Bar : histoire de Taiwan, animations sous-titrées\n- N'importe quel drama taiwanais sur Netflix avec sous-titres chinois\n\nÉcoutez 15 minutes par jour et répétez à voix haute. En 3 mois, vos tons seront naturels.",
+            "Astuce finale : les podcasts et YouTube sont vos meilleurs alliés pour les tons. Recommandations taïwanaises :\n- 志祺七七 (Shasha77) : actualité, rythme naturel\n- 阿滴英文 (Ray Du English) : contenu bilingue\n- 台灣吧 Taiwan Bar : histoire de Taïwan, animations sous-titrées\n- N'importe quel drama taïwanais sur Netflix avec sous-titres chinois\n\nÉcoutez 15 minutes par jour et répétez à voix haute. En 3 mois, vos tons seront naturels.",
         },
       ],
     },
@@ -191,7 +191,7 @@ export const unit26: CourseUnit = {
     "En phrase, les tons se compriment : le ton neutre apparaît sur 嗎, 的, 了, 吧 et la 2e syllabe des mots redoublés (媽媽, 謝謝).",
     "Erreurs francophones : ton 2 vs ton 3 (montée rapide vs descente-montée), ton 4 trop doux (doit être ABRUPT), half-third tone en conversation rapide.",
     "Le sandhi tonal : deux tons 3 de suite → le premier devient ton 2 (你好 → ní hǎo). 不 devant ton 4 → devient ton 2 (不是 → búshì).",
-    "La meilleure méthode : écouter des natifs taiwanais (podcasts, YouTube, dramas) et imiter le rythme global plutôt que chaque ton isolément.",
+    "La meilleure méthode : écouter des natifs taïwanais (podcasts, YouTube, dramas) et imiter le rythme global plutôt que chaque ton isolément.",
   ],
 
   vocabulary: [
@@ -216,7 +216,7 @@ export const unit26: CourseUnit = {
       example: {
         sentence: "他在研究台灣的歷史。",
         romanization: "tā zài yánjiū Táiwān de lìshǐ.",
-        translation: "Il étudie l'histoire de Taiwan.",
+        translation: "Il étudie l'histoire de Taïwan.",
       },
     },
     {
@@ -300,7 +300,7 @@ export const unit26: CourseUnit = {
       example: {
         sentence: "台灣的文化很特別。",
         romanization: "Táiwān de wénhuà hěn tèbié.",
-        translation: "La culture de Taiwan est très spéciale.",
+        translation: "La culture de Taïwan est très spéciale.",
       },
     },
     {
@@ -401,7 +401,7 @@ export const unit26: CourseUnit = {
       id: "unit-26-ex7",
       type: "comprehension",
       question:
-        "Quelle est la particularité de la prosodie du mandarin taiwanais par rapport au mandarin de Pékin ?",
+        "Quelle est la particularité de la prosodie du mandarin taïwanais par rapport au mandarin de Pékin ?",
       correctAnswer:
         "Plus douce, plus mélodique, tons moins marqués, rythme plus lent",
       options: [
@@ -421,7 +421,7 @@ export const unit26: CourseUnit = {
       options: [
         "不 change au ton 2 quand il est suivi d'un ton 4 (sandhi tonal)",
         "不 est toujours au ton 2",
-        "C'est une prononciation spécifique à Taiwan",
+        "C'est une prononciation spécifique à Taïwan",
         "Le ton 4 de 是 annule le ton de 不",
       ],
     },

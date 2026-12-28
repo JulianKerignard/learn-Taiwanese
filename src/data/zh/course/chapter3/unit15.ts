@@ -195,9 +195,9 @@ export const unit15: CourseUnit = {
           type: "example",
           native: "我喜歡台灣",
           romanization: "wǒ xǐhuān Táiwān",
-          translation: "J'aime Taiwan",
+          translation: "J'aime Taïwan",
           content:
-            "État mental continu → pas de 了. (Si on dit 我喜歡台灣了, cela implique un changement : « maintenant j'aime Taiwan (alors qu'avant non) » — c'est un 了₂, traité en unité 21.)",
+            "État mental continu → pas de 了. (Si on dit 我喜歡台灣了, cela implique un changement : « maintenant j'aime Taïwan (alors qu'avant non) » — c'est un 了₂, traité en unité 21.)",
         },
         {
           type: "text",
@@ -647,7 +647,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex14",
       type: "comprehension",
-      question: "La phrase « 她喜歡了台灣 » est-elle correcte pour dire « elle aime Taiwan » ?",
+      question: "La phrase « 她喜歡了台灣 » est-elle correcte pour dire « elle aime Taïwan » ?",
       correctAnswer: "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
       options: [
         "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",

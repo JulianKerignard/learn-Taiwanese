@@ -98,7 +98,7 @@ export const unit74: CourseUnit = {
         {
           type: "comparison",
           content:
-            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant à l'oral, surtout à Taiwan. 和 est plus formel/écrit. À l'oral taiwanais, préférez 跟.",
+            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant à l'oral, surtout à Taïwan. 和 est plus formel/écrit. À l'oral taïwanais, préférez 跟.",
         },
       ],
     },
@@ -143,14 +143,14 @@ export const unit74: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, 幫 (aider) est souvent utilisé à la place de 替. 我幫你買 (j'achète pour toi / je t'aide à acheter) est très courant dans la conversation quotidienne.",
+            "À Taïwan, 幫 (aider) est souvent utilisé à la place de 替. 我幫你買 (j'achète pour toi / je t'aide à acheter) est très courant dans la conversation quotidienne.",
         },
       ],
     },
   ],
 
   dialogue: {
-    context: "Julian planifie un voyage en train de Taipei à Tainan avec une amie taiwanaise.",
+    context: "Julian planifie un voyage en train de Taipei à Tainan avec une amie taïwanaise.",
     lines: [
       {
         speaker: "Julian",
@@ -193,7 +193,7 @@ export const unit74: CourseUnit = {
 
   keyPoints: [
     "從...到 exprime un trajet dans l'espace (從台北到高雄) ou le temps (從早到晚)",
-    "跟 (avec, oral taiwanais), 對 (envers), 往 (direction physique), 離 (distance)",
+    "跟 (avec, oral taïwanais), 對 (envers), 往 (direction physique), 離 (distance)",
     "給 (bénéficiaire direct), 為 (dans l'intérêt de), 替 (à la place de) — trois nuances de « pour »",
     "Les prépositions se placent TOUJOURS avant le verbe en chinois, jamais après",
   ],

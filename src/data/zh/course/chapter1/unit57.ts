@@ -7,7 +7,7 @@ export const unit57: CourseUnit = {
   titleNative: "學校與教室",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire de l'école et de la classe, la structure 在+lieu+verbe, les expressions 上課/下課, et découvrir le système scolaire taiwanais",
+    "Apprendre le vocabulaire de l'école et de la classe, la structure 在+lieu+verbe, les expressions 上課/下課, et découvrir le système scolaire taïwanais",
   icon: "校",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit57: CourseUnit = {
         {
           type: "text",
           content:
-            "L'école (學校, xuéxiào) occupe une place centrale dans la société taiwanaise. L'éducation est très valorisée, et les étudiants taiwanais passent de longues heures à étudier. Le mot 學校 est composé de 學 (xué, apprendre/étudier) et 校 (xiào, école). On retrouve 學 dans beaucoup de mots liés à l'apprentissage : 學生 (xuéshēng, étudiant), 大學 (dàxué, université), 學習 (xuéxí, étudier).",
+            "L'école (學校, xuéxiào) occupe une place centrale dans la société taïwanaise. L'éducation est très valorisée, et les étudiants taïwanais passent de longues heures à étudier. Le mot 學校 est composé de 學 (xué, apprendre/étudier) et 校 (xiào, école). On retrouve 學 dans beaucoup de mots liés à l'apprentissage : 學生 (xuéshēng, étudiant), 大學 (dàxué, université), 學習 (xuéxí, étudier).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit57: CourseUnit = {
           romanization: "xuéxiào, jiàoshì, túshūguǎn",
           translation: "École, salle de classe, bibliothèque",
           content:
-            "Les trois lieux principaux de la vie scolaire. 教室 (jiàoshì) est composé de 教 (jiāo, enseigner) et 室 (shì, salle/pièce). 圖書館 (túshūguǎn) est littéralement « bâtiment (館) des livres-images (圖書) ». Les bibliothèques taiwanaises sont souvent ouvertes tard le soir, car les étudiants aiment y étudier jusqu'à la fermeture.",
+            "Les trois lieux principaux de la vie scolaire. 教室 (jiàoshì) est composé de 教 (jiāo, enseigner) et 室 (shì, salle/pièce). 圖書館 (túshūguǎn) est littéralement « bâtiment (館) des livres-images (圖書) ». Les bibliothèques taïwanaises sont souvent ouvertes tard le soir, car les étudiants aiment y étudier jusqu'à la fermeture.",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit57: CourseUnit = {
           romanization: "lǎoshī zài hēibǎn shàng xiě zì.",
           translation: "Le professeur écrit des caractères au tableau.",
           content:
-            "黑板 (hēibǎn) signifie littéralement « planche noire » — c'est le tableau noir. À Taiwan, beaucoup d'écoles utilisent encore des tableaux noirs traditionnels, bien que les tableaux blancs et les écrans numériques se répandent. 寫字 (xiě zì) = écrire des caractères.",
+            "黑板 (hēibǎn) signifie littéralement « planche noire » — c'est le tableau noir. À Taïwan, beaucoup d'écoles utilisent encore des tableaux noirs traditionnels, bien que les tableaux blancs et les écrans numériques se répandent. 寫字 (xiě zì) = écrire des caractères.",
         },
         {
           type: "text",
@@ -60,7 +60,7 @@ export const unit57: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne confonds pas 作業 (zuòyè) et 功課 (gōngkè) : les deux peuvent signifier « devoirs », mais 功課 est plus général et peut aussi désigner le travail scolaire dans son ensemble. À Taiwan, on entend plus souvent 功課 dans le langage courant : 你的功課寫了沒？(Tu as fait tes devoirs ?) est une phrase que tous les enfants taiwanais connaissent !",
+            "Ne confonds pas 作業 (zuòyè) et 功課 (gōngkè) : les deux peuvent signifier « devoirs », mais 功課 est plus général et peut aussi désigner le travail scolaire dans son ensemble. À Taïwan, on entend plus souvent 功課 dans le langage courant : 你的功課寫了沒？(Tu as fait tes devoirs ?) est une phrase que tous les enfants taïwanais connaissent !",
         },
       ],
     },
@@ -95,7 +95,7 @@ export const unit57: CourseUnit = {
           romanization: "xuéshēng zài xuéxiào chī wǔfàn.",
           translation: "Les élèves déjeunent à l'école.",
           content:
-            "午飯 (wǔfàn) = déjeuner. À Taiwan, les élèves mangent généralement à l'école. Beaucoup d'écoles servent un repas chaud (營養午餐, yíngyǎng wǔcān, « déjeuner nutritif »). Les élèves mangent dans leur salle de classe, pas dans une cantine comme en France.",
+            "午飯 (wǔfàn) = déjeuner. À Taïwan, les élèves mangent généralement à l'école. Beaucoup d'écoles servent un repas chaud (營養午餐, yíngyǎng wǔcān, « déjeuner nutritif »). Les élèves mangent dans leur salle de classe, pas dans une cantine comme en France.",
         },
         {
           type: "text",
@@ -108,7 +108,7 @@ export const unit57: CourseUnit = {
           romanization: "bā diǎn shàngkè, shí'èr diǎn xiàkè.",
           translation: "Les cours commencent à huit heures et finissent à midi.",
           content:
-            "上課 = les cours commencent / aller en cours. 下課 = les cours finissent / avoir la pause. En taiwanais courant, quand la cloche sonne, le professeur dit 下課！et les élèves sont libres. Entre les cours, il y a une pause de 10 minutes (下課十分鐘).",
+            "上課 = les cours commencent / aller en cours. 下課 = les cours finissent / avoir la pause. En taïwanais courant, quand la cloche sonne, le professeur dit 下課！et les élèves sont libres. Entre les cours, il y a une pause de 10 minutes (下課十分鐘).",
         },
         {
           type: "comparison",
@@ -123,21 +123,21 @@ export const unit57: CourseUnit = {
       ],
     },
     {
-      title: "Le système scolaire à Taiwan",
+      title: "Le système scolaire à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le système éducatif taiwanais est l'un des plus exigeants d'Asie. L'éducation est obligatoire pendant 12 ans : 6 ans d'école primaire (國小, guóxiǎo), 3 ans de collège (國中, guózhōng) et 3 ans de lycée (高中, gāozhōng). Les journées scolaires sont longues : les cours commencent souvent à 7h30 et se terminent vers 16h ou 17h. Beaucoup d'élèves vont ensuite au 補習班 (bǔxíbān, cours de soutien/cram school) jusqu'à 21h ou 22h.",
+            "Le système éducatif taïwanais est l'un des plus exigeants d'Asie. L'éducation est obligatoire pendant 12 ans : 6 ans d'école primaire (國小, guóxiǎo), 3 ans de collège (國中, guózhōng) et 3 ans de lycée (高中, gāozhōng). Les journées scolaires sont longues : les cours commencent souvent à 7h30 et se terminent vers 16h ou 17h. Beaucoup d'élèves vont ensuite au 補習班 (bǔxíbān, cours de soutien/cram school) jusqu'à 21h ou 22h.",
         },
         {
           type: "example",
           native: "台灣的學生很用功。",
           romanization: "táiwān de xuéshēng hěn yònggōng.",
-          translation: "Les étudiants taiwanais sont très studieux.",
+          translation: "Les étudiants taïwanais sont très studieux.",
           content:
-            "用功 (yònggōng) signifie « studieux, travailleur ». L'éducation est une valeur fondamentale dans la culture taiwanaise, héritée de la tradition confucéenne (儒家, rújiā). Les parents investissent énormément dans l'éducation de leurs enfants, et la réussite scolaire est une source de fierté familiale.",
+            "用功 (yònggōng) signifie « studieux, travailleur ». L'éducation est une valeur fondamentale dans la culture taïwanaise, héritée de la tradition confucéenne (儒家, rújiā). Les parents investissent énormément dans l'éducation de leurs enfants, et la réussite scolaire est une source de fierté familiale.",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit57: CourseUnit = {
           romanization: "hěn duō xuéshēng xiàkè hòu qù bǔxíbān.",
           translation: "Beaucoup d'élèves vont au cours de soutien après l'école.",
           content:
-            "Les 補習班 (bǔxíbān) sont omniprésents à Taiwan. Ce sont des cours supplémentaires privés (anglais, maths, sciences, musique) que la grande majorité des élèves fréquentent après l'école. Le quartier de Nanyang Street (南陽街) à Taipei est célèbre pour sa concentration de 補習班. C'est un phénomène culturel unique en Asie de l'Est.",
+            "Les 補習班 (bǔxíbān) sont omniprésents à Taïwan. Ce sont des cours supplémentaires privés (anglais, maths, sciences, musique) que la grande majorité des élèves fréquentent après l'école. Le quartier de Nanyang Street (南陽街) à Taipei est célèbre pour sa concentration de 補習班. C'est un phénomène culturel unique en Asie de l'Est.",
         },
         {
           type: "example",
@@ -153,17 +153,17 @@ export const unit57: CourseUnit = {
           romanization: "tóngxuémen yìqǐ zài túshūguǎn dúshū.",
           translation: "Les camarades de classe étudient ensemble à la bibliothèque.",
           content:
-            "L'esprit de groupe est très important à l'école taiwanaise. Les élèves restent dans la même classe (班, bān) toute l'année et développent des liens forts. Chaque classe a un numéro (ex : 三年二班, sān nián èr bān = 3e année, classe 2) et souvent un esprit de compétition amicale avec les autres classes.",
+            "L'esprit de groupe est très important à l'école taïwanaise. Les élèves restent dans la même classe (班, bān) toute l'année et développent des liens forts. Chaque classe a un numéro (ex : 三年二班, sān nián èr bān = 3e année, classe 2) et souvent un esprit de compétition amicale avec les autres classes.",
         },
         {
           type: "text",
           content:
-            "Une particularité du système taiwanais : les élèves nettoient eux-mêmes leur école chaque jour (打掃, dǎsǎo). Il n'y a pas de personnel de ménage dans les écoles. Cela enseigne la responsabilité et le respect de l'environnement commun. Les élèves portent aussi un uniforme (制服, zhìfú) et beaucoup d'écoles imposent des règles strictes sur la coiffure et l'apparence.",
+            "Une particularité du système taïwanais : les élèves nettoient eux-mêmes leur école chaque jour (打掃, dǎsǎo). Il n'y a pas de personnel de ménage dans les écoles. Cela enseigne la responsabilité et le respect de l'environnement commun. Les élèves portent aussi un uniforme (制服, zhìfú) et beaucoup d'écoles imposent des règles strictes sur la coiffure et l'apparence.",
         },
         {
           type: "tip",
           content:
-            "Si tu échanges avec des étudiants taiwanais, un bon sujet de conversation est 你讀什麼？(nǐ dú shénme? Qu'est-ce que tu étudies ?) ou 你在哪裡上學？(nǐ zài nǎlǐ shàngxué? Où vas-tu à l'école ?). Les Taiwanais aiment parler de leurs études et sont souvent curieux du système scolaire français !",
+            "Si tu échanges avec des étudiants taïwanais, un bon sujet de conversation est 你讀什麼？(nǐ dú shénme? Qu'est-ce que tu étudies ?) ou 你在哪裡上學？(nǐ zài nǎlǐ shàngxué? Où vas-tu à l'école ?). Les Taïwanais aiment parler de leurs études et sont souvent curieux du système scolaire français !",
         },
       ],
     },
@@ -171,7 +171,7 @@ export const unit57: CourseUnit = {
 
   dialogue: {
     context:
-      "Emma, étudiante française en échange à Taipei, discute avec son camarade de classe taiwanais Wei lors de la pause entre deux cours (下課時間). Ils sont dans la salle de classe.",
+      "Emma, étudiante française en échange à Taipei, discute avec son camarade de classe taïwanais Wei lors de la pause entre deux cours (下課時間). Ils sont dans la salle de classe.",
     lines: [
       {
         speaker: "Wei",
@@ -236,7 +236,7 @@ export const unit57: CourseUnit = {
     "Le vocabulaire de l'école : 學校 (école), 教室 (salle de classe), 書 (livre), 筆 (stylo), 黑板 (tableau), 圖書館 (bibliothèque)",
     "Structure 在 + lieu + verbe : le lieu se place AVANT le verbe (我在學校上課, pas 我上課在學校)",
     "上課 (commencer le cours) / 下課 (finir le cours) — la paire 上/下 est très productive en chinois",
-    "Le système scolaire taiwanais est très exigeant — les 補習班 (cours de soutien) sont omniprésents",
+    "Le système scolaire taïwanais est très exigeant — les 補習班 (cours de soutien) sont omniprésents",
   ],
 
   vocabulary: [
@@ -473,7 +473,7 @@ export const unit57: CourseUnit = {
     {
       id: "unit-57-ex5",
       type: "comprehension",
-      question: "Qu'est-ce que les 補習班 (bǔxíbān) à Taiwan ?",
+      question: "Qu'est-ce que les 補習班 (bǔxíbān) à Taïwan ?",
       correctAnswer:
         "Des cours de soutien privés que la majorité des élèves fréquentent après l'école",
       options: [
@@ -509,12 +509,12 @@ export const unit57: CourseUnit = {
       id: "unit-57-ex8",
       type: "comprehension",
       question:
-        "Quelle particularité culturelle distingue les écoles taiwanaises des écoles françaises en matière de propreté ?",
+        "Quelle particularité culturelle distingue les écoles taïwanaises des écoles françaises en matière de propreté ?",
       correctAnswer:
         "Les élèves nettoient eux-mêmes leur école chaque jour, il n'y a pas de personnel de ménage",
       options: [
         "Les élèves nettoient eux-mêmes leur école chaque jour, il n'y a pas de personnel de ménage",
-        "Les écoles taiwanaises sont nettoyées par des robots",
+        "Les écoles taïwanaises sont nettoyées par des robots",
         "Les parents viennent nettoyer l'école le week-end",
         "Le gouvernement envoie une équipe de nettoyage chaque mois",
       ],

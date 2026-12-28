@@ -12,13 +12,13 @@ export const unit78: CourseUnit = {
 
   sections: [
     {
-      title: "Le shopping en ligne à Taiwan",
+      title: "Le shopping en ligne à Taïwan",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Le e-commerce à Taiwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taiwanais est le 超商取貨 (chāoshāng qǔhuò, retrait au convenience store) — on se fait livrer au 7-Eleven ou FamilyMart le plus proche !",
+            "Le e-commerce à Taïwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taïwanais est le 超商取貨 (chāoshāng qǔhuò, retrait au convenience store) — on se fait livrer au 7-Eleven ou FamilyMart le plus proche !",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit78: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, le 貨到付款 (huòdào fùkuǎn, paiement à la livraison) est encore très utilisé. On peut payer en espèces au 7-Eleven en récupérant son colis. C'est pratique quand on n'a pas de carte bancaire taiwanaise !",
+            "À Taïwan, le 貨到付款 (huòdào fùkuǎn, paiement à la livraison) est encore très utilisé. On peut payer en espèces au 7-Eleven en récupérant son colis. C'est pratique quand on n'a pas de carte bancaire taïwanaise !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taiwanais attachent énormément d'importance aux 評價 (píngjià, avis/évaluations). Avant d'acheter, on vérifie toujours les avis des autres acheteurs — le nombre d'étoiles et les commentaires avec photos. Laisser un bon avis après achat est considéré comme une politesse envers le vendeur. Certains vendeurs offrent même un petit cadeau en échange d'un avis 5 étoiles.",
+            "Les Taïwanais attachent énormément d'importance aux 評價 (píngjià, avis/évaluations). Avant d'acheter, on vérifie toujours les avis des autres acheteurs — le nombre d'étoiles et les commentaires avec photos. Laisser un bon avis après achat est considéré comme une politesse envers le vendeur. Certains vendeurs offrent même un petit cadeau en échange d'un avis 5 étoiles.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Les grandes dates de promotions à Taiwan : 雙十一 (shuāng shíyī, 11 novembre — le plus gros), 雙十二 (12 décembre), 年中慶 (niánzhōng qìng, soldes de mi-année en juin/juillet) et les promotions mensuelles comme 蝦皮 3.3, 4.4, 5.5... Chaque mois a sa propre date de soldes !",
+            "Les grandes dates de promotions à Taïwan : 雙十一 (shuāng shíyī, 11 novembre — le plus gros), 雙十二 (12 décembre), 年中慶 (niánzhōng qìng, soldes de mi-année en juin/juillet) et les promotions mensuelles comme 蝦皮 3.3, 4.4, 5.5... Chaque mois a sa propre date de soldes !",
         },
         {
           type: "example",
@@ -164,7 +164,7 @@ export const unit78: CourseUnit = {
         {
           type: "warning",
           content:
-            "À Taiwan, la plupart des plateformes offrent un délai de retour de 7 jours (七天鑑賞期, qītiān jiànshǎng qī) pour les achats en ligne — c'est la loi ! Mais il faut que l'article soit dans son emballage d'origine.",
+            "À Taïwan, la plupart des plateformes offrent un délai de retour de 7 jours (七天鑑賞期, qītiān jiànshǎng qī) pour les achats en ligne — c'est la loi ! Mais il faut que l'article soit dans son emballage d'origine.",
         },
         {
           type: "tip",
@@ -225,7 +225,7 @@ export const unit78: CourseUnit = {
   keyPoints: [
     "下單 (xiàdān) = passer commande. 付款 (fùkuǎn) = payer. 訂單 (dìngdān) = commande.",
     "運費 = frais de livraison, 免運 = livraison gratuite. 超商取貨 = retrait au conbini.",
-    "退貨 = retourner, 換貨 = échanger. Délai légal de 7 jours à Taiwan.",
+    "退貨 = retourner, 換貨 = échanger. Délai légal de 7 jours à Taïwan.",
     "折扣 = réduction. 打八折 = 20% de réduction (on PAIE 80%). 優惠券 = coupon.",
     "Les trois grandes plateformes : 蝦皮 (Shopee), PChome, momo. Toujours vérifier les 評價 (avis).",
   ],

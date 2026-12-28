@@ -26,7 +26,7 @@ export const unit60: CourseUnit = {
           romanization: "hǎo, huài",
           translation: "Bon, mauvais",
           content:
-            "好 (hǎo) est probablement le mot chinois le plus connu. Il signifie « bon, bien » et entre dans de nombreuses expressions : 好吃 (hǎochī, délicieux), 好看 (hǎokàn, beau), 好玩 (hǎowán, amusant). Son opposé 壞 (huài) signifie « mauvais, cassé ». À Taiwan, on dit souvent 這個壞了 (c'est cassé) pour un appareil en panne.",
+            "好 (hǎo) est probablement le mot chinois le plus connu. Il signifie « bon, bien » et entre dans de nombreuses expressions : 好吃 (hǎochī, délicieux), 好看 (hǎokàn, beau), 好玩 (hǎowán, amusant). Son opposé 壞 (huài) signifie « mauvais, cassé ». À Taïwan, on dit souvent 這個壞了 (c'est cassé) pour un appareil en panne.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit60: CourseUnit = {
           romanization: "kuài, màn",
           translation: "Rapide, lent",
           content:
-            "快 (kuài) et 慢 (màn) sont omniprésents à Taiwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn man lái, prenez votre temps / doucement). 慢慢來 est une expression très taiwanaise qui reflète une attitude détendue.",
+            "快 (kuài) et 慢 (màn) sont omniprésents à Taïwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn man lái, prenez votre temps / doucement). 慢慢來 est une expression très taïwanaise qui reflète une attitude détendue.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit60: CourseUnit = {
           romanization: "rè, lěng",
           translation: "Chaud, froid",
           content:
-            "Taiwan étant une île subtropicale, 熱 (rè, chaud) est le mot que tu utiliseras le plus souvent pour parler de la météo. En été, les Taiwanais disent constamment 好熱！(hǎo rè, qu'est-ce qu'il fait chaud !). 冷 (lěng, froid) s'utilise surtout en hiver dans le nord de Taiwan. Pour les boissons : 熱的 (chaud) ou 冷的/冰的 (froid/glacé).",
+            "Taïwan étant une île subtropicale, 熱 (rè, chaud) est le mot que tu utiliseras le plus souvent pour parler de la météo. En été, les Taïwanais disent constamment 好熱！(hǎo rè, qu'est-ce qu'il fait chaud !). 冷 (lěng, froid) s'utilise surtout en hiver dans le nord de Taïwan. Pour les boissons : 熱的 (chaud) ou 冷的/冰的 (froid/glacé).",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit60: CourseUnit = {
           romanization: "yuǎn, jìn",
           translation: "Loin, proche",
           content:
-            "遠 (yuǎn, loin) et 近 (jìn, proche) sont très utiles pour se déplacer. 很遠嗎？(C'est loin ?) est une question fréquente. À Taiwan, les distances sont souvent perçues différemment qu'en France : un trajet de 30 minutes en scooter est considéré comme 不遠 (pas loin) par les Taiwanais !",
+            "遠 (yuǎn, loin) et 近 (jìn, proche) sont très utiles pour se déplacer. 很遠嗎？(C'est loin ?) est une question fréquente. À Taïwan, les distances sont souvent perçues différemment qu'en France : un trajet de 30 minutes en scooter est considéré comme 不遠 (pas loin) par les Taïwanais !",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit60: CourseUnit = {
           romanization: "nán, róngyì",
           translation: "Difficile, facile",
           content:
-            "Quand on apprend le chinois, on entend souvent 中文很難 (le chinois est difficile) ! Mais les Taiwanais te répondront toujours avec encouragement : 不難！很容易！(Pas difficile ! Très facile !). 難 a aussi un sens de « désagréable » dans certains composés : 難吃 (mauvais à manger), 難看 (laid).",
+            "Quand on apprend le chinois, on entend souvent 中文很難 (le chinois est difficile) ! Mais les Taïwanais te répondront toujours avec encouragement : 不難！很容易！(Pas difficile ! Très facile !). 難 a aussi un sens de « désagréable » dans certains composés : 難吃 (mauvais à manger), 難看 (laid).",
         },
         {
           type: "tip",
@@ -88,7 +88,7 @@ export const unit60: CourseUnit = {
           type: "example",
           native: "台灣的天氣很熱。",
           romanization: "táiwān de tiānqì hěn rè.",
-          translation: "Le temps à Taiwan est chaud.",
+          translation: "Le temps à Taïwan est chaud.",
           content:
             "La structure de base est : sujet + 很 + adjectif. 很 (hěn) est quasi obligatoire dans une phrase affirmative simple. Sans 很, dire 天氣熱 implique une comparaison implicite (plus chaud que quelque chose). Dans la conversation courante, 很 a souvent perdu son sens intensif de « très » et sert simplement de lien grammatical.",
         },
@@ -104,7 +104,7 @@ export const unit60: CourseUnit = {
           type: "example",
           native: "法國比台灣冷。",
           romanization: "fǎguó bǐ táiwān lěng.",
-          translation: "La France est plus froide que Taiwan.",
+          translation: "La France est plus froide que Taïwan.",
           content:
             "La comparaison de base utilise 比 (bǐ) : A + 比 + B + adjectif = A est plus [adj] que B. Cette structure est simple et très fréquente. Attention : on ne met PAS 很 après 比 ! On dit 法國比台灣冷, et non 法國比台灣很冷.",
         },
@@ -114,7 +114,7 @@ export const unit60: CourseUnit = {
           romanization: "táiběi de dōngxi bǐ táinán guì.",
           translation: "Les choses à Taipei sont plus chères qu'à Tainan.",
           content:
-            "Voici un autre exemple de comparaison avec 比. Les Taiwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation !",
+            "Voici un autre exemple de comparaison avec 比. Les Taïwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation !",
         },
         {
           type: "example",
@@ -127,23 +127,23 @@ export const unit60: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Récapitulatif des trois structures : affirmation 很+adj (台灣很熱 = Taiwan est chaud), négation 不+adj (今天不熱 = Aujourd'hui il ne fait pas chaud), comparaison A+比+B+adj (台灣比法國熱 = Taiwan est plus chaud que la France). Ces trois structures couvrent 90% de vos besoins pour exprimer des qualités.",
+            "Récapitulatif des trois structures : affirmation 很+adj (台灣很熱 = Taïwan est chaud), négation 不+adj (今天不熱 = Aujourd'hui il ne fait pas chaud), comparaison A+比+B+adj (台灣比法國熱 = Taïwan est plus chaud que la France). Ces trois structures couvrent 90% de vos besoins pour exprimer des qualités.",
         },
         {
           type: "tip",
           content:
-            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit JAMAIS 台灣是熱 pour « Taiwan est chaud ». On dit 台灣很熱. Retenez la règle d'or : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
+            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit JAMAIS 台灣是熱 pour « Taïwan est chaud ». On dit 台灣很熱. Retenez la règle d'or : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
         },
       ],
     },
     {
-      title: "Exprimer des opinions poliment à Taiwan",
+      title: "Exprimer des opinions poliment à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Les Taiwanais sont réputés pour leur politesse et leur tendance à éviter les jugements négatifs directs. Comprendre cette nuance culturelle est essentiel pour bien communiquer, car la façon d'exprimer une opinion à Taiwan diffère considérablement de la culture française, où la franchise est valorisée.",
+            "Les Taïwanais sont réputés pour leur politesse et leur tendance à éviter les jugements négatifs directs. Comprendre cette nuance culturelle est essentiel pour bien communiquer, car la façon d'exprimer une opinion à Taïwan diffère considérablement de la culture française, où la franchise est valorisée.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit60: CourseUnit = {
           romanization: "hái hǎo.",
           translation: "Ça va. / Pas mal.",
           content:
-            "還好 est l'expression passe-partout des Taiwanais pour éviter de dire quelque chose de négatif. Si un plat n'est pas bon, au lieu de dire 不好吃 (pas bon), un Taiwanais dira 還好 (ça va, c'est correct). C'est un euphémisme très courant — quand un Taiwanais dit 還好, cela peut signifier « pas terrible » en réalité !",
+            "還好 est l'expression passe-partout des Taïwanais pour éviter de dire quelque chose de négatif. Si un plat n'est pas bon, au lieu de dire 不好吃 (pas bon), un Taïwanais dira 還好 (ça va, c'est correct). C'est un euphémisme très courant — quand un Taïwanais dit 還好, cela peut signifier « pas terrible » en réalité !",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit60: CourseUnit = {
           romanization: "hái kěyǐ, búguò yǒu yìdiǎn guì.",
           translation: "C'est correct, mais c'est un peu cher.",
           content:
-            "Pour exprimer une critique, les Taiwanais utilisent souvent des atténuateurs : 有一點 (yǒu yìdiǎn, un peu) adoucit l'adjectif négatif. Au lieu de dire 太貴了 (trop cher — très direct), on préfère 有一點貴 (un peu cher). Cette stratégie de communication indirecte préserve l'harmonie sociale (和諧, héxié).",
+            "Pour exprimer une critique, les Taïwanais utilisent souvent des atténuateurs : 有一點 (yǒu yìdiǎn, un peu) adoucit l'adjectif négatif. Au lieu de dire 太貴了 (trop cher — très direct), on préfère 有一點貴 (un peu cher). Cette stratégie de communication indirecte préserve l'harmonie sociale (和諧, héxié).",
         },
         {
           type: "example",
@@ -167,17 +167,17 @@ export const unit60: CourseUnit = {
           romanization: "búcuò! hěn hǎochī!",
           translation: "Pas mal ! C'est délicieux !",
           content:
-            "不錯 (búcuò, pas mal / plutôt bien) est un compliment courant et sincère à Taiwan. Quand un Taiwanais dit 不錯, c'est un vrai compliment — contrairement au français où « pas mal » peut être tiède. Si quelqu'un te dit 你的中文不錯 (ton chinois est pas mal), prends-le comme un vrai encouragement !",
+            "不錯 (búcuò, pas mal / plutôt bien) est un compliment courant et sincère à Taïwan. Quand un Taïwanais dit 不錯, c'est un vrai compliment — contrairement au français où « pas mal » peut être tiède. Si quelqu'un te dit 你的中文不錯 (ton chinois est pas mal), prends-le comme un vrai encouragement !",
         },
         {
           type: "text",
           content:
-            "En France, donner un avis tranché est valorisé : on dit facilement « c'est mauvais », « c'est nul », « je n'aime pas ». À Taiwan, la communication est plus indirecte. Dire directement 很難吃 (c'est dégueulasse) ou 很醜 (c'est moche) à quelqu'un serait considéré comme très impoli. On préfère les formulations douces : 不太好 (pas très bon), 有一點奇怪 (un peu bizarre), ou simplement changer de sujet.",
+            "En France, donner un avis tranché est valorisé : on dit facilement « c'est mauvais », « c'est nul », « je n'aime pas ». À Taïwan, la communication est plus indirecte. Dire directement 很難吃 (c'est dégueulasse) ou 很醜 (c'est moche) à quelqu'un serait considéré comme très impoli. On préfère les formulations douces : 不太好 (pas très bon), 有一點奇怪 (un peu bizarre), ou simplement changer de sujet.",
         },
         {
           type: "tip",
           content:
-            "Pour un Français à Taiwan, adoptez cette stratégie : utilisez 有一點 + adjectif négatif pour les critiques légères, et réservez 太...了 pour les exclamations positives (太好了！太好吃了！). Pour les opinions négatives fortes, utilisez 不太 + adjectif positif : 不太好 (pas très bon) au lieu de 很壞 (très mauvais). Vos interlocuteurs taiwanais apprécieront cette délicatesse.",
+            "Pour un Français à Taïwan, adoptez cette stratégie : utilisez 有一點 + adjectif négatif pour les critiques légères, et réservez 太...了 pour les exclamations positives (太好了！太好吃了！). Pour les opinions négatives fortes, utilisez 不太 + adjectif positif : 不太好 (pas très bon) au lieu de 很壞 (très mauvais). Vos interlocuteurs taïwanais apprécieront cette délicatesse.",
         },
       ],
     },
@@ -185,13 +185,13 @@ export const unit60: CourseUnit = {
 
   dialogue: {
     context:
-      "Sophie discute avec son ami taiwanais 小明 (Xiǎo Míng) de la vie en France comparée à la vie à Taiwan. Ils sont assis dans un café à Taipei et échangent leurs impressions.",
+      "Sophie discute avec son ami taïwanais 小明 (Xiǎo Míng) de la vie en France comparée à la vie à Taïwan. Ils sont assis dans un café à Taipei et échangent leurs impressions.",
     lines: [
       {
         speaker: "小明",
         native: "Sophie，你覺得台灣的天氣怎麼樣？",
         romanization: "Sophie, nǐ juéde táiwān de tiānqì zěnmeyàng?",
-        french: "Sophie, comment tu trouves le temps à Taiwan ?",
+        french: "Sophie, comment tu trouves le temps à Taïwan ?",
         note: "覺得 (juéde) = penser/trouver, 怎麼樣 (zěnmeyàng) = comment.",
       },
       {
@@ -200,7 +200,7 @@ export const unit60: CourseUnit = {
         romanization:
           "hěn rè! fǎguó bǐ táiwān lěng hěn duō. búguò táiwān de dōngtiān bù lěng, wǒ hěn xǐhuān.",
         french:
-          "Très chaud ! La France est beaucoup plus froide que Taiwan. Mais l'hiver à Taiwan n'est pas froid, j'aime bien.",
+          "Très chaud ! La France est beaucoup plus froide que Taïwan. Mais l'hiver à Taïwan n'est pas froid, j'aime bien.",
         note: "不過 (búguò) = mais/cependant, 冬天 (dōngtiān) = hiver.",
       },
       {
@@ -215,7 +215,7 @@ export const unit60: CourseUnit = {
         native: "比台灣貴多了！台灣的吃的很便宜，而且很好吃。",
         romanization: "bǐ táiwān guì duō le! táiwān de chī de hěn piányi, érqiě hěn hǎochī.",
         french:
-          "C'est bien plus cher qu'à Taiwan ! La nourriture à Taiwan est bon marché, et en plus c'est délicieux.",
+          "C'est bien plus cher qu'à Taïwan ! La nourriture à Taïwan est bon marché, et en plus c'est délicieux.",
         note: "而且 (érqiě) = de plus/et en plus.",
       },
       {
@@ -223,7 +223,7 @@ export const unit60: CourseUnit = {
         native: "台灣的交通方便嗎？你覺得容易還是難？",
         romanization: "táiwān de jiāotōng fāngbiàn ma? nǐ juéde róngyì háishì nán?",
         french:
-          "Les transports à Taiwan sont pratiques ? Tu trouves ça facile ou difficile ?",
+          "Les transports à Taïwan sont pratiques ? Tu trouves ça facile ou difficile ?",
         note: "還是 (háishì) = ou bien (question à choix).",
       },
       {
@@ -247,7 +247,7 @@ export const unit60: CourseUnit = {
         romanization:
           "yǒu yìdiǎn zāng... búguò bālí hěn piàoliang, yě hěn ānquán. wǒ juéde táiwān yě hěn ānquán!",
         french:
-          "Un peu sale... Mais Paris est très joli et assez sûr. Je trouve que Taiwan est aussi très sûr !",
+          "Un peu sale... Mais Paris est très joli et assez sûr. Je trouve que Taïwan est aussi très sûr !",
         note: "有一點 (yǒu yìdiǎn) = un peu — atténue l'adjectif négatif.",
       },
     ],
@@ -258,7 +258,7 @@ export const unit60: CourseUnit = {
     "Structure affirmative : sujet + 很 + adjectif (台灣很熱) — ne pas utiliser 是 avec les adjectifs",
     "Négation : 不 + adjectif (不冷, 不貴) — pas besoin de 很 dans la négation",
     "Comparaison : A + 比 + B + adjectif (法國比台灣冷) — jamais de 很 après 比",
-    "Les Taiwanais adoucissent les critiques avec 有一點 et évitent les jugements négatifs directs",
+    "Les Taïwanais adoucissent les critiques avec 有一點 et évitent les jugements négatifs directs",
   ],
 
   vocabulary: [
@@ -319,7 +319,7 @@ export const unit60: CourseUnit = {
       example: {
         sentence: "台灣的夏天很熱。",
         romanization: "táiwān de xiàtiān hěn rè.",
-        translation: "L'été à Taiwan est très chaud.",
+        translation: "L'été à Taïwan est très chaud.",
       },
     },
     {
@@ -439,7 +439,7 @@ export const unit60: CourseUnit = {
       example: {
         sentence: "台灣很安全。",
         romanization: "táiwān hěn ānquán.",
-        translation: "Taiwan est très sûr.",
+        translation: "Taïwan est très sûr.",
       },
     },
   ],
@@ -448,7 +448,7 @@ export const unit60: CourseUnit = {
     {
       id: "unit-60-ex1",
       type: "fill-blank",
-      question: "台灣的夏天___熱。(L'été à Taiwan est chaud.)",
+      question: "台灣的夏天___熱。(L'été à Taïwan est chaud.)",
       correctAnswer: "很",
       options: ["很", "是", "不", "比"],
       optionsHint: ["hěn", "shì", "bù", "bǐ"],
@@ -459,12 +459,12 @@ export const unit60: CourseUnit = {
       id: "unit-60-ex2",
       type: "translate",
       question: "Que signifie 法國比台灣冷 ?",
-      correctAnswer: "La France est plus froide que Taiwan.",
+      correctAnswer: "La France est plus froide que Taïwan.",
       options: [
-        "La France est plus froide que Taiwan.",
-        "La France et Taiwan sont froides.",
-        "La France n'est pas aussi froide que Taiwan.",
-        "Taiwan est plus froid que la France.",
+        "La France est plus froide que Taïwan.",
+        "La France et Taïwan sont froides.",
+        "La France n'est pas aussi froide que Taïwan.",
+        "Taïwan est plus froid que la France.",
       ],
     },
     {
@@ -481,7 +481,7 @@ export const unit60: CourseUnit = {
       id: "unit-60-ex4",
       type: "comprehension",
       question:
-        "Quand un Taiwanais dit 還好 à propos d'un plat, que veut-il probablement dire ?",
+        "Quand un Taïwanais dit 還好 à propos d'un plat, que veut-il probablement dire ?",
       correctAnswer:
         "Le plat n'est pas très bon, mais il évite de le dire directement",
       options: [

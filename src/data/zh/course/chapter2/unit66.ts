@@ -42,7 +42,7 @@ export const unit66: CourseUnit = {
           romanization: "chī zǎocān, chūmén",
           translation: "Prendre le petit-déjeuner, sortir de chez soi",
           content:
-            "吃早餐 : 吃 (manger) + 早餐 (petit-déjeuner). 出門 : 出 (sortir) + 門 (porte). Littéralement « sortir la porte ». À Taiwan, le petit-déjeuner se prend souvent à l'extérieur, dans un des nombreux 早餐店 (zǎocān diàn, restaurant de petit-déjeuner).",
+            "吃早餐 : 吃 (manger) + 早餐 (petit-déjeuner). 出門 : 出 (sortir) + 門 (porte). Littéralement « sortir la porte ». À Taïwan, le petit-déjeuner se prend souvent à l'extérieur, dans un des nombreux 早餐店 (zǎocān diàn, restaurant de petit-déjeuner).",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit66: CourseUnit = {
           romanization: "xǐzǎo, shuìjiào",
           translation: "Prendre une douche/un bain, dormir",
           content:
-            "洗澡 : 洗 (laver) + 澡 (bain). 睡覺 : 睡 (dormir) + 覺 (sommeil). Ce sont les dernières actions de la journée. À Taiwan, on prend généralement sa douche le soir avant de dormir, contrairement à la France où beaucoup se douchent le matin.",
+            "洗澡 : 洗 (laver) + 澡 (bain). 睡覺 : 睡 (dormir) + 覺 (sommeil). Ce sont les dernières actions de la journée. À Taïwan, on prend généralement sa douche le soir avant de dormir, contrairement à la France où beaucoup se douchent le matin.",
         },
         {
           type: "tip",
@@ -121,13 +121,13 @@ export const unit66: CourseUnit = {
       ],
     },
     {
-      title: "Le rythme de vie à Taiwan",
+      title: "Le rythme de vie à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le rythme quotidien des Taiwanais est assez différent de celui des Français. Les journées commencent tôt, mais la vie nocturne est aussi très active. Comprendre ce rythme vous aidera à vous adapter si vous vivez à Taiwan, et à mieux comprendre les conversations sur la vie quotidienne.",
+            "Le rythme quotidien des Taïwanais est assez différent de celui des Français. Les journées commencent tôt, mais la vie nocturne est aussi très active. Comprendre ce rythme vous aidera à vous adapter si vous vivez à Taïwan, et à mieux comprendre les conversations sur la vie quotidienne.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit66: CourseUnit = {
           romanization: "wǒ zǎoshàng qī diǎn qù zǎocān diàn chī zǎocān.",
           translation: "Le matin à 7h, je vais au restaurant de petit-déjeuner prendre mon petit-déjeuner.",
           content:
-            "Les 早餐店 sont partout à Taiwan. Ces petits restaurants ouvrent dès 5h-6h et servent des œufs crêpes (蛋餅, dànbǐng), du lait de soja (豆漿, dòujiāng), des sandwichs et du thé au lait. Prendre son petit-déjeuner dehors est la norme, pas l'exception. C'est rapide, bon marché et convivial.",
+            "Les 早餐店 sont partout à Taïwan. Ces petits restaurants ouvrent dès 5h-6h et servent des œufs crêpes (蛋餅, dànbǐng), du lait de soja (豆漿, dòujiāng), des sandwichs et du thé au lait. Prendre son petit-déjeuner dehors est la norme, pas l'exception. C'est rapide, bon marché et convivial.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit66: CourseUnit = {
           romanization: "wǒmen wǎnshàng bā diǎn cái chī wǎncān.",
           translation: "Nous ne dînons qu'à 20h.",
           content:
-            "才 (cái) indique que l'action se produit plus tard que prévu, « seulement à ce moment-là ». Le dîner à Taiwan est souvent tardif — entre 19h et 21h — car beaucoup de gens font des heures supplémentaires (加班, jiābān). Les marchés de nuit (夜市, yèshì) sont aussi une option populaire pour le dîner.",
+            "才 (cái) indique que l'action se produit plus tard que prévu, « seulement à ce moment-là ». Le dîner à Taïwan est souvent tardif — entre 19h et 21h — car beaucoup de gens font des heures supplémentaires (加班, jiābān). Les marchés de nuit (夜市, yèshì) sont aussi une option populaire pour le dîner.",
         },
         {
           type: "example",
@@ -151,17 +151,17 @@ export const unit66: CourseUnit = {
           romanization: "xiàbān yǐhòu, wǒ qù yèshì chī dōngxī.",
           translation: "Après le travail, je vais au marché de nuit manger quelque chose.",
           content:
-            "Les marchés de nuit ouvrent généralement vers 17h-18h et restent animés jusqu'à minuit ou plus tard. C'est un aspect unique de la culture taiwanaise. On y mange, on y fait du shopping, on y joue à des jeux. C'est le lieu de socialisation par excellence le soir.",
+            "Les marchés de nuit ouvrent généralement vers 17h-18h et restent animés jusqu'à minuit ou plus tard. C'est un aspect unique de la culture taïwanaise. On y mange, on y fait du shopping, on y joue à des jeux. C'est le lieu de socialisation par excellence le soir.",
         },
         {
           type: "text",
           content:
-            "Le rythme taiwanais typique : lever vers 6h-7h, petit-déjeuner à l'extérieur, travail de 9h à 18h (souvent plus), pause déjeuner avec sieste au bureau (午休, wǔxiū — beaucoup de Taiwanais dorment la tête sur leur bureau !), dîner tardif, puis détente : marché de nuit, karaoké (KTV), ou simplement une promenade dans le quartier.",
+            "Le rythme taïwanais typique : lever vers 6h-7h, petit-déjeuner à l'extérieur, travail de 9h à 18h (souvent plus), pause déjeuner avec sieste au bureau (午休, wǔxiū — beaucoup de Taïwanais dorment la tête sur leur bureau !), dîner tardif, puis détente : marché de nuit, karaoké (KTV), ou simplement une promenade dans le quartier.",
         },
         {
           type: "tip",
           content:
-            "Si un ami taiwanais vous demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne soyez pas surpris — c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. La nourriture est au cœur de la vie sociale à Taiwan.",
+            "Si un ami taïwanais vous demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne soyez pas surpris — c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. La nourriture est au cœur de la vie sociale à Taïwan.",
         },
       ],
     },
@@ -169,7 +169,7 @@ export const unit66: CourseUnit = {
 
   dialogue: {
     context:
-      "小美 (Xiǎo Měi) et son ami français Marc discutent de leur routine quotidienne dans un café à Taipei. Marc vient d'arriver à Taiwan et s'adapte au rythme local.",
+      "小美 (Xiǎo Měi) et son ami français Marc discutent de leur routine quotidienne dans un café à Taipei. Marc vient d'arriver à Taïwan et s'adapte au rythme local.",
     lines: [
       {
         speaker: "Marc",
@@ -200,7 +200,7 @@ export const unit66: CourseUnit = {
         romanization:
           "duì a, táiwān rén hěn duō dōu qù zǎocān diàn. yòu kuài yòu piányi! nǐ jǐ diǎn shàngbān?",
         french:
-          "Oui, beaucoup de Taiwanais vont au restaurant de petit-déjeuner. C'est rapide et pas cher ! À quelle heure tu vas au travail ?",
+          "Oui, beaucoup de Taïwanais vont au restaurant de petit-déjeuner. C'est rapide et pas cher ! À quelle heure tu vas au travail ?",
         note: "又...又... = à la fois... et...",
       },
       {
@@ -232,7 +232,7 @@ export const unit66: CourseUnit = {
         native: "很好！台灣的生活很舒服吧。你幾點睡覺？",
         romanization: "hěn hǎo! táiwān de shēnghuó hěn shūfú ba. nǐ jǐ diǎn shuìjiào?",
         french:
-          "Très bien ! La vie à Taiwan est agréable, non ? À quelle heure tu te couches ?",
+          "Très bien ! La vie à Taïwan est agréable, non ? À quelle heure tu te couches ?",
         note: "吧 (ba) pour demander confirmation.",
       },
     ],
@@ -242,7 +242,7 @@ export const unit66: CourseUnit = {
     "先...然後... pour exprimer une séquence d'actions — d'abord... puis...",
     "每天 (tous les jours) et 每個星期 (chaque semaine) pour exprimer la fréquence",
     "En chinois, le temps se place AVANT le verbe : 我七點起床 (je me lève à 7h), jamais après",
-    "La routine taiwanaise : petit-déjeuner dehors, sieste au bureau, dîner tardif, marchés de nuit",
+    "La routine taïwanaise : petit-déjeuner dehors, sieste au bureau, dîner tardif, marchés de nuit",
   ],
 
   vocabulary: [
@@ -516,14 +516,14 @@ export const unit66: CourseUnit = {
       id: "unit-66-ex8",
       type: "comprehension",
       question:
-        "Pourquoi les Taiwanais prennent-ils souvent leur petit-déjeuner à l'extérieur ?",
+        "Pourquoi les Taïwanais prennent-ils souvent leur petit-déjeuner à l'extérieur ?",
       correctAnswer:
         "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché — c'est une habitude culturelle",
       options: [
         "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché — c'est une habitude culturelle",
-        "Parce qu'il est interdit de cuisiner le matin dans les appartements taiwanais",
-        "Parce que les Taiwanais ne savent pas cuisiner",
-        "Parce que le petit-déjeuner n'est pas un repas important à Taiwan",
+        "Parce qu'il est interdit de cuisiner le matin dans les appartements taïwanais",
+        "Parce que les Taïwanais ne savent pas cuisiner",
+        "Parce que le petit-déjeuner n'est pas un repas important à Taïwan",
       ],
     },
   ],

@@ -43,7 +43,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "En Chine et à Taiwan, on compte de 1 à 10 sur une seule main ! Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que vous ne connaissez pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
+            "En Chine et à Taïwan, on compte de 1 à 10 sur une seule main ! Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que vous ne connaissez pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
         },
       ],
     },
@@ -59,7 +59,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : 個 (ge) est le classificateur universel. Quand vous ne connaissez pas le bon classificateur, utilisez 個. Les Taiwanais comprendront. C'est un peu familier, mais personne ne vous en voudra.",
+            "La bonne nouvelle : 個 (ge) est le classificateur universel. Quand vous ne connaissez pas le bon classificateur, utilisez 個. Les Taïwanais comprendront. C'est un peu familier, mais personne ne vous en voudra.",
         },
         {
           type: "example",
@@ -80,7 +80,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "Classificateurs essentiels pour survivre à Taiwan : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taiwanais). Avec ces cinq-là, vous couvrez 80 % des situations.",
+            "Classificateurs essentiels pour survivre à Taïwan : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taïwanais). Avec ces cinq-là, vous couvrez 80 % des situations.",
         },
         {
           type: "warning",
@@ -381,7 +381,7 @@ export const unit05: CourseUnit = {
       example: {
         sentence: "我沒去過台灣。",
         romanization: "wǒ méi qù guò Táiwān.",
-        translation: "Je ne suis jamais allé à Taiwan.",
+        translation: "Je ne suis jamais allé à Taïwan.",
       },
     },
     {

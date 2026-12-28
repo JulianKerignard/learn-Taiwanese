@@ -3,23 +3,23 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "La culture du travail à Taiwan",
+    title: "La culture du travail à Taïwan",
     type: "culture",
     content: [
       {
         type: "text",
         content:
-          "La culture du travail à Taiwan est un mélange fascinant d'influence japonaise (rigueur, respect de la hiérarchie, heures supplémentaires) et de pragmatisme chinois. Les horaires officiels sont généralement de 9h à 18h, mais dans la pratique, beaucoup de Taiwanais restent bien au-delà — pas toujours parce qu'ils ont du travail, mais parce que partir avant le patron est mal vu dans certaines entreprises. Le concept de 加班 (jiābān, heures supplémentaires) est omniprésent. Certaines entreprises le considèrent comme normal et ne le paient pas (illégalement), d'autres le compensent correctement. La loi du travail taiwanaise (勞基法, Láojī Fǎ) protège théoriquement les salariés, mais son application varie considérablement d'une entreprise à l'autre.",
+          "La culture du travail à Taïwan est un mélange fascinant d'influence japonaise (rigueur, respect de la hiérarchie, heures supplémentaires) et de pragmatisme chinois. Les horaires officiels sont généralement de 9h à 18h, mais dans la pratique, beaucoup de Taïwanais restent bien au-delà — pas toujours parce qu'ils ont du travail, mais parce que partir avant le patron est mal vu dans certaines entreprises. Le concept de 加班 (jiābān, heures supplémentaires) est omniprésent. Certaines entreprises le considèrent comme normal et ne le paient pas (illégalement), d'autres le compensent correctement. La loi du travail taïwanaise (勞基法, Láojī Fǎ) protège théoriquement les salariés, mais son application varie considérablement d'une entreprise à l'autre.",
       },
       {
         type: "text",
         content:
-          "La hiérarchie au travail est plus marquée qu'en France, mais moins rigide qu'au Japon. On s'adresse à son supérieur avec son titre : 經理 (jīnglǐ, manager), 主管 (zhǔguǎn, chef de service), 老闆 (lǎobǎn, patron). Tutoyer son patron ou l'appeler par son prénom serait impensable dans la plupart des entreprises taiwanaises. En revanche, entre collègues de même niveau, l'ambiance est souvent chaleureuse et détendue. Les startups et les entreprises tech ont une culture plus occidentale et plus horizontale, surtout celles fondées par des Taiwanais qui ont vécu à l'étranger.",
+          "La hiérarchie au travail est plus marquée qu'en France, mais moins rigide qu'au Japon. On s'adresse à son supérieur avec son titre : 經理 (jīnglǐ, manager), 主管 (zhǔguǎn, chef de service), 老闆 (lǎobǎn, patron). Tutoyer son patron ou l'appeler par son prénom serait impensable dans la plupart des entreprises taïwanaises. En revanche, entre collègues de même niveau, l'ambiance est souvent chaleureuse et détendue. Les startups et les entreprises tech ont une culture plus occidentale et plus horizontale, surtout celles fondées par des Taïwanais qui ont vécu à l'étranger.",
       },
       {
         type: "text",
         content:
-          "Le 便當 (biàndāng, boîte-repas/bento) est au cœur de la pause déjeuner taiwanaise. Plutôt que de sortir au restaurant, beaucoup de Taiwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide — 20-30 minutes maximum — et la sieste de midi (午休, wǔxiū) est une institution. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. Ce n'est pas de la paresse — c'est culturellement accepté et même encouragé pour la productivité.",
+          "Le 便當 (biàndāng, boîte-repas/bento) est au cœur de la pause déjeuner taïwanaise. Plutôt que de sortir au restaurant, beaucoup de Taïwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide — 20-30 minutes maximum — et la sieste de midi (午休, wǔxiū) est une institution. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. Ce n'est pas de la paresse — c'est culturellement accepté et même encouragé pour la productivité.",
       },
       {
         type: "example",
@@ -32,12 +32,12 @@ const sections: CourseSection[] = [
       {
         type: "comparison",
         content:
-          "France vs Taiwan au travail : en France, la pause déjeuner dure 1-2 heures au restaurant avec les collègues. À Taiwan, c'est 30 minutes de 便當 suivi d'une sieste. En France, partir à 18h est normal. À Taiwan, partir avant son patron peut être mal vu. En France, exprimer son désaccord en réunion est valorisé. À Taiwan, on exprime ses réserves en privé, après la réunion, pour ne pas faire perdre la face au supérieur.",
+          "France vs Taïwan au travail : en France, la pause déjeuner dure 1-2 heures au restaurant avec les collègues. À Taïwan, c'est 30 minutes de 便當 suivi d'une sieste. En France, partir à 18h est normal. À Taïwan, partir avant son patron peut être mal vu. En France, exprimer son désaccord en réunion est valorisé. À Taïwan, on exprime ses réserves en privé, après la réunion, pour ne pas faire perdre la face au supérieur.",
       },
       {
         type: "tip",
         content:
-          "L'expression 加油 (jiāyóu, littéralement « ajouter du carburant ») est omniprésente au travail. C'est un encouragement universel — « courage ! », « allez ! », « tu peux le faire ! ». Vous l'entendrez constamment : avant un examen, un projet difficile, ou simplement pour remonter le moral d'un collègue. Adoptez-la, les Taiwanais adoreront.",
+          "L'expression 加油 (jiāyóu, littéralement « ajouter du carburant ») est omniprésente au travail. C'est un encouragement universel — « courage ! », « allez ! », « tu peux le faire ! ». Vous l'entendrez constamment : avant un examen, un projet difficile, ou simplement pour remonter le moral d'un collègue. Adoptez-la, les Taïwanais adoreront.",
       },
     ],
   },
@@ -48,12 +48,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "LINE n'est pas seulement une application sociale à Taiwan — c'est un outil professionnel de premier plan. Beaucoup d'entreprises utilisent des groupes LINE pour la communication interne, les notifications urgentes, et même les demandes de congé. Votre patron vous écrira sur LINE le soir et le weekend. Les frontières entre vie professionnelle et personnelle sont floues à Taiwan, et LINE en est le principal vecteur. Astuce : créez un compte LINE séparé pour le travail si vous voulez préserver votre santé mentale, ou au minimum désactivez les notifications des groupes pro en dehors des heures de bureau.",
+          "LINE n'est pas seulement une application sociale à Taïwan — c'est un outil professionnel de premier plan. Beaucoup d'entreprises utilisent des groupes LINE pour la communication interne, les notifications urgentes, et même les demandes de congé. Votre patron vous écrira sur LINE le soir et le weekend. Les frontières entre vie professionnelle et personnelle sont floues à Taïwan, et LINE en est le principal vecteur. Astuce : créez un compte LINE séparé pour le travail si vous voulez préserver votre santé mentale, ou au minimum désactivez les notifications des groupes pro en dehors des heures de bureau.",
       },
       {
         type: "text",
         content:
-          "Pour les emails professionnels en chinois, la structure est similaire au français mais avec des formules de politesse spécifiques. On commence par le titre de la personne suivi de son nom : 王經理您好 (Wáng jīnglǐ nín hǎo, « Bonjour Manager Wang »). Le corps du mail est direct et factuel. On termine par 謝謝 (xièxiè), 感謝 (gǎnxiè, « merci/reconnaissant »), ou 敬祝 順心 (jìng zhù shùnxīn, l'équivalent de « cordialement »). Les Taiwanais répondent généralement rapidement aux emails — si vous n'avez pas de réponse en 24h, un rappel poli par LINE est acceptable.",
+          "Pour les emails professionnels en chinois, la structure est similaire au français mais avec des formules de politesse spécifiques. On commence par le titre de la personne suivi de son nom : 王經理您好 (Wáng jīnglǐ nín hǎo, « Bonjour Manager Wang »). Le corps du mail est direct et factuel. On termine par 謝謝 (xièxiè), 感謝 (gǎnxiè, « merci/reconnaissant »), ou 敬祝 順心 (jìng zhù shùnxīn, l'équivalent de « cordialement »). Les Taïwanais répondent généralement rapidement aux emails — si vous n'avez pas de réponse en 24h, un rappel poli par LINE est acceptable.",
       },
       {
         type: "example",
@@ -67,7 +67,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "En réunion (開會, kāihuì), le vocabulaire de base est indispensable. La réunion commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taiwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kàn kàn, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
+          "En réunion (開會, kāihuì), le vocabulaire de base est indispensable. La réunion commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taïwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kàn kàn, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
       },
       {
         type: "example",
@@ -80,7 +80,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Les titres professionnels sont importants à Taiwan. Utilisez-les systématiquement : 老闆 (lǎobǎn, patron), 經理 (jīnglǐ, manager), 主任 (zhǔrèn, directeur de département), 老師 (lǎoshī, professeur — utilisé aussi pour tout expert ou mentor). En cas de doute, 先生 (xiānshēng, monsieur) ou 小姐 (xiǎojiě, mademoiselle) fonctionnent toujours.",
+          "Les titres professionnels sont importants à Taïwan. Utilisez-les systématiquement : 老闆 (lǎobǎn, patron), 經理 (jīnglǐ, manager), 主任 (zhǔrèn, directeur de département), 老師 (lǎoshī, professeur — utilisé aussi pour tout expert ou mentor). En cas de doute, 先生 (xiānshēng, monsieur) ou 小姐 (xiǎojiě, mademoiselle) fonctionnent toujours.",
       },
     ],
   },
@@ -96,7 +96,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les expressions quotidiennes au bureau : 上班 (shàngbān, aller au travail / être au travail) et 下班 (xiàbān, quitter le travail) sont les deux expressions les plus fréquentes. 你幾點下班？ (Nǐ jǐ diǎn xiàbān? — Tu finis à quelle heure ?) est une question que vous entendrez tous les jours. 請假 (qǐngjià, demander un congé) est essentielle — en taiwanais : 事假 (shìjià, congé personnel), 病假 (bìngjià, arrêt maladie), 年假 (niánjià, congé annuel). 辛苦了 (xīnkǔ le, « tu as travaillé dur ») est un compliment-encouragement utilisé constamment entre collègues, surtout en fin de journée.",
+          "Les expressions quotidiennes au bureau : 上班 (shàngbān, aller au travail / être au travail) et 下班 (xiàbān, quitter le travail) sont les deux expressions les plus fréquentes. 你幾點下班？ (Nǐ jǐ diǎn xiàbān? — Tu finis à quelle heure ?) est une question que vous entendrez tous les jours. 請假 (qǐngjià, demander un congé) est essentielle — en taïwanais : 事假 (shìjià, congé personnel), 病假 (bìngjià, arrêt maladie), 年假 (niánjià, congé annuel). 辛苦了 (xīnkǔ le, « tu as travaillé dur ») est un compliment-encouragement utilisé constamment entre collègues, surtout en fin de journée.",
       },
       {
         type: "example",
@@ -116,17 +116,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le matériel de bureau a aussi ses mots spécifiques : 印表機 (yìnbiǎo jī, imprimante — notez que c'est le terme taiwanais, en Chine on dit 打印機), 影印機 (yǐngyìn jī, photocopieuse), 會議室 (huìyì shì, salle de réunion), 茶水間 (cháshuǐ jiān, coin café/thé — littéralement « pièce eau-thé »). La 茶水間 est un lieu social crucial dans les bureaux taiwanais : c'est là qu'on discute, qu'on apprend les rumeurs, et qu'on tisse des liens avec ses collègues.",
+          "Le matériel de bureau a aussi ses mots spécifiques : 印表機 (yìnbiǎo jī, imprimante — notez que c'est le terme taïwanais, en Chine on dit 打印機), 影印機 (yǐngyìn jī, photocopieuse), 會議室 (huìyì shì, salle de réunion), 茶水間 (cháshuǐ jiān, coin café/thé — littéralement « pièce eau-thé »). La 茶水間 est un lieu social crucial dans les bureaux taïwanais : c'est là qu'on discute, qu'on apprend les rumeurs, et qu'on tisse des liens avec ses collègues.",
       },
       {
         type: "tip",
         content:
-          "L'expression 進步 (jìnbù, progrès/progresser) est très valorisée au travail à Taiwan. Si votre patron vous dit 你最近進步很多 (nǐ zuìjìn jìnbù hěn duō, « tu as beaucoup progressé récemment »), c'est un compliment majeur. Utilisez-la aussi pour encourager vos collègues — c'est toujours bien reçu.",
+          "L'expression 進步 (jìnbù, progrès/progresser) est très valorisée au travail à Taïwan. Si votre patron vous dit 你最近進步很多 (nǐ zuìjìn jìnbù hěn duō, « tu as beaucoup progressé récemment »), c'est un compliment majeur. Utilisez-la aussi pour encourager vos collègues — c'est toujours bien reçu.",
       },
       {
         type: "warning",
         content:
-          "Ne parlez jamais de votre salaire (薪水, xīnshuǐ) ouvertement avec vos collègues à Taiwan. C'est considéré comme extrêmement indélicat, encore plus qu'en France. Certains contrats incluent même une clause de confidentialité salariale. Si quelqu'un vous demande combien vous gagnez, la réponse standard est 還好 (hái hǎo, « ça va ») ou 普通 (pǔtōng, « normal »).",
+          "Ne parlez jamais de votre salaire (薪水, xīnshuǐ) ouvertement avec vos collègues à Taïwan. C'est considéré comme extrêmement indélicat, encore plus qu'en France. Certains contrats incluent même une clause de confidentialité salariale. Si quelqu'un vous demande combien vous gagnez, la réponse standard est 還好 (hái hǎo, « ça va ») ou 普通 (pǔtōng, « normal »).",
       },
     ],
   },
@@ -138,7 +138,7 @@ const workLesson: Lesson = {
   title: "Le travail",
   titleNative: "工作",
   description:
-    "Découvrez la culture du travail taiwanaise, la communication professionnelle et le vocabulaire du bureau.",
+    "Découvrez la culture du travail taïwanaise, la communication professionnelle et le vocabulaire du bureau.",
   icon: "工",
   category: "daily",
   order: 8,
@@ -339,7 +339,7 @@ const workLesson: Lesson = {
       reading: "ㄨㄛˇ ㄐㄧㄣ ㄊㄧㄢ ㄧㄠˋ ㄐㄧㄚ ㄅㄢ",
       french: "Je dois faire des heures sup' aujourd'hui.",
       english: "I have to work overtime today.",
-      context: "Expression malheureusement très courante à Taiwan.",
+      context: "Expression malheureusement très courante à Taïwan.",
     },
     {
       native: "辛苦了！",
@@ -380,10 +380,10 @@ const workLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "La sieste de midi (午休, wǔxiū) est une tradition dans les entreprises taiwanaises. Les lumières s'éteignent, tout le monde dort la tête sur le bureau pendant 30-60 minutes. C'est culturellement normal et même encouragé.",
+    "La sieste de midi (午休, wǔxiū) est une tradition dans les entreprises taïwanaises. Les lumières s'éteignent, tout le monde dort la tête sur le bureau pendant 30-60 minutes. C'est culturellement normal et même encouragé.",
     "Le 便當 (biàndāng, bento/boîte-repas) est le déjeuner standard au bureau. Livré ou acheté au rez-de-chaussée, il coûte 60-100 NT$ et contient du riz, de la viande, des légumes. C'est rapide, économique et pratique.",
-    "辛苦了 (xīnkǔ le) est probablement l'expression la plus utile au travail à Taiwan. Elle signifie « tu as travaillé dur / merci pour tes efforts ». Dites-la à vos collègues en partant le soir, après un projet difficile, ou quand quelqu'un vous rend service.",
-    "L'expression 加油 (jiāyóu, littéralement « ajouter de l'huile/carburant ») est l'encouragement universel taiwanais. On l'utilise au travail, au sport, aux examens, dans la vie quotidienne. C'est le « courage ! » ou « allez ! » taiwanais.",
+    "辛苦了 (xīnkǔ le) est probablement l'expression la plus utile au travail à Taïwan. Elle signifie « tu as travaillé dur / merci pour tes efforts ». Dites-la à vos collègues en partant le soir, après un projet difficile, ou quand quelqu'un vous rend service.",
+    "L'expression 加油 (jiāyóu, littéralement « ajouter de l'huile/carburant ») est l'encouragement universel taïwanais. On l'utilise au travail, au sport, aux examens, dans la vie quotidienne. C'est le « courage ! » ou « allez ! » taïwanais.",
     "LINE est utilisé comme outil de communication professionnelle. Votre patron et vos collègues vous contacteront par LINE, y compris le soir et le weekend. Les frontières entre vie pro et perso sont plus floues qu'en France.",
   ],
   quiz: [

@@ -69,7 +69,7 @@ export const unit47: CourseUnit = {
           native: "我是法國人，我在台灣，我有很多朋友。",
           romanization: "wǒ shì Fǎguó rén, wǒ zài Táiwān, wǒ yǒu hěn duō péngyǒu.",
           translation:
-            "Je suis français, je suis à Taiwan, j'ai beaucoup d'amis.",
+            "Je suis français, je suis à Taïwan, j'ai beaucoup d'amis.",
           content:
             "是 (identité) + 在 (localisation) + 有 (possession) dans une même phrase.",
         },
@@ -90,7 +90,7 @@ export const unit47: CourseUnit = {
           translation:
             "Je veux deux bubble teas et un bol de riz au porc braisé.",
           content:
-            "杯 pour les boissons, 碗 pour les bols. Commande typique à Taiwan.",
+            "杯 pour les boissons, 碗 pour les bols. Commande typique à Taïwan.",
         },
         {
           type: "tip",
@@ -145,7 +145,7 @@ export const unit47: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous pouvez vous présenter, commander à manger, demander votre chemin et fixer un rendez-vous, vous maîtrisez les bases de survie HSK 1 à Taiwan. Bravo !",
+            "Si vous pouvez vous présenter, commander à manger, demander votre chemin et fixer un rendez-vous, vous maîtrisez les bases de survie HSK 1 à Taïwan. Bravo !",
         },
       ],
     },
@@ -171,7 +171,7 @@ export const unit47: CourseUnit = {
         "Bonjour, comment vous appelez-vous ?",
         "Bonjour, où allez-vous ?",
         "Bonjour, quel âge avez-vous ?",
-        "Bonjour, vous êtes taiwanais ?",
+        "Bonjour, vous êtes taïwanais ?",
       ],
     },
     {
@@ -227,7 +227,7 @@ export const unit47: CourseUnit = {
       id: "unit-47-ex6",
       type: "comprehension",
       question:
-        "我在台北住了兩個月了。我覺得台灣人很友善，食物很好吃，可是天氣太熱了。— Que pense cette personne du temps à Taiwan ?",
+        "我在台北住了兩個月了。我覺得台灣人很友善，食物很好吃，可是天氣太熱了。— Que pense cette personne du temps à Taïwan ?",
       correctAnswer: "Il fait trop chaud.",
       options: [
         "Il fait trop chaud.",
@@ -266,12 +266,12 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex9",
       type: "fill-blank",
-      question: "你喜歡吃什麼？我喜歡吃台灣___小吃。(J'aime manger les en-cas de Taiwan.)",
+      question: "你喜歡吃什麼？我喜歡吃台灣___小吃。(J'aime manger les en-cas de Taïwan.)",
       correctAnswer: "的",
       options: ["的", "了", "嗎", "在"],
       optionsHint: ["de", "le", "ma", "zài"],
       optionsReading: ["ㄉㄜ˙", "ㄌㄜ˙", "ㄇㄚ", "ㄗㄞˋ"],
-      hint: "Particule de possession/description reliant Taiwan aux en-cas.",
+      hint: "Particule de possession/description reliant Taïwan aux en-cas.",
     },
 
     // --- 3 TRANSLATE exercises ---

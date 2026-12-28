@@ -18,7 +18,7 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "La compréhension orale est la compétence la plus importante pour communiquer à Taiwan. Dans cette section, vous allez vous entraîner à comprendre des conversations réalistes couvrant tous les thèmes du HSK 1 : présentations, achats, directions, rendez-vous, météo, vie quotidienne.",
+            "La compréhension orale est la compétence la plus importante pour communiquer à Taïwan. Dans cette section, vous allez vous entraîner à comprendre des conversations réalistes couvrant tous les thèmes du HSK 1 : présentations, achats, directions, rendez-vous, météo, vie quotidienne.",
         },
         {
           type: "text",
@@ -69,7 +69,7 @@ export const unit71: CourseUnit = {
           native: "我叫小美，今年二十歲，是大學生。我住在台北，每天坐捷運去學校。我喜歡吃台灣的小吃，最喜歡珍珠奶茶和滷肉飯。週末的時候，我常常和朋友去夜市。",
           romanization: "wǒ jiào Xiǎoměi, jīnnián èrshí suì, shì dàxuéshēng. wǒ zhù zài Táiběi, měitiān zuò jiéyùn qù xuéxiào. wǒ xǐhuān chī Táiwān de xiǎochī, zuì xǐhuān zhēnzhū nǎichá hé lǔròufàn. zhōumò de shíhòu, wǒ chángcháng hé péngyǒu qù yèshì.",
           translation:
-            "Je m'appelle Xiaomei, j'ai 20 ans, je suis étudiante. J'habite à Taipei, chaque jour je prends le métro pour aller à l'école. J'aime manger les en-cas taiwanais, je préfère le bubble tea et le riz au porc braisé. Le week-end, je vais souvent au marché de nuit avec mes amis.",
+            "Je m'appelle Xiaomei, j'ai 20 ans, je suis étudiante. J'habite à Taipei, chaque jour je prends le métro pour aller à l'école. J'aime manger les en-cas taïwanais, je préfère le bubble tea et le riz au porc braisé. Le week-end, je vais souvent au marché de nuit avec mes amis.",
           content:
             "Texte de présentation type HSK 1. Tous les éléments essentiels : identité, âge, lieu, transport, goûts, habitudes.",
         },

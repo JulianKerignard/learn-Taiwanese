@@ -13,7 +13,6 @@ import { PARTICLE, SITTING_LENGTH } from "./accent";
 import AccentPairs from "./AccentPairs";
 import AccentPatterns from "./AccentPatterns";
 import AccentSitting from "./AccentSitting";
-import { useBrowserVoices } from "./ear";
 
 type View = "patterns" | "pairs";
 
@@ -37,7 +36,6 @@ export default function PitchAccentContent({
   accentGroups: AccentGroup[];
   minimalPairs: MinimalPair[];
 }) {
-  useBrowserVoices();
   const [view, setView] = useState<View>("patterns");
   // What is drawn is what is heard: the words alone, or with the particle.
   const [followed, setFollowed] = useState(true);

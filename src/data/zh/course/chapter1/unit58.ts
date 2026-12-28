@@ -18,7 +18,7 @@ export const unit58: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les noms des pièces de la maison est essentiel pour la vie quotidienne à Taiwan. Que tu cherches un appartement, que tu reçoives un ami chez toi, ou que tu décrives ton logement, ce vocabulaire te sera indispensable. En chinois, beaucoup de noms de pièces sont composés de deux caractères décrivant la fonction de la pièce, suivis de 室 (shì, pièce) ou 房 (fáng, chambre).",
+            "Connaître les noms des pièces de la maison est essentiel pour la vie quotidienne à Taïwan. Que tu cherches un appartement, que tu reçoives un ami chez toi, ou que tu décrives ton logement, ce vocabulaire te sera indispensable. En chinois, beaucoup de noms de pièces sont composés de deux caractères décrivant la fonction de la pièce, suivis de 室 (shì, pièce) ou 房 (fáng, chambre).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit58: CourseUnit = {
           romanization: "wòshì shì shuìjiào de dìfāng.",
           translation: "La chambre est l'endroit où l'on dort.",
           content:
-            "臥室 (wòshì) se compose de 臥 (se coucher) + 室 (pièce). C'est le terme formel pour « chambre à coucher ». Dans la vie courante à Taiwan, on entend aussi 房間 (fángjiān) qui signifie « pièce / chambre » de façon plus générale. Les Taiwanais disent souvent 我的房間 (ma chambre) plutôt que 我的臥室.",
+            "臥室 (wòshì) se compose de 臥 (se coucher) + 室 (pièce). C'est le terme formel pour « chambre à coucher ». Dans la vie courante à Taïwan, on entend aussi 房間 (fángjiān) qui signifie « pièce / chambre » de façon plus générale. Les Taïwanais disent souvent 我的房間 (ma chambre) plutôt que 我的臥室.",
         },
         {
           type: "example",
@@ -42,12 +42,12 @@ export const unit58: CourseUnit = {
           romanization: "wǒ jiā yǒu sān ge fángjiān.",
           translation: "Ma maison a trois chambres.",
           content:
-            "家 (jiā) signifie à la fois « maison » et « famille » — un bel exemple de la culture chinoise où le lieu et les gens qui y vivent sont indissociables. Pour compter les pièces, on utilise le classificateur 個 (ge). À Taiwan, les annonces immobilières décrivent les appartements avec la formule X房Y廳 (X chambres, Y salons), par exemple 兩房一廳 (deux chambres, un salon).",
+            "家 (jiā) signifie à la fois « maison » et « famille » — un bel exemple de la culture chinoise où le lieu et les gens qui y vivent sont indissociables. Pour compter les pièces, on utilise le classificateur 個 (ge). À Taïwan, les annonces immobilières décrivent les appartements avec la formule X房Y廳 (X chambres, Y salons), par exemple 兩房一廳 (deux chambres, un salon).",
         },
         {
           type: "tip",
           content:
-            "Les mots 門 (mén, porte) et 窗戶 (chuānghù, fenêtre) sont indispensables pour décrire une pièce. En chinois, on dit 開門 (ouvrir la porte) et 關門 (fermer la porte). À Taiwan, tu entendras souvent 請關門 (veuillez fermer la porte) dans les magasins climatisés — la climatisation est précieuse quand il fait 35°C dehors !",
+            "Les mots 門 (mén, porte) et 窗戶 (chuānghù, fenêtre) sont indispensables pour décrire une pièce. En chinois, on dit 開門 (ouvrir la porte) et 關門 (fermer la porte). À Taïwan, tu entendras souvent 請關門 (veuillez fermer la porte) dans les magasins climatisés — la climatisation est précieuse quand il fait 35°C dehors !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit58: CourseUnit = {
           romanization: "diànshì zài kètīng lǐmiàn.",
           translation: "La télévision est dans le salon.",
           content:
-            "裡面 (lǐmiàn) indique « à l'intérieur de ». On peut aussi utiliser 裡 tout seul : 客廳裡. Pour une pièce fermée, 裡面 est naturel. À Taiwan, le salon est souvent le centre de la vie familiale — c'est là qu'on regarde la télé, qu'on discute et qu'on reçoit les invités.",
+            "裡面 (lǐmiàn) indique « à l'intérieur de ». On peut aussi utiliser 裡 tout seul : 客廳裡. Pour une pièce fermée, 裡面 est naturel. À Taïwan, le salon est souvent le centre de la vie familiale — c'est là qu'on regarde la télé, qu'on discute et qu'on reçoit les invités.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit58: CourseUnit = {
           romanization: "xiézi zài mén wàimiàn.",
           translation: "Les chaussures sont à l'extérieur de la porte.",
           content:
-            "外面 (wàimiàn) signifie « à l'extérieur ». Au Taiwan, il est courant de retirer ses chaussures avant d'entrer dans une maison. On les laisse souvent devant la porte, d'où cette phrase très courante. Si tu es invité chez quelqu'un, observe si des chaussures sont alignées à l'entrée — c'est le signal qu'il faut enlever les tiennes !",
+            "外面 (wàimiàn) signifie « à l'extérieur ». Au Taïwan, il est courant de retirer ses chaussures avant d'entrer dans une maison. On les laisse souvent devant la porte, d'où cette phrase très courante. Si tu es invité chez quelqu'un, observe si des chaussures sont alignées à l'entrée — c'est le signal qu'il faut enlever les tiennes !",
         },
         {
           type: "example",
@@ -100,18 +100,18 @@ export const unit58: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour demander où se trouve quelque chose, utilise : [objet] + 在哪裡？Par exemple : 浴室在哪裡？(Où est la salle de bain ?) C'est une question extrêmement utile quand tu es chez quelqu'un ou dans un lieu public à Taiwan. La réponse suivra la structure 在 + lieu + position.",
+            "Pour demander où se trouve quelque chose, utilise : [objet] + 在哪裡？Par exemple : 浴室在哪裡？(Où est la salle de bain ?) C'est une question extrêmement utile quand tu es chez quelqu'un ou dans un lieu public à Taïwan. La réponse suivra la structure 在 + lieu + position.",
         },
       ],
     },
     {
-      title: "L'habitat à Taiwan : 台灣的房子",
+      title: "L'habitat à Taïwan : 台灣的房子",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "À Taiwan, la plupart des gens vivent en appartement (公寓, gōngyù) plutôt qu'en maison individuelle, surtout dans les grandes villes comme Taipei, Taichung ou Kaohsiung. Les immeubles résidentiels peuvent avoir de 5 à 30 étages. Les appartements sont généralement décrits par le nombre de chambres et de salons : 套房 (tàofáng, studio), 兩房一廳 (deux chambres un salon), etc.",
+            "À Taïwan, la plupart des gens vivent en appartement (公寓, gōngyù) plutôt qu'en maison individuelle, surtout dans les grandes villes comme Taipei, Taichung ou Kaohsiung. Les immeubles résidentiels peuvent avoir de 5 à 30 étages. Les appartements sont généralement décrits par le nombre de chambres et de salons : 套房 (tàofáng, studio), 兩房一廳 (deux chambres un salon), etc.",
         },
         {
           type: "example",
@@ -119,25 +119,25 @@ export const unit58: CourseUnit = {
           romanization: "wǒ zhù zài wǔ lóu.",
           translation: "J'habite au cinquième étage.",
           content:
-            "樓 (lóu) signifie « étage » ou « immeuble ». Pour dire l'étage, on met le numéro devant : 一樓 (1er étage), 二樓 (2e étage), etc. Attention : à Taiwan, le rez-de-chaussée est le 一樓 (premier étage), comme aux États-Unis. Beaucoup d'immeubles n'ont pas de 4e étage (四樓) car le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ) — on passe directement du 3e au 5e !",
+            "樓 (lóu) signifie « étage » ou « immeuble ». Pour dire l'étage, on met le numéro devant : 一樓 (1er étage), 二樓 (2e étage), etc. Attention : à Taïwan, le rez-de-chaussée est le 一樓 (premier étage), comme aux États-Unis. Beaucoup d'immeubles n'ont pas de 4e étage (四樓) car le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ) — on passe directement du 3e au 5e !",
         },
         {
           type: "example",
           native: "台灣的房子很小，但是很方便。",
           romanization: "táiwān de fángzi hěn xiǎo, dànshì hěn fāngbiàn.",
-          translation: "Les logements à Taiwan sont petits, mais très pratiques.",
+          translation: "Les logements à Taïwan sont petits, mais très pratiques.",
           content:
-            "Les appartements taiwanais sont souvent plus petits que les logements français, surtout à Taipei. Un studio (套房) fait typiquement 8 à 15 坪 (píng, unité de surface taiwanaise, 1 坪 ≈ 3,3 m²). Malgré la taille réduite, les logements sont bien équipés et proches des transports en commun, des convenience stores (便利商店) et des marchés.",
+            "Les appartements taïwanais sont souvent plus petits que les logements français, surtout à Taipei. Un studio (套房) fait typiquement 8 à 15 坪 (píng, unité de surface taïwanaise, 1 坪 ≈ 3,3 m²). Malgré la taille réduite, les logements sont bien équipés et proches des transports en commun, des convenience stores (便利商店) et des marchés.",
         },
         {
           type: "text",
           content:
-            "Un trait distinctif des maisons taiwanaises : on enlève toujours ses chaussures à l'entrée. La plupart des foyers ont des pantoufles (拖鞋, tuōxié) pour les invités. La cuisine est souvent petite car beaucoup de Taiwanais mangent à l'extérieur ou achètent des plats à emporter. Le balcon (陽台, yángtái) sert souvent à faire sécher le linge — les sèche-linge sont rares à Taiwan.",
+            "Un trait distinctif des maisons taïwanaises : on enlève toujours ses chaussures à l'entrée. La plupart des foyers ont des pantoufles (拖鞋, tuōxié) pour les invités. La cuisine est souvent petite car beaucoup de Taïwanais mangent à l'extérieur ou achètent des plats à emporter. Le balcon (陽台, yángtái) sert souvent à faire sécher le linge — les sèche-linge sont rares à Taïwan.",
         },
         {
           type: "tip",
           content:
-            "Si tu cherches un appartement à Taiwan, les sites les plus populaires sont 591房屋交易 et 好房網. Les loyers se disent en 月租 (yuèzū, loyer mensuel). À Taipei, un studio coûte environ 8 000 à 15 000 NT$ par mois. En dehors de Taipei, les prix sont nettement plus bas. Le vocabulaire de cette unité te sera très utile pour comprendre les annonces !",
+            "Si tu cherches un appartement à Taïwan, les sites les plus populaires sont 591房屋交易 et 好房網. Les loyers se disent en 月租 (yuèzū, loyer mensuel). À Taipei, un studio coûte environ 8 000 à 15 000 NT$ par mois. En dehors de Taipei, les prix sont nettement plus bas. Le vocabulaire de cette unité te sera très utile pour comprendre les annonces !",
         },
       ],
     },
@@ -145,7 +145,7 @@ export const unit58: CourseUnit = {
 
   dialogue: {
     context:
-      "Marie rend visite à son amie taiwanaise Xiǎoméi (小美) dans son nouvel appartement à Taipei. Xiǎoméi lui fait visiter les lieux.",
+      "Marie rend visite à son amie taïwanaise Xiǎoméi (小美) dans son nouvel appartement à Taipei. Xiǎoméi lui fait visiter les lieux.",
     lines: [
       {
         speaker: "小美",
@@ -207,8 +207,8 @@ export const unit58: CourseUnit = {
   keyPoints: [
     "Les pièces de la maison : 客廳 (salon), 廚房 (cuisine), 浴室 (salle de bain), 臥室 (chambre)",
     "Structure de localisation : sujet + 在 + lieu + position (裡面/外面/上面/下面)",
-    "On enlève ses chaussures à l'entrée dans les foyers taiwanais",
-    "Les appartements à Taiwan sont décrits par le nombre de chambres : 兩房一廳 = deux chambres un salon",
+    "On enlève ses chaussures à l'entrée dans les foyers taïwanais",
+    "Les appartements à Taïwan sont décrits par le nombre de chambres : 兩房一廳 = deux chambres un salon",
   ],
 
   vocabulary: [
@@ -446,12 +446,12 @@ export const unit58: CourseUnit = {
       id: "unit-58-ex5",
       type: "comprehension",
       question:
-        "Pourquoi certains immeubles à Taiwan n'ont-ils pas de 4e étage ?",
+        "Pourquoi certains immeubles à Taïwan n'ont-ils pas de 4e étage ?",
       correctAnswer:
         "Parce que le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ), ce qui est considéré comme malchanceux",
       options: [
         "Parce que le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ), ce qui est considéré comme malchanceux",
-        "Parce que les immeubles taiwanais sont toujours construits sur 3 étages",
+        "Parce que les immeubles taïwanais sont toujours construits sur 3 étages",
         "Parce que le 4e étage est réservé aux commerces",
         "Parce que c'est une tradition architecturale japonaise",
       ],

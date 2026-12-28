@@ -7,7 +7,7 @@ export const unit82: CourseUnit = {
   titleNative: "家庭關係",
   chapter: 4,
   description:
-    "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taiwan et les 紅包. Apprenez aussi à parler de votre famille.",
+    "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taïwan et les 紅包. Apprenez aussi à parler de votre famille.",
   icon: "親",
 
   sections: [
@@ -39,7 +39,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taiwanais utilisent aussi ces termes pour des non-parents ! 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
+            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taïwanais utilisent aussi ces termes pour des non-parents ! 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
         },
         {
           type: "example",
@@ -60,18 +60,18 @@ export const unit82: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, appeler un inconnu 叔叔 ou 阿姨 est une marque de respect. Les enfants appellent les amis de leurs parents ainsi. Même les adultes utilisent 大哥 (dàgē, « grand frère ») ou 大姐 (dàjiě, « grande sœur ») pour s'adresser à des inconnus d'âge similaire de façon amicale.",
+            "À Taïwan, appeler un inconnu 叔叔 ou 阿姨 est une marque de respect. Les enfants appellent les amis de leurs parents ainsi. Même les adultes utilisent 大哥 (dàgē, « grand frère ») ou 大姐 (dàjiě, « grande sœur ») pour s'adresser à des inconnus d'âge similaire de façon amicale.",
         },
       ],
     },
     {
-      title: "Le mariage à Taiwan",
+      title: "Le mariage à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le mariage (結婚, jiéhūn) à Taiwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. Tradition incontournable : les 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de votre relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). IMPORTANT : toujours un nombre pair, jamais avec le chiffre 4 !",
+            "Le mariage (結婚, jiéhūn) à Taïwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. Tradition incontournable : les 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de votre relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). IMPORTANT : toujours un nombre pair, jamais avec le chiffre 4 !",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit82: CourseUnit = {
           romanization: "nǐ de hóngbāo yào bāo duōshǎo?",
           translation: "Tu vas mettre combien dans ton enveloppe rouge ?",
           content:
-            "紅包 = enveloppe rouge. 包 = emballer/mettre dedans. Le montant est une science sociale à Taiwan !",
+            "紅包 = enveloppe rouge. 包 = emballer/mettre dedans. Le montant est une science sociale à Taïwan !",
         },
         {
           type: "example",
@@ -100,12 +100,12 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Fait surprenant : le divorce à Taiwan est parmi les plus simples au monde. Un divorce par consentement mutuel (協議離婚, xiéyì líhūn) ne nécessite que les signatures des deux époux et de deux témoins, le tout enregistré à la mairie — pas besoin d'avocat ni de juge !",
+            "Fait surprenant : le divorce à Taïwan est parmi les plus simples au monde. Un divorce par consentement mutuel (協議離婚, xiéyì líhūn) ne nécessite que les signatures des deux époux et de deux témoins, le tout enregistré à la mairie — pas besoin d'avocat ni de juge !",
         },
         {
           type: "tip",
           content:
-            "Taiwan est le premier pays d'Asie à avoir légalisé le mariage entre personnes de même sexe (同性婚姻, tóngxìng hūnyīn) en 2019. C'est un sujet de fierté pour beaucoup de Taiwanais, et cela reflète les valeurs progressistes de la société taiwanaise.",
+            "Taïwan est le premier pays d'Asie à avoir légalisé le mariage entre personnes de même sexe (同性婚姻, tóngxìng hūnyīn) en 2019. C'est un sujet de fierté pour beaucoup de Taïwanais, et cela reflète les valeurs progressistes de la société taïwanaise.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taiwan, parler de sa famille est une conversation courante et tout à fait normale. On vous demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour vous.",
+            "À Taïwan, parler de sa famille est une conversation courante et tout à fait normale. On vous demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour vous.",
         },
         {
           type: "example",
@@ -146,7 +146,7 @@ export const unit82: CourseUnit = {
           type: "example",
           native: "我丈夫是台灣人。",
           romanization: "wǒ zhàngfu shì Táiwān rén.",
-          translation: "Mon mari est taiwanais.",
+          translation: "Mon mari est taïwanais.",
           content:
             "丈夫 (zhàngfu) = mari/époux. 太太 (tàitai) = femme/épouse.",
         },
@@ -169,7 +169,7 @@ export const unit82: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes à un dîner avec des amis taiwanais et on vous pose des questions sur votre famille.",
+      "Vous êtes à un dîner avec des amis taïwanais et on vous pose des questions sur votre famille.",
     lines: [
       {
         speaker: "朋友",
@@ -217,8 +217,8 @@ export const unit82: CourseUnit = {
     "Côté paternel : 爺爺/奶奶 (grands-parents). Côté maternel : 外公/外婆 (外 = extérieur).",
     "Frères/sœurs par âge : 哥哥 (grand frère), 姐姐 (grande sœur), 弟弟 (petit frère), 妹妹 (petite sœur).",
     "結婚 = se marier. 紅包 au mariage : 1 600~3 600 NT$. Toujours pair, jamais avec 4.",
-    "Les Taiwanais utilisent les termes familiaux pour les non-parents : 叔叔, 阿姨, 大哥, 大姐.",
-    "Questions sur la famille (mariage, enfants) = tout à fait normales à Taiwan.",
+    "Les Taïwanais utilisent les termes familiaux pour les non-parents : 叔叔, 阿姨, 大哥, 大姐.",
+    "Questions sur la famille (mariage, enfants) = tout à fait normales à Taïwan.",
   ],
 
   vocabulary: [

@@ -3,13 +3,13 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "Le système de santé taiwanais",
+    title: "Le système de santé taïwanais",
     type: "theory",
     content: [
       {
         type: "text",
         content:
-          "Le système de santé taiwanais est considéré comme l'un des meilleurs au monde, et pour une bonne raison. Le 全民健保 (quánmín jiànbǎo, assurance maladie nationale, connue sous le sigle NHI — National Health Insurance) couvre l'ensemble de la population taiwanaise et les résidents étrangers éligibles. Créé en 1995 et inspiré du système canadien, le NHI offre une couverture quasi-universelle avec des coûts dérisoires pour le patient. Une consultation chez un médecin généraliste coûte environ 150-300 NT$ (4-8€) tout compris, médicaments inclus. Une visite aux urgences : 450-750 NT$ (12-20€). Un scanner IRM : autour de 500 NT$ avec le NHI. Comparé à la France, c'est d'une simplicité et d'une accessibilité remarquables.",
+          "Le système de santé taïwanais est considéré comme l'un des meilleurs au monde, et pour une bonne raison. Le 全民健保 (quánmín jiànbǎo, assurance maladie nationale, connue sous le sigle NHI — National Health Insurance) couvre l'ensemble de la population taïwanaise et les résidents étrangers éligibles. Créé en 1995 et inspiré du système canadien, le NHI offre une couverture quasi-universelle avec des coûts dérisoires pour le patient. Une consultation chez un médecin généraliste coûte environ 150-300 NT$ (4-8€) tout compris, médicaments inclus. Une visite aux urgences : 450-750 NT$ (12-20€). Un scanner IRM : autour de 500 NT$ avec le NHI. Comparé à la France, c'est d'une simplicité et d'une accessibilité remarquables.",
       },
       {
         type: "text",
@@ -26,7 +26,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les pharmacies (藥局, yàojú) à Taiwan sont partout et facilement identifiables par leur croix verte. Contrairement à la France, beaucoup de médicaments sont disponibles sans ordonnance (成藥, chéngyào), y compris certains antibiotiques légers et anti-inflammatoires. Le pharmacien (藥師, yàoshī) est une ressource précieuse : il peut vous conseiller pour des problèmes mineurs sans avoir à consulter un médecin. Les chaînes comme 大樹藥局 (Dashu) ou 屈臣氏 (Watsons) sont omniprésentes. Si le médecin vous prescrit des médicaments, ceux-ci sont généralement préparés et distribués directement à la clinique — pas besoin de faire un détour à la pharmacie.",
+          "Les pharmacies (藥局, yàojú) à Taïwan sont partout et facilement identifiables par leur croix verte. Contrairement à la France, beaucoup de médicaments sont disponibles sans ordonnance (成藥, chéngyào), y compris certains antibiotiques légers et anti-inflammatoires. Le pharmacien (藥師, yàoshī) est une ressource précieuse : il peut vous conseiller pour des problèmes mineurs sans avoir à consulter un médecin. Les chaînes comme 大樹藥局 (Dashu) ou 屈臣氏 (Watsons) sont omniprésentes. Si le médecin vous prescrit des médicaments, ceux-ci sont généralement préparés et distribués directement à la clinique — pas besoin de faire un détour à la pharmacie.",
       },
       {
         type: "comparison",
@@ -87,12 +87,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Si vous avez des allergies médicamenteuses (藥物過敏, yàowù guòmǐn), informez TOUJOURS le médecin et le pharmacien. L'expression clé : 我對___過敏 (Wǒ duì ___ guòmǐn, « Je suis allergique à ___ »). Préparez cette phrase à l'avance avec le nom du médicament concerné. Si vous ne connaissez pas le nom en chinois, montrez la boîte ou dites le nom anglais — les médecins taiwanais ont une bonne formation en anglais médical.",
+          "Si vous avez des allergies médicamenteuses (藥物過敏, yàowù guòmǐn), informez TOUJOURS le médecin et le pharmacien. L'expression clé : 我對___過敏 (Wǒ duì ___ guòmǐn, « Je suis allergique à ___ »). Préparez cette phrase à l'avance avec le nom du médicament concerné. Si vous ne connaissez pas le nom en chinois, montrez la boîte ou dites le nom anglais — les médecins taïwanais ont une bonne formation en anglais médical.",
       },
       {
         type: "tip",
         content:
-          "Les médicaments taiwanais sont souvent sous forme de poudre en sachet plutôt que de comprimés. C'est normal et courant — la médecine chinoise a influencé cette pratique. Le goût est souvent amer, mais les sachets sont pré-dosés et pratiques. Mélangez la poudre avec de l'eau tiède si le goût est trop fort.",
+          "Les médicaments taïwanais sont souvent sous forme de poudre en sachet plutôt que de comprimés. C'est normal et courant — la médecine chinoise a influencé cette pratique. Le goût est souvent amer, mais les sachets sont pré-dosés et pratiques. Mélangez la poudre avec de l'eau tiède si le goût est trop fort.",
       },
     ],
   },
@@ -103,7 +103,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "En cas d'urgence à Taiwan : le numéro des pompiers et ambulances est le 119, le numéro de la police est le 110. Ces numéros fonctionnent même sans carte SIM. L'ambulance est gratuite et les temps d'intervention sont rapides, surtout en ville. Aux urgences (急診, jízhěn), le triage fonctionne par niveau de gravité : les cas vitaux passent en premier, les cas moins urgents attendent — parfois longtemps. Apportez votre carte NHI, votre ARC, et si possible un ami taiwanais pour vous aider avec la communication. Les grands hôpitaux de Taipei ont souvent du personnel anglophone, mais ce n'est pas garanti dans les petites villes.",
+          "En cas d'urgence à Taïwan : le numéro des pompiers et ambulances est le 119, le numéro de la police est le 110. Ces numéros fonctionnent même sans carte SIM. L'ambulance est gratuite et les temps d'intervention sont rapides, surtout en ville. Aux urgences (急診, jízhěn), le triage fonctionne par niveau de gravité : les cas vitaux passent en premier, les cas moins urgents attendent — parfois longtemps. Apportez votre carte NHI, votre ARC, et si possible un ami taïwanais pour vous aider avec la communication. Les grands hôpitaux de Taipei ont souvent du personnel anglophone, mais ce n'est pas garanti dans les petites villes.",
       },
       {
         type: "example",
@@ -115,16 +115,16 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La médecine chinoise traditionnelle (中醫, zhōngyī) est très populaire à Taiwan et couverte par le NHI. Les cliniques de 中醫 proposent l'acupuncture (針灸, zhēnjiǔ), le massage thérapeutique (推拿, tuīná), les herbes médicinales (中藥, zhōngyào), et la moxibustion (艾灸, àijiǔ). Beaucoup de Taiwanais combinent médecine occidentale (西醫, xīyī) et médecine chinoise. C'est tout à fait accepté et les médecins des deux disciplines communiquent parfois. Pour des problèmes chroniques (maux de dos, digestion, insomnie, stress), la médecine chinoise peut être un bon complément.",
+          "La médecine chinoise traditionnelle (中醫, zhōngyī) est très populaire à Taïwan et couverte par le NHI. Les cliniques de 中醫 proposent l'acupuncture (針灸, zhēnjiǔ), le massage thérapeutique (推拿, tuīná), les herbes médicinales (中藥, zhōngyào), et la moxibustion (艾灸, àijiǔ). Beaucoup de Taïwanais combinent médecine occidentale (西醫, xīyī) et médecine chinoise. C'est tout à fait accepté et les médecins des deux disciplines communiquent parfois. Pour des problèmes chroniques (maux de dos, digestion, insomnie, stress), la médecine chinoise peut être un bon complément.",
       },
       {
         type: "text",
         content:
-          "L'expression 多喝水 (duō hē shuǐ, « bois plus d'eau ») est la prescription universelle à Taiwan, quel que soit votre problème. Mal à la tête ? 多喝水. Rhume ? 多喝水. Fatigue ? 多喝水. Rupture amoureuse ? 多喝水. C'est devenu un mème culturel que les Taiwanais utilisent avec autodérision. Mais blague à part, dans un climat subtropical humide et chaud, l'hydratation est effectivement cruciale — et les médecins taiwanais ont raison de le rappeler. Emportez toujours une bouteille d'eau, surtout l'été.",
+          "L'expression 多喝水 (duō hē shuǐ, « bois plus d'eau ») est la prescription universelle à Taïwan, quel que soit votre problème. Mal à la tête ? 多喝水. Rhume ? 多喝水. Fatigue ? 多喝水. Rupture amoureuse ? 多喝水. C'est devenu un mème culturel que les Taïwanais utilisent avec autodérision. Mais blague à part, dans un climat subtropical humide et chaud, l'hydratation est effectivement cruciale — et les médecins taïwanais ont raison de le rappeler. Emportez toujours une bouteille d'eau, surtout l'été.",
       },
       {
         type: "example",
-        content: "Le conseil médical universel taiwanais",
+        content: "Le conseil médical universel taïwanais",
         native: "多喝水、多休息，很快就會好了。",
         romanization: "Duō hē shuǐ, duō xiūxí, hěn kuài jiù huì hǎo le.",
         translation:
@@ -141,7 +141,7 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "La dengue (登革熱, dēnggé rè) est présente dans le sud de Taiwan, surtout pendant la saison des pluies. Utilisez du répulsif anti-moustique, portez des manches longues le soir, et consultez immédiatement si vous avez une forte fièvre avec des douleurs articulaires après une piqûre de moustique. Le virus ne se transmet pas entre humains.",
+          "La dengue (登革熱, dēnggé rè) est présente dans le sud de Taïwan, surtout pendant la saison des pluies. Utilisez du répulsif anti-moustique, portez des manches longues le soir, et consultez immédiatement si vous avez une forte fièvre avec des douleurs articulaires après une piqûre de moustique. Le virus ne se transmet pas entre humains.",
       },
       {
         type: "tip",
@@ -158,7 +158,7 @@ const healthLesson: Lesson = {
   title: "La santé",
   titleNative: "健康",
   description:
-    "Naviguez le système de santé taiwanais, décrivez vos symptômes et gérez les urgences.",
+    "Naviguez le système de santé taïwanais, décrivez vos symptômes et gérez les urgences.",
   icon: "醫",
   category: "survival",
   order: 9,
@@ -390,7 +390,7 @@ const healthLesson: Lesson = {
       reading: "ㄉㄨㄛ ㄏㄜ ㄕㄨㄟˇ ㄉㄨㄛ ㄒㄧㄡ ㄒㄧˊ",
       french: "Bois beaucoup d'eau et repose-toi.",
       english: "Drink lots of water and rest well.",
-      context: "Le conseil médical universel taiwanais — vous l'entendrez souvent !",
+      context: "Le conseil médical universel taïwanais — vous l'entendrez souvent !",
     },
     {
       native: "這個藥一天吃幾次？",
@@ -408,10 +408,10 @@ const healthLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "Le NHI (全民健保) taiwanais est classé parmi les meilleurs systèmes de santé au monde. Une consultation coûte 150-300 NT$ (4-8€) tout compris. Les étrangers résidents y ont accès après 6 mois.",
-    "多喝水 (duō hē shuǐ, « bois plus d'eau ») est devenu un mème culturel à Taiwan. C'est le conseil que vous recevrez pour TOUT problème de santé, du rhume à la dépression. Les Taiwanais en rient eux-mêmes, mais dans un climat subtropical, l'hydratation est effectivement cruciale.",
-    "La médecine chinoise traditionnelle (中醫) est largement pratiquée et couverte par le NHI. Beaucoup de Taiwanais consultent à la fois un médecin occidental et un praticien de médecine chinoise pour le même problème. L'acupuncture et les herbes médicinales sont très populaires.",
-    "Numéros d'urgence à Taiwan : 119 pour les pompiers et ambulances, 110 pour la police. Ces numéros fonctionnent même sans carte SIM dans le téléphone.",
+    "Le NHI (全民健保) taïwanais est classé parmi les meilleurs systèmes de santé au monde. Une consultation coûte 150-300 NT$ (4-8€) tout compris. Les étrangers résidents y ont accès après 6 mois.",
+    "多喝水 (duō hē shuǐ, « bois plus d'eau ») est devenu un mème culturel à Taïwan. C'est le conseil que vous recevrez pour TOUT problème de santé, du rhume à la dépression. Les Taïwanais en rient eux-mêmes, mais dans un climat subtropical, l'hydratation est effectivement cruciale.",
+    "La médecine chinoise traditionnelle (中醫) est largement pratiquée et couverte par le NHI. Beaucoup de Taïwanais consultent à la fois un médecin occidental et un praticien de médecine chinoise pour le même problème. L'acupuncture et les herbes médicinales sont très populaires.",
+    "Numéros d'urgence à Taïwan : 119 pour les pompiers et ambulances, 110 pour la police. Ces numéros fonctionnent même sans carte SIM dans le téléphone.",
   ],
   quiz: [
     {

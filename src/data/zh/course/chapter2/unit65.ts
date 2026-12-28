@@ -7,7 +7,7 @@ export const unit65: CourseUnit = {
   titleNative: "位置與地點",
   chapter: 2,
   description:
-    "Apprendre les mots de position (上面, 下面, 裡面...) et les lieux courants. Maîtriser les structures 在+lieu, 從...到... et 離...很近/很遠 pour décrire les emplacements et les distances, et découvrir le système d'adresses taiwanais avec ses 巷 et 弄.",
+    "Apprendre les mots de position (上面, 下面, 裡面...) et les lieux courants. Maîtriser les structures 在+lieu, 從...到... et 離...很近/很遠 pour décrire les emplacements et les distances, et découvrir le système d'adresses taïwanais avec ses 巷 et 弄.",
   icon: "在",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Les mots de position en chinois sont essentiels pour se repérer et donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Maîtriser ces mots vous permettra de vous orienter à Taiwan et de comprendre les indications des passants.",
+            "Les mots de position en chinois sont essentiels pour se repérer et donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Maîtriser ces mots vous permettra de vous orienter à Taïwan et de comprendre les indications des passants.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit65: CourseUnit = {
           romanization: "lǐmiàn, wàimiàn",
           translation: "À l'intérieur, à l'extérieur",
           content:
-            "裡面 (lǐmiàn) = à l'intérieur, dedans. 外面 (wàimiàn) = à l'extérieur, dehors. 他在房間裡面 (il est dans la chambre). 外面在下雨 (il pleut dehors). À Taiwan, on entend souvent 裡頭 (lǐtou) et 外頭 (wàitou) dans le langage parlé — c'est plus familier.",
+            "裡面 (lǐmiàn) = à l'intérieur, dedans. 外面 (wàimiàn) = à l'extérieur, dehors. 他在房間裡面 (il est dans la chambre). 外面在下雨 (il pleut dehors). À Taïwan, on entend souvent 裡頭 (lǐtou) et 外頭 (wàitou) dans le langage parlé — c'est plus familier.",
         },
         {
           type: "example",
@@ -116,18 +116,18 @@ export const unit65: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous demandez votre chemin à Taiwan, commencez par 請問 et utilisez ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taiwanais sont très serviables et feront souvent un effort considérable pour vous guider — certains vous accompagneront même !",
+            "Quand vous demandez votre chemin à Taïwan, commencez par 請問 et utilisez ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taïwanais sont très serviables et feront souvent un effort considérable pour vous guider — certains vous accompagneront même !",
         },
       ],
     },
     {
-      title: "Le système d'adresses à Taiwan : 路、街、巷、弄",
+      title: "Le système d'adresses à Taïwan : 路、街、巷、弄",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le système d'adresses taiwanais peut sembler déroutant au premier abord, mais il suit une logique hiérarchique très précise. Comprendre cette logique est essentiel pour trouver son chemin, recevoir des livraisons ou prendre un taxi à Taiwan. Les adresses se lisent du plus grand au plus petit : ville, district, route, ruelle, sous-ruelle, numéro, étage.",
+            "Le système d'adresses taïwanais peut sembler déroutant au premier abord, mais il suit une logique hiérarchique très précise. Comprendre cette logique est essentiel pour trouver son chemin, recevoir des livraisons ou prendre un taxi à Taïwan. Les adresses se lisent du plus grand au plus petit : ville, district, route, ruelle, sous-ruelle, numéro, étage.",
         },
         {
           type: "example",
@@ -143,12 +143,12 @@ export const unit65: CourseUnit = {
           romanization: "nǐ zhù jǐ xiàng jǐ hào?",
           translation: "Tu habites quelle ruelle, quel numéro ?",
           content:
-            "Les 巷 (xiàng, ruelles) et 弄 (nòng, sous-ruelles) sont le cœur du réseau résidentiel taiwanais. Ce sont de petites allées souvent bordées de maisons et d'immeubles, avec leurs propres petites communautés. Beaucoup de restaurants cachés et de trésors locaux se trouvent dans ces ruelles — les Taiwanais disent 巷弄美食 (měishí, bonne cuisine de ruelles).",
+            "Les 巷 (xiàng, ruelles) et 弄 (nòng, sous-ruelles) sont le cœur du réseau résidentiel taïwanais. Ce sont de petites allées souvent bordées de maisons et d'immeubles, avec leurs propres petites communautés. Beaucoup de restaurants cachés et de trésors locaux se trouvent dans ces ruelles — les Taïwanais disent 巷弄美食 (měishí, bonne cuisine de ruelles).",
         },
         {
           type: "text",
           content:
-            "Les adresses taiwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taiwanaise 「走」都通 sont vos meilleurs alliés.",
+            "Les adresses taïwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taïwanaise 「走」都通 sont vos meilleurs alliés.",
         },
         {
           type: "example",
@@ -156,12 +156,12 @@ export const unit65: CourseUnit = {
           romanization: "zhè fùjìn yǒu biànlì shāngdiàn ma? —— qiánmiàn nàge xiàngzi lǐmiàn yǒu yì jiā qī-shíyī.",
           translation: "Il y a un convenience store dans le coin ? —— Dans la ruelle là-devant, il y a un 7-11.",
           content:
-            "Les convenience stores (便利商店, biànlì shāngdiàn) sont PARTOUT à Taiwan — il y en a plus de 13 000 ! 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
+            "Les convenience stores (便利商店, biànlì shāngdiàn) sont PARTOUT à Taïwan — il y en a plus de 13 000 ! 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : quand vous prenez un taxi à Taiwan, montrez l'adresse écrite en chinois sur votre téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilisez aussi les convenience stores comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
+            "Conseil pratique : quand vous prenez un taxi à Taïwan, montrez l'adresse écrite en chinois sur votre téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilisez aussi les convenience stores comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
         },
       ],
     },
@@ -472,7 +472,7 @@ export const unit65: CourseUnit = {
     {
       id: "unit-65-ex5",
       type: "comprehension",
-      question: "Dans le système d'adresses taiwanais, que désigne 巷 (xiàng) ?",
+      question: "Dans le système d'adresses taïwanais, que désigne 巷 (xiàng) ?",
       correctAnswer:
         "Une ruelle qui part d'une route principale — un élément essentiel des adresses résidentielles",
       options: [
@@ -508,7 +508,7 @@ export const unit65: CourseUnit = {
       id: "unit-65-ex8",
       type: "comprehension",
       question:
-        "Pourquoi les convenience stores (便利商店) sont-ils souvent utilisés comme points de repère à Taiwan ?",
+        "Pourquoi les convenience stores (便利商店) sont-ils souvent utilisés comme points de repère à Taïwan ?",
       correctAnswer:
         "Parce qu'il y en a plus de 13 000 dans tout le pays — ils sont omniprésents et facilement identifiables",
       options: [

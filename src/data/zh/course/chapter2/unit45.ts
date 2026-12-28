@@ -18,7 +18,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "La famille est au cœur de la culture taiwanaise. Savoir nommer les membres de sa famille est fondamental dans toute conversation. En chinois, les termes familiaux sont très précis : on distingue le frère aîné du frère cadet, la sœur aînée de la sœur cadette. Cette précision reflète l'importance de la hiérarchie familiale dans la culture chinoise.",
+            "La famille est au cœur de la culture taïwanaise. Savoir nommer les membres de sa famille est fondamental dans toute conversation. En chinois, les termes familiaux sont très précis : on distingue le frère aîné du frère cadet, la sœur aînée de la sœur cadette. Cette précision reflète l'importance de la hiérarchie familiale dans la culture chinoise.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit45: CourseUnit = {
           romanization: "érzi, nǚ'ér",
           translation: "Fils, fille",
           content:
-            "兒子 désigne le fils et 女兒 désigne la fille. Attention à la prononciation de 女 (nǚ) avec le troisième ton — c'est un son difficile pour les francophones. À Taiwan, on entend aussi 小孩 (xiǎohái) pour dire « enfant » de manière générale.",
+            "兒子 désigne le fils et 女兒 désigne la fille. Attention à la prononciation de 女 (nǚ) avec le troisième ton — c'est un son difficile pour les francophones. À Taïwan, on entend aussi 小孩 (xiǎohái) pour dire « enfant » de manière générale.",
         },
         {
           type: "example",
@@ -50,12 +50,12 @@ export const unit45: CourseUnit = {
           romanization: "xiānshēng, tàitai",
           translation: "Mari / Monsieur, épouse / Madame",
           content:
-            "先生 a deux sens : « monsieur » (forme de politesse) et « mari ». 太太 signifie « épouse » ou « madame ». En contexte familial : 我先生 = mon mari, 我太太 = ma femme. À Taiwan, les jeunes couples utilisent aussi 老公 (lǎogōng) et 老婆 (lǎopó), plus affectueux.",
+            "先生 a deux sens : « monsieur » (forme de politesse) et « mari ». 太太 signifie « épouse » ou « madame ». En contexte familial : 我先生 = mon mari, 我太太 = ma femme. À Taïwan, les jeunes couples utilisent aussi 老公 (lǎogōng) et 老婆 (lǎopó), plus affectueux.",
         },
         {
           type: "tip",
           content:
-            "À Taiwan, on appelle souvent les gens par leur lien familial même s'ils ne sont pas de la famille. Un ami plus âgé peut être appelé 哥 ou 姐. Une voisine âgée sera 阿姨 (āyí, tante). C'est une marque de respect et de proximité.",
+            "À Taïwan, on appelle souvent les gens par leur lien familial même s'ils ne sont pas de la famille. Un ami plus âgé peut être appelé 哥 ou 姐. Une voisine âgée sera 阿姨 (āyí, tante). C'est une marque de respect et de proximité.",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const unit45: CourseUnit = {
           romanization: "nǐ yǒu méiyǒu dìdi?",
           translation: "Est-ce que tu as un petit frère ?",
           content:
-            "Pour poser une question de type oui/non avec 有, on utilise la structure 有沒有. C'est la forme la plus courante à Taiwan. On peut aussi dire 你有弟弟嗎？ avec la particule interrogative 嗎, mais 有沒有 est plus naturel à l'oral.",
+            "Pour poser une question de type oui/non avec 有, on utilise la structure 有沒有. C'est la forme la plus courante à Taïwan. On peut aussi dire 你有弟弟嗎？ avec la particule interrogative 嗎, mais 有沒有 est plus naturel à l'oral.",
         },
         {
           type: "example",
@@ -108,18 +108,18 @@ export const unit45: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand un Taiwanais te demande 你有幾個兄弟姐妹？, tu peux répondre simplement : 我有一個姐姐 (j'ai une grande sœur) ou 我是獨生子/獨生女 (je suis fils/fille unique). Les Taiwanais adorent parler de la famille — c'est un sujet de conversation très courant.",
+            "Quand un Taïwanais te demande 你有幾個兄弟姐妹？, tu peux répondre simplement : 我有一個姐姐 (j'ai une grande sœur) ou 我是獨生子/獨生女 (je suis fils/fille unique). Les Taïwanais adorent parler de la famille — c'est un sujet de conversation très courant.",
         },
       ],
     },
     {
-      title: "La famille à Taiwan, une valeur centrale",
+      title: "La famille à Taïwan, une valeur centrale",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "À Taiwan, la famille n'est pas juste un lien biologique — c'est le pilier de la société. Les Taiwanais ont des liens familiaux beaucoup plus serrés que dans la plupart des pays occidentaux. Il est courant de vivre avec ses parents jusqu'au mariage, et même après. Les grands-parents participent activement à l'éducation des enfants.",
+            "À Taïwan, la famille n'est pas juste un lien biologique — c'est le pilier de la société. Les Taïwanais ont des liens familiaux beaucoup plus serrés que dans la plupart des pays occidentaux. Il est courant de vivre avec ses parents jusqu'au mariage, et même après. Les grands-parents participent activement à l'éducation des enfants.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit45: CourseUnit = {
           romanization: "wǒmen quánjiā yìqǐ zhù.",
           translation: "Toute notre famille vit ensemble.",
           content:
-            "Les familles multigénérationnelles sont encore très courantes à Taiwan. 全家 (quánjiā) signifie « toute la famille ». Vivre avec ses parents n'est pas un signe de dépendance mais de piété filiale (孝順, xiàoshùn), une valeur fondamentale de la culture chinoise.",
+            "Les familles multigénérationnelles sont encore très courantes à Taïwan. 全家 (quánjiā) signifie « toute la famille ». Vivre avec ses parents n'est pas un signe de dépendance mais de piété filiale (孝順, xiàoshùn), une valeur fondamentale de la culture chinoise.",
         },
         {
           type: "example",
@@ -135,17 +135,17 @@ export const unit45: CourseUnit = {
           romanization: "jiārén zuì zhòngyào.",
           translation: "La famille est la chose la plus importante.",
           content:
-            "Cette phrase résume une valeur profonde de la culture taiwanaise. 家人 (jiārén) désigne les membres de la famille. 最重要 (zuì zhòngyào) = le plus important. Pour les Taiwanais, les décisions importantes se prennent souvent en famille.",
+            "Cette phrase résume une valeur profonde de la culture taïwanaise. 家人 (jiārén) désigne les membres de la famille. 最重要 (zuì zhòngyào) = le plus important. Pour les Taïwanais, les décisions importantes se prennent souvent en famille.",
         },
         {
           type: "text",
           content:
-            "Les relations entre amis sont aussi très valorisées à Taiwan. 朋友 (péngyǒu, ami), 同學 (tóngxué, camarade de classe) et 老師 (lǎoshī, professeur) sont des relations sociales importantes. Le professeur est particulièrement respecté — on dit 一日為師，終身為父 (un jour votre professeur, toujours votre père).",
+            "Les relations entre amis sont aussi très valorisées à Taïwan. 朋友 (péngyǒu, ami), 同學 (tóngxué, camarade de classe) et 老師 (lǎoshī, professeur) sont des relations sociales importantes. Le professeur est particulièrement respecté — on dit 一日為師，終身為父 (un jour votre professeur, toujours votre père).",
         },
         {
           type: "tip",
           content:
-            "Quand tu rencontres un Taiwanais, ne sois pas surpris si on te pose des questions sur ta famille dès les premières minutes. « Tu as des frères et sœurs ? », « Tes parents font quoi ? » — ce n'est pas indiscret, c'est une manière de montrer de l'intérêt et de créer du lien.",
+            "Quand tu rencontres un Taïwanais, ne sois pas surpris si on te pose des questions sur ta famille dès les premières minutes. « Tu as des frères et sœurs ? », « Tes parents font quoi ? » — ce n'est pas indiscret, c'est une manière de montrer de l'intérêt et de créer du lien.",
         },
       ],
     },
@@ -221,7 +221,7 @@ export const unit45: CourseUnit = {
     "有/沒有 pour exprimer la possession — 有 se nie toujours avec 沒, jamais avec 不",
     "Termes familiaux en chinois : distinction obligatoire entre aîné (哥哥/姐姐) et cadet (弟弟/妹妹)",
     "幾個 pour demander combien (petites quantités) — structure : 幾 + classificateur + nom",
-    "La famille est une valeur centrale à Taiwan — sujet de conversation courant et important",
+    "La famille est une valeur centrale à Taïwan — sujet de conversation courant et important",
   ],
 
   vocabulary: [
@@ -342,7 +342,7 @@ export const unit45: CourseUnit = {
       example: {
         sentence: "他太太是台灣人。",
         romanization: "tā tàitai shì táiwān rén.",
-        translation: "Sa femme est taiwanaise.",
+        translation: "Sa femme est taïwanaise.",
       },
     },
     {
@@ -494,13 +494,13 @@ export const unit45: CourseUnit = {
       id: "unit-45-ex8",
       type: "comprehension",
       question:
-        "Pourquoi un Taiwanais pourrait-il appeler un ami plus âgé 哥 ou 姐 ?",
+        "Pourquoi un Taïwanais pourrait-il appeler un ami plus âgé 哥 ou 姐 ?",
       correctAnswer:
         "C'est une marque de respect et de proximité — on utilise les termes familiaux même en dehors de la famille",
       options: [
         "C'est une marque de respect et de proximité — on utilise les termes familiaux même en dehors de la famille",
         "Parce qu'il ne connaît pas son vrai nom",
-        "C'est une erreur courante des Taiwanais",
+        "C'est une erreur courante des Taïwanais",
         "Parce que tout le monde est considéré comme de la famille légalement",
       ],
     },

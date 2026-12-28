@@ -388,7 +388,7 @@ const listeningSection = {
       options: [
         "Je voudrais deux billets de train pour Kaohsiung",
         "Le train pour Kaohsiung est complet",
-        "Kaohsiung est dans le sud de Taiwan",
+        "Kaohsiung est dans le sud de Taïwan",
         "Le train est en retard",
       ],
     },
@@ -710,7 +710,7 @@ export const hsk2Test: MockTest = {
   titleNative: "HSK二級模擬考試",
   level: 2,
   description:
-    "Teste ta capacité à communiquer dans des situations quotidiennes à Taiwan",
+    "Teste ta capacité à communiquer dans des situations quotidiennes à Taïwan",
   totalQuestions: 60,
   timeLimitMinutes: 55,
   passingScore: 0.6,

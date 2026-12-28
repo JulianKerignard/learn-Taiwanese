@@ -23,7 +23,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "VOCABULAIRE — Environ 1000 mots couvrant : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, présentation), la vie professionnelle (bureau, congé, réunions), la santé (symptômes, médecin, pharmacie), et la culture taiwanaise (marchés de nuit, temples, fêtes).",
+            "VOCABULAIRE — Environ 1000 mots couvrant : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, présentation), la vie professionnelle (bureau, congé, réunions), la santé (symptômes, médecin, pharmacie), et la culture taïwanaise (marchés de nuit, temples, fêtes).",
         },
         {
           type: "text",
@@ -33,7 +33,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "COMPÉTENCES — Vous pouvez : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), vous débrouiller dans la plupart des situations pratiques à Taiwan (restaurant, marché, transport, logement, médecin), et exprimer des opinions, des comparaisons et des nuances.",
+            "COMPÉTENCES — Vous pouvez : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), vous débrouiller dans la plupart des situations pratiques à Taïwan (restaurant, marché, transport, logement, médecin), et exprimer des opinions, des comparaisons et des nuances.",
         },
         {
           type: "text",
@@ -59,17 +59,17 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "ÉCOLES DE LANGUE À TAIWAN — Les Mandarin Training Centers (MTC) des universités sont excellents : NTNU 師大 (le plus célèbre, à Taipei), NTU 台大, NCKU 成大 (à Tainan, moins cher). Les cours vont de 3 mois à 1 an, avec des bourses disponibles (Taiwan Scholarship, Huayu Enrichment Scholarship).",
+            "ÉCOLES DE LANGUE À TAIWAN — Les Mandarin Training Centers (MTC) des universités sont excellents : NTNU 師大 (le plus célèbre, à Taipei), NTU 台大, NCKU 成大 (à Tainan, moins cher). Les cours vont de 3 mois à 1 an, avec des bourses disponibles (Taïwan Scholarship, Huayu Enrichment Scholarship).",
         },
         {
           type: "text",
           content:
-            "PODCASTS — ChinesePod (niveaux variés), Learning Chinese Through Stories (histoires en chinois simplifié), Mandarin Corner (YouTube, sous-titres chinois + pinyin), TeaTime Chinese (histoires et culture). Pour le taiwanais spécifiquement : Glossika (inclut le mandarin taiwanais).",
+            "PODCASTS — ChinesePod (niveaux variés), Learning Chinese Through Stories (histoires en chinois simplifié), Mandarin Corner (YouTube, sous-titres chinois + pinyin), TeaTime Chinese (histoires et culture). Pour le taïwanais spécifiquement : Glossika (inclut le mandarin taïwanais).",
         },
         {
           type: "text",
           content:
-            "SÉRIES ET FILMS — Commencez par des dramas taiwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, série), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
+            "SÉRIES ET FILMS — Commencez par des dramas taïwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, série), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
         },
         {
           type: "text",
@@ -79,7 +79,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "APPLICATIONS — Pleco (dictionnaire incontournable), Skritter (écriture des caractères), Anki (flashcards avec répétition espacée), HelloTalk (échanges linguistiques avec des Taiwanais), The Chairman's Bao (articles d'actualité en chinois par niveau).",
+            "APPLICATIONS — Pleco (dictionnaire incontournable), Skritter (écriture des caractères), Anki (flashcards avec répétition espacée), HelloTalk (échanges linguistiques avec des Taïwanais), The Chairman's Bao (articles d'actualité en chinois par niveau).",
         },
       ],
     },
@@ -114,7 +114,7 @@ export const unit88: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'oubliez pas : la meilleure façon de consolider votre HSK 2 est de VIVRE en chinois. Parlez avec vos amis taiwanais, commandez en chinois au restaurant, lisez les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taiwan est votre meilleure salle de classe !)",
+            "N'oubliez pas : la meilleure façon de consolider votre HSK 2 est de VIVRE en chinois. Parlez avec vos amis taïwanais, commandez en chinois au restaurant, lisez les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taïwan est votre meilleure salle de classe !)",
         },
       ],
     },
@@ -122,8 +122,8 @@ export const unit88: CourseUnit = {
 
   keyPoints: [
     "HSK 2 = ~1000 mots, 10 structures grammaticales essentielles, TOCFL Band A2.",
-    "Vous pouvez gérer la plupart des situations quotidiennes à Taiwan de manière autonome.",
-    "Pour le HSK 3 : écoles de langue (NTNU, NTU), podcasts, séries taiwanaises, applications.",
+    "Vous pouvez gérer la plupart des situations quotidiennes à Taïwan de manière autonome.",
+    "Pour le HSK 3 : écoles de langue (NTNU, NTU), podcasts, séries taïwanaises, applications.",
     "La clé de la progression : pratiquer chaque jour, ne pas avoir peur de faire des erreurs.",
     "加油！每天進步一點點，你一定會成功的！",
   ],
@@ -246,7 +246,7 @@ export const unit88: CourseUnit = {
       example: {
         sentence: "我的夢想是在台灣生活。",
         romanization: "wǒ de mèngxiǎng shì zài Táiwān shēnghuó.",
-        translation: "Mon rêve est de vivre à Taiwan.",
+        translation: "Mon rêve est de vivre à Taïwan.",
       },
     },
   ],
@@ -255,7 +255,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex1",
       type: "translate",
-      question: "Traduisez : « Je viens d'arriver à Taiwan, je ne comprends pas encore très bien le chinois. »",
+      question: "Traduisez : « Je viens d'arriver à Taïwan, je ne comprends pas encore très bien le chinois. »",
       correctAnswer: "我剛到台灣，中文還聽不太懂",
       options: [
         "我剛到台灣，中文還聽不太懂",
@@ -387,7 +387,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex7",
       type: "comprehension",
-      question: "Quel est l'équivalent du HSK 2 dans le système TOCFL taiwanais ?",
+      question: "Quel est l'équivalent du HSK 2 dans le système TOCFL taïwanais ?",
       correctAnswer: "TOCFL Band A2",
       options: [
         "TOCFL Band A2",
@@ -399,12 +399,12 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex8",
       type: "comprehension",
-      question: "Quelle est la meilleure façon de progresser après le HSK 2 à Taiwan ?",
-      correctAnswer: "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taiwanaises, et pratiquer chaque jour",
+      question: "Quelle est la meilleure façon de progresser après le HSK 2 à Taïwan ?",
+      correctAnswer: "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taïwanaises, et pratiquer chaque jour",
       options: [
-        "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taiwanaises, et pratiquer chaque jour",
+        "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taïwanaises, et pratiquer chaque jour",
         "Seulement lire des livres de grammaire sans parler",
-        "Ne parler qu'en anglais avec des Taiwanais",
+        "Ne parler qu'en anglais avec des Taïwanais",
         "Attendre d'avoir un niveau parfait avant de parler",
       ],
     },
@@ -435,7 +435,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex11",
       type: "fill-blank",
-      question: "我的___是在台灣工作和生活。(Mon rêve est de travailler et vivre à Taiwan.)",
+      question: "我的___是在台灣工作和生活。(Mon rêve est de travailler et vivre à Taïwan.)",
       correctAnswer: "夢想",
       options: ["夢想", "努力", "堅持", "目標"],
       optionsHint: ["mèngxiǎng", "nǔlì", "jiānchí", "mùbiāo"],

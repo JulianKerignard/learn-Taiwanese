@@ -7,7 +7,7 @@ export const unit28: CourseUnit = {
   titleNative: "量詞第三部分：精通",
   chapter: 6,
   description:
-    "Maîtrisez 30+ classificateurs courants, apprenez à les utiliser dans des situations réelles à Taiwan, et testez vos connaissances.",
+    "Maîtrisez 30+ classificateurs courants, apprenez à les utiliser dans des situations réelles à Taïwan, et testez vos connaissances.",
   icon: "量",
 
   sections: [
@@ -53,7 +53,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "句 (jù) — phrases/mots : 一句話 (une phrase), 說幾句 (dire quelques mots)\n道 (dào) — plats de cuisine : 一道菜 (un plat), 三道菜 (trois plats)\n台 (tái) — machines/appareils : 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur)\n把 (bǎ) — objets avec poignée : 一把傘 (un parapluie), 一把刀 (un couteau), 一把椅子 (une chaise)\n支 (zhī) — objets longs et fins : 一支筆 (un stylo), 一支手機 (un téléphone — usage taiwanais)",
+            "句 (jù) — phrases/mots : 一句話 (une phrase), 說幾句 (dire quelques mots)\n道 (dào) — plats de cuisine : 一道菜 (un plat), 三道菜 (trois plats)\n台 (tái) — machines/appareils : 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur)\n把 (bǎ) — objets avec poignée : 一把傘 (un parapluie), 一把刀 (un couteau), 一把椅子 (une chaise)\n支 (zhī) — objets longs et fins : 一支筆 (un stylo), 一支手機 (un téléphone — usage taïwanais)",
         },
         {
           type: "example",
@@ -71,13 +71,13 @@ export const unit28: CourseUnit = {
       ],
     },
     {
-      title: "Classificateurs dans la vraie vie à Taiwan",
+      title: "Classificateurs dans la vraie vie à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Voyons les classificateurs en action dans 4 situations concrètes que vous vivrez à Taiwan.",
+            "Voyons les classificateurs en action dans 4 situations concrètes que vous vivrez à Taïwan.",
         },
         {
           type: "text",
@@ -91,7 +91,7 @@ export const unit28: CourseUnit = {
           translation:
             "Je voudrais un egg crêpe et un lait de soja.",
           content:
-            "Petit-déjeuner taiwanais classique. 份 pour le set, 杯 pour la boisson.",
+            "Petit-déjeuner taïwanais classique. 份 pour le set, 杯 pour la boisson.",
         },
         {
           type: "text",
@@ -150,7 +150,7 @@ export const unit28: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul commande un repas complet dans un restaurant taiwanais traditionnel.",
+      "Paul commande un repas complet dans un restaurant taïwanais traditionnel.",
     lines: [
       {
         speaker: "服務生",
@@ -203,7 +203,7 @@ export const unit28: CourseUnit = {
   keyPoints: [
     "30 classificateurs couvrent 95% des situations : 個 (universel), 杯/碗/瓶 (contenants), 隻/輛/台 (animaux/véhicules/machines), 張/條/本 (formes), 件/套/份 (ensembles).",
     "Nouveaux classificateurs essentiels : 雙 (paires), 棟 (bâtiments), 層 (étages), 間 (pièces), 頓 (repas), 場 (événements), 首 (chansons), 封 (lettres), 道 (plats), 把 (poignée), 支 (fin/long).",
-    "En cas de doute, utilisez 個 — c'est le classificateur joker. Les Taiwanais le font aussi dans la conversation rapide.",
+    "En cas de doute, utilisez 個 — c'est le classificateur joker. Les Taïwanais le font aussi dans la conversation rapide.",
     "Les classificateurs révèlent la façon chinoise de catégoriser le monde : par forme (張, 條, 支), par contenant (杯, 碗, 瓶), par usage (把, 台, 套).",
   ],
 

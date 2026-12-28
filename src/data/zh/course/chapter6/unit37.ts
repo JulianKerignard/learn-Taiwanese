@@ -7,7 +7,7 @@ export const unit37: CourseUnit = {
   titleNative: "閱讀練習二：菜單與公告",
   chapter: 6,
   description:
-    "Lecture de documents réels de la vie à Taiwan : menus de restaurant, annonces immobilières, horaires de train et reçus de convenience store.",
+    "Lecture de documents réels de la vie à Taïwan : menus de restaurant, annonces immobilières, horaires de train et reçus de convenience store.",
   icon: "菜",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le menu d'un petit restaurant de quartier à Taiwan. Ces restaurants affichent souvent un menu simple sur le mur ou sur une feuille plastifiée. Les prix sont en NT$ (新台幣).",
+            "Voici le menu d'un petit restaurant de quartier à Taïwan. Ces restaurants affichent souvent un menu simple sur le mur ou sur une feuille plastifiée. Les prix sont en NT$ (新台幣).",
         },
         {
           type: "example",
@@ -29,7 +29,7 @@ export const unit37: CourseUnit = {
           translation:
             "Menu du jour\n\nRiz :\nRiz au porc braisé ......... 50 NT$\nRiz au pilon de poulet ...... 90 NT$\nRiz aux côtes de porc ....... 85 NT$\nBento végétarien ............ 70 NT$\n\nNouilles :\nNouilles au bœuf ........... 120 NT$\nNouilles simples ............ 40 NT$\n\nBoissons :\nBubble tea .................. 55 NT$\nThé noir .................... 25 NT$\nThé vert au citron .......... 40 NT$\n\n+ œuf braisé +10 NT$\n+ grande portion +15 NT$",
           content:
-            "類 = catégorie. 飯類 = catégorie riz, 麵類 = catégorie nouilles. 加 = ajouter. Les menus taiwanais sont organisés par type de plat principal.",
+            "類 = catégorie. 飯類 = catégorie riz, 麵類 = catégorie nouilles. 加 = ajouter. Les menus taïwanais sont organisés par type de plat principal.",
         },
         {
           type: "tip",
@@ -45,7 +45,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Une annonce plus détaillée sur 591. Ce type d'annonce est très courant quand tu cherches un appartement entier (整層住家) à Taiwan.",
+            "Une annonce plus détaillée sur 591. Ce type d'annonce est très courant quand tu cherches un appartement entier (整層住家) à Taïwan.",
         },
         {
           type: "example",
@@ -56,7 +56,7 @@ export const unit37: CourseUnit = {
           translation:
             "Appartement entier à louer\n\n📍 Quartier Banqiao, Nouveau Taipei\n🚇 8 minutes à pied du métro Banqiao\n💰 Loyer mensuel : 15 000 NT$\n📐 25 ping / 2 chambres, 1 salon, 1 salle de bain\n\nÉquipements : 2 climatiseurs, machine à laver, réfrigérateur, chauffe-eau\nCaution : 2 mois\nDurée minimum : 1 an\n\n❌ Pas d'animaux\n❌ Pas de tabac\n✅ Cuisine autorisée\n\nPour visiter, ajoutez LINE : board_house",
           content:
-            "2房1廳1衛 = 2 chambres, 1 salon, 1 salle de bain. C'est le format standard des annonces. 開伙 = cuisiner (littéralement « allumer le feu »). 押金 deux mois est le standard à Taiwan.",
+            "2房1廳1衛 = 2 chambres, 1 salon, 1 salle de bain. C'est le format standard des annonces. 開伙 = cuisiner (littéralement « allumer le feu »). 押金 deux mois est le standard à Taïwan.",
         },
         {
           type: "tip",
@@ -72,7 +72,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 高鐵 (gāotiě) est le TGV taiwanais. Il relie Taipei (台北) à Zuoying/Kaohsiung (左營/高雄) en environ 1h30. Voici un extrait d'horaire.",
+            "Le 高鐵 (gāotiě) est le TGV taïwanais. Il relie Taipei (台北) à Zuoying/Kaohsiung (左營/高雄) en environ 1h30. Voici un extrait d'horaire.",
         },
         {
           type: "example",
@@ -83,12 +83,12 @@ export const unit37: CourseUnit = {
           translation:
             "Horaire THSR Taipei → Zuoying\n\nTrain 0603  Départ 07:00  Arrivée 08:36  Prix 1 490 NT$\nTrain 0809  Départ 09:30  Arrivée 11:06  Prix 1 490 NT$\nTrain 1205  Départ 12:00  Arrivée 13:36  Prix 1 490 NT$\n\n⚠️ Billet early bird à partir de 35% de réduction\n📱 Réservation possible via l'app",
           content:
-            "車次 = numéro de train. 出發 = départ. 到達 = arrivée. 票價 = prix du billet. 早鳥票 = billet early bird (littéralement « billet oiseau matinal »). 65折 = 65% du prix = 35% de réduction. À Taiwan, 折 est l'inverse du français : 8折 = 80% du prix = 20% de réduction.",
+            "車次 = numéro de train. 出發 = départ. 到達 = arrivée. 票價 = prix du billet. 早鳥票 = billet early bird (littéralement « billet oiseau matinal »). 65折 = 65% du prix = 35% de réduction. À Taïwan, 折 est l'inverse du français : 8折 = 80% du prix = 20% de réduction.",
         },
         {
           type: "warning",
           content:
-            "Attention au système de réduction taiwanais : 折 (zhé) indique le pourcentage du prix PAYÉ, pas la réduction. 65折 = tu paies 65% du prix. C'est l'inverse du « -35% » français.",
+            "Attention au système de réduction taïwanais : 折 (zhé) indique le pourcentage du prix PAYÉ, pas la réduction. 65折 = tu paies 65% du prix. C'est l'inverse du « -35% » français.",
         },
       ],
     },
@@ -99,7 +99,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Les reçus de 7-Eleven (統一超商) et autres convenience stores sont partout à Taiwan. Le reçu fait aussi office de billet de loterie (統一發票) — garde-les !",
+            "Les reçus de 7-Eleven (統一超商) et autres convenience stores sont partout à Taïwan. Le reçu fait aussi office de billet de loterie (統一發票) — garde-les !",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne jette JAMAIS tes reçus à Taiwan ! La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (~280 000€).",
+            "Ne jette JAMAIS tes reçus à Taïwan ! La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (~280 000€).",
         },
       ],
     },

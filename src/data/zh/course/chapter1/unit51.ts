@@ -35,7 +35,7 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "Le pinyin est ton outil de lecture principal pour l'instant. À Taiwan, le zhuyin (ㄅㄆㄇ) est le système officiel — tu le verras partout dans les livres pour enfants et les menus avec prononciation.",
+            "Le pinyin est ton outil de lecture principal pour l'instant. À Taïwan, le zhuyin (ㄅㄆㄇ) est le système officiel — tu le verras partout dans les livres pour enfants et les menus avec prononciation.",
         },
       ],
     },
@@ -123,7 +123,7 @@ export const unit51: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, 個 (gè) est souvent prononcé « ge » (ton neutre) dans la conversation courante. C'est tout à fait normal et accepté.",
+            "À Taïwan, 個 (gè) est souvent prononcé « ge » (ton neutre) dans la conversation courante. C'est tout à fait normal et accepté.",
         },
       ],
     },
@@ -163,7 +163,7 @@ export const unit51: CourseUnit = {
       correctAnswer: "Est française et étudie le chinois à Taipei",
       options: [
         "Est française et étudie le chinois à Taipei",
-        "Est taiwanaise et vit en France",
+        "Est taïwanaise et vit en France",
         "N'aime pas les marchés de nuit",
         "Travaille dans un restaurant",
       ],

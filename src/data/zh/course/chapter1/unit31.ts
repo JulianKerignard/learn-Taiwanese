@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit31: CourseUnit = {
   id: "unit-31",
   number: 31,
-  title: "Le zhuyin (bopomofo), le système taiwanais",
+  title: "Le zhuyin (bopomofo), le système taïwanais",
   titleNative: "注音符號——台灣的拼音系統",
   chapter: 1,
   description:
-    "À Taiwan, le pinyin n'existe pas dans la vie quotidienne. Le zhuyin (bopomofo) est le système phonétique officiel, utilisé sur les claviers, dans les livres pour enfants et dans l'éducation. Maîtriser le zhuyin, c'est lire comme un Taiwanais.",
+    "À Taïwan, le pinyin n'existe pas dans la vie quotidienne. Le zhuyin (bopomofo) est le système phonétique officiel, utilisé sur les claviers, dans les livres pour enfants et dans l'éducation. Maîtriser le zhuyin, c'est lire comme un Taïwanais.",
   icon: "ㄅ",
 
   sections: [
@@ -18,17 +18,17 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taiwan, TOUT le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si vous vivez à Taiwan, travaillez avec des Taiwanais ou voulez lire les annotations de prononciation dans les livres locaux, le zhuyin est indispensable.",
+            "À Taïwan, TOUT le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si vous vivez à Taïwan, travaillez avec des Taïwanais ou voulez lire les annotations de prononciation dans les livres locaux, le zhuyin est indispensable.",
         },
         {
           type: "text",
           content:
-            "Les claviers taiwanais sont en zhuyin. Quand un Taiwanais tape sur son téléphone ou son ordinateur, il utilise les symboles ㄅㄆㄇㄈ, pas les lettres latines du pinyin. Si vous regardez un clavier à Taiwan, vous verrez des symboles zhuyin imprimés sur chaque touche à côté des lettres latines.",
+            "Les claviers taïwanais sont en zhuyin. Quand un Taïwanais tape sur son téléphone ou son ordinateur, il utilise les symboles ㄅㄆㄇㄈ, pas les lettres latines du pinyin. Si vous regardez un clavier à Taïwan, vous verrez des symboles zhuyin imprimés sur chaque touche à côté des lettres latines.",
         },
         {
           type: "text",
           content:
-            "Les livres pour enfants, les manuels scolaires et les dictionnaires taiwanais utilisent le zhuyin comme aide de lecture. Les petits caractères zhuyin sont placés verticalement à droite des caractères chinois. C'est le furigana taiwanais. Si vous voulez lire un livre annoté pour débutants acheté à Taiwan, il sera en zhuyin, pas en pinyin.",
+            "Les livres pour enfants, les manuels scolaires et les dictionnaires taïwanais utilisent le zhuyin comme aide de lecture. Les petits caractères zhuyin sont placés verticalement à droite des caractères chinois. C'est le furigana taïwanais. Si vous voulez lire un livre annoté pour débutants acheté à Taïwan, il sera en zhuyin, pas en pinyin.",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le pinyin reste utile pour communiquer avec des non-sinophones, taper sur un clavier configuré en pinyin, ou lire des ressources internationales. Ce n'est pas l'un OU l'autre — c'est l'un ET l'autre. Mais à Taiwan, le zhuyin est la vraie compétence locale.",
+            "Le pinyin reste utile pour communiquer avec des non-sinophones, taper sur un clavier configuré en pinyin, ou lire des ressources internationales. Ce n'est pas l'un OU l'autre — c'est l'un ET l'autre. Mais à Taïwan, le zhuyin est la vraie compétence locale.",
         },
         {
           type: "text",
@@ -64,7 +64,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Zhuyin Fuhao (注音符號), aussi appelé Bopomofo (du nom de ses 4 premiers symboles : ㄅㄆㄇㄈ), a été créé en 1913 par la Commission pour l'Unification de la Prononciation en Chine. Chaque symbole est dérivé d'un caractère chinois ancien simplifié. Par exemple, ㄅ (b) vient de 勹 (bāo, envelopper), ㄆ (p) vient de 攵 (pū, frapper).\n\nPOURQUOI Taiwan utilise le Zhuyin et pas le Pinyin ? Trois raisons :\n1. **Identité** : Le Pinyin a été créé en 1958 par la République Populaire de Chine. Taiwan (République de Chine) a gardé le Zhuyin comme affirmation de son identité distincte.\n2. **Pédagogie** : Les enseignants taiwanais pensent que le Zhuyin évite la 'béquille' de l'alphabet latin. Avec le Pinyin, les enfants lisent les caractères comme du français. Avec le Zhuyin, ils sont forcés d'apprendre un système phonétique purement chinois.\n3. **Précision** : Le Zhuyin est plus précis que le Pinyin pour certains sons. Par exemple, le Pinyin 'x' ne correspond à aucun son français, alors que ㄒ est un symbole unique sans ambiguïté.",
+            "Le Zhuyin Fuhao (注音符號), aussi appelé Bopomofo (du nom de ses 4 premiers symboles : ㄅㄆㄇㄈ), a été créé en 1913 par la Commission pour l'Unification de la Prononciation en Chine. Chaque symbole est dérivé d'un caractère chinois ancien simplifié. Par exemple, ㄅ (b) vient de 勹 (bāo, envelopper), ㄆ (p) vient de 攵 (pū, frapper).\n\nPOURQUOI Taïwan utilise le Zhuyin et pas le Pinyin ? Trois raisons :\n1. **Identité** : Le Pinyin a été créé en 1958 par la République Populaire de Chine. Taïwan (République de Chine) a gardé le Zhuyin comme affirmation de son identité distincte.\n2. **Pédagogie** : Les enseignants taïwanais pensent que le Zhuyin évite la 'béquille' de l'alphabet latin. Avec le Pinyin, les enfants lisent les caractères comme du français. Avec le Zhuyin, ils sont forcés d'apprendre un système phonétique purement chinois.\n3. **Précision** : Le Zhuyin est plus précis que le Pinyin pour certains sons. Par exemple, le Pinyin 'x' ne correspond à aucun son français, alors que ㄒ est un symbole unique sans ambiguïté.",
         },
         {
           type: "text",
@@ -134,7 +134,7 @@ export const unit31: CourseUnit = {
           romanization: "zhōng, chī, shì, rén",
           translation: "centre, manger, être, personne",
           content:
-            "Les rétroflexes : langue recourbée. À Taiwan, ces sons sont souvent adoucis par rapport au mandarin de Pékin.",
+            "Les rétroflexes : langue recourbée. À Taïwan, ces sons sont souvent adoucis par rapport au mandarin de Pékin.",
         },
         {
           type: "text",
@@ -192,17 +192,17 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le clavier Zhuyin sur un ordinateur taiwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, activez le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Vous tapez les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que TOUS les Taiwanais tapent au quotidien.\n\nAstuce : même si vous utilisez le Pinyin pour taper (plus facile au début), APPRENEZ le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taiwanais\n- Utiliser un ordinateur taiwanais\n- Impressionner vos amis taiwanais",
+            "Le clavier Zhuyin sur un ordinateur taïwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, activez le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Vous tapez les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que TOUS les Taïwanais tapent au quotidien.\n\nAstuce : même si vous utilisez le Pinyin pour taper (plus facile au début), APPRENEZ le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taïwanais\n- Utiliser un ordinateur taïwanais\n- Impressionner vos amis taïwanais",
         },
         {
           type: "warning",
           content:
-            "Attention — ces sons Zhuyin n'existent PAS en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a RIEN à voir avec le 'r' français — il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune' ! C'est un des rares sons où le français aide. Les Taiwanais qui apprennent le français ont du mal avec ce son, mais VOUS l'avez déjà.",
+            "Attention — ces sons Zhuyin n'existent PAS en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a RIEN à voir avec le 'r' français — il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune' ! C'est un des rares sons où le français aide. Les Taïwanais qui apprennent le français ont du mal avec ce son, mais VOUS l'avez déjà.",
         },
         {
           type: "text",
           content:
-            "Tableau complet Zhuyin ↔ Pinyin :\n\nCONSONNES :\nㄅ=b, ㄆ=p, ㄇ=m, ㄈ=f\nㄉ=d, ㄊ=t, ㄋ=n, ㄌ=l\nㄍ=g, ㄎ=k, ㄏ=h\nㄐ=j, ㄑ=q, ㄒ=x\nㄓ=zh, ㄔ=ch, ㄕ=sh, ㄖ=r\nㄗ=z, ㄘ=c, ㄙ=s\n\nVOYELLES SIMPLES :\nㄚ=a, ㄛ=o, ㄜ=e, ㄝ=ê\nㄞ=ai, ㄟ=ei, ㄠ=ao, ㄡ=ou\nㄢ=an, ㄣ=en, ㄤ=ang, ㄥ=eng, ㄦ=er\n\nMÉDIANES :\nㄧ=i, ㄨ=u, ㄩ=ü\n\nTotal : 21 consonnes + 13 voyelles + 3 médianes = 37 symboles\n\nPour écrire un son complet : consonne + médiane (optionnelle) + voyelle + marque de ton\nExemple : ㄊㄞˊ = tái (Tai de Taiwan)",
+            "Tableau complet Zhuyin ↔ Pinyin :\n\nCONSONNES :\nㄅ=b, ㄆ=p, ㄇ=m, ㄈ=f\nㄉ=d, ㄊ=t, ㄋ=n, ㄌ=l\nㄍ=g, ㄎ=k, ㄏ=h\nㄐ=j, ㄑ=q, ㄒ=x\nㄓ=zh, ㄔ=ch, ㄕ=sh, ㄖ=r\nㄗ=z, ㄘ=c, ㄙ=s\n\nVOYELLES SIMPLES :\nㄚ=a, ㄛ=o, ㄜ=e, ㄝ=ê\nㄞ=ai, ㄟ=ei, ㄠ=ao, ㄡ=ou\nㄢ=an, ㄣ=en, ㄤ=ang, ㄥ=eng, ㄦ=er\n\nMÉDIANES :\nㄧ=i, ㄨ=u, ㄩ=ü\n\nTotal : 21 consonnes + 13 voyelles + 3 médianes = 37 symboles\n\nPour écrire un son complet : consonne + médiane (optionnelle) + voyelle + marque de ton\nExemple : ㄊㄞˊ = tái (Tai de Taïwan)",
         },
       ],
     },
@@ -245,7 +245,7 @@ export const unit31: CourseUnit = {
           type: "example",
           native: "ㄊㄞˊ ㄨㄢ",
           romanization: "Táiwān",
-          translation: "Taiwan",
+          translation: "Taïwan",
           content:
             "ㄊ(t) + ㄞ(ai) + ˊ(ton 2) = tái. ㄨ(w) + ㄢ(an) + (pas de marque = ton 1) = wān.",
         },
@@ -304,7 +304,7 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce d'immersion : changez le clavier de votre téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taiwanais tapent en zhuyin à une vitesse incroyable — ils ont commencé à 6 ans. Vous pouvez aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour vous entraîner sans changer votre clavier principal.",
+            "Astuce d'immersion : changez le clavier de votre téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taïwanais tapent en zhuyin à une vitesse incroyable — ils ont commencé à 6 ans. Vous pouvez aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour vous entraîner sans changer votre clavier principal.",
         },
         {
           type: "text",
@@ -317,7 +317,7 @@ export const unit31: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous demandez à votre ami taiwanais 小明 (Xiǎo Míng) comment écrire un mot en zhuyin.",
+      "Vous demandez à votre ami taïwanais 小明 (Xiǎo Míng) comment écrire un mot en zhuyin.",
     lines: [
       {
         speaker: "Vous",
@@ -360,7 +360,7 @@ export const unit31: CourseUnit = {
   },
 
   keyPoints: [
-    "À Taiwan, le zhuyin (注音/ㄅㄆㄇㄈ) est le système phonétique officiel — pas le pinyin. Claviers, livres, dictionnaires : tout est en zhuyin.",
+    "À Taïwan, le zhuyin (注音/ㄅㄆㄇㄈ) est le système phonétique officiel — pas le pinyin. Claviers, livres, dictionnaires : tout est en zhuyin.",
     "Le zhuyin comprend 37 symboles : 21 consonnes et 16 voyelles. Chaque symbole = un son unique du mandarin, sans ambiguïté avec les sons français.",
     "Composition d'une syllabe : consonne + médiane/voyelle + marque de ton. Ton 1 = pas de marque, ton 2 = ˊ, ton 3 = ˇ, ton 4 = ˋ, ton léger = ˙ (devant la syllabe).",
     "Le zhuyin s'écrit verticalement à droite des caractères dans les textes annotés. L'ordre est : consonne en haut, voyelle en dessous, ton à droite ou en bas.",
@@ -372,12 +372,12 @@ export const unit31: CourseUnit = {
       term: "注音",
       romanization: "zhùyīn",
       reading: "ㄓㄨˋ ㄧㄣ",
-      french: "Zhuyin (système phonétique taiwanais)",
+      french: "Zhuyin (système phonétique taïwanais)",
       english: "Zhuyin (Taiwanese phonetic system)",
       example: {
         sentence: "台灣人都用注音打字。",
         romanization: "Táiwān rén dōu yòng zhùyīn dǎzì.",
-        translation: "Les Taiwanais tapent tous en zhuyin.",
+        translation: "Les Taïwanais tapent tous en zhuyin.",
       },
     },
     {
@@ -413,7 +413,7 @@ export const unit31: CourseUnit = {
       example: {
         sentence: "台灣的鍵盤上面有注音。",
         romanization: "Táiwān de jiànpán shàngmiàn yǒu zhùyīn.",
-        translation: "Les claviers taiwanais ont le zhuyin dessus.",
+        translation: "Les claviers taïwanais ont le zhuyin dessus.",
       },
     },
     {
@@ -485,7 +485,7 @@ export const unit31: CourseUnit = {
       example: {
         sentence: "注音是台灣的標準拼音系統。",
         romanization: "zhùyīn shì Táiwān de biāozhǔn pīnyīn xìtǒng.",
-        translation: "Le zhuyin est le système phonétique standard de Taiwan.",
+        translation: "Le zhuyin est le système phonétique standard de Taïwan.",
       },
     },
     {
@@ -519,12 +519,12 @@ export const unit31: CourseUnit = {
       id: "unit-31-ex1",
       type: "comprehension",
       question:
-        "Pourquoi les Taiwanais utilisent-ils le zhuyin plutôt que le pinyin ?",
+        "Pourquoi les Taïwanais utilisent-ils le zhuyin plutôt que le pinyin ?",
       correctAnswer:
-        "Le zhuyin est le système phonétique officiel de Taiwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
+        "Le zhuyin est le système phonétique officiel de Taïwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
       options: [
-        "Le zhuyin est le système phonétique officiel de Taiwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
-        "Le pinyin est interdit à Taiwan",
+        "Le zhuyin est le système phonétique officiel de Taïwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
+        "Le pinyin est interdit à Taïwan",
         "Le zhuyin est plus simple que le pinyin",
         "Le zhuyin est utilisé dans toute la Chine",
       ],

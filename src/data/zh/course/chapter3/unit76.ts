@@ -87,7 +87,7 @@ export const unit76: CourseUnit = {
         {
           type: "tip",
           content:
-            "不管 est le synonyme oral de 無論. À Taiwan, 不管 est beaucoup plus courant dans la conversation. 不管你說什麼，我都不去 (quoi que tu dises, je n'y vais pas).",
+            "不管 est le synonyme oral de 無論. À Taïwan, 不管 est beaucoup plus courant dans la conversation. 不管你說什麼，我都不去 (quoi que tu dises, je n'y vais pas).",
         },
       ],
     },
@@ -169,13 +169,13 @@ export const unit76: CourseUnit = {
         speaker: "Julian",
         native: "不但要學中文，而且想學台語。",
         romanization: "búdàn yào xué zhōngwén, érqiě xiǎng xué táiyǔ.",
-        french: "Non seulement je veux apprendre le chinois, mais aussi le taiwanais.",
+        french: "Non seulement je veux apprendre le chinois, mais aussi le taïwanais.",
       },
       {
         speaker: "Professeur",
         native: "既然你想學台語，就去夜市多跟老闆聊天吧！",
         romanization: "jìrán nǐ xiǎng xué táiyǔ, jiù qù yèshì duō gēn lǎobǎn liáotiān ba!",
-        french: "Puisque tu veux apprendre le taiwanais, va au marché de nuit discuter avec les vendeurs !",
+        french: "Puisque tu veux apprendre le taïwanais, va au marché de nuit discuter avec les vendeurs !",
       },
       {
         speaker: "Julian",

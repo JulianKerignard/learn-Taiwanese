@@ -9,7 +9,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le MRT de Taipei (捷運 jiéyùn) est le système de transport le plus pratique, fiable et propre que vous utiliserez à Taiwan. Inauguré en 1996, il transporte aujourd'hui plus de 2 millions de passagers par jour. C'est le premier réflexe de tout résident : pour aller au travail, retrouver des amis, faire du shopping ou explorer la ville, le MRT est la colonne vertébrale de la mobilité à Taipei. Contrairement à beaucoup de métros dans le monde, celui de Taipei est remarquablement silencieux, climatisé, et les trains arrivent avec une ponctualité quasi-suisse. Les stations sont propres, bien éclairées, et la signalisation est bilingue (chinois et anglais). Pour un francophone fraîchement débarqué, c'est un soulagement immense : vous pouvez vous repérer facilement grâce aux noms en anglais et aux codes couleur des lignes.",
+          "Le MRT de Taipei (捷運 jiéyùn) est le système de transport le plus pratique, fiable et propre que vous utiliserez à Taïwan. Inauguré en 1996, il transporte aujourd'hui plus de 2 millions de passagers par jour. C'est le premier réflexe de tout résident : pour aller au travail, retrouver des amis, faire du shopping ou explorer la ville, le MRT est la colonne vertébrale de la mobilité à Taipei. Contrairement à beaucoup de métros dans le monde, celui de Taipei est remarquablement silencieux, climatisé, et les trains arrivent avec une ponctualité quasi-suisse. Les stations sont propres, bien éclairées, et la signalisation est bilingue (chinois et anglais). Pour un francophone fraîchement débarqué, c'est un soulagement immense : vous pouvez vous repérer facilement grâce aux noms en anglais et aux codes couleur des lignes.",
       },
       {
         type: "text",
@@ -78,7 +78,7 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Les places réservées 博愛座 (bó'ài zuò) sont les sièges de couleur différente (généralement bleu foncé ou rose) situés près des portes. Ils sont destinés aux personnes âgées, femmes enceintes, personnes handicapées et voyageurs avec de jeunes enfants. À Taiwan, la pression sociale est TRÈS forte sur ce sujet : même si le wagon est vide, s'asseoir sur un siège 博愛座 quand on est jeune et en bonne santé peut provoquer des regards désapprobateurs, voire des remarques directes. Préférez toujours les sièges normaux.",
+          "Les places réservées 博愛座 (bó'ài zuò) sont les sièges de couleur différente (généralement bleu foncé ou rose) situés près des portes. Ils sont destinés aux personnes âgées, femmes enceintes, personnes handicapées et voyageurs avec de jeunes enfants. À Taïwan, la pression sociale est TRÈS forte sur ce sujet : même si le wagon est vide, s'asseoir sur un siège 博愛座 quand on est jeune et en bonne santé peut provoquer des regards désapprobateurs, voire des remarques directes. Préférez toujours les sièges normaux.",
       },
       {
         type: "warning",
@@ -136,12 +136,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "L'app '台北等公車' (Taipei Bus Tracker) est indispensable. Elle fonctionne en chinois mais l'interface est intuitive. Elle montre en temps réel où se trouvent les bus, combien de temps il reste avant le prochain passage, et même le nombre de places disponibles sur certaines lignes. Google Maps intègre aussi les horaires de bus taiwanais et fonctionne très bien pour planifier des trajets multi-modaux.",
+          "L'app '台北等公車' (Taipei Bus Tracker) est indispensable. Elle fonctionne en chinois mais l'interface est intuitive. Elle montre en temps réel où se trouvent les bus, combien de temps il reste avant le prochain passage, et même le nombre de places disponibles sur certaines lignes. Google Maps intègre aussi les horaires de bus taïwanais et fonctionne très bien pour planifier des trajets multi-modaux.",
       },
       {
         type: "text",
         content:
-          "Le taxi (計程車 jìchéngchē) à Taiwan est facilement reconnaissable : ils sont tous jaunes. Le compteur (跳表 tiàobiǎo) démarre à 70 NT$ (environ 2 euros) pour les 1.25 premiers kilomètres, puis augmente de 5 NT$ tous les 200 mètres ou toutes les 80 secondes d'attente. La nuit (23h-6h), un supplément de 20 NT$ s'applique au tarif de départ. Le pourboire n'existe PAS à Taiwan — ne laissez jamais de pourboire au chauffeur de taxi, cela pourrait même le mettre mal à l'aise. La grande majorité des chauffeurs ne parlent pas anglais. L'astuce numéro un : ayez l'adresse de votre destination écrite en caractères chinois sur votre téléphone et montrez-la au chauffeur. N'essayez pas de prononcer l'adresse, même si votre chinois progresse — les noms de rues et de quartiers ont des prononciations subtiles que les chauffeurs ne comprendront pas avec un accent étranger.",
+          "Le taxi (計程車 jìchéngchē) à Taïwan est facilement reconnaissable : ils sont tous jaunes. Le compteur (跳表 tiàobiǎo) démarre à 70 NT$ (environ 2 euros) pour les 1.25 premiers kilomètres, puis augmente de 5 NT$ tous les 200 mètres ou toutes les 80 secondes d'attente. La nuit (23h-6h), un supplément de 20 NT$ s'applique au tarif de départ. Le pourboire n'existe PAS à Taïwan — ne laissez jamais de pourboire au chauffeur de taxi, cela pourrait même le mettre mal à l'aise. La grande majorité des chauffeurs ne parlent pas anglais. L'astuce numéro un : ayez l'adresse de votre destination écrite en caractères chinois sur votre téléphone et montrez-la au chauffeur. N'essayez pas de prononcer l'adresse, même si votre chinois progresse — les noms de rues et de quartiers ont des prononciations subtiles que les chauffeurs ne comprendront pas avec un accent étranger.",
       },
       {
         type: "example",
@@ -160,12 +160,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Pour les taxis, vous pouvez aussi utiliser des apps. LINE TAXI est très populaire (intégré à l'app LINE que tout le monde utilise à Taiwan), et Uber fonctionne aussi, bien que les voitures soient en réalité des taxis affiliés. L'avantage des apps : le prix est calculé à l'avance, vous n'avez pas besoin de communiquer l'adresse oralement, et vous pouvez payer par carte. Appelez le chauffeur 師傅 (shīfù, littéralement 'maître') — c'est le terme respectueux standard.",
+          "Pour les taxis, vous pouvez aussi utiliser des apps. LINE TAXI est très populaire (intégré à l'app LINE que tout le monde utilise à Taïwan), et Uber fonctionne aussi, bien que les voitures soient en réalité des taxis affiliés. L'avantage des apps : le prix est calculé à l'avance, vous n'avez pas besoin de communiquer l'adresse oralement, et vous pouvez payer par carte. Appelez le chauffeur 師傅 (shīfù, littéralement 'maître') — c'est le terme respectueux standard.",
       },
       {
         type: "text",
         content:
-          "Le HSR (高鐵 gāotiě, abrégé de 高速鐵路 gāosù tiělù) est le TGV taiwanais. Mis en service en 2007 avec la technologie du Shinkansen japonais, il relie Taipei (南港 Nangang) à Zuoying (左營, Kaohsiung) en seulement 1 heure et 30 minutes, à une vitesse maximale de 300 km/h. Le trajet couvre 345 kilomètres et dessert 12 gares le long de la côte ouest. C'est le moyen le plus rapide et le plus confortable pour voyager entre les grandes villes de l'ouest : Taipei, Taoyuan (pour l'aéroport international), Hsinchu (la 'Silicon Valley' de Taiwan), Taichung, Tainan, et Kaohsiung.",
+          "Le HSR (高鐵 gāotiě, abrégé de 高速鐵路 gāosù tiělù) est le TGV taïwanais. Mis en service en 2007 avec la technologie du Shinkansen japonais, il relie Taipei (南港 Nangang) à Zuoying (左營, Kaohsiung) en seulement 1 heure et 30 minutes, à une vitesse maximale de 300 km/h. Le trajet couvre 345 kilomètres et dessert 12 gares le long de la côte ouest. C'est le moyen le plus rapide et le plus confortable pour voyager entre les grandes villes de l'ouest : Taipei, Taoyuan (pour l'aéroport international), Hsinchu (la 'Silicon Valley' de Taïwan), Taichung, Tainan, et Kaohsiung.",
       },
       {
         type: "example",
@@ -201,7 +201,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est bien plus qu'une simple carte de transport — c'est un véritable portefeuille électronique qui vous accompagnera partout à Taiwan. Lancée en 2002 initialement pour le MRT, elle a progressivement étendu ses usages jusqu'à devenir un outil quasi-indispensable de la vie quotidienne. Avec votre EasyCard, vous pouvez prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les convenience stores (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
+          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est bien plus qu'une simple carte de transport — c'est un véritable portefeuille électronique qui vous accompagnera partout à Taïwan. Lancée en 2002 initialement pour le MRT, elle a progressivement étendu ses usages jusqu'à devenir un outil quasi-indispensable de la vie quotidienne. Avec votre EasyCard, vous pouvez prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les convenience stores (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
       },
       {
         type: "text",
@@ -231,12 +231,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Il existe aussi la iPASS (一卡通 yīkǎtōng), une carte concurrente surtout populaire dans le sud de Taiwan (Kaohsiung). Elle fonctionne aussi dans le MRT de Taipei et les bus. Si vous passez du temps à Kaohsiung, avoir une iPASS peut être pratique, mais la EasyCard reste la carte universelle recommandée.",
+          "Il existe aussi la iPASS (一卡通 yīkǎtōng), une carte concurrente surtout populaire dans le sud de Taïwan (Kaohsiung). Elle fonctionne aussi dans le MRT de Taipei et les bus. Si vous passez du temps à Kaohsiung, avoir une iPASS peut être pratique, mais la EasyCard reste la carte universelle recommandée.",
       },
       {
         type: "text",
         content:
-          "YouBike (微笑單車 wēixiào dānchē, littéralement 'vélo sourire') est le système de vélo en libre-service de Taipei, et c'est l'un des mieux conçus au monde. Avec plus de 13,000 vélos répartis dans plus de 1,200 stations à travers Taipei et New Taipei City, vous trouverez une station YouBike pratiquement à chaque coin de rue. Le système est passé à la version YouBike 2.0 en 2020, avec des stations plus compactes et un système de déverrouillage par QR code. Pour vous inscrire, vous avez besoin de votre EasyCard et d'un numéro de téléphone taiwanais. L'inscription se fait sur le site web ou l'app YouBike, ou directement à une borne de station.",
+          "YouBike (微笑單車 wēixiào dānchē, littéralement 'vélo sourire') est le système de vélo en libre-service de Taipei, et c'est l'un des mieux conçus au monde. Avec plus de 13,000 vélos répartis dans plus de 1,200 stations à travers Taipei et New Taipei City, vous trouverez une station YouBike pratiquement à chaque coin de rue. Le système est passé à la version YouBike 2.0 en 2020, avec des stations plus compactes et un système de déverrouillage par QR code. Pour vous inscrire, vous avez besoin de votre EasyCard et d'un numéro de téléphone taïwanais. L'inscription se fait sur le site web ou l'app YouBike, ou directement à une borne de station.",
       },
       {
         type: "example",
@@ -266,23 +266,23 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Google Maps fonctionne parfaitement à Taiwan et affiche les noms des lieux en chinois. C'est votre outil numéro un pour la navigation. Cependant, pour les bus, l'app locale '台北等公車' est plus précise sur les horaires en temps réel. Pour le MRT, l'app officielle 'Taipei Metro' inclut un calculateur de trajet et les horaires du premier/dernier train. Prenez l'habitude de sauvegarder vos adresses fréquentes en chinois dans Google Maps (domicile, travail, école de langue) — cela facilitera énormément vos déplacements en taxi.",
+          "Google Maps fonctionne parfaitement à Taïwan et affiche les noms des lieux en chinois. C'est votre outil numéro un pour la navigation. Cependant, pour les bus, l'app locale '台北等公車' est plus précise sur les horaires en temps réel. Pour le MRT, l'app officielle 'Taipei Metro' inclut un calculateur de trajet et les horaires du premier/dernier train. Prenez l'habitude de sauvegarder vos adresses fréquentes en chinois dans Google Maps (domicile, travail, école de langue) — cela facilitera énormément vos déplacements en taxi.",
       },
     ],
   },
   {
-    title: "Le scooter, roi de Taiwan",
+    title: "Le scooter, roi de Taïwan",
     type: "culture",
     content: [
       {
         type: "text",
         content:
-          "Si vous n'avez jamais été à Taiwan, préparez-vous à un choc visuel : les scooters sont PARTOUT. Avec environ 14 millions de scooters enregistrés pour 23 millions d'habitants, Taiwan a l'une des densités de deux-roues motorisés les plus élevées au monde. À Taipei, aux heures de pointe, les intersections se transforment en véritables marées de scooters qui démarrent en peloton au feu vert. C'est impressionnant, un peu effrayant au début, et finalement fascinant. Le scooter n'est pas juste un moyen de transport à Taiwan — c'est un mode de vie. Les Taiwanais font tout en scooter : aller au travail, faire les courses (avec des sacs accrochés partout), transporter des objets improbables (meubles, caisses de fruits, animaux de compagnie), et même emmener toute la famille (oui, vous verrez régulièrement un couple avec un enfant à l'avant et un autre à l'arrière).",
+          "Si vous n'avez jamais été à Taïwan, préparez-vous à un choc visuel : les scooters sont PARTOUT. Avec environ 14 millions de scooters enregistrés pour 23 millions d'habitants, Taïwan a l'une des densités de deux-roues motorisés les plus élevées au monde. À Taipei, aux heures de pointe, les intersections se transforment en véritables marées de scooters qui démarrent en peloton au feu vert. C'est impressionnant, un peu effrayant au début, et finalement fascinant. Le scooter n'est pas juste un moyen de transport à Taïwan — c'est un mode de vie. Les Taïwanais font tout en scooter : aller au travail, faire les courses (avec des sacs accrochés partout), transporter des objets improbables (meubles, caisses de fruits, animaux de compagnie), et même emmener toute la famille (oui, vous verrez régulièrement un couple avec un enfant à l'avant et un autre à l'arrière).",
       },
       {
         type: "text",
         content:
-          "Pour conduire un scooter à Taiwan en tant qu'étranger, la situation est un peu complexe. Le permis international (Convention de Geneve ou de Vienne) n'est PAS directement valable pour les scooters à Taiwan. Vous avez besoin soit d'un permis taiwanais (ce qui nécessite de passer l'examen), soit d'une traduction assermentée de votre permis français validée par le bureau de représentation de France à Taiwan (Institut Français de Taipei). Cette traduction est ensuite présentée à l'office des transports (監理站 jiānlǐ zhàn) pour obtenir un permis local temporaire. Le processus prend quelques jours et coûte environ 500-600 NT$. Attention : le permis B français (voiture) ne donne droit qu'aux scooters de moins de 50cc à Taiwan. Pour un scooter de 125cc (le standard taiwanais), il faut le permis moto.",
+          "Pour conduire un scooter à Taïwan en tant qu'étranger, la situation est un peu complexe. Le permis international (Convention de Geneve ou de Vienne) n'est PAS directement valable pour les scooters à Taïwan. Vous avez besoin soit d'un permis taïwanais (ce qui nécessite de passer l'examen), soit d'une traduction assermentée de votre permis français validée par le bureau de représentation de France à Taïwan (Institut Français de Taipei). Cette traduction est ensuite présentée à l'office des transports (監理站 jiānlǐ zhàn) pour obtenir un permis local temporaire. Le processus prend quelques jours et coûte environ 500-600 NT$. Attention : le permis B français (voiture) ne donne droit qu'aux scooters de moins de 50cc à Taïwan. Pour un scooter de 125cc (le standard taïwanais), il faut le permis moto.",
       },
       {
         type: "text",
@@ -300,7 +300,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les règles de circulation pour les scooters à Taiwan ont leurs particularités. Le casque est OBLIGATOIRE (amende de 500 NT$). Mais la règle la plus déroutante pour un Européen est le virage à gauche en deux temps, appelé 兩段式左轉 (liǎng duàn shì zuǒ zhuǎn) ou 'hook turn'. Sur les grands boulevards (routes à plus de 3 voies), les scooters n'ont PAS le droit de tourner à gauche directement. Ils doivent : 1) Rester dans la voie de droite et avancer jusqu'au coin de l'intersection, 2) S'arrêter, pivoter de 90 degrés vers la gauche, 3) Attendre le feu vert de la perpendiculaire, et 4) Repartir tout droit. C'est contre-intuitif mais cela évite que les scooters traversent plusieurs voies de circulation dense. Des panneaux et des marquages au sol indiquent les intersections où ce système s'applique.",
+          "Les règles de circulation pour les scooters à Taïwan ont leurs particularités. Le casque est OBLIGATOIRE (amende de 500 NT$). Mais la règle la plus déroutante pour un Européen est le virage à gauche en deux temps, appelé 兩段式左轉 (liǎng duàn shì zuǒ zhuǎn) ou 'hook turn'. Sur les grands boulevards (routes à plus de 3 voies), les scooters n'ont PAS le droit de tourner à gauche directement. Ils doivent : 1) Rester dans la voie de droite et avancer jusqu'au coin de l'intersection, 2) S'arrêter, pivoter de 90 degrés vers la gauche, 3) Attendre le feu vert de la perpendiculaire, et 4) Repartir tout droit. C'est contre-intuitif mais cela évite que les scooters traversent plusieurs voies de circulation dense. Des panneaux et des marquages au sol indiquent les intersections où ce système s'applique.",
       },
       {
         type: "example",
@@ -313,12 +313,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "La conduite à Taiwan peut sembler chaotique pour un Européen. Les scooters se faufilent entre les voitures, les piétons traversent parfois sans regarder, et les taxis changent de voie brusquement. Le plus grand danger : les angles morts. Les camions et les bus ne voient pas les scooters à côté d'eux. Règle d'or : ne restez JAMAIS à côté d'un gros véhicule, surtout dans un virage. Restez derrière ou passez vite devant.",
+          "La conduite à Taïwan peut sembler chaotique pour un Européen. Les scooters se faufilent entre les voitures, les piétons traversent parfois sans regarder, et les taxis changent de voie brusquement. Le plus grand danger : les angles morts. Les camions et les bus ne voient pas les scooters à côté d'eux. Règle d'or : ne restez JAMAIS à côté d'un gros véhicule, surtout dans un virage. Restez derrière ou passez vite devant.",
       },
       {
         type: "warning",
         content:
-          "La pluie à Taiwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter extrêmement dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taiwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant — vous en trouverez dans tous les convenience stores pour 100-200 NT$. Si la pluie est forte, prenez le MRT.",
+          "La pluie à Taïwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter extrêmement dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taïwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant — vous en trouverez dans tous les convenience stores pour 100-200 NT$. Si la pluie est forte, prenez le MRT.",
       },
       {
         type: "example",
@@ -330,7 +330,7 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Les scooters électriques (Gogoro et autres) sont de plus en plus fréquents et ils sont quasi-silencieux. Ne comptez pas sur votre ouïe pour détecter un scooter qui approche — regardez toujours des deux côtés avant de traverser une rue, même dans une petite ruelle. Les scooters à Taiwan roulent aussi dans les ruelles (巷子 xiàngzi) où il n'y a souvent pas de trottoir.",
+          "Les scooters électriques (Gogoro et autres) sont de plus en plus fréquents et ils sont quasi-silencieux. Ne comptez pas sur votre ouïe pour détecter un scooter qui approche — regardez toujours des deux côtés avant de traverser une rue, même dans une petite ruelle. Les scooters à Taïwan roulent aussi dans les ruelles (巷子 xiàngzi) où il n'y a souvent pas de trottoir.",
       },
       {
         type: "tip",
@@ -347,7 +347,7 @@ const transportLesson: Lesson = {
   title: "Se déplacer",
   titleNative: "交通",
   description:
-    "Maîtrisez le vocabulaire du MRT, bus, taxi et train pour vous déplacer facilement à Taiwan.",
+    "Maîtrisez le vocabulaire du MRT, bus, taxi et train pour vous déplacer facilement à Taïwan.",
   icon: "車",
   category: "daily",
   order: 4,
@@ -531,7 +531,7 @@ const transportLesson: Lesson = {
     "Le MRT de Taipei (捷運) est l'un des systèmes de métro les plus propres au monde. Il est interdit de manger, boire ou mâcher du chewing-gum dans le MRT (amende de 1500 à 7500 NT$).",
     "La 悠遊卡 (EasyCard) est indispensable : elle fonctionne dans le MRT, les bus, les YouBike, les trains locaux, et même dans les 7-Eleven et FamilyMart pour payer.",
     "Le 高鐵 (Taiwan High Speed Rail) relie Taipei à Kaohsiung en seulement 1h30. Réservez à l'avance pour obtenir des réductions (early bird).",
-    "Les taxis à Taiwan sont jaunes. Ils utilisent le compteur (跳表 tiàobiǎo). On peut aussi utiliser des apps comme LINE TAXI ou Uber.",
+    "Les taxis à Taïwan sont jaunes. Ils utilisent le compteur (跳表 tiàobiǎo). On peut aussi utiliser des apps comme LINE TAXI ou Uber.",
   ],
   quiz: [
     {

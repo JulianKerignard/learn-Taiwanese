@@ -64,7 +64,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Troisième bonne nouvelle — et elle est de taille si vous venez à Taiwan : les Taiwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue.",
+            "Troisième bonne nouvelle — et elle est de taille si vous venez à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue.",
         },
         {
           type: "text",
@@ -74,7 +74,7 @@ export const unit01: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taiwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
+            "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
         },
         {
           type: "tip",
@@ -97,12 +97,12 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taiwan, on utilise les caractères traditionnels (繁體字 fántǐzì). La Chine continentale a simplifié beaucoup de caractères dans les années 1950, mais Taiwan a gardé les formes originales. C'est comme la différence entre l'écriture cursive et l'imprimée : le sens est le même, mais la forme diffère.",
+            "À Taïwan, on utilise les caractères traditionnels (繁體字 fántǐzì). La Chine continentale a simplifié beaucoup de caractères dans les années 1950, mais Taïwan a gardé les formes originales. C'est comme la différence entre l'écriture cursive et l'imprimée : le sens est le même, mais la forme diffère.",
         },
         {
           type: "comparison",
           content:
-            "Traditionnel (Taiwan) vs Simplifié (Chine) : 學 vs 学 (apprendre), 國 vs 国 (pays), 書 vs 书 (livre), 龍 vs 龙 (dragon). Les caractères traditionnels sont souvent plus détaillés et plus beaux, mais aussi plus complexes à écrire.",
+            "Traditionnel (Taïwan) vs Simplifié (Chine) : 學 vs 学 (apprendre), 國 vs 国 (pays), 書 vs 书 (livre), 龍 vs 龙 (dragon). Les caractères traditionnels sont souvent plus détaillés et plus beaux, mais aussi plus complexes à écrire.",
         },
         {
           type: "text",
@@ -185,7 +185,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Zhuyin (注音), aussi appelé Bopomofo, est LE système utilisé à Taiwan. Ce sont des symboles phonétiques propres : ㄅㄆㄇㄈ (b, p, m, f). Les enfants taiwanais apprennent le zhuyin dès la maternelle, pas le pinyin. Tous les livres pour enfants, les claviers de téléphone taiwanais et les dictionnaires locaux utilisent le zhuyin.",
+            "Le Zhuyin (注音), aussi appelé Bopomofo, est LE système utilisé à Taïwan. Ce sont des symboles phonétiques propres : ㄅㄆㄇㄈ (b, p, m, f). Les enfants taïwanais apprennent le zhuyin dès la maternelle, pas le pinyin. Tous les livres pour enfants, les claviers de téléphone taïwanais et les dictionnaires locaux utilisent le zhuyin.",
         },
         {
           type: "example",
@@ -197,7 +197,7 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans ce cours, on utilisera les deux systèmes. Le pinyin pour faciliter votre apprentissage au début, et le zhuyin pour que vous puissiez lire les panneaux et les menus à Taiwan. Petit à petit, vous vous habituerez au zhuyin.",
+            "Dans ce cours, on utilisera les deux systèmes. Le pinyin pour faciliter votre apprentissage au début, et le zhuyin pour que vous puissiez lire les panneaux et les menus à Taïwan. Petit à petit, vous vous habituerez au zhuyin.",
         },
       ],
     },
@@ -214,7 +214,7 @@ export const unit01: CourseUnit = {
           type: "example",
           native: "我喜歡台灣",
           romanization: "wǒ xǐhuān Táiwān",
-          translation: "J'aime Taiwan (Je + aimer + Taiwan)",
+          translation: "J'aime Taïwan (Je + aimer + Taïwan)",
           content: "Structure SVO simple, identique au français.",
         },
         {
@@ -257,7 +257,7 @@ export const unit01: CourseUnit = {
 
   dialogue: {
     context:
-      "Premier contact dans un café à Taipei. Vous vous asseyez à côté d'un Taiwanais curieux.",
+      "Premier contact dans un café à Taipei. Vous vous asseyez à côté d'un Taïwanais curieux.",
     lines: [
       {
         speaker: "A",
@@ -270,7 +270,7 @@ export const unit01: CourseUnit = {
         native: "你好！你是法國人嗎？",
         romanization: "nǐ hǎo! nǐ shì Fǎguó rén ma?",
         french: "Bonjour ! Tu es français ?",
-        note: "Les Taiwanais devinent souvent votre nationalité et posent la question directement.",
+        note: "Les Taïwanais devinent souvent votre nationalité et posent la question directement.",
       },
       {
         speaker: "A",
@@ -282,23 +282,23 @@ export const unit01: CourseUnit = {
         speaker: "B",
         native: "歡迎來台灣！台灣好玩嗎？",
         romanization: "huānyíng lái Táiwān! Táiwān hǎo wán ma?",
-        french: "Bienvenue à Taiwan ! Taiwan c'est sympa ?",
+        french: "Bienvenue à Taïwan ! Taïwan c'est sympa ?",
       },
       {
         speaker: "A",
         native: "台灣很好！謝謝！",
         romanization: "Táiwān hěn hǎo! xièxiè!",
-        french: "Taiwan c'est super ! Merci !",
+        french: "Taïwan c'est super ! Merci !",
       },
     ],
   },
 
   keyPoints: [
     "Le chinois n'a pas de conjugaison : le verbe ne change jamais, quelle que soit la personne ou le temps.",
-    "Taiwan utilise les caractères traditionnels (繁體字), plus détaillés que les simplifiés de Chine continentale.",
+    "Taïwan utilise les caractères traditionnels (繁體字), plus détaillés que les simplifiés de Chine continentale.",
     "L'ordre des mots est Sujet + Verbe + Objet (SVO), comme en français.",
     "La négation se fait avec 不 (bù) devant le verbe. La question oui/non avec 嗎 (ma) à la fin.",
-    "Le zhuyin (注音/Bopomofo) est le système phonétique utilisé à Taiwan, pas le pinyin.",
+    "Le zhuyin (注音/Bopomofo) est le système phonétique utilisé à Taïwan, pas le pinyin.",
   ],
 
   vocabulary: [
@@ -323,7 +323,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "我喜歡台灣。",
         romanization: "wǒ xǐhuān Táiwān.",
-        translation: "J'aime Taiwan.",
+        translation: "J'aime Taïwan.",
       },
     },
     {
@@ -347,7 +347,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "他是台灣人。",
         romanization: "tā shì Táiwān rén.",
-        translation: "Il est taiwanais.",
+        translation: "Il est taïwanais.",
       },
     },
     {
@@ -419,7 +419,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "台灣很好！",
         romanization: "Táiwān hěn hǎo!",
-        translation: "Taiwan c'est super !",
+        translation: "Taïwan c'est super !",
       },
     },
     {
@@ -431,7 +431,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "台灣人很好。",
         romanization: "Táiwān rén hěn hǎo.",
-        translation: "Les Taiwanais sont sympas.",
+        translation: "Les Taïwanais sont sympas.",
       },
     },
     {
@@ -450,12 +450,12 @@ export const unit01: CourseUnit = {
       term: "台灣",
       romanization: "Táiwān",
       reading: "ㄊㄞˊ ㄨㄢ",
-      french: "Taiwan",
+      french: "Taïwan",
       english: "Taiwan",
       example: {
         sentence: "歡迎來台灣！",
         romanization: "huānyíng lái Táiwān!",
-        translation: "Bienvenue à Taiwan !",
+        translation: "Bienvenue à Taïwan !",
       },
     },
     {
@@ -479,7 +479,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "歡迎來台灣！",
         romanization: "huānyíng lái Táiwān!",
-        translation: "Bienvenue à Taiwan !",
+        translation: "Bienvenue à Taïwan !",
       },
     },
     {
@@ -491,7 +491,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "你來台灣嗎？",
         romanization: "nǐ lái Táiwān ma?",
-        translation: "Tu viens à Taiwan ?",
+        translation: "Tu viens à Taïwan ?",
       },
     },
     {
@@ -527,7 +527,7 @@ export const unit01: CourseUnit = {
       example: {
         sentence: "我也喜歡台灣。",
         romanization: "wǒ yě xǐhuān Táiwān.",
-        translation: "J'aime aussi Taiwan.",
+        translation: "J'aime aussi Taïwan.",
       },
     },
     {
@@ -592,7 +592,7 @@ export const unit01: CourseUnit = {
     {
       id: "unit-01-ex4",
       type: "comprehension",
-      question: "Quel système phonétique est utilisé à Taiwan ?",
+      question: "Quel système phonétique est utilisé à Taïwan ?",
       correctAnswer: "Le zhuyin (注音/Bopomofo)",
       options: [
         "Le zhuyin (注音/Bopomofo)",
@@ -627,13 +627,13 @@ export const unit01: CourseUnit = {
     {
       id: "unit-01-ex7",
       type: "comprehension",
-      question: "Quel type de caractères utilise-t-on à Taiwan ?",
+      question: "Quel type de caractères utilise-t-on à Taïwan ?",
       correctAnswer: "Les caractères traditionnels (繁體字)",
       options: [
         "Les caractères traditionnels (繁體字)",
         "Les caractères simplifiés (简体字)",
         "Un mélange des deux",
-        "Un alphabet spécial taiwanais",
+        "Un alphabet spécial taïwanais",
       ],
     },
     {

@@ -18,7 +18,7 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton ami taiwanais t'envoie un message sur LINE. Lis attentivement et essaie de comprendre le maximum avant de regarder la traduction.",
+            "Ton ami taïwanais t'envoie un message sur LINE. Lis attentivement et essaie de comprendre le maximum avant de regarder la traduction.",
         },
         {
           type: "example",
@@ -45,7 +45,7 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "591 (五九一) est le site principal pour chercher un logement à Taiwan. Voici une annonce typique de colocation.",
+            "591 (五九一) est le site principal pour chercher un logement à Taïwan. Voici une annonce typique de colocation.",
         },
         {
           type: "example",
@@ -56,7 +56,7 @@ export const unit35: CourseUnit = {
           translation:
             "Studio à louer\nAdresse : Quartier Da'an, Taipei\nLoyer : 8 000 NT$/mois (eau et électricité incluses)\nChambre : environ 8 ping, avec climatisation et machine à laver\nTransport : 5 minutes à pied du métro\nContact : LINE ID: taipei_room\nAnimaux autorisés, interdiction de fumer",
           content:
-            "Les annonces 591 suivent toujours ce format structuré. 含 = inclus. 約 = environ. 坪 est l'unité de surface taiwanaise (1 坪 ≈ 3,3 m²). Donc 8 坪 ≈ 26 m².",
+            "Les annonces 591 suivent toujours ce format structuré. 含 = inclus. 約 = environ. 坪 est l'unité de surface taïwanaise (1 坪 ≈ 3,3 m²). Donc 8 坪 ≈ 26 m².",
         },
         {
           type: "tip",
@@ -72,7 +72,7 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "Un ami taiwanais a posté ceci sur Instagram. Les posts IG à Taiwan mélangent souvent chinois et emojis.",
+            "Un ami taïwanais a posté ceci sur Instagram. Les posts IG à Taïwan mélangent souvent chinois et emojis.",
         },
         {
           type: "example",
@@ -88,7 +88,7 @@ export const unit35: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le vocabulaire informel des réseaux sociaux taiwanais : 超 (super), 好 + adj (trop + adj), 的 en fin de phrase (emphase). Les hashtags sont souvent en chinois.",
+            "Le vocabulaire informel des réseaux sociaux taïwanais : 超 (super), 好 + adj (trop + adj), 的 en fin de phrase (emphase). Les hashtags sont souvent en chinois.",
         },
       ],
     },
@@ -123,7 +123,7 @@ export const unit35: CourseUnit = {
 
   keyPoints: [
     "Stratégie de lecture : repérer les mots connus, déduire le contexte, ne pas paniquer devant les caractères inconnus.",
-    "Formats courants à Taiwan : messages LINE (informels, A不A), annonces 591 (structurées, mots-clés immobiliers), emails (formels, 您).",
+    "Formats courants à Taïwan : messages LINE (informels, A不A), annonces 591 (structurées, mots-clés immobiliers), emails (formels, 您).",
     "Vocabulaire contextuel : 含 (inclus), 坪 (unité de surface), 超 (super, familier), 請假 (demander un congé), 寫完 (finir d'écrire).",
   ],
 

@@ -7,7 +7,7 @@ export const unit56: CourseUnit = {
   titleNative: "動物與自然",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire des animaux courants et de la nature, les classificateurs pour les animaux, et découvrir la place des animaux dans la culture taiwanaise",
+    "Apprendre le vocabulaire des animaux courants et de la nature, les classificateurs pour les animaux, et découvrir la place des animaux dans la culture taïwanaise",
   icon: "狗",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit56: CourseUnit = {
         {
           type: "text",
           content:
-            "Les animaux font partie du quotidien à Taiwan, que ce soit les chiens et chats errants dans les rues, les oiseaux dans les parcs ou les poissons dans les rivières. Le mot 動物 (dòngwù) signifie « animal » — littéralement « chose qui bouge » (動 = bouger, 物 = chose). On retrouve 物 dans beaucoup de mots composés : 植物 (zhíwù, plante), 食物 (shíwù, nourriture), 人物 (rénwù, personnage).",
+            "Les animaux font partie du quotidien à Taïwan, que ce soit les chiens et chats errants dans les rues, les oiseaux dans les parcs ou les poissons dans les rivières. Le mot 動物 (dòngwù) signifie « animal » — littéralement « chose qui bouge » (動 = bouger, 物 = chose). On retrouve 物 dans beaucoup de mots composés : 植物 (zhíwù, plante), 食物 (shíwù, nourriture), 人物 (rénwù, personnage).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit56: CourseUnit = {
           romanization: "gǒu, māo, yú",
           translation: "Chien, chat, poisson",
           content:
-            "Les trois animaux domestiques les plus courants. 狗 (gǒu, chien) est l'animal de compagnie le plus populaire à Taiwan. 貓 (māo, chat) est de plus en plus tendance, surtout chez les jeunes. 魚 (yú) signifie « poisson » et est un symbole de prospérité car 魚 se prononce comme 餘 (yú, surplus) — c'est pourquoi on mange du poisson pendant le Nouvel An chinois.",
+            "Les trois animaux domestiques les plus courants. 狗 (gǒu, chien) est l'animal de compagnie le plus populaire à Taïwan. 貓 (māo, chat) est de plus en plus tendance, surtout chez les jeunes. 魚 (yú) signifie « poisson » et est un symbole de prospérité car 魚 se prononce comme 餘 (yú, surplus) — c'est pourquoi on mange du poisson pendant le Nouvel An chinois.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit56: CourseUnit = {
           romanization: "niǎo, niú, zhū, jī",
           translation: "Oiseau, bœuf, cochon, poulet",
           content:
-            "Quatre animaux très présents dans la vie quotidienne taiwanaise. 鳥 (niǎo, oiseau) — attention à la prononciation du troisième ton. 牛 (niú, bœuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au bœuf), le plat emblématique de Taiwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
+            "Quatre animaux très présents dans la vie quotidienne taïwanaise. 鳥 (niǎo, oiseau) — attention à la prononciation du troisième ton. 牛 (niú, bœuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au bœuf), le plat emblématique de Taïwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
         },
         {
           type: "example",
@@ -42,20 +42,20 @@ export const unit56: CourseUnit = {
           romanization: "shé hěn kěpà!",
           translation: "Les serpents font peur !",
           content:
-            "蛇 (shé, serpent) est un animal qu'on peut rencontrer à Taiwan lors de randonnées en montagne. Taiwan abrite plusieurs espèces de serpents, dont certaines venimeuses. Le serpent est aussi l'un des douze signes du zodiaque chinois (十二生肖). Les Taiwanais respectent généralement les serpents mais gardent leurs distances.",
+            "蛇 (shé, serpent) est un animal qu'on peut rencontrer à Taïwan lors de randonnées en montagne. Taïwan abrite plusieurs espèces de serpents, dont certaines venimeuses. Le serpent est aussi l'un des douze signes du zodiaque chinois (十二生肖). Les Taïwanais respectent généralement les serpents mais gardent leurs distances.",
         },
         {
           type: "text",
           content:
-            "Pour parler de la nature, quelques mots essentiels : 花 (huā, fleur), 樹 (shù, arbre), 山 (shān, montagne), 海 (hǎi, mer), 河 (hé, rivière) et 天空 (tiānkōng, ciel). Taiwan est une île montagneuse entourée par la mer, avec une nature exceptionnellement riche. Le Jade Mountain (玉山, Yùshān) culmine à 3 952 mètres, ce qui en fait le plus haut sommet d'Asie de l'Est.",
+            "Pour parler de la nature, quelques mots essentiels : 花 (huā, fleur), 樹 (shù, arbre), 山 (shān, montagne), 海 (hǎi, mer), 河 (hé, rivière) et 天空 (tiānkōng, ciel). Taïwan est une île montagneuse entourée par la mer, avec une nature exceptionnellement riche. Le Jade Mountain (玉山, Yùshān) culmine à 3 952 mètres, ce qui en fait le plus haut sommet d'Asie de l'Est.",
         },
         {
           type: "example",
           native: "台灣的山很高，海很美。",
           romanization: "táiwān de shān hěn gāo, hǎi hěn měi.",
-          translation: "Les montagnes de Taiwan sont hautes, la mer est belle.",
+          translation: "Les montagnes de Taïwan sont hautes, la mer est belle.",
           content:
-            "Taiwan est souvent surnommée « Formosa » (美麗島, měilì dǎo, « belle île ») par les Portugais qui l'ont découverte au XVIe siècle. L'île offre des paysages variés : montagnes, gorges (太魯閣, Tàilǔgé), plages, forêts tropicales et sources chaudes. La nature est un thème omniprésent dans la culture taiwanaise.",
+            "Taïwan est souvent surnommée « Formosa » (美麗島, měilì dǎo, « belle île ») par les Portugais qui l'ont découverte au XVIe siècle. L'île offre des paysages variés : montagnes, gorges (太魯閣, Tàilǔgé), plages, forêts tropicales et sources chaudes. La nature est un thème omniprésent dans la culture taïwanaise.",
         },
         {
           type: "tip",
@@ -95,7 +95,7 @@ export const unit56: CourseUnit = {
           romanization: "yì tóu niú, yì tóu zhū",
           translation: "Un bœuf, un cochon",
           content:
-            "頭 (tóu, littéralement « tête ») s'utilise pour les gros animaux : bœufs, cochons, éléphants, lions. C'est logique : on compte les « têtes » de bétail, comme en français. À Taiwan, dans les marchés traditionnels, on entend souvent les vendeurs utiliser 頭 pour compter le bétail.",
+            "頭 (tóu, littéralement « tête ») s'utilise pour les gros animaux : bœufs, cochons, éléphants, lions. C'est logique : on compte les « têtes » de bétail, comme en français. À Taïwan, dans les marchés traditionnels, on entend souvent les vendeurs utiliser 頭 pour compter le bétail.",
         },
         {
           type: "comparison",
@@ -118,21 +118,21 @@ export const unit56: CourseUnit = {
       ],
     },
     {
-      title: "Les animaux de compagnie et la nature à Taiwan",
+      title: "Les animaux de compagnie et la nature à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Taiwan est un pays très amical envers les animaux. Depuis 2017, Taiwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges. Le pays dispose de lois strictes sur la protection animale (動物保護法, dòngwù bǎohù fǎ). Les chiens et chats errants sont stérilisés et relâchés (TNR). Dans les grandes villes, on croise de nombreuses personnes promenant leurs chiens, et les cafés à chats (貓咖啡, māo kāfēi) sont très populaires.",
+            "Taïwan est un pays très amical envers les animaux. Depuis 2017, Taïwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges. Le pays dispose de lois strictes sur la protection animale (動物保護法, dòngwù bǎohù fǎ). Les chiens et chats errants sont stérilisés et relâchés (TNR). Dans les grandes villes, on croise de nombreuses personnes promenant leurs chiens, et les cafés à chats (貓咖啡, māo kāfēi) sont très populaires.",
         },
         {
           type: "example",
           native: "台灣人很愛養寵物。",
           romanization: "táiwān rén hěn ài yǎng chǒngwù.",
-          translation: "Les Taiwanais adorent avoir des animaux de compagnie.",
+          translation: "Les Taïwanais adorent avoir des animaux de compagnie.",
           content:
-            "養 (yǎng) signifie « élever, nourrir » et 寵物 (chǒngwù) signifie « animal de compagnie ». On dit 養狗 (avoir un chien) ou 養貓 (avoir un chat). Les races de chiens les plus populaires à Taiwan sont les caniches, les golden retrievers et les chiens taiwanais (台灣土狗, táiwān tǔgǒu), une race locale très résistante.",
+            "養 (yǎng) signifie « élever, nourrir » et 寵物 (chǒngwù) signifie « animal de compagnie ». On dit 養狗 (avoir un chien) ou 養貓 (avoir un chat). Les races de chiens les plus populaires à Taïwan sont les caniches, les golden retrievers et les chiens taïwanais (台灣土狗, táiwān tǔgǒu), une race locale très résistante.",
         },
         {
           type: "example",
@@ -140,20 +140,20 @@ export const unit56: CourseUnit = {
           romanization: "táiběi shìlì dòngwùyuán hěn yǒumíng.",
           translation: "Le zoo de Taipei est très célèbre.",
           content:
-            "Le zoo de Taipei (台北市立動物園) est l'un des plus grands zoos d'Asie. Sa star est le panda géant 圓仔 (Yuánzǎi). Le zoo est situé à Muzha (木柵) et est accessible en métro (ligne brune). C'est une sortie familiale très appréciée des Taiwanais le week-end.",
+            "Le zoo de Taipei (台北市立動物園) est l'un des plus grands zoos d'Asie. Sa star est le panda géant 圓仔 (Yuánzǎi). Le zoo est situé à Muzha (木柵) et est accessible en métro (ligne brune). C'est une sortie familiale très appréciée des Taïwanais le week-end.",
         },
         {
           type: "example",
           native: "台灣有很多美麗的山和海。",
           romanization: "táiwān yǒu hěn duō měilì de shān hé hǎi.",
-          translation: "Taiwan a beaucoup de belles montagnes et mers.",
+          translation: "Taïwan a beaucoup de belles montagnes et mers.",
           content:
-            "La nature à Taiwan est remarquablement diverse pour une île de sa taille. On y trouve plus de 200 sommets de plus de 3 000 mètres, des gorges spectaculaires (太魯閣), des forêts de cyprès millénaires, des récifs coralliens (墾丁) et des sources chaudes volcaniques (北投). La randonnée en montagne (爬山, páshān) est le loisir préféré de beaucoup de Taiwanais.",
+            "La nature à Taïwan est remarquablement diverse pour une île de sa taille. On y trouve plus de 200 sommets de plus de 3 000 mètres, des gorges spectaculaires (太魯閣), des forêts de cyprès millénaires, des récifs coralliens (墾丁) et des sources chaudes volcaniques (北投). La randonnée en montagne (爬山, páshān) est le loisir préféré de beaucoup de Taïwanais.",
         },
         {
           type: "tip",
           content:
-            "Si tu visites Taiwan, le zoo de Taipei est un excellent endroit pour pratiquer ton vocabulaire des animaux ! L'entrée est très bon marché (60 NT$, environ 2 euros). Tu peux aussi visiter le parc national de Yangmingshan (陽明山) au nord de Taipei pour voir la nature taiwanaise de près — papillons, oiseaux et fleurs sauvages.",
+            "Si tu visites Taïwan, le zoo de Taipei est un excellent endroit pour pratiquer ton vocabulaire des animaux ! L'entrée est très bon marché (60 NT$, environ 2 euros). Tu peux aussi visiter le parc national de Yangmingshan (陽明山) au nord de Taipei pour voir la nature taïwanaise de près — papillons, oiseaux et fleurs sauvages.",
         },
       ],
     },
@@ -161,7 +161,7 @@ export const unit56: CourseUnit = {
 
   dialogue: {
     context:
-      "Lucas et sa correspondante taiwanaise Mei-Ling visitent le zoo de Taipei (台北市立動物園). Ils se promènent entre les différentes zones et parlent des animaux qu'ils voient.",
+      "Lucas et sa correspondante taïwanaise Mei-Ling visitent le zoo de Taipei (台北市立動物園). Ils se promènent entre les différentes zones et parlent des animaux qu'ils voient.",
     lines: [
       {
         speaker: "Mei-Ling",
@@ -181,7 +181,7 @@ export const unit56: CourseUnit = {
         speaker: "Mei-Ling",
         native: "那是台灣藍鵲！牠是台灣的特有鳥。很漂亮吧？",
         romanization: "nà shì táiwān lán què! tā shì táiwān de tèyǒu niǎo. hěn piàoliang ba?",
-        french: "C'est un Urocissa de Taiwan ! C'est un oiseau endémique de Taiwan. C'est joli, non ?",
+        french: "C'est un Urocissa de Taïwan ! C'est un oiseau endémique de Taïwan. C'est joli, non ?",
         note: "牠 est le pronom « il/elle » pour les animaux (distinct de 他/她 pour les humains).",
       },
       {
@@ -209,14 +209,14 @@ export const unit56: CourseUnit = {
         speaker: "Mei-Ling",
         native: "我家養了三隻貓！台灣人很喜歡養貓。你看那邊，有牛和豬！",
         romanization: "wǒ jiā yǎng le sān zhī māo! táiwān rén hěn xǐhuān yǎng māo. nǐ kàn nàbiān, yǒu niú hé zhū!",
-        french: "Chez moi on a trois chats ! Les Taiwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des bœufs et des cochons !",
+        french: "Chez moi on a trois chats ! Les Taïwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des bœufs et des cochons !",
         note: "養了 = on élève/on a (avec le résultat 了).",
       },
       {
         speaker: "Lucas",
         native: "台灣的山很多，動物也很多。我很喜歡台灣的自然！",
         romanization: "táiwān de shān hěn duō, dòngwù yě hěn duō. wǒ hěn xǐhuān táiwān de zìrán!",
-        french: "Taiwan a beaucoup de montagnes et beaucoup d'animaux. J'adore la nature à Taiwan !",
+        french: "Taïwan a beaucoup de montagnes et beaucoup d'animaux. J'adore la nature à Taïwan !",
         note: "自然 (zìrán) = nature.",
       },
     ],
@@ -226,7 +226,7 @@ export const unit56: CourseUnit = {
     "Les animaux courants : 狗 (chien), 貓 (chat), 魚 (poisson), 鳥 (oiseau), 牛 (bœuf), 豬 (cochon), 雞 (poulet), 蛇 (serpent)",
     "Trois classificateurs pour les animaux : 隻 (la plupart), 條 (animaux longs), 頭 (gros animaux)",
     "La nature : 花 (fleur), 樹 (arbre), 山 (montagne), 海 (mer), 河 (rivière), 天空 (ciel)",
-    "Taiwan est pionnière en Asie pour la protection animale — premier pays asiatique à interdire l'abattage en refuge",
+    "Taïwan est pionnière en Asie pour la protection animale — premier pays asiatique à interdire l'abattage en refuge",
   ],
 
   vocabulary: [
@@ -287,7 +287,7 @@ export const unit56: CourseUnit = {
       example: {
         sentence: "台灣的牛肉麵很好吃。",
         romanization: "táiwān de niúròumiàn hěn hǎochī.",
-        translation: "Les nouilles au bœuf de Taiwan sont délicieuses.",
+        translation: "Les nouilles au bœuf de Taïwan sont délicieuses.",
       },
     },
     {
@@ -371,7 +371,7 @@ export const unit56: CourseUnit = {
       example: {
         sentence: "台灣的海很藍。",
         romanization: "táiwān de hǎi hěn lán.",
-        translation: "La mer de Taiwan est très bleue.",
+        translation: "La mer de Taïwan est très bleue.",
       },
     },
     {
@@ -447,12 +447,12 @@ export const unit56: CourseUnit = {
       id: "unit-56-ex4",
       type: "listen",
       question: "Écoute et choisis la bonne traduction de : 台灣的山很高。",
-      correctAnswer: "Les montagnes de Taiwan sont hautes.",
+      correctAnswer: "Les montagnes de Taïwan sont hautes.",
       options: [
-        "Les montagnes de Taiwan sont hautes.",
-        "Les montagnes de Taiwan sont belles.",
-        "Taiwan a beaucoup de montagnes.",
-        "Je veux aller à la montagne à Taiwan.",
+        "Les montagnes de Taïwan sont hautes.",
+        "Les montagnes de Taïwan sont belles.",
+        "Taïwan a beaucoup de montagnes.",
+        "Je veux aller à la montagne à Taïwan.",
       ],
     },
     {
@@ -465,7 +465,7 @@ export const unit56: CourseUnit = {
       options: [
         "Parce que 魚 (yú) se prononce comme 餘 (yú, surplus/abondance), ce qui symbolise la prospérité",
         "Parce que le poisson est l'animal le moins cher au marché",
-        "Parce que les Taiwanais n'aiment pas la viande pendant les fêtes",
+        "Parce que les Taïwanais n'aiment pas la viande pendant les fêtes",
         "Parce que le poisson est le plat préféré de l'empereur",
       ],
     },
@@ -495,14 +495,14 @@ export const unit56: CourseUnit = {
       id: "unit-56-ex8",
       type: "comprehension",
       question:
-        "Quel est le fait marquant concernant Taiwan et la protection animale en Asie ?",
+        "Quel est le fait marquant concernant Taïwan et la protection animale en Asie ?",
       correctAnswer:
-        "Taiwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
+        "Taïwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
       options: [
-        "Taiwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
-        "Taiwan a le plus grand zoo du monde",
-        "Taiwan interdit d'avoir des animaux de compagnie en appartement",
-        "Taiwan n'a aucun animal sauvage sur son territoire",
+        "Taïwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
+        "Taïwan a le plus grand zoo du monde",
+        "Taïwan interdit d'avoir des animaux de compagnie en appartement",
+        "Taïwan n'a aucun animal sauvage sur son territoire",
       ],
     },
   ],

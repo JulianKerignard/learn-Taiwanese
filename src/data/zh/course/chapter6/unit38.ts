@@ -137,7 +137,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Exemples en contexte taiwanais :\n\n請進來！(qǐng jìnlái!) — Entrez s'il vous plaît !\n我要出去。(wǒ yào chūqù.) — Je vais sortir.\n你先上來！(nǐ xiān shànglái!) — Monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) — Je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) — Il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) — Viens vite par ici !",
+            "Exemples en contexte taïwanais :\n\n請進來！(qǐng jìnlái!) — Entrez s'il vous plaît !\n我要出去。(wǒ yào chūqù.) — Je vais sortir.\n你先上來！(nǐ xiān shànglái!) — Monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) — Je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) — Il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) — Viens vite par ici !",
         },
       ],
     },
@@ -247,7 +247,7 @@ export const unit38: CourseUnit = {
         {
           type: "tip",
           content:
-            "La structure Verbe + 不/得 + résultatif est extrêmement courante au quotidien à Taiwan :\n\n你聽得懂中文嗎？(Tu comprends le chinois ?)\n這裡看得到101嗎？(On peut voir le 101 d'ici ?)\n這個字我看不懂。(Ce caractère, je ne le comprends pas.)",
+            "La structure Verbe + 不/得 + résultatif est extrêmement courante au quotidien à Taïwan :\n\n你聽得懂中文嗎？(Tu comprends le chinois ?)\n這裡看得到101嗎？(On peut voir le 101 d'ici ?)\n這個字我看不懂。(Ce caractère, je ne le comprends pas.)",
         },
       ],
     },

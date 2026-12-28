@@ -7,7 +7,7 @@ export const unit23: CourseUnit = {
   titleNative: "工作和學校",
   chapter: 5,
   description:
-    "Apprenez les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvrez la culture du travail à Taiwan.",
+    "Apprenez les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvrez la culture du travail à Taïwan.",
   icon: "工",
 
   sections: [
@@ -71,7 +71,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Que vous soyez étudiant en école de langue ou en stage à Taiwan, voici le vocabulaire du quotidien professionnel et scolaire.",
+            "Que vous soyez étudiant en école de langue ou en stage à Taïwan, voici le vocabulaire du quotidien professionnel et scolaire.",
         },
         {
           type: "example",
@@ -94,7 +94,7 @@ export const unit23: CourseUnit = {
           romanization: "jīntiān yào jiābān dào jiǔ diǎn.",
           translation: "Aujourd'hui, je dois faire des heures sup jusqu'à 9h.",
           content:
-            "加班 = faire des heures supplémentaires. Très courant à Taiwan. 到 = jusqu'à.",
+            "加班 = faire des heures supplémentaires. Très courant à Taïwan. 到 = jusqu'à.",
         },
         {
           type: "example",
@@ -120,18 +120,18 @@ export const unit23: CourseUnit = {
       ],
     },
     {
-      title: "La culture du travail à Taiwan",
+      title: "La culture du travail à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La culture du travail à Taiwan est influencée par le confucianisme : respect de la hiérarchie, loyauté envers l'entreprise, et beaucoup, beaucoup d'heures supplémentaires.",
+            "La culture du travail à Taïwan est influencée par le confucianisme : respect de la hiérarchie, loyauté envers l'entreprise, et beaucoup, beaucoup d'heures supplémentaires.",
         },
         {
           type: "warning",
           content:
-            "加班 (heures sup) est la norme, pas l'exception. Beaucoup de Taiwanais travaillent de 9h à 19h ou 20h. Partir à l'heure peut être mal vu, surtout si le patron est encore au bureau. C'est un choc culturel pour les Français habitués aux 35h.",
+            "加班 (heures sup) est la norme, pas l'exception. Beaucoup de Taïwanais travaillent de 9h à 19h ou 20h. Partir à l'heure peut être mal vu, surtout si le patron est encore au bureau. C'est un choc culturel pour les Français habitués aux 35h.",
         },
         {
           type: "example",
@@ -139,7 +139,7 @@ export const unit23: CourseUnit = {
           romanization: "jiāyóu! nǐ yídìng kěyǐ de.",
           translation: "Courage ! Tu peux y arriver.",
           content:
-            "加油 (litt. « ajouter de l'huile/du carburant ») est l'expression universelle d'encouragement à Taiwan. On la crie aux matchs de sport, on la dit à un ami stressé, on l'écrit dans les messages. C'est LE mot à connaître.",
+            "加油 (litt. « ajouter de l'huile/du carburant ») est l'expression universelle d'encouragement à Taïwan. On la crie aux matchs de sport, on la dit à un ami stressé, on l'écrit dans les messages. C'est LE mot à connaître.",
         },
         {
           type: "text",
@@ -162,7 +162,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "La culture du travail à Taiwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taiwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si vous avez fini votre travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taiwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observez ce que font vos collègues les premières semaines avant de prendre vos propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si votre boss dit « appelle-moi par mon prénom », les Taiwanais continueront à utiliser le titre. Suivez leur exemple.\n\nLes repas au bureau : la plupart des Taiwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne soyez pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
+            "La culture du travail à Taïwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taïwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si vous avez fini votre travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taïwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observez ce que font vos collègues les premières semaines avant de prendre vos propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si votre boss dit « appelle-moi par mon prénom », les Taïwanais continueront à utiliser le titre. Suivez leur exemple.\n\nLes repas au bureau : la plupart des Taïwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne soyez pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
         },
         {
           type: "text",
@@ -172,7 +172,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Autres aspects importants de la vie professionnelle taiwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échangez-les avec les deux mains, lisez la carte de l'autre personne avant de la ranger. Ne la mettez JAMAIS dans votre poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un vous sert du thé, tapotez doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On vous demandera si vous êtes marié, combien vous gagnez, votre âge — des questions considérées indiscrètes en France mais parfaitement normales à Taiwan. Ne soyez pas offensé, c'est de l'intérêt sincère.",
+            "Autres aspects importants de la vie professionnelle taïwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échangez-les avec les deux mains, lisez la carte de l'autre personne avant de la ranger. Ne la mettez JAMAIS dans votre poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un vous sert du thé, tapotez doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On vous demandera si vous êtes marié, combien vous gagnez, votre âge — des questions considérées indiscrètes en France mais parfaitement normales à Taïwan. Ne soyez pas offensé, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
@@ -191,7 +191,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Comment écrire un message LINE professionnel en chinois : commencez par le nom + titre (陳經理您好), allez droit au but, terminez par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taiwanais utilisent LINE pour TOUT le pro — même les choses importantes qui seraient par email en France.",
+            "Comment écrire un message LINE professionnel en chinois : commencez par le nom + titre (陳經理您好), allez droit au but, terminez par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taïwanais utilisent LINE pour TOUT le pro — même les choses importantes qui seraient par email en France.",
         },
         {
           type: "tip",
@@ -201,7 +201,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 便當 (bento) est le déjeuner standard au bureau à Taiwan. Chaque quartier a ses restaurants de 便當 qui livrent au bureau. Prix : 70-120 NT$. Le 便當 typique : un riz + une viande/poisson + 3 légumes. On commande ensemble et quelqu'un va chercher ou se fait livrer. C'est un moment social — manger seul à son bureau est triste. Beaucoup de bureaux ont aussi une 午休 (sieste de midi) de 30-60 minutes où les gens dorment littéralement sur leur bureau.",
+            "Le 便當 (bento) est le déjeuner standard au bureau à Taïwan. Chaque quartier a ses restaurants de 便當 qui livrent au bureau. Prix : 70-120 NT$. Le 便當 typique : un riz + une viande/poisson + 3 légumes. On commande ensemble et quelqu'un va chercher ou se fait livrer. C'est un moment social — manger seul à son bureau est triste. Beaucoup de bureaux ont aussi une 午休 (sieste de midi) de 30-60 minutes où les gens dorment littéralement sur leur bureau.",
         },
       ],
     },
@@ -261,7 +261,7 @@ export const unit23: CourseUnit = {
   keyPoints: [
     "Quatre verbes modaux : 希望 (espérer) < 應該 (devoir/conseil) < 需要 (avoir besoin) < 必須 (obligation absolue).",
     "Vocabulaire pro : 老闆 (patron), 同事 (collègue), 加班 (heures sup), 開會 (réunion), 報告 (rapport).",
-    "加油 est l'expression d'encouragement universelle à Taiwan. À utiliser sans modération.",
+    "加油 est l'expression d'encouragement universelle à Taïwan. À utiliser sans modération.",
     "Hiérarchie : toujours appeler par nom + titre (陳經理, 王老師). Ne jamais utiliser le prénom seul avec un supérieur.",
   ],
 

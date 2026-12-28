@@ -18,7 +18,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation : Tu as mal à la tête depuis hier et tu vas dans une clinique (診所) à Taiwan. Le médecin te pose des questions — à toi de construire tes réponses en chinois.",
+            "Situation : Tu as mal à la tête depuis hier et tu vas dans une clinique (診所) à Taïwan. Le médecin te pose des questions — à toi de construire tes réponses en chinois.",
         },
         {
           type: "text",
@@ -28,7 +28,7 @@ export const unit36: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, les cliniques de quartier (診所) sont très accessibles. Avec la carte NHI (健保卡), une consultation coûte 150 NT$ (~4,50€). Pas besoin de rendez-vous, tu fais la queue.",
+            "À Taïwan, les cliniques de quartier (診所) sont très accessibles. Avec la carte NHI (健保卡), une consultation coûte 150 NT$ (~4,50€). Pas besoin de rendez-vous, tu fais la queue.",
         },
       ],
     },
@@ -39,7 +39,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation : Tu rencontres quelqu'un dans un café pour un échange linguistique (語言交換). Tu parles de ton niveau de chinois, de ta vie à Taiwan, et tu fais des compliments sur son français.",
+            "Situation : Tu rencontres quelqu'un dans un café pour un échange linguistique (語言交換). Tu parles de ton niveau de chinois, de ta vie à Taïwan, et tu fais des compliments sur son français.",
         },
         {
           type: "text",
@@ -49,7 +49,7 @@ export const unit36: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les language exchanges sont très populaires à Taiwan. On les trouve sur HelloTalk, Tandem, ou les groupes Facebook. Le format classique : 30 min en chinois, 30 min en français.",
+            "Les language exchanges sont très populaires à Taïwan. On les trouve sur HelloTalk, Tandem, ou les groupes Facebook. Le format classique : 30 min en chinois, 30 min en français.",
         },
       ],
     },
@@ -70,7 +70,7 @@ export const unit36: CourseUnit = {
         {
           type: "tip",
           content:
-            "Négocier est normal à Taiwan pour le logement. Demande poliment : 可以便宜一點嗎？ Les propriétaires s'attendent à ce que tu négocies, surtout pour les contrats longs.",
+            "Négocier est normal à Taïwan pour le logement. Demande poliment : 可以便宜一點嗎？ Les propriétaires s'attendent à ce que tu négocies, surtout pour les contrats longs.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit36: CourseUnit = {
       example: {
         sentence: "我來台灣半年了。",
         romanization: "wǒ lái Táiwān bànnián le.",
-        translation: "Je suis à Taiwan depuis six mois.",
+        translation: "Je suis à Taïwan depuis six mois.",
       },
     },
   ],
@@ -158,7 +158,7 @@ export const unit36: CourseUnit = {
     {
       id: "unit-36-ex5",
       type: "translate",
-      question: "Traduis en chinois : « Je suis à Taiwan depuis trois mois. »",
+      question: "Traduis en chinois : « Je suis à Taïwan depuis trois mois. »",
       correctAnswer: "我來台灣三個月了",
       hint: "來 + lieu + durée + 了",
       hintReading: "來 + lieu + durée + ㄌㄜ˙",

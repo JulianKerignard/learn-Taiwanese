@@ -18,7 +18,7 @@ export const unit53: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir parler de ses activités quotidiennes et de ses loisirs est indispensable pour créer du lien avec les Taiwanais. La routine quotidienne s'exprime avec des verbes simples, et les loisirs permettent de partager ses goûts. À Taiwan, les gens adorent demander 你平常都做什麼？(Qu'est-ce que tu fais d'habitude ?) — c'est une question très courante entre amis.",
+            "Savoir parler de ses activités quotidiennes et de ses loisirs est indispensable pour créer du lien avec les Taïwanais. La routine quotidienne s'exprime avec des verbes simples, et les loisirs permettent de partager ses goûts. À Taïwan, les gens adorent demander 你平常都做什麼？(Qu'est-ce que tu fais d'habitude ?) — c'est une question très courante entre amis.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit53: CourseUnit = {
           romanization: "chī zǎocān",
           translation: "Prendre le petit-déjeuner",
           content:
-            "吃 (chī) = manger, 早餐 (zǎocān) = petit-déjeuner. Les trois repas : 早餐 (petit-déjeuner), 午餐 (wǔcān, déjeuner), 晚餐 (wǎncān, dîner). À Taiwan, le petit-déjeuner est souvent pris dans de petits restaurants spécialisés (早餐店, zǎocān diàn) — c'est une institution culturelle !",
+            "吃 (chī) = manger, 早餐 (zǎocān) = petit-déjeuner. Les trois repas : 早餐 (petit-déjeuner), 午餐 (wǔcān, déjeuner), 晚餐 (wǎncān, dîner). À Taïwan, le petit-déjeuner est souvent pris dans de petits restaurants spécialisés (早餐店, zǎocān diàn) — c'est une institution culturelle !",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit53: CourseUnit = {
           romanization: "kànshū, tīng yīnyuè, yùndòng",
           translation: "Lire, écouter de la musique, faire du sport",
           content:
-            "Trois loisirs très populaires à Taiwan. 看書 (kànshū) = lire un livre (littéralement « regarder un livre »). 聽音樂 (tīng yīnyuè) = écouter de la musique. 運動 (yùndòng) = faire du sport. En chinois, beaucoup d'activités sont des verbe-objet : 看 + 書, 聽 + 音樂.",
+            "Trois loisirs très populaires à Taïwan. 看書 (kànshū) = lire un livre (littéralement « regarder un livre »). 聽音樂 (tīng yīnyuè) = écouter de la musique. 運動 (yùndòng) = faire du sport. En chinois, beaucoup d'activités sont des verbe-objet : 看 + 書, 聽 + 音樂.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit53: CourseUnit = {
           romanization: "yóuyǒng, páshān, chànggē",
           translation: "Nager, faire de la randonnée, chanter",
           content:
-            "Trois activités très populaires à Taiwan. 游泳 (yóuyǒng) = nager — Taiwan a de magnifiques plages à Kenting et sur la côte est. 爬山 (páshān) = grimper une montagne / randonner — les Taiwanais adorent la randonnée en montagne. 唱歌 (chànggē) = chanter — le KTV (karaoké) est une activité sociale majeure à Taiwan.",
+            "Trois activités très populaires à Taïwan. 游泳 (yóuyǒng) = nager — Taïwan a de magnifiques plages à Kenting et sur la côte est. 爬山 (páshān) = grimper une montagne / randonner — les Taïwanais adorent la randonnée en montagne. 唱歌 (chànggē) = chanter — le KTV (karaoké) est une activité sociale majeure à Taïwan.",
         },
         {
           type: "tip",
           content:
-            "Les Taiwanais sont passionnés de randonnée (爬山). Avec plus de 200 sommets dépassant les 3000 mètres, Taiwan est un paradis pour les randonneurs. Si tu dis 我喜歡爬山, tu te feras immédiatement des amis — ils voudront t'emmener sur leurs sentiers préférés !",
+            "Les Taïwanais sont passionnés de randonnée (爬山). Avec plus de 200 sommets dépassant les 3000 mètres, Taïwan est un paradis pour les randonneurs. Si tu dis 我喜歡爬山, tu te feras immédiatement des amis — ils voudront t'emmener sur leurs sentiers préférés !",
         },
       ],
     },
@@ -124,18 +124,18 @@ export const unit53: CourseUnit = {
         {
           type: "tip",
           content:
-            "La structure 一邊...一邊... est très utilisée par les Taiwanais au quotidien. Au bureau, tu entendras 一邊工作一邊喝咖啡 (travailler en buvant du café). Dans les parcs le matin, les personnes âgées aiment 一邊散步一邊聊天 (se promener en discutant).",
+            "La structure 一邊...一邊... est très utilisée par les Taïwanais au quotidien. Au bureau, tu entendras 一邊工作一邊喝咖啡 (travailler en buvant du café). Dans les parcs le matin, les personnes âgées aiment 一邊散步一邊聊天 (se promener en discutant).",
         },
       ],
     },
     {
-      title: "La culture des loisirs à Taiwan",
+      title: "La culture des loisirs à Taïwan",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Les loisirs à Taiwan reflètent un mélange unique de traditions chinoises et d'influences modernes. De la randonnée en montagne au karaoké en passant par les visites aux temples, les Taiwanais ont une vie sociale et culturelle très riche. Comprendre ces loisirs t'aidera à mieux t'intégrer et à partager des moments avec les locaux.",
+            "Les loisirs à Taïwan reflètent un mélange unique de traditions chinoises et d'influences modernes. De la randonnée en montagne au karaoké en passant par les visites aux temples, les Taïwanais ont une vie sociale et culturelle très riche. Comprendre ces loisirs t'aidera à mieux t'intégrer et à partager des moments avec les locaux.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒmen zhōumò yìqǐ qù páshān ba!",
           translation: "Allons faire de la randonnée ensemble ce week-end !",
           content:
-            "La randonnée (爬山) est probablement le loisir numéro un à Taiwan. L'île compte plus de 200 sommets de plus de 3000 mètres. Les sentiers les plus populaires incluent le Yangmingshan (陽明山) près de Taipei, l'Elephant Mountain (象山) pour une vue sur la ville, et les sentiers de Taroko (太魯閣). Les Taiwanais randonnent en groupe et apportent toujours des snacks à partager.",
+            "La randonnée (爬山) est probablement le loisir numéro un à Taïwan. L'île compte plus de 200 sommets de plus de 3000 mètres. Les sentiers les plus populaires incluent le Yangmingshan (陽明山) près de Taipei, l'Elephant Mountain (象山) pour une vue sur la ville, et les sentiers de Taroko (太魯閣). Les Taïwanais randonnent en groupe et apportent toujours des snacks à partager.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒmen qù chàng KTV ba!",
           translation: "Allons chanter au karaoké !",
           content:
-            "Le KTV (karaoké) est une institution sociale à Taiwan. Contrairement au karaoké occidental dans un bar, le KTV taiwanais se fait dans des salles privées entre amis. Les chaînes comme 好樂迪 (Haoledi) et 錢櫃 (Cashbox) offrent des buffets à volonté. C'est l'activité idéale pour les anniversaires, les sorties entre amis ou les soirées entre collègues.",
+            "Le KTV (karaoké) est une institution sociale à Taïwan. Contrairement au karaoké occidental dans un bar, le KTV taïwanais se fait dans des salles privées entre amis. Les chaînes comme 好樂迪 (Haoledi) et 錢櫃 (Cashbox) offrent des buffets à volonté. C'est l'activité idéale pour les anniversaires, les sorties entre amis ou les soirées entre collègues.",
         },
         {
           type: "example",
@@ -159,17 +159,17 @@ export const unit53: CourseUnit = {
           romanization: "tā měi gè zhōumò dōu qù miào lǐ bàibài.",
           translation: "Il va prier au temple chaque week-end.",
           content:
-            "Les visites aux temples (廟, miào) font partie intégrante de la vie taiwanaise. 拜拜 (bàibài) signifie prier/faire ses dévotions. Ce n'est pas uniquement religieux — beaucoup de Taiwanais y vont par tradition familiale ou pour demander la bonne fortune. Les temples sont aussi des centres communautaires animés.",
+            "Les visites aux temples (廟, miào) font partie intégrante de la vie taïwanaise. 拜拜 (bàibài) signifie prier/faire ses dévotions. Ce n'est pas uniquement religieux — beaucoup de Taïwanais y vont par tradition familiale ou pour demander la bonne fortune. Les temples sont aussi des centres communautaires animés.",
         },
         {
           type: "text",
           content:
-            "D'autres loisirs populaires à Taiwan incluent : aller aux marchés de nuit (逛夜市, guàng yèshì), boire du thé aux perles (喝珍珠奶茶, hē zhēnzhū nǎichá), jouer au basket (打籃球, dǎ lánqiú) et regarder des séries (追劇, zhuījù). Les Taiwanais aiment aussi le vélo — l'île est traversée par de magnifiques pistes cyclables, notamment le tour du lac Sun Moon (日月潭).",
+            "D'autres loisirs populaires à Taïwan incluent : aller aux marchés de nuit (逛夜市, guàng yèshì), boire du thé aux perles (喝珍珠奶茶, hē zhēnzhū nǎichá), jouer au basket (打籃球, dǎ lánqiú) et regarder des séries (追劇, zhuījù). Les Taïwanais aiment aussi le vélo — l'île est traversée par de magnifiques pistes cyclables, notamment le tour du lac Sun Moon (日月潭).",
         },
         {
           type: "tip",
           content:
-            "Pour te faire des amis à Taiwan, propose une activité ! Les phrases clés : 你週末要做什麼？(Qu'est-ce que tu fais ce week-end ?), 我們一起去好不好？(On y va ensemble, d'accord ?), 你喜歡什麼運動？(Quel sport tu aimes ?). Les Taiwanais sont très ouverts aux nouvelles amitiés et adorent partager leurs activités préférées.",
+            "Pour te faire des amis à Taïwan, propose une activité ! Les phrases clés : 你週末要做什麼？(Qu'est-ce que tu fais ce week-end ?), 我們一起去好不好？(On y va ensemble, d'accord ?), 你喜歡什麼運動？(Quel sport tu aimes ?). Les Taïwanais sont très ouverts aux nouvelles amitiés et adorent partager leurs activités préférées.",
         },
       ],
     },
@@ -229,7 +229,7 @@ export const unit53: CourseUnit = {
           "dāngrán kěyǐ! wǒ chāo xǐhuān chànggē de. wǒmen kěyǐ yìbiān chànggē, yìbiān chī dōngxī.",
         french:
           "Bien sûr ! J'adore chanter. On peut chanter tout en mangeant.",
-        note: "超 (chāo) = super, trop — langage familier très courant à Taiwan.",
+        note: "超 (chāo) = super, trop — langage familier très courant à Taïwan.",
       },
       {
         speaker: "Lucas",
@@ -247,7 +247,7 @@ export const unit53: CourseUnit = {
     "喜歡 + verbe pour exprimer ce qu'on aime faire — 我喜歡看書 (j'aime lire)",
     "Adverbes de fréquence : 每天 (tous les jours) > 常常 (souvent) > 有時候 (parfois) — toujours AVANT le verbe",
     "一邊...一邊... pour deux actions simultanées — 一邊聽音樂一邊跑步 (écouter de la musique en courant)",
-    "Les loisirs populaires à Taiwan : 爬山 (randonnée), 唱KTV (karaoké), 逛夜市 (marchés de nuit)",
+    "Les loisirs populaires à Taïwan : 爬山 (randonnée), 唱KTV (karaoké), 逛夜市 (marchés de nuit)",
   ],
 
   vocabulary: [
@@ -356,7 +356,7 @@ export const unit53: CourseUnit = {
       example: {
         sentence: "台灣人很喜歡爬山。",
         romanization: "táiwān rén hěn xǐhuān páshān.",
-        translation: "Les Taiwanais adorent la randonnée.",
+        translation: "Les Taïwanais adorent la randonnée.",
       },
     },
     {
@@ -484,7 +484,7 @@ export const unit53: CourseUnit = {
     {
       id: "unit-53-ex5",
       type: "comprehension",
-      question: "Quel loisir est une véritable institution sociale à Taiwan, souvent pratiqué dans des salles privées entre amis ?",
+      question: "Quel loisir est une véritable institution sociale à Taïwan, souvent pratiqué dans des salles privées entre amis ?",
       correctAnswer: "Le KTV (karaoké)",
       options: [
         "Le KTV (karaoké)",

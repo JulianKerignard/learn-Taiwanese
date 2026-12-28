@@ -7,7 +7,7 @@ export const unit80: CourseUnit = {
   titleNative: "媒體與娛樂",
   chapter: 4,
   description:
-    "Films, séries, musique et réseaux sociaux à Taiwan. Découvrez l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taiwanais, et apprenez à recommander un film ou parler de vos goûts.",
+    "Films, séries, musique et réseaux sociaux à Taïwan. Découvrez l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taïwanais, et apprenez à recommander un film ou parler de vos goûts.",
   icon: "影",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "Le divertissement fait partie intégrante de la vie taiwanaise. Les Taiwanais adorent les 電影 (diànyǐng, films), les 電視劇 (diànshìjù, séries télévisées) et surtout le KTV — le karaoke en cabine privée, véritable institution nationale ! Les genres populaires : 喜劇 (xǐjù, comédie), 動作片 (dòngzuò piàn, film d'action), 愛情片 (àiqíng piàn, film romantique) et les dramas taiwanais (台劇, táijù).",
+            "Le divertissement fait partie intégrante de la vie taïwanaise. Les Taïwanais adorent les 電影 (diànyǐng, films), les 電視劇 (diànshìjù, séries télévisées) et surtout le KTV — le karaoke en cabine privée, véritable institution nationale ! Les genres populaires : 喜劇 (xǐjù, comédie), 動作片 (dòngzuò piàn, film d'action), 愛情片 (àiqíng piàn, film romantique) et les dramas taïwanais (台劇, táijù).",
         },
         {
           type: "example",
@@ -32,7 +32,7 @@ export const unit80: CourseUnit = {
           type: "example",
           native: "我最近在追一部台劇，很好看！",
           romanization: "wǒ zuìjìn zài zhuī yí bù táijù, hěn hǎokàn!",
-          translation: "En ce moment je suis une série taiwanaise, c'est très bien !",
+          translation: "En ce moment je suis une série taïwanaise, c'est très bien !",
           content:
             "追劇 (zhuījù) = suivre une série (追 = poursuivre). 好看 = bien, intéressant à regarder.",
         },
@@ -42,7 +42,7 @@ export const unit80: CourseUnit = {
           romanization: "wǒmen qù chàng KTV ba!",
           translation: "Allons chanter au KTV !",
           content:
-            "唱 (chàng) = chanter. Le KTV (karaoke TV) est un loisir très populaire à Taiwan — on chante en cabine privée avec des amis.",
+            "唱 (chàng) = chanter. Le KTV (karaoke TV) est un loisir très populaire à Taïwan — on chante en cabine privée avec des amis.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit80: CourseUnit = {
         {
           type: "tip",
           content:
-            "La mandopop (華語流行音樂) est née à Taiwan ! Des artistes comme 周杰倫 (Jay Chou), 五月天 (Mayday) et 蔡依林 (Jolin Tsai) sont des icônes dans tout le monde sinophone. Le KTV est LA sortie entre amis — il y a des chaînes comme 錢櫃 et 好樂迪 partout.",
+            "La mandopop (華語流行音樂) est née à Taïwan ! Des artistes comme 周杰倫 (Jay Chou), 五月天 (Mayday) et 蔡依林 (Jolin Tsai) sont des icônes dans tout le monde sinophone. Le KTV est LA sortie entre amis — il y a des chaînes comme 錢櫃 et 好樂迪 partout.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taiwanais sont très connectés. Les plateformes les plus populaires : YouTube台灣 (la plus utilisée pour les vidéos), Instagram (photos et stories), Facebook (encore très populaire chez les 30+), et LINE (messagerie n°1). Particularité : Twitter/X est quasi absent à Taiwan, remplacé par Threads (Meta). Les jeunes utilisent aussi Dcard (forum étudiants) et TikTok (抖音).",
+            "Les Taïwanais sont très connectés. Les plateformes les plus populaires : YouTube台灣 (la plus utilisée pour les vidéos), Instagram (photos et stories), Facebook (encore très populaire chez les 30+), et LINE (messagerie n°1). Particularité : Twitter/X est quasi absent à Taïwan, remplacé par Threads (Meta). Les jeunes utilisent aussi Dcard (forum étudiants) et TikTok (抖音).",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "PTT (批踢踢) est le plus grand forum en ligne de Taiwan, comparable à Reddit. Créé en 1995 à l'Université Nationale de Taiwan, il est encore extrêmement actif. Les discussions sur PTT influencent l'opinion publique, les tendances et même la politique. Les Taiwanais disent souvent « PTT上說... » (sur PTT ils disent...) comme source d'information.",
+            "PTT (批踢踢) est le plus grand forum en ligne de Taïwan, comparable à Reddit. Créé en 1995 à l'Université Nationale de Taïwan, il est encore extrêmement actif. Les discussions sur PTT influencent l'opinion publique, les tendances et même la politique. Les Taïwanais disent souvent « PTT上說... » (sur PTT ils disent...) comme source d'information.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit80: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les 網紅 (influenceurs) taiwanais sont souvent des YouTubers qui font des reviews de restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taiwanais est un excellent moyen de pratiquer votre chinois !",
+            "Les 網紅 (influenceurs) taïwanais sont souvent des YouTubers qui font des reviews de restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taïwanais est un excellent moyen de pratiquer votre chinois !",
         },
       ],
     },
@@ -192,7 +192,7 @@ export const unit80: CourseUnit = {
         speaker: "小志",
         native: "我在追一部台劇，叫《想見你》，超好看的！",
         romanization: "wǒ zài zhuī yí bù táijù, jiào 《Xiǎng Jiàn Nǐ》, chāo hǎokàn de!",
-        french: "Je suis en train de suivre une série taiwanaise, elle s'appelle « Someday or One Day », c'est super bien !",
+        french: "Je suis en train de suivre une série taïwanaise, elle s'appelle « Someday or One Day », c'est super bien !",
         note: "追劇 = suivre une série. 超 = super (langue familière).",
       },
       {
@@ -206,7 +206,7 @@ export const unit80: CourseUnit = {
         native: "我喜歡聽五月天的歌，很好聽！你呢？",
         romanization: "wǒ xǐhuan tīng Wǔyuètiān de gē, hěn hǎotīng! nǐ ne?",
         french: "J'aime écouter les chansons de Mayday, c'est super ! Et toi ?",
-        note: "好聽 = agréable à écouter. 五月天 = Mayday, groupe de rock taiwanais très connu.",
+        note: "好聽 = agréable à écouter. 五月天 = Mayday, groupe de rock taïwanais très connu.",
       },
       {
         speaker: "你",
@@ -227,9 +227,9 @@ export const unit80: CourseUnit = {
   keyPoints: [
     "電影 = film, 音樂 = musique, 歌 = chanson, 節目 = émission. 追劇 = suivre une série.",
     "好看 = agréable à regarder, 好聽 = agréable à écouter. Pattern : 好 + verbe.",
-    "Les réseaux sociaux à Taiwan : YouTube, Instagram, LINE, Facebook, PTT, Dcard. Pas de Twitter/X.",
+    "Les réseaux sociaux à Taïwan : YouTube, Instagram, LINE, Facebook, PTT, Dcard. Pas de Twitter/X.",
     "網紅 = influenceur internet. 訂閱 = s'abonner. 頻道 = chaîne.",
-    "KTV (karaoke en cabine privée) est LE loisir social par excellence à Taiwan.",
+    "KTV (karaoke en cabine privée) est LE loisir social par excellence à Taïwan.",
   ],
 
   vocabulary: [
@@ -419,7 +419,7 @@ export const unit80: CourseUnit = {
     {
       id: "unit-80-ex1",
       type: "comprehension",
-      question: "Qu'est-ce que le KTV à Taiwan ?",
+      question: "Qu'est-ce que le KTV à Taïwan ?",
       correctAnswer: "Un karaoke en cabine privée, très populaire pour les sorties entre amis",
       options: [
         "Un karaoke en cabine privée, très populaire pour les sorties entre amis",
@@ -431,7 +431,7 @@ export const unit80: CourseUnit = {
     {
       id: "unit-80-ex2",
       type: "fill-blank",
-      question: "我最近在___一部台劇。(Je suis en train de suivre une série taiwanaise.)",
+      question: "我最近在___一部台劇。(Je suis en train de suivre une série taïwanaise.)",
       correctAnswer: "追",
       options: ["追", "看", "聽", "推薦"],
       optionsHint: ["zhuī", "kàn", "tīng", "tuījiàn"],
@@ -467,9 +467,9 @@ export const unit80: CourseUnit = {
       id: "unit-80-ex4",
       type: "comprehension",
       question: "Qu'est-ce que PTT (批踢踢) ?",
-      correctAnswer: "Le plus grand forum en ligne de Taiwan, comparable à Reddit",
+      correctAnswer: "Le plus grand forum en ligne de Taïwan, comparable à Reddit",
       options: [
-        "Le plus grand forum en ligne de Taiwan, comparable à Reddit",
+        "Le plus grand forum en ligne de Taïwan, comparable à Reddit",
         "Une application de messagerie comme LINE",
         "Un service de streaming vidéo",
         "Un réseau social comme Instagram",

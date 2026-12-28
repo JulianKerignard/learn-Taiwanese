@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit42: CourseUnit = {
   id: "unit-42",
   number: 42,
-  title: "Les particules taiwanaises : parler comme un local",
+  title: "Les particules taïwanaises : parler comme un local",
   titleNative: "台灣語氣詞——像本地人一樣說話",
   chapter: 2,
   description:
-    "Les particules modales sont le sel du mandarin taiwanais. Sans elles, tu parles comme un robot. Avec elles, tu sonnes comme un local. Découvre 吧, 啊, 嘛, 耶, 啦 et les interjections qui rendent le mandarin de Taiwan si vivant.",
+    "Les particules modales sont le sel du mandarin taïwanais. Sans elles, tu parles comme un robot. Avec elles, tu sonnes comme un local. Découvre 吧, 啊, 嘛, 耶, 啦 et les interjections qui rendent le mandarin de Taïwan si vivant.",
   icon: "啦",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "En mandarin, les particules de fin de phrase CHANGENT le ton émotionnel de toute la phrase. Sans elles, la phrase est neutre, froide, parfois même sèche. Avec elles, la phrase devient naturelle et chaleureuse. C'est la différence entre parler comme un manuel de grammaire et parler comme un être humain. Les Taiwanais utilisent ces particules dans presque CHAQUE phrase à l'oral.",
+            "En mandarin, les particules de fin de phrase CHANGENT le ton émotionnel de toute la phrase. Sans elles, la phrase est neutre, froide, parfois même sèche. Avec elles, la phrase devient naturelle et chaleureuse. C'est la différence entre parler comme un manuel de grammaire et parler comme un être humain. Les Taïwanais utilisent ces particules dans presque CHAQUE phrase à l'oral.",
         },
         {
           type: "example",
@@ -58,28 +58,28 @@ export const unit42: CourseUnit = {
           romanization: "tài hǎo le yē! chénggōng le yē!",
           translation: "Trop bien ! On a réussi !",
           content:
-            "耶 (yē) exprime la joie et l'excitation. C'est le « yay! » taiwanais. 太好了耶 = trop bien ! 放假了耶 = c'est les vacances ! Les jeunes Taiwanais l'utilisent beaucoup, surtout les filles. C'est un marqueur d'enthousiasme pur.",
+            "耶 (yē) exprime la joie et l'excitation. C'est le « yay! » taïwanais. 太好了耶 = trop bien ! 放假了耶 = c'est les vacances ! Les jeunes Taïwanais l'utilisent beaucoup, surtout les filles. C'est un marqueur d'enthousiasme pur.",
         },
         {
           type: "comparison",
           content:
-            "Comparons la même phrase avec et sans particule : 好 (OK, neutre) → 好吧 (bon, d'accord... résigné) → 好啊 (ouais ! enthousiaste) → 好嘛 (allez, s'il te plaît...). Le même mot, quatre émotions différentes. C'est ça la puissance des particules taiwanaises.",
+            "Comparons la même phrase avec et sans particule : 好 (OK, neutre) → 好吧 (bon, d'accord... résigné) → 好啊 (ouais ! enthousiaste) → 好嘛 (allez, s'il te plaît...). Le même mot, quatre émotions différentes. C'est ça la puissance des particules taïwanaises.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : commence par ajouter 啊 après tes réponses (好啊, 對啊, 是啊). C'est le changement le plus simple qui rendra ton mandarin immédiatement plus naturel. Les Taiwanais remarqueront la différence.",
+            "Conseil pratique : commence par ajouter 啊 après tes réponses (好啊, 對啊, 是啊). C'est le changement le plus simple qui rendra ton mandarin immédiatement plus naturel. Les Taïwanais remarqueront la différence.",
         },
       ],
     },
     {
-      title: "Les interjections taiwanaises",
+      title: "Les interjections taïwanaises",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Les interjections sont les sons que les Taiwanais produisent en réaction à ce qu'on leur dit. Ce ne sont pas des mots à proprement parler — ce sont des réflexes sonores. Ils sont omniprésents dans le mandarin taiwanais et les entendre dans la bouche d'un étranger impressionne toujours les locaux.",
+            "Les interjections sont les sons que les Taïwanais produisent en réaction à ce qu'on leur dit. Ce ne sont pas des mots à proprement parler — ce sont des réflexes sonores. Ils sont omniprésents dans le mandarin taïwanais et les entendre dans la bouche d'un étranger impressionne toujours les locaux.",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit42: CourseUnit = {
           romanization: "ō / ó",
           translation: "Ah d'accord / Je vois",
           content:
-            "LA réaction la plus commune à Taiwan. Quelqu'un te donne une information → 喔 (je vois). C'est l'équivalent du « I see » anglais ou du « ah d'accord » français. Ton plat = compréhension neutre. Ton montant = légère surprise. Tu l'entendras 100 fois par jour.",
+            "LA réaction la plus commune à Taïwan. Quelqu'un te donne une information → 喔 (je vois). C'est l'équivalent du « I see » anglais ou du « ah d'accord » français. Ton plat = compréhension neutre. Ton montant = légère surprise. Tu l'entendras 100 fois par jour.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit42: CourseUnit = {
           romanization: "ēi / éi",
           translation: "Hé ! (pour attirer l'attention)",
           content:
-            "Très taiwanais. On l'utilise pour appeler quelqu'un ou attirer son attention. 欸，你看！ (hé, regarde !). 欸，等一下 (hé, attends). C'est informel et courant entre amis. En ton montant, c'est aussi une expression de surprise légère.",
+            "Très taïwanais. On l'utilise pour appeler quelqu'un ou attirer son attention. 欸，你看！ (hé, regarde !). 欸，等一下 (hé, attends). C'est informel et courant entre amis. En ton montant, c'est aussi une expression de surprise légère.",
         },
         {
           type: "example",
@@ -111,7 +111,7 @@ export const unit42: CourseUnit = {
           romanization: "hō",
           translation: "Quand même ! / Oh là là !",
           content:
-            "Reproche léger ou exagération. 齁，你怎麼這麼晚 (quand même, pourquoi tu arrives si tard). 齁，好貴 (oh là là, c'est cher). C'est spécifiquement taiwanais et très expressif.",
+            "Reproche léger ou exagération. 齁，你怎麼這麼晚 (quand même, pourquoi tu arrives si tard). 齁，好貴 (oh là là, c'est cher). C'est spécifiquement taïwanais et très expressif.",
         },
         {
           type: "example",
@@ -124,23 +124,23 @@ export const unit42: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les interjections s'apprennent par l'immersion, pas par les manuels. Écoute les Taiwanais autour de toi et note les sons qu'ils font. 喔 est ta porte d'entrée : commence par le dire quand quelqu'un te donne une info. Tu sonneras instantanément plus naturel.",
+            "Les interjections s'apprennent par l'immersion, pas par les manuels. Écoute les Taïwanais autour de toi et note les sons qu'ils font. 喔 est ta porte d'entrée : commence par le dire quand quelqu'un te donne une info. Tu sonneras instantanément plus naturel.",
         },
       ],
     },
     {
-      title: "La particule 啦, le mot le plus taiwanais",
+      title: "La particule 啦, le mot le plus taïwanais",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Si tu ne retiens qu'une seule particule de cette unité, que ce soit 啦 (la). C'est LA particule qui définit le mandarin taiwanais. Elle n'existe quasiment pas dans le mandarin de Chine continentale. C'est elle qui donne au mandarin de Taiwan sa musicalité, sa chaleur et son côté décontracté.",
+            "Si tu ne retiens qu'une seule particule de cette unité, que ce soit 啦 (la). C'est LA particule qui définit le mandarin taïwanais. Elle n'existe quasiment pas dans le mandarin de Chine continentale. C'est elle qui donne au mandarin de Taïwan sa musicalité, sa chaleur et son côté décontracté.",
         },
         {
           type: "text",
           content:
-            "啦 est une fusion de 了 et 啊. Elle adoucit la phrase, la rend familière, ajoute de l'émotion. Sans 啦, on sonne comme un étranger ou un robot. Avec 啦, on sonne comme un Taiwanais. Ce n'est pas une exagération — les Taiwanais eux-mêmes disent que 啦 est ce qui les distingue des Chinois continentaux.",
+            "啦 est une fusion de 了 et 啊. Elle adoucit la phrase, la rend familière, ajoute de l'émotion. Sans 啦, on sonne comme un étranger ou un robot. Avec 啦, on sonne comme un Taïwanais. Ce n'est pas une exagération — les Taïwanais eux-mêmes disent que 啦 est ce qui les distingue des Chinois continentaux.",
         },
         {
           type: "example",
@@ -172,7 +172,7 @@ export const unit42: CourseUnit = {
           romanization: "méiyǒu la",
           translation: "Mais non ! (modestie face à un compliment)",
           content:
-            "LA réponse aux compliments. Quelqu'un dit « ton chinois est super ! » → 沒有啦 (mais non). C'est la modestie taiwanaise en action. Accepter un compliment directement est perçu comme arrogant.",
+            "LA réponse aux compliments. Quelqu'un dit « ton chinois est super ! » → 沒有啦 (mais non). C'est la modestie taïwanaise en action. Accepter un compliment directement est perçu comme arrogant.",
         },
         {
           type: "example",
@@ -198,7 +198,7 @@ export const unit42: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Sans 啦, tu parles comme un manuel. Avec 啦, tu parles comme un Taiwanais. Comparons : 不要 (non, je ne veux pas — sec) → 不要啦 (oh non, je veux pas — doux). 好 (OK — neutre) → 好啦 (oui oui, c'est bon — familier). 走 (va — ordre) → 走啦 (allez on y va — amical). La différence est la même qu'entre le « non » français et le « noon » prolongé et adouci.",
+            "Sans 啦, tu parles comme un manuel. Avec 啦, tu parles comme un Taïwanais. Comparons : 不要 (non, je ne veux pas — sec) → 不要啦 (oh non, je veux pas — doux). 好 (OK — neutre) → 好啦 (oui oui, c'est bon — familier). 走 (va — ordre) → 走啦 (allez on y va — amical). La différence est la même qu'entre le « non » français et le « noon » prolongé et adouci.",
         },
       ],
     },
@@ -206,7 +206,7 @@ export const unit42: CourseUnit = {
 
   dialogue: {
     context:
-      "Conversation entre deux amis taiwanais, 小美 et 小偉, après les cours. La conversation est bourrée de particules — c'est comme ça que les Taiwanais parlent vraiment.",
+      "Conversation entre deux amis taïwanais, 小美 et 小偉, après les cours. La conversation est bourrée de particules — c'est comme ça que les Taïwanais parlent vraiment.",
     lines: [
       {
         speaker: "小美",
@@ -255,7 +255,7 @@ export const unit42: CourseUnit = {
 
   keyPoints: [
     "吧 adoucit et suggère, 啊 ajoute de l'émotion, 嘛 exprime l'évidence, 耶 exprime la joie. Chaque particule change le ton de la phrase.",
-    "啦 est LA particule taiwanaise par excellence. Elle adoucit, familiarise et réchauffe. Sans elle, on parle comme un robot.",
+    "啦 est LA particule taïwanaise par excellence. Elle adoucit, familiarise et réchauffe. Sans elle, on parle comme un robot.",
     "Les interjections (喔, 蛤, 欸, 哇) sont des réflexes sonores omniprésents. 喔 est la plus commune et la plus facile à adopter.",
     "Les particules sont INFORMELLES. Ne les utilise pas dans des contextes formels (emails pro, discours). En contexte amical, elles sont indispensables.",
   ],
@@ -361,7 +361,7 @@ export const unit42: CourseUnit = {
       term: "啦",
       romanization: "la",
       reading: "ㄌㄚ˙",
-      french: "Particule taiwanaise (adoucit, familiarise)",
+      french: "Particule taïwanaise (adoucit, familiarise)",
       english: "Taiwanese particle (softens, makes familiar)",
       example: {
         sentence: "好啦，我知道了啦。",
@@ -498,14 +498,14 @@ export const unit42: CourseUnit = {
     {
       id: "unit-42-ex5",
       type: "comprehension",
-      question: "Pourquoi 啦 est-elle considérée comme LA particule taiwanaise ?",
+      question: "Pourquoi 啦 est-elle considérée comme LA particule taïwanaise ?",
       correctAnswer:
-        "Parce qu'elle est omniprésente à Taiwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
+        "Parce qu'elle est omniprésente à Taïwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
       options: [
-        "Parce qu'elle est omniprésente à Taiwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
+        "Parce qu'elle est omniprésente à Taïwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
         "Parce qu'elle est la plus facile à prononcer",
-        "Parce qu'elle est obligatoire dans la grammaire taiwanaise",
-        "Parce que c'est la seule particule qui existe à Taiwan",
+        "Parce qu'elle est obligatoire dans la grammaire taïwanaise",
+        "Parce que c'est la seule particule qui existe à Taïwan",
       ],
     },
     {
@@ -537,7 +537,7 @@ export const unit42: CourseUnit = {
       correctAnswer: "Dans des contextes formels : emails professionnels, discours officiels, conversations avec des supérieurs",
       options: [
         "Dans des contextes formels : emails professionnels, discours officiels, conversations avec des supérieurs",
-        "Avec des amis taiwanais",
+        "Avec des amis taïwanais",
         "Au marché de nuit",
         "En parlant avec des jeunes",
       ],

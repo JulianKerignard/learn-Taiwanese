@@ -9,7 +9,6 @@ import type { SandhiRule, TonePair } from "@/data/zh/tone-pairs";
 import type { LanguageSegment } from "@/lib/language";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
-import { useBrowserVoices } from "./ear";
 import TonePairPage from "./TonePairPage";
 import TonePairs from "./TonePairs";
 import ToneSandhi from "./ToneSandhi";
@@ -43,7 +42,6 @@ export default function ToneContent({
   tonePairs: TonePair[];
   sandhiRules: SandhiRule[];
 }) {
-  useBrowserVoices();
   const [view, setView] = useState<View>("tones");
   const [progress, setProgress] = useStoredState(readToneProgress, NO_PROGRESS);
   const [hash, open] = useHashView();

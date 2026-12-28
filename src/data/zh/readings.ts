@@ -32,8 +32,8 @@ export const gradedTexts: GradedText[] = [
       { native: "我叫小明。", romanization: "Wǒ jiào Xiǎo Míng.", french: "Je m'appelle Xiao Ming." },
       { native: "我是法國人。", romanization: "Wǒ shì Fàguó rén.", french: "Je suis français." },
       { native: "我住在台北。", romanization: "Wǒ zhù zài Táiběi.", french: "J'habite à Taipei." },
-      { native: "我喜歡台灣。", romanization: "Wǒ xǐhuān Táiwān.", french: "J'aime Taiwan." },
-      { native: "台灣很好！", romanization: "Táiwān hěn hǎo!", french: "Taiwan c'est très bien !" },
+      { native: "我喜歡台灣。", romanization: "Wǒ xǐhuān Táiwān.", french: "J'aime Taïwan." },
+      { native: "台灣很好！", romanization: "Táiwān hěn hǎo!", french: "Taïwan c'est très bien !" },
       { native: "我很高興。", romanization: "Wǒ hěn gāoxìng.", french: "Je suis très content." },
     ],
     vocabulary: [
@@ -47,13 +47,13 @@ export const gradedTexts: GradedText[] = [
       { term: "在", romanization: "zài", reading: "ㄗㄞˋ", french: "à, dans", isNew: false },
       { term: "台北", romanization: "Táiběi", reading: "ㄊㄞˊ ㄅㄟˇ", french: "Taipei", isNew: true },
       { term: "喜歡", romanization: "xǐhuān", reading: "ㄒㄧˇ ㄏㄨㄢ", french: "aimer", isNew: true },
-      { term: "台灣", romanization: "Táiwān", reading: "ㄊㄞˊ ㄨㄢ", french: "Taiwan", isNew: false },
+      { term: "台灣", romanization: "Táiwān", reading: "ㄊㄞˊ ㄨㄢ", french: "Taïwan", isNew: false },
       { term: "很", romanization: "hěn", reading: "ㄏㄣˇ", french: "très", isNew: false },
       { term: "好", romanization: "hǎo", reading: "ㄏㄠˇ", french: "bien, bon", isNew: false },
       { term: "高興", romanization: "gāoxìng", reading: "ㄍㄠ ㄒㄧㄥˋ", french: "content", isNew: true },
     ],
     culturalNote:
-      "À Taiwan, on utilise souvent 你好 (nǐ hǎo) dans un contexte formel. Entre amis, un simple 嗨 (hāi) ou 哈囉 (hā luō) est plus courant.",
+      "À Taïwan, on utilise souvent 你好 (nǐ hǎo) dans un contexte formel. Entre amis, un simple 嗨 (hāi) ou 哈囉 (hā luō) est plus courant.",
   },
   {
     id: "in-taipei",
@@ -145,7 +145,7 @@ export const gradedTexts: GradedText[] = [
       { term: "開心", romanization: "kāixīn", reading: "ㄎㄞ ㄒㄧㄣ", french: "content, joyeux", isNew: true },
     ],
     culturalNote:
-      "Les 夜市 (yèshì) sont une institution à Taiwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique incontournable !",
+      "Les 夜市 (yèshì) sont une institution à Taïwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique incontournable !",
   },
   {
     id: "take-mrt",
@@ -202,21 +202,21 @@ export const gradedTexts: GradedText[] = [
       { term: "座位", romanization: "zuòwèi", reading: "ㄗㄨㄛˋ ㄨㄟˋ", french: "place assise", isNew: true },
     ],
     culturalNote:
-      "La 悠遊卡 (yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taiwan. Elle sert aussi pour payer dans les convenience stores (便利商店), les restaurants et même les taxis.",
+      "La 悠遊卡 (yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taïwan. Elle sert aussi pour payer dans les convenience stores (便利商店), les restaurants et même les taxis.",
   },
 
   // ──────────────── Niveau 3 ────────────────
   {
     id: "taiwan-weather",
     title: "台灣的天氣",
-    titleFr: "La météo à Taiwan",
+    titleFr: "La météo à Taïwan",
     level: 3,
     text: "台灣是一個小島，但天氣變化很大。北部常常下雨，特別是冬天的時候。南部比較熱，太陽也比較多。夏天的時候非常熱，有時候會有颱風。颱風來的時候，風很大，雨也很大，大家都不出門。春天和秋天是最舒服的季節，不冷也不熱，很適合出去玩。",
     sentences: [
       {
         native: "台灣是一個小島，但天氣變化很大。",
         romanization: "Táiwān shì yí gè xiǎo dǎo, dàn tiānqì biànhuà hěn dà.",
-        french: "Taiwan est une petite île, mais la météo change beaucoup.",
+        french: "Taïwan est une petite île, mais la météo change beaucoup.",
       },
       {
         native: "北部常常下雨，特別是冬天的時候。",
@@ -268,19 +268,19 @@ export const gradedTexts: GradedText[] = [
       { term: "適合", romanization: "shìhé", reading: "ㄕˋ ㄏㄜˊ", french: "convenir, être adapté", isNew: true },
     ],
     culturalNote:
-      "Taiwan subit en moyenne 3 à 4 typhons par an, principalement entre juillet et octobre. Les jours de typhon (颱風假, táifēng jià), les écoles et bureaux ferment, et tout le monde reste à la maison. C'est devenu une sorte de tradition : on fait des provisions et on regarde les informations !",
+      "Taïwan subit en moyenne 3 à 4 typhons par an, principalement entre juillet et octobre. Les jours de typhon (颱風假, táifēng jià), les écoles et bureaux ferment, et tout le monde reste à la maison. C'est devenu une sorte de tradition : on fait des provisions et on regarde les informations !",
   },
   {
     id: "taiwanese-friend",
     title: "我的台灣朋友",
-    titleFr: "Mon ami taiwanais",
+    titleFr: "Mon ami taïwanais",
     level: 3,
     text: "我有一個台灣朋友，他叫阿凱。我們是在語言交換的時候認識的。他教我中文，我教他法文。每個星期我們會一起吃飯。他常常帶我去吃台灣小吃。上個月他帶我去九份玩，那裡很漂亮。他說台灣人很熱情，喜歡交朋友。我覺得他說得對，台灣人真的很友善。",
     sentences: [
       {
         native: "我有一個台灣朋友，他叫阿凱。",
         romanization: "Wǒ yǒu yí gè Táiwān péngyǒu, tā jiào Ā Kǎi.",
-        french: "J'ai un ami taiwanais, il s'appelle A-Kai.",
+        french: "J'ai un ami taïwanais, il s'appelle A-Kai.",
       },
       {
         native: "我們是在語言交換的時候認識的。",
@@ -300,7 +300,7 @@ export const gradedTexts: GradedText[] = [
       {
         native: "他常常帶我去吃台灣小吃。",
         romanization: "Tā chángcháng dài wǒ qù chī Táiwān xiǎochī.",
-        french: "Il m'emmène souvent manger des snacks taiwanais.",
+        french: "Il m'emmène souvent manger des snacks taïwanais.",
       },
       {
         native: "上個月他帶我去九份玩，那裡很漂亮。",
@@ -310,12 +310,12 @@ export const gradedTexts: GradedText[] = [
       {
         native: "他說台灣人很熱情，喜歡交朋友。",
         romanization: "Tā shuō Táiwān rén hěn rèqíng, xǐhuān jiāo péngyǒu.",
-        french: "Il dit que les Taiwanais sont chaleureux et aiment se faire des amis.",
+        french: "Il dit que les Taïwanais sont chaleureux et aiment se faire des amis.",
       },
       {
         native: "我覺得他說得對，台灣人真的很友善。",
         romanization: "Wǒ juédé tā shuō de duì, Táiwān rén zhēn de hěn yǒushàn.",
-        french: "Je pense qu'il a raison, les Taiwanais sont vraiment amicaux.",
+        french: "Je pense qu'il a raison, les Taïwanais sont vraiment amicaux.",
       },
     ],
     vocabulary: [
@@ -339,7 +339,7 @@ export const gradedTexts: GradedText[] = [
       { term: "友善", romanization: "yǒushàn", reading: "ㄧㄡˇ ㄕㄢˋ", french: "amical, bienveillant", isNew: true },
     ],
     culturalNote:
-      "Les 語言交換 (yǔyán jiāohuàn, échanges linguistiques) sont très populaires à Taiwan. Des apps comme HelloTalk ou des groupes Meetup permettent de trouver des partenaires. 九份 (Jiǔfèn) est un village de montagne célèbre qui aurait inspiré le film « Le Voyage de Chihiro » de Miyazaki.",
+      "Les 語言交換 (yǔyán jiāohuàn, échanges linguistiques) sont très populaires à Taïwan. Des apps comme HelloTalk ou des groupes Meetup permettent de trouver des partenaires. 九份 (Jiǔfèn) est un village de montagne célèbre qui aurait inspiré le film « Le Voyage de Chihiro » de Miyazaki.",
   },
 
   // ──────────────── Nouveaux textes ────────────────
@@ -384,12 +384,12 @@ export const gradedTexts: GradedText[] = [
       { term: "想", romanization: "xiǎng", reading: "ㄒㄧㄤˇ", french: "vouloir, penser", isNew: true },
       { term: "飯糰", romanization: "fàntuán", reading: "ㄈㄢˋ ㄊㄨㄢˊ", french: "onigiri, boulette de riz", isNew: true },
       { term: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "café", isNew: true },
-      { term: "塊", romanization: "kuài", reading: "ㄎㄨㄞˋ", french: "dollar (Taiwan)", isNew: true },
+      { term: "塊", romanization: "kuài", reading: "ㄎㄨㄞˋ", french: "dollar (Taïwan)", isNew: true },
       { term: "付錢", romanization: "fù qián", reading: "ㄈㄨˋ ㄑㄧㄢˊ", french: "payer", isNew: true },
       { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ㄇㄜ˙", french: "quoi, que", isNew: true },
     ],
     culturalNote:
-      "Taiwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), soit la plus forte densité au monde ! Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
+      "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), soit la plus forte densité au monde ! Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
   },
 
   // Niveau 2 — Plans du week-end
@@ -444,7 +444,7 @@ export const gradedTexts: GradedText[] = [
       { term: "期待", romanization: "qīdài", reading: "ㄑㄧ ㄉㄞˋ", french: "attendre avec impatience", isNew: true },
     ],
     culturalNote:
-      "陽明山 (Yángmíngshān) est un parc national situé au nord de Taipei, très apprécié pour ses sentiers de randonnée, ses sources chaudes et ses champs de fleurs. Les Taiwanais adorent y passer le week-end. En février-mars, les cerisiers en fleurs attirent des foules de visiteurs.",
+      "陽明山 (Yángmíngshān) est un parc national situé au nord de Taipei, très apprécié pour ses sentiers de randonnée, ses sources chaudes et ses champs de fleurs. Les Taïwanais adorent y passer le week-end. En février-mars, les cerisiers en fleurs attirent des foules de visiteurs.",
   },
 
   // Niveau 2 — Mon appartement
@@ -504,21 +504,21 @@ export const gradedTexts: GradedText[] = [
       { term: "生活", romanization: "shēnghuó", reading: "ㄕㄥ ㄏㄨㄛˊ", french: "vie, quotidien", isNew: true },
     ],
     culturalNote:
-      "大安區 (Dà'ān qū) est l'un des quartiers les plus populaires de Taipei auprès des expatriés et des étudiants. Les loyers varient entre 8 000 et 25 000 NT$ pour un studio ou un petit appartement. À Taiwan, il est courant de trouver des logements meublés, et les baux sont souvent d'un an avec un ou deux mois de caution.",
+      "大安區 (Dà'ān qū) est l'un des quartiers les plus populaires de Taipei auprès des expatriés et des étudiants. Les loyers varient entre 8 000 et 25 000 NT$ pour un studio ou un petit appartement. À Taïwan, il est courant de trouver des logements meublés, et les baux sont souvent d'un an avec un ou deux mois de caution.",
   },
 
   // Niveau 3 — Les fêtes taïwanaises
   {
     id: "taiwan-festivals",
     title: "台灣的節日",
-    titleFr: "Les fêtes de Taiwan",
+    titleFr: "Les fêtes de Taïwan",
     level: 3,
     text: "台灣有很多傳統節日，每個節日都有特別的習俗。最重要的節日是農曆新年，也叫過年。過年的時候，大家會回老家跟家人團圓，一起吃年夜飯。小孩子最開心，因為可以拿紅包。端午節的時候，我們吃粽子，還有划龍舟比賽。中秋節是在秋天，大家一起賞月、吃月餅和烤肉。台灣人過中秋節一定要烤肉，這是台灣特別的習慣。這些節日讓我感受到台灣文化的溫暖。",
     sentences: [
       {
         native: "台灣有很多傳統節日，每個節日都有特別的習俗。",
         romanization: "Táiwān yǒu hěn duō chuántǒng jiérì, měi gè jiérì dōu yǒu tèbié de xísú.",
-        french: "Taiwan a beaucoup de fêtes traditionnelles, chaque fête a ses coutumes particulières.",
+        french: "Taïwan a beaucoup de fêtes traditionnelles, chaque fête a ses coutumes particulières.",
       },
       {
         native: "最重要的節日是農曆新年，也叫過年。",
@@ -548,12 +548,12 @@ export const gradedTexts: GradedText[] = [
       {
         native: "台灣人過中秋節一定要烤肉，這是台灣特別的習慣。",
         romanization: "Táiwān rén guò Zhōngqiūjié yídìng yào kǎoròu, zhè shì Táiwān tèbié de xíguàn.",
-        french: "Les Taiwanais font absolument un barbecue pour la fête de la mi-automne, c'est une coutume propre à Taiwan.",
+        french: "Les Taïwanais font absolument un barbecue pour la fête de la mi-automne, c'est une coutume propre à Taïwan.",
       },
       {
         native: "這些節日讓我感受到台灣文化的溫暖。",
         romanization: "Zhèxiē jiérì ràng wǒ gǎnshòu dào Táiwān wénhuà de wēnnuǎn.",
-        french: "Ces fêtes me font ressentir la chaleur de la culture taiwanaise.",
+        french: "Ces fêtes me font ressentir la chaleur de la culture taïwanaise.",
       },
     ],
     vocabulary: [

@@ -26,7 +26,7 @@ export const unit20: CourseUnit = {
           romanization: "bù hǎo yìsi, qǐngwèn yíxià...",
           translation: "Excusez-moi, puis-je demander...",
           content:
-            "不好意思 est l'expression la plus courante à Taiwan. Ce n'est pas une vraie excuse : c'est « désolé de déranger ». Les Taiwanais le disent des dizaines de fois par jour, comme les Français disent « pardon » en bousculant quelqu'un.",
+            "不好意思 est l'expression la plus courante à Taïwan. Ce n'est pas une vraie excuse : c'est « désolé de déranger ». Les Taïwanais le disent des dizaines de fois par jour, comme les Français disent « pardon » en bousculant quelqu'un.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit20: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparaison FR/ZH : Les Français disent « pardon » pour tout (bousculade, question, excuse). Les Taiwanais disent 不好意思 pour tout. 對不起 est réservé aux vraies excuses — un peu comme « je suis vraiment désolé » en français.",
+            "Comparaison FR/ZH : Les Français disent « pardon » pour tout (bousculade, question, excuse). Les Taïwanais disent 不好意思 pour tout. 對不起 est réservé aux vraies excuses — un peu comme « je suis vraiment désolé » en français.",
         },
         {
           type: "tip",
@@ -113,48 +113,48 @@ export const unit20: CourseUnit = {
       ],
     },
     {
-      title: "Le langage du corps à Taiwan",
+      title: "Le langage du corps à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La communication non-verbale à Taiwan suit des règles différentes de la France. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir — tout cela a ses propres codes. Comprendre ces codes est aussi important que de connaître les mots.",
+            "La communication non-verbale à Taïwan suit des règles différentes de la France. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir — tout cela a ses propres codes. Comprendre ces codes est aussi important que de connaître les mots.",
         },
         {
           type: "text",
           content:
-            "POINTER — En France, on pointe du doigt sans y penser. À Taiwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilisez la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointez avec la main ouverte plutôt qu'avec un seul doigt.",
+            "POINTER — En France, on pointe du doigt sans y penser. À Taïwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilisez la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointez avec la main ouverte plutôt qu'avec un seul doigt.",
         },
         {
           type: "text",
           content:
-            "LA TÊTE — Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter absolument à Taiwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps. Même ébouriffer les cheveux d'un enfant en signe d'affection peut choquer certains Taiwanais. Si vous voulez montrer de l'affection à un enfant, tapotez-lui l'épaule ou le dos.",
+            "LA TÊTE — Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter absolument à Taïwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps. Même ébouriffer les cheveux d'un enfant en signe d'affection peut choquer certains Taïwanais. Si vous voulez montrer de l'affection à un enfant, tapotez-lui l'épaule ou le dos.",
         },
         {
           type: "text",
           content:
-            "DONNER ET RECEVOIR — À Taiwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Pour l'argent, la même règle s'applique : tendre le billet à deux mains est plus poli. Dans les magasins modernes, vous pouvez poser l'argent dans le petit plateau prévu sur le comptoir.",
+            "DONNER ET RECEVOIR — À Taïwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Pour l'argent, la même règle s'applique : tendre le billet à deux mains est plus poli. Dans les magasins modernes, vous pouvez poser l'argent dans le petit plateau prévu sur le comptoir.",
         },
         {
           type: "text",
           content:
-            "LA SALUTATION PHYSIQUE — Oubliez la bise. Oubliez les accolades. À Taiwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel mais ce n'est pas le réflexe local. Une poignée de main ferme « à la française » peut être perçue comme agressive — la poignée de main taiwanaise est plus souple.",
+            "LA SALUTATION PHYSIQUE — Oubliez la bise. Oubliez les accolades. À Taïwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel mais ce n'est pas le réflexe local. Une poignée de main ferme « à la française » peut être perçue comme agressive — la poignée de main taïwanaise est plus souple.",
         },
         {
           type: "warning",
           content:
-            "Le contact physique entre personnes du même sexe est beaucoup plus décontracté à Taiwan qu'en France. Deux amies se tiennent par le bras, deux amis se tapotent l'épaule — aucune connotation romantique. Inversement, le contact physique entre personnes de sexes différents est plus réservé en public.",
+            "Le contact physique entre personnes du même sexe est beaucoup plus décontracté à Taïwan qu'en France. Deux amies se tiennent par le bras, deux amis se tapotent l'épaule — aucune connotation romantique. Inversement, le contact physique entre personnes de sexes différents est plus réservé en public.",
         },
         {
           type: "tip",
           content:
-            "Quand on vous offre un cadeau à Taiwan, ne l'ouvrez pas immédiatement devant la personne (sauf si elle vous y invite). C'est l'opposé de la culture française. Ouvrir le cadeau en privé évite au donneur un potentiel embarras si le cadeau ne vous plaît pas.",
+            "Quand on vous offre un cadeau à Taïwan, ne l'ouvrez pas immédiatement devant la personne (sauf si elle vous y invite). C'est l'opposé de la culture française. Ouvrir le cadeau en privé évite au donneur un potentiel embarras si le cadeau ne vous plaît pas.",
         },
         {
           type: "warning",
           content:
-            "Évitez de parler fort en public, surtout dans le MRT. Les Taiwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux — même les téléphones sont en mode vibreur.",
+            "Évitez de parler fort en public, surtout dans le MRT. Les Taïwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux — même les téléphones sont en mode vibreur.",
         },
       ],
     },
@@ -165,7 +165,7 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "面子 (miànzi, « la face ») est l'un des concepts les plus importants de la culture chinoise et taiwanaise. C'est la réputation sociale, l'image publique, la dignité. Perdre la face (丟臉 diūliǎn) est l'une des pires choses qui puisse arriver socialement.",
+            "面子 (miànzi, « la face ») est l'un des concepts les plus importants de la culture chinoise et taïwanaise. C'est la réputation sociale, l'image publique, la dignité. Perdre la face (丟臉 diūliǎn) est l'une des pires choses qui puisse arriver socialement.",
         },
         {
           type: "warning",
@@ -175,7 +175,7 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "Dire « non » directement est aussi un problème de face. Les Taiwanais évitent le refus frontal et utilisent des formules détournées que vous devez apprendre à décoder.",
+            "Dire « non » directement est aussi un problème de face. Les Taïwanais évitent le refus frontal et utilisent des formules détournées que vous devez apprendre à décoder.",
         },
         {
           type: "example",
@@ -211,17 +211,17 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour vous, Français habitués à la franchise : apprenez à lire entre les lignes. Un Taiwanais qui hésite, sourit gêné ou dit « peut-être » vous dit probablement « non ». C'est sa façon de préserver votre face ET la sienne.",
+            "Pour vous, Français habitués à la franchise : apprenez à lire entre les lignes. Un Taïwanais qui hésite, sourit gêné ou dit « peut-être » vous dit probablement « non ». C'est sa façon de préserver votre face ET la sienne.",
         },
         {
           type: "text",
           content:
-            "面子 (miànzi, la face) est peut-être LE concept le plus important pour comprendre la société taiwanaise. Ce n'est pas juste « la fierté » — c'est un système social complet qui régit les interactions quotidiennes.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collègue présente son idée en réunion, même si elle est mauvaise, vous dites d'abord quelque chose de positif AVANT de suggérer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idée n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit votre vraie pensée en douceur.\n\n丟臉 (diūliǎn, perdre la face) : être critiqué en public, faire une erreur visible, être embarrassé devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taiwanais. Un employé corrigé devant ses collègues par son manager ne sera pas motivé — il sera humilié et pourrait même démissionner. Un étudiant ridiculisé devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un à ne pas être embarrassé. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est raté au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe — on attend d'être en privé ou on change subtilement de sujet.\n\nPour un Français, ça signifie concrètement :\n- Ne JAMAIS critiquer quelqu'un directement devant d'autres personnes. Même si vous avez raison. Même si c'est important.\n- Toujours offrir une porte de sortie : dites 可能是因為... (kěnéng shì yīnwèi..., c'est peut-être parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait perçu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment — il dit VRAIMENT non. Plus vous insistez, plus il est gêné.\n- Quand vous faites un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : vous insistez, elle refuse, vous insistez encore, elle accepte. Ne prenez pas le premier refus au sérieux.",
+            "面子 (miànzi, la face) est peut-être LE concept le plus important pour comprendre la société taïwanaise. Ce n'est pas juste « la fierté » — c'est un système social complet qui régit les interactions quotidiennes.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collègue présente son idée en réunion, même si elle est mauvaise, vous dites d'abord quelque chose de positif AVANT de suggérer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idée n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit votre vraie pensée en douceur.\n\n丟臉 (diūliǎn, perdre la face) : être critiqué en public, faire une erreur visible, être embarrassé devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taïwanais. Un employé corrigé devant ses collègues par son manager ne sera pas motivé — il sera humilié et pourrait même démissionner. Un étudiant ridiculisé devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un à ne pas être embarrassé. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est raté au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe — on attend d'être en privé ou on change subtilement de sujet.\n\nPour un Français, ça signifie concrètement :\n- Ne JAMAIS critiquer quelqu'un directement devant d'autres personnes. Même si vous avez raison. Même si c'est important.\n- Toujours offrir une porte de sortie : dites 可能是因為... (kěnéng shì yīnwèi..., c'est peut-être parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait perçu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment — il dit VRAIMENT non. Plus vous insistez, plus il est gêné.\n- Quand vous faites un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : vous insistez, elle refuse, vous insistez encore, elle accepte. Ne prenez pas le premier refus au sérieux.",
         },
         {
           type: "text",
           content:
-            "Au-delà de 面子, il existe un autre concept clé : 客氣 (kèqi, la cérémonie/politesse). 不要客氣 (bú yào kèqi, ne fais pas de cérémonies) est une phrase que vous entendrez constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'être poli ». Paradoxalement, un Taiwanais qui vous dit 不要客氣 s'attend à ce que vous restiez un minimum poli. C'est une invitation à se détendre, pas à abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laissez-le payer et dites 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on vous offre quelque chose : refusez une fois, la personne insiste, vous acceptez. Si vous acceptez immédiatement, ça peut paraître gourmand. Si vous refusez trop, la personne se sentira rejetée.\n- Quand on vous complimente : minimisez toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
+            "Au-delà de 面子, il existe un autre concept clé : 客氣 (kèqi, la cérémonie/politesse). 不要客氣 (bú yào kèqi, ne fais pas de cérémonies) est une phrase que vous entendrez constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'être poli ». Paradoxalement, un Taïwanais qui vous dit 不要客氣 s'attend à ce que vous restiez un minimum poli. C'est une invitation à se détendre, pas à abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laissez-le payer et dites 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on vous offre quelque chose : refusez une fois, la personne insiste, vous acceptez. Si vous acceptez immédiatement, ça peut paraître gourmand. Si vous refusez trop, la personne se sentira rejetée.\n- Quand on vous complimente : minimisez toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
         },
         {
           type: "example",
@@ -243,7 +243,7 @@ export const unit20: CourseUnit = {
 
   dialogue: {
     context:
-      "Deux situations : Paul au bureau de l'immigration (formel), puis avec son ami taiwanais Wèi (informel).",
+      "Deux situations : Paul au bureau de l'immigration (formel), puis avec son ami taïwanais Wèi (informel).",
     lines: [
       {
         speaker: "Paul (formel)",
@@ -554,7 +554,7 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex4",
       type: "comprehension",
       question:
-        "Un Taiwanais vous dit « 我再想想 » quand vous l'invitez. Que veut-il probablement dire ?",
+        "Un Taïwanais vous dit « 我再想想 » quand vous l'invitez. Que veut-il probablement dire ?",
       correctAnswer: "C'est un refus poli",
       options: [
         "C'est un refus poli",

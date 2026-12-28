@@ -7,7 +7,7 @@ export const unit14: CourseUnit = {
   titleNative: "表達喜好和意見",
   chapter: 3,
   description:
-    "Apprenez à dire ce que vous aimez, ce que vous pensez, et à comparer les choses entre elles. Découvrez aussi pourquoi les Taiwanais préfèrent la communication indirecte.",
+    "Apprenez à dire ce que vous aimez, ce que vous pensez, et à comparer les choses entre elles. Découvrez aussi pourquoi les Taïwanais préfèrent la communication indirecte.",
   icon: "喜",
 
   sections: [
@@ -29,7 +29,7 @@ export const unit14: CourseUnit = {
           type: "example",
           native: "我喜歡台灣的食物",
           romanization: "wǒ xǐhuān Táiwān de shíwù",
-          translation: "J'aime la nourriture taiwanaise",
+          translation: "J'aime la nourriture taïwanaise",
           content: "喜歡 + nom : structure la plus simple.",
         },
         {
@@ -67,13 +67,13 @@ export const unit14: CourseUnit = {
           type: "example",
           native: "我覺得台灣很漂亮",
           romanization: "wǒ juéde Táiwān hěn piàoliang",
-          translation: "Je trouve que Taiwan est très beau",
+          translation: "Je trouve que Taïwan est très beau",
           content: "覺得 + phrase complète = donner son opinion.",
         },
         {
           type: "comparison",
           content:
-            "En français, « je pense que » est parfois perçu comme hésitant. En chinois, 我覺得 est au contraire la façon standard et directe d'exprimer une opinion. Dire 我覺得台灣很好 (je trouve que Taiwan c'est bien) est parfaitement naturel et poli. Pas besoin de tourner autour du pot.",
+            "En français, « je pense que » est parfois perçu comme hésitant. En chinois, 我覺得 est au contraire la façon standard et directe d'exprimer une opinion. Dire 我覺得台灣很好 (je trouve que Taïwan c'est bien) est parfaitement naturel et poli. Pas besoin de tourner autour du pot.",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Il existe aussi des structures plus nuancées pour exprimer des différences de degré. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) après l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas être binaire dans ses comparaisons — exactement comme les Taiwanais qui préfèrent la nuance à l'affirmation tranchée.",
+            "Il existe aussi des structures plus nuancées pour exprimer des différences de degré. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) après l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas être binaire dans ses comparaisons — exactement comme les Taïwanais qui préfèrent la nuance à l'affirmation tranchée.",
         },
         {
           type: "example",
@@ -167,7 +167,7 @@ export const unit14: CourseUnit = {
           type: "example",
           native: "台灣的水果比法國的好吃多了",
           romanization: "Táiwān de shuǐguǒ bǐ Fǎguó de hǎochī duō le",
-          translation: "Les fruits de Taiwan sont bien meilleurs que ceux de France",
+          translation: "Les fruits de Taïwan sont bien meilleurs que ceux de France",
           content: "比 + adjectif + 多了 = beaucoup plus [adjectif] que. Expression très courante.",
         },
         {
@@ -179,24 +179,24 @@ export const unit14: CourseUnit = {
           type: "example",
           native: "法國的夏天沒有台灣的熱",
           romanization: "Fǎguó de xiàtiān méiyǒu Táiwān de rè",
-          translation: "L'été en France n'est pas aussi chaud qu'à Taiwan",
+          translation: "L'été en France n'est pas aussi chaud qu'à Taïwan",
           content: "A 沒有 B + adjectif = A n'est pas aussi [adj] que B. Forme négative de la comparaison.",
         },
       ],
     },
     {
-      title: "La communication indirecte à Taiwan",
+      title: "La communication indirecte à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Maintenant que vous savez exprimer des opinions, il faut comprendre comment les Taiwanais les expriment (ou plutôt les évitent). À Taiwan, la communication est souvent indirecte. On préfère l'harmonie sociale à l'expression brute de ses pensées. Dire directement « c'est mauvais » ou « je n'aime pas » peut mettre mal à l'aise.",
+            "Maintenant que vous savez exprimer des opinions, il faut comprendre comment les Taïwanais les expriment (ou plutôt les évitent). À Taïwan, la communication est souvent indirecte. On préfère l'harmonie sociale à l'expression brute de ses pensées. Dire directement « c'est mauvais » ou « je n'aime pas » peut mettre mal à l'aise.",
         },
         {
           type: "text",
           content:
-            "還好 (háihǎo) est l'expression miracle. Littéralement « encore bon », elle signifie « bof, ça va, pas mal ». C'est LA réponse non-engageante par excellence. Un Taiwanais à qui on demande son avis utilisera souvent 還好 pour ne froisser personne.",
+            "還好 (háihǎo) est l'expression miracle. Littéralement « encore bon », elle signifie « bof, ça va, pas mal ». C'est LA réponse non-engageante par excellence. Un Taïwanais à qui on demande son avis utilisera souvent 還好 pour ne froisser personne.",
         },
         {
           type: "example",
@@ -208,14 +208,14 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "不錯 (búcuò, littéralement « pas mauvais ») est en réalité un compliment positif. Quand un Taiwanais dit 不錯, c'est plutôt bien. C'est l'inverse du français où « pas mal » est tiède.",
+            "不錯 (búcuò, littéralement « pas mauvais ») est en réalité un compliment positif. Quand un Taïwanais dit 不錯, c'est plutôt bien. C'est l'inverse du français où « pas mal » est tiède.",
         },
         {
           type: "example",
           native: "這個蛋糕不錯！",
           romanization: "zhège dàngāo búcuò!",
           translation: "Ce gâteau est bon ! (lit. pas mauvais)",
-          content: "不錯 = vrai compliment en chinois taiwanais.",
+          content: "不錯 = vrai compliment en chinois taïwanais.",
         },
         {
           type: "text",
@@ -225,17 +225,17 @@ export const unit14: CourseUnit = {
         {
           type: "comparison",
           content:
-            "En France, on valorise l'opinion tranchée : « C'est nul » ou « C'est génial ». À Taiwan, on nuance : 還可以 (ça peut aller), 不錯啊 (pas mal quand même). Si un Taiwanais dit 還好, ne pensez pas qu'il est indifférent. Il est juste poli. Et si vous dites « ce restaurant est mauvais », votre ami taiwanais pourrait être gêné, surtout s'il l'a choisi.",
+            "En France, on valorise l'opinion tranchée : « C'est nul » ou « C'est génial ». À Taïwan, on nuance : 還可以 (ça peut aller), 不錯啊 (pas mal quand même). Si un Taïwanais dit 還好, ne pensez pas qu'il est indifférent. Il est juste poli. Et si vous dites « ce restaurant est mauvais », votre ami taïwanais pourrait être gêné, surtout s'il l'a choisi.",
         },
         {
           type: "text",
           content:
-            "Les Taiwanais évitent la confrontation directe. Quand quelqu'un demande votre avis et que vous n'aimez pas quelque chose, vous ne dites JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Vous dites 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on vous propose quelque chose que vous ne voulez pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taiwan. Si vous êtes trop direct, les Taiwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de vous reproposer quoi que ce soit.",
+            "Les Taïwanais évitent la confrontation directe. Quand quelqu'un demande votre avis et que vous n'aimez pas quelque chose, vous ne dites JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Vous dites 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on vous propose quelque chose que vous ne voulez pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taïwan. Si vous êtes trop direct, les Taïwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de vous reproposer quoi que ce soit.",
         },
         {
           type: "text",
           content:
-            "Voici un guide pratique des expressions pour exprimer des opinions négatives de manière appropriée à Taiwan, classées de la plus neutre à la plus négative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ça va » — la réponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ça peut aller » — légèrement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ça ordinaire » — un cran en-dessous, honnête sans être blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitué » — parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que MOI je n'y suis pas habitué. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ça ne me convient peut-être pas » — blâme SOI-MÊME plutôt que la chose. Très taiwanais.\n\nDans tous les cas, la stratégie est la même : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitué » ou « pas adapté », plutôt que de dire que la chose est mauvaise. C'est une gymnastique mentale pour un Français, mais elle deviendra naturelle avec le temps.",
+            "Voici un guide pratique des expressions pour exprimer des opinions négatives de manière appropriée à Taïwan, classées de la plus neutre à la plus négative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ça va » — la réponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ça peut aller » — légèrement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ça ordinaire » — un cran en-dessous, honnête sans être blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitué » — parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que MOI je n'y suis pas habitué. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ça ne me convient peut-être pas » — blâme SOI-MÊME plutôt que la chose. Très taïwanais.\n\nDans tous les cas, la stratégie est la même : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitué » ou « pas adapté », plutôt que de dire que la chose est mauvaise. C'est une gymnastique mentale pour un Français, mais elle deviendra naturelle avec le temps.",
         },
         {
           type: "example",
@@ -262,7 +262,7 @@ export const unit14: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous discutez de restaurants et de lieux préférés avec votre ami taiwanais 小明 (Xiǎo Míng) après le déjeuner.",
+      "Vous discutez de restaurants et de lieux préférés avec votre ami taïwanais 小明 (Xiǎo Míng) après le déjeuner.",
     lines: [
       {
         speaker: "小明",
@@ -293,7 +293,7 @@ export const unit14: CourseUnit = {
         native: "還好啦。我覺得夜市的更便宜，也不錯。",
         romanization: "háihǎo la. wǒ juéde yèshì de gèng piányi, yě búcuò.",
         french: "Bof, ça va. Je trouve que ceux du marché de nuit sont moins chers, et pas mal aussi.",
-        note: "還好啦 avec 啦 adoucit encore plus. Typiquement taiwanais.",
+        note: "還好啦 avec 啦 adoucit encore plus. Typiquement taïwanais.",
       },
       {
         speaker: "你",
@@ -308,7 +308,7 @@ export const unit14: CourseUnit = {
     "喜歡 + nom/verbe pour exprimer ce qu'on aime, 不喜歡 pour la négation. 想 + verbe = vouloir faire, 想要 + nom = vouloir quelque chose.",
     "覺得 + phrase complète = « je trouve que / je pense que ». Façon standard et directe de donner son opinion.",
     "Comparaison : A 比 B + adjectif (plus que), 最 + adj (le plus), 更 + adj (encore plus), A 跟 B 一樣 + adj (aussi... que).",
-    "Les Taiwanais préfèrent la communication indirecte : 還好 (bof), 不錯 (pas mal = bien), 可能不行 (peut-être pas possible = non poli).",
+    "Les Taïwanais préfèrent la communication indirecte : 還好 (bof), 不錯 (pas mal = bien), 可能不行 (peut-être pas possible = non poli).",
   ],
 
   vocabulary: [
@@ -321,7 +321,7 @@ export const unit14: CourseUnit = {
       example: {
         sentence: "我喜歡台灣的水果。",
         romanization: "wǒ xǐhuān Táiwān de shuǐguǒ.",
-        translation: "J'aime les fruits de Taiwan.",
+        translation: "J'aime les fruits de Taïwan.",
       },
     },
     {
@@ -357,7 +357,7 @@ export const unit14: CourseUnit = {
       example: {
         sentence: "台灣的山很漂亮。",
         romanization: "Táiwān de shān hěn piàoliang.",
-        translation: "Les montagnes de Taiwan sont belles.",
+        translation: "Les montagnes de Taïwan sont belles.",
       },
     },
     {
@@ -546,7 +546,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex1",
       type: "fill-blank",
-      question: "我___台灣的食物很好吃。(Je trouve que la nourriture taiwanaise est délicieuse.)",
+      question: "我___台灣的食物很好吃。(Je trouve que la nourriture taïwanaise est délicieuse.)",
       correctAnswer: "覺得",
       options: ["覺得", "喜歡", "想", "比"],
       optionsHint: ["juéde", "xǐhuān", "xiǎng", "bǐ"],
@@ -565,7 +565,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex3",
       type: "comprehension",
-      question: "Un ami taiwanais vous dit 還好 quand vous demandez son avis sur un restaurant. Que veut-il dire ?",
+      question: "Un ami taïwanais vous dit 還好 quand vous demandez son avis sur un restaurant. Que veut-il dire ?",
       correctAnswer: "C'est moyen / ça va (réponse neutre et polie)",
       options: [
         "C'est moyen / ça va (réponse neutre et polie)",
@@ -599,7 +599,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex6",
       type: "comprehension",
-      question: "Pourquoi les Taiwanais utilisent-ils 可能不行 au lieu de 不行 ?",
+      question: "Pourquoi les Taïwanais utilisent-ils 可能不行 au lieu de 不行 ?",
       correctAnswer: "Pour refuser poliment sans être trop direct",
       options: [
         "Pour refuser poliment sans être trop direct",

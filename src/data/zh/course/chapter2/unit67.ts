@@ -7,7 +7,7 @@ export const unit67: CourseUnit = {
   titleNative: "在便利商店",
   chapter: 2,
   description:
-    "Faire ses achats dans un convenience store taiwanais. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
+    "Faire ses achats dans un convenience store taïwanais. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
   icon: "店",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "Les convenience stores (便利商店, biànlì shāngdiàn) sont absolument partout à Taiwan — il y en a plus de 13 000 sur l'île ! 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. Ce ne sont pas de simples épiceries : on peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Connaître le vocabulaire du convenience store est essentiel pour la vie quotidienne à Taiwan.",
+            "Les convenience stores (便利商店, biànlì shāngdiàn) sont absolument partout à Taïwan — il y en a plus de 13 000 sur l'île ! 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. Ce ne sont pas de simples épiceries : on peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Connaître le vocabulaire du convenience store est essentiel pour la vie quotidienne à Taïwan.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit67: CourseUnit = {
           romanization: "biànlì shāngdiàn",
           translation: "Convenience store / supérette",
           content:
-            "便利 (biànlì) = pratique, commode. 商店 (shāngdiàn) = magasin. À l'oral, les Taiwanais disent souvent simplement 超商 (chāoshāng, abréviation de 超級商店) ou directement le nom de la chaîne : 小七 (xiǎo qī, surnom de 7-Eleven) ou 全家 (quánjiā, FamilyMart).",
+            "便利 (biànlì) = pratique, commode. 商店 (shāngdiàn) = magasin. À l'oral, les Taïwanais disent souvent simplement 超商 (chāoshāng, abréviation de 超級商店) ou directement le nom de la chaîne : 小七 (xiǎo qī, surnom de 7-Eleven) ou 全家 (quánjiā, FamilyMart).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit67: CourseUnit = {
           romanization: "jiézhàng, fāpiào",
           translation: "Payer / régler, reçu / facture",
           content:
-            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taiwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle ! Les Taiwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On vous demandera souvent 發票要不要？(tu veux le reçu ?).",
+            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taïwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle ! Les Taïwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On vous demandera souvent 發票要不要？(tu veux le reçu ?).",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit67: CourseUnit = {
           romanization: "guāndōng zhǔ, cháyè dàn",
           translation: "Oden (pot-au-feu japonais), œuf au thé",
           content:
-            "Les deux stars du convenience store taiwanais ! 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices — leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
+            "Les deux stars du convenience store taïwanais ! 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices — leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit67: CourseUnit = {
           romanization: "yǐnliào, língshí",
           translation: "Boissons, snacks / en-cas",
           content:
-            "飲料 : 飲 (boire) + 料 (ingrédient) = boisson. 零食 : 零 (petit, menus) + 食 (nourriture) = grignotage, snack. Les rayons boissons des convenience stores taiwanais sont immenses : thé vert, thé au lait, jus de fruits, café glacé... Le choix est impressionnant et les nouveautés apparaissent chaque semaine.",
+            "飲料 : 飲 (boire) + 料 (ingrédient) = boisson. 零食 : 零 (petit, menus) + 食 (nourriture) = grignotage, snack. Les rayons boissons des convenience stores taïwanais sont immenses : thé vert, thé au lait, jus de fruits, café glacé... Le choix est impressionnant et les nouveautés apparaissent chaque semaine.",
         },
         {
           type: "tip",
           content:
-            "En entrant dans un convenience store à Taiwan, vous entendrez toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on vous dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
+            "En entrant dans un convenience store à Taïwan, vous entendrez toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on vous dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
         },
       ],
     },
@@ -90,7 +90,7 @@ export const unit67: CourseUnit = {
           romanization: "yào bùyào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les convenience stores taiwanais. On vous posera cette question à chaque achat. Si vous avez la carte de fidélité, répondez 要 (yào, oui). Sinon, dites 不用，謝謝 (bùyòng, xièxie, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les convenience stores taïwanais. On vous posera cette question à chaque achat. Si vous avez la carte de fidélité, répondez 要 (yào, oui). Sinon, dites 不用，謝謝 (bùyòng, xièxie, non merci).",
         },
         {
           type: "example",
@@ -129,13 +129,13 @@ export const unit67: CourseUnit = {
       ],
     },
     {
-      title: "La culture du convenience store à Taiwan",
+      title: "La culture du convenience store à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le convenience store taiwanais est bien plus qu'un simple magasin — c'est un véritable centre de services et un pilier de la vie quotidienne. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde !), il y a littéralement un convenience store à chaque coin de rue. Certains Taiwanais y passent plusieurs fois par jour.",
+            "Le convenience store taïwanais est bien plus qu'un simple magasin — c'est un véritable centre de services et un pilier de la vie quotidienne. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde !), il y a littéralement un convenience store à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit67: CourseUnit = {
           romanization: "wǒ de bāoguǒ dào le, wǒ qù chāoshāng qǔjiàn.",
           translation: "Mon colis est arrivé, je vais le récupérer au convenience store.",
           content:
-            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taiwan, quand vous commandez en ligne, vous pouvez choisir de vous faire livrer au convenience store le plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si vous n'êtes pas chez vous la journée — et c'est gratuit ou presque !",
+            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand vous commandez en ligne, vous pouvez choisir de vous faire livrer au convenience store le plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si vous n'êtes pas chez vous la journée — et c'est gratuit ou presque !",
         },
         {
           type: "example",
@@ -164,12 +164,12 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "Les convenience stores taiwanais ont aussi un coin repas chaud avec des 關東煮 (oden), des 茶葉蛋 (œufs au thé), des 熱狗 (rè gǒu, hot-dogs), des 包子 (bāozi, brioches farcies) et du café fraîchement préparé. Le café des convenience stores (surtout City Café de 7-Eleven et Let's Café de FamilyMart) est étonnamment bon et beaucoup moins cher que dans les cafés classiques.",
+            "Les convenience stores taïwanais ont aussi un coin repas chaud avec des 關東煮 (oden), des 茶葉蛋 (œufs au thé), des 熱狗 (rè gǒu, hot-dogs), des 包子 (bāozi, brioches farcies) et du café fraîchement préparé. Le café des convenience stores (surtout City Café de 7-Eleven et Let's Café de FamilyMart) est étonnamment bon et beaucoup moins cher que dans les cafés classiques.",
         },
         {
           type: "tip",
           content:
-            "Astuce de local : les promotions sont très fréquentes dans les convenience stores taiwanais. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achetez-en un, recevez-en un gratuit. Regardez les affiches près des rayons boissons — il y a presque toujours une promo !",
+            "Astuce de local : les promotions sont très fréquentes dans les convenience stores taïwanais. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achetez-en un, recevez-en un gratuit. Regardez les affiches près des rayons boissons — il y a presque toujours une promo !",
         },
       ],
     },
@@ -227,7 +227,7 @@ export const unit67: CourseUnit = {
           "biàndāng jiā cháyè dàn, yígòng bāshíwǔ yuán. yào bùyào jí diǎn?",
         french:
           "Le bento plus l'œuf au thé, 85 dollars au total. Vous voulez accumuler des points ?",
-        note: "元 (yuán) = dollar taiwanais (NT$).",
+        note: "元 (yuán) = dollar taïwanais (NT$).",
       },
       {
         speaker: "Sophie",
@@ -243,7 +243,7 @@ export const unit67: CourseUnit = {
     "要不要 + nom/verbe pour proposer quelque chose — répondre 要 (oui) ou 不用 (pas besoin)",
     "幫我 + verbe pour demander poliment un service — 請幫我加熱 (réchauffez-moi ça s'il vous plaît)",
     "多少錢 pour demander le prix, 幾 + classificateur pour les petites quantités",
-    "Le convenience store à Taiwan est un centre multiservices : repas, colis, factures, impression, café",
+    "Le convenience store à Taïwan est un centre multiservices : repas, colis, factures, impression, café",
   ],
 
   vocabulary: [
@@ -256,7 +256,7 @@ export const unit67: CourseUnit = {
       example: {
         sentence: "台灣的便利商店很多。",
         romanization: "táiwān de biànlì shāngdiàn hěn duō.",
-        translation: "Il y a beaucoup de convenience stores à Taiwan.",
+        translation: "Il y a beaucoup de convenience stores à Taïwan.",
       },
     },
     {
@@ -481,7 +481,7 @@ export const unit67: CourseUnit = {
       id: "unit-67-ex5",
       type: "comprehension",
       question:
-        "Pourquoi les Taiwanais gardent-ils précieusement leurs 發票 (reçus) ?",
+        "Pourquoi les Taïwanais gardent-ils précieusement leurs 發票 (reçus) ?",
       correctAnswer:
         "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle — on peut gagner de l'argent",
       options: [
@@ -517,7 +517,7 @@ export const unit67: CourseUnit = {
       id: "unit-67-ex8",
       type: "comprehension",
       question:
-        "Lequel de ces services ne peut PAS être fait dans un convenience store taiwanais ?",
+        "Lequel de ces services ne peut PAS être fait dans un convenience store taïwanais ?",
       correctAnswer: "Voir un médecin",
       options: [
         "Voir un médecin",

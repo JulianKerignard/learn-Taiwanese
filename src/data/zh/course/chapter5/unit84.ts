@@ -83,7 +83,7 @@ export const unit84: CourseUnit = {
           translation:
             "La soupe de bœuf de ce resto est vraiment super bonne ! Les morceaux de bœuf sont gros, le bouillon est riche, et les nouilles sont bien élastiques. Un grand bol ne coûte que 180 NT$, c'est pas cher. Le patron est très gentil, le service est bien. Le seul défaut c'est qu'il n'y a pas beaucoup de places, le midi il faut faire la queue environ 20 minutes. Mais ça vaut le coup ! Je reviendrai. Recommandé !",
           content:
-            "湯頭 = bouillon (base de la soupe). Q彈 = texture élastique/rebondissante (terme taiwanais très courant). 排隊 = faire la queue. 值得 = ça vaut le coup.",
+            "湯頭 = bouillon (base de la soupe). Q彈 = texture élastique/rebondissante (terme taïwanais très courant). 排隊 = faire la queue. 值得 = ça vaut le coup.",
         },
         {
           type: "tip",

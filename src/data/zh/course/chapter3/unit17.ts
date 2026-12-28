@@ -7,7 +7,7 @@ export const unit17: CourseUnit = {
   titleNative: "找房子",
   chapter: 3,
   description:
-    "Apprenez le vocabulaire et les structures pour chercher un appartement, visiter un logement et comprendre les spécificités du marché locatif taiwanais.",
+    "Apprenez le vocabulaire et les structures pour chercher un appartement, visiter un logement et comprendre les spécificités du marché locatif taïwanais.",
   icon: "租",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "Chercher un logement à Taiwan nécessite quelques structures clés. 有/沒有 (yǒu/méiyǒu) pour demander si quelque chose existe, 可以...嗎？ pour les demandes polies, et les structures de prix. Ces outils vous permettront de naviguer le marché locatif avec confiance.",
+            "Chercher un logement à Taïwan nécessite quelques structures clés. 有/沒有 (yǒu/méiyǒu) pour demander si quelque chose existe, 可以...嗎？ pour les demandes polies, et les structures de prix. Ces outils vous permettront de naviguer le marché locatif avec confiance.",
         },
         {
           type: "text",
@@ -78,7 +78,7 @@ export const unit17: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, les loyers sont souvent exprimés avec 元 (yuán) ou 塊 (kuài, plus familier). 八千塊 = 8000 NT$. Les prix varient énormément : de 5000 NT$ pour une chambre partagée à 15000+ pour un studio à Taipei.",
+            "À Taïwan, les loyers sont souvent exprimés avec 元 (yuán) ou 塊 (kuài, plus familier). 八千塊 = 8000 NT$. Les prix varient énormément : de 5000 NT$ pour une chambre partagée à 15000+ pour un studio à Taipei.",
         },
       ],
     },
@@ -106,7 +106,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "Les équipements essentiels : 冷氣 (lěngqì, climatisation — indispensable à Taiwan !), 洗衣機 (xǐyījī, machine à laver), 床 (chuáng, lit), 桌子 (zhuōzi, table), 椅子 (yǐzi, chaise). Remarquez : 洗 (laver) + 衣 (vêtement) + 機 (machine) = machine à laver.",
+            "Les équipements essentiels : 冷氣 (lěngqì, climatisation — indispensable à Taïwan !), 洗衣機 (xǐyījī, machine à laver), 床 (chuáng, lit), 桌子 (zhuōzi, table), 椅子 (yǐzi, chaise). Remarquez : 洗 (laver) + 衣 (vêtement) + 機 (machine) = machine à laver.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour les étages : 樓 (lóu) = étage. 一樓 (yī lóu) = rez-de-chaussée (premier étage en comptage taiwanais), 三樓 (sān lóu) = 3e étage. 電梯 (diàntī) = ascenseur.",
+            "Pour les étages : 樓 (lóu) = étage. 一樓 (yī lóu) = rez-de-chaussée (premier étage en comptage taïwanais), 三樓 (sān lóu) = 3e étage. 電梯 (diàntī) = ascenseur.",
         },
         {
           type: "example",
@@ -130,18 +130,18 @@ export const unit17: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : à Taiwan, le 一樓 correspond au rez-de-chaussée français. Le 二樓 taiwanais est le 1er étage français. Le comptage est identique au système américain.",
+            "Attention : à Taïwan, le 一樓 correspond au rez-de-chaussée français. Le 二樓 taïwanais est le 1er étage français. Le comptage est identique au système américain.",
         },
       ],
     },
     {
-      title: "Louer à Taiwan",
+      title: "Louer à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le marché locatif taiwanais a ses propres codes. Le site incontournable est 591.com.tw (五九一). C'est LE site pour chercher un appartement, l'équivalent de Leboncoin ou SeLoger en France. Il existe aussi des groupes Facebook et LINE dédiés aux expats.",
+            "Le marché locatif taïwanais a ses propres codes. Le site incontournable est 591.com.tw (五九一). C'est LE site pour chercher un appartement, l'équivalent de Leboncoin ou SeLoger en France. Il existe aussi des groupes Facebook et LINE dédiés aux expats.",
         },
         {
           type: "text",
@@ -168,17 +168,17 @@ export const unit17: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil : lors de la visite, vérifiez la 冷氣 (clim, indispensable de mai à octobre), le 水壓 (shuǐyā, pression d'eau), et si le 網路 (wǎnglù, internet) est inclus. Demandez aussi si le 垃圾車 (lèsè chē, camion poubelle) passe à quelle heure — à Taiwan, il faut sortir poser ses poubelles quand il passe !",
+            "Conseil : lors de la visite, vérifiez la 冷氣 (clim, indispensable de mai à octobre), le 水壓 (shuǐyā, pression d'eau), et si le 網路 (wǎnglù, internet) est inclus. Demandez aussi si le 垃圾車 (lèsè chē, camion poubelle) passe à quelle heure — à Taïwan, il faut sortir poser ses poubelles quand il passe !",
         },
         {
           type: "text",
           content:
-            "Le bail (合約 héyuē) à Taiwan est généralement de 1 an. Points à vérifier AVANT de signer : la caution (押金) est de 1 ou 2 mois ? L'électricité est-elle incluse (包水電) ou facturée séparément (按錶計費) ? Y a-t-il une clause de résiliation anticipée ? En général, 1 mois de préavis suffit. TOUJOURS signer un contrat écrit — même si le propriétaire dit que ce n'est pas nécessaire. Gardez une copie.",
+            "Le bail (合約 héyuē) à Taïwan est généralement de 1 an. Points à vérifier AVANT de signer : la caution (押金) est de 1 ou 2 mois ? L'électricité est-elle incluse (包水電) ou facturée séparément (按錶計費) ? Y a-t-il une clause de résiliation anticipée ? En général, 1 mois de préavis suffit. TOUJOURS signer un contrat écrit — même si le propriétaire dit que ce n'est pas nécessaire. Gardez une copie.",
         },
         {
           type: "tip",
           content:
-            "Problèmes que TOUS les résidents étrangers rencontrent : 1) La moisissure (發霉) — Taiwan est très humide, surtout au nord. Achetez un déshumidificateur (除濕機) dès le premier mois. 2) Les cafards (蟑螂) — ils sont ÉNORMES à Taiwan (5-6 cm). Pas de panique, c'est normal. Spray anti-cafards au conbini. 3) Le bruit — les murs sont fins, les scooters sont bruyants. Visitez l'appart le SOIR avant de signer. 4) La clim qui fuit — 冷氣漏水, appelez le proprio (房東). 5) Le camion poubelle — il passe TOUS LES JOURS avec une musique (Für Elise ou A Maiden's Prayer). Vous devez sortir votre poubelle EN PERSONNE au moment où il passe.",
+            "Problèmes que TOUS les résidents étrangers rencontrent : 1) La moisissure (發霉) — Taïwan est très humide, surtout au nord. Achetez un déshumidificateur (除濕機) dès le premier mois. 2) Les cafards (蟑螂) — ils sont ÉNORMES à Taïwan (5-6 cm). Pas de panique, c'est normal. Spray anti-cafards au conbini. 3) Le bruit — les murs sont fins, les scooters sont bruyants. Visitez l'appart le SOIR avant de signer. 4) La clim qui fuit — 冷氣漏水, appelez le proprio (房東). 5) Le camion poubelle — il passe TOUS LES JOURS avec une musique (Für Elise ou A Maiden's Prayer). Vous devez sortir votre poubelle EN PERSONNE au moment où il passe.",
         },
         {
           type: "warning",
@@ -188,14 +188,14 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "Le marché immobilier taiwanais a ses propres règles. Voici le vocabulaire et les concepts essentiels pour trouver un logement :\n\nLes types de logement :\n- 雅房 (yǎfáng) : chambre simple dans un appartement partagé. Salle de bain et cuisine communes. Le moins cher (4,000-8,000 NT$/mois à Taipei, soit environ 110-220 euros).\n- 套房 (tàofáng) : studio avec salle de bain privée. Pas toujours de cuisine. Le plus courant pour les étrangers (8,000-18,000 NT$/mois, soit 220-500 euros).\n- 整層住家 (zhěng céng zhùjiā) : appartement entier. Plus cher mais plus d'espace et d'indépendance.\n- 頂加 (dǐngjiā) : construction ajoutée sur le toit. ATTENTION : souvent illégales, mal isolées (fournaise en été, froid en hiver), mais bon marché. Vérifiez que ce n'est pas un 頂加 avant de signer.\n\nLe processus :\n- Cherchez sur 591.com.tw (le Leboncoin taiwanais pour l'immobilier). Le site est en chinois, mais vous pouvez utiliser Google Translate pour naviguer. Filtrez par 套房 et par quartier (區 qū).\n- La 押金 (yājīn, caution) est généralement de 2 mois de loyer. Certains proprios demandent 1 mois seulement pour les étrangers — négociez.\n- 包水電 (bāo shuǐdiàn) = charges incluses (eau + électricité). Très courant pour les 套房. ATTENTION : en été, la climatisation fait exploser la facture. Vérifiez si l'électricité est vraiment incluse ou plafonnée. Certains proprios facturent l'électricité au compteur à un tarif majoré (5-6 NT$/kWh au lieu du tarif normal de 2-3 NT$).\n- Le bail (合約 héyuē) est généralement de 1 an avec possibilité de partir avec 1 mois de préavis.\n- Demandez TOUJOURS à voir l'appartement de jour (pour la lumière naturelle) ET le soir (pour le bruit du quartier).\n\nConseils supplémentaires :\n- Vérifiez la distance au MRT (métro). À Taipei, un appartement à moins de 5 minutes à pied du MRT coûte 20-30% plus cher, mais le confort de vie est incomparable.\n- Inspectez les murs et plafonds pour des traces d'humidité ou de moisissure. Le climat taiwanais est très humide et les problèmes de moisissure sont extrêmement courants.\n- Demandez si le 垃圾車 (camion poubelle) passe près de l'immeuble et à quelle heure. À Taiwan, il n'y a pas de bennes — vous devez sortir jeter vos poubelles quand le camion musical passe (généralement entre 17h et 21h). Si votre immeuble a une 垃圾間 (pièce à poubelles commune), c'est un gros plus.\n- Le 熱水器 (rèshuǐqì, chauffe-eau) peut être au gaz ou électrique. Le gaz est moins cher à l'usage mais vérifiez que l'installation est sécurisée.\n- 寵物 (chǒngwù, animaux de compagnie) : beaucoup de propriétaires interdisent les animaux. Vérifiez avant de signer si vous avez un animal.",
+            "Le marché immobilier taïwanais a ses propres règles. Voici le vocabulaire et les concepts essentiels pour trouver un logement :\n\nLes types de logement :\n- 雅房 (yǎfáng) : chambre simple dans un appartement partagé. Salle de bain et cuisine communes. Le moins cher (4,000-8,000 NT$/mois à Taipei, soit environ 110-220 euros).\n- 套房 (tàofáng) : studio avec salle de bain privée. Pas toujours de cuisine. Le plus courant pour les étrangers (8,000-18,000 NT$/mois, soit 220-500 euros).\n- 整層住家 (zhěng céng zhùjiā) : appartement entier. Plus cher mais plus d'espace et d'indépendance.\n- 頂加 (dǐngjiā) : construction ajoutée sur le toit. ATTENTION : souvent illégales, mal isolées (fournaise en été, froid en hiver), mais bon marché. Vérifiez que ce n'est pas un 頂加 avant de signer.\n\nLe processus :\n- Cherchez sur 591.com.tw (le Leboncoin taïwanais pour l'immobilier). Le site est en chinois, mais vous pouvez utiliser Google Translate pour naviguer. Filtrez par 套房 et par quartier (區 qū).\n- La 押金 (yājīn, caution) est généralement de 2 mois de loyer. Certains proprios demandent 1 mois seulement pour les étrangers — négociez.\n- 包水電 (bāo shuǐdiàn) = charges incluses (eau + électricité). Très courant pour les 套房. ATTENTION : en été, la climatisation fait exploser la facture. Vérifiez si l'électricité est vraiment incluse ou plafonnée. Certains proprios facturent l'électricité au compteur à un tarif majoré (5-6 NT$/kWh au lieu du tarif normal de 2-3 NT$).\n- Le bail (合約 héyuē) est généralement de 1 an avec possibilité de partir avec 1 mois de préavis.\n- Demandez TOUJOURS à voir l'appartement de jour (pour la lumière naturelle) ET le soir (pour le bruit du quartier).\n\nConseils supplémentaires :\n- Vérifiez la distance au MRT (métro). À Taipei, un appartement à moins de 5 minutes à pied du MRT coûte 20-30% plus cher, mais le confort de vie est incomparable.\n- Inspectez les murs et plafonds pour des traces d'humidité ou de moisissure. Le climat taïwanais est très humide et les problèmes de moisissure sont extrêmement courants.\n- Demandez si le 垃圾車 (camion poubelle) passe près de l'immeuble et à quelle heure. À Taïwan, il n'y a pas de bennes — vous devez sortir jeter vos poubelles quand le camion musical passe (généralement entre 17h et 21h). Si votre immeuble a une 垃圾間 (pièce à poubelles commune), c'est un gros plus.\n- Le 熱水器 (rèshuǐqì, chauffe-eau) peut être au gaz ou électrique. Le gaz est moins cher à l'usage mais vérifiez que l'installation est sécurisée.\n- 寵物 (chǒngwù, animaux de compagnie) : beaucoup de propriétaires interdisent les animaux. Vérifiez avant de signer si vous avez un animal.",
         },
         {
           type: "example",
           native: "這間套房在捷運站旁邊，很方便",
           romanization: "zhè jiān tàofáng zài jiéyùn zhàn pángbiān, hěn fāngbiàn",
           translation: "Ce studio est à côté de la station de métro, très pratique",
-          content: "捷運 (jiéyùn) est le mot taiwanais pour le métro (MRT). 旁邊 = à côté de.",
+          content: "捷運 (jiéyùn) est le mot taïwanais pour le métro (MRT). 旁邊 = à côté de.",
         },
         {
           type: "example",
@@ -353,7 +353,7 @@ export const unit17: CourseUnit = {
       example: {
         sentence: "台灣夏天一定要有冷氣。",
         romanization: "Táiwān xiàtiān yídìng yào yǒu lěngqì.",
-        translation: "En été à Taiwan, il faut absolument la clim.",
+        translation: "En été à Taïwan, il faut absolument la clim.",
       },
     },
     {

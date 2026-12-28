@@ -28,7 +28,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Tu as aussi découvert la culture taiwanaise :\n\n- Le marché de nuit (夜市) et la street food\n- Le système de transport (MRT, YouBike, bus)\n- Les fêtes (過年, 中秋節, 端午節)\n- Les temples et la religion populaire\n- La face (面子) et les codes sociaux\n- Le taiwanais (台語) et ses expressions\n- La politesse et les registres de langue\n- LINE comme outil social incontournable",
+            "Tu as aussi découvert la culture taïwanaise :\n\n- Le marché de nuit (夜市) et la street food\n- Le système de transport (MRT, YouBike, bus)\n- Les fêtes (過年, 中秋節, 端午節)\n- Les temples et la religion populaire\n- La face (面子) et les codes sociaux\n- Le taïwanais (台語) et ses expressions\n- La politesse et les registres de langue\n- LINE comme outil social incontournable",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit30: CourseUnit = {
         {
           type: "tip",
           content:
-            "500 mots peuvent sembler peu, mais c'est le seuil de survie. Avec ces 500 mots et les structures grammaticales que tu connais, tu peux exprimer ~80% de ce que tu veux dire au quotidien à Taiwan.",
+            "500 mots peuvent sembler peu, mais c'est le seuil de survie. Avec ces 500 mots et les structures grammaticales que tu connais, tu peux exprimer ~80% de ce que tu veux dire au quotidien à Taïwan.",
         },
       ],
     },
@@ -54,22 +54,22 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Écoles recommandées à Taiwan :\n\n- NTNU MTC (師大國語中心) : la référence, à Taipei. ~25 000 NT$/trimestre (3 mois). Classes de 8-10 étudiants, 3h/jour.\n- NTU ICLP (台大國際華語研習所) : plus académique, plus intensif. Excellent mais plus cher.\n- TLI (台灣語文學院) : cours privés ou semi-privés, flexible.\n- Universités en province : moins cher, plus d'immersion (moins de francophones).",
+            "Écoles recommandées à Taïwan :\n\n- NTNU MTC (師大國語中心) : la référence, à Taipei. ~25 000 NT$/trimestre (3 mois). Classes de 8-10 étudiants, 3h/jour.\n- NTU ICLP (台大國際華語研習所) : plus académique, plus intensif. Excellent mais plus cher.\n- TLI (台灣語文學院) : cours privés ou semi-privés, flexible.\n- Universités en province : moins cher, plus d'immersion (moins de francophones).",
         },
         {
           type: "text",
           content:
-            "Applications indispensables :\n\n- Pleco : dictionnaire + flashcards + OCR (scannez les menus !). Gratuit.\n- Anki : répétition espacée. Téléchargez un deck TOCFL.\n- HelloTalk : échange avec des Taiwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taiwanais : immersion culturelle passive.",
+            "Applications indispensables :\n\n- Pleco : dictionnaire + flashcards + OCR (scannez les menus !). Gratuit.\n- Anki : répétition espacée. Téléchargez un deck TOCFL.\n- HelloTalk : échange avec des Taïwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taïwanais : immersion culturelle passive.",
         },
         {
           type: "text",
           content:
-            "L'immersion est le meilleur professeur :\n\n- Parle avec les gens au 7-Eleven, au marché de nuit, dans le MRT\n- Regarde des dramas taiwanais sur Netflix (sous-titres chinois !)\n- Écoute des podcasts : ChinesePod, Mandarin Corner\n- Lis les menus, les panneaux, les publicités dans la rue\n- Ne reste pas dans la bulle francophone/anglophone",
+            "L'immersion est le meilleur professeur :\n\n- Parle avec les gens au 7-Eleven, au marché de nuit, dans le MRT\n- Regarde des dramas taïwanais sur Netflix (sous-titres chinois !)\n- Écoute des podcasts : ChinesePod, Mandarin Corner\n- Lis les menus, les panneaux, les publicités dans la rue\n- Ne reste pas dans la bulle francophone/anglophone",
         },
         {
           type: "tip",
           content:
-            "Le secret des polyglottes : ne pas avoir peur de parler mal. Chaque erreur est un pas vers la maîtrise. Les Taiwanais sont parmi les personnes les plus encourageantes au monde — ils applaudiront tes efforts.",
+            "Le secret des polyglottes : ne pas avoir peur de parler mal. Chaque erreur est un pas vers la maîtrise. Les Taïwanais sont parmi les personnes les plus encourageantes au monde — ils applaudiront tes efforts.",
         },
       ],
     },
@@ -88,7 +88,7 @@ export const unit30: CourseUnit = {
           romanization: "jiāyóu!",
           translation: "Courage ! / Vas-y !",
           content:
-            "L'expression la plus utilisée à Taiwan pour encourager quelqu'un. Littéralement « ajoute de l'huile » (comme mettre de l'essence). Tu l'entendras au stade, à l'école, au travail, partout.",
+            "L'expression la plus utilisée à Taïwan pour encourager quelqu'un. Littéralement « ajoute de l'huile » (comme mettre de l'essence). Tu l'entendras au stade, à l'école, au travail, partout.",
         },
         {
           type: "example",
@@ -111,12 +111,12 @@ export const unit30: CourseUnit = {
           romanization: "mànmàn lái, bú yào jí.",
           translation: "Prends ton temps, ne te presse pas.",
           content:
-            "Expression très taiwanaise. Les Taiwanais valorisent la patience et le calme. 慢慢來 (lentement, lentement) est une philosophie de vie.",
+            "Expression très taïwanaise. Les Taïwanais valorisent la patience et le calme. 慢慢來 (lentement, lentement) est une philosophie de vie.",
         },
         {
           type: "text",
           content:
-            "Tu es prêt pour Taiwan. Tu as les mots, les structures, la culture. Le reste viendra avec l'immersion, la pratique et le temps.\n\n台灣歡迎你！(Táiwān huānyíng nǐ!) — Taiwan t'attend !",
+            "Tu es prêt pour Taïwan. Tu as les mots, les structures, la culture. Le reste viendra avec l'immersion, la pratique et le temps.\n\n台灣歡迎你！(Táiwān huānyíng nǐ!) — Taïwan t'attend !",
         },
         {
           type: "tip",
@@ -129,7 +129,7 @@ export const unit30: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul retrouve son ami 小偉 au café après 3 mois à Taiwan. Conversation fluide utilisant les patterns de tout le parcours.",
+      "Paul retrouve son ami 小偉 au café après 3 mois à Taïwan. Conversation fluide utilisant les patterns de tout le parcours.",
     lines: [
       {
         speaker: "小偉",
@@ -137,7 +137,7 @@ export const unit30: CourseUnit = {
         romanization:
           "nǐ lái Táiwān yǐjīng sān ge yuè le, juéde zěnmeyàng? bǐ nǐ xiǎng de nán ma?",
         french:
-          "Ça fait 3 mois que tu es à Taiwan, tu en penses quoi ? C'est plus dur que tu pensais ?",
+          "Ça fait 3 mois que tu es à Taïwan, tu en penses quoi ? C'est plus dur que tu pensais ?",
         note: "了₂ (changement), 覺得 (opinion), 比 (comparaison).",
       },
       {
@@ -188,8 +188,8 @@ export const unit30: CourseUnit = {
   },
 
   keyPoints: [
-    "En 30 unités : ~500 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire fondamentale, culture taiwanaise.",
-    "Niveau atteint : TOCFL Band A1-A2, suffisant pour survivre et communiquer au quotidien à Taiwan.",
+    "En 30 unités : ~500 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire fondamentale, culture taïwanaise.",
+    "Niveau atteint : TOCFL Band A1-A2, suffisant pour survivre et communiquer au quotidien à Taïwan.",
     "Prochaine étape : TOCFL Level 2 (~1000 mots). Écoles recommandées : NTNU MTC, NTU ICLP. Apps : Pleco, Anki, HelloTalk.",
     "L'immersion est le meilleur professeur : parler avec les gens, regarder des dramas, écouter des podcasts, lire dans la rue.",
     "加油！你可以的！慢慢來，不要急。— Courage ! Tu peux le faire ! Prends ton temps.",
@@ -229,7 +229,7 @@ export const unit30: CourseUnit = {
       example: {
         sentence: "未來我想住在台灣。",
         romanization: "wèilái wǒ xiǎng zhù zài Táiwān.",
-        translation: "À l'avenir, je veux vivre à Taiwan.",
+        translation: "À l'avenir, je veux vivre à Taïwan.",
       },
     },
     {
@@ -313,7 +313,7 @@ export const unit30: CourseUnit = {
       example: {
         sentence: "在台灣的回憶很美好。",
         romanization: "zài Táiwān de huíyì hěn měihǎo.",
-        translation: "Les souvenirs à Taiwan sont magnifiques.",
+        translation: "Les souvenirs à Taïwan sont magnifiques.",
       },
     },
   ],
@@ -431,12 +431,12 @@ export const unit30: CourseUnit = {
       type: "translate",
       question: "Traduisez : 台灣的夜市比法國的市場更熱鬧。",
       correctAnswer:
-        "Les marchés de nuit de Taiwan sont encore plus animés que les marchés français.",
+        "Les marchés de nuit de Taïwan sont encore plus animés que les marchés français.",
       options: [
-        "Les marchés de nuit de Taiwan sont encore plus animés que les marchés français.",
+        "Les marchés de nuit de Taïwan sont encore plus animés que les marchés français.",
         "Les marchés de nuit sont les mêmes partout.",
-        "La France a de meilleurs marchés que Taiwan.",
-        "Les marchés taiwanais sont très calmes.",
+        "La France a de meilleurs marchés que Taïwan.",
+        "Les marchés taïwanais sont très calmes.",
       ],
     },
     {

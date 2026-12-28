@@ -98,7 +98,7 @@ export const unit72: CourseUnit = {
           romanization: "tīng de dǒng vs tīng bù dǒng",
           translation: "peut comprendre vs ne peut pas comprendre",
           content:
-            "聽得懂 = on peut comprendre (la langue, le dialecte). 聽不懂 = on ne comprend pas. Phrase de survie à Taiwan !",
+            "聽得懂 = on peut comprendre (la langue, le dialecte). 聽不懂 = on ne comprend pas. Phrase de survie à Taïwan !",
         },
         {
           type: "example",
@@ -121,13 +121,13 @@ export const unit72: CourseUnit = {
       ],
     },
     {
-      title: "Dans la vie quotidienne à Taiwan",
+      title: "Dans la vie quotidienne à Taïwan",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Les compléments de résultat et leurs formes potentielles sont partout dans la vie à Taiwan. Voici des situations concrètes que vous rencontrerez forcément.",
+            "Les compléments de résultat et leurs formes potentielles sont partout dans la vie à Taïwan. Voici des situations concrètes que vous rencontrerez forcément.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit72: CourseUnit = {
           romanization: "bù hǎo yìsi, wǒ tīng bù dǒng, kěyǐ shuō màn yìdiǎn ma?",
           translation: "Excusez-moi, je ne comprends pas, pouvez-vous parler plus lentement ?",
           content:
-            "Au restaurant ou dans un magasin, 聽不懂 est votre meilleur ami. Les Taiwanais parleront alors plus lentement ou utiliseront des gestes.",
+            "Au restaurant ou dans un magasin, 聽不懂 est votre meilleur ami. Les Taïwanais parleront alors plus lentement ou utiliseront des gestes.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit72: CourseUnit = {
           romanization: "nà ge yǎnchànghuì de piào mǎi bú dào le.",
           translation: "Les billets de ce concert, on ne peut plus les acheter.",
           content:
-            "買不到 — quand un produit est en rupture de stock ou sold out. Fréquent pour les concerts et spectacles populaires à Taiwan.",
+            "買不到 — quand un produit est en rupture de stock ou sold out. Fréquent pour les concerts et spectacles populaires à Taïwan.",
         },
         {
           type: "example",
@@ -219,7 +219,7 @@ export const unit72: CourseUnit = {
     "Le complément de résultat (V+R) indique si l'action a atteint son résultat : 找到 = chercher et trouver, 找 seul = juste chercher",
     "La forme potentielle V得R / V不R exprime si le résultat est possible ou non : 看得到 (peut voir) vs 看不到 (ne peut pas voir)",
     "V得/V不 est différent de 能/可以 — il porte sur la possibilité du résultat, pas sur la permission",
-    "聽不懂 et 看不懂 sont les phrases de survie les plus utiles pour un débutant à Taiwan",
+    "聽不懂 et 看不懂 sont les phrases de survie les plus utiles pour un débutant à Taïwan",
   ],
 
   vocabulary: [

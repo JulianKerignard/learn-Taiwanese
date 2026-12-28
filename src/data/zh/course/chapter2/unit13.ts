@@ -59,19 +59,19 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "4. QUESTIONS avec 嗎 — Ajoutez 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taiwanais ?). Vu dans l'unité 4.",
+            "4. QUESTIONS avec 嗎 — Ajoutez 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taïwanais ?). Vu dans l'unité 4.",
         },
         {
           type: "text",
           content:
-            "5. QUESTIONS A不A — Alternative à 嗎 : répétez le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taiwanais ?). Plus direct que 嗎, très courant à l'oral à Taiwan. Vu dans l'unité 4.",
+            "5. QUESTIONS A不A — Alternative à 嗎 : répétez le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taïwanais ?). Plus direct que 嗎, très courant à l'oral à Taïwan. Vu dans l'unité 4.",
         },
         {
           type: "example",
           native: "你要不要喝咖啡？",
           romanization: "nǐ yào bú yào hē kāfēi?",
           translation: "Tu veux ou tu ne veux pas boire du café ?",
-          content: "Structure A不A : verbe + 不 + verbe. Question directe très taiwanaise.",
+          content: "Structure A不A : verbe + 不 + verbe. Question directe très taïwanaise.",
         },
         {
           type: "text",
@@ -87,7 +87,7 @@ export const unit13: CourseUnit = {
           type: "example",
           native: "台灣的食物很好吃。",
           romanization: "táiwān de shíwù hěn hǎochī.",
-          translation: "La nourriture de Taiwan est délicieuse.",
+          translation: "La nourriture de Taïwan est délicieuse.",
           content: "很 + adjectif : structure standard pour décrire.",
         },
         {
@@ -142,7 +142,7 @@ export const unit13: CourseUnit = {
           type: "example",
           native: "台灣",
           romanization: "táiwān",
-          translation: "Taiwan — Ton 2 + Ton 1",
+          translation: "Taïwan — Ton 2 + Ton 1",
           content: "台 (ton 2, montant) + 灣 (ton 1, haut plat).",
         },
         {
@@ -227,7 +227,7 @@ export const unit13: CourseUnit = {
           translation:
             "Je veux un bubble tea, un bol de riz au porc braisé, une assiette de raviolis.",
           content:
-            "Commande typique à Taiwan avec trois classificateurs de contenants différents.",
+            "Commande typique à Taïwan avec trois classificateurs de contenants différents.",
         },
         {
           type: "tip",
@@ -241,7 +241,7 @@ export const unit13: CourseUnit = {
   keyPoints: [
     "Les 10 patterns grammaticaux fondamentaux : SVO, 是, 不/沒, 嗎, A不A, 的, 很+adj, 太...了, 呢, classificateurs.",
     "Les 3 règles de sandhi : 3+3→2+3, 不+4→bú+4, 一 change selon le ton suivant.",
-    "20 classificateurs essentiels couvrent la quasi-totalité des situations quotidiennes à Taiwan.",
+    "20 classificateurs essentiels couvrent la quasi-totalité des situations quotidiennes à Taïwan.",
   ],
 
   vocabulary: [],
@@ -287,7 +287,7 @@ export const unit13: CourseUnit = {
       id: "unit-13-ex4",
       type: "fill-blank",
       question:
-        "台灣的食物___好吃。(La nourriture de Taiwan est délicieuse.) Quel mot manque ?",
+        "台灣的食物___好吃。(La nourriture de Taïwan est délicieuse.) Quel mot manque ?",
       correctAnswer: "很",
       options: ["很", "是", "不", "太"],
       optionsHint: ["hěn", "shì", "bù", "tài"],

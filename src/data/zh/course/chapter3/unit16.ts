@@ -29,7 +29,7 @@ export const unit16: CourseUnit = {
           type: "example",
           native: "我去過台灣",
           romanization: "wǒ qù guò Táiwān",
-          translation: "Je suis déjà allé à Taiwan (dans ma vie)",
+          translation: "Je suis déjà allé à Taïwan (dans ma vie)",
           content:
             "過 après 去 = expérience de vie. Ce n'est pas « quand » qui compte, mais le fait d'y être allé au moins une fois.",
         },
@@ -332,7 +332,7 @@ export const unit16: CourseUnit = {
           romanization: "xiān chī le fàn zài shuō",
           translation: "Mange d'abord, on en reparlera après",
           content:
-            "Expression très courante à Taiwan. 再說 = on en reparle après / on verra.",
+            "Expression très courante à Taïwan. 再說 = on en reparle après / on verra.",
         },
         {
           type: "tip",
@@ -413,7 +413,7 @@ export const unit16: CourseUnit = {
       example: {
         sentence: "你去過台灣嗎？",
         romanization: "nǐ qù guò Táiwān ma?",
-        translation: "Tu es déjà allé à Taiwan ?",
+        translation: "Tu es déjà allé à Taïwan ?",
       },
     },
     {
@@ -569,7 +569,7 @@ export const unit16: CourseUnit = {
       example: {
         sentence: "我剛到台灣。",
         romanization: "wǒ gāng dào Táiwān.",
-        translation: "Je viens d'arriver à Taiwan.",
+        translation: "Je viens d'arriver à Taïwan.",
       },
     },
     {

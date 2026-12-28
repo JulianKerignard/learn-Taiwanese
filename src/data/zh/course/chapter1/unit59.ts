@@ -26,7 +26,7 @@ export const unit59: CourseUnit = {
           romanization: "yīfú, kùzi, qúnzi",
           translation: "Vêtement, pantalon, jupe",
           content:
-            "衣服 (yīfú) est le terme général pour « vêtement ». Il désigne surtout les hauts (t-shirts, chemises, etc.) mais peut aussi s'utiliser de façon générique. 褲子 (kùzi) désigne le pantalon — à Taiwan, on porte souvent des pantalons légers à cause de la chaleur. 裙子 (qúnzi) signifie « jupe » ou « robe » (quand elle est courte).",
+            "衣服 (yīfú) est le terme général pour « vêtement ». Il désigne surtout les hauts (t-shirts, chemises, etc.) mais peut aussi s'utiliser de façon générique. 褲子 (kùzi) désigne le pantalon — à Taïwan, on porte souvent des pantalons légers à cause de la chaleur. 裙子 (qúnzi) signifie « jupe » ou « robe » (quand elle est courte).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit59: CourseUnit = {
           romanization: "xiézi, màozi, wàzi",
           translation: "Chaussures, chapeau, chaussettes",
           content:
-            "Ces trois mots partagent le suffixe 子. 鞋子 (xiézi) désigne les chaussures en général. 帽子 (màozi) désigne tout couvre-chef. 襪子 (wàzi) signifie « chaussettes ». À Taiwan, où il fait souvent chaud, les tongs (拖鞋, tuōxié) et les sandales sont très populaires. On voit des gens en 拖鞋 partout, même au restaurant !",
+            "Ces trois mots partagent le suffixe 子. 鞋子 (xiézi) désigne les chaussures en général. 帽子 (màozi) désigne tout couvre-chef. 襪子 (wàzi) signifie « chaussettes ». À Taïwan, où il fait souvent chaud, les tongs (拖鞋, tuōxié) et les sandales sont très populaires. On voit des gens en 拖鞋 partout, même au restaurant !",
         },
         {
           type: "example",
@@ -42,12 +42,12 @@ export const unit59: CourseUnit = {
           romanization: "wàitào, chènshān, yǎnjìng",
           translation: "Veste/manteau, chemise, lunettes",
           content:
-            "外套 (wàitào) signifie littéralement « couche extérieure » — c'est un manteau ou une veste. 襯衫 (chènshān) est la chemise, un vêtement formel. 眼鏡 (yǎnjìng) signifie « lunettes » — littéralement « miroir des yeux ». Attention : on ne dit pas 戴眼鏡子 mais 戴眼鏡 (sans 子). Le taux de myopie est très élevé à Taiwan, donc 眼鏡 est un mot que tu entendras souvent.",
+            "外套 (wàitào) signifie littéralement « couche extérieure » — c'est un manteau ou une veste. 襯衫 (chènshān) est la chemise, un vêtement formel. 眼鏡 (yǎnjìng) signifie « lunettes » — littéralement « miroir des yeux ». Attention : on ne dit pas 戴眼鏡子 mais 戴眼鏡 (sans 子). Le taux de myopie est très élevé à Taïwan, donc 眼鏡 est un mot que tu entendras souvent.",
         },
         {
           type: "tip",
           content:
-            "Le mot 包包 (bāobāo) désigne un sac à main ou un sac en général. La répétition du caractère 包 est un trait du chinois parlé taiwanais — c'est plus mignon et informel que 包 tout seul. Les Taiwanais adorent les sacs de marque et tu verras souvent des boutiques de 包包 dans les centres commerciaux.",
+            "Le mot 包包 (bāobāo) désigne un sac à main ou un sac en général. La répétition du caractère 包 est un trait du chinois parlé taïwanais — c'est plus mignon et informel que 包 tout seul. Les Taïwanais adorent les sacs de marque et tu verras souvent des boutiques de 包包 dans les centres commerciaux.",
         },
       ],
     },
@@ -90,7 +90,7 @@ export const unit59: CourseUnit = {
           romanization: "wǒ kěyǐ shìchuān ma?",
           translation: "Est-ce que je peux essayer (ce vêtement) ?",
           content:
-            "試穿 (shìchuān) signifie « essayer un vêtement » — littéralement « essayer-enfiler ». C'est la phrase la plus utile quand tu fais du shopping à Taiwan ! Dans les magasins, la cabine d'essayage s'appelle 試衣間 (shìyījiān). Les vendeurs te demanderont souvent ta taille : 你穿幾號的？(Quelle taille portez-vous ?)",
+            "試穿 (shìchuān) signifie « essayer un vêtement » — littéralement « essayer-enfiler ». C'est la phrase la plus utile quand tu fais du shopping à Taïwan ! Dans les magasins, la cabine d'essayage s'appelle 試衣間 (shìyījiān). Les vendeurs te demanderont souvent ta taille : 你穿幾號的？(Quelle taille portez-vous ?)",
         },
         {
           type: "comparison",
@@ -100,44 +100,44 @@ export const unit59: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les trois classificateurs à retenir pour les vêtements : 件 (jiàn) pour les hauts et vêtements entiers (一件衣服, 一件外套), 條 (tiáo) pour les vêtements longs (一條褲子, 一條圍巾), 雙 (shuāng) pour les paires (一雙鞋子, 一雙襪子). Se tromper de classificateur n'est pas dramatique — les Taiwanais te comprendront — mais utiliser le bon impressionne toujours !",
+            "Les trois classificateurs à retenir pour les vêtements : 件 (jiàn) pour les hauts et vêtements entiers (一件衣服, 一件外套), 條 (tiáo) pour les vêtements longs (一條褲子, 一條圍巾), 雙 (shuāng) pour les paires (一雙鞋子, 一雙襪子). Se tromper de classificateur n'est pas dramatique — les Taïwanais te comprendront — mais utiliser le bon impressionne toujours !",
         },
       ],
     },
     {
-      title: "La mode et le dress code à Taiwan",
+      title: "La mode et le dress code à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le style vestimentaire à Taiwan est généralement décontracté, surtout comparé à la France. Le climat subtropical (chaud et humide la majeure partie de l'année) influence beaucoup les choix vestimentaires. Les Taiwanais privilégient le confort : t-shirts, shorts, sandales sont la norme au quotidien. Les costumes et tenues formelles sont réservés au bureau et aux occasions spéciales.",
+            "Le style vestimentaire à Taïwan est généralement décontracté, surtout comparé à la France. Le climat subtropical (chaud et humide la majeure partie de l'année) influence beaucoup les choix vestimentaires. Les Taïwanais privilégient le confort : t-shirts, shorts, sandales sont la norme au quotidien. Les costumes et tenues formelles sont réservés au bureau et aux occasions spéciales.",
         },
         {
           type: "example",
           native: "台灣很熱，大家穿短褲和拖鞋。",
           romanization: "táiwān hěn rè, dàjiā chuān duǎnkù hé tuōxié.",
-          translation: "Il fait chaud à Taiwan, tout le monde porte des shorts et des tongs.",
+          translation: "Il fait chaud à Taïwan, tout le monde porte des shorts et des tongs.",
           content:
-            "短褲 (duǎnkù) = short, 拖鞋 (tuōxié) = tongs/pantoufles. C'est la tenue standard à Taiwan pendant les 8 mois de chaleur. Même dans les centres commerciaux ou les restaurants décontractés, personne ne te jugera en shorts et tongs. En revanche, les temples et certains restaurants haut de gamme ont un dress code plus strict.",
+            "短褲 (duǎnkù) = short, 拖鞋 (tuōxié) = tongs/pantoufles. C'est la tenue standard à Taïwan pendant les 8 mois de chaleur. Même dans les centres commerciaux ou les restaurants décontractés, personne ne te jugera en shorts et tongs. En revanche, les temples et certains restaurants haut de gamme ont un dress code plus strict.",
         },
         {
           type: "example",
           native: "台灣人很喜歡日本和韓國的衣服。",
           romanization: "táiwānrén hěn xǐhuān rìběn hé hánguó de yīfú.",
-          translation: "Les Taiwanais aiment beaucoup les vêtements japonais et coréens.",
+          translation: "Les Taïwanais aiment beaucoup les vêtements japonais et coréens.",
           content:
-            "La mode taiwanaise est très influencée par le Japon et la Corée du Sud. Les quartiers comme 東區 (Dōngqū, East District) et 西門町 (Xīméndīng) à Taipei regorgent de boutiques de style japonais et coréen. Les marchés de nuit vendent aussi des vêtements tendance à prix abordable — c'est l'endroit idéal pour pratiquer ton chinois en faisant du shopping !",
+            "La mode taïwanaise est très influencée par le Japon et la Corée du Sud. Les quartiers comme 東區 (Dōngqū, East District) et 西門町 (Xīméndīng) à Taipei regorgent de boutiques de style japonais et coréen. Les marchés de nuit vendent aussi des vêtements tendance à prix abordable — c'est l'endroit idéal pour pratiquer ton chinois en faisant du shopping !",
         },
         {
           type: "text",
           content:
-            "Fait intéressant : à Taiwan, beaucoup d'étudiants portent un uniforme scolaire (制服, zhìfú) du primaire au lycée. Chaque école a son propre uniforme, et les Taiwanais gardent souvent un attachement nostalgique à leur uniforme scolaire. Certains cafés thématiques proposent même de porter des uniformes d'école !",
+            "Fait intéressant : à Taïwan, beaucoup d'étudiants portent un uniforme scolaire (制服, zhìfú) du primaire au lycée. Chaque école a son propre uniforme, et les Taïwanais gardent souvent un attachement nostalgique à leur uniforme scolaire. Certains cafés thématiques proposent même de porter des uniformes d'école !",
         },
         {
           type: "tip",
           content:
-            "Pour faire du shopping à Taiwan, voici les phrases essentielles : 這件多少錢？(Combien coûte celui-ci ?), 有沒有大一點的？(Avez-vous une taille plus grande ?), 可以便宜一點嗎？(Pouvez-vous baisser le prix ?). Dans les marchés de nuit, le marchandage est courant, mais pas dans les magasins avec un prix affiché.",
+            "Pour faire du shopping à Taïwan, voici les phrases essentielles : 這件多少錢？(Combien coûte celui-ci ?), 有沒有大一點的？(Avez-vous une taille plus grande ?), 可以便宜一點嗎？(Pouvez-vous baisser le prix ?). Dans les marchés de nuit, le marchandage est courant, mais pas dans les magasins avec un prix affiché.",
         },
       ],
     },
@@ -209,7 +209,7 @@ export const unit59: CourseUnit = {
     "穿 (chuān) pour enfiler les vêtements, 戴 (dài) pour placer les accessoires",
     "Trois classificateurs : 件 (hauts/robes), 條 (pantalons/écharpes), 雙 (paires de chaussures/chaussettes)",
     "試穿 (shìchuān) = essayer un vêtement — phrase essentielle pour le shopping",
-    "Le style à Taiwan est décontracté, influencé par la mode japonaise et coréenne",
+    "Le style à Taïwan est décontracté, influencé par la mode japonaise et coréenne",
   ],
 
   vocabulary: [

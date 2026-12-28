@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit33: CourseUnit = {
   id: "unit-33",
   number: 33,
-  title: "Pratique 1 : mises en situation à Taiwan",
+  title: "Pratique 1 : mises en situation à Taïwan",
   titleNative: "練習一——台灣情境模擬",
   chapter: 2,
   description:
-    "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduisez, remettez en ordre, et produisez des phrases dans trois situations concrètes de la vie quotidienne à Taiwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
+    "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduisez, remettez en ordre, et produisez des phrases dans trois situations concrètes de la vie quotidienne à Taïwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
   icon: "練",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 1 : Vous entrez dans un 7-Eleven (七仔 qīzǎi en taiwanais, ou 便利商店 biànlì shāngdiàn). Vous voulez acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taiwan sont habitués aux clients étrangers — mais tout se passe en mandarin.",
+            "Scénario 1 : Vous entrez dans un 7-Eleven (七仔 qīzǎi en taïwanais, ou 便利商店 biànlì shāngdiàn). Vous voulez acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taïwan sont habitués aux clients étrangers — mais tout se passe en mandarin.",
         },
         {
           type: "text",
@@ -36,7 +36,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous remarquez que le magasin fait payer les sacs plastiques (2 NT$ à Taiwan). Vous avez oublié votre sac réutilisable.",
+            "Situation B : Vous remarquez que le magasin fait payer les sacs plastiques (2 NT$ à Taïwan). Vous avez oublié votre sac réutilisable.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 2 : Vous voulez recharger votre carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taiwan — la EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
+            "Scénario 2 : Vous voulez recharger votre carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan — la EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
         },
         {
           type: "example",

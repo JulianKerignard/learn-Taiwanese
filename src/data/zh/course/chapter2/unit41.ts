@@ -7,7 +7,7 @@ export const unit41: CourseUnit = {
   titleNative: "日常反射表達",
   chapter: 2,
   description:
-    "Les phrases que tu diras et entendras 50 fois par jour à Taiwan. Répondre, réagir, gagner du temps et survivre en tant que débutant — tout est là.",
+    "Les phrases que tu diras et entendras 50 fois par jour à Taïwan. Répondre, réagir, gagner du temps et survivre en tant que débutant — tout est là.",
   icon: "說",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces huit expressions sont les réponses automatiques que tu entendras dans CHAQUE conversation à Taiwan. Sans elles, tu ne peux pas participer à un échange, même basique. Le mandarin taiwanais est rempli de ces petites réponses qui montrent que tu écoutes et que tu suis.",
+            "Ces huit expressions sont les réponses automatiques que tu entendras dans CHAQUE conversation à Taïwan. Sans elles, tu ne peux pas participer à un échange, même basique. Le mandarin taïwanais est rempli de ces petites réponses qui montrent que tu écoutes et que tu suis.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit41: CourseUnit = {
           romanization: "zhēn de ma?",
           translation: "C'est vrai ?! / Sérieux ?",
           content:
-            "Exprime la surprise. Quelqu'un t'annonce une nouvelle → 真的嗎？ Attention à l'intonation : montante = surprise sincère, plate = doute poli. Les Taiwanais l'utilisent même quand ils ne sont pas vraiment surpris — c'est une façon de montrer de l'intérêt.",
+            "Exprime la surprise. Quelqu'un t'annonce une nouvelle → 真的嗎？ Attention à l'intonation : montante = surprise sincère, plate = doute poli. Les Taïwanais l'utilisent même quand ils ne sont pas vraiment surpris — c'est une façon de montrer de l'intérêt.",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit41: CourseUnit = {
           romanization: "méi wèntí",
           translation: "Pas de problème",
           content:
-            "Quand quelqu'un te demande un service, quand on te propose quelque chose, quand on s'excuse auprès de toi. C'est le « no problem » taiwanais. 沒 = pas/sans, 問題 = problème.",
+            "Quand quelqu'un te demande un service, quand on te propose quelque chose, quand on s'excuse auprès de toi. C'est le « no problem » taïwanais. 沒 = pas/sans, 問題 = problème.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces expressions te permettent de gagner du temps, de rester vague, et de gérer les moments où tu ne sais pas quoi dire. Les Taiwanais les utilisent constamment — elles sont le lubrifiant social de toute conversation.",
+            "Ces expressions te permettent de gagner du temps, de rester vague, et de gérer les moments où tu ne sais pas quoi dire. Les Taïwanais les utilisent constamment — elles sont le lubrifiant social de toute conversation.",
         },
         {
           type: "example",
@@ -122,7 +122,7 @@ export const unit41: CourseUnit = {
           romanization: "chàbùduō",
           translation: "À peu près, presque",
           content:
-            "Les Taiwanais ADORENT ce mot. « Il est quelle heure ? » → 差不多五點 (à peu près 5h). « Tu as fini ? » → 差不多. « C'est bon ? » → 差不多. Ça permet de rester vague sans mentir. Littéralement « il manque pas beaucoup ».",
+            "Les Taïwanais ADORENT ce mot. « Il est quelle heure ? » → 差不多五點 (à peu près 5h). « Tu as fini ? » → 差不多. « C'est bon ? » → 差不多. Ça permet de rester vague sans mentir. Littéralement « il manque pas beaucoup ».",
         },
         {
           type: "example",
@@ -138,7 +138,7 @@ export const unit41: CourseUnit = {
           romanization: "zěnme bàn?",
           translation: "Comment on fait ? / Qu'est-ce qu'on fait ?",
           content:
-            "L'expression de la perplexité. Tu es perdu, tu as raté ton bus, tu ne trouves pas tes clés → 怎麼辦？ Les Taiwanais le disent aussi de façon rhétorique, pas forcément en attendant une vraie réponse.",
+            "L'expression de la perplexité. Tu es perdu, tu as raté ton bus, tu ne trouves pas tes clés → 怎麼辦？ Les Taïwanais le disent aussi de façon rhétorique, pas forcément en attendant une vraie réponse.",
         },
         {
           type: "example",
@@ -146,7 +146,7 @@ export const unit41: CourseUnit = {
           romanization: "méi bànfǎ",
           translation: "On ne peut rien y faire",
           content:
-            "Le fatalisme taiwanais résumé en 3 mots. La pluie a annulé le pique-nique → 沒辦法. Le patron refuse ta demande → 沒辦法. C'est à la fois un constat et une façon d'accepter la situation avec sérénité.",
+            "Le fatalisme taïwanais résumé en 3 mots. La pluie a annulé le pique-nique → 沒辦法. Le patron refuse ta demande → 沒辦法. C'est à la fois un constat et une façon d'accepter la situation avec sérénité.",
         },
         {
           type: "example",
@@ -154,7 +154,7 @@ export const unit41: CourseUnit = {
           romanization: "mànmàn lái",
           translation: "Prends ton temps",
           content:
-            "Expression TRÈS taiwanaise. Elle reflète la philosophie décontractée de l'île. Un ami stressé → 慢慢來 (relax, prends ton temps). Au restaurant quand tu hésites → 慢慢來. C'est l'anti-stress taiwanais par excellence.",
+            "Expression TRÈS taïwanaise. Elle reflète la philosophie décontractée de l'île. Un ami stressé → 慢慢來 (relax, prends ton temps). Au restaurant quand tu hésites → 慢慢來. C'est l'anti-stress taïwanais par excellence.",
         },
         {
           type: "example",
@@ -167,7 +167,7 @@ export const unit41: CourseUnit = {
         {
           type: "tip",
           content:
-            "慢慢來 est tellement taiwanais que c'est quasiment un mode de vie. Les Taiwanais l'utilisent pour calmer quelqu'un qui se presse, pour encourager un débutant, ou simplement pour dire « pas de stress ». Si tu ne retiens qu'une expression de cette unité, que ce soit celle-là.",
+            "慢慢來 est tellement taïwanais que c'est quasiment un mode de vie. Les Taïwanais l'utilisent pour calmer quelqu'un qui se presse, pour encourager un débutant, ou simplement pour dire « pas de stress ». Si tu ne retiens qu'une expression de cette unité, que ce soit celle-là.",
         },
       ],
     },
@@ -197,7 +197,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "REMERCIER — 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dites 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taiwanaise de « thank you ») est courant. Quand quelqu'un vous remercie, répondez 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taiwanaise et décontractée).",
+            "REMERCIER — 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dites 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un vous remercie, répondez 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
         },
         {
           type: "example",
@@ -250,7 +250,7 @@ export const unit41: CourseUnit = {
         {
           type: "tip",
           content:
-            "La phrase MAGIQUE à Taiwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taiwanais le disent probablement 20 fois par jour. Si vous ne deviez retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
+            "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si vous ne deviez retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
         },
       ],
     },
@@ -261,7 +261,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Tu es débutant en chinois à Taiwan. Tu ne comprends pas la moitié de ce qu'on te dit. Ces expressions sont tes bouées de sauvetage. Apprends-les par cœur AVANT même de maîtriser la grammaire — la survie d'abord.",
+            "Tu es débutant en chinois à Taïwan. Tu ne comprends pas la moitié de ce qu'on te dit. Ces expressions sont tes bouées de sauvetage. Apprends-les par cœur AVANT même de maîtriser la grammaire — la survie d'abord.",
         },
         {
           type: "example",
@@ -293,7 +293,7 @@ export const unit41: CourseUnit = {
           romanization: "kěyǐ shuō màn yìdiǎn ma?",
           translation: "Tu peux parler plus lentement ?",
           content:
-            "Essentielle. Les Taiwanais parlent vite. Cette phrase leur signale que tu fais un effort pour comprendre — ils apprécieront et ralentiront. 慢 = lent, 一點 = un peu.",
+            "Essentielle. Les Taïwanais parlent vite. Cette phrase leur signale que tu fais un effort pour comprendre — ils apprécieront et ralentiront. 慢 = lent, 一點 = un peu.",
         },
         {
           type: "example",
@@ -301,7 +301,7 @@ export const unit41: CourseUnit = {
           romanization: "zhège zěnme shuō?",
           translation: "Comment on dit ça ?",
           content:
-            "Pointe un objet et pose la question. C'est la meilleure façon d'apprendre du vocabulaire au quotidien. Les Taiwanais adorent enseigner leur langue et seront ravis de t'aider.",
+            "Pointe un objet et pose la question. C'est la meilleure façon d'apprendre du vocabulaire au quotidien. Les Taïwanais adorent enseigner leur langue et seront ravis de t'aider.",
         },
         {
           type: "example",
@@ -317,7 +317,7 @@ export const unit41: CourseUnit = {
           romanization: "wǒ de zhōngwén bù hǎo",
           translation: "Mon chinois n'est pas bon",
           content:
-            "Phrase d'excuse préventive. Dis-la au début d'une conversation et les gens s'adapteront : ils parleront plus lentement, utiliseront des mots simples, ou passeront en anglais. C'est aussi un signe d'humilité que les Taiwanais apprécient.",
+            "Phrase d'excuse préventive. Dis-la au début d'une conversation et les gens s'adapteront : ils parleront plus lentement, utiliseront des mots simples, ou passeront en anglais. C'est aussi un signe d'humilité que les Taïwanais apprécient.",
         },
         {
           type: "example",
@@ -338,7 +338,7 @@ export const unit41: CourseUnit = {
 
   dialogue: {
     context:
-      "Au café avec un ami taiwanais, Xiao Lin. La conversation est décontractée et utilise plein d'expressions réflexes.",
+      "Au café avec un ami taïwanais, Xiao Lin. La conversation est décontractée et utilise plein d'expressions réflexes.",
     lines: [
       {
         speaker: "小林",
@@ -381,8 +381,8 @@ export const unit41: CourseUnit = {
 
   keyPoints: [
     "好的 (d'accord) est la réponse universelle neutre. 好啊 (ouais !) est enthousiaste. Utilise 好的 au bureau, 好啊 avec les amis.",
-    "差不多 (à peu près) est omniprésent à Taiwan. Il permet de rester vague sans mentir et reflète la culture de la nuance.",
-    "慢慢來 (prends ton temps) reflète la philosophie décontractée de Taiwan. C'est l'anti-stress par excellence.",
+    "差不多 (à peu près) est omniprésent à Taïwan. Il permet de rester vague sans mentir et reflète la culture de la nuance.",
+    "慢慢來 (prends ton temps) reflète la philosophie décontractée de Taïwan. C'est l'anti-stress par excellence.",
     "聽不懂 et 可以說慢一點嗎 sont tes deux bouées de sauvetage en tant que débutant. Apprends-les par cœur.",
     "我知道了 (j'ai compris) vs 我知道 (je sais) : le 了 fait toute la différence entre humilité et arrogance.",
   ],

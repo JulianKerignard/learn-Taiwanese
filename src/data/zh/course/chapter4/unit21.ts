@@ -132,7 +132,7 @@ export const unit21: CourseUnit = {
           native: "太辣了！",
           romanization: "tài là le!",
           translation: "Trop épicé !",
-          content: "Réaction spontanée en mangeant. Les plats taiwanais peuvent être piquants.",
+          content: "Réaction spontanée en mangeant. Les plats taïwanais peuvent être piquants.",
         },
         {
           type: "example",
@@ -140,7 +140,7 @@ export const unit21: CourseUnit = {
           romanization: "tài rè le!",
           translation: "Il fait trop chaud !",
           content:
-            "Plainte universelle à Taiwan de mai à octobre. Vous direz cette phrase des centaines de fois.",
+            "Plainte universelle à Taïwan de mai à octobre. Vous direz cette phrase des centaines de fois.",
         },
         {
           type: "example",
@@ -148,7 +148,7 @@ export const unit21: CourseUnit = {
           romanization: "tài hǎochī le!",
           translation: "C'est trop bon ! / C'est délicieux !",
           content:
-            "Compliment culinaire très naturel. Les Taiwanais adorent entendre un étranger dire 太好吃了 devant leur nourriture.",
+            "Compliment culinaire très naturel. Les Taïwanais adorent entendre un étranger dire 太好吃了 devant leur nourriture.",
         },
         {
           type: "example",
@@ -183,13 +183,13 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "台灣的珍珠奶茶太好喝了",
           romanization: "Táiwān de zhēnzhū nǎichá tài hǎohē le",
-          translation: "Le bubble tea de Taiwan est vraiment délicieux",
+          translation: "Le bubble tea de Taïwan est vraiment délicieux",
           content: "太好喝了 = tellement bon à boire. Compliment typique.",
         },
         {
           type: "tip",
           content:
-            "太...了 est votre couteau suisse expressif. À Taiwan, utilisez-le généreusement : 太好吃了 devant la nourriture, 太好了 quand on vous annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
+            "太...了 est votre couteau suisse expressif. À Taïwan, utilisez-le généreusement : 太好吃了 devant la nourriture, 太好了 quand on vous annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
         },
       ],
     },
@@ -243,7 +243,7 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "我在台灣住了兩年了",
           romanization: "wǒ zài Táiwān zhù le liǎng nián le",
-          translation: "J'habite à Taiwan depuis deux ans",
+          translation: "J'habite à Taïwan depuis deux ans",
           content:
             "了₁ marque la durée accomplie. 了₂ signale que c'est la situation actuelle.",
         },
@@ -324,13 +324,13 @@ export const unit21: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul vit à Taiwan depuis quelques mois. Il discute avec son amie 小美 (Xiǎo Měi) des changements dans sa vie depuis son arrivée.",
+      "Paul vit à Taïwan depuis quelques mois. Il discute avec son amie 小美 (Xiǎo Měi) des changements dans sa vie depuis son arrivée.",
     lines: [
       {
         speaker: "小美",
         native: "Paul，你來台灣多久了？",
         romanization: "Paul, nǐ lái Táiwān duōjiǔ le?",
-        french: "Paul, ça fait combien de temps que tu es à Taiwan ?",
+        french: "Paul, ça fait combien de temps que tu es à Taïwan ?",
         note: "多久了 = depuis combien de temps (了₂ = situation en cours).",
       },
       {
@@ -353,7 +353,7 @@ export const unit21: CourseUnit = {
         romanization:
           "wǒ yuèláiyuè xǐhuān Táiwān de shíwù le, xiànzài tài là de wǒ yě gǎn chī le!",
         french:
-          "J'aime de plus en plus la nourriture taiwanaise, maintenant j'ose même manger ce qui est très épicé !",
+          "J'aime de plus en plus la nourriture taïwanaise, maintenant j'ose même manger ce qui est très épicé !",
         note: "越來越...了 = de plus en plus (changement progressif). 敢吃了 = j'ose manger maintenant (changement).",
       },
       {
@@ -370,7 +370,7 @@ export const unit21: CourseUnit = {
         native: "謝謝！可是我不習慣台灣的天氣，太熱了！",
         romanization: "xièxie! kěshì wǒ bù xíguàn Táiwān de tiānqì, tài rè le!",
         french:
-          "Merci ! Mais je ne suis pas habitué au climat taiwanais, il fait trop chaud !",
+          "Merci ! Mais je ne suis pas habitué au climat taïwanais, il fait trop chaud !",
         note: "太熱了 = 太...了 pattern exclamatif.",
       },
     ],
@@ -598,7 +598,7 @@ export const unit21: CourseUnit = {
     {
       id: "unit-21-ex6",
       type: "translate",
-      question: "Comment dit-on « J'habite à Taiwan depuis deux ans » ?",
+      question: "Comment dit-on « J'habite à Taïwan depuis deux ans » ?",
       correctAnswer: "我在台灣住了兩年了",
       options: [
         "我在台灣住了兩年了",

@@ -119,8 +119,8 @@ export const tonePairs: TonePair[] = [
     { native: "洗手", romanization: "xǐshǒu", reading: "ㄒㄧˇ ㄕㄡˇ", french: "Se laver les mains", english: "Wash hands" },
     { native: "幾點", romanization: "jǐdiǎn", reading: "ㄐㄧˇ ㄉㄧㄢˇ", french: "Quelle heure", english: "What time" },
   ],
-    "When two tone 3 syllables are together, the first becomes tone 2: nǐhǎo → niháo",
-    "Quand deux syllabes au ton 3 se suivent, la premiere passe au ton 2 : nǐhǎo → niháo",
+    "When two tone 3 syllables are together, the first becomes tone 2: nǐhǎo → níhǎo",
+    "Quand deux syllabes au ton 3 se suivent, la première passe au ton 2 : nǐhǎo → níhǎo",
   ),
   makePair(3, 4, [
     { native: "比較", romanization: "bǐjiào", reading: "ㄅㄧˇ ㄐㄧㄠˋ", french: "Comparer", english: "Compare" },

@@ -7,7 +7,7 @@ export const unit81: CourseUnit = {
   titleNative: "外表與服裝",
   chapter: 4,
   description:
-    "Décrire l'apparence physique de quelqu'un avec 他長得很..., le vocabulaire des vêtements et des couleurs, et faire du shopping aux marchés de 五分埔. Attention : commenter le physique est normal à Taiwan !",
+    "Décrire l'apparence physique de quelqu'un avec 他長得很..., le vocabulaire des vêtements et des couleurs, et faire du shopping aux marchés de 五分埔. Attention : commenter le physique est normal à Taïwan !",
   icon: "穿",
 
   sections: [
@@ -55,7 +55,7 @@ export const unit81: CourseUnit = {
         {
           type: "warning",
           content:
-            "IMPORTANT culturel : à Taiwan, commenter le physique de quelqu'un n'est PAS impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand) — c'est considéré comme une observation amicale, pas une critique. Ne soyez pas offensé !",
+            "IMPORTANT culturel : à Taïwan, commenter le physique de quelqu'un n'est PAS impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand) — c'est considéré comme une observation amicale, pas une critique. Ne soyez pas offensé !",
         },
         {
           type: "tip",
@@ -132,7 +132,7 @@ export const unit81: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand on fait du shopping de vêtements à Taiwan, quelques phrases sont indispensables : 試穿 (shìchuān, essayer un vêtement), 合適 (héshì, convenir/aller bien), 大小 (dàxiǎo, taille). Les tailles suivent le système international : S, M, L, XL, ou les tailles asiatiques (plus petites qu'en Europe !).",
+            "Quand on fait du shopping de vêtements à Taïwan, quelques phrases sont indispensables : 試穿 (shìchuān, essayer un vêtement), 合適 (héshì, convenir/aller bien), 大小 (dàxiǎo, taille). Les tailles suivent le système international : S, M, L, XL, ou les tailles asiatiques (plus petites qu'en Europe !).",
         },
         {
           type: "example",
@@ -232,7 +232,7 @@ export const unit81: CourseUnit = {
     "Classificateurs vêtements : 件 (hauts), 條 (pantalons/jupes), 雙 (chaussures), 頂 (chapeaux).",
     "Couleurs : 紅 (rouge), 藍 (bleu), 綠 (vert), 白 (blanc), 黑 (noir), 黃 (jaune).",
     "試穿 = essayer un vêtement, 合適 = aller bien. 有沒有大一點的？ = avez-vous un peu plus grand ?",
-    "Commenter le physique est NORMAL à Taiwan — ce n'est pas considéré comme impoli.",
+    "Commenter le physique est NORMAL à Taïwan — ce n'est pas considéré comme impoli.",
   ],
 
   vocabulary: [
@@ -389,7 +389,7 @@ export const unit81: CourseUnit = {
       example: {
         sentence: "紅色是台灣人最喜歡的顏色。",
         romanization: "hóngsè shì Táiwān rén zuì xǐhuan de yánsè.",
-        translation: "Le rouge est la couleur préférée des Taiwanais.",
+        translation: "Le rouge est la couleur préférée des Taïwanais.",
       },
     },
     {
@@ -422,7 +422,7 @@ export const unit81: CourseUnit = {
     {
       id: "unit-81-ex1",
       type: "comprehension",
-      question: "Pourquoi est-ce que commenter le physique de quelqu'un est normal à Taiwan ?",
+      question: "Pourquoi est-ce que commenter le physique de quelqu'un est normal à Taïwan ?",
       correctAnswer: "C'est considéré comme une observation amicale, pas une critique",
       options: [
         "C'est considéré comme une observation amicale, pas une critique",
@@ -483,8 +483,8 @@ export const unit81: CourseUnit = {
       options: ["紅", "藍", "白", "黑"],
       optionsHint: ["hóng", "lán", "bái", "hēi"],
       optionsReading: ["ㄏㄨㄥˊ", "ㄌㄢˊ", "ㄅㄞˊ", "ㄏㄟ"],
-      hint: "La couleur porte-bonheur en Chine et à Taiwan.",
-      hintReading: "La couleur porte-bonheur en Chine et à Taiwan.",
+      hint: "La couleur porte-bonheur en Chine et à Taïwan.",
+      hintReading: "La couleur porte-bonheur en Chine et à Taïwan.",
     },
     {
       id: "unit-81-ex6",

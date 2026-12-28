@@ -7,7 +7,7 @@ export const unit63: CourseUnit = {
   titleNative: "身體部位",
   chapter: 2,
   description:
-    "Nommer les parties du corps, décrire des douleurs et des sensations physiques. Apprendre les structures 用+partie du corps+verbe et 我的+partie du corps+adjectif, et découvrir la médecine traditionnelle chinoise et la culture du massage à Taiwan.",
+    "Nommer les parties du corps, décrire des douleurs et des sensations physiques. Apprendre les structures 用+partie du corps+verbe et 我的+partie du corps+adjectif, et découvrir la médecine traditionnelle chinoise et la culture du massage à Taïwan.",
   icon: "身",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit63: CourseUnit = {
           romanization: "tóu, liǎn, yǎnjīng",
           translation: "Tête, visage, yeux",
           content:
-            "頭 (tóu) désigne la tête. C'est aussi un caractère très productif : 頭痛 (tóutòng, mal de tête), 頭髮 (tóufǎ, cheveux). 臉 (liǎn) est le visage. 眼睛 (yǎnjīng) désigne les yeux. À Taiwan, on dit souvent 你的眼睛很漂亮 (tes yeux sont très beaux) comme compliment.",
+            "頭 (tóu) désigne la tête. C'est aussi un caractère très productif : 頭痛 (tóutòng, mal de tête), 頭髮 (tóufǎ, cheveux). 臉 (liǎn) est le visage. 眼睛 (yǎnjīng) désigne les yeux. À Taïwan, on dit souvent 你的眼睛很漂亮 (tes yeux sont très beaux) comme compliment.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit63: CourseUnit = {
           romanization: "shǒu, jiǎo, dùzi",
           translation: "Main, pied/jambe, ventre",
           content:
-            "手 (shǒu) = main. 腳 (jiǎo) = pied, mais aussi jambe en usage courant à Taiwan. 肚子 (dùzi) = ventre. Les expressions courantes incluent : 手很冷 (les mains sont froides), 腳很痠 (les pieds sont endoloris), 肚子餓 (avoir faim, littéralement « ventre affamé »).",
+            "手 (shǒu) = main. 腳 (jiǎo) = pied, mais aussi jambe en usage courant à Taïwan. 肚子 (dùzi) = ventre. Les expressions courantes incluent : 手很冷 (les mains sont froides), 腳很痠 (les pieds sont endoloris), 肚子餓 (avoir faim, littéralement « ventre affamé »).",
         },
         {
           type: "example",
@@ -106,7 +106,7 @@ export const unit63: CourseUnit = {
           romanization: "wǒ de yáchǐ tòng, wǒ yào qù kàn yīshēng.",
           translation: "J'ai mal aux dents, je dois aller voir le médecin.",
           content:
-            "看醫生 (kàn yīshēng) signifie littéralement « voir le médecin » — c'est l'expression standard pour aller chez le médecin. 看牙醫 (kàn yáyī) = aller chez le dentiste. À Taiwan, les soins médicaux sont très accessibles grâce au système de santé national (健保, jiànbǎo).",
+            "看醫生 (kàn yīshēng) signifie littéralement « voir le médecin » — c'est l'expression standard pour aller chez le médecin. 看牙醫 (kàn yáyī) = aller chez le dentiste. À Taïwan, les soins médicaux sont très accessibles grâce au système de santé national (健保, jiànbǎo).",
         },
         {
           type: "comparison",
@@ -116,18 +116,18 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Chez le médecin à Taiwan, vous entendrez souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Répondez simplement : 我的 + partie du corps + 痛/不舒服. Cette phrase peut littéralement vous sauver la vie !",
+            "Chez le médecin à Taïwan, vous entendrez souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Répondez simplement : 我的 + partie du corps + 痛/不舒服. Cette phrase peut littéralement vous sauver la vie !",
         },
       ],
     },
     {
-      title: "Médecine traditionnelle et culture du massage à Taiwan",
+      title: "Médecine traditionnelle et culture du massage à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La médecine traditionnelle chinoise (中醫, zhōngyī) est très présente dans la vie quotidienne à Taiwan. Contrairement à de nombreux pays où la médecine traditionnelle est marginale, à Taiwan elle coexiste harmonieusement avec la médecine occidentale (西醫, xīyī). Les Taiwanais consultent souvent les deux selon le type de problème. Pour un rhume ou de la fatigue, beaucoup préfèrent le 中醫.",
+            "La médecine traditionnelle chinoise (中醫, zhōngyī) est très présente dans la vie quotidienne à Taïwan. Contrairement à de nombreux pays où la médecine traditionnelle est marginale, à Taïwan elle coexiste harmonieusement avec la médecine occidentale (西醫, xīyī). Les Taïwanais consultent souvent les deux selon le type de problème. Pour un rhume ou de la fatigue, beaucoup préfèrent le 中醫.",
         },
         {
           type: "example",
@@ -136,7 +136,7 @@ export const unit63: CourseUnit = {
           translation:
             "Je suis allé voir un médecin traditionnel, il m'a fait de l'acupuncture.",
           content:
-            "針灸 (zhēnjiǔ) = acupuncture. C'est l'une des pratiques les plus connues de la médecine chinoise. Le médecin place de fines aiguilles (針, zhēn) sur des points précis du corps pour rééquilibrer le flux d'énergie (氣, qì). À Taiwan, l'acupuncture est couverte par l'assurance santé nationale.",
+            "針灸 (zhēnjiǔ) = acupuncture. C'est l'une des pratiques les plus connues de la médecine chinoise. Le médecin place de fines aiguilles (針, zhēn) sur des points précis du corps pour rééquilibrer le flux d'énergie (氣, qì). À Taïwan, l'acupuncture est couverte par l'assurance santé nationale.",
         },
         {
           type: "example",
@@ -144,7 +144,7 @@ export const unit63: CourseUnit = {
           romanization: "wǒ qù ànmó, jiānbǎng hěn suān.",
           translation: "Je vais me faire masser, mes épaules sont endolories.",
           content:
-            "按摩 (ànmó) = massage. La culture du massage est omniprésente à Taiwan. On trouve des salons de massage partout : massages des pieds (腳底按摩, jiǎodǐ ànmó), massages du corps entier, et même des massages en plein air dans les marchés de nuit. Les massages des pieds sont une spécialité taiwanaise — douloureux mais efficaces !",
+            "按摩 (ànmó) = massage. La culture du massage est omniprésente à Taïwan. On trouve des salons de massage partout : massages des pieds (腳底按摩, jiǎodǐ ànmó), massages du corps entier, et même des massages en plein air dans les marchés de nuit. Les massages des pieds sont une spécialité taïwanaise — douloureux mais efficaces !",
         },
         {
           type: "text",
@@ -154,7 +154,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous visitez Taiwan, essayez un massage des pieds (腳底按摩). C'est une expérience incontournable ! Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux — les Taiwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace) ! Préparez-vous à crier un peu.",
+            "Si vous visitez Taïwan, essayez un massage des pieds (腳底按摩). C'est une expérience incontournable ! Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux — les Taïwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace) ! Préparez-vous à crier un peu.",
         },
       ],
     },
@@ -230,7 +230,7 @@ export const unit63: CourseUnit = {
     "用 + partie du corps + verbe pour décrire une action — 用手寫字 (écrire avec la main)",
     "我的 + partie du corps + 痛/不舒服 pour exprimer une douleur — 我的頭很痛 (j'ai mal à la tête)",
     "Chez le médecin : 哪裡不舒服？ (qu'est-ce qui ne va pas ?) — la question essentielle à comprendre",
-    "La médecine traditionnelle (中醫) et le massage (按摩) font partie intégrante de la culture taiwanaise",
+    "La médecine traditionnelle (中醫) et le massage (按摩) font partie intégrante de la culture taïwanaise",
   ],
 
   vocabulary: [
@@ -472,9 +472,9 @@ export const unit63: CourseUnit = {
         "La médecine traditionnelle chinoise, qui utilise l'acupuncture, les plantes et le massage",
       options: [
         "La médecine traditionnelle chinoise, qui utilise l'acupuncture, les plantes et le massage",
-        "La médecine occidentale pratiquée à Taiwan",
+        "La médecine occidentale pratiquée à Taïwan",
         "Un type de gymnastique chinoise",
-        "Un hôpital spécialisé pour les étrangers à Taiwan",
+        "Un hôpital spécialisé pour les étrangers à Taïwan",
       ],
     },
     {
@@ -503,13 +503,13 @@ export const unit63: CourseUnit = {
       id: "unit-63-ex8",
       type: "comprehension",
       question:
-        "Pourquoi les Taiwanais disent-ils 痛才有效 à propos du massage des pieds ?",
+        "Pourquoi les Taïwanais disent-ils 痛才有效 à propos du massage des pieds ?",
       correctAnswer:
         "Parce qu'ils croient que la douleur pendant le massage signifie que le traitement fonctionne",
       options: [
         "Parce qu'ils croient que la douleur pendant le massage signifie que le traitement fonctionne",
         "Parce que le massage des pieds est gratuit quand il fait mal",
-        "Parce que c'est une blague taiwanaise sans signification réelle",
+        "Parce que c'est une blague taïwanaise sans signification réelle",
         "Parce que les pieds ne sont pas sensibles à la douleur",
       ],
     },

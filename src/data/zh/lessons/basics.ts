@@ -62,12 +62,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Troisième bonne nouvelle — et elle est de taille si vous venez à Taiwan : les Taiwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue. Ce n'est pas partout le cas dans le monde, et c'est un atout immense pour votre apprentissage. À Taiwan, vous n'avez pas peur de vous tromper — on vous félicite d'essayer.",
+          "Troisième bonne nouvelle — et elle est de taille si vous venez à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue. Ce n'est pas partout le cas dans le monde, et c'est un atout immense pour votre apprentissage. À Taïwan, vous n'avez pas peur de vous tromper — on vous félicite d'essayer.",
       },
       {
         type: "warning",
         content:
-          "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taiwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
+          "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
       },
     ],
   },
@@ -78,7 +78,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Taiwan est l'un des rares endroits au monde où l'on utilise encore les caractères traditionnels (繁體字, fántǐzì). La Chine continentale a adopté les caractères simplifiés (簡體字, jiǎntǐzì) dans les années 1950-1960 sous Mao Zedong, dans le but de lutter contre l'analphabétisme en rendant l'écriture plus accessible. Taiwan, Hongkong et Macao ont conservé la forme originale des caractères — celle qui existe depuis des siècles. Pour les Taiwanais, les caractères traditionnels ne sont pas une relique du passé : ils sont un héritage culturel vivant, une source de fierté nationale, et un lien direct avec des millénaires de littérature, de philosophie et d'histoire chinoise.",
+          "Taïwan est l'un des rares endroits au monde où l'on utilise encore les caractères traditionnels (繁體字, fántǐzì). La Chine continentale a adopté les caractères simplifiés (簡體字, jiǎntǐzì) dans les années 1950-1960 sous Mao Zedong, dans le but de lutter contre l'analphabétisme en rendant l'écriture plus accessible. Taïwan, Hongkong et Macao ont conservé la forme originale des caractères — celle qui existe depuis des siècles. Pour les Taïwanais, les caractères traditionnels ne sont pas une relique du passé : ils sont un héritage culturel vivant, une source de fierté nationale, et un lien direct avec des millénaires de littérature, de philosophie et d'histoire chinoise.",
       },
       {
         type: "comparison",
@@ -151,7 +151,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le mandarin est une langue tonale. Cela signifie que la hauteur et la direction de votre voix quand vous prononcez une syllabe changent le sens du mot. Le français utilise aussi l'intonation — vous montez la voix pour poser une question, par exemple — mais cette intonation n'est jamais distinctive : « table » reste « table » que vous le disiez sur un ton montant ou descendant. En mandarin, la même syllabe « ma » prononcée avec quatre hauteurs de voix différentes donne quatre mots complètement différents. Ce concept est déroutant au début, mais il est absolument fondamental. Ne faites pas l'erreur de négliger les tons en vous disant « on me comprendra quand même grâce au contexte ». Les Taiwanais sont patients, mais si vous dites mǎ (cheval) au lieu de mā (maman), la confusion peut être réelle — et parfois comique.",
+          "Le mandarin est une langue tonale. Cela signifie que la hauteur et la direction de votre voix quand vous prononcez une syllabe changent le sens du mot. Le français utilise aussi l'intonation — vous montez la voix pour poser une question, par exemple — mais cette intonation n'est jamais distinctive : « table » reste « table » que vous le disiez sur un ton montant ou descendant. En mandarin, la même syllabe « ma » prononcée avec quatre hauteurs de voix différentes donne quatre mots complètement différents. Ce concept est déroutant au début, mais il est absolument fondamental. Ne faites pas l'erreur de négliger les tons en vous disant « on me comprendra quand même grâce au contexte ». Les Taïwanais sont patients, mais si vous dites mǎ (cheval) au lieu de mā (maman), la confusion peut être réelle — et parfois comique.",
       },
       {
         type: "text",
@@ -249,7 +249,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Ne cherchez pas la perfection tonale dès le premier jour. Les Taiwanais comprennent le contexte et sont habitués aux accents étrangers. Mais ne renoncez jamais à travailler vos tons — plus ils seront précis, plus on vous comprendra sans effort, et plus vous comprendrez les autres. C'est un investissement qui rapporte de façon exponentielle.",
+          "Ne cherchez pas la perfection tonale dès le premier jour. Les Taïwanais comprennent le contexte et sont habitués aux accents étrangers. Mais ne renoncez jamais à travailler vos tons — plus ils seront précis, plus on vous comprendra sans effort, et plus vous comprendrez les autres. C'est un investissement qui rapporte de façon exponentielle.",
       },
     ],
   },
@@ -275,12 +275,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le Zhuyin (注音, zhùyīn), aussi appelé Bopomofo (ㄅㄆㄇㄈ, d'après les quatre premiers symboles), est le système phonétique utilisé à Taiwan. Créé en 1913 et officiellement adopté en 1918, il utilise 37 symboles (plus 4 marques tonales) pour représenter tous les sons du mandarin. Les enfants taiwanais apprennent le Zhuyin en première année d'école primaire, avant de lire les caractères. À Taiwan, les claviers de téléphone et d'ordinateur proposent le Zhuyin comme méthode de saisie principale. Vous le verrez partout : dans les livres pour enfants (annoté à côté des caractères), sur les claviers, dans les dictionnaires taiwanais.",
+          "Le Zhuyin (注音, zhùyīn), aussi appelé Bopomofo (ㄅㄆㄇㄈ, d'après les quatre premiers symboles), est le système phonétique utilisé à Taïwan. Créé en 1913 et officiellement adopté en 1918, il utilise 37 symboles (plus 4 marques tonales) pour représenter tous les sons du mandarin. Les enfants taïwanais apprennent le Zhuyin en première année d'école primaire, avant de lire les caractères. À Taïwan, les claviers de téléphone et d'ordinateur proposent le Zhuyin comme méthode de saisie principale. Vous le verrez partout : dans les livres pour enfants (annoté à côté des caractères), sur les claviers, dans les dictionnaires taïwanais.",
       },
       {
         type: "comparison",
         content:
-          "Pourquoi les Taiwanais préfèrent le Zhuyin au Pinyin : (1) il évite les confusions avec la prononciation anglaise ou française — chaque symbole a un son unique et non ambigu ; (2) il force à penser en termes de sons chinois plutôt qu'en termes de correspondances latines ; (3) c'est un marqueur culturel identitaire qui distingue Taiwan de la Chine continentale ; (4) les études montrent que les enfants qui apprennent le Zhuyin développent une meilleure conscience phonétique du mandarin que ceux qui utilisent le Pinyin.",
+          "Pourquoi les Taïwanais préfèrent le Zhuyin au Pinyin : (1) il évite les confusions avec la prononciation anglaise ou française — chaque symbole a un son unique et non ambigu ; (2) il force à penser en termes de sons chinois plutôt qu'en termes de correspondances latines ; (3) c'est un marqueur culturel identitaire qui distingue Taïwan de la Chine continentale ; (4) les études montrent que les enfants qui apprennent le Zhuyin développent une meilleure conscience phonétique du mandarin que ceux qui utilisent le Pinyin.",
       },
       {
         type: "text",
@@ -290,12 +290,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Conseil stratégique : commencez par le Pinyin, c'est plus rapide pour un francophone et vous pourrez chercher des mots, taper sur votre téléphone et lire les panneaux romanisés à Taiwan dès le premier jour. Mais apprenez le Zhuyin en parallèle, progressivement. Quand vous chercherez un mot dans un dictionnaire taiwanais, quand vous utiliserez des applications locales, ou quand un Taiwanais essaiera de vous montrer la prononciation d'un caractère, le Zhuyin sera omniprésent.",
+          "Conseil stratégique : commencez par le Pinyin, c'est plus rapide pour un francophone et vous pourrez chercher des mots, taper sur votre téléphone et lire les panneaux romanisés à Taïwan dès le premier jour. Mais apprenez le Zhuyin en parallèle, progressivement. Quand vous chercherez un mot dans un dictionnaire taïwanais, quand vous utiliserez des applications locales, ou quand un Taïwanais essaiera de vous montrer la prononciation d'un caractère, le Zhuyin sera omniprésent.",
       },
       {
         type: "tip",
         content:
-          "Un outil précieux : sur votre téléphone, activez le clavier Zhuyin en plus du Pinyin. Même si vous tapez en Pinyin au début, avoir le clavier Zhuyin vous exposera aux symboles et vous permettra de les apprendre passivement. Beaucoup d'expatriés à Taiwan finissent par passer au clavier Zhuyin après quelques mois car il est plus rapide une fois maîtrisé.",
+          "Un outil précieux : sur votre téléphone, activez le clavier Zhuyin en plus du Pinyin. Même si vous tapez en Pinyin au début, avoir le clavier Zhuyin vous exposera aux symboles et vous permettra de les apprendre passivement. Beaucoup d'expatriés à Taïwan finissent par passer au clavier Zhuyin après quelques mois car il est plus rapide une fois maîtrisé.",
       },
     ],
   },
@@ -306,12 +306,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Vous êtes à Taiwan depuis quelques heures. Vous êtes dans un café, au marché, ou dans une librairie. Quelqu'un vous regarde avec curiosité — vous êtes visiblement étranger. Comment engager une conversation de base ? Voici le script pas à pas de votre toute première interaction en mandarin, expliquée mot par mot. L'objectif n'est pas la perfection — c'est d'oser, de communiquer, et de poser les premières briques. Chaque phrase est décomposée pour que vous compreniez non seulement QUOI dire, mais POURQUOI on le dit ainsi.",
+          "Vous êtes à Taïwan depuis quelques heures. Vous êtes dans un café, au marché, ou dans une librairie. Quelqu'un vous regarde avec curiosité — vous êtes visiblement étranger. Comment engager une conversation de base ? Voici le script pas à pas de votre toute première interaction en mandarin, expliquée mot par mot. L'objectif n'est pas la perfection — c'est d'oser, de communiquer, et de poser les premières briques. Chaque phrase est décomposée pour que vous compreniez non seulement QUOI dire, mais POURQUOI on le dit ainsi.",
       },
       {
         type: "text",
         content:
-          "Étape 1 — Saluer. La salutation la plus connue est 你好 (nǐ hǎo), littéralement « tu bien ». C'est un salut neutre, assez formel, qui fonctionne dans toutes les situations. Mais voici une information que la plupart des manuels ne vous donnent pas : les Taiwanais n'utilisent presque jamais 你好 entre eux dans la vie quotidienne. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à l'anglais « hi »), ou simplement un sourire et un hochement de tête. 你好 est réservé aux situations formelles (rencontrer le patron de son conjoint, parler au téléphone à un inconnu, etc.) ou aux premières rencontres. En tant qu'étranger débutant, utilisez-le — c'est toujours correct et poli. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
+          "Étape 1 — Saluer. La salutation la plus connue est 你好 (nǐ hǎo), littéralement « tu bien ». C'est un salut neutre, assez formel, qui fonctionne dans toutes les situations. Mais voici une information que la plupart des manuels ne vous donnent pas : les Taïwanais n'utilisent presque jamais 你好 entre eux dans la vie quotidienne. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à l'anglais « hi »), ou simplement un sourire et un hochement de tête. 你好 est réservé aux situations formelles (rencontrer le patron de son conjoint, parler au téléphone à un inconnu, etc.) ou aux premières rencontres. En tant qu'étranger débutant, utilisez-le — c'est toujours correct et poli. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
       },
       {
         type: "example",
@@ -332,7 +332,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Étape 2 — Se présenter. Pour dire votre nom : 我叫 (wǒ jiào) + votre nom. 我 = je, 叫 = s'appeler. C'est aussi simple que « je m'appelle ». Si votre nom est Julian : 我叫朱利安 (Wǒ jiào Zhūlì'ān). Pour dire votre nationalité : 我是法國人 (Wǒ shì Fǎguó rén). 我 = je, 是 = être, 法國 = France, 人 = personne. Littéralement : « je suis France personne ». Cette structure PAYS + 人 fonctionne pour toutes les nationalités : 美國人 (Měiguó rén, Américain), 日本人 (Rìběn rén, Japonais), 台灣人 (Táiwān rén, Taiwanais).",
+          "Étape 2 — Se présenter. Pour dire votre nom : 我叫 (wǒ jiào) + votre nom. 我 = je, 叫 = s'appeler. C'est aussi simple que « je m'appelle ». Si votre nom est Julian : 我叫朱利安 (Wǒ jiào Zhūlì'ān). Pour dire votre nationalité : 我是法國人 (Wǒ shì Fǎguó rén). 我 = je, 是 = être, 法國 = France, 人 = personne. Littéralement : « je suis France personne ». Cette structure PAYS + 人 fonctionne pour toutes les nationalités : 美國人 (Měiguó rén, Américain), 日本人 (Rìběn rén, Japonais), 台灣人 (Táiwān rén, Taïwanais).",
       },
       {
         type: "example",
@@ -351,7 +351,7 @@ const sections: CourseSection[] = [
         content: "Relancer la conversation",
         native: "你呢？你是台灣人嗎？",
         romanization: "Nǐ ne? Nǐ shì Táiwān rén ma?",
-        translation: "Et toi ? Tu es Taiwanais(e) ?",
+        translation: "Et toi ? Tu es Taïwanais(e) ?",
       },
       {
         type: "example",
@@ -373,17 +373,17 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taiwan. Les Taiwanais ne se demandent pas « comment vas-tu ? » comme salutation automatique. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. En tant que salutation de base, préférez simplement 你好 ou même 嗨.",
+          "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Les Taïwanais ne se demandent pas « comment vas-tu ? » comme salutation automatique. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. En tant que salutation de base, préférez simplement 你好 ou même 嗨.",
       },
       {
         type: "tip",
         content:
-          "À Taiwan, la façon la plus courante de « saluer » quelqu'un de familier est de commenter ce qu'il fait : 你要去哪裡？(Nǐ yào qù nǎlǐ? — Tu vas où ?) ou 吃飽了嗎？(Chī bǎo le ma? — Tu as mangé ?). Ces questions ne demandent pas une réponse précise — ce sont des formules sociales, l'équivalent de « ça va ? » en français. Répondez vaguement et souriez.",
+          "À Taïwan, la façon la plus courante de « saluer » quelqu'un de familier est de commenter ce qu'il fait : 你要去哪裡？(Nǐ yào qù nǎlǐ? — Tu vas où ?) ou 吃飽了嗎？(Chī bǎo le ma? — Tu as mangé ?). Ces questions ne demandent pas une réponse précise — ce sont des formules sociales, l'équivalent de « ça va ? » en français. Répondez vaguement et souriez.",
       },
       {
         type: "tip",
         content:
-          "N'ayez pas peur de mélanger chinois et anglais au début. Les Taiwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
+          "N'ayez pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
       },
     ],
   },
@@ -395,7 +395,7 @@ const basicsLesson: Lesson = {
   title: "Les bases",
   titleNative: "基礎",
   description:
-    "Apprenez les salutations essentielles, les pronoms et les nombres en chinois mandarin taiwanais.",
+    "Apprenez les salutations essentielles, les pronoms et les nombres en chinois mandarin taïwanais.",
   icon: "好",
   category: "basics",
   order: 1,
@@ -587,7 +587,7 @@ const basicsLesson: Lesson = {
       french: "Comment vas-tu ?",
       english: "How are you?",
       context:
-        "Salutation courante, mais moins utilisée entre amis à Taiwan qu'en Occident.",
+        "Salutation courante, mais moins utilisée entre amis à Taïwan qu'en Occident.",
     },
     {
       native: "很好，謝謝！",
@@ -643,9 +643,9 @@ const basicsLesson: Lesson = {
   ],
   culturalNotes: [
     "Le mandarin a 4 tons plus un ton neutre. Confondre les tons peut changer complètement le sens d'un mot : mā (媽 maman), má (麻 chanvre), mǎ (馬 cheval), mà (罵 insulter).",
-    "À Taiwan, on utilise le zhuyin (bopomofo ㄅㄆㄇㄈ) plutôt que le pinyin pour apprendre la prononciation. Le zhuyin est enseigné dès l'école primaire.",
-    "Les Taiwanais se saluent souvent par 吃飽了嗎？(Chī bǎo le ma? - Tu as mangé ?) plutôt que 你好嗎？. C'est une marque d'attention, pas une vraie question sur votre repas.",
-    "À Taiwan, on utilise les caractères traditionnels (繁體字) et non les caractères simplifiés (簡體字) utilisés en Chine continentale.",
+    "À Taïwan, on utilise le zhuyin (bopomofo ㄅㄆㄇㄈ) plutôt que le pinyin pour apprendre la prononciation. Le zhuyin est enseigné dès l'école primaire.",
+    "Les Taïwanais se saluent souvent par 吃飽了嗎？(Chī bǎo le ma? - Tu as mangé ?) plutôt que 你好嗎？. C'est une marque d'attention, pas une vraie question sur votre repas.",
+    "À Taïwan, on utilise les caractères traditionnels (繁體字) et non les caractères simplifiés (簡體字) utilisés en Chine continentale.",
     "Le chiffre 4 (四 sì) est considéré comme malchanceux car il se prononce comme 死 (sǐ, mourir). Le chiffre 8 (八 bā) est considéré comme chanceux.",
   ],
   quiz: [

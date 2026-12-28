@@ -9,7 +9,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le Nouvel An chinois (過年, guònián ou 春節, chūnjié) est LA fête la plus importante de l'année à Taiwan — et de loin. C'est l'équivalent de Noël, du Nouvel An et de Thanksgiving combinés. La date change chaque année (entre fin janvier et mi-février) car elle suit le calendrier lunaire. Les préparatifs commencent des semaines à l'avance : grand ménage (大掃除, dà sǎochú — on nettoie pour chasser les mauvais esprits), shopping (acheter des vêtements neufs, idéalement rouges), et préparation des plats traditionnels. Les jours précédant le Nouvel An, Taiwan se vide : des millions de personnes rentrent dans leur ville natale (返鄉, fǎnxiāng) pour le réveillon en famille, créant le plus grand mouvement de population de l'année.",
+          "Le Nouvel An chinois (過年, guònián ou 春節, chūnjié) est LA fête la plus importante de l'année à Taïwan — et de loin. C'est l'équivalent de Noël, du Nouvel An et de Thanksgiving combinés. La date change chaque année (entre fin janvier et mi-février) car elle suit le calendrier lunaire. Les préparatifs commencent des semaines à l'avance : grand ménage (大掃除, dà sǎochú — on nettoie pour chasser les mauvais esprits), shopping (acheter des vêtements neufs, idéalement rouges), et préparation des plats traditionnels. Les jours précédant le Nouvel An, Taïwan se vide : des millions de personnes rentrent dans leur ville natale (返鄉, fǎnxiāng) pour le réveillon en famille, créant le plus grand mouvement de population de l'année.",
       },
       {
         type: "text",
@@ -27,7 +27,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La Fête de la Mi-Automne (中秋節, zhōngqiū jié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taiwan, le 中秋節 a une particularité unique : le BBQ (烤肉, kǎoròu) ! Cette tradition n'existe pas en Chine continentale — elle est née à Taiwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues. C'est festif, convivial, et très taiwanais.",
+          "La Fête de la Mi-Automne (中秋節, zhōngqiū jié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taïwan, le 中秋節 a une particularité unique : le BBQ (烤肉, kǎoròu) ! Cette tradition n'existe pas en Chine continentale — elle est née à Taïwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues. C'est festif, convivial, et très taïwanais.",
       },
       {
         type: "text",
@@ -37,7 +37,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Pendant le Nouvel An chinois, tout ferme : restaurants, magasins, transports. Préparez-vous en faisant des courses à l'avance. Les congés durent environ une semaine. C'est aussi la période la plus chère pour voyager. Si vous êtes invité au réveillon d'une famille taiwanaise, apportez des fruits de qualité, ne portez pas de blanc ou noir (couleurs de deuil), et préparez des 紅包 pour les enfants de la famille.",
+          "Pendant le Nouvel An chinois, tout ferme : restaurants, magasins, transports. Préparez-vous en faisant des courses à l'avance. Les congés durent environ une semaine. C'est aussi la période la plus chère pour voyager. Si vous êtes invité au réveillon d'une famille taïwanaise, apportez des fruits de qualité, ne portez pas de blanc ou noir (couleurs de deuil), et préparez des 紅包 pour les enfants de la famille.",
       },
     ],
   },
@@ -48,17 +48,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La religion à Taiwan est un mélange syncrétique fascinant de bouddhisme (佛教, fójiào), de taoïsme (道教, dàojiào) et de croyances populaires folkloriques (民間信仰, mínjiān xìnyǎng). La plupart des Taiwanais ne se considèrent pas comme strictement bouddhistes ou taoïstes — ils pratiquent un peu des deux, plus les traditions locales, sans contradiction aucune. Un même temple peut honorer des divinités bouddhistes, taoïstes et folkloriques sous le même toit. Cette tolérance religieuse est une caractéristique fondamentale de la culture taiwanaise. Environ 35% des Taiwanais pratiquent cette religion mixte, 35% sont bouddhistes, 33% taoïstes, et environ 5% sont chrétiens.",
+          "La religion à Taïwan est un mélange syncrétique fascinant de bouddhisme (佛教, fójiào), de taoïsme (道教, dàojiào) et de croyances populaires folkloriques (民間信仰, mínjiān xìnyǎng). La plupart des Taïwanais ne se considèrent pas comme strictement bouddhistes ou taoïstes — ils pratiquent un peu des deux, plus les traditions locales, sans contradiction aucune. Un même temple peut honorer des divinités bouddhistes, taoïstes et folkloriques sous le même toit. Cette tolérance religieuse est une caractéristique fondamentale de la culture taïwanaise. Environ 35% des Taïwanais pratiquent cette religion mixte, 35% sont bouddhistes, 33% taoïstes, et environ 5% sont chrétiens.",
       },
       {
         type: "text",
         content:
-          "La pratique religieuse la plus visible au quotidien est le 拜拜 (bàibài, prier / faire une offrande). Le 拜拜 consiste à brûler de l'encens (香, xiāng), à faire des offrandes de nourriture et de « ghost money » (紙錢, zhǐqián, papier-monnaie rituel), et à s'incliner devant les divinités. On fait le 拜拜 dans les temples, mais aussi devant le petit autel que beaucoup de familles et de commerces ont chez eux ou dans leur boutique. Les jours de 拜拜 importants sont le 1er et le 15e jour de chaque mois lunaire. Les offrandes typiques : fruits (surtout les pommes, les oranges et les ananas — 鳳梨, fènglí, dont le nom en taiwanais sonne comme « prospérité »), gâteaux, viande, et encens.",
+          "La pratique religieuse la plus visible au quotidien est le 拜拜 (bàibài, prier / faire une offrande). Le 拜拜 consiste à brûler de l'encens (香, xiāng), à faire des offrandes de nourriture et de « ghost money » (紙錢, zhǐqián, papier-monnaie rituel), et à s'incliner devant les divinités. On fait le 拜拜 dans les temples, mais aussi devant le petit autel que beaucoup de familles et de commerces ont chez eux ou dans leur boutique. Les jours de 拜拜 importants sont le 1er et le 15e jour de chaque mois lunaire. Les offrandes typiques : fruits (surtout les pommes, les oranges et les ananas — 鳳梨, fènglí, dont le nom en taïwanais sonne comme « prospérité »), gâteaux, viande, et encens.",
       },
       {
         type: "text",
         content:
-          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taiwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si vous n'êtes pas croyant, assister au passage de la procession est une expérience culturelle inoubliable : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin, et l'énergie collective des fidèles.",
+          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taïwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si vous n'êtes pas croyant, assister au passage de la procession est une expérience culturelle inoubliable : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin, et l'énergie collective des fidèles.",
       },
       {
         type: "example",
@@ -77,55 +77,55 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Règles de base dans un temple taiwanais : ne passez pas par la porte centrale (réservée aux dieux), entrez par la droite et sortez par la gauche. Ne pointez pas les statues du doigt. Ne photographiez pas sans permission. Habillez-vous décemment (pas de shorts trop courts ni de débardeurs). Si vous voulez brûler de l'encens, regardez d'abord comment font les autres et imitez-les — ou demandez poliment au gardien du temple.",
+          "Règles de base dans un temple taïwanais : ne passez pas par la porte centrale (réservée aux dieux), entrez par la droite et sortez par la gauche. Ne pointez pas les statues du doigt. Ne photographiez pas sans permission. Habillez-vous décemment (pas de shorts trop courts ni de débardeurs). Si vous voulez brûler de l'encens, regardez d'abord comment font les autres et imitez-les — ou demandez poliment au gardien du temple.",
       },
       {
         type: "tip",
         content:
-          "Même si vous n'êtes pas croyant, visiter les temples taiwanais est une expérience culturelle majeure. Les temples les plus emblématiques : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung — l'un des plus grands monastères bouddhistes du monde.",
+          "Même si vous n'êtes pas croyant, visiter les temples taïwanais est une expérience culturelle majeure. Les temples les plus emblématiques : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung — l'un des plus grands monastères bouddhistes du monde.",
       },
     ],
   },
   {
-    title: "Taiwan et la Chine continentale : les différences",
+    title: "Taïwan et la Chine continentale : les différences",
     type: "theory",
     content: [
       {
         type: "text",
         content:
-          "Bien que Taiwan et la Chine continentale partagent des racines culturelles et linguistiques communes, les différences sont profondes et touchent tous les aspects de la vie quotidienne. Comprendre ces différences est essentiel pour naviguer à Taiwan sans commettre de maladresses culturelles. La plus visible : l'écriture. Taiwan utilise les caractères traditionnels (繁體字, fántǐzì), la Chine les caractères simplifiés (簡體字, jiǎntǐzì). Exemple : « dragon » s'écrit 龍 à Taiwan et 龙 en Chine. « Écouter » s'écrit 聽 à Taiwan et 听 en Chine. Les Taiwanais sont fiers de leurs caractères traditionnels et considèrent la simplification comme une perte culturelle.",
+          "Bien que Taïwan et la Chine continentale partagent des racines culturelles et linguistiques communes, les différences sont profondes et touchent tous les aspects de la vie quotidienne. Comprendre ces différences est essentiel pour naviguer à Taïwan sans commettre de maladresses culturelles. La plus visible : l'écriture. Taïwan utilise les caractères traditionnels (繁體字, fántǐzì), la Chine les caractères simplifiés (簡體字, jiǎntǐzì). Exemple : « dragon » s'écrit 龍 à Taïwan et 龙 en Chine. « Écouter » s'écrit 聽 à Taïwan et 听 en Chine. Les Taïwanais sont fiers de leurs caractères traditionnels et considèrent la simplification comme une perte culturelle.",
       },
       {
         type: "comparison",
         content:
-          "Prononciation taiwanaise vs chinoise : Taiwan utilise le Zhuyin (ㄅㄆㄇㄈ), la Chine utilise le Pinyin. Le mandarin taiwanais a des prononciations distinctes : 垃圾 se dit « lèsè » à Taiwan et « lājī » en Chine. 和 se prononce souvent « hàn » à Taiwan et « hé » en Chine. Le mandarin taiwanais est généralement plus doux, plus lent, avec moins de rétroflexes (zh, ch, sh, r) prononcés. Le « erhua » (ajout de « r » en fin de syllabe) courant à Pékin est quasi absent à Taiwan.",
+          "Prononciation taïwanaise vs chinoise : Taïwan utilise le Zhuyin (ㄅㄆㄇㄈ), la Chine utilise le Pinyin. Le mandarin taïwanais a des prononciations distinctes : 垃圾 se dit « lèsè » à Taïwan et « lājī » en Chine. 和 se prononce souvent « hàn » à Taïwan et « hé » en Chine. Le mandarin taïwanais est généralement plus doux, plus lent, avec moins de rétroflexes (zh, ch, sh, r) prononcés. Le « erhua » (ajout de « r » en fin de syllabe) courant à Pékin est quasi absent à Taïwan.",
       },
       {
         type: "text",
         content:
-          "Au-delà de la langue, les différences culturelles et politiques sont majeures. Taiwan est une démocratie libérale depuis les années 1990, avec liberté de presse, d'expression et de réunion. La Chine est un état autoritaire à parti unique. Les Taiwanais ont accès à Internet sans restriction — Google, Facebook, YouTube, Instagram fonctionnent normalement. Le mariage homosexuel est légal à Taiwan depuis 2019 (une première en Asie). L'identité taiwanaise est un sujet sensible : de plus en plus de Taiwanais s'identifient comme « Taiwanais » plutôt que « Chinois », et cette distinction est importante pour eux.",
+          "Au-delà de la langue, les différences culturelles et politiques sont majeures. Taïwan est une démocratie libérale depuis les années 1990, avec liberté de presse, d'expression et de réunion. La Chine est un état autoritaire à parti unique. Les Taïwanais ont accès à Internet sans restriction — Google, Facebook, YouTube, Instagram fonctionnent normalement. Le mariage homosexuel est légal à Taïwan depuis 2019 (une première en Asie). L'identité taïwanaise est un sujet sensible : de plus en plus de Taïwanais s'identifient comme « Taïwanais » plutôt que « Chinois », et cette distinction est importante pour eux.",
       },
       {
         type: "text",
         content:
-          "Les différences culturelles du quotidien : les Taiwanais utilisent le yuan taiwanais (新台幣, Xīn Táibì, NT$) et non le yuan chinois (人民幣, Rénmínbì, RMB). Le système de paiement principal est les espèces et les cartes, pas WeChat Pay ou Alipay. On utilise LINE au lieu de WeChat. Le calendrier officiel à Taiwan suit l'ère de la République (民國, Mínguó) : 2025 correspond à l'an 114 de la République de Chine (中華民國, Zhōnghuá Mínguó). Vous verrez cette numérotation sur les documents officiels et les dates de péremption.",
+          "Les différences culturelles du quotidien : les Taïwanais utilisent le yuan taïwanais (新台幣, Xīn Táibì, NT$) et non le yuan chinois (人民幣, Rénmínbì, RMB). Le système de paiement principal est les espèces et les cartes, pas WeChat Pay ou Alipay. On utilise LINE au lieu de WeChat. Le calendrier officiel à Taïwan suit l'ère de la République (民國, Mínguó) : 2025 correspond à l'an 114 de la République de Chine (中華民國, Zhōnghuá Mínguó). Vous verrez cette numérotation sur les documents officiels et les dates de péremption.",
       },
       {
         type: "example",
-        content: "L'identité taiwanaise",
+        content: "L'identité taïwanaise",
         native: "我是台灣人。",
         romanization: "Wǒ shì Táiwān rén.",
-        translation: "Je suis Taiwanais(e).",
+        translation: "Je suis Taïwanais(e).",
       },
       {
         type: "warning",
         content:
-          "Le sujet de la relation Taiwan-Chine est extrêmement sensible. Ne dites JAMAIS que Taiwan fait partie de la Chine (台灣是中國的一部分) devant un Taiwanais — c'est offensant pour la majorité d'entre eux. Évitez aussi de comparer constamment Taiwan à la Chine. Taiwan est Taiwan. Traitez-le comme un pays à part entière (même si le statut diplomatique est compliqué), respectez l'identité taiwanaise, et vous serez bien accueilli.",
+          "Le sujet de la relation Taïwan-Chine est extrêmement sensible. Ne dites JAMAIS que Taïwan fait partie de la Chine (台灣是中國的一部分) devant un Taïwanais — c'est offensant pour la majorité d'entre eux. Évitez aussi de comparer constamment Taïwan à la Chine. Taïwan est Taïwan. Traitez-le comme un pays à part entière (même si le statut diplomatique est compliqué), respectez l'identité taïwanaise, et vous serez bien accueilli.",
       },
       {
         type: "tip",
         content:
-          "Le nom officiel complet de Taiwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on vous demande d'où vous venez et que vous répondez 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste — les Taiwanais adorent la France (la culture, la cuisine, Paris, le vin).",
+          "Le nom officiel complet de Taïwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on vous demande d'où vous venez et que vous répondez 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste — les Taïwanais adorent la France (la culture, la cuisine, Paris, le vin).",
       },
     ],
   },
@@ -134,10 +134,10 @@ const sections: CourseSection[] = [
 const cultureLesson: Lesson = {
   id: "lesson-10",
   slug: "culture",
-  title: "La culture taiwanaise",
+  title: "La culture taïwanaise",
   titleNative: "台灣文化",
   description:
-    "Plongez dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taiwan.",
+    "Plongez dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taïwan.",
   icon: "廟",
   category: "culture",
   order: 10,
@@ -152,7 +152,7 @@ const cultureLesson: Lesson = {
       example: {
         sentence: "台灣有很多傳統節日。",
         romanization: "Táiwān yǒu hěn duō chuántǒng jiérì.",
-        translation: "Taiwan a beaucoup de fêtes traditionnelles.",
+        translation: "Taïwan a beaucoup de fêtes traditionnelles.",
       },
     },
     {
@@ -225,7 +225,7 @@ const cultureLesson: Lesson = {
       example: {
         sentence: "這是台灣的傳統文化。",
         romanization: "Zhè shì Táiwān de chuántǒng wénhuà.",
-        translation: "C'est la culture traditionnelle de Taiwan.",
+        translation: "C'est la culture traditionnelle de Taïwan.",
       },
     },
     {
@@ -249,7 +249,7 @@ const cultureLesson: Lesson = {
       example: {
         sentence: "台灣文化很豐富。",
         romanization: "Táiwān wénhuà hěn fēngfù.",
-        translation: "La culture taiwanaise est très riche.",
+        translation: "La culture taïwanaise est très riche.",
       },
     },
     {
@@ -261,7 +261,7 @@ const cultureLesson: Lesson = {
       example: {
         sentence: "台灣有很長的歷史。",
         romanization: "Táiwān yǒu hěn cháng de lìshǐ.",
-        translation: "Taiwan a une longue histoire.",
+        translation: "Taïwan a une longue histoire.",
       },
     },
     {
@@ -304,19 +304,19 @@ const cultureLesson: Lesson = {
       term: "台灣人",
       romanization: "Táiwān rén",
       reading: "ㄊㄞˊ ㄨㄢ ㄖㄣˊ",
-      french: "Taiwanais(e)",
+      french: "Taïwanais(e)",
       english: "Taiwanese person",
       example: {
         sentence: "台灣人很友善。",
         romanization: "Táiwān rén hěn yǒushàn.",
-        translation: "Les Taiwanais sont très accueillants.",
+        translation: "Les Taïwanais sont très accueillants.",
       },
     },
     {
       term: "中華民國",
       romanization: "Zhōnghuá Mínguó",
       reading: "ㄓㄨㄥ ㄏㄨㄚˊ ㄇㄧㄣˊ ㄍㄨㄛˊ",
-      french: "République de Chine (nom officiel de Taiwan)",
+      french: "République de Chine (nom officiel de Taïwan)",
       english: "Republic of China (Taiwan's official name)",
       example: {
         sentence: "中華民國的首都是台北。",
@@ -368,16 +368,16 @@ const cultureLesson: Lesson = {
       native: "台灣的文化很有意思。",
       romanization: "Táiwān de wénhuà hěn yǒu yìsi.",
       reading: "ㄊㄞˊ ㄨㄢ ㄉㄜ˙ ㄨㄣˊ ㄏㄨㄚˋ ㄏㄣˇ ㄧㄡˇ ㄧˋ ㄙ˙",
-      french: "La culture taiwanaise est très intéressante.",
+      french: "La culture taïwanaise est très intéressante.",
       english: "Taiwanese culture is very interesting.",
     },
   ],
   culturalNotes: [
     "Le Nouvel An chinois (過年) est la fête la plus importante. Toute la famille se réunit pour le 年夜飯 (dîner du réveillon). Les aînés donnent des 紅包 (enveloppes rouges avec de l'argent) aux enfants. La couleur rouge symbolise la chance et la prospérité.",
-    "La Fête de la Mi-Automne (中秋節) est unique à Taiwan pour son barbecue (烤肉) généralisé — une tradition née d'une publicité des années 1980 ! En Chine, on mange des gâteaux de lune sans BBQ.",
-    "媽祖 (Mazu) est la déesse la plus vénérée à Taiwan. Le pèlerinage annuel de Dajia Mazu attire des centaines de milliers de personnes sur 340 km en 9 jours — l'un des plus grands événements religieux au monde.",
-    "Ne jamais dire que Taiwan « fait partie de la Chine » devant un Taiwanais. L'identité taiwanaise est forte et de plus en plus distincte de l'identité chinoise. Respecter cette identité est fondamental pour de bonnes relations.",
-    "Le calendrier taiwanais suit l'ère 民國 (Minguo, République) : 2025 = 民國 114. Vous verrez cette numérotation sur les documents officiels, les dates de péremption et les formulaires administratifs.",
+    "La Fête de la Mi-Automne (中秋節) est unique à Taïwan pour son barbecue (烤肉) généralisé — une tradition née d'une publicité des années 1980 ! En Chine, on mange des gâteaux de lune sans BBQ.",
+    "媽祖 (Mazu) est la déesse la plus vénérée à Taïwan. Le pèlerinage annuel de Dajia Mazu attire des centaines de milliers de personnes sur 340 km en 9 jours — l'un des plus grands événements religieux au monde.",
+    "Ne jamais dire que Taïwan « fait partie de la Chine » devant un Taïwanais. L'identité taïwanaise est forte et de plus en plus distincte de l'identité chinoise. Respecter cette identité est fondamental pour de bonnes relations.",
+    "Le calendrier taïwanais suit l'ère 民國 (Minguo, République) : 2025 = 民國 114. Vous verrez cette numérotation sur les documents officiels, les dates de péremption et les formulaires administratifs.",
   ],
   quiz: [
     {

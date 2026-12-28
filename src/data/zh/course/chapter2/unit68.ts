@@ -7,7 +7,7 @@ export const unit68: CourseUnit = {
   titleNative: "生存對話練習",
   chapter: 2,
   description:
-    "Entraînez-vous à survivre en taiwanais dans trois situations incontournables : commander au restaurant, vous débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
+    "Entraînez-vous à survivre en taïwanais dans trois situations incontournables : commander au restaurant, vous débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
   icon: "話",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit68: CourseUnit = {
           romanization: "qǐngwèn, nǐmen yǒu càidān ma?",
           translation: "Excusez-moi, vous avez un menu ?",
           content:
-            "菜單 (càidān) = menu. Dans les petits restos taiwanais, le menu est souvent affiché au mur ou sur un bout de papier à cocher.",
+            "菜單 (càidān) = menu. Dans les petits restos taïwanais, le menu est souvent affiché au mur ou sur un bout de papier à cocher.",
         },
         {
           type: "text",
@@ -52,7 +52,7 @@ export const unit68: CourseUnit = {
           romanization: "wǒ chī sù, zhège yǒu ròu ma?",
           translation: "Je suis végétarien, est-ce que ça contient de la viande ?",
           content:
-            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taiwan est très accueillant pour les végétariens — cherchez le signe 素食 (sùshí).",
+            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taïwan est très accueillant pour les végétariens — cherchez le signe 素食 (sùshí).",
         },
         {
           type: "text",
@@ -65,7 +65,7 @@ export const unit68: CourseUnit = {
           romanization: "mǎidān, xièxie.",
           translation: "L'addition, merci.",
           content:
-            "買單 (mǎidān) = demander l'addition / payer. Variante courante à Taiwan : 結帳 (jiézhàng). Dans les petits restos, on paie souvent directement au comptoir.",
+            "買單 (mǎidān) = demander l'addition / payer. Variante courante à Taïwan : 結帳 (jiézhàng). Dans les petits restos, on paie souvent directement au comptoir.",
         },
       ],
     },
@@ -102,7 +102,7 @@ export const unit68: CourseUnit = {
           romanization: "sījī xiānshēng, wǒ yào qù huǒchēzhàn.",
           translation: "Monsieur le chauffeur, je veux aller à la gare.",
           content:
-            "司機 (sījī) = chauffeur. 火車站 (huǒchēzhàn) = gare. À Taiwan, les taxis sont jaunes et utilisent le compteur (跳表 tiàobiǎo).",
+            "司機 (sījī) = chauffeur. 火車站 (huǒchēzhàn) = gare. À Taïwan, les taxis sont jaunes et utilisent le compteur (跳表 tiàobiǎo).",
         },
         {
           type: "text",
@@ -115,7 +115,7 @@ export const unit68: CourseUnit = {
           romanization: "zhège mángguǒ zěnme mài?",
           translation: "Comment sont vendues ces mangues ?",
           content:
-            "怎麼賣 (zěnme mài) = comment est-ce vendu ? (au poids, à la pièce...). 芒果 (mángguǒ) = mangue. Les mangues de Taiwan sont célèbres — surtout en été !",
+            "怎麼賣 (zěnme mài) = comment est-ce vendu ? (au poids, à la pièce...). 芒果 (mángguǒ) = mangue. Les mangues de Taïwan sont célèbres — surtout en été !",
         },
       ],
     },
@@ -126,7 +126,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Vous devez passer des appels téléphoniques — réserver une table au restaurant, appeler un ami taiwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
+            "Scénario 3 : Vous devez passer des appels téléphoniques — réserver une table au restaurant, appeler un ami taïwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
         },
         {
           type: "text",
@@ -144,7 +144,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous appelez votre ami taiwanais pour lui proposer de sortir.",
+            "Situation B : Vous appelez votre ami taïwanais pour lui proposer de sortir.",
         },
         {
           type: "example",

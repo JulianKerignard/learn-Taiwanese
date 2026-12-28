@@ -18,7 +18,7 @@ export const unit77: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour exprimer une action en cours (équivalent du présent continu anglais « -ing »), le chinois utilise 在, 正在, ou 呢. À l'oral taiwanais, les trois sont interchangeables et combinables. C'est un approfondissement de ce que vous avez appris plus tôt.",
+            "Pour exprimer une action en cours (équivalent du présent continu anglais « -ing »), le chinois utilise 在, 正在, ou 呢. À l'oral taïwanais, les trois sont interchangeables et combinables. C'est un approfondissement de ce que vous avez appris plus tôt.",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit77: CourseUnit = {
           type: "example",
           native: "我在台灣住了兩年了。",
           romanization: "wǒ zài Táiwān zhù le liǎng nián le.",
-          translation: "J'habite à Taiwan depuis deux ans (et j'y habite toujours).",
+          translation: "J'habite à Taïwan depuis deux ans (et j'y habite toujours).",
           content:
             "Double 了 = ça continue. C'est LA structure pour dire « depuis X temps » quand l'action est toujours en cours.",
         },
@@ -430,7 +430,7 @@ export const unit77: CourseUnit = {
     {
       id: "unit-77-ex5",
       type: "translate",
-      question: "Comment dit-on « J'habite à Taiwan depuis deux ans » (et j'y habite toujours) ?",
+      question: "Comment dit-on « J'habite à Taïwan depuis deux ans » (et j'y habite toujours) ?",
       correctAnswer: "我在台灣住了兩年了。",
       options: [
         "我在台灣住了兩年了。",

@@ -18,7 +18,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette section mélange le vocabulaire de la nourriture, de la météo, du corps et des vêtements. L'objectif : utiliser ces mots ensemble, comme dans la vraie vie à Taiwan.",
+            "Cette section mélange le vocabulaire de la nourriture, de la météo, du corps et des vêtements. L'objectif : utiliser ces mots ensemble, comme dans la vraie vie à Taïwan.",
         },
         {
           type: "text",
@@ -118,12 +118,12 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette section vous entraîne à parler de votre famille, à saluer correctement selon le contexte, et à gérer des situations sociales courantes à Taiwan.",
+            "Cette section vous entraîne à parler de votre famille, à saluer correctement selon le contexte, et à gérer des situations sociales courantes à Taïwan.",
         },
         {
           type: "text",
           content:
-            "Situation A : Votre ami taiwanais vous présente à sa famille. Vous vous présentez poliment.",
+            "Situation A : Votre ami taïwanais vous présente à sa famille. Vous vous présentez poliment.",
         },
         {
           type: "example",
@@ -149,7 +149,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous quittez une soirée chez des amis taiwanais. Vous remerciez et prenez congé.",
+            "Situation C : Vous quittez une soirée chez des amis taïwanais. Vous remerciez et prenez congé.",
         },
         {
           type: "example",

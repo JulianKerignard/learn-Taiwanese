@@ -61,7 +61,7 @@ export const unit43: CourseUnit = {
           native: "這個多少錢？",
           romanization: "zhège duōshǎo qián?",
           translation: "Combien ça coûte ?",
-          content: "La question la plus utile à Taiwan.",
+          content: "La question la plus utile à Taïwan.",
         },
         {
           type: "text",
@@ -102,7 +102,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Traduisez ces 5 phrases du français au chinois sans aide. Ce sont des phrases de la vie réelle à Taiwan qui combinent tous les points clés des chapitres 1 et 2. Vérifiez vos réponses avec les corrections ci-dessous.",
+            "Traduisez ces 5 phrases du français au chinois sans aide. Ce sont des phrases de la vie réelle à Taïwan qui combinent tous les points clés des chapitres 1 et 2. Vérifiez vos réponses avec les corrections ci-dessous.",
         },
         {
           type: "example",

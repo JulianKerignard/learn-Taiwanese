@@ -26,7 +26,7 @@ export const unit52: CourseUnit = {
           romanization: "hóngsè, lánsè, báisè",
           translation: "Rouge, bleu, blanc",
           content:
-            "Les trois premières couleurs à retenir. 紅色 (rouge) est LA couleur de la chance à Taiwan — on la retrouve partout : enveloppes rouges (紅包), décorations de mariage, temples. 藍色 (bleu) est une couleur neutre et apaisante. 白色 (blanc) est associé au deuil dans la culture chinoise, contrairement à l'Occident.",
+            "Les trois premières couleurs à retenir. 紅色 (rouge) est LA couleur de la chance à Taïwan — on la retrouve partout : enveloppes rouges (紅包), décorations de mariage, temples. 藍色 (bleu) est une couleur neutre et apaisante. 白色 (blanc) est associé au deuil dans la culture chinoise, contrairement à l'Occident.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit52: CourseUnit = {
           romanization: "hēisè, lǜsè, huángsè",
           translation: "Noir, vert, jaune",
           content:
-            "Trois autres couleurs fondamentales. 黑色 (noir) est souvent associé à la formalité ou au mystère. 綠色 (vert) évoque la nature — on entend souvent 綠茶 (lǜchá, thé vert) à Taiwan. Attention à la prononciation de 綠 (lǜ) avec le quatrième ton et le son « ü ». 黃色 (jaune) est historiquement la couleur impériale.",
+            "Trois autres couleurs fondamentales. 黑色 (noir) est souvent associé à la formalité ou au mystère. 綠色 (vert) évoque la nature — on entend souvent 綠茶 (lǜchá, thé vert) à Taïwan. Attention à la prononciation de 綠 (lǜ) avec le quatrième ton et le son « ü ». 黃色 (jaune) est historiquement la couleur impériale.",
         },
         {
           type: "text",
@@ -47,7 +47,7 @@ export const unit52: CourseUnit = {
           romanization: "zhè jiàn yīfú shì lánsè de.",
           translation: "Ce vêtement est bleu.",
           content:
-            "La structure avec 是...的 est spécifique aux couleurs et à certaines catégories. 件 (jiàn) est le classificateur pour les vêtements. À Taiwan, dans les marchés de nuit, tu entendras souvent le vendeur demander : 你要什麼顏色？(De quelle couleur tu veux ?)",
+            "La structure avec 是...的 est spécifique aux couleurs et à certaines catégories. 件 (jiàn) est le classificateur pour les vêtements. À Taïwan, dans les marchés de nuit, tu entendras souvent le vendeur demander : 你要什麼顏色？(De quelle couleur tu veux ?)",
         },
         {
           type: "tip",
@@ -103,7 +103,7 @@ export const unit52: CourseUnit = {
           romanization: "zhè jiàn yīfú tài hǎokàn le!",
           translation: "Ce vêtement est trop beau !",
           content:
-            "太...了 est une structure exclamative qui exprime un degré excessif. 太好看了 = trop beau ! 太大了 = trop grand ! En langage courant à Taiwan, 太...了 est souvent utilisé de manière positive, comme « tellement » en français familier.",
+            "太...了 est une structure exclamative qui exprime un degré excessif. 太好看了 = trop beau ! 太大了 = trop grand ! En langage courant à Taïwan, 太...了 est souvent utilisé de manière positive, comme « tellement » en français familier.",
         },
         {
           type: "comparison",
@@ -113,18 +113,18 @@ export const unit52: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, pour complimenter quelqu'un, on utilise souvent 真 + adjectif : 你真漂亮！(Tu es vraiment jolie !), 你真厲害！(Tu es vraiment impressionnant !). Les Taiwanais sont généralement assez directs dans les compliments entre amis.",
+            "À Taïwan, pour complimenter quelqu'un, on utilise souvent 真 + adjectif : 你真漂亮！(Tu es vraiment jolie !), 你真厲害！(Tu es vraiment impressionnant !). Les Taïwanais sont généralement assez directs dans les compliments entre amis.",
         },
       ],
     },
     {
-      title: "Couleurs et symbolisme à Taiwan",
+      title: "Couleurs et symbolisme à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Les couleurs ont une symbolique forte dans la culture taiwanaise, souvent différente de celle en Occident. Comprendre ces associations est essentiel pour éviter les malentendus culturels, notamment lors de cadeaux, de cérémonies ou dans la vie quotidienne.",
+            "Les couleurs ont une symbolique forte dans la culture taïwanaise, souvent différente de celle en Occident. Comprendre ces associations est essentiel pour éviter les malentendus culturels, notamment lors de cadeaux, de cérémonies ou dans la vie quotidienne.",
         },
         {
           type: "example",
@@ -140,7 +140,7 @@ export const unit52: CourseUnit = {
           romanization: "báisè shì sāngshì de yánsè.",
           translation: "Le blanc est la couleur du deuil.",
           content:
-            "Contrairement à l'Occident où le blanc symbolise la pureté (mariage), en culture chinoise, le blanc est la couleur du deuil et des funérailles. Ne jamais offrir un cadeau emballé de blanc à un Taiwanais — cela évoque la mort. De même, évite d'écrire le nom de quelqu'un en encre blanche, car cela rappelle les rites funéraires.",
+            "Contrairement à l'Occident où le blanc symbolise la pureté (mariage), en culture chinoise, le blanc est la couleur du deuil et des funérailles. Ne jamais offrir un cadeau emballé de blanc à un Taïwanais — cela évoque la mort. De même, évite d'écrire le nom de quelqu'un en encre blanche, car cela rappelle les rites funéraires.",
         },
         {
           type: "example",
@@ -148,7 +148,7 @@ export const unit52: CourseUnit = {
           romanization: "huángsè yǐqián shì huángdì de yánsè.",
           translation: "Le jaune était autrefois la couleur de l'empereur.",
           content:
-            "Le jaune symbolise la royauté et le prestige dans la tradition chinoise. Les toits des palais impériaux sont jaunes. Aujourd'hui, le jaune reste une couleur noble, bien que la symbolique impériale se soit atténuée dans la vie quotidienne à Taiwan.",
+            "Le jaune symbolise la royauté et le prestige dans la tradition chinoise. Les toits des palais impériaux sont jaunes. Aujourd'hui, le jaune reste une couleur noble, bien que la symbolique impériale se soit atténuée dans la vie quotidienne à Taïwan.",
         },
         {
           type: "text",
@@ -158,7 +158,7 @@ export const unit52: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand tu fais tes courses au marché de nuit à Taiwan, savoir décrire les couleurs est très pratique. Pour demander une autre couleur : 有沒有紅色的？(Avez-vous en rouge ?) ou 我要藍色的 (Je veux le bleu). Les vendeurs seront ravis que tu puisses préciser en mandarin !",
+            "Quand tu fais tes courses au marché de nuit à Taïwan, savoir décrire les couleurs est très pratique. Pour demander une autre couleur : 有沒有紅色的？(Avez-vous en rouge ?) ou 我要藍色的 (Je veux le bleu). Les vendeurs seront ravis que tu puisses préciser en mandarin !",
         },
       ],
     },
@@ -166,7 +166,7 @@ export const unit52: CourseUnit = {
 
   dialogue: {
     context:
-      "Sophie fait du shopping au marché de nuit de Shilin (士林夜市) à Taipei. Elle cherche un cadeau pour une amie taiwanaise. Le vendeur l'aide à choisir.",
+      "Sophie fait du shopping au marché de nuit de Shilin (士林夜市) à Taipei. Elle cherche un cadeau pour une amie taïwanaise. Le vendeur l'aide à choisir.",
     lines: [
       {
         speaker: "老闆",
@@ -209,7 +209,7 @@ export const unit52: CourseUnit = {
         speaker: "Sophie",
         native: "這是送給我台灣朋友的禮物。紅色好不好？",
         romanization: "zhè shì sòng gěi wǒ táiwān péngyǒu de lǐwù. hóngsè hǎo bù hǎo?",
-        french: "C'est un cadeau pour mon amie taiwanaise. Le rouge, c'est bien ?",
+        french: "C'est un cadeau pour mon amie taïwanaise. Le rouge, c'est bien ?",
       },
       {
         speaker: "老闆",
@@ -217,7 +217,7 @@ export const unit52: CourseUnit = {
         romanization:
           "hóngsè hěn hǎo! zài táiwān, hóngsè dàibiǎo hǎoyùn. nǐ de péngyǒu yídìng hěn kāixīn!",
         french:
-          "Le rouge, c'est très bien ! À Taiwan, le rouge symbolise la chance. Ton amie sera sûrement très contente !",
+          "Le rouge, c'est très bien ! À Taïwan, le rouge symbolise la chance. Ton amie sera sûrement très contente !",
         note: "一定 (yídìng) = certainement, sûrement.",
       },
     ],
@@ -227,7 +227,7 @@ export const unit52: CourseUnit = {
     "Les couleurs de base : 紅色 (rouge), 藍色 (bleu), 白色 (blanc), 黑色 (noir), 綠色 (vert), 黃色 (jaune)",
     "Les adjectifs ne s'utilisent PAS avec 是 — on dit 很大, pas 是大",
     "Trois intensifieurs : 很 (neutre), 真 (vraiment/émotion), 太...了 (trop/exclamatif)",
-    "Le rouge symbolise la chance à Taiwan, le blanc est la couleur du deuil — attention aux cadeaux !",
+    "Le rouge symbolise la chance à Taïwan, le blanc est la couleur du deuil — attention aux cadeaux !",
   ],
 
   vocabulary: [
@@ -418,7 +418,7 @@ export const unit52: CourseUnit = {
       id: "unit-52-ex1",
       type: "comprehension",
       question:
-        "Quelle couleur symbolise la chance à Taiwan et est utilisée pour les enveloppes lors du Nouvel An ?",
+        "Quelle couleur symbolise la chance à Taïwan et est utilisée pour les enveloppes lors du Nouvel An ?",
       correctAnswer: "紅色 (rouge)",
       options: [
         "紅色 (rouge)",
@@ -465,13 +465,13 @@ export const unit52: CourseUnit = {
       id: "unit-52-ex5",
       type: "comprehension",
       question:
-        "Pourquoi ne faut-il PAS offrir un cadeau emballé de blanc à un Taiwanais ?",
+        "Pourquoi ne faut-il PAS offrir un cadeau emballé de blanc à un Taïwanais ?",
       correctAnswer:
         "Parce que le blanc est la couleur du deuil et des funérailles dans la culture chinoise",
       options: [
         "Parce que le blanc est la couleur du deuil et des funérailles dans la culture chinoise",
-        "Parce que le blanc est considéré comme une couleur laide à Taiwan",
-        "Parce que les Taiwanais préfèrent le rouge pour tous les cadeaux",
+        "Parce que le blanc est considéré comme une couleur laide à Taïwan",
+        "Parce que les Taïwanais préfèrent le rouge pour tous les cadeaux",
         "Parce que le blanc symbolise la pauvreté",
       ],
     },

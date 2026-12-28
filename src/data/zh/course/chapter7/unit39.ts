@@ -18,7 +18,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Le TOCFL (Test of Chinese as a Foreign Language, 華語文能力測驗) est le test officiel de compétence en mandarin de Taiwan. C'est l'équivalent taiwanais du HSK chinois, mais adapté aux caractères traditionnels et à l'usage taiwanais de la langue.",
+            "Le TOCFL (Test of Chinese as a Foreign Language, 華語文能力測驗) est le test officiel de compétence en mandarin de Taïwan. C'est l'équivalent taïwanais du HSK chinois, mais adapté aux caractères traditionnels et à l'usage taïwanais de la langue.",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit39: CourseUnit = {
         {
           type: "tip",
           content:
-            "Inscription : tocfl.edu.tw. Les sessions ont lieu plusieurs fois par an, à Taiwan et dans le monde entier (Paris, Lyon, Bruxelles, Montréal...). Le certificat TOCFL est reconnu par les universités taiwanaises pour l'admission et les bourses.",
+            "Inscription : tocfl.edu.tw. Les sessions ont lieu plusieurs fois par an, à Taïwan et dans le monde entier (Paris, Lyon, Bruxelles, Montréal...). Le certificat TOCFL est reconnu par les universités taïwanaises pour l'admission et les bourses.",
         },
       ],
     },
@@ -85,14 +85,14 @@ export const unit39: CourseUnit = {
         {
           type: "tip",
           content:
-            "Tu as fait 38 unités. Tu connais les tons, le zhuyin, les classificateurs, les particules aspectuelles, les connecteurs, la structure 把, et tu as une solide base culturelle taiwanaise. Tu es prêt. 加油！",
+            "Tu as fait 38 unités. Tu connais les tons, le zhuyin, les classificateurs, les particules aspectuelles, les connecteurs, la structure 把, et tu as une solide base culturelle taïwanaise. Tu es prêt. 加油！",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "Le TOCFL est le test officiel de mandarin de Taiwan. Band A (Level 1-2) correspond au niveau débutant (~500-1000 mots).",
+    "Le TOCFL est le test officiel de mandarin de Taïwan. Band A (Level 1-2) correspond au niveau débutant (~500-1000 mots).",
     "Stratégies clés : lire les options avant le texte, éliminer les réponses impossibles, ne pas rester bloqué.",
     "Les sujets Band A couvrent la vie quotidienne : shopping, transport, nourriture, santé, directions — tout ce que tu as appris.",
   ],
@@ -431,7 +431,7 @@ export const unit39: CourseUnit = {
       id: "unit-39-ex17",
       type: "translate",
       question:
-        "Traduis en chinois : « Je suis à Taiwan depuis six mois. »",
+        "Traduis en chinois : « Je suis à Taïwan depuis six mois. »",
       correctAnswer: "我來台灣已經六個月了。",
       options: [
         "我來台灣已經六個月了。",

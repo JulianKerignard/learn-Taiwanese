@@ -24,6 +24,8 @@ const LANG = process.env.CORPUS_LANG ?? process.argv.find((a) => a === "zh" || a
 const VOICES = { zh: "zh-TW-HsiaoChenNeural", ja: "ja-JP-NanamiNeural" };
 const AUDIO_DIR = join(ROOT, "public", "audio", LANG);
 const VOICE = VOICES[LANG];
+/** Spoken by a page rather than written in the corpus: the five "ma" of the tones (ToneScore.tsx). */
+const EXTRAS = { zh: ["媽", "麻", "馬", "罵", "嗎", "媽媽罵馬嗎？"] };
 const RATE = "-15%";
 const DELAY_MS = 200;
 
@@ -101,6 +103,21 @@ async function extractChineseTexts() {
     kana.forEach((k) => add(texts, k.char));
     kanaWords.forEach((w) => add(texts, w.term));
   }
+
+  // The accent page also says each word with が after it: a voice that falls
+  // past the last mora is only heard there.
+  const accentFile = join(ROOT, `src/data/${LANG}/pitch-accent.ts`);
+  if (existsSync(accentFile)) {
+    const { accentGroups, minimalPairs } = await import(`../src/data/${LANG}/pitch-accent.ts`);
+    [...accentGroups.flatMap((g) => g.words), ...minimalPairs.flatMap((p) => p.senses)].forEach((w) => add(texts, `${w.term}が`));
+  }
+
+  // The word of each anecdote, as its page speaks it.
+  const { funFacts } = await import(`../src/data/${LANG}/funfacts.ts`);
+  const { parseFactWord } = await import("../src/lib/fact-word.ts");
+  funFacts.forEach((fact) => fact.native && add(texts, parseFactWord(fact.native).spoken));
+
+  (EXTRAS[LANG] ?? []).forEach((text) => add(texts, text));
 
   return [...texts].sort();
 }

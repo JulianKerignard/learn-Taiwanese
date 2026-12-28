@@ -7,24 +7,24 @@ export const unit79: CourseUnit = {
   titleNative: "環境與自然",
   chapter: 4,
   description:
-    "Découvrez la nature spectaculaire de Taiwan — ses montagnes, ses mers et ses parcs nationaux. Apprenez le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taiwan.",
+    "Découvrez la nature spectaculaire de Taïwan — ses montagnes, ses mers et ses parcs nationaux. Apprenez le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taïwan.",
   icon: "山",
 
   sections: [
     {
-      title: "La nature à Taiwan",
+      title: "La nature à Taïwan",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Taiwan est une île montagneuse : environ 70% du territoire est couvert de montagnes ! On y trouve plus de 200 sommets dépassant les 3 000 mètres, dont le 玉山 (Yùshān, mont Jade), le plus haut sommet d'Asie de l'Est (3 952 m). L'île est aussi entourée par la mer (海, hǎi), traversée par des rivières (河, hé) et couverte de forêts luxuriantes (森林, sēnlín).",
+            "Taïwan est une île montagneuse : environ 70% du territoire est couvert de montagnes ! On y trouve plus de 200 sommets dépassant les 3 000 mètres, dont le 玉山 (Yùshān, mont Jade), le plus haut sommet d'Asie de l'Est (3 952 m). L'île est aussi entourée par la mer (海, hǎi), traversée par des rivières (河, hé) et couverte de forêts luxuriantes (森林, sēnlín).",
         },
         {
           type: "example",
           native: "台灣有很多山，也有很美的海。",
           romanization: "Táiwān yǒu hěn duō shān, yě yǒu hěn měi de hǎi.",
-          translation: "Taiwan a beaucoup de montagnes, et aussi une très belle mer.",
+          translation: "Taïwan a beaucoup de montagnes, et aussi une très belle mer.",
           content:
             "山 (shān) = montagne. 海 (hǎi) = mer. 也 = aussi. 美 = beau/belle.",
         },
@@ -47,7 +47,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Les grands parcs nationaux de Taiwan : 太魯閣 (Tàilǔgé, Taroko) — gorges spectaculaires de marbre. 陽明山 (Yángmíngshān) — sources chaudes et volcans au nord de Taipei. 墾丁 (Kěndīng, Kenting) — plages tropicales et récifs coralliens au sud. 玉山 (Yùshān) — le plus haut sommet, randonnée mythique.",
+            "Les grands parcs nationaux de Taïwan : 太魯閣 (Tàilǔgé, Taroko) — gorges spectaculaires de marbre. 陽明山 (Yángmíngshān) — sources chaudes et volcans au nord de Taipei. 墾丁 (Kěndīng, Kenting) — plages tropicales et récifs coralliens au sud. 玉山 (Yùshān) — le plus haut sommet, randonnée mythique.",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les Taiwanais adorent la randonnée (爬山). C'est une activité du week-end très populaire. Même les personnes âgées grimpent les sentiers à 5h du matin ! Le vocabulaire nature est très courant dans les conversations.",
+            "Les Taïwanais adorent la randonnée (爬山). C'est une activité du week-end très populaire. Même les personnes âgées grimpent les sentiers à 5h du matin ! Le vocabulaire nature est très courant dans les conversations.",
         },
       ],
     },
@@ -71,13 +71,13 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan est un champion du recyclage en Asie ! Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lājī fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven — tout le monde sort avec ses sacs !",
+            "Taïwan est un champion du recyclage en Asie ! Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lājī fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven — tout le monde sort avec ses sacs !",
         },
         {
           type: "example",
           native: "台灣的回收做得很好。",
           romanization: "Táiwān de huíshōu zuò de hěn hǎo.",
-          translation: "Le recyclage à Taiwan est très bien fait.",
+          translation: "Le recyclage à Taïwan est très bien fait.",
           content:
             "回收 (huíshōu) = recycler/recyclage. 做得很好 = bien fait (complément de résultat).",
         },
@@ -95,7 +95,7 @@ export const unit79: CourseUnit = {
           romanization: "jīntiān de kōngqì bú tài hǎo.",
           translation: "La qualité de l'air n'est pas très bonne aujourd'hui.",
           content:
-            "空氣 (kōngqì) = air. 不太好 = pas très bon. La pollution de l'air (空氣污染) est un problème dans le sud-ouest de Taiwan en hiver.",
+            "空氣 (kōngqì) = air. 不太好 = pas très bon. La pollution de l'air (空氣污染) est un problème dans le sud-ouest de Taïwan en hiver.",
         },
         {
           type: "example",
@@ -108,7 +108,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Depuis 2018, Taiwan interdit les sacs plastiques gratuits dans les magasins. Apportez votre propre sac ! Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taiwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
+            "Depuis 2018, Taïwan interdit les sacs plastiques gratuits dans les magasins. Apportez votre propre sac ! Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taïwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
         },
       ],
     },
@@ -119,13 +119,13 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan possède une faune unique grâce à son isolement insulaire et ses écosystèmes variés. L'animal symbole national est le 台灣黑熊 (Táiwān hēixióng, ours noir de Formose), reconnaissable à son croissant blanc sur la poitrine. On le retrouve partout : mascotte, logos, panneaux de signalisation des parcs nationaux.",
+            "Taïwan possède une faune unique grâce à son isolement insulaire et ses écosystèmes variés. L'animal symbole national est le 台灣黑熊 (Táiwān hēixióng, ours noir de Formose), reconnaissable à son croissant blanc sur la poitrine. On le retrouve partout : mascotte, logos, panneaux de signalisation des parcs nationaux.",
         },
         {
           type: "example",
           native: "台灣黑熊是台灣的國寶。",
           romanization: "Táiwān hēixióng shì Táiwān de guóbǎo.",
-          translation: "L'ours noir de Taiwan est un trésor national.",
+          translation: "L'ours noir de Taïwan est un trésor national.",
           content:
             "國寶 (guóbǎo) = trésor national. 黑熊 = ours noir (黑 = noir, 熊 = ours).",
         },
@@ -140,7 +140,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan est surnommé « Butterfly Kingdom » (蝴蝶王國) — on y trouve plus de 400 espèces de papillons (蝴蝶, húdié). C'est aussi le pays des oiseaux : plus de 670 espèces (鳥, niǎo) ont été observées. La mer autour de Taiwan est riche en poissons (魚, yú), et la pêche est une activité importante.",
+            "Taïwan est surnommé « Butterfly Kingdom » (蝴蝶王國) — on y trouve plus de 400 espèces de papillons (蝴蝶, húdié). C'est aussi le pays des oiseaux : plus de 670 espèces (鳥, niǎo) ont été observées. La mer autour de Taïwan est riche en poissons (魚, yú), et la pêche est une activité importante.",
         },
         {
           type: "example",
@@ -154,14 +154,14 @@ export const unit79: CourseUnit = {
           type: "example",
           native: "台灣的街上有很多流浪狗。",
           romanization: "Táiwān de jiē shàng yǒu hěn duō liúlàng gǒu.",
-          translation: "Il y a beaucoup de chiens errants dans les rues de Taiwan.",
+          translation: "Il y a beaucoup de chiens errants dans les rues de Taïwan.",
           content:
-            "流浪狗 (liúlàng gǒu) = chien errant. C'est un problème social à Taiwan, mais le pays a interdit l'euthanasie des animaux errants depuis 2017.",
+            "流浪狗 (liúlàng gǒu) = chien errant. C'est un problème social à Taïwan, mais le pays a interdit l'euthanasie des animaux errants depuis 2017.",
         },
         {
           type: "tip",
           content:
-            "Si vous aimez la nature, ne manquez pas les sources chaudes naturelles (溫泉, wēnquán) de Taiwan ! On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taiwanais.",
+            "Si vous aimez la nature, ne manquez pas les sources chaudes naturelles (溫泉, wēnquán) de Taïwan ! On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taïwanais.",
         },
       ],
     },
@@ -169,7 +169,7 @@ export const unit79: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous faites une randonnée à 陽明山 (Yangmingshan) avec votre ami(e) 小華 (Xiǎo Huá) et vous parlez de la nature taiwanaise.",
+      "Vous faites une randonnée à 陽明山 (Yangmingshan) avec votre ami(e) 小華 (Xiǎo Huá) et vous parlez de la nature taïwanaise.",
     lines: [
       {
         speaker: "你",
@@ -181,20 +181,20 @@ export const unit79: CourseUnit = {
         speaker: "小華",
         native: "對啊，台灣的山很漂亮。你看，那邊有鳥！",
         romanization: "duì a, Táiwān de shān hěn piàoliang. nǐ kàn, nàbiān yǒu niǎo!",
-        french: "Oui, les montagnes de Taiwan sont très belles. Regarde, il y a des oiseaux là-bas !",
+        french: "Oui, les montagnes de Taïwan sont très belles. Regarde, il y a des oiseaux là-bas !",
       },
       {
         speaker: "你",
         native: "好美！對了，台灣的垃圾分類很嚴格吧？",
         romanization: "hǎo měi! duìle, Táiwān de lājī fēnlèi hěn yángé ba?",
-        french: "Trop beau ! Au fait, le tri des déchets est très strict à Taiwan, non ?",
+        french: "Trop beau ! Au fait, le tri des déchets est très strict à Taïwan, non ?",
         note: "嚴格 = strict. 吧 en fin de phrase = demande de confirmation.",
       },
       {
         speaker: "小華",
         native: "是啊，我們要做好回收。台灣的回收率很高。",
         romanization: "shì a, wǒmen yào zuò hǎo huíshōu. Táiwān de huíshōu lǜ hěn gāo.",
-        french: "Oui, on doit bien recycler. Le taux de recyclage de Taiwan est très élevé.",
+        french: "Oui, on doit bien recycler. Le taux de recyclage de Taïwan est très élevé.",
         note: "回收率 = taux de recyclage. 做好 = bien faire.",
       },
       {
@@ -207,16 +207,16 @@ export const unit79: CourseUnit = {
         speaker: "小華",
         native: "台灣現在不能安樂死動物了。你喜歡動物嗎？下次我帶你去看台灣黑熊！",
         romanization: "Táiwān xiànzài bù néng ānlèsǐ dòngwù le. nǐ xǐhuan dòngwù ma? xiàcì wǒ dài nǐ qù kàn Táiwān hēixióng!",
-        french: "Taiwan a interdit l'euthanasie des animaux maintenant. Tu aimes les animaux ? La prochaine fois je t'emmène voir l'ours noir de Taiwan !",
+        french: "Taïwan a interdit l'euthanasie des animaux maintenant. Tu aimes les animaux ? La prochaine fois je t'emmène voir l'ours noir de Taïwan !",
         note: "安樂死 = euthanasie. 動物 = animaux. 帶你去 = t'emmener.",
       },
     ],
   },
 
   keyPoints: [
-    "Taiwan est composé à 70% de montagnes. 山 = montagne, 海 = mer, 河 = rivière, 森林 = forêt.",
-    "環保 = écologie, 回收 = recyclage, 垃圾分類 = tri des déchets. Taiwan recycle à plus de 55%.",
-    "Le 台灣黑熊 (ours noir) est l'animal symbole. Taiwan = 蝴蝶王國 (Butterfly Kingdom).",
+    "Taïwan est composé à 70% de montagnes. 山 = montagne, 海 = mer, 河 = rivière, 森林 = forêt.",
+    "環保 = écologie, 回收 = recyclage, 垃圾分類 = tri des déchets. Taïwan recycle à plus de 55%.",
+    "Le 台灣黑熊 (ours noir) est l'animal symbole. Taïwan = 蝴蝶王國 (Butterfly Kingdom).",
     "Parcs nationaux majeurs : 太魯閣, 陽明山, 墾丁, 玉山.",
     "Les camions poubelle jouent « Für Elise » ! On doit sortir ses sacs quand ils passent.",
   ],
@@ -408,7 +408,7 @@ export const unit79: CourseUnit = {
     {
       id: "unit-79-ex1",
       type: "comprehension",
-      question: "Quel pourcentage du territoire taiwanais est couvert de montagnes ?",
+      question: "Quel pourcentage du territoire taïwanais est couvert de montagnes ?",
       correctAnswer: "Environ 70%",
       options: [
         "Environ 70%",
@@ -420,7 +420,7 @@ export const unit79: CourseUnit = {
     {
       id: "unit-79-ex2",
       type: "fill-blank",
-      question: "台灣的___做得很好。(Le recyclage à Taiwan est très bien fait.)",
+      question: "台灣的___做得很好。(Le recyclage à Taïwan est très bien fait.)",
       correctAnswer: "回收",
       options: ["回收", "垃圾", "環保", "空氣"],
       optionsHint: ["huíshōu", "lājī", "huánbǎo", "kōngqì"],
@@ -445,7 +445,7 @@ export const unit79: CourseUnit = {
     {
       id: "unit-79-ex4",
       type: "comprehension",
-      question: "Quel est l'animal symbole de Taiwan ?",
+      question: "Quel est l'animal symbole de Taïwan ?",
       correctAnswer: "Le 台灣黑熊 (ours noir de Formose)",
       options: [
         "Le 台灣黑熊 (ours noir de Formose)",
@@ -504,7 +504,7 @@ export const unit79: CourseUnit = {
     {
       id: "unit-79-ex8",
       type: "fill-blank",
-      question: "台灣黑熊是台灣的___。(L'ours noir est un trésor national de Taiwan.)",
+      question: "台灣黑熊是台灣的___。(L'ours noir est un trésor national de Taïwan.)",
       correctAnswer: "國寶",
       options: ["國寶", "動物", "環保", "垃圾"],
       optionsHint: ["guóbǎo", "dòngwù", "huánbǎo", "lājī"],

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit25: CourseUnit = {
   id: "unit-25",
   number: 25,
-  title: "Culture et fêtes taiwanaises",
+  title: "Culture et fêtes taïwanaises",
   titleNative: "台灣文化和節日",
   chapter: 5,
   description:
-    "Apprenez à exprimer la fréquence et la participation, découvrez les grandes fêtes taiwanaises et l'univers des temples.",
+    "Apprenez à exprimer la fréquence et la participation, découvrez les grandes fêtes taïwanaises et l'univers des temples.",
   icon: "節",
 
   sections: [
@@ -67,7 +67,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan célèbre un mélange de fêtes traditionnelles chinoises et de jours fériés modernes. Les trois grandes fêtes sont le Nouvel An chinois, la Fête de la Lune et le Festival des bateaux-dragons.",
+            "Taïwan célèbre un mélange de fêtes traditionnelles chinoises et de jours fériés modernes. Les trois grandes fêtes sont le Nouvel An chinois, la Fête de la Lune et le Festival des bateaux-dragons.",
         },
         {
           type: "example",
@@ -83,7 +83,7 @@ export const unit25: CourseUnit = {
           romanization: "zhōngqiū jié kuàilè! wǒmen lái kǎoròu ba!",
           translation: "Joyeuse Fête de la Lune ! On fait un BBQ !",
           content:
-            "中秋節 (Fête de la Lune, septembre) : on mange des 月餅 (gâteaux de lune), on regarde la pleine lune, et — spécialité taiwanaise — on fait un 烤肉 (barbecue) ! C'est devenu une tradition à Taiwan depuis les années 80.",
+            "中秋節 (Fête de la Lune, septembre) : on mange des 月餅 (gâteaux de lune), on regarde la pleine lune, et — spécialité taïwanaise — on fait un 烤肉 (barbecue) ! C'est devenu une tradition à Taïwan depuis les années 80.",
         },
         {
           type: "example",
@@ -110,14 +110,14 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Les fêtes taiwanaises rythment l'année. Voici les 3 incontournables expliquées en profondeur :\n\n過年 / 春節 — Nouvel An Chinois (janvier-février) :\nC'est LA fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant PAIR (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets NEUFS (allez à la banque avant les fêtes pour les échanger), ne PAS ouvrir l'enveloppe devant le donneur (c'est impoli — attendez d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1,600 à 6,000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). TOUT est fermé — restaurants, magasins, même les 7-Eleven ont des horaires réduits. Faites vos courses AVANT. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節 — Fête de la Lune (septembre) :\nLa fête du barbecue ! Oui, à Taiwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taiwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire géniale associant la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) — des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête — offrir des pomelos est une tradition.\n\n端午節 — Festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans — les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taiwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taiwanais débattent passionnément de quel style est le meilleur — c'est comme le débat pain au chocolat vs chocolatine en France.",
+            "Les fêtes taïwanaises rythment l'année. Voici les 3 incontournables expliquées en profondeur :\n\n過年 / 春節 — Nouvel An Chinois (janvier-février) :\nC'est LA fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant PAIR (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets NEUFS (allez à la banque avant les fêtes pour les échanger), ne PAS ouvrir l'enveloppe devant le donneur (c'est impoli — attendez d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1,600 à 6,000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). TOUT est fermé — restaurants, magasins, même les 7-Eleven ont des horaires réduits. Faites vos courses AVANT. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節 — Fête de la Lune (septembre) :\nLa fête du barbecue ! Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire géniale associant la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) — des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête — offrir des pomelos est une tradition.\n\n端午節 — Festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans — les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur — c'est comme le débat pain au chocolat vs chocolatine en France.",
         },
         {
           type: "example",
           native: "你喜歡吃北部粽還是南部粽？",
           romanization: "nǐ xǐhuān chī běibù zòng háishì nánbù zòng?",
           translation: "Tu préfères les zongzi du nord ou du sud ?",
-          content: "Question qui déclenche un débat passionné chez les Taiwanais. Choisissez votre camp avec prudence !",
+          content: "Question qui déclenche un débat passionné chez les Taïwanais. Choisissez votre camp avec prudence !",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan est l'un des pays les plus religieux d'Asie. Bouddhisme, taoïsme et religion populaire (folk religion) coexistent harmonieusement, souvent dans le même temple. La plupart des Taiwanais pratiquent un mélange des trois.",
+            "Taïwan est l'un des pays les plus religieux d'Asie. Bouddhisme, taoïsme et religion populaire (folk religion) coexistent harmonieusement, souvent dans le même temple. La plupart des Taïwanais pratiquent un mélange des trois.",
         },
         {
           type: "example",
@@ -158,7 +158,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "媽祖 (Māzǔ), la déesse de la mer, est la divinité la plus vénérée à Taiwan. Son pèlerinage annuel (媽祖遶境 Māzǔ ràojìng) attire des millions de fidèles et est inscrit au patrimoine mondial de l'UNESCO.",
+            "媽祖 (Māzǔ), la déesse de la mer, est la divinité la plus vénérée à Taïwan. Son pèlerinage annuel (媽祖遶境 Māzǔ ràojìng) attire des millions de fidèles et est inscrit au patrimoine mondial de l'UNESCO.",
         },
         {
           type: "warning",
@@ -218,7 +218,7 @@ export const unit25: CourseUnit = {
         native: "哇，太客氣了！我每年都想體驗台灣的過年。",
         romanization: "wa, tài kèqi le! wǒ měinián dōu xiǎng tǐyàn Táiwān de guònián.",
         french:
-          "Waouh, c'est trop gentil ! Chaque année, je veux vivre le Nouvel An taiwanais.",
+          "Waouh, c'est trop gentil ! Chaque année, je veux vivre le Nouvel An taïwanais.",
       },
       {
         speaker: "小美",
@@ -241,7 +241,7 @@ export const unit25: CourseUnit = {
   keyPoints: [
     "每 + classificateur = chaque (每天, 每年, 每次). 的時候 = au moment de / quand. 一起 = ensemble. 參加 = participer.",
     "Les trois grandes fêtes : 過年/春節 (Nouvel An), 中秋節 (Fête de la Lune + BBQ), 端午節 (bateaux-dragons + 粽子).",
-    "Temples : bouddhisme + taoïsme + religion populaire coexistent. 媽祖 est la déesse la plus vénérée à Taiwan.",
+    "Temples : bouddhisme + taoïsme + religion populaire coexistent. 媽祖 est la déesse la plus vénérée à Taïwan.",
     "紅包 : montants pairs uniquement, jamais de 4. Ne jamais planter ses baguettes dans le riz (offrande aux morts).",
   ],
 
@@ -255,7 +255,7 @@ export const unit25: CourseUnit = {
       example: {
         sentence: "你在台灣過年嗎？",
         romanization: "nǐ zài Táiwān guònián ma?",
-        translation: "Tu passes le Nouvel An à Taiwan ?",
+        translation: "Tu passes le Nouvel An à Taïwan ?",
       },
     },
     {
@@ -279,7 +279,7 @@ export const unit25: CourseUnit = {
       example: {
         sentence: "台灣有很多傳統節日。",
         romanization: "Táiwān yǒu hěn duō chuántǒng jiérì.",
-        translation: "Taiwan a beaucoup de fêtes traditionnelles.",
+        translation: "Taïwan a beaucoup de fêtes traditionnelles.",
       },
     },
     {
@@ -387,7 +387,7 @@ export const unit25: CourseUnit = {
       example: {
         sentence: "這是台灣的傳統習俗。",
         romanization: "zhè shì Táiwān de chuántǒng xísú.",
-        translation: "C'est une coutume traditionnelle de Taiwan.",
+        translation: "C'est une coutume traditionnelle de Taïwan.",
       },
     },
     {
@@ -443,7 +443,7 @@ export const unit25: CourseUnit = {
     {
       id: "unit-25-ex2",
       type: "comprehension",
-      question: "Quelle est la spécialité taiwanaise pendant la Fête de la Lune ?",
+      question: "Quelle est la spécialité taïwanaise pendant la Fête de la Lune ?",
       correctAnswer: "Faire un barbecue (烤肉)",
       options: [
         "Faire un barbecue (烤肉)",

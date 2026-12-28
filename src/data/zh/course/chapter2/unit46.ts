@@ -26,7 +26,7 @@ export const unit46: CourseUnit = {
           romanization: "jīntiān shì sān yuè èrshíliù hào.",
           translation: "Aujourd'hui c'est le 26 mars.",
           content:
-            "La structure est : mois + jour + 號. Mars = 三月 (3e mois), le 26 = 二十六號. Simple et logique. À l'oral, on utilise 號 (hào). À l'écrit formel, on utilise 日 (rì). À Taiwan, c'est 號 dans 99% des conversations.",
+            "La structure est : mois + jour + 號. Mars = 三月 (3e mois), le 26 = 二十六號. Simple et logique. À l'oral, on utilise 號 (hào). À l'écrit formel, on utilise 日 (rì). À Taïwan, c'est 號 dans 99% des conversations.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit46: CourseUnit = {
           romanization: "jīntiān xīngqīsì.",
           translation: "Aujourd'hui c'est jeudi.",
           content:
-            "Les jours de la semaine sont aussi numérotés : 星期一 (lundi = jour 1), 星期二 (mardi = jour 2)... jusqu'à 星期六 (samedi = jour 6). L'exception : dimanche = 星期天 (xīngqītiān) ou 星期日 (xīngqīrì). À Taiwan, on entend aussi 禮拜 (lǐbài) à la place de 星期 : 禮拜一, 禮拜二, etc.",
+            "Les jours de la semaine sont aussi numérotés : 星期一 (lundi = jour 1), 星期二 (mardi = jour 2)... jusqu'à 星期六 (samedi = jour 6). L'exception : dimanche = 星期天 (xīngqītiān) ou 星期日 (xīngqīrì). À Taïwan, on entend aussi 禮拜 (lǐbài) à la place de 星期 : 禮拜一, 禮拜二, etc.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit46: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, on utilise souvent le calendrier de la République de Chine (民國, mínguó) pour les documents officiels. L'année 2026 du calendrier occidental = 民國 115 年. Dans la vie quotidienne, les deux systèmes coexistent, mais les Taiwanais comprennent parfaitement le calendrier occidental.",
+            "À Taïwan, on utilise souvent le calendrier de la République de Chine (民國, mínguó) pour les documents officiels. L'année 2026 du calendrier occidental = 民國 115 年. Dans la vie quotidienne, les deux systèmes coexistent, mais les Taïwanais comprennent parfaitement le calendrier occidental.",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const unit46: CourseUnit = {
           romanization: "nǐ míngtiān zǎoshang yǒu méiyǒu kòng?",
           translation: "Tu es libre demain matin ?",
           content:
-            "有空 (yǒu kòng) = avoir du temps libre, être disponible. 有沒有空 = est-ce que tu es libre. C'est LA question pour proposer un rendez-vous à Taiwan. On peut aussi dire 你有時間嗎？ (tu as le temps ?) mais 有沒有空 est plus naturel.",
+            "有空 (yǒu kòng) = avoir du temps libre, être disponible. 有沒有空 = est-ce que tu es libre. C'est LA question pour proposer un rendez-vous à Taïwan. On peut aussi dire 你有時間嗎？ (tu as le temps ?) mais 有沒有空 est plus naturel.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit46: CourseUnit = {
           romanization: "wǒmen yuē xīngqīliù, hǎo bù hǎo?",
           translation: "On se donne rendez-vous samedi, d'accord ?",
           content:
-            "約 (yuē) = prendre rendez-vous, fixer un moment. 好不好 (hǎo bù hǎo) = d'accord ou pas ? C'est une façon courante de demander confirmation à Taiwan. La structure verbe + 不 + verbe est une alternative à 嗎 pour les questions oui/non.",
+            "約 (yuē) = prendre rendez-vous, fixer un moment. 好不好 (hǎo bù hǎo) = d'accord ou pas ? C'est une façon courante de demander confirmation à Taïwan. La structure verbe + 不 + verbe est une alternative à 嗎 pour les questions oui/non.",
         },
         {
           type: "example",
@@ -108,18 +108,18 @@ export const unit46: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, quand on propose un rendez-vous, on précise souvent le lieu avec 在 (zài). Par exemple : 我們明天下午三點在咖啡廳見 (on se voit demain à 15h au café). L'ordre complet : sujet + temps + lieu + verbe.",
+            "À Taïwan, quand on propose un rendez-vous, on précise souvent le lieu avec 在 (zài). Par exemple : 我們明天下午三點在咖啡廳見 (on se voit demain à 15h au café). L'ordre complet : sujet + temps + lieu + verbe.",
         },
       ],
     },
     {
-      title: "La ponctualité et les rendez-vous à Taiwan",
+      title: "La ponctualité et les rendez-vous à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Les Taiwanais sont généralement ponctuels, surtout dans un contexte professionnel. Pour les sorties entre amis, il y a plus de flexibilité, mais arriver très en retard sans prévenir est mal vu. Envoyer un message LINE (l'application de messagerie la plus utilisée à Taiwan) pour prévenir d'un retard est la norme.",
+            "Les Taïwanais sont généralement ponctuels, surtout dans un contexte professionnel. Pour les sorties entre amis, il y a plus de flexibilité, mais arriver très en retard sans prévenir est mal vu. Envoyer un message LINE (l'application de messagerie la plus utilisée à Taïwan) pour prévenir d'un retard est la norme.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit46: CourseUnit = {
           romanization: "bù hǎo yìsi, wǒ huì wǎn yìdiǎn dào.",
           translation: "Désolé, j'arriverai un peu en retard.",
           content:
-            "不好意思 (bù hǎo yìsi) est l'expression de politesse la plus courante à Taiwan — plus fréquente que 對不起 (duìbùqǐ). Elle signifie « je suis gêné / désolé » et s'utilise pour les petits retards, les dérangements, les demandes polies.",
+            "不好意思 (bù hǎo yìsi) est l'expression de politesse la plus courante à Taïwan — plus fréquente que 對不起 (duìbùqǐ). Elle signifie « je suis gêné / désolé » et s'utilise pour les petits retards, les dérangements, les demandes polies.",
         },
         {
           type: "example",
@@ -135,17 +135,17 @@ export const unit46: CourseUnit = {
           romanization: "jīntiān wǎnshàng yào bú yào yìqǐ chīfàn?",
           translation: "Ce soir, on mange ensemble ?",
           content:
-            "要不要 (yào bú yào) = tu veux ou tu veux pas — c'est la façon la plus courante de proposer quelque chose à Taiwan. 一起 (yìqǐ) = ensemble. Manger ensemble (吃飯) est l'activité sociale numéro un à Taiwan — plus que boire un verre.",
+            "要不要 (yào bú yào) = tu veux ou tu veux pas — c'est la façon la plus courante de proposer quelque chose à Taïwan. 一起 (yìqǐ) = ensemble. Manger ensemble (吃飯) est l'activité sociale numéro un à Taïwan — plus que boire un verre.",
         },
         {
           type: "text",
           content:
-            "Les Taiwanais adorent planifier des sorties autour de la nourriture. « On se retrouve pour manger » est l'invitation la plus courante. Les repas sont des moments de partage importants, souvent en groupe. Si un Taiwanais t'invite à manger, c'est un signe d'amitié sincère — accepte !",
+            "Les Taïwanais adorent planifier des sorties autour de la nourriture. « On se retrouve pour manger » est l'invitation la plus courante. Les repas sont des moments de partage importants, souvent en groupe. Si un Taïwanais t'invite à manger, c'est un signe d'amitié sincère — accepte !",
         },
         {
           type: "tip",
           content:
-            "Quand un Taiwanais dit 改天再約 (gǎitiān zài yuē, « on se voit une autre fois »), c'est parfois une politesse qui ne mène pas toujours à un vrai rendez-vous — un peu comme le « on se fait un truc bientôt » français. Si tu veux vraiment te voir, propose une date précise : 那我們約禮拜六？",
+            "Quand un Taïwanais dit 改天再約 (gǎitiān zài yuē, « on se voit une autre fois »), c'est parfois une politesse qui ne mène pas toujours à un vrai rendez-vous — un peu comme le « on se fait un truc bientôt » français. Si tu veux vraiment te voir, propose une date précise : 那我們約禮拜六？",
         },
       ],
     },
@@ -506,7 +506,7 @@ export const unit46: CourseUnit = {
       id: "unit-46-ex8",
       type: "comprehension",
       question:
-        "Que signifie 改天再約 dans une conversation entre Taiwanais ?",
+        "Que signifie 改天再約 dans une conversation entre Taïwanais ?",
       correctAnswer:
         "C'est une politesse qui signifie « on se voit une autre fois » — mais ce n'est pas toujours un vrai engagement",
       options: [

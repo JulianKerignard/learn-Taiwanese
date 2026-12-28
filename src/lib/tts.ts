@@ -259,14 +259,17 @@ let warmed = false;
 
 /**
  * Loads the edition's audio manifest while the page is idle, so the first tap
- * does not wait for it (57 KB gzipped for Japanese). Called by every audio
- * button as it mounts; only the first call does anything per page load.
+ * does not wait for it (57 KB gzipped for Japanese). The browser's own voices,
+ * the last resort of speak(), are asked for as well: they load late, and until
+ * then nothing tells whether one of them speaks the language. Called by every
+ * audio button as it mounts; only the first call does anything per page load.
  */
 export function warmSpeech(): void {
   if (typeof window === "undefined" || warmed) return;
   warmed = true;
   whenIdle(() => {
     getManifest().catch(() => {});
+    window.speechSynthesis?.getVoices();
   });
 }
 
@@ -375,21 +378,6 @@ function speakFallback(text: string, rate: number, id: number): Promise<boolean>
     utterance.onerror = finish;
     activeUtterance = utterance;
     window.speechSynthesis.speak(utterance);
-  });
-}
-
-export function initVoices(): Promise<void> {
-  return new Promise((resolve) => {
-    if (typeof window === "undefined" || !window.speechSynthesis) {
-      resolve();
-      return;
-    }
-    const voices = window.speechSynthesis.getVoices();
-    if (voices.length > 0) {
-      resolve();
-      return;
-    }
-    window.speechSynthesis.onvoiceschanged = () => resolve();
   });
 }
 

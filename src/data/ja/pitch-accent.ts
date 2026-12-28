@@ -73,7 +73,7 @@ export const accentGroups: AccentGroup[] = [
   {
     id: "odaka",
     description:
-      "La chute a lieu après la DERNIÈRE more. Seul isolé, un mot odaka sonne comme un mot plat : la différence ne s'entend que sur la particule suivante, qui tombe. C'est le schéma le plus difficile à percevoir.",
+      "La chute a lieu après la dernière more. Dit seul, un mot odaka sonne comme un mot plat : la différence ne s'entend que sur la particule suivante, qui tombe. C'est le schéma le plus difficile à percevoir.",
     words: [
       { term: "花", reading: "はな", romanization: "hana", downstep: 2, french: "Fleur", english: "Flower", segments: [{ text: "花", reading: "はな" }] },
       { term: "山", reading: "やま", romanization: "yama", downstep: 2, french: "Montagne", english: "Mountain", segments: [{ text: "山", reading: "やま" }] },
@@ -136,7 +136,7 @@ export const minimalPairs: MinimalPair[] = [
       { term: "今", downstep: 1, french: "Maintenant", english: "Now" },
       { term: "居間", downstep: 2, french: "Le salon", english: "Living room" },
     ],
-    note: "Contexte suffit presque toujours à lever l'ambiguïté, mais l'accent la lève immédiatement.",
+    note: "Le contexte suffit presque toujours à lever l'ambiguïté, mais l'accent la lève immédiatement.",
   },
   {
     reading: "かき",

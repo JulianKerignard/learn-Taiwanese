@@ -26,7 +26,7 @@ export const levels: ProficiencyLevel[] = [
     title: "Communication",
     titleNative: "初級",
     secondaryLabel: "TOCFL Niveau 2 (基礎級)",
-    description: "Construction de phrases, vie sociale, culture taiwanaise et grammaire intermédiaire",
+    description: "Construction de phrases, vie sociale, culture taïwanaise et grammaire intermédiaire",
     chapterNumbers: [3, 4, 5],
     color: { badge: "bg-hsk-2", surface: "bg-hsk-2/10", text: "text-hsk-2" },
   },

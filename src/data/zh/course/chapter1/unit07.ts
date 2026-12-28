@@ -7,7 +7,7 @@ export const unit07: CourseUnit = {
   titleNative: "問問題",
   chapter: 1,
   description:
-    "Maîtrisez les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taiwan.",
+    "Maîtrisez les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taïwan.",
   icon: "問",
 
   sections: [
@@ -82,13 +82,13 @@ export const unit07: CourseUnit = {
           type: "example",
           native: "你喜歡台灣嗎？",
           romanization: "nǐ xǐhuān Táiwān ma?",
-          translation: "Tu aimes Taiwan ?",
+          translation: "Tu aimes Taïwan ?",
           content: "嗎 transforme n'importe quelle phrase en question oui/non.",
         },
         {
           type: "text",
           content:
-            "Méthode 2 : La structure A 不 A (ou V 不 V). On répète le verbe avec 不 au milieu. C'est plus naturel et plus courant à l'oral à Taiwan. 好不好？(d'accord ou pas ?) 是不是？(c'est le cas ou pas ?) 喜歡不喜歡？(tu aimes ou pas ?).",
+            "Méthode 2 : La structure A 不 A (ou V 不 V). On répète le verbe avec 不 au milieu. C'est plus naturel et plus courant à l'oral à Taïwan. 好不好？(d'accord ou pas ?) 是不是？(c'est le cas ou pas ?) 喜歡不喜歡？(tu aimes ou pas ?).",
         },
         {
           type: "example",
@@ -113,18 +113,18 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 — Avec 嗎 (la plus simple, pour les débutants)** :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 — Avec A不A (plus naturelle à l'oral)** :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taiwan.\n\n**Version 3 — Avec un mot interrogatif (pas applicable ici)** :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taiwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilisez 嗎 en cas de doute.",
+            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 — Avec 嗎 (la plus simple, pour les débutants)** :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 — Avec A不A (plus naturelle à l'oral)** :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taïwan.\n\n**Version 3 — Avec un mot interrogatif (pas applicable ici)** :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taïwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilisez 嗎 en cas de doute.",
         },
       ],
     },
     {
-      title: "Questions pratiques pour Taiwan",
+      title: "Questions pratiques pour Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Trois questions qui vous sauveront la vie à Taiwan au quotidien. Apprenez-les par cœur avant même de comprendre chaque caractère. La survie d'abord, la grammaire ensuite.",
+            "Trois questions qui vous sauveront la vie à Taïwan au quotidien. Apprenez-les par cœur avant même de comprendre chaque caractère. La survie d'abord, la grammaire ensuite.",
         },
         {
           type: "example",
@@ -175,12 +175,12 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Préparez-vous — voici les 10 questions que les Taiwanais vous poseront le plus souvent. Apprenez les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taiwan ?\n3. 你為什麼來台灣？ → Pourquoi Taiwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on vous le demande PENDANT que vous parlez chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taiwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taiwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taiwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir Unit 04 — c'est normal ici)",
+            "Préparez-vous — voici les 10 questions que les Taïwanais vous poseront le plus souvent. Apprenez les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taïwan ?\n3. 你為什麼來台灣？ → Pourquoi Taïwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on vous le demande PENDANT que vous parlez chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taïwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taïwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taïwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir Unit 04 — c'est normal ici)",
         },
         {
           type: "tip",
           content:
-            "Les 10 questions de survie à poser au quotidien à Taiwan :\n\n1. 這個多少錢？ → Combien ça coûte ?\n2. 廁所在哪裡？ → Où sont les toilettes ?\n3. 這是什麼？ → C'est quoi ?\n4. 怎麼去？ → Comment y aller ?\n5. 有沒有 WiFi？ → Y a-t-il du WiFi ?\n6. 可以刷卡嗎？ → Je peux payer par carte ?\n7. 幾點開？/ 幾點關？ → Ça ouvre/ferme à quelle heure ?\n8. 最近的捷運站在哪裡？ → Où est la station de MRT la plus proche ?\n9. 你推薦什麼？ → Tu recommandes quoi ?\n10. 可以幫我嗎？ → Tu peux m'aider ?",
+            "Les 10 questions de survie à poser au quotidien à Taïwan :\n\n1. 這個多少錢？ → Combien ça coûte ?\n2. 廁所在哪裡？ → Où sont les toilettes ?\n3. 這是什麼？ → C'est quoi ?\n4. 怎麼去？ → Comment y aller ?\n5. 有沒有 WiFi？ → Y a-t-il du WiFi ?\n6. 可以刷卡嗎？ → Je peux payer par carte ?\n7. 幾點開？/ 幾點關？ → Ça ouvre/ferme à quelle heure ?\n8. 最近的捷運站在哪裡？ → Où est la station de MRT la plus proche ?\n9. 你推薦什麼？ → Tu recommandes quoi ?\n10. 可以幫我嗎？ → Tu peux m'aider ?",
         },
       ],
     },
@@ -195,7 +195,7 @@ export const unit07: CourseUnit = {
         native: "不好意思，請問捷運站在哪裡？",
         romanization: "bù hǎo yìsi, qǐngwèn jiéyùn zhàn zài nǎlǐ?",
         french: "Excusez-moi, où est la station de métro ?",
-        note: "不好意思 (excusez-moi) est la façon polie d'aborder un inconnu. 捷運 = MRT (métro de Taiwan).",
+        note: "不好意思 (excusez-moi) est la façon polie d'aborder un inconnu. 捷運 = MRT (métro de Taïwan).",
       },
       {
         speaker: "Passant",

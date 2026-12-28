@@ -28,7 +28,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Niveau estimé :\n\n- TOCFL Band A (Level 1-2) — 華語文能力測驗 入門基礎級\n- HSK 2-3 (équivalent approximatif)\n- CECR A1-A2 (équivalent européen)\n\nC'est le niveau de survie autonome à Taiwan. Tu peux vivre, manger, te déplacer, socialiser et apprendre par toi-même.",
+            "Niveau estimé :\n\n- TOCFL Band A (Level 1-2) — 華語文能力測驗 入門基礎級\n- HSK 2-3 (équivalent approximatif)\n- CECR A1-A2 (équivalent européen)\n\nC'est le niveau de survie autonome à Taïwan. Tu peux vivre, manger, te déplacer, socialiser et apprendre par toi-même.",
         },
       ],
     },
@@ -44,12 +44,12 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Les 3 piliers pour progresser :\n\n1. Immersion : vis en chinois autant que possible. Change la langue de ton téléphone, regarde des vidéos taiwanaises, écoute de la musique mandarine.\n\n2. Étude structurée : continue avec un manuel (TOCFL officiel, 當代中文 de NTNU) ou une école de langue.\n\n3. Pratique active : parle tous les jours, même 10 minutes. Avec un ami, un échange linguistique, ou même seul en répétant des phrases.",
+            "Les 3 piliers pour progresser :\n\n1. Immersion : vis en chinois autant que possible. Change la langue de ton téléphone, regarde des vidéos taïwanaises, écoute de la musique mandarine.\n\n2. Étude structurée : continue avec un manuel (TOCFL officiel, 當代中文 de NTNU) ou une école de langue.\n\n3. Pratique active : parle tous les jours, même 10 minutes. Avec un ami, un échange linguistique, ou même seul en répétant des phrases.",
         },
         {
           type: "text",
           content:
-            "Ressources avancées :\n\n- Séries TV taiwanaises : 我的婆婆怎麼那麼可愛 (Ma belle-mère est trop mignonne), 想見你 (Someday or One Day), 華燈初上 (Light The Night)\n- Podcasts : 台灣好 (Taiwan Hao), Learn Taiwanese Mandarin\n- Livres gradés : Chinese Breeze (Level 2-3), 華語小學堂 de NTNU\n- Si tu es à Taiwan : inscription à une école de langue (NTNU MTC, NTU ICLP, TLI)",
+            "Ressources avancées :\n\n- Séries TV taïwanaises : 我的婆婆怎麼那麼可愛 (Ma belle-mère est trop mignonne), 想見你 (Someday or One Day), 華燈初上 (Light The Night)\n- Podcasts : 台灣好 (Taïwan Hao), Learn Taiwanese Mandarin\n- Livres gradés : Chinese Breeze (Level 2-3), 華語小學堂 de NTNU\n- Si tu es à Taïwan : inscription à une école de langue (NTNU MTC, NTU ICLP, TLI)",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Ce parcours n'est que le début. Le mandarin est une langue infinie — mais tu as maintenant les fondations solides pour construire dessus. Chaque jour à Taiwan sera une leçon de plus.",
+            "Ce parcours n'est que le début. Le mandarin est une langue infinie — mais tu as maintenant les fondations solides pour construire dessus. Chaque jour à Taïwan sera une leçon de plus.",
         },
         {
           type: "text",
@@ -79,7 +79,7 @@ export const unit40: CourseUnit = {
           type: "example",
           native: "祝你在台灣生活愉快！",
           romanization: "zhù nǐ zài Táiwān shēnghuó yúkuài!",
-          translation: "Je te souhaite une vie heureuse à Taiwan !",
+          translation: "Je te souhaite une vie heureuse à Taïwan !",
           content:
             "C'est notre dernier mot. Maintenant, c'est à toi de jouer. 台灣歡迎你！",
         },
@@ -89,7 +89,7 @@ export const unit40: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul retrouve 小偉 dans un café à Taipei après 6 mois à Taiwan. Conversation utilisant toutes les structures apprises.",
+      "Paul retrouve 小偉 dans un café à Taipei après 6 mois à Taïwan. Conversation utilisant toutes les structures apprises.",
     lines: [
       {
         speaker: "小偉",
@@ -97,7 +97,7 @@ export const unit40: CourseUnit = {
         romanization:
           "wa, nǐ lái Táiwān yǐjīng bàn nián le! nǐ bǎ zhōngwén xué de zěnmeyàng le?",
         french:
-          "Waouh, ça fait déjà 6 mois que tu es à Taiwan ! Comment va ton apprentissage du chinois ?",
+          "Waouh, ça fait déjà 6 mois que tu es à Taïwan ! Comment va ton apprentissage du chinois ?",
         note: "了₂ (constat), 把 + complément de degré.",
       },
       {
@@ -131,7 +131,7 @@ export const unit40: CourseUnit = {
         speaker: "小偉",
         native: "你在台灣最喜歡什麼？",
         romanization: "nǐ zài Táiwān zuì xǐhuān shénme?",
-        french: "Qu'est-ce que tu aimes le plus à Taiwan ?",
+        french: "Qu'est-ce que tu aimes le plus à Taïwan ?",
       },
       {
         speaker: "Paul",
@@ -140,16 +140,16 @@ export const unit40: CourseUnit = {
         romanization:
           "yèshì de xiǎochī zuì hǎochī! érqiě Táiwān rén dōu hěn rèqíng. zhè bàn nián de huíyì, wǒ yí bèizi dōu bú huì wàngjì.",
         french:
-          "La street food du marché de nuit est la meilleure ! Et les Taiwanais sont tous très chaleureux. Les souvenirs de ces 6 mois, je ne les oublierai jamais.",
+          "La street food du marché de nuit est la meilleure ! Et les Taïwanais sont tous très chaleureux. Les souvenirs de ces 6 mois, je ne les oublierai jamais.",
         note: "最 (superlatif), 而且 (de plus), 不會 (futur négatif), 一輩子 (toute la vie).",
       },
     ],
   },
 
   keyPoints: [
-    "Après 40 unités : ~600 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taiwanaise.",
-    "Niveau atteint : TOCFL Band A (Level 1-2) / HSK 2-3 / CECR A1-A2. Survie autonome à Taiwan.",
-    "Prochaine étape : TOCFL Level 3 (Band B, ~2500 mots). Ressources : NTNU MTC, séries TV, podcasts taiwanais.",
+    "Après 40 unités : ~600 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taïwanaise.",
+    "Niveau atteint : TOCFL Band A (Level 1-2) / HSK 2-3 / CECR A1-A2. Survie autonome à Taïwan.",
+    "Prochaine étape : TOCFL Level 3 (Band B, ~2500 mots). Ressources : NTNU MTC, séries TV, podcasts taïwanais.",
     "Les 3 piliers : immersion (vivre en chinois), étude structurée (manuels/école), pratique active (parler chaque jour).",
     "祝你在台灣生活愉快！Le meilleur professeur est la rue. Chaque interaction est une leçon.",
   ],
@@ -260,7 +260,7 @@ export const unit40: CourseUnit = {
       example: {
         sentence: "在台灣的生活很方便。",
         romanization: "zài Táiwān de shēnghuó hěn fāngbiàn.",
-        translation: "La vie à Taiwan est très pratique.",
+        translation: "La vie à Taïwan est très pratique.",
       },
     },
     {
@@ -296,7 +296,7 @@ export const unit40: CourseUnit = {
       id: "unit-40-ex2",
       type: "translate",
       question:
-        "Traduis en chinois : « Bien que je sois allé à Taiwan trois fois, je n'ai jamais vu le lever du soleil à Alishan. »",
+        "Traduis en chinois : « Bien que je sois allé à Taïwan trois fois, je n'ai jamais vu le lever du soleil à Alishan. »",
       correctAnswer: "雖然我去過台灣三次，但是我沒看過阿里山的日出。",
       options: [
         "雖然我去過台灣三次，但是我沒看過阿里山的日出。",
@@ -463,13 +463,13 @@ export const unit40: CourseUnit = {
       id: "unit-40-ex15",
       type: "fill-blank",
       question:
-        "我___台灣以前，一句中文都不會說。(Avant de venir à Taiwan, je ne savais pas dire un mot de chinois.)",
+        "我___台灣以前，一句中文都不會說。(Avant de venir à Taïwan, je ne savais pas dire un mot de chinois.)",
       correctAnswer: "來",
       options: ["來", "去", "到", "在"],
       optionsHint: ["lái", "qù", "dào", "zài"],
       optionsReading: ["ㄌㄞˊ", "ㄑㄩˋ", "ㄉㄠˋ", "ㄗㄞˋ"],
-      hint: "Verbe de mouvement vers Taiwan (perspective du locuteur sur place).",
-      hintReading: "Verbe de mouvement vers Taiwan (perspective du locuteur sur place).",
+      hint: "Verbe de mouvement vers Taïwan (perspective du locuteur sur place).",
+      hintReading: "Verbe de mouvement vers Taïwan (perspective du locuteur sur place).",
     },
     // --- 5 exercices "comprehension" (textes courts) ---
     {

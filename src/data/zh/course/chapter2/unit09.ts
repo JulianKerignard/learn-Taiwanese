@@ -7,7 +7,7 @@ export const unit09: CourseUnit = {
   titleNative: "餐廳和夜市",
   chapter: 2,
   description:
-    "Commandez à manger, découvrez la cuisine taiwanaise incontournable et survivez aux marchés de nuit.",
+    "Commandez à manger, découvrez la cuisine taïwanaise incontournable et survivez aux marchés de nuit.",
   icon: "餐",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit09: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour commander à manger à Taiwan, deux structures essentielles : 我要 (wǒ yào, je veux) et 請給我 (qǐng gěi wǒ, s'il vous plaît donnez-moi). La première est directe et naturelle, la seconde est un peu plus polie.",
+            "Pour commander à manger à Taïwan, deux structures essentielles : 我要 (wǒ yào, je veux) et 請給我 (qǐng gěi wǒ, s'il vous plaît donnez-moi). La première est directe et naturelle, la seconde est un peu plus polie.",
         },
         {
           type: "example",
@@ -61,48 +61,48 @@ export const unit09: CourseUnit = {
           native: "買單！",
           romanization: "mǎidān!",
           translation: "L'addition !",
-          content: "À Taiwan, on paie souvent à la caisse en sortant, pas à table.",
+          content: "À Taïwan, on paie souvent à la caisse en sortant, pas à table.",
         },
         {
           type: "tip",
           content:
-            "Pas de pourboire à Taiwan ! Le service est inclus. Laisser un pourboire peut même mettre mal à l'aise le serveur.",
+            "Pas de pourboire à Taïwan ! Le service est inclus. Laisser un pourboire peut même mettre mal à l'aise le serveur.",
         },
         {
           type: "text",
           content:
-            "Le système de commande à Taiwan est unique au monde. Dans beaucoup de restaurants, vous recevez un bon de commande papier (菜單 càidān ou 點菜單 diǎncàidān) où vous cochez les plats et les quantités avec un crayon. Pas besoin de parler ! Vous remettez le papier au serveur. C'est le système parfait pour un débutant en chinois. Vous verrez souvent les colonnes : 品名 (pǐnmíng, nom du plat), 數量 (shùliàng, quantité), 單價 (dānjià, prix unitaire). Cochez, indiquez la quantité, remettez la feuille, c'est tout. Dans les restaurants plus haut de gamme ou les stands de marché de nuit, il faut commander à l'oral — c'est là que 我要... et 給我... deviennent essentiels. Dans certains restaurants modernes, la commande se fait aussi par tablette ou QR code avec menu numérique — souvent disponible en anglais dans les zones touristiques. Autre système courant : les distributeurs automatiques de tickets (券 quàn) à l'entrée, surtout dans les restaurants de ramen japonais très populaires à Taiwan.",
+            "Le système de commande à Taïwan est unique au monde. Dans beaucoup de restaurants, vous recevez un bon de commande papier (菜單 càidān ou 點菜單 diǎncàidān) où vous cochez les plats et les quantités avec un crayon. Pas besoin de parler ! Vous remettez le papier au serveur. C'est le système parfait pour un débutant en chinois. Vous verrez souvent les colonnes : 品名 (pǐnmíng, nom du plat), 數量 (shùliàng, quantité), 單價 (dānjià, prix unitaire). Cochez, indiquez la quantité, remettez la feuille, c'est tout. Dans les restaurants plus haut de gamme ou les stands de marché de nuit, il faut commander à l'oral — c'est là que 我要... et 給我... deviennent essentiels. Dans certains restaurants modernes, la commande se fait aussi par tablette ou QR code avec menu numérique — souvent disponible en anglais dans les zones touristiques. Autre système courant : les distributeurs automatiques de tickets (券 quàn) à l'entrée, surtout dans les restaurants de ramen japonais très populaires à Taïwan.",
         },
         {
           type: "tip",
           content:
-            "La phrase magique au restaurant : 有什麼推薦的嗎？(yǒu shénme tuījiàn de ma? — vous recommandez quoi ?). Les Taiwanais ADORENT recommander leur nourriture et vous obtiendrez toujours le meilleur plat de la maison. Autre astuce : dites 跟他一樣 (gēn tā yīyàng — la même chose que lui) en pointant le plat d'un autre client. C'est parfaitement acceptable et courant à Taiwan. Personne ne sera offensé — au contraire, c'est un compliment indirect pour le plat. Si vous voulez demander ce qu'un autre client mange, vous pouvez dire : 請問他吃的是什麼？(qǐngwèn tā chī de shì shénme? — excusez-moi, qu'est-ce qu'il mange ?). Le serveur vous répondra avec plaisir.",
+            "La phrase magique au restaurant : 有什麼推薦的嗎？(yǒu shénme tuījiàn de ma? — vous recommandez quoi ?). Les Taïwanais ADORENT recommander leur nourriture et vous obtiendrez toujours le meilleur plat de la maison. Autre astuce : dites 跟他一樣 (gēn tā yīyàng — la même chose que lui) en pointant le plat d'un autre client. C'est parfaitement acceptable et courant à Taïwan. Personne ne sera offensé — au contraire, c'est un compliment indirect pour le plat. Si vous voulez demander ce qu'un autre client mange, vous pouvez dire : 請問他吃的是什麼？(qǐngwèn tā chī de shì shénme? — excusez-moi, qu'est-ce qu'il mange ?). Le serveur vous répondra avec plaisir.",
         },
         {
           type: "warning",
           content:
-            "Les allergies alimentaires à Taiwan : la cuisine taiwanaise utilise beaucoup de 花生 huāshēng (cacahuètes), 蝦 xiā (crevettes), 醬油 jiàngyóu (sauce soja, qui contient du blé), et 味精 wèijīng (MSG/glutamate). Si vous avez des allergies, apprenez par cœur : 我對...過敏 (wǒ duì...guòmǐn — je suis allergique à...). Écrivez-le aussi sur une carte que vous montrerez — certains vendeurs de marché de nuit ne comprennent pas toujours bien les étrangers dans le bruit ambiant. Phrases vitales : 這個有花生嗎？(zhège yǒu huāshēng ma? — est-ce qu'il y a des cacahuètes dedans ?), 我不能吃海鮮 (wǒ bù néng chī hǎixiān — je ne peux pas manger de fruits de mer), 我對蝦過敏，吃了會很嚴重 (wǒ duì xiā guòmǐn, chī le huì hěn yánzhòng — je suis allergique aux crevettes, ça peut être grave si j'en mange). Taiwan est un pays où l'on prend les allergies au sérieux, mais la communication est la clé. Préparez une carte en chinois avec vos allergies — les pharmacies et hôpitaux sont aussi très accessibles en cas de problème.",
+            "Les allergies alimentaires à Taïwan : la cuisine taïwanaise utilise beaucoup de 花生 huāshēng (cacahuètes), 蝦 xiā (crevettes), 醬油 jiàngyóu (sauce soja, qui contient du blé), et 味精 wèijīng (MSG/glutamate). Si vous avez des allergies, apprenez par cœur : 我對...過敏 (wǒ duì...guòmǐn — je suis allergique à...). Écrivez-le aussi sur une carte que vous montrerez — certains vendeurs de marché de nuit ne comprennent pas toujours bien les étrangers dans le bruit ambiant. Phrases vitales : 這個有花生嗎？(zhège yǒu huāshēng ma? — est-ce qu'il y a des cacahuètes dedans ?), 我不能吃海鮮 (wǒ bù néng chī hǎixiān — je ne peux pas manger de fruits de mer), 我對蝦過敏，吃了會很嚴重 (wǒ duì xiā guòmǐn, chī le huì hěn yánzhòng — je suis allergique aux crevettes, ça peut être grave si j'en mange). Taïwan est un pays où l'on prend les allergies au sérieux, mais la communication est la clé. Préparez une carte en chinois avec vos allergies — les pharmacies et hôpitaux sont aussi très accessibles en cas de problème.",
         },
       ],
     },
     {
-      title: "La cuisine taiwanaise",
+      title: "La cuisine taïwanaise",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "La nourriture est LE sujet de conversation numéro 1 à Taiwan. Les Taiwanais se saluent avec 你吃了嗎？(nǐ chī le ma? — tu as mangé ?) au lieu de « ça va ? ». Ne pas savoir commander à manger est le plus grand handicap pour un étranger. Le système de commande à Taiwan varie selon le type d'établissement. Stand de rue / marché de nuit : commande orale, on pointe du doigt, on paye en cash. Pas de menu parfois — regardez ce que les autres commandent. Restaurant avec menu : souvent un formulaire papier (菜單 càidān) où vous cochez les plats et la quantité. Pas besoin de parler au serveur — donnez le papier. C'est le système idéal pour les débutants en chinois. Convenience store : les 7-Eleven et FamilyMart ont un micro-ondes. Achetez un bento (便當 biàndāng), on vous demandera 要加熱嗎？(yào jiārè ma? — voulez-vous réchauffer ?), répondez 好 (oui) ou 不用 (bùyòng, pas besoin). Restaurant de hot pot (火鍋 huǒguō) : vous choisissez une base de bouillon (麻辣 málà pour épicé, 番茄 fānqié pour tomate, 藥膳 yàoshàn pour herbes chinoises), puis les ingrédients au buffet. C'est la sortie sociale numéro 1 des Taiwanais — entre amis, en couple, en famille, le hot pot est l'activité par défaut. Les plats que vous DEVEZ connaître (ils sont partout) : 滷肉飯 (lǔ ròu fàn, riz au porc braisé — LE plat national, 35-50 NT$, dans chaque restaurant), 牛肉麵 (niú ròu miàn, soupe de nouilles au bœuf — Taiwan en est obsédé, il y a même un festival annuel à Taipei), 小籠包 (xiǎo lóng bāo, raviolis vapeur — inventés à Shanghai, mais Taiwan prétend les avoir perfectionnés grâce à 鼎泰豐 Dǐn Tài Fēng / Din Tai Fung), 珍珠奶茶 (zhēn zhū nǎi chá, bubble tea — inventé à Taiwan à Taichung en 1983 par le salon de thé 春水堂 Chūn Shuǐ Táng, fierté nationale absolue), 蚵仔煎 (ô-á-jiān en taiwanais, prononciation standard : é zǐ jiān, omelette aux huîtres — le snack de marché de nuit emblématique), 臭豆腐 (chòu dòu fu, tofu puant — l'odeur est horrible, le goût est... un rite de passage. Si vous arrivez à en manger et à aimer, les Taiwanais vous respecteront énormément), 鳳梨酥 (fèng lí sū, gâteau à l'ananas — le souvenir que TOUT le monde ramène de Taiwan, la marque 微熱山丘 Wēirè Shānqiū / SunnyHills est la référence).",
+            "La nourriture est LE sujet de conversation numéro 1 à Taïwan. Les Taïwanais se saluent avec 你吃了嗎？(nǐ chī le ma? — tu as mangé ?) au lieu de « ça va ? ». Ne pas savoir commander à manger est le plus grand handicap pour un étranger. Le système de commande à Taïwan varie selon le type d'établissement. Stand de rue / marché de nuit : commande orale, on pointe du doigt, on paye en cash. Pas de menu parfois — regardez ce que les autres commandent. Restaurant avec menu : souvent un formulaire papier (菜單 càidān) où vous cochez les plats et la quantité. Pas besoin de parler au serveur — donnez le papier. C'est le système idéal pour les débutants en chinois. Convenience store : les 7-Eleven et FamilyMart ont un micro-ondes. Achetez un bento (便當 biàndāng), on vous demandera 要加熱嗎？(yào jiārè ma? — voulez-vous réchauffer ?), répondez 好 (oui) ou 不用 (bùyòng, pas besoin). Restaurant de hot pot (火鍋 huǒguō) : vous choisissez une base de bouillon (麻辣 málà pour épicé, 番茄 fānqié pour tomate, 藥膳 yàoshàn pour herbes chinoises), puis les ingrédients au buffet. C'est la sortie sociale numéro 1 des Taïwanais — entre amis, en couple, en famille, le hot pot est l'activité par défaut. Les plats que vous DEVEZ connaître (ils sont partout) : 滷肉飯 (lǔ ròu fàn, riz au porc braisé — LE plat national, 35-50 NT$, dans chaque restaurant), 牛肉麵 (niú ròu miàn, soupe de nouilles au bœuf — Taïwan en est obsédé, il y a même un festival annuel à Taipei), 小籠包 (xiǎo lóng bāo, raviolis vapeur — inventés à Shanghai, mais Taïwan prétend les avoir perfectionnés grâce à 鼎泰豐 Dǐn Tài Fēng / Din Tai Fung), 珍珠奶茶 (zhēn zhū nǎi chá, bubble tea — inventé à Taïwan à Taichung en 1983 par le salon de thé 春水堂 Chūn Shuǐ Táng, fierté nationale absolue), 蚵仔煎 (ô-á-jiān en taïwanais, prononciation standard : é zǐ jiān, omelette aux huîtres — le snack de marché de nuit emblématique), 臭豆腐 (chòu dòu fu, tofu puant — l'odeur est horrible, le goût est... un rite de passage. Si vous arrivez à en manger et à aimer, les Taïwanais vous respecteront énormément), 鳳梨酥 (fèng lí sū, gâteau à l'ananas — le souvenir que TOUT le monde ramène de Taïwan, la marque 微熱山丘 Wēirè Shānqiū / SunnyHills est la référence).",
         },
         {
           type: "text",
           content:
-            "Le petit-déjeuner taiwanais est une institution à part entière. Les 早餐店 (zǎocān diàn, littéralement « boutique de petit-déjeuner ») sont partout dans chaque quartier. Ce sont des petits restaurants qui ouvrent dès 5h-6h du matin et ferment vers 11h. Le menu typique : 蛋餅 (dàn bǐng, crêpe roulée aux œufs — le classique absolu, souvent garnie de maïs, jambon ou thon), 燒餅油條 (shāobǐng yóutiáo, galette feuilletée avec beignet frit — le petit-déjeuner traditionnel chinois), 飯糰 (fàntuán, boule de riz gluant fourrée — avec 油條, viande séchée, légumes marinés), 豆漿 (dòujiāng, lait de soja — chaud ou froid, sucré 甜 ou salé 鹹), 蘿蔔糕 (luóbo gāo, galette de radis blanc — frite à la poêle, servie avec de la sauce soja). Un petit-déjeuner complet coûte entre 50 et 80 NT$. Les 早餐店 sont un lieu social important : beaucoup de Taiwanais y vont tous les matins et connaissent personnellement le patron.",
+            "Le petit-déjeuner taïwanais est une institution à part entière. Les 早餐店 (zǎocān diàn, littéralement « boutique de petit-déjeuner ») sont partout dans chaque quartier. Ce sont des petits restaurants qui ouvrent dès 5h-6h du matin et ferment vers 11h. Le menu typique : 蛋餅 (dàn bǐng, crêpe roulée aux œufs — le classique absolu, souvent garnie de maïs, jambon ou thon), 燒餅油條 (shāobǐng yóutiáo, galette feuilletée avec beignet frit — le petit-déjeuner traditionnel chinois), 飯糰 (fàntuán, boule de riz gluant fourrée — avec 油條, viande séchée, légumes marinés), 豆漿 (dòujiāng, lait de soja — chaud ou froid, sucré 甜 ou salé 鹹), 蘿蔔糕 (luóbo gāo, galette de radis blanc — frite à la poêle, servie avec de la sauce soja). Un petit-déjeuner complet coûte entre 50 et 80 NT$. Les 早餐店 sont un lieu social important : beaucoup de Taïwanais y vont tous les matins et connaissent personnellement le patron.",
         },
         {
           type: "text",
           content:
-            "Le bubble tea (珍珠奶茶 zhēnzhū nǎichá), inventé à Taichung en 1983 par le salon de thé 春水堂 (Chūn Shuǐ Táng), est une fierté nationale. Les chaînes les plus populaires : 50嵐 (Wǔshí Lán), 清心福全 (Qīngxīn Fúquán), CoCo都可. Quand vous commandez, on vous pose DEUX questions essentielles. Niveau de sucre : 全糖 (quán táng — 100%), 半糖 (bàn táng — 50%), 微糖 (wēi táng — 30%), 無糖 (wú táng — 0%). Niveau de glace : 正常冰 (zhèngcháng bīng — normal), 少冰 (shǎo bīng — peu de glace), 去冰 (qù bīng — sans glace). Les Taiwanais commandent souvent 半糖少冰 ou 微糖去冰. Commandez 半糖少冰 pour votre première fois — c'est le sweet spot.",
+            "Le bubble tea (珍珠奶茶 zhēnzhū nǎichá), inventé à Taichung en 1983 par le salon de thé 春水堂 (Chūn Shuǐ Táng), est une fierté nationale. Les chaînes les plus populaires : 50嵐 (Wǔshí Lán), 清心福全 (Qīngxīn Fúquán), CoCo都可. Quand vous commandez, on vous pose DEUX questions essentielles. Niveau de sucre : 全糖 (quán táng — 100%), 半糖 (bàn táng — 50%), 微糖 (wēi táng — 30%), 無糖 (wú táng — 0%). Niveau de glace : 正常冰 (zhèngcháng bīng — normal), 少冰 (shǎo bīng — peu de glace), 去冰 (qù bīng — sans glace). Les Taïwanais commandent souvent 半糖少冰 ou 微糖去冰. Commandez 半糖少冰 pour votre première fois — c'est le sweet spot.",
         },
         {
           type: "example",
@@ -115,17 +115,17 @@ export const unit09: CourseUnit = {
         {
           type: "text",
           content:
-            "Le gâteau à l'ananas (鳳梨酥 fènglísū) est LE souvenir que tout le monde ramène de Taiwan. Un petit sablé fourré de pâte d'ananas (ou mélange ananas-melon d'hiver pour les versions traditionnelles). Les marques les plus réputées : 佳德 (Jiā Dé, Chia Te — longues files d'attente devant leur boutique à Taipei), 微熱山丘 (Wēirè Shānqiū, SunnyHills — 100% ananas, plus acidulé), et 小潘 (Xiǎo Pān — excellent rapport qualité-prix). Un coffret de 12 pièces coûte entre 300 et 500 NT$ selon la marque.",
+            "Le gâteau à l'ananas (鳳梨酥 fènglísū) est LE souvenir que tout le monde ramène de Taïwan. Un petit sablé fourré de pâte d'ananas (ou mélange ananas-melon d'hiver pour les versions traditionnelles). Les marques les plus réputées : 佳德 (Jiā Dé, Chia Te — longues files d'attente devant leur boutique à Taipei), 微熱山丘 (Wēirè Shānqiū, SunnyHills — 100% ananas, plus acidulé), et 小潘 (Xiǎo Pān — excellent rapport qualité-prix). Un coffret de 12 pièces coûte entre 300 et 500 NT$ selon la marque.",
         },
         {
           type: "text",
           content:
-            "Quelques mots utiles pour vos préférences : 素食 (sùshí) = végétarien, 辣 (là) = piquant, 不辣 (bú là) = pas piquant. La cuisine taiwanaise est généralement moins épicée que la cuisine du Sichuan, mais mieux vaut demander.",
+            "Quelques mots utiles pour vos préférences : 素食 (sùshí) = végétarien, 辣 (là) = piquant, 不辣 (bú là) = pas piquant. La cuisine taïwanaise est généralement moins épicée que la cuisine du Sichuan, mais mieux vaut demander.",
         },
         {
           type: "text",
           content:
-            "Le hot pot (火鍋 huǒguō) est LA sortie sociale numéro un des Taiwanais — entre amis, en couple, en famille. C'est une fondue chinoise : un bouillon qui mijote au centre de la table, et vous y plongez les ingrédients de votre choix. Première étape : choisir la base de bouillon. Les options classiques : 麻辣 (málà — épicé au poivre du Sichuan), 番茄 (fānqié — tomate), 藥膳 (yàoshàn — herbes médicinales chinoises), 昆布 (kūnbù — algue kombu, léger). Beaucoup de restaurants proposent un pot divisé en deux (鴛鴦鍋 yuānyāng guō — « pot mandarin duck ») pour avoir deux bouillons différents. Ensuite, vous vous servez au buffet d'ingrédients : viandes tranchées fin, légumes, tofu, fruits de mer, nouilles, boulettes.",
+            "Le hot pot (火鍋 huǒguō) est LA sortie sociale numéro un des Taïwanais — entre amis, en couple, en famille. C'est une fondue chinoise : un bouillon qui mijote au centre de la table, et vous y plongez les ingrédients de votre choix. Première étape : choisir la base de bouillon. Les options classiques : 麻辣 (málà — épicé au poivre du Sichuan), 番茄 (fānqié — tomate), 藥膳 (yàoshàn — herbes médicinales chinoises), 昆布 (kūnbù — algue kombu, léger). Beaucoup de restaurants proposent un pot divisé en deux (鴛鴦鍋 yuānyāng guō — « pot mandarin duck ») pour avoir deux bouillons différents. Ensuite, vous vous servez au buffet d'ingrédients : viandes tranchées fin, légumes, tofu, fruits de mer, nouilles, boulettes.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit09: CourseUnit = {
         {
           type: "text",
           content:
-            "Les marchés de nuit (夜市 yèshì) sont l'âme de Taiwan. Ce ne sont pas de simples marchés : ce sont des lieux de vie où les familles, les amis et les couples viennent manger, jouer et flâner. Les plus célèbres de Taipei sont 士林夜市 (Shìlín yèshì, marché de Shilin) et 饒河夜市 (Ráohé yèshì, marché de Raohe).",
+            "Les marchés de nuit (夜市 yèshì) sont l'âme de Taïwan. Ce ne sont pas de simples marchés : ce sont des lieux de vie où les familles, les amis et les couples viennent manger, jouer et flâner. Les plus célèbres de Taipei sont 士林夜市 (Shìlín yèshì, marché de Shilin) et 饒河夜市 (Ráohé yèshì, marché de Raohe).",
         },
         {
           type: "text",
@@ -175,7 +175,7 @@ export const unit09: CourseUnit = {
         {
           type: "text",
           content:
-            "Détail culturel surprenant : à Taiwan, les reçus de caisse (統一發票 tǒngyī fāpiào) sont aussi des billets de loterie ! Tous les deux mois, un tirage au sort a lieu avec des prix allant de 200 NT$ à 10 millions NT$. Gardez vos tickets !",
+            "Détail culturel surprenant : à Taïwan, les reçus de caisse (統一發票 tǒngyī fāpiào) sont aussi des billets de loterie ! Tous les deux mois, un tirage au sort a lieu avec des prix allant de 200 NT$ à 10 millions NT$. Gardez vos tickets !",
         },
         {
           type: "tip",
@@ -185,22 +185,22 @@ export const unit09: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les marchés de nuit (夜市 yèshì) sont une institution unique à Taiwan. Voici les règles non-écrites : On goûte avant d'acheter : pour les fruits, les stands proposent souvent des échantillons. Dites 可以試吃嗎？(kěyǐ shìchī ma? — puis-je goûter ?). On mange debout ou en marchant : les tables sont rares. Certains stands ont des chaises, mais la norme est de manger en déambulant. Les reçus : GARDEZ TOUS VOS REÇUS (統一發票 tǒngyī fāpiào). Ils participent à une loterie nationale bimestrielle. Le gros lot est de 10 millions NT$ (environ 285,000 euros). Les Taiwanais vérifient religieusement leurs numéros sur l'app officielle 統一發票兌獎. Même un reçu de 35 NT$ pour un thé peut gagner ! Les allergies : beaucoup de plats contiennent des cacahuètes (花生 huāshēng), du sésame (芝麻 zhīma), des fruits de mer (海鮮 hǎixiān). Si vous êtes allergique, apprenez 我對...過敏 (wǒ duì...guòmǐn — je suis allergique à...). Le paiement : majoritairement en espèces. Certains grands stands acceptent LINE Pay ou la EasyCard, mais ne comptez pas dessus — ayez toujours du cash. Les heures : la plupart ouvrent vers 17h-18h et ferment vers minuit-1h. Le pic de fréquentation est entre 20h et 22h — c'est là que l'ambiance est la plus électrique mais aussi la plus bondée. Si vous voulez éviter la foule, allez vers 18h (début) ou après 22h30 (fin de soirée, certains stands bradent les restes). Le jour de la semaine compte aussi : les vendredis et samedis soir sont les plus chargés.",
+            "Les marchés de nuit (夜市 yèshì) sont une institution unique à Taïwan. Voici les règles non-écrites : On goûte avant d'acheter : pour les fruits, les stands proposent souvent des échantillons. Dites 可以試吃嗎？(kěyǐ shìchī ma? — puis-je goûter ?). On mange debout ou en marchant : les tables sont rares. Certains stands ont des chaises, mais la norme est de manger en déambulant. Les reçus : GARDEZ TOUS VOS REÇUS (統一發票 tǒngyī fāpiào). Ils participent à une loterie nationale bimestrielle. Le gros lot est de 10 millions NT$ (environ 285,000 euros). Les Taïwanais vérifient religieusement leurs numéros sur l'app officielle 統一發票兌獎. Même un reçu de 35 NT$ pour un thé peut gagner ! Les allergies : beaucoup de plats contiennent des cacahuètes (花生 huāshēng), du sésame (芝麻 zhīma), des fruits de mer (海鮮 hǎixiān). Si vous êtes allergique, apprenez 我對...過敏 (wǒ duì...guòmǐn — je suis allergique à...). Le paiement : majoritairement en espèces. Certains grands stands acceptent LINE Pay ou la EasyCard, mais ne comptez pas dessus — ayez toujours du cash. Les heures : la plupart ouvrent vers 17h-18h et ferment vers minuit-1h. Le pic de fréquentation est entre 20h et 22h — c'est là que l'ambiance est la plus électrique mais aussi la plus bondée. Si vous voulez éviter la foule, allez vers 18h (début) ou après 22h30 (fin de soirée, certains stands bradent les restes). Le jour de la semaine compte aussi : les vendredis et samedis soir sont les plus chargés.",
         },
         {
           type: "warning",
           content:
-            "Si vous êtes végétarien (素食 sùshí), Taiwan est un PARADIS. Le bouddhisme a créé une culture végétarienne riche — il y a des restaurants 素食 partout, reconnaissables au symbole 卍 (le svastika bouddhiste, qui n'a rien à voir avec le nazisme) ou au mot 素 en grand sur la devanture. MAIS attention : le végétarisme taiwanais bouddhiste exclut souvent aussi l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài) et l'échalote (紅蔥頭 hóng cōngtóu) pour des raisons religieuses — ce sont les « cinq pungents » (五辛 wǔxīn) interdits dans le bouddhisme. Si vous dites juste 素食, on vous servira sans viande NI ail NI oignon. Si vous voulez du végétarien « normal » (style occidental, avec ail et oignon), précisez : 我不吃肉，但是可以吃蒜和洋蔥 (wǒ bù chī ròu, dànshì kěyǐ chī suàn hé yángcōng — je ne mange pas de viande mais je mange de l'ail et de l'oignon). Il existe aussi le terme 蛋奶素 (dàn nǎi sù) pour ovo-lacto-végétarien (œufs et lait OK), et 全素 (quán sù) pour vegan strict. Taiwan est un des pays les plus faciles au monde pour être végétarien — les options sont partout et souvent délicieuses.",
+            "Si vous êtes végétarien (素食 sùshí), Taïwan est un PARADIS. Le bouddhisme a créé une culture végétarienne riche — il y a des restaurants 素食 partout, reconnaissables au symbole 卍 (le svastika bouddhiste, qui n'a rien à voir avec le nazisme) ou au mot 素 en grand sur la devanture. MAIS attention : le végétarisme taïwanais bouddhiste exclut souvent aussi l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài) et l'échalote (紅蔥頭 hóng cōngtóu) pour des raisons religieuses — ce sont les « cinq pungents » (五辛 wǔxīn) interdits dans le bouddhisme. Si vous dites juste 素食, on vous servira sans viande NI ail NI oignon. Si vous voulez du végétarien « normal » (style occidental, avec ail et oignon), précisez : 我不吃肉，但是可以吃蒜和洋蔥 (wǒ bù chī ròu, dànshì kěyǐ chī suàn hé yángcōng — je ne mange pas de viande mais je mange de l'ail et de l'oignon). Il existe aussi le terme 蛋奶素 (dàn nǎi sù) pour ovo-lacto-végétarien (œufs et lait OK), et 全素 (quán sù) pour vegan strict. Taïwan est un des pays les plus faciles au monde pour être végétarien — les options sont partout et souvent délicieuses.",
         },
         {
           type: "text",
           content:
-            "Les marchés de nuit (夜市 yèshì) sont l'ÂME de Taiwan. Il en existe plus de 300 à travers l'île. Les plus célèbres : 士林夜市 Shìlín yèshì (le plus grand de Taipei, un classique pour les touristes mais aussi les locaux), 饒河街夜市 Ráohé jiē yèshì (le plus ancien de Taipei, une longue rue couverte, célèbre pour son 胡椒餅 hújiāobǐng à l'entrée), 通化街夜市 Tōnghuà jiē yèshì (aussi appelé Linjiang, plus petit et plus local, fréquenté par les habitants du quartier de Da'an), 寧夏夜市 Níngxià yèshì (spécialisé dans la nourriture traditionnelle taiwanaise, souvent classé « meilleur marché de nuit pour la bouffe »), et en dehors de Taipei : 逢甲夜市 Féngjiǎ yèshì à Taichung (le plus grand de tout Taiwan, un labyrinthe de stands et de ruelles). Ils ouvrent vers 17h-18h et ferment vers minuit-1h. Ce n'est pas juste de la nourriture — il y a aussi des jeux (夾娃娃機 jiá wáwa jī, machines à griffes que les Taiwanais adorent, 套圈圈 tào quānquān, lancer d'anneaux, 打彈珠 dǎ tánzhū, flipper), des vêtements, des accessoires, des coques de téléphone, des massages de pieds. Protocole de base : on fait la queue sans couper (les Taiwanais sont très disciplinés pour ça), on paie avant de manger pour les stands à emporter, on mange debout ou en marchant (sauf les restaurants assis dans le marché). Certains marchés de nuit ont une zone de tables communes (座位區 zuòwèi qū) — cherchez-la si vous voulez vous asseoir.",
+            "Les marchés de nuit (夜市 yèshì) sont l'ÂME de Taïwan. Il en existe plus de 300 à travers l'île. Les plus célèbres : 士林夜市 Shìlín yèshì (le plus grand de Taipei, un classique pour les touristes mais aussi les locaux), 饒河街夜市 Ráohé jiē yèshì (le plus ancien de Taipei, une longue rue couverte, célèbre pour son 胡椒餅 hújiāobǐng à l'entrée), 通化街夜市 Tōnghuà jiē yèshì (aussi appelé Linjiang, plus petit et plus local, fréquenté par les habitants du quartier de Da'an), 寧夏夜市 Níngxià yèshì (spécialisé dans la nourriture traditionnelle taïwanaise, souvent classé « meilleur marché de nuit pour la bouffe »), et en dehors de Taipei : 逢甲夜市 Féngjiǎ yèshì à Taichung (le plus grand de tout Taïwan, un labyrinthe de stands et de ruelles). Ils ouvrent vers 17h-18h et ferment vers minuit-1h. Ce n'est pas juste de la nourriture — il y a aussi des jeux (夾娃娃機 jiá wáwa jī, machines à griffes que les Taïwanais adorent, 套圈圈 tào quānquān, lancer d'anneaux, 打彈珠 dǎ tánzhū, flipper), des vêtements, des accessoires, des coques de téléphone, des massages de pieds. Protocole de base : on fait la queue sans couper (les Taïwanais sont très disciplinés pour ça), on paie avant de manger pour les stands à emporter, on mange debout ou en marchant (sauf les restaurants assis dans le marché). Certains marchés de nuit ont une zone de tables communes (座位區 zuòwèi qū) — cherchez-la si vous voulez vous asseoir.",
         },
         {
           type: "text",
           content:
-            "Les 10 plats de marché de nuit à connaître ABSOLUMENT (et comment les prononcer) : 1) 臭豆腐 chòudòufu (tofu puant — ça sent horrible mais c'est délicieux, le test ultime pour les étrangers. Il existe en version frite, croustillante dehors et moelleuse dedans, servi avec du chou mariné), 2) 滷肉飯 lǔròufàn (riz au porc braisé — le comfort food national, un bol de riz blanc nappé de porc émincé mijoté dans la sauce soja sucrée, souvent à moins de 50 NT$), 3) 蚵仔煎 ézǐjiān (omelette aux huîtres — spécialité 100% taiwanaise, une crêpe épaisse avec des petites huîtres, des œufs et une sauce sucrée-épicée), 4) 大腸包小腸 dàchángbāoxiǎocháng (littéralement « gros intestin enveloppe petit intestin » — une saucisse de porc grillée dans un pain de riz gluant, garnie de légumes marinés et d'ail), 5) 鹽酥雞 yánsūjī (poulet frit taiwanais aux épices — l'en-cas #1 des marches de nuit, vous choisissez vos morceaux et accompagnements dans une vitrine, c'est frit à la commande et assaisonné de sel, poivre et feuilles de basilic), 6) 珍珠奶茶 zhēnzhūnǎichá (bubble tea — inventé à Taiwan à Taichung dans les années 1980, les perles de tapioca sont faites maison dans les bons stands), 7) 芒果冰 mángguǒbīng (glace pilée à la mangue fraîche — surtout en été, de mai à septembre, quand les mangues d'Aiwen sont à leur meilleur), 8) 蔥油餅 cōngyóubǐng (crêpe feuilletée à la ciboule — croustillante, huileuse, parfois servie avec un œuf au plat dessus), 9) 胡椒餅 hújiāobǐng (pain au poivre et porc — cuit dans un four tandoori, la pâte est croustillante et la farce juteuse et poivrée), 10) 豆花 dòuhuā (dessert au tofu soyeux — servi dans un sirop sucré avec des toppings au choix : cacahuètes, haricots rouges, taro, perles de tapioca).",
+            "Les 10 plats de marché de nuit à connaître ABSOLUMENT (et comment les prononcer) : 1) 臭豆腐 chòudòufu (tofu puant — ça sent horrible mais c'est délicieux, le test ultime pour les étrangers. Il existe en version frite, croustillante dehors et moelleuse dedans, servi avec du chou mariné), 2) 滷肉飯 lǔròufàn (riz au porc braisé — le comfort food national, un bol de riz blanc nappé de porc émincé mijoté dans la sauce soja sucrée, souvent à moins de 50 NT$), 3) 蚵仔煎 ézǐjiān (omelette aux huîtres — spécialité 100% taïwanaise, une crêpe épaisse avec des petites huîtres, des œufs et une sauce sucrée-épicée), 4) 大腸包小腸 dàchángbāoxiǎocháng (littéralement « gros intestin enveloppe petit intestin » — une saucisse de porc grillée dans un pain de riz gluant, garnie de légumes marinés et d'ail), 5) 鹽酥雞 yánsūjī (poulet frit taïwanais aux épices — l'en-cas #1 des marches de nuit, vous choisissez vos morceaux et accompagnements dans une vitrine, c'est frit à la commande et assaisonné de sel, poivre et feuilles de basilic), 6) 珍珠奶茶 zhēnzhūnǎichá (bubble tea — inventé à Taïwan à Taichung dans les années 1980, les perles de tapioca sont faites maison dans les bons stands), 7) 芒果冰 mángguǒbīng (glace pilée à la mangue fraîche — surtout en été, de mai à septembre, quand les mangues d'Aiwen sont à leur meilleur), 8) 蔥油餅 cōngyóubǐng (crêpe feuilletée à la ciboule — croustillante, huileuse, parfois servie avec un œuf au plat dessus), 9) 胡椒餅 hújiāobǐng (pain au poivre et porc — cuit dans un four tandoori, la pâte est croustillante et la farce juteuse et poivrée), 10) 豆花 dòuhuā (dessert au tofu soyeux — servi dans un sirop sucré avec des toppings au choix : cacahuètes, haricots rouges, taro, perles de tapioca).",
         },
       ],
     },
@@ -240,7 +240,7 @@ export const unit09: CourseUnit = {
         native: "好，一共八十五塊。",
         romanization: "hǎo, yígòng bāshíwǔ kuài.",
         french: "D'accord, 85 dollars en tout.",
-        note: "一共 (yígòng) = en tout. 塊 (kuài) est le mot courant pour NT$ (dollars taiwanais).",
+        note: "一共 (yígòng) = en tout. 塊 (kuài) est le mot courant pour NT$ (dollars taïwanais).",
       },
       {
         speaker: "Vous",
@@ -328,7 +328,7 @@ export const unit09: CourseUnit = {
       example: {
         sentence: "台灣的滷肉飯很好吃。",
         romanization: "Táiwān de lǔròu fàn hěn hǎochī.",
-        translation: "Le riz au porc braisé taiwanais est délicieux.",
+        translation: "Le riz au porc braisé taïwanais est délicieux.",
       },
     },
     {
@@ -513,7 +513,7 @@ export const unit09: CourseUnit = {
     {
       id: "unit-09-ex5",
       type: "comprehension",
-      question: "Quel plat est considéré comme le plat national de Taiwan ?",
+      question: "Quel plat est considéré comme le plat national de Taïwan ?",
       correctAnswer: "滷肉飯 (riz au porc braisé)",
       options: [
         "滷肉飯 (riz au porc braisé)",

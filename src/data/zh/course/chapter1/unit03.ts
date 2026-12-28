@@ -82,7 +82,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "台灣 / 明天 / 國家",
           romanization: "táiwān / míngtiān / guójiā",
-          translation: "Taiwan / demain / pays",
+          translation: "Taïwan / demain / pays",
           content: "Ton 2+1 : montée puis haut plat.",
         },
         {
@@ -124,7 +124,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton 3 + Ton 1 : Attention, le ton 3 ici est un « half third » — la voix descend mais ne remonte pas vraiment avant d'enchaîner sur la note haute du ton 1. C'est la prononciation naturelle à Taiwan.",
+            "Ton 3 + Ton 1 : Attention, le ton 3 ici est un « half third » — la voix descend mais ne remonte pas vraiment avant d'enchaîner sur la note haute du ton 1. C'est la prononciation naturelle à Taïwan.",
         },
         {
           type: "example",
@@ -257,7 +257,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "總統",
           romanization: "zǒng tǒng → prononcé zóng tǒng",
-          translation: "Président — très courant dans les nouvelles à Taiwan.",
+          translation: "Président — très courant dans les nouvelles à Taïwan.",
           content: "Le sandhi s'applique de la même façon dans tous les registres.",
         },
         {
@@ -329,13 +329,13 @@ export const unit03: CourseUnit = {
       ],
     },
     {
-      title: "Pourquoi les tons sont si importants à Taiwan",
+      title: "Pourquoi les tons sont si importants à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La bonne nouvelle : les Taiwanais sont extrêmement patients avec les apprenants étrangers et ils devinent beaucoup par le contexte. Si vous dites mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Cependant, certaines confusions de tons créent de vrais malentendus — ou des situations hilarantes.",
+            "La bonne nouvelle : les Taïwanais sont extrêmement patients avec les apprenants étrangers et ils devinent beaucoup par le contexte. Si vous dites mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Cependant, certaines confusions de tons créent de vrais malentendus — ou des situations hilarantes.",
         },
         {
           type: "example",
@@ -364,17 +364,17 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Le ton 3 taiwanais est souvent un « half third » (半三聲) : la voix descend bas mais ne remonte pas vraiment. C'est une prononciation plus détendue que le ton 3 « complet » enseigné dans les manuels, où la voix fait un V complet (descente puis remontée). À Taiwan, le ton 3 sonne plus comme un ton bas plat. C'est parfaitement correct et c'est même la norme conversationnelle.",
+            "Le ton 3 taïwanais est souvent un « half third » (半三聲) : la voix descend bas mais ne remonte pas vraiment. C'est une prononciation plus détendue que le ton 3 « complet » enseigné dans les manuels, où la voix fait un V complet (descente puis remontée). À Taïwan, le ton 3 sonne plus comme un ton bas plat. C'est parfaitement correct et c'est même la norme conversationnelle.",
         },
         {
           type: "text",
           content:
-            "Quelques différences de prononciation Taiwan vs Chine continentale qui touchent les tons : à Taiwan, certains mots ont un ton différent de la norme du dictionnaire. Par exemple, 研究 se prononce souvent yánjiū (2+1) à Taiwan au lieu de yánjiū (2+1) — en réalité la différence est surtout sur des mots comme 垃圾 : lèsè à Taiwan vs lājī en Chine continentale. Le mot 和 se prononce souvent hàn à Taiwan au lieu de hé. Ces différences sont mineures mais il est bon de les connaître.",
+            "Quelques différences de prononciation Taïwan vs Chine continentale qui touchent les tons : à Taïwan, certains mots ont un ton différent de la norme du dictionnaire. Par exemple, 研究 se prononce souvent yánjiū (2+1) à Taïwan au lieu de yánjiū (2+1) — en réalité la différence est surtout sur des mots comme 垃圾 : lèsè à Taïwan vs lājī en Chine continentale. Le mot 和 se prononce souvent hàn à Taïwan au lieu de hé. Ces différences sont mineures mais il est bon de les connaître.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : regardez des émissions taiwanaises (dramas, variétés) pour vous habituer aux tons taiwanais. Le mandarin de Taiwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les YouTubers taiwanais sont une excellente ressource gratuite pour entraîner votre oreille.",
+            "Conseil pratique : regardez des émissions taïwanaises (dramas, variétés) pour vous habituer aux tons taïwanais. Le mandarin de Taïwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les YouTubers taïwanais sont une excellente ressource gratuite pour entraîner votre oreille.",
         },
       ],
     },
@@ -471,7 +471,7 @@ export const unit03: CourseUnit = {
     "Les tone pairs (combinaisons de deux tons) sont l'unité fondamentale de pratique — travaillez-les 2-3 par jour.",
     "Sandhi 3+3 : le premier ton 3 se prononce ton 2 (你好 → ní hǎo). C'est automatique chez les natifs.",
     "不 (bù) → bú devant un ton 4. 一 (yī) → yí devant un ton 4, yì devant un ton 1/2/3.",
-    "Le ton 3 taiwanais est souvent un « half third » (la voix descend sans remonter), c'est normal et correct.",
+    "Le ton 3 taïwanais est souvent un « half third » (la voix descend sans remonter), c'est normal et correct.",
     "Ne mémorisez jamais un mot sans son ton — le ton fait partie intégrante du mot comme les lettres en français.",
   ],
 
@@ -593,7 +593,7 @@ export const unit03: CourseUnit = {
       example: {
         sentence: "我喜歡台灣的食物。",
         romanization: "wǒ xǐhuān táiwān de shíwù.",
-        translation: "J'aime la nourriture de Taiwan.",
+        translation: "J'aime la nourriture de Taïwan.",
       },
     },
     {
@@ -707,12 +707,12 @@ export const unit03: CourseUnit = {
     {
       id: "unit-03-ex7",
       type: "comprehension",
-      question: "Qu'est-ce que le « half third » (半三聲) taiwanais ?",
+      question: "Qu'est-ce que le « half third » (半三聲) taïwanais ?",
       correctAnswer:
-        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taiwan",
+        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taïwan",
       options: [
-        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taiwan",
-        "Un ton spécial qui n'existe qu'en taiwanais (閩南語)",
+        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taïwan",
+        "Un ton spécial qui n'existe qu'en taïwanais (閩南語)",
         "Un ton 3 prononcé très fort",
         "Un ton 3 prononcé comme un ton 1",
       ],

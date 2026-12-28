@@ -186,7 +186,7 @@ export const unit86: CourseUnit = {
     {
       id: "unit-86-ex3",
       type: "translate",
-      question: "Traduisez : « Hier soir j'ai regardé un film taiwanais très intéressant. »",
+      question: "Traduisez : « Hier soir j'ai regardé un film taïwanais très intéressant. »",
       correctAnswer: "昨天晚上我看了一部很有意思的台灣電影",
       options: [
         "昨天晚上我看了一部很有意思的台灣電影",

@@ -107,7 +107,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "你吃了嗎？ (nǐ chī le ma?) signifie littéralement « Tu as mangé ? ». Mais à Taiwan (et en Chine), ce n'est pas vraiment une question sur la nourriture. C'est une salutation, l'équivalent de « Ça va ? ». Ne soyez pas surpris si quelqu'un vous demande si vous avez mangé : il ne vous invite pas à dîner, il prend de vos nouvelles.",
+            "你吃了嗎？ (nǐ chī le ma?) signifie littéralement « Tu as mangé ? ». Mais à Taïwan (et en Chine), ce n'est pas vraiment une question sur la nourriture. C'est une salutation, l'équivalent de « Ça va ? ». Ne soyez pas surpris si quelqu'un vous demande si vous avez mangé : il ne vous invite pas à dîner, il prend de vos nouvelles.",
         },
         {
           type: "example",
@@ -124,12 +124,12 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Raconter sa journée est un geste social important à Taiwan. Les amis et collègues partagent volontiers les détails de leur quotidien. Ne soyez pas surpris si on vous demande en détail ce que vous avez fait, mangé, et où vous êtes allé.",
+            "Raconter sa journée est un geste social important à Taïwan. Les amis et collègues partagent volontiers les détails de leur quotidien. Ne soyez pas surpris si on vous demande en détail ce que vous avez fait, mangé, et où vous êtes allé.",
         },
         {
           type: "text",
           content:
-            "La journée typique d'un Taiwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-déjeuner, omniprésent à chaque coin de rue. On y achète un 蛋餅 (dàn bǐng, crêpe aux œufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le déjeuner, c'est souvent un 便當 (biàndāng, bento/boîte repas) acheté dans un des innombrables petits restaurants.",
+            "La journée typique d'un Taïwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-déjeuner, omniprésent à chaque coin de rue. On y achète un 蛋餅 (dàn bǐng, crêpe aux œufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le déjeuner, c'est souvent un 便當 (biàndāng, bento/boîte repas) acheté dans un des innombrables petits restaurants.",
         },
         {
           type: "example",
@@ -146,7 +146,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour raconter une histoire fluide en chinois, vous avez besoin de connecteurs qui structurent le temps. Voici les essentiels au-delà de 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure est très utile pour décrire le multitache quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles — on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois — et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taiwan depuis 2 ans — et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taiwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours SANS EXCEPTION.",
+            "Pour raconter une histoire fluide en chinois, vous avez besoin de connecteurs qui structurent le temps. Voici les essentiels au-delà de 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure est très utile pour décrire le multitache quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles — on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois — et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taïwan depuis 2 ans — et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taïwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours SANS EXCEPTION.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit27: CourseUnit = {
           type: "example",
           native: "我一到台灣就愛上了這裡的食物",
           romanization: "wǒ yī dào Táiwān jiù ài shàng le zhèlǐ de shíwù",
-          translation: "Dès que je suis arrivé à Taiwan, je suis tombé amoureux de la nourriture d'ici",
+          translation: "Dès que je suis arrivé à Taïwan, je suis tombé amoureux de la nourriture d'ici",
           content: "一...就 exprime une réaction immédiate. 愛上 = tomber amoureux de (complément résultatif).",
         },
         {
@@ -172,7 +172,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est PAS une vraie question sur la nourriture — c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taiwanais l'utilisent moins, mais vous l'entendrez quand même régulièrement. Si on vous le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne répondez pas par un exposé détaillé de votre menu — souriez et dites 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation révèle quelque chose de profond sur la culture taiwanaise : l'importance de la nourriture comme lien social. À Taiwan, manger ensemble est l'activité sociale par excellence. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui vous invite à déjeuner vous fait un honneur. Un ami qui partage son plat vous montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) — ne détaillez pas votre itinéraire, dites juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) — répondez simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) — répondez 還不錯 (hái búcuò, pas mal).",
+            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est PAS une vraie question sur la nourriture — c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taïwanais l'utilisent moins, mais vous l'entendrez quand même régulièrement. Si on vous le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne répondez pas par un exposé détaillé de votre menu — souriez et dites 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation révèle quelque chose de profond sur la culture taïwanaise : l'importance de la nourriture comme lien social. À Taïwan, manger ensemble est l'activité sociale par excellence. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui vous invite à déjeuner vous fait un honneur. Un ami qui partage son plat vous montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) — ne détaillez pas votre itinéraire, dites juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) — répondez simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) — répondez 還不錯 (hái búcuò, pas mal).",
         },
         {
           type: "example",
@@ -187,13 +187,13 @@ export const unit27: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous racontez votre première semaine à Taiwan à votre ami 小華 (Xiǎo Hua) par message LINE.",
+      "Vous racontez votre première semaine à Taïwan à votre ami 小華 (Xiǎo Hua) par message LINE.",
     lines: [
       {
         speaker: "小華",
         native: "你來台灣一個星期了！怎麼樣？",
         romanization: "nǐ lái Táiwān yí ge xīngqī le! zěnmeyàng?",
-        french: "Ça fait une semaine que tu es à Taiwan ! C'est comment ?",
+        french: "Ça fait une semaine que tu es à Taïwan ! C'est comment ?",
       },
       {
         speaker: "你",
@@ -218,7 +218,7 @@ export const unit27: CourseUnit = {
         speaker: "小華",
         native: "太好了！你聽懂台灣人說的中文嗎？",
         romanization: "tài hǎo le! nǐ tīng dǒng Táiwānrén shuō de Zhōngwén ma?",
-        french: "Super ! Tu comprends le chinois que parlent les Taiwanais ?",
+        french: "Super ! Tu comprends le chinois que parlent les Taïwanais ?",
         note: "聽懂 est un complément résultatif : écouter + comprendre.",
       },
       {
@@ -241,7 +241,7 @@ export const unit27: CourseUnit = {
     "先...然後...最後 pour structurer un récit chronologique. Les marqueurs temporels (早上, 中午, 下午, 晚上) rythment la journée.",
     "正在 / 在 + verbe (+ 呢) = être en train de. Aspect progressif pour une action en cours. Ne s'utilise pas avec les verbes d'état.",
     "Les connecteurs avancés (一邊...一邊, 一...就, 了...了, 每天...都) enrichissent le récit et permettent d'exprimer simultanéité, réaction immédiate, durée et fréquence.",
-    "你吃了嗎？ (Tu as mangé ?) est une salutation courante à Taiwan, pas une vraie question sur le repas. Répondez 吃了 ou 還沒.",
+    "你吃了嗎？ (Tu as mangé ?) est une salutation courante à Taïwan, pas une vraie question sur le repas. Répondez 吃了 ou 還沒.",
     "Pour raconter sa journée, combinez les particules d'aspect déjà apprises (了 pour l'accompli, 過 pour l'expérience, 會 pour le futur) avec les connecteurs de séquence.",
   ],
 
@@ -511,7 +511,7 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex4",
       type: "translate",
-      question: "Que signifie 你吃了嗎？ dans la vie quotidienne à Taiwan ?",
+      question: "Que signifie 你吃了嗎？ dans la vie quotidienne à Taïwan ?",
       correctAnswer: "C'est une salutation (= Ça va ?), pas une vraie question sur le repas",
       options: [
         "C'est une salutation (= Ça va ?), pas une vraie question sur le repas",

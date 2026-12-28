@@ -110,7 +110,7 @@ export const unit06: CourseUnit = {
           romanization: "yí liàng chē / yí liàng jìchéngchē / yí liàng jiǎotàchē",
           translation: "une voiture / un taxi / un vélo",
           content:
-            "輛 (liàng) : pour tous les véhicules. À Taiwan, le taxi s'appelle 計程車 (pas 出租車 comme en Chine continentale).",
+            "輛 (liàng) : pour tous les véhicules. À Taïwan, le taxi s'appelle 計程車 (pas 出租車 comme en Chine continentale).",
         },
         {
           type: "text",
@@ -192,7 +192,7 @@ export const unit06: CourseUnit = {
           romanization: "yí cì / dì yī cì / hěn duō cì",
           translation: "une fois / la première fois / beaucoup de fois",
           content:
-            "次 (cì) : pour les occurrences. 這是我第一次來台灣 = C'est la première fois que je viens à Taiwan.",
+            "次 (cì) : pour les occurrences. 這是我第一次來台灣 = C'est la première fois que je viens à Taïwan.",
         },
         {
           type: "text",
@@ -217,13 +217,13 @@ export const unit06: CourseUnit = {
       ],
     },
     {
-      title: "Classificateurs dans la vie à Taiwan",
+      title: "Classificateurs dans la vie à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Au restaurant à Taiwan, vous utiliserez des classificateurs à chaque commande. Le serveur vous demandera 幾位？(jǐ wèi? — combien de personnes ?) et vous commanderez avec les bons classificateurs de contenants.",
+            "Au restaurant à Taïwan, vous utiliserez des classificateurs à chaque commande. Le serveur vous demandera 幾位？(jǐ wèi? — combien de personnes ?) et vous commanderez avec les bons classificateurs de contenants.",
         },
         {
           type: "example",
@@ -232,12 +232,12 @@ export const unit06: CourseUnit = {
           translation:
             "un bol de riz au porc braisé / un bubble tea / une assiette de raviolis",
           content:
-            "Les trois classiques de la street food taiwanaise avec leurs classificateurs : 碗 (bol), 杯 (verre), 盤 (assiette).",
+            "Les trois classiques de la street food taïwanaise avec leurs classificateurs : 碗 (bol), 杯 (verre), 盤 (assiette).",
         },
         {
           type: "text",
           content:
-            "Au marché traditionnel (傳統市場), vous entendrez un classificateur spécial : 斤 (jīn). C'est l'unité de poids taiwanaise, qui vaut environ 600 grammes (pas 500g comme en Chine continentale). Quand le vendeur dit 一斤五十塊 (yì jīn wǔshí kuài), ça veut dire « 50 dollars taiwanais les 600g ».",
+            "Au marché traditionnel (傳統市場), vous entendrez un classificateur spécial : 斤 (jīn). C'est l'unité de poids taïwanaise, qui vaut environ 600 grammes (pas 500g comme en Chine continentale). Quand le vendeur dit 一斤五十塊 (yì jīn wǔshí kuài), ça veut dire « 50 dollars taïwanais les 600g ».",
         },
         {
           type: "example",
@@ -245,12 +245,12 @@ export const unit06: CourseUnit = {
           romanization: "zhège píngguǒ yì jīn duōshǎo qián?",
           translation: "Combien coûte un jin (600g) de ces pommes ?",
           content:
-            "Au marché, on achète au poids avec 斤 (jīn). C'est l'unité standard à Taiwan — pas le kilogramme.",
+            "Au marché, on achète au poids avec 斤 (jīn). C'est l'unité standard à Taïwan — pas le kilogramme.",
         },
         {
           type: "text",
           content:
-            "Classificateur taiwanais notable : 台 (tái) pour les machines et appareils. 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur), 一台電視 (un téléviseur). En Chine continentale, on dit plutôt 臺 ou on utilise d'autres classificateurs, mais à Taiwan 台 est standard et très fréquent.",
+            "Classificateur taïwanais notable : 台 (tái) pour les machines et appareils. 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur), 一台電視 (un téléviseur). En Chine continentale, on dit plutôt 臺 ou on utilise d'autres classificateurs, mais à Taïwan 台 est standard et très fréquent.",
         },
         {
           type: "example",
@@ -258,12 +258,12 @@ export const unit06: CourseUnit = {
           romanization: "yì tái diànnǎo / yì tái lěngqì / yì tái shǒujī",
           translation: "un ordinateur / un climatiseur / un téléphone",
           content:
-            "台 (tái) : classificateur taiwanais pour les machines et appareils électroniques.",
+            "台 (tái) : classificateur taïwanais pour les machines et appareils électroniques.",
         },
         {
           type: "tip",
           content:
-            "Quand vous ne connaissez pas le bon classificateur, utilisez 個 (gè). C'est le classificateur universel. Les Taiwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français — pas élégant mais fonctionnel. Avec le temps, vous remplacerez les 個 par les classificateurs corrects.",
+            "Quand vous ne connaissez pas le bon classificateur, utilisez 個 (gè). C'est le classificateur universel. Les Taïwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français — pas élégant mais fonctionnel. Avec le temps, vous remplacerez les 個 par les classificateurs corrects.",
         },
       ],
     },
@@ -358,7 +358,7 @@ export const unit06: CourseUnit = {
           "yígòng liǎng bǎi wǔshí kuài. xūyào sùjiāodài ma? yí gè liǎng kuài.",
         french:
           "250 dollars en tout. Vous avez besoin d'un sac plastique ? C'est 2 dollars pièce.",
-        note: "À Taiwan, les sacs plastiques sont payants dans les magasins.",
+        note: "À Taïwan, les sacs plastiques sont payants dans les magasins.",
       },
     ],
   },
@@ -368,7 +368,7 @@ export const unit06: CourseUnit = {
     "Structure obligatoire : nombre + classificateur + nom. Jamais nombre + nom directement.",
     "條 = long/fin, 張 = plat, 隻 = animaux, 輛 = véhicules, 件 = vêtements/affaires, 本 = livres.",
     "En cas de doute, utilisez 個 — c'est le classificateur universel, toujours compris.",
-    "À Taiwan : 斤 (jīn ≈ 600g) au marché, 台 (tái) pour les machines, 杯 pour le bubble tea.",
+    "À Taïwan : 斤 (jīn ≈ 600g) au marché, 台 (tái) pour les machines, 杯 pour le bubble tea.",
   ],
 
   vocabulary: [
@@ -477,7 +477,7 @@ export const unit06: CourseUnit = {
       example: {
         sentence: "這是我第一次來台灣。",
         romanization: "zhè shì wǒ dì yī cì lái táiwān.",
-        translation: "C'est la première fois que je viens à Taiwan.",
+        translation: "C'est la première fois que je viens à Taïwan.",
       },
     },
     {
@@ -638,7 +638,7 @@ export const unit06: CourseUnit = {
       id: "unit-06-ex8",
       type: "translate",
       question:
-        "Comment dit-on « C'est la première fois que je viens à Taiwan » ?",
+        "Comment dit-on « C'est la première fois que je viens à Taïwan » ?",
       correctAnswer: "這是我第一次來台灣。",
       options: [
         "這是我第一次來台灣。",

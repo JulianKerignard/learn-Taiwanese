@@ -32,7 +32,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "過 (guò) — L'EXPÉRIENCE. Indique qu'on a fait quelque chose au moins une fois. Structure : sujet + verbe + 過 + objet. 我去過台灣 (je suis déjà allé à Taiwan). Négation : 沒 + verbe + 過. 我沒去過日本 (je ne suis jamais allé au Japon).",
+            "過 (guò) — L'EXPÉRIENCE. Indique qu'on a fait quelque chose au moins une fois. Structure : sujet + verbe + 過 + objet. 我去過台灣 (je suis déjà allé à Taïwan). Négation : 沒 + verbe + 過. 我沒去過日本 (je ne suis jamais allé au Japon).",
         },
         {
           type: "example",
@@ -89,7 +89,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "EXPRIMER UN AVIS — 覺得 (juéde, trouver/penser que) : 我覺得台灣很美 (je trouve que Taiwan est beau). 讓 (ràng, faire que) : 這件事讓我很開心 (cette chose me rend heureux). 對...有興趣 (s'intéresser à).",
+            "EXPRIMER UN AVIS — 覺得 (juéde, trouver/penser que) : 我覺得台灣很美 (je trouve que Taïwan est beau). 讓 (ràng, faire que) : 這件事讓我很開心 (cette chose me rend heureux). 對...有興趣 (s'intéresser à).",
         },
         {
           type: "example",
@@ -111,7 +111,7 @@ export const unit50: CourseUnit = {
           native: "台灣的夜市比法國的市場熱鬧多了。",
           romanization: "Táiwān de yèshì bǐ Fǎguó de shìchǎng rènao duō le.",
           translation:
-            "Les marchés de nuit de Taiwan sont bien plus animés que les marchés français.",
+            "Les marchés de nuit de Taïwan sont bien plus animés que les marchés français.",
           content:
             "比 + adjectif + 多了 : « bien plus... que ». Intensifie la comparaison.",
         },
@@ -155,7 +155,7 @@ export const unit50: CourseUnit = {
           romanization:
             "wǒ dǎsuàn míngnián qù Táiwān xué Zhōngwén, xīwàng néng jiāo dào hěn duō péngyǒu.",
           translation:
-            "J'ai l'intention d'aller apprendre le chinois à Taiwan l'année prochaine, j'espère me faire beaucoup d'amis.",
+            "J'ai l'intention d'aller apprendre le chinois à Taïwan l'année prochaine, j'espère me faire beaucoup d'amis.",
           content:
             "打算 pour le plan concret, 希望 pour le souhait qui l'accompagne.",
         },
@@ -170,7 +170,7 @@ export const unit50: CourseUnit = {
           romanization:
             "wǒ zài Táiwān zhù le liù gè yuè le, cóng sān yuè dào xiànzài.",
           translation:
-            "J'habite à Taiwan depuis six mois, depuis mars jusqu'à maintenant.",
+            "J'habite à Taïwan depuis six mois, depuis mars jusqu'à maintenant.",
           content:
             "住了...了 : action qui dure encore. 從...到... : point de départ et d'arrivée.",
         },
@@ -297,7 +297,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex7",
       type: "fill-blank",
       question:
-        "你去___台灣嗎？沒有，我沒去___。(Tu es déjà allé à Taiwan ? Non, je n'y suis jamais allé.)",
+        "你去___台灣嗎？沒有，我沒去___。(Tu es déjà allé à Taïwan ? Non, je n'y suis jamais allé.)",
       correctAnswer: "過 / 過",
       options: ["過 / 過", "了 / 了", "過 / 了", "了 / 過"],
       optionsHint: ["guò / guò", "le / le", "guò / le", "le / guò"],

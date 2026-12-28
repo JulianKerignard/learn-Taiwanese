@@ -7,7 +7,7 @@ export const unit64: CourseUnit = {
   titleNative: "打招呼與常用語",
   chapter: 2,
   description:
-    "Aller au-delà de 你好 : maîtriser les salutations du quotidien, les formules de politesse essentielles et les expressions courantes. Apprendre à utiliser 請+verbe pour les requêtes polies et 可以嗎 pour demander la permission, et découvrir comment les Taiwanais se saluent réellement.",
+    "Aller au-delà de 你好 : maîtriser les salutations du quotidien, les formules de politesse essentielles et les expressions courantes. Apprendre à utiliser 請+verbe pour les requêtes polies et 可以嗎 pour demander la permission, et découvrir comment les Taïwanais se saluent réellement.",
   icon: "你",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taiwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et votre relation avec l'interlocuteur, vous utiliserez des expressions très différentes. Maîtriser ces formules vous permettra de paraître naturel et de créer immédiatement une bonne impression.",
+            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taïwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et votre relation avec l'interlocuteur, vous utiliserez des expressions très différentes. Maîtriser ces formules vous permettra de paraître naturel et de créer immédiatement une bonne impression.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit64: CourseUnit = {
           romanization: "zǎo'ān!",
           translation: "Bonjour ! (le matin)",
           content:
-            "早安 (zǎo'ān) signifie littéralement « paix du matin ». C'est la salutation du matin, utilisée jusqu'à environ 10h-11h. À Taiwan, on entend aussi la forme raccourcie 早 (zǎo) entre collègues et amis — c'est plus décontracté. Entre proches, un simple 早！ suffit largement.",
+            "早安 (zǎo'ān) signifie littéralement « paix du matin ». C'est la salutation du matin, utilisée jusqu'à environ 10h-11h. À Taïwan, on entend aussi la forme raccourcie 早 (zǎo) entre collègues et amis — c'est plus décontracté. Entre proches, un simple 早！ suffit largement.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit64: CourseUnit = {
           romanization: "zàijiàn!",
           translation: "Au revoir !",
           content:
-            "再見 (zàijiàn) signifie littéralement « se revoir ». C'est la formule d'au revoir la plus standard. À Taiwan, on entend aussi 拜拜 (bàibài, de l'anglais « bye-bye »), très courant dans le langage quotidien. Entre amis, 掰掰 (bāibāi) est une variante écrite informelle que vous verrez souvent dans les messages LINE.",
+            "再見 (zàijiàn) signifie littéralement « se revoir ». C'est la formule d'au revoir la plus standard. À Taïwan, on entend aussi 拜拜 (bàibài, de l'anglais « bye-bye »), très courant dans le langage quotidien. Entre amis, 掰掰 (bāibāi) est une variante écrite informelle que vous verrez souvent dans les messages LINE.",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit64: CourseUnit = {
           romanization: "xièxiè! —— bú kèqì!",
           translation: "Merci ! —— De rien !",
           content:
-            "謝謝 (xièxiè) est le « merci » universel en chinois. La réponse classique est 不客氣 (bú kèqì), littéralement « ne soyez pas cérémonieux ». À Taiwan, on entend aussi 不會 (bú huì, « ce n'est rien ») et 沒關係 (méi guānxì, « ça ne fait rien ») comme alternatives informelles.",
+            "謝謝 (xièxiè) est le « merci » universel en chinois. La réponse classique est 不客氣 (bú kèqì), littéralement « ne soyez pas cérémonieux ». À Taïwan, on entend aussi 不會 (bú huì, « ce n'est rien ») et 沒關係 (méi guānxì, « ça ne fait rien ») comme alternatives informelles.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit64: CourseUnit = {
           romanization: "duìbùqǐ! —— méi guānxì!",
           translation: "Pardon ! / Désolé ! —— Ce n'est rien !",
           content:
-            "對不起 (duìbùqǐ) exprime des excuses sincères. 沒關係 (méi guānxì) est la réponse standard, signifiant « ça ne fait rien / pas de problème ». Pour quelque chose de moins grave, on peut dire 不好意思 (bù hǎoyìsi), qui est entre « pardon » et « excusez-moi » — très utilisé à Taiwan pour s'excuser légèrement ou attirer l'attention.",
+            "對不起 (duìbùqǐ) exprime des excuses sincères. 沒關係 (méi guānxì) est la réponse standard, signifiant « ça ne fait rien / pas de problème ». Pour quelque chose de moins grave, on peut dire 不好意思 (bù hǎoyìsi), qui est entre « pardon » et « excusez-moi » — très utilisé à Taïwan pour s'excuser légèrement ou attirer l'attention.",
         },
         {
           type: "tip",
           content:
-            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taiwan. Les Taiwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. C'est le couteau suisse de la politesse taiwanaise. Apprenez-la par cœur !",
+            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taïwan. Les Taïwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. C'est le couteau suisse de la politesse taïwanaise. Apprenez-la par cœur !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "La politesse est fondamentale en chinois. Deux structures clés vous permettront de formuler des demandes avec élégance : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Maîtriser ces formes est essentiel pour naviguer dans la vie quotidienne à Taiwan sans paraître impoli.",
+            "La politesse est fondamentale en chinois. Deux structures clés vous permettront de formuler des demandes avec élégance : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Maîtriser ces formes est essentiel pour naviguer dans la vie quotidienne à Taïwan sans paraître impoli.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit64: CourseUnit = {
           romanization: "qǐngwèn, xǐshǒujiān zài nǎlǐ?",
           translation: "Excusez-moi, où sont les toilettes ?",
           content:
-            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est LA formule pour commencer poliment une question à un inconnu. 請問 + votre question. Vous l'entendrez et l'utiliserez des dizaines de fois par jour à Taiwan. C'est bien plus courant que 不好意思 pour introduire une question.",
+            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est LA formule pour commencer poliment une question à un inconnu. 請問 + votre question. Vous l'entendrez et l'utiliserez des dizaines de fois par jour à Taïwan. C'est bien plus courant que 不好意思 pour introduire une question.",
         },
         {
           type: "example",
@@ -116,18 +116,18 @@ export const unit64: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, il vaut toujours mieux être trop poli que pas assez. En cas de doute, commencez par 請問 ou 不好意思 et utilisez 可以嗎 à la fin de vos requêtes. Les Taiwanais apprécient énormément la politesse et seront beaucoup plus enclins à vous aider si vous formulez vos demandes avec respect.",
+            "À Taïwan, il vaut toujours mieux être trop poli que pas assez. En cas de doute, commencez par 請問 ou 不好意思 et utilisez 可以嗎 à la fin de vos requêtes. Les Taïwanais apprécient énormément la politesse et seront beaucoup plus enclins à vous aider si vous formulez vos demandes avec respect.",
         },
       ],
     },
     {
-      title: "Comment les Taiwanais se saluent vraiment",
+      title: "Comment les Taïwanais se saluent vraiment",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La réalité des salutations à Taiwan est très différente de ce que les manuels enseignent. Si 你好 est grammaticalement correct, les Taiwanais l'utilisent rarement entre eux dans la vie quotidienne — c'est plutôt réservé aux inconnus ou aux situations formelles. La salutation la plus authentiquement taiwanaise est une question surprenante pour les étrangers.",
+            "La réalité des salutations à Taïwan est très différente de ce que les manuels enseignent. Si 你好 est grammaticalement correct, les Taïwanais l'utilisent rarement entre eux dans la vie quotidienne — c'est plutôt réservé aux inconnus ou aux situations formelles. La salutation la plus authentiquement taïwanaise est une question surprenante pour les étrangers.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ chī bǎo le méi?",
           translation: "Tu as mangé ? (littéralement : tu as mangé à satiété ?)",
           content:
-            "Voici la salutation taiwanaise par excellence ! 吃飽了沒？ n'est PAS une vraie question sur votre repas — c'est l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Répondez simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
+            "Voici la salutation taïwanaise par excellence ! 吃飽了沒？ n'est PAS une vraie question sur votre repas — c'est l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Répondez simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
         },
         {
           type: "example",
@@ -148,7 +148,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "Le langage corporel des salutations à Taiwan est discret. Pas de bises, pas de poignées de main entre amis (la poignée de main est réservée aux contextes professionnels). Un hochement de tête, un sourire, un petit signe de la main suffisent. Entre jeunes, un simple 嗨 (hāi, du « hi » anglais) avec un geste de la main est très courant.",
+            "Le langage corporel des salutations à Taïwan est discret. Pas de bises, pas de poignées de main entre amis (la poignée de main est réservée aux contextes professionnels). Un hochement de tête, un sourire, un petit signe de la main suffisent. Entre jeunes, un simple 嗨 (hāi, du « hi » anglais) avec un geste de la main est très courant.",
         },
         {
           type: "example",
@@ -156,12 +156,12 @@ export const unit64: CourseUnit = {
           romanization: "hāluó! zuìjìn zěnmeyàng?",
           translation: "Hello ! Comment ça va ces temps-ci ?",
           content:
-            "Les jeunes Taiwanais mélangent volontiers chinois et anglais dans leurs salutations. 哈囉 (hāluó, de « hello ») et 嗨 (hāi, de « hi ») sont très courants. Sur LINE (l'application de messagerie omniprésente à Taiwan), les stickers remplacent souvent les mots : un sticker de petit ours qui fait coucou vaut toutes les salutations du monde !",
+            "Les jeunes Taïwanais mélangent volontiers chinois et anglais dans leurs salutations. 哈囉 (hāluó, de « hello ») et 嗨 (hāi, de « hi ») sont très courants. Sur LINE (l'application de messagerie omniprésente à Taïwan), les stickers remplacent souvent les mots : un sticker de petit ours qui fait coucou vaut toutes les salutations du monde !",
         },
         {
           type: "tip",
           content:
-            "LINE est l'application de messagerie incontournable à Taiwan — bien plus populaire que WhatsApp ou Messenger. Les Taiwanais envoient des stickers animés pour saluer, remercier, s'excuser et exprimer toutes sortes d'émotions. Avoir LINE est presque obligatoire pour vivre à Taiwan. Les stickers « 早安 » (bonjour) sont envoyés tous les matins dans les groupes familiaux !",
+            "LINE est l'application de messagerie incontournable à Taïwan — bien plus populaire que WhatsApp ou Messenger. Les Taïwanais envoient des stickers animés pour saluer, remercier, s'excuser et exprimer toutes sortes d'émotions. Avoir LINE est presque obligatoire pour vivre à Taïwan. Les stickers « 早安 » (bonjour) sont envoyés tous les matins dans les groupes familiaux !",
         },
       ],
     },
@@ -242,7 +242,7 @@ export const unit64: CourseUnit = {
     "早安 (matin), 晚安 (bonne nuit) et 再見 (au revoir) — les salutations de base selon le moment",
     "請 + verbe pour les requêtes polies — 請坐, 請問, 請進",
     "可以 + verbe + 嗎 pour demander la permission — 我可以坐這裡嗎？",
-    "吃飽了沒？ est la salutation traditionnelle taiwanaise — ce n'est pas une vraie question sur le repas",
+    "吃飽了沒？ est la salutation traditionnelle taïwanaise — ce n'est pas une vraie question sur le repas",
   ],
 
   vocabulary: [
@@ -339,7 +339,7 @@ export const unit64: CourseUnit = {
       example: {
         sentence: "歡迎來台灣！",
         romanization: "huānyíng lái táiwān!",
-        translation: "Bienvenue à Taiwan !",
+        translation: "Bienvenue à Taïwan !",
       },
     },
     {
@@ -433,7 +433,7 @@ export const unit64: CourseUnit = {
       id: "unit-64-ex1",
       type: "comprehension",
       question:
-        "Quelle salutation utilise-t-on le matin à Taiwan ?",
+        "Quelle salutation utilise-t-on le matin à Taïwan ?",
       correctAnswer: "早安",
       options: [
         "早安",
@@ -455,7 +455,7 @@ export const unit64: CourseUnit = {
     {
       id: "unit-64-ex3",
       type: "translate",
-      question: "Que signifie 你吃飽了沒？ dans le contexte des salutations taiwanaises ?",
+      question: "Que signifie 你吃飽了沒？ dans le contexte des salutations taïwanaises ?",
       correctAnswer: "C'est une salutation qui signifie « Ça va ? » — on ne demande pas vraiment si la personne a mangé",
       options: [
         "C'est une salutation qui signifie « Ça va ? » — on ne demande pas vraiment si la personne a mangé",
@@ -515,14 +515,14 @@ export const unit64: CourseUnit = {
       id: "unit-64-ex8",
       type: "comprehension",
       question:
-        "Pourquoi LINE est-il important dans la culture des salutations à Taiwan ?",
+        "Pourquoi LINE est-il important dans la culture des salutations à Taïwan ?",
       correctAnswer:
-        "Les Taiwanais utilisent massivement les stickers LINE pour saluer, remercier et exprimer leurs émotions au quotidien",
+        "Les Taïwanais utilisent massivement les stickers LINE pour saluer, remercier et exprimer leurs émotions au quotidien",
       options: [
-        "Les Taiwanais utilisent massivement les stickers LINE pour saluer, remercier et exprimer leurs émotions au quotidien",
-        "LINE est le seul moyen de communication autorisé à Taiwan",
+        "Les Taïwanais utilisent massivement les stickers LINE pour saluer, remercier et exprimer leurs émotions au quotidien",
+        "LINE est le seul moyen de communication autorisé à Taïwan",
         "LINE traduit automatiquement les salutations en chinois",
-        "LINE est une application de salutations vocales créée à Taiwan",
+        "LINE est une application de salutations vocales créée à Taïwan",
       ],
     },
   ],

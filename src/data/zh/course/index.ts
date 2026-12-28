@@ -119,7 +119,7 @@ export const chapters: Chapter[] = [
   },
   {
     number: 2,
-    title: "Survivre à Taiwan",
+    title: "Survivre à Taïwan",
     titleNative: "生存",
     description: "Conversations essentielles pour le quotidien",
     unitIds: ["unit-08", "unit-09", "unit-10", "unit-11", "unit-12", "unit-13", "unit-33", "unit-41", "unit-42", "unit-45", "unit-46", "unit-47", "unit-53", "unit-61", "unit-62", "unit-63", "unit-64", "unit-65", "unit-66", "unit-67", "unit-68", "unit-69", "unit-70", "unit-71"],
@@ -135,7 +135,7 @@ export const chapters: Chapter[] = [
     number: 4,
     title: "Vie sociale",
     titleNative: "社交",
-    description: "Vie sociale et culture taiwanaise",
+    description: "Vie sociale et culture taïwanaise",
     unitIds: ["unit-18", "unit-19", "unit-20", "unit-21", "unit-22", "unit-35", "unit-54", "unit-78", "unit-79", "unit-80", "unit-81", "unit-82", "unit-83"],
   },
   {

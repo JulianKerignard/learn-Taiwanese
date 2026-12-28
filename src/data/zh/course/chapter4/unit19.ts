@@ -7,7 +7,7 @@ export const unit19: CourseUnit = {
   titleNative: "手機和網路",
   chapter: 4,
   description:
-    "Maîtrisez le vocabulaire tech du quotidien, apprenez à acheter un forfait téléphone, et découvrez pourquoi LINE est l'application indispensable pour vivre à Taiwan.",
+    "Maîtrisez le vocabulaire tech du quotidien, apprenez à acheter un forfait téléphone, et découvrez pourquoi LINE est l'application indispensable pour vivre à Taïwan.",
   icon: "機",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Le vocabulaire technologique est omniprésent dans la vie quotidienne à Taiwan. Bonne nouvelle : beaucoup de mots tech chinois sont très logiques, construits à partir de caractères simples. 手機 (shǒujī) = main + machine = téléphone portable. 電腦 (diànnǎo) = électricité + cerveau = ordinateur.",
+            "Le vocabulaire technologique est omniprésent dans la vie quotidienne à Taïwan. Bonne nouvelle : beaucoup de mots tech chinois sont très logiques, construits à partir de caractères simples. 手機 (shǒujī) = main + machine = téléphone portable. 電腦 (diànnǎo) = électricité + cerveau = ordinateur.",
         },
         {
           type: "text",
           content:
-            "Les appareils essentiels : 手機 (shǒujī, téléphone portable), 電腦 (diànnǎo, ordinateur), 網路 (wǎnglù, internet, littéralement « chemin du réseau »). WiFi se dit simplement WiFi en taiwanais courant, parfois écrit 無線網路 (wúxiàn wǎnglù, réseau sans fil).",
+            "Les appareils essentiels : 手機 (shǒujī, téléphone portable), 電腦 (diànnǎo, ordinateur), 網路 (wǎnglù, internet, littéralement « chemin du réseau »). WiFi se dit simplement WiFi en taïwanais courant, parfois écrit 無線網路 (wúxiàn wǎnglù, réseau sans fil).",
         },
         {
           type: "example",
@@ -59,7 +59,7 @@ export const unit19: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, on préfère envoyer un message LINE plutôt que d'appeler. Si quelqu'un vous dit 我傳給你 (wǒ chuán gěi nǐ, je te l'envoie), il parle d'un message LINE, pas d'un SMS. Le SMS est quasiment mort à Taiwan.",
+            "À Taïwan, on préfère envoyer un message LINE plutôt que d'appeler. Si quelqu'un vous dit 我傳給你 (wǒ chuán gěi nǐ, je te l'envoie), il parle d'un message LINE, pas d'un SMS. Le SMS est quasiment mort à Taïwan.",
         },
       ],
     },
@@ -70,12 +70,12 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Dès votre arrivée à Taiwan, la première chose à faire est d'acheter une carte SIM. Les comptoirs des opérateurs sont disponibles directement à l'aéroport de Taoyuan. Voici les structures pour vous en sortir.",
+            "Dès votre arrivée à Taïwan, la première chose à faire est d'acheter une carte SIM. Les comptoirs des opérateurs sont disponibles directement à l'aéroport de Taoyuan. Voici les structures pour vous en sortir.",
         },
         {
           type: "text",
           content:
-            "La phrase clé : 我要辦一個... (wǒ yào bàn yí ge...) = « je voudrais souscrire un... ». 辦 (bàn) signifie « s'occuper de / souscrire / faire les démarches ». C'est le verbe universel pour les procédures administratives à Taiwan.",
+            "La phrase clé : 我要辦一個... (wǒ yào bàn yí ge...) = « je voudrais souscrire un... ». 辦 (bàn) signifie « s'occuper de / souscrire / faire les démarches ». C'est le verbe universel pour les procédures administratives à Taïwan.",
         },
         {
           type: "example",
@@ -106,28 +106,28 @@ export const unit19: CourseUnit = {
           native: "有流量吃到飽的方案嗎？",
           romanization: "yǒu liúliàng chī dào bǎo de fāng'àn ma?",
           translation: "Vous avez un forfait avec data illimitée ?",
-          content: "吃到飽 = illimité. Expression très courante à Taiwan.",
+          content: "吃到飽 = illimité. Expression très courante à Taïwan.",
         },
         {
           type: "text",
           content:
-            "Les trois grands opérateurs taiwanais : 中華電信 (Zhōnghuá Diànxìn, Chunghwa Telecom — le plus fiable), 台灣大哥大 (Táiwān Dàgēdà, Taiwan Mobile), 遠傳 (Yuǎnchuán, Far EasTone). Tous ont des comptoirs à l'aéroport.",
+            "Les trois grands opérateurs taïwanais : 中華電信 (Zhōnghuá Diànxìn, Chunghwa Telecom — le plus fiable), 台灣大哥大 (Táiwān Dàgēdà, Taiwan Mobile), 遠傳 (Yuǎnchuán, Far EasTone). Tous ont des comptoirs à l'aéroport.",
         },
         {
           type: "comparison",
           content:
-            "En France, « illimité » se dit... « illimité ». En chinois taiwanais, on dit 吃到飽 (manger jusqu'à être rassasié). Cette expression vient des restaurants buffet à volonté, très populaires à Taiwan, et s'est étendue à tout ce qui est « en accès libre ». Un forfait data illimité, un karaoké illimité, un barbecue à volonté : tout est 吃到飽.",
+            "En France, « illimité » se dit... « illimité ». En chinois taïwanais, on dit 吃到飽 (manger jusqu'à être rassasié). Cette expression vient des restaurants buffet à volonté, très populaires à Taïwan, et s'est étendue à tout ce qui est « en accès libre ». Un forfait data illimité, un karaoké illimité, un barbecue à volonté : tout est 吃到飽.",
         },
       ],
     },
     {
-      title: "LINE, l'app qui dirige Taiwan",
+      title: "LINE, l'app qui dirige Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Si WhatsApp est roi en France et WeChat en Chine, à Taiwan c'est LINE. Cette application japonaise est tellement ancrée dans la vie quotidienne qu'elle est devenue presque obligatoire. Ne pas avoir LINE à Taiwan, c'est comme ne pas avoir de téléphone.",
+            "Si WhatsApp est roi en France et WeChat en Chine, à Taïwan c'est LINE. Cette application japonaise est tellement ancrée dans la vie quotidienne qu'elle est devenue presque obligatoire. Ne pas avoir LINE à Taïwan, c'est comme ne pas avoir de téléphone.",
         },
         {
           type: "text",
@@ -154,12 +154,12 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Les stickers LINE sont une forme d'expression à part entière. Les Taiwanais utilisent des stickers (貼圖 tiētú) au lieu de texte pour exprimer des émotions. Un sticker peut remplacer une phrase entière. Il existe des milliers de packs de stickers, gratuits ou payants, et les gens les collectionnent sérieusement.",
+            "Les stickers LINE sont une forme d'expression à part entière. Les Taïwanais utilisent des stickers (貼圖 tiētú) au lieu de texte pour exprimer des émotions. Un sticker peut remplacer une phrase entière. Il existe des milliers de packs de stickers, gratuits ou payants, et les gens les collectionnent sérieusement.",
         },
         {
           type: "tip",
           content:
-            "Premier réflexe en arrivant à Taiwan : télécharger LINE, créer un compte, et mettre une photo de profil. Quand quelqu'un vous dit 加我 (jiā wǒ, ajoute-moi), sortez votre QR code LINE. C'est le premier geste social numérique à Taiwan.",
+            "Premier réflexe en arrivant à Taïwan : télécharger LINE, créer un compte, et mettre une photo de profil. Quand quelqu'un vous dit 加我 (jiā wǒ, ajoute-moi), sortez votre QR code LINE. C'est le premier geste social numérique à Taïwan.",
         },
       ],
     },
@@ -198,7 +198,7 @@ export const unit19: CourseUnit = {
         native: "可以。請給我你的護照，我幫你開通。",
         romanization: "kěyǐ. qǐng gěi wǒ nǐ de hùzhào, wǒ bāng nǐ kāitōng.",
         french: "Oui. Donnez-moi votre passeport, je vais l'activer pour vous.",
-        note: "開通 = activer. 護照 = passeport. Obligatoire pour acheter une SIM à Taiwan.",
+        note: "開通 = activer. 護照 = passeport. Obligatoire pour acheter une SIM à Taïwan.",
       },
       {
         speaker: "你",
@@ -212,8 +212,8 @@ export const unit19: CourseUnit = {
   keyPoints: [
     "Vocabulaire tech : 手機 (téléphone), 電腦 (ordinateur), 網路 (internet), 密碼 (mot de passe), 充電 (charger), 下載 (télécharger).",
     "Pour souscrire un forfait : 我要辦... (je voudrais souscrire). 月租 (forfait), 預付卡 (prépayé), 流量 (data), 吃到飽 (illimité).",
-    "Appels : 打電話 (appeler), 接 (décrocher), 掛 (raccrocher). Mais à Taiwan on préfère LINE aux appels.",
-    "LINE est indispensable à Taiwan : messages, appels, paiement, groupes. 加LINE (s'ajouter sur LINE) remplace l'échange de numéros.",
+    "Appels : 打電話 (appeler), 接 (décrocher), 掛 (raccrocher). Mais à Taïwan on préfère LINE aux appels.",
+    "LINE est indispensable à Taïwan : messages, appels, paiement, groupes. 加LINE (s'ajouter sur LINE) remplace l'échange de numéros.",
   ],
 
   vocabulary: [
@@ -446,11 +446,11 @@ export const unit19: CourseUnit = {
     {
       id: "unit-19-ex5",
       type: "comprehension",
-      question: "Pourquoi LINE est-il indispensable à Taiwan ?",
+      question: "Pourquoi LINE est-il indispensable à Taïwan ?",
       correctAnswer: "Il remplace tout : messages, appels, paiement, et même la communication professionnelle",
       options: [
         "Il remplace tout : messages, appels, paiement, et même la communication professionnelle",
-        "C'est le seul réseau social autorisé à Taiwan",
+        "C'est le seul réseau social autorisé à Taïwan",
         "C'est gratuit alors que les SMS sont payants",
         "C'est obligatoire pour obtenir un visa",
       ],

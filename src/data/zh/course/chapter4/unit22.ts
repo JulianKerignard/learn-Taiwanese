@@ -79,7 +79,7 @@ export const unit22: CourseUnit = {
           type: "example",
           native: "我覺得台灣的茶比咖啡好喝。",
           romanization: "wǒ juéde Táiwān de chá bǐ kāfēi hǎo hē.",
-          translation: "Je trouve que le thé de Taiwan est meilleur que le café.",
+          translation: "Je trouve que le thé de Taïwan est meilleur que le café.",
           content:
             "Combine 覺得 (opinion) et 比 (comparaison). 好喝 = bon à boire (好 + verbe = agréable à...).",
         },
@@ -87,7 +87,7 @@ export const unit22: CourseUnit = {
           type: "example",
           native: "台北是台灣最大的城市。",
           romanization: "Táiběi shì Táiwān zuì dà de chéngshì.",
-          translation: "Taipei est la plus grande ville de Taiwan.",
+          translation: "Taipei est la plus grande ville de Taïwan.",
           content: "最 + adjectif + 的 + nom = le superlatif.",
         },
         {
@@ -101,7 +101,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Politesse : 不好意思 vs 對不起\n\n不好意思 = gêne légère, déranger quelqu'un, situation quotidienne. Usage : 90% des situations.\n對不起 = vraie faute, excuses sincères. Usage : quand on a réellement causé un tort.\n\nAstuce : si vous ne savez pas lequel utiliser, 不好意思 est presque toujours le bon choix à Taiwan.",
+            "Politesse : 不好意思 vs 對不起\n\n不好意思 = gêne légère, déranger quelqu'un, situation quotidienne. Usage : 90% des situations.\n對不起 = vraie faute, excuses sincères. Usage : quand on a réellement causé un tort.\n\nAstuce : si vous ne savez pas lequel utiliser, 不好意思 est presque toujours le bon choix à Taïwan.",
         },
         {
           type: "tip",
@@ -132,7 +132,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Téléphone et communication :\n打電話 (passer un appel), 手機 (téléphone portable), 號碼 (numéro), 傳訊息 (envoyer un message), LINE (l'app la plus utilisée à Taiwan).\nPhrase-clé : 可以給我你的LINE嗎？ (Tu peux me donner ton LINE ?)",
+            "Téléphone et communication :\n打電話 (passer un appel), 手機 (téléphone portable), 號碼 (numéro), 傳訊息 (envoyer un message), LINE (l'app la plus utilisée à Taïwan).\nPhrase-clé : 可以給我你的LINE嗎？ (Tu peux me donner ton LINE ?)",
         },
         {
           type: "text",
@@ -196,12 +196,12 @@ export const unit22: CourseUnit = {
       id: "unit-22-ex4",
       type: "translate",
       question: "Traduisez : 我覺得台灣比法國熱。",
-      correctAnswer: "Je trouve que Taiwan est plus chaud que la France.",
+      correctAnswer: "Je trouve que Taïwan est plus chaud que la France.",
       options: [
-        "Je trouve que Taiwan est plus chaud que la France.",
-        "Taiwan et la France sont aussi chauds.",
-        "La France est plus chaude que Taiwan.",
-        "Je pense que Taiwan est très chaud.",
+        "Je trouve que Taïwan est plus chaud que la France.",
+        "Taïwan et la France sont aussi chauds.",
+        "La France est plus chaude que Taïwan.",
+        "Je pense que Taïwan est très chaud.",
       ],
     },
     {
@@ -289,8 +289,8 @@ export const unit22: CourseUnit = {
       question: "可以給我你的___嗎？(Tu peux me donner ton LINE ?)",
       correctAnswer: "LINE",
       options: ["LINE", "電話", "地址", "名字"],
-      hint: "L'application de messagerie la plus utilisée à Taiwan.",
-      hintReading: "L'application ㄉㄜ˙ messagerie ㄌㄚ˙ plus utilisée à Taiwan.",
+      hint: "L'application de messagerie la plus utilisée à Taïwan.",
+      hintReading: "L'application ㄉㄜ˙ messagerie ㄌㄚ˙ plus utilisée à Taïwan.",
     },
   ],
 

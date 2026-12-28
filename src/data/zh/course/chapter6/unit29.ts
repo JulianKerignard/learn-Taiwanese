@@ -7,7 +7,7 @@ export const unit29: CourseUnit = {
   titleNative: "總複習和下一步",
   chapter: 7,
   description:
-    "Révisez toute la grammaire apprise en 20 unités, découvrez les ressources pour continuer, et apprenez les expressions taiwanaises (台語) les plus courantes.",
+    "Révisez toute la grammaire apprise en 20 unités, découvrez les ressources pour continuer, et apprenez les expressions taïwanaises (台語) les plus courantes.",
   icon: "步",
 
   sections: [
@@ -54,22 +54,22 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Votre apprentissage ne fait que commencer. Voici les meilleures ressources pour continuer à progresser depuis Taiwan ou depuis la France.",
+            "Votre apprentissage ne fait que commencer. Voici les meilleures ressources pour continuer à progresser depuis Taïwan ou depuis la France.",
         },
         {
           type: "text",
           content:
-            "Applications indispensables :\n- Pleco : LE dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, flashcards, et OCR (scannez un caractère avec votre caméra).\n- Anki : flashcards avec répétition espacée. Téléchargez un deck TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taiwanais qui apprennent le français.",
+            "Applications indispensables :\n- Pleco : LE dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, flashcards, et OCR (scannez un caractère avec votre caméra).\n- Anki : flashcards avec répétition espacée. Téléchargez un deck TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taïwanais qui apprennent le français.",
         },
         {
           type: "text",
           content:
-            "Podcasts et YouTube :\n- ChinesePod : podcasts par niveau, accent standard.\n- Mandarin Corner : vidéos avec sous-titres chinois et pinyin.\n- 阿滴英文 (Ray Du English) : YouTubeur taiwanais très populaire (contenu en chinois sur l'anglais).\n- 志祺七七 (Shasha77) : actualité et culture taiwanaise, sous-titres chinois.",
+            "Podcasts et YouTube :\n- ChinesePod : podcasts par niveau, accent standard.\n- Mandarin Corner : vidéos avec sous-titres chinois et pinyin.\n- 阿滴英文 (Ray Du English) : YouTubeur taïwanais très populaire (contenu en chinois sur l'anglais).\n- 志祺七七 (Shasha77) : actualité et culture taïwanaise, sous-titres chinois.",
         },
         {
           type: "text",
           content:
-            "Écoles de langue à Taiwan :\n- NTNU MTC (師大國語中心) : la plus réputée, à Taipei.\n- TLI (台灣語文學院) : cours intensifs, plusieurs villes.\n- NTU ICLP (台大國際華語研習所) : programme académique avancé.\n- Cours privés : 300-600 NT$/heure (9-18 euros), trouvez un tuteur sur iTalki.",
+            "Écoles de langue à Taïwan :\n- NTNU MTC (師大國語中心) : la plus réputée, à Taipei.\n- TLI (台灣語文學院) : cours intensifs, plusieurs villes.\n- NTU ICLP (台大國際華語研習所) : programme académique avancé.\n- Cours privés : 300-600 NT$/heure (9-18 euros), trouvez un tuteur sur iTalki.",
         },
         {
           type: "example",
@@ -78,23 +78,23 @@ export const unit29: CourseUnit = {
           translation:
             "Mon objectif est de réussir le TOCFL niveau 2.",
           content:
-            "Le TOCFL (華語文能力測驗) est l'équivalent taiwanais du HSK. Niveau 2 (Band A2) = environ 1000 mots. C'est un objectif réaliste après 6 mois d'étude.",
+            "Le TOCFL (華語文能力測驗) est l'équivalent taïwanais du HSK. Niveau 2 (Band A2) = environ 1000 mots. C'est un objectif réaliste après 6 mois d'étude.",
         },
         {
           type: "tip",
           content:
-            "Conseil numéro un : parlez. Parlez avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taiwanais sont parmi les personnes les plus patientes et bienveillantes du monde avec les apprenants de chinois. Faites des erreurs, ils vous encourageront.",
+            "Conseil numéro un : parlez. Parlez avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taïwanais sont parmi les personnes les plus patientes et bienveillantes du monde avec les apprenants de chinois. Faites des erreurs, ils vous encourageront.",
         },
       ],
     },
     {
-      title: "Expressions taiwanaises (台語)",
+      title: "Expressions taïwanaises (台語)",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le taiwanais (台語 táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taiwan, parlée par environ 70% de la population. Même si vous apprenez le mandarin, vous entendrez ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
+            "Le taïwanais (台語 táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taïwan, parlée par environ 70% de la population. Même si vous apprenez le mandarin, vous entendrez ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
         },
         {
           type: "example",
@@ -102,7 +102,7 @@ export const unit29: CourseUnit = {
           romanization: "zhè jiā cāntīng chāo zàn de!",
           translation: "Ce restaurant est trop génial !",
           content:
-            "讚 (zàn) vient du taiwanais. Ça signifie « super / génial / top ». Vous le verrez partout : sur les réseaux sociaux, dans les conversations. C'est aussi le mot pour « like » sur Facebook en chinois.",
+            "讚 (zàn) vient du taïwanais. Ça signifie « super / génial / top ». Vous le verrez partout : sur les réseaux sociaux, dans les conversations. C'est aussi le mot pour « like » sur Facebook en chinois.",
         },
         {
           type: "example",
@@ -110,7 +110,7 @@ export const unit29: CourseUnit = {
           romanization: "dǎisè la, wǒ chídào le.",
           translation: "Pardon, je suis en retard.",
           content:
-            "歹勢 (pháiⁿ-sè en taiwanais) = pardon/désolé. Plus décontracté que 不好意思. Très courant dans le mandarin parlé à Taiwan, surtout au sud.",
+            "歹勢 (pháiⁿ-sè en taïwanais) = pardon/désolé. Plus décontracté que 不好意思. Très courant dans le mandarin parlé à Taïwan, surtout au sud.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit29: CourseUnit = {
           romanization: "zhège hó-khang de, kuài qù mǎi!",
           translation: "C'est une bonne affaire, va vite acheter !",
           content:
-            "好康 (hó-khang en taiwanais) = bonne affaire / bon plan. Utilisé pour les promotions, les bons deals. Vous le verrez sur les publicités et dans les groupes Facebook.",
+            "好康 (hó-khang en taïwanais) = bonne affaire / bon plan. Utilisé pour les promotions, les bons deals. Vous le verrez sur les publicités et dans les groupes Facebook.",
         },
         {
           type: "example",
@@ -126,12 +126,12 @@ export const unit29: CourseUnit = {
           romanization: "chōng a! wǒmen qù yèshì!",
           translation: "Allons-y ! On va au marché de nuit !",
           content:
-            "衝啊 (chhiong ah en taiwanais) = fonce ! / allons-y ! Exprime l'enthousiasme et l'énergie. Les jeunes Taiwanais l'utilisent constamment.",
+            "衝啊 (chhiong ah en taïwanais) = fonce ! / allons-y ! Exprime l'enthousiasme et l'énergie. Les jeunes Taïwanais l'utilisent constamment.",
         },
         {
           type: "tip",
           content:
-            "Utiliser quelques mots de 台語 dans votre mandarin impressionnera énormément les Taiwanais. C'est un signe que vous vous intéressez vraiment à leur culture, pas juste au « chinois standard ». Essayez de dire 讚 ou 歹勢 et observez leur réaction.",
+            "Utiliser quelques mots de 台語 dans votre mandarin impressionnera énormément les Taïwanais. C'est un signe que vous vous intéressez vraiment à leur culture, pas juste au « chinois standard ». Essayez de dire 讚 ou 歹勢 et observez leur réaction.",
         },
       ],
     },
@@ -139,13 +139,13 @@ export const unit29: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul fait le bilan de ses 3 mois à Taiwan avec son ami 小偉 dans un café à Taipei.",
+      "Paul fait le bilan de ses 3 mois à Taïwan avec son ami 小偉 dans un café à Taipei.",
     lines: [
       {
         speaker: "小偉",
         native: "你來台灣已經三個月了，覺得怎麼樣？",
         romanization: "nǐ lái Táiwān yǐjīng sān ge yuè le, juéde zěnmeyàng?",
-        french: "Ça fait déjà 3 mois que tu es à Taiwan, tu en penses quoi ?",
+        french: "Ça fait déjà 3 mois que tu es à Taïwan, tu en penses quoi ?",
       },
       {
         speaker: "Paul",
@@ -161,7 +161,7 @@ export const unit29: CourseUnit = {
         native: "你的中文真的讚欸！比三個月前好太多了。",
         romanization: "nǐ de zhōngwén zhēn de zàn ěi! bǐ sān ge yuè qián hǎo tài duō le.",
         french: "Ton chinois est vraiment top ! Bien meilleur qu'il y a 3 mois.",
-        note: "讚 = expression taiwanaise. 比...好太多了 = tellement mieux que...",
+        note: "讚 = expression taïwanaise. 比...好太多了 = tellement mieux que...",
       },
       {
         speaker: "Paul",
@@ -185,8 +185,8 @@ export const unit29: CourseUnit = {
         romanization:
           "xièxie! wǒ hěn gǎnxiè Táiwān, zhèlǐ ràng wǒ chéngzhǎng hěn duō. chōng a, jìxù xué!",
         french:
-          "Merci ! Je suis très reconnaissant envers Taiwan, ici m'a fait beaucoup grandir. Allez, on continue !",
-        note: "衝啊 = expression taiwanaise d'enthousiasme.",
+          "Merci ! Je suis très reconnaissant envers Taïwan, ici m'a fait beaucoup grandir. Allez, on continue !",
+        note: "衝啊 = expression taïwanaise d'enthousiasme.",
       },
     ],
   },
@@ -194,9 +194,9 @@ export const unit29: CourseUnit = {
   keyPoints: [
     "Les 10 structures essentielles : SVO, 的, 了/過/會, 比/最/更, 因為/所以, 雖然/但是, 如果/就, 不/沒, 嗎/A不A, verbes modaux.",
     "Ressources clés : Pleco (dictionnaire), Anki (flashcards), HelloTalk (échange). Objectif : TOCFL niveau 2 (1000 mots).",
-    "Le taiwanais (台語) est omniprésent : 讚 (super), 歹勢 (pardon), 好康 (bon plan), 衝啊 (fonce).",
-    "Le meilleur conseil : parler avec les gens. Les Taiwanais sont patients et encourageants avec les apprenants.",
-    "Après ces 20 unités, vous avez les bases pour survivre, communiquer et commencer à vous intégrer à Taiwan.",
+    "Le taïwanais (台語) est omniprésent : 讚 (super), 歹勢 (pardon), 好康 (bon plan), 衝啊 (fonce).",
+    "Le meilleur conseil : parler avec les gens. Les Taïwanais sont patients et encourageants avec les apprenants.",
+    "Après ces 20 unités, vous avez les bases pour survivre, communiquer et commencer à vous intégrer à Taïwan.",
   ],
 
   vocabulary: [
@@ -276,7 +276,7 @@ export const unit29: CourseUnit = {
       term: "讚",
       romanization: "zàn",
       reading: "ㄗㄢˋ",
-      french: "Super / génial (taiwanais)",
+      french: "Super / génial (taïwanais)",
       english: "Awesome / great (Taiwanese)",
       example: {
         sentence: "這個地方超讚！",
@@ -288,7 +288,7 @@ export const unit29: CourseUnit = {
       term: "歹勢",
       romanization: "dǎisè",
       reading: "ㄉㄞˇ ㄙㄜˋ",
-      french: "Pardon / désolé (taiwanais)",
+      french: "Pardon / désolé (taïwanais)",
       english: "Sorry (Taiwanese)",
       example: {
         sentence: "歹勢，我來晚了。",
@@ -300,7 +300,7 @@ export const unit29: CourseUnit = {
       term: "好康",
       romanization: "hǎokāng",
       reading: "ㄏㄠˇ ㄎㄤ",
-      french: "Bonne affaire / bon plan (taiwanais)",
+      french: "Bonne affaire / bon plan (taïwanais)",
       english: "Good deal / bargain (Taiwanese)",
       example: {
         sentence: "這個好康不能錯過。",
@@ -377,7 +377,7 @@ export const unit29: CourseUnit = {
       example: {
         sentence: "在台灣的經驗讓我成長很多。",
         romanization: "zài Táiwān de jīngyàn ràng wǒ chéngzhǎng hěn duō.",
-        translation: "L'expérience à Taiwan m'a beaucoup fait grandir.",
+        translation: "L'expérience à Taïwan m'a beaucoup fait grandir.",
       },
     },
   ],
@@ -395,7 +395,7 @@ export const unit29: CourseUnit = {
     {
       id: "unit-29-ex2",
       type: "translate",
-      question: "Que signifie le mot taiwanais 讚 ?",
+      question: "Que signifie le mot taïwanais 讚 ?",
       correctAnswer: "Super / génial",
       options: [
         "Super / génial",
@@ -418,7 +418,7 @@ export const unit29: CourseUnit = {
     {
       id: "unit-29-ex4",
       type: "comprehension",
-      question: "Quel est l'équivalent taiwanais du HSK ?",
+      question: "Quel est l'équivalent taïwanais du HSK ?",
       correctAnswer: "TOCFL (華語文能力測驗)",
       options: [
         "TOCFL (華語文能力測驗)",

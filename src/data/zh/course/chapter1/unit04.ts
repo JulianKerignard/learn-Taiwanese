@@ -43,32 +43,32 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, les gens donnent souvent un nom anglais ou un surnom en plus de leur nom chinois. Ne soyez pas surpris si quelqu'un vous dit « 我叫 Kevin » — c'est très courant. Vous pouvez aussi vous choisir un nom chinois, les Taiwanais adorent ça !",
+            "À Taïwan, les gens donnent souvent un nom anglais ou un surnom en plus de leur nom chinois. Ne soyez pas surpris si quelqu'un vous dit « 我叫 Kevin » — c'est très courant. Vous pouvez aussi vous choisir un nom chinois, les Taïwanais adorent ça !",
         },
         {
           type: "warning",
           content:
-            "你好 (nǐ hǎo) est un salut neutre et assez formel. Les Taiwanais ne l'utilisent presque jamais entre eux au quotidien. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à « hi ») ou 欸 (èi), ou simplement un sourire et un hochement de tête. 你好 est réservé aux premières rencontres et aux situations formelles. En tant que débutant, utilisez-le — c'est toujours correct. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
+            "你好 (nǐ hǎo) est un salut neutre et assez formel. Les Taïwanais ne l'utilisent presque jamais entre eux au quotidien. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à « hi ») ou 欸 (èi), ou simplement un sourire et un hochement de tête. 你好 est réservé aux premières rencontres et aux situations formelles. En tant que débutant, utilisez-le — c'est toujours correct. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
         },
         {
           type: "warning",
           content:
-            "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taiwan. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. La façon courante de « saluer » est de commenter ce que fait la personne : 你要去哪裡？(Tu vas où ?) ou 吃飽了嗎？(Tu as mangé ?). Ces questions ne demandent pas de réponse précise — ce sont des formules sociales.",
+            "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. La façon courante de « saluer » est de commenter ce que fait la personne : 你要去哪裡？(Tu vas où ?) ou 吃飽了嗎？(Tu as mangé ?). Ces questions ne demandent pas de réponse précise — ce sont des formules sociales.",
         },
         {
           type: "text",
           content:
-            "Les noms taiwanais ont une structure fixe : **NOM DE FAMILLE + PRÉNOM**. Le nom de famille vient TOUJOURS en premier — c'est l'inverse du français. Le nom de famille fait 1 syllabe (Chen 陳, Lin 林, Wang 王, Li 李, Zhang 張 sont les 5 plus courants à Taiwan). Le prénom fait 1 ou 2 syllabes. 陳美玲 (Chén Měilíng) = Chen est le nom de famille, Meiling est le prénom. Au quotidien, on appelle les gens par leur nom complet (pas juste le prénom) ou par leur titre : 陳老師 (Professeur Chen), 林小姐 (Mademoiselle Lin). Appeler quelqu'un par son prénom seul est réservé aux amis proches et à la famille.",
+            "Les noms taïwanais ont une structure fixe : **NOM DE FAMILLE + PRÉNOM**. Le nom de famille vient TOUJOURS en premier — c'est l'inverse du français. Le nom de famille fait 1 syllabe (Chen 陳, Lin 林, Wang 王, Li 李, Zhang 張 sont les 5 plus courants à Taïwan). Le prénom fait 1 ou 2 syllabes. 陳美玲 (Chén Měilíng) = Chen est le nom de famille, Meiling est le prénom. Au quotidien, on appelle les gens par leur nom complet (pas juste le prénom) ou par leur titre : 陳老師 (Professeur Chen), 林小姐 (Mademoiselle Lin). Appeler quelqu'un par son prénom seul est réservé aux amis proches et à la famille.",
         },
         {
           type: "tip",
           content:
-            "Presque tous les Taiwanais de moins de 40 ans ont un **nom anglais** (English name) qu'ils utilisent avec les étrangers. C'est une tradition qui vient de l'école primaire où le professeur d'anglais donne un nom anglais à chaque élève. Certains choisissent des noms classiques (David, Amy), d'autres des noms créatifs (Rainbow, Apple, Fish). Ne soyez pas surpris et ne vous moquez pas — c'est culturellement important. Vous pouvez aussi choisir un nom chinois : demandez à un ami taiwanais de vous en choisir un, c'est un beau geste d'intégration.",
+            "Presque tous les Taïwanais de moins de 40 ans ont un **nom anglais** (English name) qu'ils utilisent avec les étrangers. C'est une tradition qui vient de l'école primaire où le professeur d'anglais donne un nom anglais à chaque élève. Certains choisissent des noms classiques (David, Amy), d'autres des noms créatifs (Rainbow, Apple, Fish). Ne soyez pas surpris et ne vous moquez pas — c'est culturellement important. Vous pouvez aussi choisir un nom chinois : demandez à un ami taïwanais de vous en choisir un, c'est un beau geste d'intégration.",
         },
         {
           type: "warning",
           content:
-            "À Taiwan, l'âge détermine le niveau de respect. C'est POURQUOI la question 你幾歲？(quel âge as-tu ?) n'est pas indiscrète — c'est une nécessité sociale pour savoir comment s'adresser à quelqu'un. Quelqu'un de plus âgé = 哥哥/姐姐 (grand frère/grande sœur, même si ce n'est pas votre famille). Quelqu'un de plus jeune = 弟弟/妹妹 (petit frère/petite sœur). Au travail, on ajoute 學長/學姐 pour les anciens. Ne JAMAIS appeler quelqu'un de plus âgé par son prénom sans titre — c'est comme dire 'tu' au lieu de 'vous' à votre patron en France, mais en pire.",
+            "À Taïwan, l'âge détermine le niveau de respect. C'est POURQUOI la question 你幾歲？(quel âge as-tu ?) n'est pas indiscrète — c'est une nécessité sociale pour savoir comment s'adresser à quelqu'un. Quelqu'un de plus âgé = 哥哥/姐姐 (grand frère/grande sœur, même si ce n'est pas votre famille). Quelqu'un de plus jeune = 弟弟/妹妹 (petit frère/petite sœur). Au travail, on ajoute 學長/學姐 pour les anciens. Ne JAMAIS appeler quelqu'un de plus âgé par son prénom sans titre — c'est comme dire 'tu' au lieu de 'vous' à votre patron en France, mais en pire.",
         },
       ],
     },
@@ -79,7 +79,7 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le script pas à pas de votre toute première interaction en mandarin à Taiwan, expliqué mot par mot. L'objectif n'est pas la perfection — c'est d'oser et de communiquer.",
+            "Voici le script pas à pas de votre toute première interaction en mandarin à Taïwan, expliqué mot par mot. L'objectif n'est pas la perfection — c'est d'oser et de communiquer.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'ayez pas peur de mélanger chinois et anglais au début. Les Taiwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
+            "N'ayez pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
         },
       ],
     },
@@ -123,7 +123,7 @@ export const unit04: CourseUnit = {
           content: "Description : quelque chose DE quelque chose",
           native: "台灣的食物、法國的紅酒",
           romanization: "Táiwān de shíwù, Fǎguó de hóngjiǔ",
-          translation: "La nourriture de Taiwan, le vin rouge de France",
+          translation: "La nourriture de Taïwan, le vin rouge de France",
         },
         {
           type: "tip",
@@ -174,23 +174,23 @@ export const unit04: CourseUnit = {
       ],
     },
     {
-      title: "Les présentations à Taiwan",
+      title: "Les présentations à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "À Taiwan, les présentations sont souvent chaleureuses et directes. Les Taiwanais sont naturellement curieux et posent beaucoup de questions personnelles sans que ce soit impoli : d'où tu viens, quel âge tu as, ce que tu fais, si tu es marié... C'est leur façon de montrer de l'intérêt.",
+            "À Taïwan, les présentations sont souvent chaleureuses et directes. Les Taïwanais sont naturellement curieux et posent beaucoup de questions personnelles sans que ce soit impoli : d'où tu viens, quel âge tu as, ce que tu fais, si tu es marié... C'est leur façon de montrer de l'intérêt.",
         },
         {
           type: "tip",
           content:
-            "Astuce sociale : après vous être présenté, proposez d'échanger vos LINE (l'application de messagerie n°1 à Taiwan, pas WhatsApp). Dire « 我們加 LINE 好嗎？» (wǒmen jiā LINE hǎo ma? — On s'ajoute sur LINE ?) est la façon standard de garder contact.",
+            "Astuce sociale : après vous être présenté, proposez d'échanger vos LINE (l'application de messagerie n°1 à Taïwan, pas WhatsApp). Dire « 我們加 LINE 好嗎？» (wǒmen jiā LINE hǎo ma? — On s'ajoute sur LINE ?) est la façon standard de garder contact.",
         },
         {
           type: "text",
           content:
-            "La hiérarchie d'âge est importante. Les Taiwanais utilisent des termes comme 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur) même avec des inconnus plus âgés. Si quelqu'un a manifestement 5-10 ans de plus, l'appeler 哥 ou 姐 est un signe de respect et de politesse.",
+            "La hiérarchie d'âge est importante. Les Taïwanais utilisent des termes comme 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur) même avec des inconnus plus âgés. Si quelqu'un a manifestement 5-10 ans de plus, l'appeler 哥 ou 姐 est un signe de respect et de politesse.",
         },
         {
           type: "text",
@@ -200,12 +200,12 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Si quelqu'un vous donne sa carte de visite (名片 míngpiàn) à Taiwan, il y a un protocole strict :\n- Recevez-la avec LES DEUX MAINS (pas une seule main, c'est irrespectueux)\n- Lisez-la attentivement pendant quelques secondes (ne la mettez pas directement dans votre poche)\n- Si vous êtes assis, posez-la devant vous sur la table pendant la conversation\n- Ne JAMAIS écrire dessus ou la plier\n- Ne JAMAIS la mettre dans votre poche arrière (vous vous asseyez sur la personne symboliquement)\nCe rituel vient de la culture confucéenne du respect. La carte représente la personne.",
+            "Si quelqu'un vous donne sa carte de visite (名片 míngpiàn) à Taïwan, il y a un protocole strict :\n- Recevez-la avec LES DEUX MAINS (pas une seule main, c'est irrespectueux)\n- Lisez-la attentivement pendant quelques secondes (ne la mettez pas directement dans votre poche)\n- Si vous êtes assis, posez-la devant vous sur la table pendant la conversation\n- Ne JAMAIS écrire dessus ou la plier\n- Ne JAMAIS la mettre dans votre poche arrière (vous vous asseyez sur la personne symboliquement)\nCe rituel vient de la culture confucéenne du respect. La carte représente la personne.",
         },
         {
           type: "text",
           content:
-            "Une présentation typique entre Taiwanais suit ce schéma :\n1. Bonjour + nom complet + d'où je viens : 你好，我叫陳美玲，我是台北人。\n2. Ce que je fais (profession OU école) : 我在大學教英文。(J'enseigne l'anglais à l'université)\n3. Âge (souvent demandé rapidement) : 你幾歲？/ 你哪一年的？(tu es de quelle année ?)\n4. Échange de LINE (pas de numéro de téléphone !) : 加個LINE吧！(Ajoutons-nous sur LINE !)\n\nPour un étranger, on vous demandera en plus : 你從哪裡來？(d'où viens-tu ?), 你來台灣多久了？(depuis combien de temps es-tu à Taiwan ?), 你為什麼來台灣？(pourquoi Taiwan ?).",
+            "Une présentation typique entre Taïwanais suit ce schéma :\n1. Bonjour + nom complet + d'où je viens : 你好，我叫陳美玲，我是台北人。\n2. Ce que je fais (profession OU école) : 我在大學教英文。(J'enseigne l'anglais à l'université)\n3. Âge (souvent demandé rapidement) : 你幾歲？/ 你哪一年的？(tu es de quelle année ?)\n4. Échange de LINE (pas de numéro de téléphone !) : 加個LINE吧！(Ajoutons-nous sur LINE !)\n\nPour un étranger, on vous demandera en plus : 你從哪裡來？(d'où viens-tu ?), 你來台灣多久了？(depuis combien de temps es-tu à Taïwan ?), 你為什麼來台灣？(pourquoi Taïwan ?).",
         },
       ],
     },
@@ -244,7 +244,7 @@ export const unit04: CourseUnit = {
         speaker: "Coloc",
         native: "我是台灣人。你做什麼工作？",
         romanization: "wǒ shì Táiwān rén. nǐ zuò shénme gōngzuò?",
-        french: "Je suis taiwanaise. Tu fais quoi comme travail ?",
+        french: "Je suis taïwanaise. Tu fais quoi comme travail ?",
       },
       {
         speaker: "Vous",
@@ -259,7 +259,7 @@ export const unit04: CourseUnit = {
     "是 (shì) relie le sujet à une catégorie (nationalité, profession). 叫 (jiào) donne le nom.",
     "Les questions avec un mot interrogatif (什麼, 哪裡) ne prennent PAS 嗎 à la fin.",
     "呢 (ne) en fin de phrase retourne la question : 你呢？= Et toi ?",
-    "À Taiwan, échanger ses LINE est l'équivalent d'échanger ses numéros. La hiérarchie d'âge influence les termes d'adresse.",
+    "À Taïwan, échanger ses LINE est l'équivalent d'échanger ses numéros. La hiérarchie d'âge influence les termes d'adresse.",
   ],
 
   vocabulary: [
@@ -440,7 +440,7 @@ export const unit04: CourseUnit = {
       example: {
         sentence: "他們是台灣人。",
         romanization: "tāmen shì Táiwān rén.",
-        translation: "Ils sont taiwanais.",
+        translation: "Ils sont taïwanais.",
       },
     },
     {
@@ -464,7 +464,7 @@ export const unit04: CourseUnit = {
       example: {
         sentence: "我喜歡台灣的食物。",
         romanization: "wǒ xǐhuān Táiwān de shíwù.",
-        translation: "J'aime la nourriture taiwanaise.",
+        translation: "J'aime la nourriture taïwanaise.",
       },
     },
     {

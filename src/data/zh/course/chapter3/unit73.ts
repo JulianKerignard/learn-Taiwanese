@@ -182,7 +182,7 @@ export const unit73: CourseUnit = {
   ],
 
   dialogue: {
-    context: "Julian déménage dans un nouvel appartement à Taipei. Son ami taiwanais l'aide.",
+    context: "Julian déménage dans un nouvel appartement à Taipei. Son ami taïwanais l'aide.",
     lines: [
       {
         speaker: "Ami",

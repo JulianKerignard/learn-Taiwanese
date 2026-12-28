@@ -7,7 +7,7 @@ export const unit61: CourseUnit = {
   titleNative: "食物與飲料",
   chapter: 2,
   description:
-    "Apprendre le vocabulaire des aliments et boissons, commander avec 要/想要, exprimer les quantités, et découvrir la culture culinaire taiwanaise au quotidien",
+    "Apprendre le vocabulaire des aliments et boissons, commander avec 要/想要, exprimer les quantités, et découvrir la culture culinaire taïwanaise au quotidien",
   icon: "飯",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "La nourriture est au cœur de la culture taiwanaise. Au-delà des restaurants, les Taiwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, convenience stores) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taiwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
+            "La nourriture est au cœur de la culture taïwanaise. Au-delà des restaurants, les Taïwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, convenience stores) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taïwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit61: CourseUnit = {
           romanization: "mǐfàn, miànbāo",
           translation: "Riz, pain",
           content:
-            "米飯 (mǐfàn) est l'aliment de base à Taiwan — la plupart des repas incluent du riz. 飯 seul peut aussi signifier « repas » : 吃飯 (chīfàn) signifie littéralement « manger du riz » mais veut dire « prendre un repas ». 麵包 (miànbāo, pain) est omniprésent dans les boulangeries taiwanaises (麵包店), qui proposent des pains souvent sucrés et moelleux, très différents du pain français !",
+            "米飯 (mǐfàn) est l'aliment de base à Taïwan — la plupart des repas incluent du riz. 飯 seul peut aussi signifier « repas » : 吃飯 (chīfàn) signifie littéralement « manger du riz » mais veut dire « prendre un repas ». 麵包 (miànbāo, pain) est omniprésent dans les boulangeries taïwanaises (麵包店), qui proposent des pains souvent sucrés et moelleux, très différents du pain français !",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit61: CourseUnit = {
           romanization: "jīdàn, niúnǎi",
           translation: "Œuf, lait",
           content:
-            "雞蛋 (jīdàn, œuf de poule) est un ingrédient central du petit-déjeuner taiwanais : on le retrouve dans les 蛋餅 (dànbǐng, crêpe aux œufs) et les sandwichs. 牛奶 (niúnǎi, lait de vache) est courant, mais beaucoup de Taiwanais sont intolérants au lactose et préfèrent le lait de soja 豆漿 (dòujiāng).",
+            "雞蛋 (jīdàn, œuf de poule) est un ingrédient central du petit-déjeuner taïwanais : on le retrouve dans les 蛋餅 (dànbǐng, crêpe aux œufs) et les sandwichs. 牛奶 (niúnǎi, lait de vache) est courant, mais beaucoup de Taïwanais sont intolérants au lactose et préfèrent le lait de soja 豆漿 (dòujiāng).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit61: CourseUnit = {
           romanization: "shuǐguǒ, shūcài, ròu",
           translation: "Fruits, légumes, viande",
           content:
-            "Taiwan est le paradis des fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, omniprésents dans la cuisine taiwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (bœuf), 雞肉 (poulet).",
+            "Taïwan est le paradis des fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, omniprésents dans la cuisine taïwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (bœuf), 雞肉 (poulet).",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit61: CourseUnit = {
           romanization: "guǒzhī, tāng",
           translation: "Jus de fruits, soupe",
           content:
-            "果汁 (guǒzhī) désigne le jus de fruits. À Taiwan, les stands de jus frais sont partout — les 果汁攤 proposent des combinaisons de fruits pressés à la minute. 湯 (tāng, soupe) accompagne la majorité des repas taiwanais. Les soupes sont légères et servies en accompagnement, pas en entrée comme en France.",
+            "果汁 (guǒzhī) désigne le jus de fruits. À Taïwan, les stands de jus frais sont partout — les 果汁攤 proposent des combinaisons de fruits pressés à la minute. 湯 (tāng, soupe) accompagne la majorité des repas taïwanais. Les soupes sont légères et servies en accompagnement, pas en entrée comme en France.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit61: CourseUnit = {
           romanization: "táng, yán",
           translation: "Sucre, sel",
           content:
-            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements fondamentaux. Dans les stands de boissons à Taiwan, on vous demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Connaître ces termes est indispensable pour commander un bubble tea !",
+            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements fondamentaux. Dans les stands de boissons à Taïwan, on vous demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Connaître ces termes est indispensable pour commander un bubble tea !",
         },
         {
           type: "tip",
           content:
-            "Les trois repas de la journée sont : 早餐 (zǎocān, petit-déjeuner), 午餐 (wǔcān, déjeuner) et 晚餐 (wǎncān, dîner). Le caractère 餐 (cān) signifie « repas ». Les Taiwanais ajoutent souvent 點心 (diǎnxīn, en-cas/goûter) entre les repas — ce mot désigne aussi les dim sum en cantonais !",
+            "Les trois repas de la journée sont : 早餐 (zǎocān, petit-déjeuner), 午餐 (wǔcān, déjeuner) et 晚餐 (wǎncān, dîner). Le caractère 餐 (cān) signifie « repas ». Les Taïwanais ajoutent souvent 點心 (diǎnxīn, en-cas/goûter) entre les repas — ce mot désigne aussi les dim sum en cantonais !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir commander de la nourriture est une compétence essentielle à Taiwan, que ce soit dans une 早餐店, un marché de nuit ou un convenience store. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
+            "Savoir commander de la nourriture est une compétence essentielle à Taïwan, que ce soit dans une 早餐店, un marché de nuit ou un convenience store. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
         },
         {
           type: "example",
@@ -129,13 +129,13 @@ export const unit61: CourseUnit = {
       ],
     },
     {
-      title: "La culture culinaire taiwanaise au quotidien",
+      title: "La culture culinaire taïwanaise au quotidien",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La nourriture occupe une place centrale dans la vie quotidienne à Taiwan. Contrairement à la France où cuisiner à la maison est la norme, beaucoup de Taiwanais mangent à l'extérieur pour la majorité de leurs repas. Cette habitude s'explique par l'abondance d'options bon marché, la chaleur qui rend la cuisine à la maison moins attrayante, et la culture du « manger ensemble » comme activité sociale.",
+            "La nourriture occupe une place centrale dans la vie quotidienne à Taïwan. Contrairement à la France où cuisiner à la maison est la norme, beaucoup de Taïwanais mangent à l'extérieur pour la majorité de leurs repas. Cette habitude s'explique par l'abondance d'options bon marché, la chaleur qui rend la cuisine à la maison moins attrayante, et la culture du « manger ensemble » comme activité sociale.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit61: CourseUnit = {
           romanization: "wǒ měitiān dōu qù zǎocāndiàn chī zǎocān.",
           translation: "Tous les jours je vais manger mon petit-déjeuner à la boutique de petit-déjeuner.",
           content:
-            "Les 早餐店 sont une institution taiwanaise unique. Ce sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux œufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
+            "Les 早餐店 sont une institution taïwanaise unique. Ce sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux œufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit61: CourseUnit = {
           romanization: "biànlì shāngdiàn shénme dōu yǒu.",
           translation: "Le convenience store a de tout.",
           content:
-            "Taiwan possède la plus haute densité de convenience stores au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les convenience stores sont ouverts 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
+            "Taïwan possède la plus haute densité de convenience stores au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les convenience stores sont ouverts 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
         },
         {
           type: "example",
@@ -159,17 +159,17 @@ export const unit61: CourseUnit = {
           romanization: "wǎncān wǒmen qù yèshì chī ba!",
           translation: "Pour le dîner, allons manger au marché de nuit !",
           content:
-            "Les marchés de nuit (夜市, yèshì) sont l'expérience culinaire taiwanaise par excellence. Chaque ville a ses marchés emblématiques. On y trouve des 小吃 (xiǎochī, petits plats/snacks) de toutes sortes : 臭豆腐 (chòu dòufu, tofu puant), 鹹酥雞 (xiánsūjī, poulet frit assaisonné), 蚵仔煎 (ézǎijiān, omelette aux huîtres). Le budget moyen pour un repas complet au marché de nuit est de 100-200 NT$.",
+            "Les marchés de nuit (夜市, yèshì) sont l'expérience culinaire taïwanaise par excellence. Chaque ville a ses marchés emblématiques. On y trouve des 小吃 (xiǎochī, petits plats/snacks) de toutes sortes : 臭豆腐 (chòu dòufu, tofu puant), 鹹酥雞 (xiánsūjī, poulet frit assaisonné), 蚵仔煎 (ézǎijiān, omelette aux huîtres). Le budget moyen pour un repas complet au marché de nuit est de 100-200 NT$.",
         },
         {
           type: "text",
           content:
-            "Une différence culturelle majeure avec la France : à Taiwan, les repas sont souvent partagés. Au restaurant, on commande plusieurs plats pour la table et tout le monde se sert. Cette pratique renforce les liens sociaux. De plus, les Taiwanais expriment leur affection en offrant de la nourriture : si un collègue vous rapporte des 點心, c'est un geste d'amitié important qu'il faut apprécier.",
+            "Une différence culturelle majeure avec la France : à Taïwan, les repas sont souvent partagés. Au restaurant, on commande plusieurs plats pour la table et tout le monde se sert. Cette pratique renforce les liens sociaux. De plus, les Taïwanais expriment leur affection en offrant de la nourriture : si un collègue vous rapporte des 點心, c'est un geste d'amitié important qu'il faut apprécier.",
         },
         {
           type: "tip",
           content:
-            "Quand tu arrives à Taiwan, voici les trois premières expériences culinaires à vivre : 1) Le petit-déjeuner dans une 早餐店 locale (commande un 蛋餅 et un 豆漿), 2) Un repas au marché de nuit (essaie au moins 3-4 stands différents), 3) Un bubble tea dans un stand de boissons (commence par un 珍珠奶茶, zhēnzhū nǎichá). Budget total : moins de 300 NT$ (environ 9 euros) pour les trois !",
+            "Quand tu arrives à Taïwan, voici les trois premières expériences culinaires à vivre : 1) Le petit-déjeuner dans une 早餐店 locale (commande un 蛋餅 et un 豆漿), 2) Un repas au marché de nuit (essaie au moins 3-4 stands différents), 3) Un bubble tea dans un stand de boissons (commence par un 珍珠奶茶, zhēnzhū nǎichá). Budget total : moins de 300 NT$ (environ 9 euros) pour les trois !",
         },
       ],
     },
@@ -262,7 +262,7 @@ export const unit61: CourseUnit = {
     "Commander avec 要 (direct) ou 想要 (plus poli) : 我要一杯咖啡, 我想要吃蛋餅",
     "Exprimer la quantité : 一點 (un peu), 很多 (beaucoup), 多一點 (un peu plus), 少一點 (un peu moins)",
     "Les trois repas : 早餐 (petit-déjeuner), 午餐 (déjeuner), 晚餐 (dîner), plus 點心 (en-cas)",
-    "La culture culinaire taiwanaise : 早餐店, convenience stores 24h, marchés de nuit, repas partagés",
+    "La culture culinaire taïwanaise : 早餐店, convenience stores 24h, marchés de nuit, repas partagés",
   ],
 
   vocabulary: [
@@ -275,7 +275,7 @@ export const unit61: CourseUnit = {
       example: {
         sentence: "台灣人每天都吃米飯。",
         romanization: "táiwānrén měitiān dōu chī mǐfàn.",
-        translation: "Les Taiwanais mangent du riz tous les jours.",
+        translation: "Les Taïwanais mangent du riz tous les jours.",
       },
     },
     {
@@ -287,7 +287,7 @@ export const unit61: CourseUnit = {
       example: {
         sentence: "台灣的麵包很好吃。",
         romanization: "táiwān de miànbāo hěn hǎochī.",
-        translation: "Le pain taiwanais est délicieux.",
+        translation: "Le pain taïwanais est délicieux.",
       },
     },
     {
@@ -335,7 +335,7 @@ export const unit61: CourseUnit = {
       example: {
         sentence: "台灣的水果又甜又便宜。",
         romanization: "táiwān de shuǐguǒ yòu tián yòu piányi.",
-        translation: "Les fruits de Taiwan sont sucrés et bon marché.",
+        translation: "Les fruits de Taïwan sont sucrés et bon marché.",
       },
     },
     {
@@ -475,7 +475,7 @@ export const unit61: CourseUnit = {
       id: "unit-61-ex3",
       type: "comprehension",
       question:
-        "Qu'est-ce qu'une 早餐店 à Taiwan ?",
+        "Qu'est-ce qu'une 早餐店 à Taïwan ?",
       correctAnswer:
         "Une petite boutique de quartier spécialisée dans les petits-déjeuners bon marché",
       options: [
@@ -519,7 +519,7 @@ export const unit61: CourseUnit = {
       id: "unit-61-ex7",
       type: "comprehension",
       question:
-        "Quels sont les quatre niveaux de sucre qu'on peut demander pour une boisson à Taiwan ?",
+        "Quels sont les quatre niveaux de sucre qu'on peut demander pour une boisson à Taïwan ?",
       correctAnswer:
         "全糖 (100%), 半糖 (50%), 少糖 (peu), 無糖 (sans)",
       options: [
@@ -532,7 +532,7 @@ export const unit61: CourseUnit = {
     {
       id: "unit-61-ex8",
       type: "fill-blank",
-      question: "台灣的水果又甜又___。(Les fruits de Taiwan sont sucrés et bon marché.)",
+      question: "台灣的水果又甜又___。(Les fruits de Taïwan sont sucrés et bon marché.)",
       correctAnswer: "便宜",
       options: ["便宜", "好吃", "好看", "乾淨"],
       optionsHint: ["piányi", "hǎochī", "hǎokàn", "gānjìng"],

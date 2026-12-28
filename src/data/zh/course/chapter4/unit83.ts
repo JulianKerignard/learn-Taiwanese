@@ -7,7 +7,7 @@ export const unit83: CourseUnit = {
   titleNative: "科技",
   chapter: 4,
   description:
-    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taiwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
+    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taïwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
   icon: "電",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "La technologie fait partie du quotidien à Taiwan, l'un des pays les plus connectés au monde. Les mots essentiels : 電腦 (diànnǎo, ordinateur, littéralement « cerveau électrique »), 手機 (shǒujī, téléphone portable), 平板 (píngbǎn, tablette), 密碼 (mìmǎ, mot de passe), 網路 (wǎnglù, internet — terme taiwanais, en Chine on dit 網絡), WiFi, 充電 (chōngdiàn, charger la batterie).",
+            "La technologie fait partie du quotidien à Taïwan, l'un des pays les plus connectés au monde. Les mots essentiels : 電腦 (diànnǎo, ordinateur, littéralement « cerveau électrique »), 手機 (shǒujī, téléphone portable), 平板 (píngbǎn, tablette), 密碼 (mìmǎ, mot de passe), 網路 (wǎnglù, internet — terme taïwanais, en Chine on dit 網絡), WiFi, 充電 (chōngdiàn, charger la batterie).",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit83: CourseUnit = {
           romanization: "wǎnglù hǎo màn, zěnme bàn?",
           translation: "Internet est trop lent, comment faire ?",
           content:
-            "網路 (wǎnglù) = internet (terme taiwanais). 慢 = lent. 怎麼辦 = que faire ?",
+            "網路 (wǎnglù) = internet (terme taïwanais). 慢 = lent. 怎麼辦 = que faire ?",
         },
         {
           type: "tip",
           content:
-            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taiwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taiwan, utilisez toujours les termes taiwanais !",
+            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taïwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taïwan, utilisez toujours les termes taïwanais !",
         },
       ],
     },
@@ -90,7 +90,7 @@ export const unit83: CourseUnit = {
           romanization: "diànnǎo dāngjī le, shénme dōu bù néng zuò.",
           translation: "L'ordinateur a planté, on ne peut plus rien faire.",
           content:
-            "當機 (dāngjī) = planter/crash (terme taiwanais). 什麼都不能 = ne rien pouvoir.",
+            "當機 (dāngjī) = planter/crash (terme taïwanais). 什麼都不能 = ne rien pouvoir.",
         },
         {
           type: "example",
@@ -106,7 +106,7 @@ export const unit83: CourseUnit = {
           romanization: "nǐ kěyǐ bāng wǒ xiàzǎi zhège APP ma?",
           translation: "Tu peux m'aider à télécharger cette application ?",
           content:
-            "下載 (xiàzǎi) = télécharger. 幫 = aider. APP se prononce souvent « A-P-P » lettre par lettre à Taiwan.",
+            "下載 (xiàzǎi) = télécharger. 幫 = aider. APP se prononce souvent « A-P-P » lettre par lettre à Taïwan.",
         },
         {
           type: "example",
@@ -119,18 +119,18 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour demander de l'aide dans un magasin tech : 不好意思，我的手機有問題... (excusez-moi, j'ai un problème avec mon téléphone...). Les magasins 燦坤 (Tsannkuen) et 順發 (Sunfar) sont les grandes chaînes d'électronique à Taiwan. Les Apple Store et les réparateurs de rue (很多在光華商場, le marché tech de Taipei) peuvent aussi vous aider.",
+            "Pour demander de l'aide dans un magasin tech : 不好意思，我的手機有問題... (excusez-moi, j'ai un problème avec mon téléphone...). Les magasins 燦坤 (Tsannkuen) et 順發 (Sunfar) sont les grandes chaînes d'électronique à Taïwan. Les Apple Store et les réparateurs de rue (很多在光華商場, le marché tech de Taipei) peuvent aussi vous aider.",
         },
       ],
     },
     {
-      title: "Taiwan la tech",
+      title: "Taïwan la tech",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Taiwan est le cœur battant de l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC — Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taiwan « le bouclier de silicium » (矽盾, xīdùn).",
+            "Taïwan est le cœur battant de l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC — Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taïwan « le bouclier de silicium » (矽盾, xīdùn).",
         },
         {
           type: "example",
@@ -143,13 +143,13 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "Plusieurs marques tech mondialement connues sont taiwanaises : HTC (宏達電, Hóngdádiàn) — pionniers des smartphones, ASUS (華碩, Huáshuò) — ordinateurs et composants, Acer (宏碁, Hóngjī) — ordinateurs portables, et Foxconn (鴻海, Hónghǎi) — qui assemble les iPhones. Taiwan est aussi un géant du gaming — le taux de joueurs est parmi les plus élevés au monde.",
+            "Plusieurs marques tech mondialement connues sont taïwanaises : HTC (宏達電, Hóngdádiàn) — pionniers des smartphones, ASUS (華碩, Huáshuò) — ordinateurs et composants, Acer (宏碁, Hóngjī) — ordinateurs portables, et Foxconn (鴻海, Hónghǎi) — qui assemble les iPhones. Taïwan est aussi un géant du gaming — le taux de joueurs est parmi les plus élevés au monde.",
         },
         {
           type: "example",
           native: "ASUS是台灣的品牌。",
           romanization: "ASUS shì Táiwān de pǐnpái.",
-          translation: "ASUS est une marque taiwanaise.",
+          translation: "ASUS est une marque taïwanaise.",
           content:
             "品牌 (pǐnpái) = marque. ASUS est prononcé « 華碩 » en chinois.",
         },
@@ -157,14 +157,14 @@ export const unit83: CourseUnit = {
           type: "example",
           native: "台灣年輕人很喜歡打電動。",
           romanization: "Táiwān niánqīng rén hěn xǐhuan dǎ diàndòng.",
-          translation: "Les jeunes Taiwanais adorent jouer aux jeux vidéo.",
+          translation: "Les jeunes Taïwanais adorent jouer aux jeux vidéo.",
           content:
-            "打電動 (dǎ diàndòng) = jouer aux jeux vidéo (terme taiwanais). En Chine, on dit 打遊戲.",
+            "打電動 (dǎ diàndòng) = jouer aux jeux vidéo (terme taïwanais). En Chine, on dit 打遊戲.",
         },
         {
           type: "tip",
           content:
-            "Si vous êtes passionné de tech, visitez 光華商場 (Guānghuá shāngchǎng) à Taipei — c'est le paradis de l'électronique ! Plusieurs étages de boutiques vendant composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est le Akihabara taiwanais.",
+            "Si vous êtes passionné de tech, visitez 光華商場 (Guānghuá shāngchǎng) à Taipei — c'est le paradis de l'électronique ! Plusieurs étages de boutiques vendant composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est le Akihabara taïwanais.",
         },
       ],
     },
@@ -199,7 +199,7 @@ export const unit83: CourseUnit = {
         native: "你先充電，再看看要不要更新。也許是軟體的問題。",
         romanization: "nǐ xiān chōngdiàn, zài kànkan yào búyào gēngxīn. yěxǔ shì ruǎntǐ de wèntí.",
         french: "D'abord charge-le, ensuite regarde s'il faut faire une mise à jour. C'est peut-être un problème logiciel.",
-        note: "先...再... pour séquencer. 軟體 = logiciel (terme taiwanais). 也許 = peut-être.",
+        note: "先...再... pour séquencer. 軟體 = logiciel (terme taïwanais). 也許 = peut-être.",
       },
       {
         speaker: "你",
@@ -211,7 +211,7 @@ export const unit83: CourseUnit = {
         speaker: "小陳",
         native: "ASUS的，台灣品牌！很好用，而且不貴。你要不要去光華商場看看？",
         romanization: "ASUS de, Táiwān pǐnpái! hěn hǎo yòng, érqiě bú guì. nǐ yào búyào qù Guānghuá shāngchǎng kànkan?",
-        french: "ASUS, une marque taiwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un œil au marché Guanghua ?",
+        french: "ASUS, une marque taïwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un œil au marché Guanghua ?",
         note: "好用 = pratique/facile à utiliser. 光華商場 = le paradis tech de Taipei.",
       },
     ],
@@ -220,9 +220,9 @@ export const unit83: CourseUnit = {
   keyPoints: [
     "電腦 = ordinateur, 手機 = téléphone, 平板 = tablette, 密碼 = mot de passe, 網路 = internet.",
     "充電 = charger, 下載 = télécharger, 更新 = mettre à jour, 當機 = planter/crash.",
-    "Vocabulaire taiwanais vs chinois continental : 網路/網絡, 軟體/軟件, 當機/死機.",
-    "台積電 (TSMC) produit 60%+ des puces avancées mondiales. ASUS, Acer, HTC = marques taiwanaises.",
-    "光華商場 à Taipei = le paradis de l'électronique. 打電動 = jouer aux jeux vidéo (terme taiwanais).",
+    "Vocabulaire taïwanais vs chinois continental : 網路/網絡, 軟體/軟件, 當機/死機.",
+    "台積電 (TSMC) produit 60%+ des puces avancées mondiales. ASUS, Acer, HTC = marques taïwanaises.",
+    "光華商場 à Taipei = le paradis de l'électronique. 打電動 = jouer aux jeux vidéo (terme taïwanais).",
   ],
 
   vocabulary: [
@@ -412,7 +412,7 @@ export const unit83: CourseUnit = {
     {
       id: "unit-83-ex1",
       type: "comprehension",
-      question: "Que signifie 當機 en chinois taiwanais ?",
+      question: "Que signifie 當機 en chinois taïwanais ?",
       correctAnswer: "Planter/crash (un ordinateur ou un programme)",
       options: [
         "Planter/crash (un ordinateur ou un programme)",
@@ -459,13 +459,13 @@ export const unit83: CourseUnit = {
     {
       id: "unit-83-ex4",
       type: "comprehension",
-      question: "Pourquoi Taiwan est-il surnommé « le bouclier de silicium » ?",
+      question: "Pourquoi Taïwan est-il surnommé « le bouclier de silicium » ?",
       correctAnswer: "Parce que TSMC fabrique plus de 60% des puces avancées mondiales",
       options: [
         "Parce que TSMC fabrique plus de 60% des puces avancées mondiales",
-        "Parce que Taiwan exporte beaucoup de silicone",
-        "Parce que Taiwan a le plus d'ordinateurs par habitant",
-        "Parce que Taiwan a inventé le WiFi",
+        "Parce que Taïwan exporte beaucoup de silicone",
+        "Parce que Taïwan a le plus d'ordinateurs par habitant",
+        "Parce que Taïwan a inventé le WiFi",
       ],
     },
     {

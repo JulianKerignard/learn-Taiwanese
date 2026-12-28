@@ -52,7 +52,7 @@ export const unit75: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taiwan, 給 est parfois utilisé à la place de 被 à l'oral : 我給他罵了 = 我被他罵了. C'est familier mais très courant.",
+            "À Taïwan, 給 est parfois utilisé à la place de 被 à l'oral : 我給他罵了 = 我被他罵了. C'est familier mais très courant.",
         },
       ],
     },
@@ -148,7 +148,7 @@ export const unit75: CourseUnit = {
           romanization: "nǐ bǎ gōngkè xiě wán le ma?",
           translation: "Tu as fini d'écrire tes devoirs ?",
           content:
-            "把 + objet (功課) + verbe (寫) + complément de résultat (完 = terminer) + 了. Question courante des parents taiwanais !",
+            "把 + objet (功課) + verbe (寫) + complément de résultat (完 = terminer) + 了. Question courante des parents taïwanais !",
         },
         {
           type: "tip",

@@ -68,13 +68,13 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces exercices combinent plusieurs points de grammaire dans une même phrase. C'est le niveau de complexité que vous rencontrerez dans les conversations réelles à Taiwan.",
+            "Ces exercices combinent plusieurs points de grammaire dans une même phrase. C'est le niveau de complexité que vous rencontrerez dans les conversations réelles à Taïwan.",
         },
         {
           type: "example",
           native: "你去過日本嗎？去過，可是我覺得台灣比日本好玩。",
           romanization: "nǐ qù guò Rìběn ma? qù guò, kěshì wǒ juéde Táiwān bǐ Rìběn hǎowán.",
-          translation: "Tu es déjà allé au Japon ? Oui, mais je trouve que Taiwan est plus amusant que le Japon.",
+          translation: "Tu es déjà allé au Japon ? Oui, mais je trouve que Taïwan est plus amusant que le Japon.",
           content: "Combine : 過 (expérience) + 比 (comparaison) + opinion 覺得.",
         },
         {
@@ -127,14 +127,14 @@ export const unit44: CourseUnit = {
           type: "example",
           native: "我來台灣以後，天氣變熱了。",
           romanization: "wǒ lái Táiwān yǐhòu, tiānqì biàn rè le.",
-          translation: "Depuis que je suis arrivé à Taiwan, le temps est devenu chaud.",
+          translation: "Depuis que je suis arrivé à Taïwan, le temps est devenu chaud.",
           content: "Situation 4 : Vous décrivez le changement de météo depuis votre arrivée.",
         },
         {
           type: "example",
           native: "我覺得台灣的夜市是最好玩的。",
           romanization: "wǒ juéde Táiwān de yèshì shì zuì hǎowán de.",
-          translation: "Je trouve que les marchés de nuit de Taiwan sont les plus amusants.",
+          translation: "Je trouve que les marchés de nuit de Taïwan sont les plus amusants.",
           content: "Situation 5 : Vous donnez votre opinion sur les marchés de nuit.",
         },
       ],
@@ -186,7 +186,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex4",
       type: "translate",
-      question: "Comment dit-on « Je trouve que Taiwan est plus amusant que le Japon » ?",
+      question: "Comment dit-on « Je trouve que Taïwan est plus amusant que le Japon » ?",
       correctAnswer: "我覺得台灣比日本好玩",
       options: [
         "我覺得台灣比日本好玩",
@@ -210,7 +210,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex6",
       type: "comprehension",
-      question: "Un Taiwanais vous dit « 可能不行 ». Que veut-il dire ?",
+      question: "Un Taïwanais vous dit « 可能不行 ». Que veut-il dire ?",
       correctAnswer: "C'est un refus poli — il dit non sans le dire directement",
       options: [
         "C'est un refus poli — il dit non sans le dire directement",
@@ -222,7 +222,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex7",
       type: "fill-blank",
-      question: "台北是台灣___大的城市。(Taipei est la plus grande ville de Taiwan.)",
+      question: "台北是台灣___大的城市。(Taipei est la plus grande ville de Taïwan.)",
       correctAnswer: "最",
       options: ["最", "比", "更", "很"],
       optionsHint: ["zuì", "bǐ", "gèng", "hěn"],
@@ -284,7 +284,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex12",
       type: "translate",
-      question: "Comment dit-on « Depuis que j'habite à Taiwan, j'aime le bubble tea » ?",
+      question: "Comment dit-on « Depuis que j'habite à Taïwan, j'aime le bubble tea » ?",
       correctAnswer: "我住在台灣以後，就喜歡珍珠奶茶了",
       options: [
         "我住在台灣以後，就喜歡珍珠奶茶了",

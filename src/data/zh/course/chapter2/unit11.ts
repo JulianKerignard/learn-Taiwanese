@@ -7,7 +7,7 @@ export const unit11: CourseUnit = {
   titleNative: "交通工具",
   chapter: 2,
   description:
-    "Maîtrisez le MRT, le bus, le taxi jaune et le TGV taiwanais pour vous déplacer partout sur l'île.",
+    "Maîtrisez le MRT, le bus, le taxi jaune et le TGV taïwanais pour vous déplacer partout sur l'île.",
   icon: "車",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan possède un réseau de transports en commun excellent, surtout autour de Taipei. Voici les principaux moyens de transport que vous utiliserez au quotidien.",
+            "Taïwan possède un réseau de transports en commun excellent, surtout autour de Taipei. Voici les principaux moyens de transport que vous utiliserez au quotidien.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit11: CourseUnit = {
           native: "計程車",
           romanization: "jìchéngchē",
           translation: "Taxi",
-          content: "Les taxis taiwanais sont jaunes et faciles à repérer. Le compteur démarre à 70 NT$ (environ 2 euros).",
+          content: "Les taxis taïwanais sont jaunes et faciles à repérer. Le compteur démarre à 70 NT$ (environ 2 euros).",
         },
         {
           type: "example",
@@ -56,17 +56,17 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les taxis taiwanais sont très sûrs. Les chauffeurs utilisent le compteur sans essayer de vous arnaquer. Si vous ne parlez pas chinois, montrez l'adresse en caractères sur votre téléphone : ils comprendront immédiatement.",
+            "Les taxis taïwanais sont très sûrs. Les chauffeurs utilisent le compteur sans essayer de vous arnaquer. Si vous ne parlez pas chinois, montrez l'adresse en caractères sur votre téléphone : ils comprendront immédiatement.",
         },
         {
           type: "text",
           content:
-            "Taiwan a l'un des meilleurs systèmes de transport public d'Asie. Voici le guide complet :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Deux règles essentielles :\n1. Le paiement varie : certains bus, on paie en MONTANT (上車付費), d'autres en DESCENDANT (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demandez au chauffeur 上車刷嗎？(je bipe en montant ?) La règle d'or : bipez votre EasyCard en montant ET en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuyez sur le bouton rouge 下車鈴 (sonnette de descente) AVANT votre arrêt. Les arrêts sont annoncés en mandarin, taiwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut LEVER LA MAIN quand vous le voyez arriver. Ce n'est pas comme en France — si vous ne faites pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1.25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais — montrez l'adresse en caractères sur votre téléphone. Uber existe aussi (叫Uber). LINE TAXI est très populaire (intégré à l'app LINE). Appelez le chauffeur 師傅 (shīfu, « maître ») — c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taiwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1,490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réservez sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert TOUTE l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prenez le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
+            "Taïwan a l'un des meilleurs systèmes de transport public d'Asie. Voici le guide complet :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Deux règles essentielles :\n1. Le paiement varie : certains bus, on paie en MONTANT (上車付費), d'autres en DESCENDANT (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demandez au chauffeur 上車刷嗎？(je bipe en montant ?) La règle d'or : bipez votre EasyCard en montant ET en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuyez sur le bouton rouge 下車鈴 (sonnette de descente) AVANT votre arrêt. Les arrêts sont annoncés en mandarin, taïwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut LEVER LA MAIN quand vous le voyez arriver. Ce n'est pas comme en France — si vous ne faites pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1.25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais — montrez l'adresse en caractères sur votre téléphone. Uber existe aussi (叫Uber). LINE TAXI est très populaire (intégré à l'app LINE). Appelez le chauffeur 師傅 (shīfu, « maître ») — c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taïwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1,490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réservez sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert TOUTE l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prenez le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
         },
         {
           type: "tip",
           content:
-            "La 悠遊卡 (EasyCard) est votre meilleur investissement à Taiwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), tout convenience store (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que vous chargez\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de convenience stores, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), convenience stores, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscrivez votre EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : gardez toujours au moins 100 NT$ sur votre carte pour les urgences transport",
+            "La 悠遊卡 (EasyCard) est votre meilleur investissement à Taïwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), tout convenience store (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que vous chargez\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de convenience stores, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), convenience stores, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscrivez votre EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : gardez toujours au moins 100 NT$ sur votre carte pour les urgences transport",
         },
         {
           type: "text",
@@ -76,17 +76,17 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Le scooter est le roi de la route à Taiwan — 14 millions de scooters pour 23 millions d'habitants. Pour un étranger, les options sans permis taiwanais : les scooters électriques en libre-service GoShare (by Gogoro) et iRent (~2,5 NT$/minute, inscription via l'app avec permis international). Pour une location longue durée : ~2,000-3,000 NT$/mois dans les boutiques près des gares ou quartiers étudiants. La règle la plus déroutante pour un Européen : le virage à gauche en deux temps (兩段式左轉 liǎng duàn shì zuǒ zhuǎn, « hook turn »). Sur les grands boulevards, les scooters ne tournent PAS à gauche directement — ils avancent jusqu'au coin, pivotent de 90°, et attendent le feu vert perpendiculaire. Le casque est obligatoire (amende 500 NT$). Si vous n'êtes pas à l'aise, le combo MRT + bus + YouBike + taxi couvre 95% des besoins en ville.",
+            "Le scooter est le roi de la route à Taïwan — 14 millions de scooters pour 23 millions d'habitants. Pour un étranger, les options sans permis taïwanais : les scooters électriques en libre-service GoShare (by Gogoro) et iRent (~2,5 NT$/minute, inscription via l'app avec permis international). Pour une location longue durée : ~2,000-3,000 NT$/mois dans les boutiques près des gares ou quartiers étudiants. La règle la plus déroutante pour un Européen : le virage à gauche en deux temps (兩段式左轉 liǎng duàn shì zuǒ zhuǎn, « hook turn »). Sur les grands boulevards, les scooters ne tournent PAS à gauche directement — ils avancent jusqu'au coin, pivotent de 90°, et attendent le feu vert perpendiculaire. Le casque est obligatoire (amende 500 NT$). Si vous n'êtes pas à l'aise, le combo MRT + bus + YouBike + taxi couvre 95% des besoins en ville.",
         },
         {
           type: "tip",
           content:
-            "Apps indispensables pour les transports : '台北等公車' (Taipei Bus Tracker) pour les bus en temps réel — elle montre où se trouvent les bus et le temps d'attente. 'Taipei Metro' (台北捷運) pour le MRT avec calculateur de trajet. 'YouBike 微笑單車' pour localiser les vélos disponibles et les places vides. Google Maps fonctionne parfaitement et intègre les horaires de bus et MRT taiwanais.",
+            "Apps indispensables pour les transports : '台北等公車' (Taipei Bus Tracker) pour les bus en temps réel — elle montre où se trouvent les bus et le temps d'attente. 'Taipei Metro' (台北捷運) pour le MRT avec calculateur de trajet. 'YouBike 微笑單車' pour localiser les vélos disponibles et les places vides. Google Maps fonctionne parfaitement et intègre les horaires de bus et MRT taïwanais.",
         },
         {
           type: "warning",
           content:
-            "Pièges courants des transports à Taiwan :\n- **Le bus qui ne s'arrête pas** : à Taiwan, les bus ne s'arrêtent PAS automatiquement à chaque arrêt. Vous devez LEVER LA MAIN quand le bus arrive pour qu'il s'arrête. Si personne ne lève la main et personne ne sonne pour descendre, le bus passe sans s'arrêter.\n- **La direction du MRT** : vérifiez le terminus affiché sur le quai. 'Direction 淡水' = vous allez vers le nord. Les Taiwanais utilisent le nom du terminus, pas 'nord/sud'.\n- **Les heures de pointe** : 7h30-9h30 et 17h-19h30. Le MRT est BONDÉ. Laissez sortir les gens avant d'entrer (c'est la règle stricte).\n- **Le dernier MRT** : vers minuit. Après ça, taxi ou bus de nuit (路線通宵 ou 夜間公車).",
+            "Pièges courants des transports à Taïwan :\n- **Le bus qui ne s'arrête pas** : à Taïwan, les bus ne s'arrêtent PAS automatiquement à chaque arrêt. Vous devez LEVER LA MAIN quand le bus arrive pour qu'il s'arrête. Si personne ne lève la main et personne ne sonne pour descendre, le bus passe sans s'arrêter.\n- **La direction du MRT** : vérifiez le terminus affiché sur le quai. 'Direction 淡水' = vous allez vers le nord. Les Taïwanais utilisent le nom du terminus, pas 'nord/sud'.\n- **Les heures de pointe** : 7h30-9h30 et 17h-19h30. Le MRT est BONDÉ. Laissez sortir les gens avant d'entrer (c'est la règle stricte).\n- **Le dernier MRT** : vers minuit. Après ça, taxi ou bus de nuit (路線通宵 ou 夜間公車).",
         },
       ],
     },
@@ -158,7 +158,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est LA carte indispensable à Taiwan. C'est une carte rechargeable sans contact qui fonctionne partout : MRT, bus, YouBike (vélos en libre-service), convenience stores, supermarchés, certains restaurants et même les distributeurs automatiques.",
+            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est LA carte indispensable à Taïwan. C'est une carte rechargeable sans contact qui fonctionne partout : MRT, bus, YouBike (vélos en libre-service), convenience stores, supermarchés, certains restaurants et même les distributeurs automatiques.",
         },
         {
           type: "text",
@@ -440,9 +440,9 @@ export const unit11: CourseUnit = {
       id: "unit-11-ex2",
       type: "comprehension",
       question: "Que signifie 高鐵 ?",
-      correctAnswer: "Le train à grande vitesse (TGV taiwanais)",
+      correctAnswer: "Le train à grande vitesse (TGV taïwanais)",
       options: [
-        "Le train à grande vitesse (TGV taiwanais)",
+        "Le train à grande vitesse (TGV taïwanais)",
         "Le métro",
         "Le bus express",
         "L'avion",

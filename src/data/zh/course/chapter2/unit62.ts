@@ -18,7 +18,7 @@ export const unit62: CourseUnit = {
         {
           type: "text",
           content:
-            "La météo est un sujet de conversation universel, et à Taiwan encore plus qu'ailleurs. Le climat subtropical de l'île rend la météo très changeante : typhons en été, pluies abondantes au printemps, chaleur humide presque toute l'année. Maîtriser le vocabulaire météorologique est essentiel pour comprendre les conversations quotidiennes et les informations pratiques.",
+            "La météo est un sujet de conversation universel, et à Taïwan encore plus qu'ailleurs. Le climat subtropical de l'île rend la météo très changeante : typhons en été, pluies abondantes au printemps, chaleur humide presque toute l'année. Maîtriser le vocabulaire météorologique est essentiel pour comprendre les conversations quotidiennes et les informations pratiques.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit62: CourseUnit = {
           romanization: "tàiyáng hěn dà.",
           translation: "Le soleil tape fort.",
           content:
-            "太陽 (tàiyáng) signifie « soleil ». En chinois, on dit que le soleil est « grand » (大) quand il tape fort, ce qui est différent du français. À Taiwan, quand le soleil est intense, les gens disent souvent 太陽好大 (le soleil est vraiment fort). C'est une expression très courante en été.",
+            "太陽 (tàiyáng) signifie « soleil ». En chinois, on dit que le soleil est « grand » (大) quand il tape fort, ce qui est différent du français. À Taïwan, quand le soleil est intense, les gens disent souvent 太陽好大 (le soleil est vraiment fort). C'est une expression très courante en été.",
         },
         {
           type: "example",
@@ -50,12 +50,12 @@ export const unit62: CourseUnit = {
           romanization: "jīntiān shì qíngtiān, méiyǒu yún.",
           translation: "Aujourd'hui c'est un jour ensoleillé, il n'y a pas de nuages.",
           content:
-            "晴天 (qíngtiān) = jour ensoleillé, 陰天 (yīntiān) = jour nuageux/couvert. Ces deux mots sont très utiles pour décrire la météo. 雲 (yún) = nuage. En regardant les prévisions météo à Taiwan, vous verrez souvent ces termes.",
+            "晴天 (qíngtiān) = jour ensoleillé, 陰天 (yīntiān) = jour nuageux/couvert. Ces deux mots sont très utiles pour décrire la météo. 雲 (yún) = nuage. En regardant les prévisions météo à Taïwan, vous verrez souvent ces termes.",
         },
         {
           type: "tip",
           content:
-            "À Taiwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emportez toujours un parapluie (傘, sǎn) — les averses soudaines sont fréquentes !",
+            "À Taïwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emportez toujours un parapluie (傘, sǎn) — les averses soudaines sont fréquentes !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit62: CourseUnit = {
           romanization: "jīntiān hěn rè, wēndù sānshíwǔ dù.",
           translation: "Aujourd'hui il fait très chaud, la température est de 35 degrés.",
           content:
-            "La structure de base pour décrire la météo du jour est : 今天 + 很 + adjectif. 溫度 (wēndù) = température, 度 (dù) = degré. À Taiwan, on utilise les degrés Celsius. 35 度 en été est tout à fait normal à Taipei !",
+            "La structure de base pour décrire la météo du jour est : 今天 + 很 + adjectif. 溫度 (wēndù) = température, 度 (dù) = degré. À Taïwan, on utilise les degrés Celsius. 35 度 en été est tout à fait normal à Taipei !",
         },
         {
           type: "example",
@@ -113,13 +113,13 @@ export const unit62: CourseUnit = {
       ],
     },
     {
-      title: "Typhons et saison des pluies : la météo à Taiwan",
+      title: "Typhons et saison des pluies : la météo à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La météo à Taiwan est un sujet culturel majeur. L'île est frappée chaque année par plusieurs typhons (颱風, táifēng) entre juin et octobre. Quand un typhon approche, tout le pays se prépare : les supermarchés sont pris d'assaut, les bureaux et les écoles peuvent fermer. Le gouvernement annonce un « jour de typhon » (颱風假, táifēng jià) si la tempête est assez forte — un concept unique à Taiwan.",
+            "La météo à Taïwan est un sujet culturel majeur. L'île est frappée chaque année par plusieurs typhons (颱風, táifēng) entre juin et octobre. Quand un typhon approche, tout le pays se prépare : les supermarchés sont pris d'assaut, les bureaux et les écoles peuvent fermer. Le gouvernement annonce un « jour de typhon » (颱風假, táifēng jià) si la tempête est assez forte — un concept unique à Taïwan.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit62: CourseUnit = {
           romanization: "táifēng yào lái le, nǐ yào xiǎoxīn!",
           translation: "Un typhon arrive, fais attention !",
           content:
-            "颱風 (táifēng) est l'origine du mot « typhon » en français. Pendant la saison des typhons, cette phrase est très courante. 要來了 = va arriver. 小心 (xiǎoxīn) = faire attention. Les Taiwanais prennent les typhons au sérieux — les dégâts peuvent être considérables.",
+            "颱風 (táifēng) est l'origine du mot « typhon » en français. Pendant la saison des typhons, cette phrase est très courante. 要來了 = va arriver. 小心 (xiǎoxīn) = faire attention. Les Taïwanais prennent les typhons au sérieux — les dégâts peuvent être considérables.",
         },
         {
           type: "example",
@@ -135,17 +135,17 @@ export const unit62: CourseUnit = {
           romanization: "méiyǔ jìjié kuài dào le.",
           translation: "La saison de la pluie des prunes arrive bientôt.",
           content:
-            "梅雨 (méiyǔ) signifie littéralement « pluie des prunes » — elle arrive quand les prunes mûrissent, en mai-juin. C'est une période de pluie continue qui dure 2 à 4 semaines. Le ciel reste gris, l'humidité est extrême, et les vêtements ne sèchent jamais. Les Taiwanais utilisent des déshumidificateurs (除濕機, chúshī jī) en permanence pendant cette période.",
+            "梅雨 (méiyǔ) signifie littéralement « pluie des prunes » — elle arrive quand les prunes mûrissent, en mai-juin. C'est une période de pluie continue qui dure 2 à 4 semaines. Le ciel reste gris, l'humidité est extrême, et les vêtements ne sèchent jamais. Les Taïwanais utilisent des déshumidificateurs (除濕機, chúshī jī) en permanence pendant cette période.",
         },
         {
           type: "text",
           content:
-            "Le climat de Taiwan varie considérablement du nord au sud. Taipei, au nord, a des hivers frais et humides (environ 15°C) tandis que Kaohsiung, au sud, reste chaud toute l'année. En montagne, il peut même neiger — 合歡山 (Héhuān Shān) voit de la neige presque chaque hiver, ce qui provoque un véritable engouement chez les Taiwanais qui n'en voient que rarement.",
+            "Le climat de Taïwan varie considérablement du nord au sud. Taipei, au nord, a des hivers frais et humides (environ 15°C) tandis que Kaohsiung, au sud, reste chaud toute l'année. En montagne, il peut même neiger — 合歡山 (Héhuān Shān) voit de la neige presque chaque hiver, ce qui provoque un véritable engouement chez les Taïwanais qui n'en voient que rarement.",
         },
         {
           type: "tip",
           content:
-            "Quand un Taiwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Répondez 對啊，越來越熱了 (duì a, yuè lái yuè rè le — oui, il fait de plus en plus chaud) pour montrer que vous maîtrisez la conversation météo !",
+            "Quand un Taïwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Répondez 對啊，越來越熱了 (duì a, yuè lái yuè rè le — oui, il fait de plus en plus chaud) pour montrer que vous maîtrisez la conversation météo !",
         },
       ],
     },
@@ -220,7 +220,7 @@ export const unit62: CourseUnit = {
     "今天 + 很 + adjectif pour décrire la météo actuelle — 今天很熱 (il fait chaud aujourd'hui)",
     "會 + verbe pour les prédictions — 明天會下雨 (il va pleuvoir demain), négation : 不會",
     "越來越 + adjectif + 了 pour exprimer un changement progressif — 越來越熱了 (de plus en plus chaud)",
-    "La saison des typhons (颱風) et la pluie des prunes (梅雨) sont des phénomènes météo majeurs à Taiwan",
+    "La saison des typhons (颱風) et la pluie des prunes (梅雨) sont des phénomènes météo majeurs à Taïwan",
   ],
 
   vocabulary: [
@@ -459,12 +459,12 @@ export const unit62: CourseUnit = {
       type: "comprehension",
       question: "Qu'est-ce que la 梅雨 (méiyǔ) ?",
       correctAnswer:
-        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taiwan",
+        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taïwan",
       options: [
-        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taiwan",
+        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taïwan",
         "Un type de typhon très violent",
         "La neige en montagne pendant l'hiver",
-        "Une boisson chaude taiwanaise pour les jours froids",
+        "Une boisson chaude taïwanaise pour les jours froids",
       ],
     },
     {
@@ -495,9 +495,9 @@ export const unit62: CourseUnit = {
       question:
         "Qu'est-ce qu'un 颱風假 (táifēng jià) ?",
       correctAnswer:
-        "Un jour de congé décrété par le gouvernement quand un typhon frappe Taiwan",
+        "Un jour de congé décrété par le gouvernement quand un typhon frappe Taïwan",
       options: [
-        "Un jour de congé décrété par le gouvernement quand un typhon frappe Taiwan",
+        "Un jour de congé décrété par le gouvernement quand un typhon frappe Taïwan",
         "Des vacances d'été pour les écoliers",
         "Un festival pour célébrer la fin de la saison des typhons",
         "Un jour férié religieux lié à la pluie",

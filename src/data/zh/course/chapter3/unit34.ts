@@ -80,7 +80,7 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "下個月我會去台灣。",
           romanization: "xià ge yuè wǒ huì qù Táiwān.",
-          translation: "Le mois prochain j'irai à Taiwan.",
+          translation: "Le mois prochain j'irai à Taïwan.",
           content:
             "會 = futur prévu. 下個月 (mois prochain) → futur → 會.",
         },
@@ -99,9 +99,9 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "我覺得台灣比法國漂亮。",
           romanization: "wǒ juéde Táiwān bǐ Fǎguó piàoliang.",
-          translation: "Je pense que Taiwan est plus beau que la France.",
+          translation: "Je pense que Taïwan est plus beau que la France.",
           content:
-            "覺得 = je pense/trouve que. A 比 B + adj. Taiwan 比 France + 漂亮.",
+            "覺得 = je pense/trouve que. A 比 B + adj. Taïwan 比 France + 漂亮.",
         },
         {
           type: "example",
@@ -182,7 +182,7 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "台灣很好玩，可是天氣太熱了。",
           romanization: "Táiwān hěn hǎowán, kěshì tiānqì tài rè le.",
-          translation: "Taiwan c'est très fun, mais le temps est trop chaud.",
+          translation: "Taïwan c'est très fun, mais le temps est trop chaud.",
           content:
             "可是 pour l'opposition. 太...了 pour l'excès.",
         },
@@ -347,7 +347,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex5",
       type: "translate",
-      question: "Traduisez : « Je pense que Taiwan est plus beau que la France. »",
+      question: "Traduisez : « Je pense que Taïwan est plus beau que la France. »",
       correctAnswer: "我覺得台灣比法國漂亮。",
       options: [
         "我覺得台灣比法國漂亮。",
@@ -490,7 +490,7 @@ export const unit34: CourseUnit = {
       id: "unit-34-ex14",
       type: "fill-blank",
       question:
-        "台灣很好玩，___天氣太熱了。(Taiwan c'est fun, MAIS le temps est trop chaud.)",
+        "台灣很好玩，___天氣太熱了。(Taïwan c'est fun, MAIS le temps est trop chaud.)",
       correctAnswer: "可是",
       options: ["可是", "所以", "然後", "因為"],
       optionsHint: ["kěshì", "suǒyǐ", "ránhòu", "yīnwèi"],

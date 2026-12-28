@@ -7,7 +7,7 @@ export const unit18: CourseUnit = {
   titleNative: "認識新朋友",
   chapter: 4,
   description:
-    "Apprenez à parler de vous en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taiwan.",
+    "Apprenez à parler de vous en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taïwan.",
   icon: "友",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand on fait connaissance à Taiwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On vous demandera depuis combien de temps vous êtes là, pourquoi vous êtes venu, comment vous trouvez le pays. Voici les structures essentielles pour y répondre.",
+            "Quand on fait connaissance à Taïwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On vous demandera depuis combien de temps vous êtes là, pourquoi vous êtes venu, comment vous trouvez le pays. Voici les structures essentielles pour y répondre.",
         },
         {
           type: "text",
@@ -29,7 +29,7 @@ export const unit18: CourseUnit = {
           type: "example",
           native: "你來台灣多久了？",
           romanization: "nǐ lái Táiwān duōjiǔ le?",
-          translation: "Tu es à Taiwan depuis combien de temps ?",
+          translation: "Tu es à Taïwan depuis combien de temps ?",
           content: "多久了 en fin de phrase = « depuis combien de temps » (action qui dure).",
         },
         {
@@ -48,7 +48,7 @@ export const unit18: CourseUnit = {
           type: "example",
           native: "你為什麼來台灣？",
           romanization: "nǐ wèishénme lái Táiwān?",
-          translation: "Pourquoi tu es venu à Taiwan ?",
+          translation: "Pourquoi tu es venu à Taïwan ?",
           content: "為什麼 + verbe = « pourquoi faire quelque chose ? ».",
         },
         {
@@ -60,7 +60,7 @@ export const unit18: CourseUnit = {
           type: "example",
           native: "台灣怎麼樣？",
           romanization: "Táiwān zěnmeyàng?",
-          translation: "C'est comment Taiwan ? / Taiwan te plaît ?",
+          translation: "C'est comment Taïwan ? / Taïwan te plaît ?",
           content: "Sujet + 怎麼樣 = demander une impression générale.",
         },
         {
@@ -72,7 +72,7 @@ export const unit18: CourseUnit = {
           type: "example",
           native: "我越來越喜歡台灣",
           romanization: "wǒ yuè lái yuè xǐhuān Táiwān",
-          translation: "J'aime Taiwan de plus en plus",
+          translation: "J'aime Taïwan de plus en plus",
           content: "越來越 + verbe/adjectif = progression continue.",
         },
         {
@@ -113,7 +113,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Activités populaires à Taiwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (pá shān, faire de la randonnée/grimper une montagne). Taiwan est un paradis pour la randonnée avec ses montagnes à plus de 3000 mètres.",
+            "Activités populaires à Taïwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (pá shān, faire de la randonnée/grimper une montagne). Taïwan est un paradis pour la randonnée avec ses montagnes à plus de 3000 mètres.",
         },
         {
           type: "example",
@@ -132,25 +132,25 @@ export const unit18: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les Taiwanais adorent demander vos hobbies. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture) — mentionner la nourriture est toujours un succès, 旅行 (voyager), et 看劇 (kàn jù, regarder des séries). Si vous dites 我喜歡吃 (j'aime manger), vous êtes instantanément ami avec tout le monde.",
+            "Les Taïwanais adorent demander vos hobbies. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture) — mentionner la nourriture est toujours un succès, 旅行 (voyager), et 看劇 (kàn jù, regarder des séries). Si vous dites 我喜歡吃 (j'aime manger), vous êtes instantanément ami avec tout le monde.",
         },
       ],
     },
     {
-      title: "Les questions personnelles à Taiwan",
+      title: "Les questions personnelles à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Préparez-vous : les Taiwanais posent des questions qui seraient jugées très personnelles en France. Votre âge, votre salaire, si vous avez un(e) copain/copine, pourquoi vous n'êtes pas marié... Tout cela est considéré comme normal et amical. Ce n'est pas de l'indiscrétion, c'est de l'intérêt sincère.",
+            "Préparez-vous : les Taïwanais posent des questions qui seraient jugées très personnelles en France. Votre âge, votre salaire, si vous avez un(e) copain/copine, pourquoi vous n'êtes pas marié... Tout cela est considéré comme normal et amical. Ce n'est pas de l'indiscrétion, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
           native: "你幾歲？",
           romanization: "nǐ jǐ suì?",
           translation: "Tu as quel âge ? (direct, courant)",
-          content: "Question banale à Taiwan, intrusive en France.",
+          content: "Question banale à Taïwan, intrusive en France.",
         },
         {
           type: "example",
@@ -167,39 +167,39 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 語言交換 (yǔyán jiāohuàn, language exchange) est un excellent moyen de faire connaissance à Taiwan. Le concept : vous pratiquez le chinois avec un Taiwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
+            "Le 語言交換 (yǔyán jiāohuàn, language exchange) est un excellent moyen de faire connaissance à Taïwan. Le concept : vous pratiquez le chinois avec un Taïwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
         },
         {
           type: "example",
           native: "我們可以做語言交換嗎？",
           romanization: "wǒmen kěyǐ zuò yǔyán jiāohuàn ma?",
           translation: "On peut faire un language exchange ?",
-          content: "Proposition idéale pour se faire des amis taiwanais.",
+          content: "Proposition idéale pour se faire des amis taïwanais.",
         },
         {
           type: "text",
           content:
-            "吃飯了嗎？(chīfàn le ma?, tu as mangé ?) est la version taiwanaise de « ça va ? ». Ne soyez pas étonné si un collègue ou un voisin vous salue ainsi. Répondez 吃了 (oui) ou 還沒 (pas encore) et la conversation enchaîne naturellement.",
+            "吃飯了嗎？(chīfàn le ma?, tu as mangé ?) est la version taïwanaise de « ça va ? ». Ne soyez pas étonné si un collègue ou un voisin vous salue ainsi. Répondez 吃了 (oui) ou 還沒 (pas encore) et la conversation enchaîne naturellement.",
         },
         {
           type: "comparison",
           content:
-            "En France, demander l'âge ou le salaire de quelqu'un qu'on vient de rencontrer est impoli. À Taiwan, c'est la norme. L'âge détermine la politesse (vouvoiement en quelque sorte : 你 vs les termes de respect). Le salaire est un sujet de conversation comme un autre. Adaptez-vous : ce qui compte, c'est de rester naturel et ouvert.",
+            "En France, demander l'âge ou le salaire de quelqu'un qu'on vient de rencontrer est impoli. À Taïwan, c'est la norme. L'âge détermine la politesse (vouvoiement en quelque sorte : 你 vs les termes de respect). Le salaire est un sujet de conversation comme un autre. Adaptez-vous : ce qui compte, c'est de rester naturel et ouvert.",
         },
         {
           type: "text",
           content:
-            "À Taiwan, les questions personnelles sont NORMALES et pas considérées comme indiscrètes. On vous demandera votre âge (幾歲), si vous avez un(e) petit(e) ami(e) (有沒有男/女朋友), combien vous gagnez (薪水多少), et pourquoi vous n'êtes pas marié(e). Ne soyez pas offensé — c'est de la curiosité bienveillante. Répondez avec le sourire ou esquivez poliment (秘密 mìmì = c'est un secret).",
+            "À Taïwan, les questions personnelles sont NORMALES et pas considérées comme indiscrètes. On vous demandera votre âge (幾歲), si vous avez un(e) petit(e) ami(e) (有沒有男/女朋友), combien vous gagnez (薪水多少), et pourquoi vous n'êtes pas marié(e). Ne soyez pas offensé — c'est de la curiosité bienveillante. Répondez avec le sourire ou esquivez poliment (秘密 mìmì = c'est un secret).",
         },
         {
           type: "text",
           content:
-            "Le 語言交換 (language exchange) est LA méthode #1 pour se faire des amis à Taiwan. Comment ça marche : vous trouvez un(e) Taiwanais(e) qui veut pratiquer le français (ou l'anglais), vous vous retrouvez dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne vous laissez pas piéger dans le 'tout en anglais' — insistez sur le 50/50.",
+            "Le 語言交換 (language exchange) est LA méthode #1 pour se faire des amis à Taïwan. Comment ça marche : vous trouvez un(e) Taïwanais(e) qui veut pratiquer le français (ou l'anglais), vous vous retrouvez dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne vous laissez pas piéger dans le 'tout en anglais' — insistez sur le 50/50.",
         },
         {
           type: "text",
           content:
-            "Inviter et être invité à Taiwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite PAIE pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, acceptez gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le weekend).",
+            "Inviter et être invité à Taïwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite PAIE pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, acceptez gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le weekend).",
         },
       ],
     },
@@ -213,19 +213,19 @@ export const unit18: CourseUnit = {
         speaker: "美玲",
         native: "嗨！你好，我叫美玲。你來台灣多久了？",
         romanization: "hāi! nǐ hǎo, wǒ jiào Měilíng. nǐ lái Táiwān duōjiǔ le?",
-        french: "Salut ! Je m'appelle Meiling. Tu es à Taiwan depuis combien de temps ?",
+        french: "Salut ! Je m'appelle Meiling. Tu es à Taïwan depuis combien de temps ?",
       },
       {
         speaker: "你",
         native: "我來了兩個月了。我是法國人，我來台灣學中文。",
         romanization: "wǒ lái le liǎng ge yuè le. wǒ shì Fǎguó rén, wǒ lái Táiwān xué Zhōngwén.",
-        french: "Ça fait deux mois. Je suis français, je suis venu à Taiwan pour apprendre le chinois.",
+        french: "Ça fait deux mois. Je suis français, je suis venu à Taïwan pour apprendre le chinois.",
       },
       {
         speaker: "美玲",
         native: "太好了！台灣怎麼樣？你習慣了嗎？",
         romanization: "tài hǎo le! Táiwān zěnmeyàng? nǐ xíguàn le ma?",
-        french: "Super ! C'est comment Taiwan ? Tu t'es habitué ?",
+        french: "Super ! C'est comment Taïwan ? Tu t'es habitué ?",
       },
       {
         speaker: "你",
@@ -243,7 +243,7 @@ export const unit18: CourseUnit = {
         speaker: "你",
         native: "因為我覺得中文很有意思，而且台灣人很開心。",
         romanization: "yīnwèi wǒ juéde Zhōngwén hěn yǒu yìsi, érqiě Táiwān rén hěn kāixīn.",
-        french: "Parce que je trouve le chinois très intéressant, et les Taiwanais sont très joyeux.",
+        french: "Parce que je trouve le chinois très intéressant, et les Taïwanais sont très joyeux.",
         note: "而且 (érqiě) = « et en plus », connecteur pour ajouter un argument.",
       },
     ],
@@ -253,7 +253,7 @@ export const unit18: CourseUnit = {
     "多久了 = « depuis combien de temps » (action qui dure). 為什麼 = « pourquoi ». 怎麼樣 = « c'est comment ? ».",
     "越來越 + adj/verbe = « de plus en plus ». Structure invariable, applicable à tout adjectif.",
     "Hobbies : 看電影, 聽音樂, 運動, 旅行, 拍照, 爬山. Structure : 我喜歡 + activité ou 我的興趣是 + activité.",
-    "Les Taiwanais posent des questions personnelles (âge, couple, salaire) sans gêne. Le language exchange (語言交換) est un excellent moyen de se faire des amis.",
+    "Les Taïwanais posent des questions personnelles (âge, couple, salaire) sans gêne. Le language exchange (語言交換) est un excellent moyen de se faire des amis.",
   ],
 
   vocabulary: [
@@ -278,7 +278,7 @@ export const unit18: CourseUnit = {
       example: {
         sentence: "你為什麼喜歡台灣？",
         romanization: "nǐ wèishénme xǐhuān Táiwān?",
-        translation: "Pourquoi tu aimes Taiwan ?",
+        translation: "Pourquoi tu aimes Taïwan ?",
       },
     },
     {
@@ -314,7 +314,7 @@ export const unit18: CourseUnit = {
       example: {
         sentence: "台灣的文化很有趣。",
         romanization: "Táiwān de wénhuà hěn yǒuqù.",
-        translation: "La culture taiwanaise est intéressante.",
+        translation: "La culture taïwanaise est intéressante.",
       },
     },
     {
@@ -362,7 +362,7 @@ export const unit18: CourseUnit = {
       example: {
         sentence: "我喜歡聽台灣的音樂。",
         romanization: "wǒ xǐhuān tīng Táiwān de yīnyuè.",
-        translation: "J'aime écouter la musique taiwanaise.",
+        translation: "J'aime écouter la musique taïwanaise.",
       },
     },
     {
@@ -410,7 +410,7 @@ export const unit18: CourseUnit = {
       example: {
         sentence: "你習慣台灣的天氣嗎？",
         romanization: "nǐ xíguàn Táiwān de tiānqì ma?",
-        translation: "Tu t'es habitué au climat de Taiwan ?",
+        translation: "Tu t'es habitué au climat de Taïwan ?",
       },
     },
     {
@@ -443,7 +443,7 @@ export const unit18: CourseUnit = {
     {
       id: "unit-18-ex1",
       type: "fill-blank",
-      question: "你來台灣___了？(Tu es à Taiwan depuis combien de temps ?)",
+      question: "你來台灣___了？(Tu es à Taïwan depuis combien de temps ?)",
       correctAnswer: "多久",
       options: ["多久", "多少", "怎麼", "什麼"],
       optionsHint: ["duōjiǔ", "duōshǎo", "zěnme", "shénme"],
@@ -454,7 +454,7 @@ export const unit18: CourseUnit = {
     {
       id: "unit-18-ex2",
       type: "translate",
-      question: "Comment dit-on « J'aime Taiwan de plus en plus » ?",
+      question: "Comment dit-on « J'aime Taïwan de plus en plus » ?",
       correctAnswer: "我越來越喜歡台灣",
       options: ["我越來越喜歡台灣", "我很喜歡台灣", "我最喜歡台灣", "我比較喜歡台灣"],
       optionsHint: ["wǒ yuè lái yuè xǐhuān Táiwān", "wǒ hěn xǐhuān Táiwān", "wǒ zuì xǐhuān Táiwān", "wǒ bǐjiào xǐhuān Táiwān"],
@@ -463,19 +463,19 @@ export const unit18: CourseUnit = {
     {
       id: "unit-18-ex3",
       type: "comprehension",
-      question: "Pourquoi les Taiwanais posent-ils des questions personnelles (âge, couple) en faisant connaissance ?",
+      question: "Pourquoi les Taïwanais posent-ils des questions personnelles (âge, couple) en faisant connaissance ?",
       correctAnswer: "C'est une marque d'intérêt sincère et c'est culturellement normal",
       options: [
         "C'est une marque d'intérêt sincère et c'est culturellement normal",
         "C'est considéré comme impoli mais ils le font quand même",
         "Seulement les personnes âgées font ça",
-        "C'est obligatoire par la loi taiwanaise",
+        "C'est obligatoire par la loi taïwanaise",
       ],
     },
     {
       id: "unit-18-ex4",
       type: "fill-blank",
-      question: "你___來台灣？(Pourquoi es-tu venu à Taiwan ?)",
+      question: "你___來台灣？(Pourquoi es-tu venu à Taïwan ?)",
       correctAnswer: "為什麼",
       options: ["為什麼", "怎麼樣", "什麼時候", "多久"],
       optionsHint: ["wèishénme", "zěnmeyàng", "shénme shíhòu", "duōjiǔ"],

@@ -138,7 +138,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Les métiers les plus valorisés traditionnellement sont médecin (醫生, yīshēng), ingénieur (工程師, gōngchéngshī), et professeur (老師, lǎoshī). Cependant, les jeunes générations taiwanaises poursuivent des rêves plus diversifiés : YouTubeur, designer, entrepreneur de startup. Le conflit entre les attentes familiales et les aspirations personnelles est un thème fréquent dans la société taïwanaise.",
+            "Les métiers les plus valorisés traditionnellement sont médecin (醫生, yīshēng), ingénieur (工程師, gōngchéngshī), et professeur (老師, lǎoshī). Cependant, les jeunes générations taïwanaises poursuivent des rêves plus diversifiés : YouTubeur, designer, entrepreneur de startup. Le conflit entre les attentes familiales et les aspirations personnelles est un thème fréquent dans la société taïwanaise.",
         },
         {
           type: "example",

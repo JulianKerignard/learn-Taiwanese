@@ -3,18 +3,18 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "Trouver un logement à Taiwan",
+    title: "Trouver un logement à Taïwan",
     type: "theory",
     content: [
       {
         type: "text",
         content:
-          "Trouver un appartement à Taiwan est une aventure en soi, mais une aventure bien plus simple qu'en France. Pas de dossier Kafkaïen avec trois mois de fiches de paie, une caution parentale et une lettre de recommandation de votre ancien propriétaire. À Taiwan, le marché locatif est fluide, les prix sont (relativement) abordables, et les propriétaires sont généralement pragmatiques : si vous pouvez payer, vous pouvez louer. Le site de référence est 591.com.tw (租屋網, zūwū wǎng), l'équivalent taiwanais de SeLoger ou LeBonCoin pour l'immobilier. Le site est principalement en chinois, mais avec un traducteur et quelques mots-clés, vous vous en sortirez. Certains expatriés utilisent aussi les groupes Facebook comme « Apartments & Housing in Taipei » ou les forums de communautés étrangères.",
+          "Trouver un appartement à Taïwan est une aventure en soi, mais une aventure bien plus simple qu'en France. Pas de dossier Kafkaïen avec trois mois de fiches de paie, une caution parentale et une lettre de recommandation de votre ancien propriétaire. À Taïwan, le marché locatif est fluide, les prix sont (relativement) abordables, et les propriétaires sont généralement pragmatiques : si vous pouvez payer, vous pouvez louer. Le site de référence est 591.com.tw (租屋網, zūwū wǎng), l'équivalent taïwanais de SeLoger ou LeBonCoin pour l'immobilier. Le site est principalement en chinois, mais avec un traducteur et quelques mots-clés, vous vous en sortirez. Certains expatriés utilisent aussi les groupes Facebook comme « Apartments & Housing in Taipei » ou les forums de communautés étrangères.",
       },
       {
         type: "text",
         content:
-          "Les types de logement à Taiwan ont une terminologie spécifique qu'il faut connaître pour ne pas se retrouver avec une mauvaise surprise. 雅房 (yǎfáng) désigne une chambre individuelle dans un appartement partagé — vous avez votre chambre mais la cuisine et la salle de bain sont communes. C'est l'option la moins chère. 套房 (tàofáng) est un studio avec salle de bain privée intégrée, parfois avec une petite kitchenette. C'est le choix préféré des jeunes actifs et des expatriés. 整層 (zhěngcéng) signifie un étage entier ou un appartement complet — salon, cuisine, chambres, salle de bain — le tout rien qu'à vous. Enfin, 獨立套房 (dúlì tàofáng) est un studio indépendant avec entrée privée, souvent au rez-de-chaussée ou dans un petit immeuble séparé.",
+          "Les types de logement à Taïwan ont une terminologie spécifique qu'il faut connaître pour ne pas se retrouver avec une mauvaise surprise. 雅房 (yǎfáng) désigne une chambre individuelle dans un appartement partagé — vous avez votre chambre mais la cuisine et la salle de bain sont communes. C'est l'option la moins chère. 套房 (tàofáng) est un studio avec salle de bain privée intégrée, parfois avec une petite kitchenette. C'est le choix préféré des jeunes actifs et des expatriés. 整層 (zhěngcéng) signifie un étage entier ou un appartement complet — salon, cuisine, chambres, salle de bain — le tout rien qu'à vous. Enfin, 獨立套房 (dúlì tàofáng) est un studio indépendant avec entrée privée, souvent au rez-de-chaussée ou dans un petit immeuble séparé.",
       },
       {
         type: "comparison",
@@ -54,7 +54,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La première chose qui va vous surprendre dans la vie quotidienne à Taiwan, c'est le camion poubelle. Oui, vous avez bien lu. À Taiwan, il n'y a pas de bennes à ordures dans la rue. Les poubelles ne restent pas sur le trottoir. Au lieu de cela, un camion jaune — jouant la mélodie de « Für Elise » de Beethoven ou « A Maiden's Prayer » — passe dans votre quartier à heure fixe, généralement en fin d'après-midi ou en soirée. Quand vous entendez la musique au loin, vous attrapez vos sacs et vous courez dehors pour jeter vos déchets directement dans le camion. C'est un rituel social : vos voisins sont là, tout le monde discute en attendant le camion, et c'est une excellente occasion de pratiquer votre chinois. Si vous ratez le camion... vous gardez vos déchets jusqu'au lendemain.",
+          "La première chose qui va vous surprendre dans la vie quotidienne à Taïwan, c'est le camion poubelle. Oui, vous avez bien lu. À Taïwan, il n'y a pas de bennes à ordures dans la rue. Les poubelles ne restent pas sur le trottoir. Au lieu de cela, un camion jaune — jouant la mélodie de « Für Elise » de Beethoven ou « A Maiden's Prayer » — passe dans votre quartier à heure fixe, généralement en fin d'après-midi ou en soirée. Quand vous entendez la musique au loin, vous attrapez vos sacs et vous courez dehors pour jeter vos déchets directement dans le camion. C'est un rituel social : vos voisins sont là, tout le monde discute en attendant le camion, et c'est une excellente occasion de pratiquer votre chinois. Si vous ratez le camion... vous gardez vos déchets jusqu'au lendemain.",
       },
       {
         type: "text",
@@ -71,7 +71,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les factures à Taiwan se gèrent différemment de la France. L'électricité est facturée tous les deux mois par 台電 (Táidiàn, Taiwan Power Company). L'eau est également bimestrielle via 台水 (Táishuǐ). Le gaz naturel (si vous en avez — beaucoup d'appartements utilisent des bonbonnes de gaz ou des plaques électriques) est mensuel. Vous pouvez payer vos factures dans n'importe quel convenience store (7-Eleven, FamilyMart) en présentant la facture papier, ou configurer le prélèvement automatique. L'électricité coûte environ 2-4 NT$ par kWh selon votre consommation, et la facture monte en flèche l'été à cause de la climatisation — comptez 2,000-5,000 NT$ pour un studio climatisé en été.",
+          "Les factures à Taïwan se gèrent différemment de la France. L'électricité est facturée tous les deux mois par 台電 (Táidiàn, Taiwan Power Company). L'eau est également bimestrielle via 台水 (Táishuǐ). Le gaz naturel (si vous en avez — beaucoup d'appartements utilisent des bonbonnes de gaz ou des plaques électriques) est mensuel. Vous pouvez payer vos factures dans n'importe quel convenience store (7-Eleven, FamilyMart) en présentant la facture papier, ou configurer le prélèvement automatique. L'électricité coûte environ 2-4 NT$ par kWh selon votre consommation, et la facture monte en flèche l'été à cause de la climatisation — comptez 2,000-5,000 NT$ pour un studio climatisé en été.",
       },
       {
         type: "example",
@@ -83,7 +83,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Bonne nouvelle pour les relations de voisinage : les Taiwanais sont généralement discrets et respectueux. Peu de conflits de voisinage comparé à la France. Cependant, offrir un petit cadeau (des fruits, des pâtisseries) à vos voisins directs quand vous emménagez est un geste apprécié. Et si votre voisin âgé vous offre des fruits en retour, acceptez toujours avec un grand sourire et un 謝謝.",
+          "Bonne nouvelle pour les relations de voisinage : les Taïwanais sont généralement discrets et respectueux. Peu de conflits de voisinage comparé à la France. Cependant, offrir un petit cadeau (des fruits, des pâtisseries) à vos voisins directs quand vous emménagez est un geste apprécié. Et si votre voisin âgé vous offre des fruits en retour, acceptez toujours avec un grand sourire et un 謝謝.",
       },
     ],
   },
@@ -94,7 +94,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le contrat de location (合約, héyuē ou 租約, zūyuē) à Taiwan est généralement d'un an. La caution (押金, yājīn) est habituellement de deux mois de loyer, remboursable à la fin du bail si l'appartement est rendu en bon état. Certains propriétaires demandent un mois seulement, surtout pour les 套房. Le contrat est rédigé en chinois — demandez à un ami taiwanais de le relire avant de signer, ou utilisez les modèles standards du gouvernement (disponibles sur le site du ministère de l'Intérieur) qui protègent mieux les locataires. Points importants à vérifier : la durée du bail, les conditions de résiliation anticipée (souvent 1-2 mois de préavis), ce qui est inclus dans le loyer, et la responsabilité des réparations.",
+          "Le contrat de location (合約, héyuē ou 租約, zūyuē) à Taïwan est généralement d'un an. La caution (押金, yājīn) est habituellement de deux mois de loyer, remboursable à la fin du bail si l'appartement est rendu en bon état. Certains propriétaires demandent un mois seulement, surtout pour les 套房. Le contrat est rédigé en chinois — demandez à un ami taïwanais de le relire avant de signer, ou utilisez les modèles standards du gouvernement (disponibles sur le site du ministère de l'Intérieur) qui protègent mieux les locataires. Points importants à vérifier : la durée du bail, les conditions de résiliation anticipée (souvent 1-2 mois de préavis), ce qui est inclus dans le loyer, et la responsabilité des réparations.",
       },
       {
         type: "example",
@@ -106,12 +106,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le 房東 (fángdōng, propriétaire/bailleur) est une figure centrale de votre vie locative à Taiwan. Les relations locataire-propriétaire sont généralement plus personnelles qu'en France : beaucoup de 房東 vivent dans le même immeuble, voire au même étage. Un bon 房東 réparera vite, sera compréhensif, et vous laissera tranquille. Un mauvais 房東 ignorera vos problèmes, augmentera le loyer sans prévenir, ou entrera dans votre appartement sans permission (ce qui est illégal). La communication avec le 房東 se fait presque exclusivement par LINE — gardez toujours des traces écrites de vos échanges.",
+          "Le 房東 (fángdōng, propriétaire/bailleur) est une figure centrale de votre vie locative à Taïwan. Les relations locataire-propriétaire sont généralement plus personnelles qu'en France : beaucoup de 房東 vivent dans le même immeuble, voire au même étage. Un bon 房東 réparera vite, sera compréhensif, et vous laissera tranquille. Un mauvais 房東 ignorera vos problèmes, augmentera le loyer sans prévenir, ou entrera dans votre appartement sans permission (ce qui est illégal). La communication avec le 房東 se fait presque exclusivement par LINE — gardez toujours des traces écrites de vos échanges.",
       },
       {
         type: "text",
         content:
-          "Les problèmes courants dans les appartements taiwanais : la moisissure (發霉, fāméi) est le problème numéro un, surtout dans le nord de Taiwan où l'humidité est constante de février à mai. Les cafards (蟑螂, zhāngláng) sont omniprésents, quelle que soit la propreté de votre appartement — bienvenue en zone subtropicale. Les fuites d'eau (漏水, lòushuǐ) sont fréquentes dans les vieux immeubles. Et la climatisation qui tombe en panne (冷氣壞了, lěngqì huài le) en plein été est une urgence existentielle à ne pas sous-estimer quand il fait 38°C avec 90% d'humidité.",
+          "Les problèmes courants dans les appartements taïwanais : la moisissure (發霉, fāméi) est le problème numéro un, surtout dans le nord de Taïwan où l'humidité est constante de février à mai. Les cafards (蟑螂, zhāngláng) sont omniprésents, quelle que soit la propreté de votre appartement — bienvenue en zone subtropicale. Les fuites d'eau (漏水, lòushuǐ) sont fréquentes dans les vieux immeubles. Et la climatisation qui tombe en panne (冷氣壞了, lěngqì huài le) en plein été est une urgence existentielle à ne pas sous-estimer quand il fait 38°C avec 90% d'humidité.",
       },
       {
         type: "example",
@@ -131,12 +131,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Contre les cafards, les Taiwanais recommandent les pièges à colle (蟑螂屋, zhāngláng wū) et l'acide borique (硼酸, pénsuān). Les bombes insecticides ne font que les disperser temporairement. Gardez votre cuisine propre, ne laissez pas de nourriture à découvert, et videz votre poubelle régulièrement. Mais acceptez que le zéro cafard est un objectif irréaliste à Taiwan — même les appartements neufs en ont.",
+          "Contre les cafards, les Taïwanais recommandent les pièges à colle (蟑螂屋, zhāngláng wū) et l'acide borique (硼酸, pénsuān). Les bombes insecticides ne font que les disperser temporairement. Gardez votre cuisine propre, ne laissez pas de nourriture à découvert, et videz votre poubelle régulièrement. Mais acceptez que le zéro cafard est un objectif irréaliste à Taïwan — même les appartements neufs en ont.",
       },
       {
         type: "tip",
         content:
-          "Pour lutter contre l'humidité, investissez dans un déshumidificateur (除濕機, chúshī jī) — c'est l'achat numéro un recommandé par tous les expatriés à Taiwan. Vous serez choqué par la quantité d'eau qu'il extrait de l'air. Videz le réservoir tous les jours pendant la saison des pluies. Comptez 3,000-8,000 NT$ pour un bon modèle.",
+          "Pour lutter contre l'humidité, investissez dans un déshumidificateur (除濕機, chúshī jī) — c'est l'achat numéro un recommandé par tous les expatriés à Taïwan. Vous serez choqué par la quantité d'eau qu'il extrait de l'air. Videz le réservoir tous les jours pendant la saison des pluies. Comptez 3,000-8,000 NT$ pour un bon modèle.",
       },
     ],
   },
@@ -148,7 +148,7 @@ const housingLesson: Lesson = {
   title: "Le logement",
   titleNative: "住房",
   description:
-    "Trouvez un appartement, gérez votre quotidien et communiquez avec votre propriétaire à Taiwan.",
+    "Trouvez un appartement, gérez votre quotidien et communiquez avec votre propriétaire à Taïwan.",
   icon: "住",
   category: "daily",
   order: 6,
@@ -398,11 +398,11 @@ const housingLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "Le camion poubelle taiwanais joue « Für Elise » de Beethoven ou « A Maiden's Prayer » de Tekla Bądarzewska. Quand vous entendez cette mélodie dans la rue, c'est le signal : attrapez vos sacs poubelle et courez dehors ! C'est un rituel social quotidien.",
-    "À Taiwan, la prononciation de 垃圾 est « lèsè » (et non « lājī » comme en Chine continentale). C'est l'une des différences de prononciation les plus marquées entre le mandarin taiwanais et le mandarin standard.",
-    "Les Taiwanais ne mettent généralement pas de papier toilette dans la cuvette — il va dans une poubelle à côté. Cependant, les immeubles modernes et les lieux publics rénovés ont désormais des canalisations adaptées. Vérifiez les panneaux dans les toilettes.",
-    "Le 4e étage est souvent évité dans les immeubles taiwanais car 四 (sì, quatre) se prononce comme 死 (sǐ, mourir). Certains immeubles sautent directement du 3e au 5e étage, comme les hôtels occidentaux sautent le 13.",
-    "Un déshumidificateur (除濕機) est considéré comme un appareil de première nécessité à Taiwan, au même titre qu'un réfrigérateur. L'humidité peut atteindre 90% pendant la saison des pluies (梅雨季, méiyǔ jì) et tout moisit sans déshumidificateur.",
+    "Le camion poubelle taïwanais joue « Für Elise » de Beethoven ou « A Maiden's Prayer » de Tekla Bądarzewska. Quand vous entendez cette mélodie dans la rue, c'est le signal : attrapez vos sacs poubelle et courez dehors ! C'est un rituel social quotidien.",
+    "À Taïwan, la prononciation de 垃圾 est « lèsè » (et non « lājī » comme en Chine continentale). C'est l'une des différences de prononciation les plus marquées entre le mandarin taïwanais et le mandarin standard.",
+    "Les Taïwanais ne mettent généralement pas de papier toilette dans la cuvette — il va dans une poubelle à côté. Cependant, les immeubles modernes et les lieux publics rénovés ont désormais des canalisations adaptées. Vérifiez les panneaux dans les toilettes.",
+    "Le 4e étage est souvent évité dans les immeubles taïwanais car 四 (sì, quatre) se prononce comme 死 (sǐ, mourir). Certains immeubles sautent directement du 3e au 5e étage, comme les hôtels occidentaux sautent le 13.",
+    "Un déshumidificateur (除濕機) est considéré comme un appareil de première nécessité à Taïwan, au même titre qu'un réfrigérateur. L'humidité peut atteindre 90% pendant la saison des pluies (梅雨季, méiyǔ jì) et tout moisit sans déshumidificateur.",
   ],
   quiz: [
     {
