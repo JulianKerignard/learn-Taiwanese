@@ -55,7 +55,8 @@ export default function ContentsRow({
         </Heading>
         {native && (
           <span className="chinese mt-0.5 block text-base leading-snug break-keep wrap-anywhere text-soft" lang={contentLang}>
-            {native}
+            {/* A line may end after « ・ » or « ： », never inside a word. */}
+            {native.replace(/[・：]/g, "$&\u200b")}
           </span>
         )}
         {note && <span className="mt-0.5 block text-sm text-soft">{note}</span>}
