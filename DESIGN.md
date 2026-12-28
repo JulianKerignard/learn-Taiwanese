@@ -17,6 +17,9 @@ traced, and a teacher who marks in red. The interface is that book.
 - **Rulings, not boxes.** Content is separated by thin rules and white space. A frame means a
   real object of the book: a practice square, an answer to pick, a field to fill in. No card
   grids, no panels, no box around a paragraph.
+- **The ink is what is known.** A sign to learn is printed in the light grey-blue of a model to
+  go over; it fills with black, a third per right answer in a row, and a red cross says it was
+  missed. Use this (`signs/Ink`) for mastery rather than a percentage or a badge.
 - **The red pen only marks.** Stamps, scores, corrections, wrong answers. Never decoration,
   never a button, never a brand accent.
 
@@ -94,6 +97,8 @@ figures, the mistakes with their answers, one way out.
 | `Tally` | Progress as squares filled in, up to 60; a gauge beyond. Print the figures beside it, and leave out `label` where they are. |
 | `Stamp`, `TopMark`, `ScoreMark`, `Tick`, `Cross` | The red pen: a day done, a faultless copy (はなまる, 甲上), a grade, a verdict. |
 | `StampCard` | One square per day, stamped. |
+| `Piles` | A quantity per day, in squares piled five to a row: the only chart. |
+| `signs/*` | What the kana and kanji courses share: a sign in its ink, a wall of them, a quiz, a drill, a marked copy. |
 | `AudioButton`, `Speaker` | Hear it. A speaker is the only icon beside a word. |
 | `RubyText`, `PinyinDisplay` | A sentence with its readings; the readings alone. |
 | `Mixed` | French text holding words of the language: sets each in the right hand and `lang`. |
