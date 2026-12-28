@@ -19,7 +19,7 @@ export default function AccentPairs({ pairs, after, toggle }: { pairs: MinimalPa
         {toggle}
       </div>
       {pairs.map((pair) => (
-        <section key={pair.reading} className="mt-12 grid gap-x-12 gap-y-4 md:grid-cols-[17rem_1fr] md:grid-rows-[auto_1fr]">
+        <section key={pair.reading} className="mt-12 grid gap-x-12 gap-y-4 lg:grid-cols-[17rem_1fr] lg:grid-rows-[auto_1fr]">
           <h2 className="flex items-baseline gap-3 font-normal">
             <span className="chinese text-3xl" lang={lang}>
               {pair.reading}
@@ -27,7 +27,7 @@ export default function AccentPairs({ pairs, after, toggle }: { pairs: MinimalPa
             <span className="text-base text-soft">{pair.romanization}</span>
           </h2>
           <ul
-            className="grid grid-cols-[repeat(var(--senses),minmax(0,1fr))] gap-x-3 md:col-start-2 md:row-span-2 md:row-start-1 md:grid-cols-3 md:gap-x-8"
+            className="grid grid-cols-[repeat(var(--senses),minmax(0,1fr))] gap-x-3 md:grid-cols-3 md:gap-x-8 lg:col-start-2 lg:row-span-2 lg:row-start-1"
             style={{ "--senses": pair.senses.length } as CSSProperties}
           >
             {pair.senses.map((sense) => (
