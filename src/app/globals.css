@@ -118,7 +118,7 @@
     hyphenate-limit-chars: 14 6 5;
   }
 
-  :root:not([data-sitting]):has(.tab-bar) {
+  :root:has(.tab-bar):not(:has(.sitting-head)) {
     @media (width < theme(--breakpoint-lg)) {
       --bar: calc(4rem + env(safe-area-inset-bottom));
     }
@@ -194,7 +194,7 @@
 
 @layer components {
   /* See SittingHead: nothing but the question, on any screen. */
-  :root[data-sitting] :is(.top-bar, .tab-bar, .site-contents) {
+  :root:has(.sitting-head) :is(.top-bar, .tab-bar, .site-contents) {
     display: none;
   }
 
@@ -213,7 +213,7 @@
     @variant md {
       padding-block: 3rem 7rem;
       /* A question sits at eye level, not against the head of the page. */
-      :root[data-sitting] & {
+      :root:has(.sitting-head) & {
         padding-top: clamp(3rem, 12vh, 7.5rem);
       }
     }

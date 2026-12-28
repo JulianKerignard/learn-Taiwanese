@@ -29,7 +29,7 @@ export default function Stage({ at, children }: { at: string | number; children:
   }, []);
 
   return (
-    <div ref={stage} tabIndex={-1} data-stage="" className="page pt-6 pb-44 focus-visible:outline-none md:pb-24">
+    <div ref={stage} tabIndex={-1} data-stage="" className="page max-md:pt-6 max-md:pb-44 focus-visible:outline-none">
       {children}
     </div>
   );

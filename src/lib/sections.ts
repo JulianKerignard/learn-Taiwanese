@@ -64,11 +64,3 @@ export function locate(lang: LanguageSegment, pathname: string): { family?: Fami
   }
   return {};
 }
-
-/**
- * A sitting: a review, a mock test, a game. The tab bar and the footer step
- * aside, so that nothing but the question is within reach of the thumb.
- */
-export function isSitting(lang: LanguageSegment, pathname: string): boolean {
-  return ["/revision", "/tests", "/games"].some((path) => pathname.startsWith(`${langHref(lang, path)}/`));
-}

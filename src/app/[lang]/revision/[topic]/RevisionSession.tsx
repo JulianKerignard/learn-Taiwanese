@@ -1,6 +1,5 @@
 "use client";
 
-import ReviewSession from "@/components/ReviewSession";
 import {
   filterCardsByTopic,
   topicLabel,
@@ -10,6 +9,7 @@ import {
 import { readSettings } from "@/lib/display";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import type { SM2Card } from "@/types";
+import ReviewSession from "./ReviewSession";
 
 export default function RevisionSession({
   lang,

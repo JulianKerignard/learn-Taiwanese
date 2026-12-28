@@ -69,6 +69,9 @@ column, gutters, bottom padding).
 ```
 
 - **Everything is aligned left**, on the same edge as the title.
+- Pages that share family tabs have heads of one height, or the tabs jump from page to page: a
+  title of one line, two lines of text at most at 390px, and no button. The page's action opens
+  the page.
 - Desktop pages use the width: a heading column beside its list
   (`md:grid-cols-[17rem_1fr]`, as in `PathContent`), or question and answer side by side. Reading
   text stays under `62ch`.
@@ -80,9 +83,9 @@ column, gutters, bottom padding).
 
 ### Sittings
 
-A review, a quiz, a mock test, a game: `isSitting()` in `src/lib/sections.ts` hides the tab bar
-and the footer on their routes. They open with a `SittingHead` instead of a `PageHead`, ask each
-question with `Question`, and end on a `MarkedCopy`.
+A review, a quiz, a mock test, a game. They open with a `SittingHead` instead of a `PageHead`,
+which hides the navigation and the footer while it is there, ask each question with `Question`,
+and end on a `MarkedCopy`.
 
 - One counter: the squares of the head and "4 / 17". No second gauge, no clock unless time is
   the game.

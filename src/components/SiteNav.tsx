@@ -7,7 +7,7 @@ import EditionTabs from "@/components/EditionTabs";
 import IntentLink from "@/components/IntentLink";
 import { cn } from "@/lib/cn";
 import { EDITION_COOKIE, LANGUAGES, LANGUAGE_SEGMENTS, langHref, type LanguageSegment } from "@/lib/language";
-import { families, isSitting, locate } from "@/lib/sections";
+import { families, locate } from "@/lib/sections";
 
 /**
  * The top of every page: the two editions, and on a wide screen the main
@@ -25,7 +25,7 @@ export function TopBar({ lang }: { lang: LanguageSegment }) {
   }, [lang]);
 
   return (
-    <header className={cn("top-bar relative z-50 bg-white", isSitting(lang, pathname) ? "max-lg:hidden" : "lg:sticky lg:top-0")}>
+    <header className="top-bar relative z-50 bg-white lg:sticky lg:top-0">
       <div className="mx-auto flex h-14 max-w-[calc(70rem+2*var(--gutter))] items-center gap-3 pr-(--gutter) lg:gap-6 pl-[calc(var(--gutter)-0.75rem)] md:pl-(--gutter)">
         <EditionTabs lang={lang} />
         <nav aria-label="Navigation principale" className="hidden flex-1 items-center gap-5 self-end pl-4 lg:flex">
@@ -65,7 +65,6 @@ export function TopBar({ lang }: { lang: LanguageSegment }) {
 export function TabBar({ lang }: { lang: LanguageSegment }) {
   const pathname = usePathname() ?? "";
   const { contentLang, navGlyphs } = LANGUAGES[lang];
-  if (isSitting(lang, pathname)) return null;
   const current = locate(lang, pathname).family;
   return (
     <nav
@@ -105,8 +104,6 @@ export function TabBar({ lang }: { lang: LanguageSegment }) {
 
 /** Everything the site holds, at the end of each page. */
 export function Contents({ lang }: { lang: LanguageSegment }) {
-  const pathname = usePathname() ?? "";
-  if (isSitting(lang, pathname)) return null;
   const all = families(lang);
   const alone = all.filter((family) => family.sections.length === 0);
   const link = "tap-target block w-fit py-1.5 hover:text-spot hover:underline hover:underline-offset-4";

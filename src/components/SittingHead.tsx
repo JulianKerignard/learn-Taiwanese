@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type CSSProperties, type ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import Link from "next/link";
 import Mixed from "./Mixed";
 import { cn } from "@/lib/cn";
@@ -21,6 +21,8 @@ export default function SittingHead({
   title,
   exit,
   written = [],
+  traced,
+  at = written.length,
   total = 0,
   unit = "Question",
   lang,
@@ -30,8 +32,12 @@ export default function SittingHead({
   title: string;
   /** Where "Quitter" leads, or what it does. */
   exit: string | (() => void);
-  /** What each finished question leaves in its square: a character of its answer. */
-  written?: string[];
+  /** What each finished question leaves in its square: a character of its answer. Sparse when they do not finish in order. */
+  written?: (string | undefined)[];
+  /** The same in a lighter ink: seen, not known yet. */
+  traced?: (string | undefined)[];
+  /** The square being written, when it is not the next one. */
+  at?: number;
   total?: number;
   /** What is counted, for screen readers. */
   unit?: string;
@@ -42,14 +48,6 @@ export default function SittingHead({
   /** In place of the line of squares, or `null` for nothing. */
   children?: ReactNode;
 }) {
-  useEffect(() => {
-    const root = document.documentElement;
-    root.dataset.sitting = "";
-    return () => {
-      delete root.dataset.sitting;
-    };
-  }, []);
-
   const quit = "tap-target -ml-2 flex shrink-0 cursor-pointer items-center gap-1.5 pr-2 hover:underline hover:underline-offset-4";
   const quitLabel = (
     <>
@@ -59,8 +57,13 @@ export default function SittingHead({
       Quitter
     </>
   );
+  const done = written.filter((char) => char !== undefined).length;
+  /** How a square too small to read a character in shows that it is taken. */
+  const filled = (always: string, onPhone: string) =>
+    total > LEGIBLE ? ["text-transparent", always] : total > LEGIBLE_ON_PHONE && ["max-md:text-transparent", onPhone];
   return (
-    <header className="bg-spot text-white [&_:focus-visible]:outline-white">
+    // The class is what hides the navigation: see globals.css.
+    <header className="sitting-head bg-spot text-white [&_:focus-visible]:outline-white">
       <div className="mx-auto w-full max-w-[calc(70rem+2*var(--gutter))] px-(--gutter) pt-3 pb-4 md:pt-5 md:pb-6">
         <div className="flex items-center gap-3 md:gap-4">
           {typeof exit === "string" ? (
@@ -92,7 +95,7 @@ export default function SittingHead({
           <div className="mt-3 h-(--line) [container-type:inline-size]" style={{ "--line": total > COUNTABLE ? "0.75rem" : `min(3rem, (100vw - 2 * var(--gutter)) / ${total || 1})` } as CSSProperties} aria-hidden="true">
             {total > COUNTABLE ? (
               <div className="h-full border border-white/50">
-                <div className="h-full bg-white" style={{ width: `${(written.length / total) * 100}%` }} />
+                <div className="h-full bg-white" style={{ width: `${(done / total) * 100}%` }} />
               </div>
             ) : (
               <div
@@ -105,11 +108,11 @@ export default function SittingHead({
                     key={i}
                     className={cn(
                       "grid size-(--cell) shrink-0 place-items-center overflow-hidden border border-l-0 border-white/45",
-                      i === written.length && "bg-white/25",
-                      i < written.length && total > LEGIBLE_ON_PHONE && (total > LEGIBLE ? "bg-white text-transparent" : "max-md:bg-white max-md:text-transparent")
+                      i === at && "inset-ring-2 inset-ring-white",
+                      written[i] !== undefined ? filled("bg-white", "max-md:bg-white") : traced?.[i] !== undefined && ["text-white/50", filled("bg-white/40", "max-md:bg-white/40")]
                     )}
                   >
-                    {written[i]}
+                    {written[i] ?? traced?.[i]}
                   </span>
                 ))}
               </div>

@@ -188,8 +188,10 @@ Mock test drafts (`KEYS.testDraft`, one per test id) are written every second, s
 
 Implemented in `src/lib/fsrs.ts` using ts-fsrs. Creating and counting cards live in
 `src/lib/cards.ts`, which does not load the scheduler: only the review session should.
-Config: 90% retention target, 365-day max interval. Four review modes: recognize, recall, listening, writing. Includes SM-2 → FSRS
-migration path.
+Config: 90% retention target, 365-day max interval, one learning and one relearning step of ten
+minutes. Four review modes: recognize, recall, listening, writing. Includes SM-2 → FSRS
+migration path. `schedule(card)` gives the four outcomes of an answer, each with the card it
+leaves and the wait: what a button announces is what its press stores.
 
 `composeSession()` builds the queue for one sitting. `settings.dailyNewCards` is a quota
 for the **calendar day**, not for the sitting — cards carry `introducedOn` (local day) so
@@ -200,6 +202,12 @@ today, and a stable order lets position become a cue.
 A card never graded is new, not due, whatever its `nextReview` says. The quota is counted over
 the whole store, never inside one topic, and the "à réviser" counts (`countToReview()`) are what
 a session would serve: cards owed, plus the new ones the quota still allows.
+
+A sitting (`revision/[topic]/`, its plan in `src/lib/review.ts`, pure but for `recordAnswer()`):
+`planSitting()` shows a new word before asking it, four screens later. A card owed again within
+twenty minutes comes back at the end of the same sitting, three askings at most. Wrong answers
+come from `distractorsFor()`: never a card that shares the word, the sound or a sense. Every
+answer is stored as it is given, so leaving halfway loses nothing.
 
 ### Audio (3-tier fallback)
 
@@ -280,9 +288,9 @@ Progression) and their sections, per edition. `TopBar` (wide screens), `TabBar` 
 `Contents` (footer) in `SiteNav.tsx`, and the tabs of `PageHead`, all read it: a new section is
 added there and nowhere else.
 
-`isSitting()` names the routes that are one exercise (a review, a mock test, a game): no tab bar,
-no footer. A sitting inside a page (a kana quiz, a unit's exercises) gets the same by mounting a
-`SittingHead`, which sets `data-sitting` on `<html>` while it lives.
+A `SittingHead` on the page (a review, a quiz, a mock test, a game) hides the navigation and the
+footer, in CSS (`:root:has(.sitting-head)`): no route is listed anywhere, and an empty review or
+the cover of a test keeps its navigation.
 
 The home page is prerendered as a first visit. An inline script in the root layout sets
 `data-returning` on `<html>` when the edition has stored data, and `.until-ready` keeps the first

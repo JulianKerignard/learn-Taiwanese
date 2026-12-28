@@ -3,21 +3,20 @@
 import Link from "next/link";
 import ContentsRow from "@/components/ContentsRow";
 import PageHead from "@/components/PageHead";
-import { getUnitMetaById, unitPosition } from "@/data/meta";
 import { getStats, reviewMinutes } from "@/lib/cards";
 import { cn } from "@/lib/cn";
 import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
-import { count, duration, longDay } from "@/lib/french";
+import { count, duration } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { getPathProgress } from "@/lib/progress";
 import { getCards, getProgress } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
-import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import type { SM2Card } from "@/types";
 import DeckList from "./DeckList";
+import NextUnit from "./NextUnit";
 import WeekAhead from "./WeekAhead";
 import type { DeckLesson } from "./lessonRefs";
-import { comingDays, nextReturn } from "./schedule";
+import { comingDays, nextReturn, returning } from "./schedule";
 
 /** A sitting of this many minutes is no longer done in one go. */
 const LONG = 20;
@@ -96,7 +95,9 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
       ) : (
         <PageHead lang={lang} title={later > 0 ? "Rien à revoir pour l’instant" : "Rien à revoir aujourd’hui"} sign="revision">
           {next && <p>{returning(next)}</p>}
-          <NextUnit lang={lang} unitId={currentUnit} />
+          <div className="mt-6">
+            <NextUnit lang={lang} unitId={currentUnit} />
+          </div>
         </PageHead>
       )}
       <div className="page">
@@ -112,27 +113,6 @@ function composition(back: number, fresh: number): string {
   if (fresh === 0) return "Des mots que tu allais oublier.";
   if (back === 0) return "Des mots que tu n’as encore jamais vus en révision.";
   return `${count(back, "carte")} que tu allais oublier et ${count(fresh, "nouvelle")}.`;
-}
-
-function returning({ at, cards }: { at: Date; cards: number }): string {
-  const day = localDayKey(at);
-  const some = count(cards, "carte");
-  if (day === localDayKey(new Date())) {
-    const time = at.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
-    return cards > 1 ? `${some} reviennent aujourd’hui à partir de ${time}.` : `${some} revient aujourd’hui à ${time}.`;
-  }
-  return `${some} ${cards > 1 ? "t’attendent" : "t’attend"} ${day === shiftedDayKey(1) ? "demain" : longDay(day)}.`;
-}
-
-/** Reviews done, the next thing to do is to learn new words. */
-function NextUnit({ lang, unitId }: { lang: LanguageSegment; unitId: string }) {
-  const { code } = LANGUAGES[lang];
-  const unit = getUnitMetaById(code, unitId);
-  return (
-    <Link href={langHref(lang, unit ? `/path/${unit.id}` : "/path")} className="btn-primary mt-6">
-      {unit ? `Continuer l’unité ${unitPosition(code, unit.id)}` : "Ouvrir le parcours"}
-    </Link>
-  );
 }
 
 /** Where cards come from, for someone who has none. */

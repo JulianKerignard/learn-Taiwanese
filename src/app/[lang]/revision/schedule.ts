@@ -1,4 +1,5 @@
 import { isDue, isNewCard, newCardsLeftToday } from "@/lib/cards";
+import { count, longDay } from "@/lib/french";
 import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import type { SM2Card } from "@/types";
 
@@ -31,8 +32,13 @@ export function comingDays(cards: SM2Card[], dailyNewCards: number, length: numb
   return days;
 }
 
+export interface Return {
+  at: Date;
+  cards: number;
+}
+
 /** Once nothing is due: when the next cards come, and how many that day. Null for an empty store. */
-export function nextReturn(cards: SM2Card[], dailyNewCards: number, now = new Date()): { at: Date; cards: number } | null {
+export function nextReturn(cards: SM2Card[], dailyNewCards: number, now = new Date()): Return | null {
   const met = cards.filter((card) => !isNewCard(card)).map((card) => Date.parse(card.nextReview));
   const first = Math.min(...met.filter((at) => at > now.getTime()));
   const on = (day: string) => met.filter((at) => localDayKey(new Date(at)) === day).length;
@@ -46,4 +52,20 @@ export function nextReturn(cards: SM2Card[], dailyNewCards: number, now = new Da
     return { at: new Date(`${tomorrow}T00:00:00`), cards: fresh + on(tomorrow) };
   }
   return Number.isFinite(first) ? { at: new Date(first), cards: on(localDayKey(new Date(first))) } : null;
+}
+
+/** "demain", "mardi 5 janvier"; today, the time: "à 14:05". */
+export function when(at: Date): string {
+  const day = localDayKey(at);
+  if (day === localDayKey(new Date())) return `à ${at.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
+  return day === shiftedDayKey(1) ? "demain" : longDay(day);
+}
+
+/** "5 cartes t'attendent demain." */
+export function returning({ at, cards }: Return): string {
+  const some = count(cards, "carte");
+  if (localDayKey(at) === localDayKey(new Date())) {
+    return cards > 1 ? `${some} reviennent aujourd’hui à partir de ${when(at).slice(2)}.` : `${some} revient aujourd’hui ${when(at)}.`;
+  }
+  return `${some} ${cards > 1 ? "t’attendent" : "t’attend"} ${when(at)}.`;
 }

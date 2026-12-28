@@ -21,6 +21,15 @@ export function duration(minutes: number): string {
   return rest === 0 ? `${hours}${NBSP}h` : `${hours}${NBSP}h${NBSP}${String(rest).padStart(2, "0")}`;
 }
 
+/** "10 min", "3 jours", "2 mois": how long before something comes back, in milliseconds. */
+export function delay(ms: number): string {
+  const minutes = Math.round(ms / 60_000);
+  if (minutes < 60) return duration(minutes);
+  const days = Math.max(1, Math.round(minutes / 1440));
+  if (days < 45) return count(days, "jour");
+  return days < 345 ? `${Math.round(days / 30)}${NBSP}mois` : count(Math.round(days / 365), "an");
+}
+
 /** Noon, so that no time zone and no clock change can move a day key to its neighbour. */
 const noon = (day: string) => new Date(`${day}T12:00:00`);
 

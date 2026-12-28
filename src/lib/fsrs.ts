@@ -6,7 +6,6 @@ import {
   State,
   Grades,
   type Card as FSRSCard,
-  type RecordLogItem,
   type FSRSParameters,
   type Grade,
 } from "ts-fsrs";
@@ -15,29 +14,25 @@ import { isDue, isNewCard, newCardsLeftToday } from "@/lib/cards";
 import { localDayKey, shuffleArray } from "@/lib/utils";
 
 /**
- * FSRS configuration optimized for Chinese character learning.
- * - 90% target retention (good balance for hanzi)
- * - Max 365 days interval
- * - Short-term scheduling enabled for learning steps
+ * 90 % of the cards remembered when they come back, a year away at most.
+ *
+ * One learning step: a new word is presented, then asked a few minutes later in
+ * the same sitting (lib/review.ts). Known, it leaves for days; missed, it is
+ * owed again in ten minutes, and that same sitting asks it once more.
  */
 const params: FSRSParameters = generatorParameters({
   request_retention: 0.9,
   maximum_interval: 365,
   enable_fuzz: true,
   enable_short_term: true,
+  learning_steps: ["10m"],
+  relearning_steps: ["10m"],
 });
 
 const f = fsrs(params);
 
-// Re-export grades for convenience
-export { Rating, State, Grades };
-
-function sm2GradeToFSRS(grade: number): Grade {
-  if (grade <= 1) return Rating.Again;
-  if (grade === 2) return Rating.Hard;
-  if (grade <= 4) return Rating.Good;
-  return Rating.Easy;
-}
+export { Rating };
+export type { Grade };
 
 function cardToFSRS(card: SM2Card): FSRSCard {
   const fsrsState = (card as SM2Card & { fsrs?: FSRSCardState }).fsrs;
@@ -104,23 +99,25 @@ function fsrsCardToSM2Fields(
   };
 }
 
-export function gradeCard(card: SM2Card, grade: number): SM2Card {
-  const fsrsGrade = sm2GradeToFSRS(grade);
-  return gradeCardFSRS(card, fsrsGrade);
-}
+/** For each grade, the card as it would be, and how long before it comes back, in milliseconds. */
+export type Schedule = Record<Grade, { card: SM2Card; wait: number }>;
 
-function gradeCardFSRS(card: SM2Card, grade: Grade): SM2Card {
-  const fsrsCard = cardToFSRS(card);
-  const now = new Date();
-  const result: RecordLogItem = f.repeat(fsrsCard, now)[grade];
-
-  return {
-    ...card,
-    ...fsrsCardToSM2Fields(result.card),
-    // Only a card never graded before is introduced today: stamping an older
-    // card that predates this field would eat today's quota of new cards.
-    introducedOn: card.introducedOn ?? (isNewCard(card) ? localDayKey(now) : undefined),
-  };
+/**
+ * What each grade would make of the card. The buttons show it and the one
+ * pressed applies it: drawn twice, the random part of an interval would give
+ * the card another date than the one just read.
+ */
+export function schedule(card: SM2Card, now = new Date()): Schedule {
+  const outcomes = f.repeat(cardToFSRS(card), now);
+  // Only a card never graded before is introduced today: stamping an older
+  // card that predates this field would eat today's quota of new cards.
+  const introducedOn = card.introducedOn ?? (isNewCard(card) ? localDayKey(now) : undefined);
+  return Object.fromEntries(
+    Grades.map((grade) => {
+      const { card: next } = outcomes[grade];
+      return [grade, { card: { ...card, ...fsrsCardToSM2Fields(next), introducedOn }, wait: next.due.getTime() - now.getTime() }];
+    })
+  ) as Schedule;
 }
 
 /**
@@ -166,41 +163,3 @@ export function composeSession(
 
   return interleave(due, fresh);
 }
-
-/**
- * Preview scheduling for all grades (used to show next intervals in UI).
- */
-export function previewScheduling(card: SM2Card): Record<Grade, { interval: string; due: Date }> {
-  const fsrsCard = cardToFSRS(card);
-  const now = new Date();
-  const scheduling = f.repeat(fsrsCard, now);
-
-  const result = {} as Record<Grade, { interval: string; due: Date }>;
-
-  for (const grade of Grades) {
-    const item = scheduling[grade];
-    const days = item.card.scheduled_days;
-    let interval: string;
-
-    if (days === 0) {
-      // Learning step - compute minutes
-      const diffMs = item.card.due.getTime() - now.getTime();
-      const diffMin = Math.round(diffMs / 60000);
-      interval = diffMin <= 0 ? "< 1 min" : `${diffMin} min`;
-    } else if (days === 1) {
-      interval = "1 jour";
-    } else if (days < 30) {
-      interval = `${days} jours`;
-    } else if (days < 365) {
-      interval = `${Math.round(days / 30)} mois`;
-    } else {
-      const years = days / 365;
-      interval = `${years.toFixed(1)} an${years >= 2 ? "s" : ""}`;
-    }
-
-    result[grade] = { interval, due: item.card.due };
-  }
-
-  return result;
-}
-
