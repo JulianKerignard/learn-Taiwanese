@@ -62,7 +62,7 @@ export default function PathContent({ lang, slug }: { lang: LanguageSegment; slu
   return (
     <>
       <PageHead lang={lang} title={slug ? `Parcours ${levelShortName(language, level.level)}` : "Ton parcours"} sign="path">
-        {allUnitMetas.length} unités, dans l’ordre&nbsp;: réussir l’une ouvre la suivante.
+        {allUnitMetas.length}{" "}unités, dans l’ordre&nbsp;: réussir l’une ouvre la suivante.
       </PageHead>
 
       <div className="page">

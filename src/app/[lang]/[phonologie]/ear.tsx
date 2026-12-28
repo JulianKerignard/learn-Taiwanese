@@ -115,7 +115,7 @@ export function Next({ last, onClick }: { last: boolean; onClick: () => void }) 
 export function Struck({ children }: { children: ReactNode }) {
   return (
     <del className="decoration-pen decoration-2">
-      <span className="sr-only">Ta réponse&nbsp;: </span>
+      <span className="sr-only">Ta réponse&nbsp;:{" "}</span>
       {children}
     </del>
   );

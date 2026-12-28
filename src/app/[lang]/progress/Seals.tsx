@@ -51,7 +51,7 @@ export default function Seals({
       </ul>
       {next && (
         <p className="mt-5 text-sm text-soft">
-          Le prochain&nbsp;: {next.name},{" "}
+          Le prochain&nbsp;:{" "}{next.name},{" "}
           {/* Reached outside a review, a seal is only given at the next one. */}
           {missing > 0 ? `encore ${missing.toLocaleString("fr-FR")}` : "à ta prochaine révision"}.
         </p>

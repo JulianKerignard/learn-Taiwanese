@@ -83,7 +83,7 @@ export default function TestPaper({
               <p
                 className={cn("rounded-sm text-lg font-bold tabular-nums", timeRemaining <= 300 && "bg-white px-2 text-spot-ink")}
               >
-                <span className="sr-only">Temps restant&nbsp;: </span>
+                <span className="sr-only">Temps restant&nbsp;:{" "}</span>
                 {formatClock(timeRemaining)}
               </p>
             </div>

@@ -349,6 +349,8 @@ In `src/types/`:
 - Items of a long list take `SKIP_OFFSCREEN` (`src/lib/offscreen.ts`) and an `--offscreen-size`
   near their real height: off screen, neither their layout nor their font slices are paid for.
   Call `layOutEverything()` before a programmatic scroll through such a list.
+- A JSX text that holds an entity (`&nbsp;`) loses the space it opens or closes with beside an
+  expression: `{n} unités&nbsp;:` renders "52unités". Write that space `{" "}`.
 - `lang` on a fragment of target-language text comes from `useContentLang()`
   (`src/components/ContentLanguage.tsx`), never from a literal: `currentLanguage()` reads
   `window.location` and resolves to the default edition during SSR.

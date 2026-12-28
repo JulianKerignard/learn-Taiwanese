@@ -70,7 +70,7 @@ export default function VerdictBar({
             tabIndex={-1}
             className="mb-2 scroll-mb-32 text-sm focus-visible:outline-none md:text-base"
           >
-            <strong>C’était comment&nbsp;?</strong> À revoir dans&nbsp;:
+            <strong>C’était comment&nbsp;?</strong>{" "}À revoir dans&nbsp;:
           </p>
           <Choices className={cn("gap-2", { 2: "grid-cols-2", 3: "grid-cols-3", 4: "grid-cols-4" }[offered.length])}>
             {offered.map(({ grade, value, label }) => {
