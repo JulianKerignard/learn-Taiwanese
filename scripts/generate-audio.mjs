@@ -77,8 +77,8 @@ async function extractChineseTexts() {
   function extractFromFile(filePath, set, withQuestions = false) {
     const content = readFileSync(filePath, "utf-8");
 
-    // term, native and char (the kana course's signs)
-    for (const m of content.matchAll(/\b(?:term|native|char):\s*["']([^"']+)["']/g)) {
+    // term, native, sentence (a word's example) and char (the kana course's signs)
+    for (const m of content.matchAll(/\b(?:term|native|sentence|char):\s*["']([^"']+)["']/g)) {
       add(set, m[1]);
     }
     if (withQuestions) {
