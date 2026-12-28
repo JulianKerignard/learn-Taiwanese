@@ -84,7 +84,7 @@ export default function StartOver({
             ? null
             : account
               ? `La copie gardée sur le compte ${account} est effacée aussi, donc sur tes autres appareils.`
-              : "Sans compte connecté, ce qui est effacé ici ne reviendra pas."}
+              : "Sans compte, ce qui est effacé ici ne reviendra pas. Si tu en as un, connecte-toi d’abord : sa copie sera effacée aussi."}
         </p>
       </div>
       {!asking ? (

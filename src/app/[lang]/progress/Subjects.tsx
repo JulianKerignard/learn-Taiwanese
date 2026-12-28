@@ -116,9 +116,10 @@ export default function Subjects({ lang, course, studied }: { lang: LanguageSegm
             {tests.map(({ id, name, best }) => (
               <span key={id} className="flex items-baseline gap-3">
                 {name}
-                {/* A grade to come is a line left blank. */}
+                {/* A grade to come is a line left blank; the space keeps it at the height of a written one. */}
                 <span lang={contentLang} className="chinese h-8 min-w-16 border-b border-rule text-center text-2xl leading-none text-pen md:h-9 md:min-w-20 md:text-3xl">
-                  {best === null ? <span className="sr-only">pas encore passé</span> : `${best}\u00a0%`}
+                  {best === null ? "\u00a0" : `${best}\u00a0%`}
+                  {best === null && <span className="sr-only">pas encore passé</span>}
                 </span>
               </span>
             ))}

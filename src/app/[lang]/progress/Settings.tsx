@@ -99,7 +99,19 @@ export default function Settings({ language, sample }: { language: LanguageConfi
                 <span lang={language.contentLang} className="chinese block text-3xl leading-tight">
                   {sample.term}
                 </span>
-                <PinyinDisplay romanization={sample.romanization} reading={sample.reading} mode={value} />
+                {/* Apart, so that a narrow column breaks between the two, never inside one. */}
+                {(["romanization", "reading"] as const).map(
+                  (mode) =>
+                    (value === mode || value === "both") && (
+                      <PinyinDisplay
+                        key={mode}
+                        romanization={sample.romanization}
+                        reading={sample.reading}
+                        mode={mode}
+                        className="mr-3 inline-block"
+                      />
+                    )
+                )}
               </span>
             )}
           </label>
