@@ -284,19 +284,6 @@ export function levelShortName(language: LanguageConfig, level: number): string 
 }
 
 /**
- * Heading for a level: its designation followed by its title. The Japanese level
- * table already names the scale in each title ("JLPT N5"), so the designation is
- * not repeated when the title already carries it.
- */
-export function levelHeading(
-  language: LanguageConfig,
-  level: { level: number; title: string }
-): string {
-  const name = levelName(language, level.level);
-  return level.title.startsWith(name) ? level.title : `${name} — ${level.title}`;
-}
-
-/**
  * The level that follows `level` in difficulty, if any. HSK counts up and JLPT
  * counts down, so the step comes from `levels.ascending`.
  */

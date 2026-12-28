@@ -49,8 +49,7 @@ export default function StampCard({
                   key={i}
                   aria-current={day && day === today ? "date" : undefined}
                   className={cn(
-                    "border border-rule p-0 text-sm tabular-nums",
-                    offset > 0 ? "text-rule" : "text-soft",
+                    "border border-rule p-0 text-sm text-soft tabular-nums",
                     day && day === today && "outline-2 -outline-offset-2 outline-spot"
                   )}
                 >
@@ -61,9 +60,6 @@ export default function StampCard({
                         <Stamp char={language.marks.stamp} lang={language.contentLang} tilt={((Number(day.slice(8)) * 7) % 23) - 13} />
                         <span className="sr-only">{Number(day.slice(8))}, étudié</span>
                       </>
-                    ) : offset > 0 ? (
-                      // Only traced, as decoration: a day to come has nothing to say yet.
-                      <span data-day={day && Number(day.slice(8))} className="before:content-[attr(data-day)]" />
                     ) : (
                       day && Number(day.slice(8))
                     )}
