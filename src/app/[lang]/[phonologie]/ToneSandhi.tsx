@@ -32,7 +32,7 @@ export default function ToneSandhi({ rules }: { rules: SandhiRule[] }) {
         <Mixed>Certains tons changent devant le suivant : c’est le sandhi, 變調. Le pinyin garde le ton d’origine, la voix non.</Mixed>
       </p>
       {rules.map((rule) => (
-        <section key={rule.title} className="mt-12 grid gap-x-12 gap-y-5 md:grid-cols-[17rem_1fr]">
+        <section key={rule.title} className="mt-12 grid gap-x-12 gap-y-5 lg:grid-cols-[17rem_1fr]">
           <h2 className="text-xl">
             <Mixed>{rule.ruleFr}</Mixed>
           </h2>
