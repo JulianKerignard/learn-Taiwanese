@@ -63,10 +63,10 @@ Tout ce qui suit existe dans les deux éditions, sauf mention contraire.
 - **Mandarin — tons** (`/taiwan/tones`) : présentation des 4 tons et du ton neutre, grille des paires de tons avec suivi de maîtrise, deux exercices (écoute → identification, tons → trouver le mot), règles de sandhi
 - **Japonais — accent** (`/japon/accent`) : les 4 schémas d'accent de Tokyo (heiban, atamadaka, nakadaka, odaka), paires minimales et exercice d'écoute
 
-### Mini-jeux
-- **Speed Quiz** : traduire un maximum de mots en 60 secondes
-- **Matching** : relier les termes à leur traduction
-- **Pendu** : deviner les caractères chinois (mandarin) ou la lecture en kana (japonais)
+### Jeux
+- **Quiz éclair** : traduire un maximum de mots en 60 secondes
+- **Associations** : relier les mots à leur traduction
+- **Le mot caché** : retrouver les caractères d'un mot (mandarin) ou sa lecture en kana (japonais)
 
 ### Gamification
 - XP par révision, niveaux (100 × N XP par niveau, jusqu'au niveau 60)
@@ -109,6 +109,8 @@ npm run lint                 # ESLint (règles React Compiler bloquantes)
 npm run validate             # Invariants du corpus, pour les deux langues
 npm run generate-game-words  # Régénérer src/data/<lang>/game-words.ts
 npm run generate-dictionary  # Régénérer src/data/<lang>/dictionary.ts
+npm run generate-fonts       # Redécouper les deux écritures manuscrites aux caractères du cours (src/fonts/).
+                             #   Demande un accès réseau à Google Fonts ; `validate` prévient s'il manque un caractère.
 npm run generate-audio       # Pré-générer l'audio TTS dans public/audio/<lang>/ (les deux langues ;
                              #   generate-audio:zh ou :ja pour une seule). Demande un accès réseau à Edge TTS.
 ```
