@@ -706,7 +706,7 @@ const readingSection = {
 
 export const hsk2Test: MockTest = {
   id: "hsk-2",
-  title: "HSK 2 — Test blanc",
+  title: "HSK 2 : test blanc",
   titleNative: "HSK二級模擬考試",
   level: 2,
   description:

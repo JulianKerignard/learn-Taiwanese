@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit32: CourseUnit = {
   id: "unit-32",
   number: 32,
-  title: "L'écriture — Radicaux et ordre des traits",
+  title: "L'écriture : radicaux et ordre des traits",
   titleNative: "書寫——部首與筆順",
   chapter: 1,
   description:

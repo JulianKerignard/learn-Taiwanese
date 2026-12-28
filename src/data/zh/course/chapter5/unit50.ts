@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit50: CourseUnit = {
   id: "unit-50",
   number: 50,
-  title: "Révision HSK 2 — Bilan complet",
+  title: "Révision HSK 2 : bilan complet",
   titleNative: "HSK二級總複習",
   chapter: 5,
   description:
@@ -12,7 +12,7 @@ export const unit50: CourseUnit = {
 
   sections: [
     {
-      title: "Grammaire HSK 2 — 了/過/會/把",
+      title: "Grammaire HSK 2 : 了/過/會/把",
       type: "practice",
       content: [
         {
@@ -128,7 +128,7 @@ export const unit50: CourseUnit = {
       ],
     },
     {
-      title: "Expressions avancées — Conditions, projets, durée",
+      title: "Expressions avancées : conditions, projets, durée",
       type: "practice",
       content: [
         {

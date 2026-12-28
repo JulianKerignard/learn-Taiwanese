@@ -12,7 +12,7 @@ export const unit28: CourseUnit = {
 
   sections: [
     {
-      title: "と — la conséquence automatique",
+      title: "と : la conséquence automatique",
       type: "grammar",
       content: [
         {
@@ -60,7 +60,7 @@ export const unit28: CourseUnit = {
       ],
     },
     {
-      title: "ば — l’hypothèse générale",
+      title: "ば : l’hypothèse générale",
       type: "grammar",
       content: [
         {
@@ -105,7 +105,7 @@ export const unit28: CourseUnit = {
       ],
     },
     {
-      title: "たら — la condition ponctuelle, reine de l’oral",
+      title: "たら, la condition ponctuelle, reine de l’oral",
       type: "grammar",
       content: [
         {
@@ -147,7 +147,7 @@ export const unit28: CourseUnit = {
       ],
     },
     {
-      title: "なら — reprendre ce que l’autre vient de dire",
+      title: "なら : reprendre ce que l’autre vient de dire",
       type: "grammar",
       content: [
         {

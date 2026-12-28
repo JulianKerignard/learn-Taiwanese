@@ -3,7 +3,7 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "Le MRT de Taipei — Votre meilleur ami",
+    title: "Le MRT de Taipei, votre meilleur ami",
     type: "theory",
     content: [
       {
@@ -271,7 +271,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Le scooter — Le roi de Taiwan",
+    title: "Le scooter, roi de Taiwan",
     type: "culture",
     content: [
       {

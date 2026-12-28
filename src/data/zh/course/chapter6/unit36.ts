@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit36: CourseUnit = {
   id: "unit-36",
   number: 36,
-  title: "Pratique 3 — Dialogues et jeux de rôle",
+  title: "Pratique 3 : dialogues et jeux de rôle",
   titleNative: "練習三：對話與角色扮演",
   chapter: 6,
   description:

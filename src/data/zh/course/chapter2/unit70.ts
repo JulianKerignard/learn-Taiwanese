@@ -12,7 +12,7 @@ export const unit70: CourseUnit = {
 
   sections: [
     {
-      title: "Grammaire de base — Récapitulatif complet",
+      title: "Grammaire de base : récapitulatif complet",
       type: "practice",
       content: [
         {
@@ -62,7 +62,7 @@ export const unit70: CourseUnit = {
       ],
     },
     {
-      title: "Vocabulaire thématique — Récapitulatif par catégorie",
+      title: "Vocabulaire thématique : récapitulatif par catégorie",
       type: "practice",
       content: [
         {
@@ -108,7 +108,7 @@ export const unit70: CourseUnit = {
       ],
     },
     {
-      title: "Communication pratique — Situations du quotidien",
+      title: "Communication pratique : situations du quotidien",
       type: "practice",
       content: [
         {

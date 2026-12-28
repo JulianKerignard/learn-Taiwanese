@@ -10,13 +10,14 @@ const tight = (text: string) => text.replace(/ (?=[:;?!»])/g, "\u00a0").replace
 
 /**
  * French text with words of the language in it ("La forme en て"): each is set
- * in the edition's hand and tagged with its language.
+ * in the edition's hand and tagged with its language. A word breaks across two
+ * lines only when it is longer than the line.
  */
 export default function Mixed({ children }: { children: string }) {
   const contentLang = useContentLang();
   return tight(children).split(NATIVE).map((part, i) =>
     i % 2 ? (
-      <span key={i} className="chinese" lang={contentLang}>
+      <span key={i} className="chinese break-keep wrap-anywhere" lang={contentLang}>
         {part}
       </span>
     ) : (

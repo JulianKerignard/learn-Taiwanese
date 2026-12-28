@@ -12,7 +12,7 @@ export const unit27: CourseUnit = {
 
   sections: [
     {
-      title: "Enchaîner les événements — 先...然後...最後",
+      title: "Enchaîner les événements : 先...然後...最後",
       type: "grammar",
       content: [
         {
@@ -59,7 +59,7 @@ export const unit27: CourseUnit = {
       ],
     },
     {
-      title: "正在 — En train de",
+      title: "正在 : en train de",
       type: "grammar",
       content: [
         {
@@ -101,7 +101,7 @@ export const unit27: CourseUnit = {
       ],
     },
     {
-      title: "你吃了嗎？ — La salutation secrète",
+      title: "La salutation secrète : 你吃了嗎？",
       type: "culture",
       content: [
         {

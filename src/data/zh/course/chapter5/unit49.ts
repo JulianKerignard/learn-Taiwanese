@@ -12,7 +12,7 @@ export const unit49: CourseUnit = {
 
   sections: [
     {
-      title: "Parler de ses projets — 打算, 希望, 想要",
+      title: "Parler de ses projets : 打算, 希望, 想要",
       type: "grammar",
       content: [
         {
@@ -71,7 +71,7 @@ export const unit49: CourseUnit = {
       ],
     },
     {
-      title: "如果...就... — La condition",
+      title: "如果...就... : la condition",
       type: "grammar",
       content: [
         {

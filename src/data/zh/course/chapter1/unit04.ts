@@ -73,7 +73,7 @@ export const unit04: CourseUnit = {
       ],
     },
     {
-      title: "Votre première conversation — le script",
+      title: "Votre première conversation : le script",
       type: "practice",
       content: [
         {

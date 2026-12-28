@@ -12,7 +12,7 @@ export const unit73: CourseUnit = {
 
   sections: [
     {
-      title: "來 et 去 — vers moi ou loin de moi",
+      title: "來 et 去 : vers moi ou loin de moi",
       type: "grammar",
       content: [
         {

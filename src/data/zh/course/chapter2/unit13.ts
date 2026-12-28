@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit13: CourseUnit = {
   id: "unit-13",
   number: 13,
-  title: "Checkpoint 1 — Révision chapitres 1 et 2",
+  title: "Point d'étape 1 : chapitres 1 et 2",
   titleNative: "檢查站一——第一、二章複習",
   chapter: 2,
   description:

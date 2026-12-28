@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit22: CourseUnit = {
   id: "unit-22",
   number: 22,
-  title: "Checkpoint 2 — Révision chapitres 3 et 4",
+  title: "Point d'étape 2 : chapitres 3 et 4",
   titleNative: "複習測驗二：第三、四章",
   chapter: 4,
   description:
-    "Checkpoint de révision couvrant les concepts complexes des chapitres 3 et 4 : particules aspectuelles, opinions, comparaisons et vocabulaire social.",
+    "Point d'étape : une révision couvrant les concepts complexes des chapitres 3 et 4 : particules aspectuelles, opinions, comparaisons et vocabulaire social.",
   icon: "測",
 
   sections: [

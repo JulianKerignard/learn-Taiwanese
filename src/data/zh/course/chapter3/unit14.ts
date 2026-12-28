@@ -12,7 +12,7 @@ export const unit14: CourseUnit = {
 
   sections: [
     {
-      title: "喜歡, 想, 覺得 — Exprimer ce qu'on aime et pense",
+      title: "喜歡, 想, 覺得 : exprimer ce qu'on aime et pense",
       type: "grammar",
       content: [
         {

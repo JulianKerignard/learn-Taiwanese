@@ -72,7 +72,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les caractères traditionnels — L'art d'écrire",
+    title: "Les caractères traditionnels, un art d'écrire",
     type: "theory",
     content: [
       {
@@ -145,7 +145,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Le système de tons — Ne le négligez pas",
+    title: "Le système de tons : ne le négligez pas",
     type: "grammar",
     content: [
       {
@@ -254,7 +254,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Pinyin et Zhuyin — Vos deux alliés",
+    title: "Pinyin et zhuyin, vos deux alliés",
     type: "theory",
     content: [
       {

@@ -12,7 +12,7 @@ export const unit56: CourseUnit = {
 
   sections: [
     {
-      title: "Les animaux courants — 動物 (dòngwù)",
+      title: "Les animaux courants : 動物 (dòngwù)",
       type: "theory",
       content: [
         {
@@ -65,7 +65,7 @@ export const unit56: CourseUnit = {
       ],
     },
     {
-      title: "Les classificateurs pour les animaux — 隻、條、頭",
+      title: "Les classificateurs pour les animaux : 隻、條、頭",
       type: "grammar",
       content: [
         {

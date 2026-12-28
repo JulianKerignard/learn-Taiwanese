@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit39: CourseUnit = {
   id: "unit-39",
   number: 39,
-  title: "Simulation TOCFL — Test de niveau",
+  title: "Simulation TOCFL : test de niveau",
   titleNative: "TOCFL模擬測驗",
   chapter: 8,
   description:

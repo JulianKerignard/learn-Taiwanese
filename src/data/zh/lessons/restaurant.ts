@@ -68,7 +68,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "La cuisine taiwanaise — Un patrimoine national",
+    title: "La cuisine taiwanaise, un patrimoine national",
     type: "culture",
     content: [
       {
@@ -150,7 +150,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les marchés de nuit — Guide complet",
+    title: "Les marchés de nuit : guide complet",
     type: "culture",
     content: [
       {

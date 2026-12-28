@@ -12,7 +12,7 @@ export const unit61: CourseUnit = {
 
   sections: [
     {
-      title: "Les aliments et boissons du quotidien — 日常食物與飲料 (rìcháng shíwù yǔ yǐnliào)",
+      title: "Les aliments et boissons du quotidien : 日常食物與飲料 (rìcháng shíwù yǔ yǐnliào)",
       type: "theory",
       content: [
         {
@@ -68,7 +68,7 @@ export const unit61: CourseUnit = {
       ],
     },
     {
-      title: "Commander et exprimer les quantités — 要/想要, 一點/很多",
+      title: "Commander et exprimer les quantités : 要/想要, 一點/很多",
       type: "grammar",
       content: [
         {

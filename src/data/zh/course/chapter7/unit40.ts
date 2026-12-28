@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit40: CourseUnit = {
   id: "unit-40",
   number: 40,
-  title: "Examen final — Certification",
+  title: "Examen final : certification",
   titleNative: "期末考試——結業認證",
   chapter: 8,
   description:

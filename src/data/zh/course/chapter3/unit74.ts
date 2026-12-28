@@ -12,7 +12,7 @@ export const unit74: CourseUnit = {
 
   sections: [
     {
-      title: "從...到 — d'un point à un autre",
+      title: "從...到 : d'un point à un autre",
       type: "grammar",
       content: [
         {

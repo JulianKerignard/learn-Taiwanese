@@ -12,7 +12,7 @@ export const unit52: CourseUnit = {
 
   sections: [
     {
-      title: "Les couleurs — 顏色 (yánsè)",
+      title: "Les couleurs : 顏色 (yánsè)",
       type: "theory",
       content: [
         {
@@ -57,7 +57,7 @@ export const unit52: CourseUnit = {
       ],
     },
     {
-      title: "Les adjectifs et les intensifieurs — 很/太/真 + adjectif",
+      title: "Les adjectifs et les intensifieurs : 很/太/真 + adjectif",
       type: "grammar",
       content: [
         {

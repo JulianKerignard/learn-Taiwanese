@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit47: CourseUnit = {
   id: "unit-47",
   number: 47,
-  title: "Révision HSK 1 — Bilan complet",
+  title: "Révision HSK 1 : bilan complet",
   titleNative: "HSK一級總複習",
   chapter: 2,
   description:
@@ -12,7 +12,7 @@ export const unit47: CourseUnit = {
 
   sections: [
     {
-      title: "Prononciation et tons — Récapitulatif",
+      title: "Prononciation et tons : récapitulatif",
       type: "practice",
       content: [
         {
@@ -46,7 +46,7 @@ export const unit47: CourseUnit = {
       ],
     },
     {
-      title: "Grammaire essentielle — 是/有/在, 嗎/呢, classificateurs",
+      title: "Grammaire essentielle : 是/有/在, 嗎/呢, classificateurs",
       type: "practice",
       content: [
         {
@@ -100,7 +100,7 @@ export const unit47: CourseUnit = {
       ],
     },
     {
-      title: "Vocabulaire de survie — Directions, nourriture, transport",
+      title: "Vocabulaire de survie : directions, nourriture, transport",
       type: "practice",
       content: [
         {

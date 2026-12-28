@@ -12,7 +12,7 @@ export const unit71: CourseUnit = {
 
   sections: [
     {
-      title: "Compréhension orale — Écouter et comprendre",
+      title: "Compréhension orale : écouter et comprendre",
       type: "practice",
       content: [
         {
@@ -51,7 +51,7 @@ export const unit71: CourseUnit = {
       ],
     },
     {
-      title: "Compréhension écrite — Lire et analyser",
+      title: "Compréhension écrite : lire et analyser",
       type: "practice",
       content: [
         {
@@ -90,7 +90,7 @@ export const unit71: CourseUnit = {
       ],
     },
     {
-      title: "Production — Construire et exprimer",
+      title: "Production : construire et exprimer",
       type: "practice",
       content: [
         {

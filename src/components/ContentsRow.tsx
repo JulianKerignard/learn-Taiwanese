@@ -54,7 +54,7 @@ export default function ContentsRow({
           <Mixed>{title}</Mixed>
         </Heading>
         {native && (
-          <span className="chinese mt-0.5 block text-base leading-snug text-soft" lang={contentLang}>
+          <span className="chinese mt-0.5 block text-base leading-snug break-keep wrap-anywhere text-soft" lang={contentLang}>
             {native}
           </span>
         )}
