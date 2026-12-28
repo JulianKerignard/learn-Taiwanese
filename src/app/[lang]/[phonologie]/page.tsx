@@ -13,8 +13,8 @@ import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
  *
  * The segment is dynamic because each edition keeps its own slug
  * (LANG.phonology.slug: /taiwan/tones, /japon/accent). Those are the URLs the
- * Navbar and the language switcher build, and /taiwan/tones is a public URL the
- * merge must not move. `dynamicParams = false` limits the segment to the two
+ * navigation and the edition tabs build, and /taiwan/tones is a public URL that
+ * must not move. `dynamicParams = false` limits the segment to the two
  * pairs below, so it never acts as a catch-all.
  */
 export const dynamicParams = false;

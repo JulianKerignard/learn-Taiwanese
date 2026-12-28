@@ -140,7 +140,6 @@ function Ask({
               return byEar ? (
                 <DrawnChoice key={id} {...choice}>
                   <ToneStaff tones={pairTones(option.pair)} across={3.5} weight={4} className="max-w-32" />
-                  <span className="sr-only">{pairName(option.pair)}</span>
                 </DrawnChoice>
               ) : (
                 <Choice

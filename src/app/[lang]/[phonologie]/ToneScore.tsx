@@ -66,7 +66,6 @@ export default function ToneScore({ pairs, onPairs }: { pairs: number; onPairs: 
                   </span>
                 </span>
                 <p className="p-1.5 leading-tight md:p-3">
-                  <span className="sr-only">{toneName(tone)}, </span>
                   <span className="block font-semibold md:text-xl">{pinyin}</span>
                   <span className="text-xs md:text-base">{french}</span>
                 </p>

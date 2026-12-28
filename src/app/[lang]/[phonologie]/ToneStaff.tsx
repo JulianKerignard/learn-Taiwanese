@@ -1,5 +1,6 @@
 import { Fragment, type CSSProperties } from "react";
 import { cn } from "@/lib/cn";
+import { toneName } from "./tones";
 
 /* Tones drawn on the five levels of the textbooks, 5 the top of the voice and 1
    the bottom. One level is ten units, with half a level above and under. */
@@ -9,6 +10,9 @@ const HEIGHT = 5 * STEP;
 const y = (level: number) => (5.5 - level) * STEP;
 
 const STROKES = ["stroke-tone-neutral", "stroke-tone-1", "stroke-tone-2", "stroke-tone-3", "stroke-tone-4"];
+
+/** Before another third tone, a third tone is said as a second. */
+const rises = (tones: number[], i: number) => tones[i] === 3 && tones[i + 1] === 3;
 
 /** Where a neutral syllable falls: it takes its height from the tone before it. */
 const NEUTRAL_AFTER: Record<number, number> = { 1: 2, 2: 3, 3: 4, 4: 1 };
@@ -32,11 +36,23 @@ function contour(tone: number, w: number, low: boolean): string {
   }
 }
 
+const SHAPES = ["", "haut et plat", "montant", "descendant puis montant", "tombant"];
+const HEIGHTS = ["", "tout en bas", "en bas", "à mi-hauteur", "en haut"];
+
+/** What is drawn, in words: "3e ton resté en bas, puis ton neutre en haut". */
+function describe(tones: number[], written?: boolean): string {
+  return tones
+    .map((tone, i) => {
+      if (tone === 0) return `${toneName(0)} ${HEIGHTS[i ? NEUTRAL_AFTER[tones[i - 1]] : 3]}`;
+      if (tone !== 3 || written || i === tones.length - 1) return `${toneName(tone)} ${SHAPES[tone]}`;
+      return rises(tones, i) ? "3e ton dit comme un 2e, montant" : "3e ton resté en bas";
+    })
+    .join(", puis ");
+}
+
 /**
  * The melody of a word, one column per syllable. Two third tones are drawn as
  * they are said, the first one rising, over the dotted trace of what is written.
- *
- * Always aria-hidden: the caller names it with toneName().
  */
 export default function ToneStaff({
   tones,
@@ -67,7 +83,6 @@ export default function ToneStaff({
   className?: string;
 }) {
   const w = across * STEP;
-  const sandhi = !written && tones[0] === 3 && tones[1] === 3;
   return (
     <svg
       viewBox={`0 0 ${w * tones.length} ${HEIGHT}`}
@@ -75,11 +90,12 @@ export default function ToneStaff({
       fill="none"
       strokeLinecap="round"
       strokeLinejoin="round"
-      aria-hidden="true"
+      role="img"
+      aria-label={blank ? "mélodie à trouver" : describe(tones, written)}
     >
       {lines && <StaffLines width={w * tones.length} column={w} />}
       {!blank && tones.map((tone, i) => {
-        const said = sandhi && i === 0 ? 2 : tone;
+        const said = !written && rises(tones, i) ? 2 : tone;
         const stroke = plain ? "stroke-current" : STROKES[said];
         return (
           <g key={i} transform={`translate(${i * w} 0)`} strokeWidth={weight} className={stroke}>
