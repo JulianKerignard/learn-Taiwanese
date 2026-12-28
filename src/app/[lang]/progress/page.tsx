@@ -1,32 +1,56 @@
-import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ProgressContent, { type LessonRow } from "./ProgressContent";
-import { lessonsData } from "@/data/server";
-import { getLanguage } from "@/lib/language";
+import ProgressContent, { type SampleWord } from "./ProgressContent";
+import type { Course } from "./Subjects";
+import { courseData, kanaData, kanjiData, lessonsData, phonologyData, readingsData, testsData } from "@/data/server";
+import { pathOrder } from "@/data/meta";
+import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const language = getLanguage((await params).lang);
-  return language ? { title: `Progression — ${language.name}` } : {};
+export function generateStaticParams() {
+  return LANGUAGE_SEGMENTS.map((lang) => ({ lang }));
 }
 
-export default async function ProgressPage({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}) {
-  const { lang } = await params;
-  const language = getLanguage(lang);
+export const metadata = { title: "Progression" };
+
+/** What the settings show an annotation on: the first word written with two characters. */
+const TWO_CHARACTERS = /^[\u4e00-\u9fff]{2}$/;
+
+export default async function ProgressPage({ params }: { params: Promise<{ lang: string }> }) {
+  const language = getLanguage((await params).lang);
   if (!language) notFound();
+  const { code } = language;
 
-  // The checklist needs one icon and one title per lesson. Resolving the corpus
-  // here and passing those two fields down keeps the lesson modules — vocabulary,
-  // phrases, quizzes, for both editions — out of the browser bundle.
-  const { lessons } = await lessonsData(language.code);
-  const rows: LessonRow[] = lessons.map(({ id, title, icon }) => ({ id, title, icon }));
+  // A report only counts: what crosses to the browser is ids and characters,
+  // never a corpus.
+  const [{ getUnitById }, { lessons }, { gradedTexts }, { mockTests }, phonology, kanaCourse, kanjiCourse] =
+    await Promise.all([
+      courseData(code),
+      lessonsData(code),
+      readingsData(code),
+      testsData(code),
+      phonologyData(code),
+      kanaData(code),
+      kanjiData(code),
+    ]);
 
-  return <ProgressContent lang={language.segment} lessons={rows} />;
+  const basic = (script: string) =>
+    kanaCourse?.kana.filter((sign) => sign.script === script && sign.group === "basic").map((sign) => sign.id) ?? [];
+
+  const course: Course = {
+    hiragana: basic("hiragana"),
+    katakana: basic("katakana"),
+    kanji: kanjiCourse?.kanji.length ?? 0,
+    tonePairs: phonology.kind === "tones" ? phonology.tonePairs.length : 0,
+    themes: lessons.map(({ id, icon }) => ({ id, glyph: icon })),
+    texts: gradedTexts.map(({ id }) => id),
+    tests: mockTests.map(({ id, level }) => ({ id, level })),
+  };
+
+  const word = pathOrder(code)
+    .flatMap((id) => getUnitById(id)?.vocabulary ?? [])
+    .find(({ term }) => TWO_CHARACTERS.test(term));
+  const sample: SampleWord | null = word
+    ? { term: word.term, reading: word.reading, romanization: word.romanization, segments: word.segments }
+    : null;
+
+  return <ProgressContent lang={language.segment} course={course} sample={sample} />;
 }
