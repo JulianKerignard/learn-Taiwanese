@@ -20,7 +20,7 @@ export default function FactIndex({
   onOpen: (id: string) => void;
 }) {
   return (
-    <ul className="ruled">
+    <ul className="ruled" aria-label="Rubriques">
       {categories.map(({ key, label }) => {
         const inside = facts.filter((fact) => fact.category === key);
         const open = key === category;

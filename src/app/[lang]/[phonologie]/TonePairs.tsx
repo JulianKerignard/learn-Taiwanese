@@ -92,7 +92,7 @@ function PairCell({
   onOpen: (pairId: string) => void;
 }) {
   const done = isAcquired(progress);
-  const state = done ? "acquise" : progress ? `${progress.correct} bonnes réponses sur ${progress.total}` : "pas encore travaillée";
+  const state = done ? "acquise" : progress ? `${progress.correct} / ${progress.total} bonnes réponses` : "pas encore travaillée";
   return (
     <button
       type="button"

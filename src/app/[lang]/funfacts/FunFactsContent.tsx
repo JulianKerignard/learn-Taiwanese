@@ -38,8 +38,8 @@ export interface FunFactCategoryView {
 function today(facts: readonly FunFactView[]) {
   const now = new Date();
   const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000;
-  const date = now.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
-  return { fact: facts[(day * 1009) % facts.length], date: date.replace(/\b1 /, "1er ") };
+  const date = now.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/\b1 /, "1er ");
+  return { fact: facts[(day * 1009) % facts.length], date: date[0].toUpperCase() + date.slice(1) };
 }
 
 /** An almanac: the page of the day, then any other. */
@@ -70,12 +70,13 @@ export default function FunFactsContent({
     window.scrollTo(0, position);
   }
 
+  /** Any of those not read yet. Once all are, the one read the longest ago. */
   function another() {
     const pool = funFacts.filter((f) => f.id !== fact.id && (!category || f.category === category));
-    const unread = pool.filter((f) => !read.includes(f.id));
-    // All read: they start again.
-    const from = unread.length ? unread : pool;
-    show(from[Math.floor(Math.random() * from.length)].id);
+    const lastRead = (f: FunFactView) => read.lastIndexOf(f.id);
+    const oldest = Math.min(...pool.map(lastRead));
+    const next = pool.filter((f) => lastRead(f) === oldest);
+    show(next[Math.floor(Math.random() * next.length)].id);
   }
 
   return (
@@ -84,7 +85,23 @@ export default function FunFactsContent({
         <p>Une par jour, ou les {funFacts.length} d’affilée.</p>
       </PageHead>
       <div className="page grid gap-x-12 gap-y-10 max-md:pb-40 md:grid-cols-[17rem_1fr]">
-        <div className="flex flex-col gap-8 max-md:order-last">
+        {/* The prerender knows neither the day nor the address: it only holds the place. */}
+        <article ref={page} tabIndex={-1} className={cn("min-w-0 focus-visible:outline-none", !ready && "invisible")}>
+          <p className="mb-6 flex justify-between gap-4 border-b border-rule pb-2 text-sm text-soft">
+            <span>{categories.find((c) => c.key === fact.category)?.label}</span>
+            <span className="tabular-nums">
+              {fact === ofTheDay ? date : `${funFacts.indexOf(fact) + 1} / ${funFacts.length}`}
+            </span>
+          </p>
+          {fact.native && <FactWord key={fact.id} lang={lang} native={fact.native} romanization={fact.romanization} />}
+          <h2 className="mt-6 max-w-[32ch] text-2xl text-balance md:text-3xl">
+            <Mixed>{fact.title}</Mixed>
+          </h2>
+          <p className="mt-4 max-w-[60ch] md:text-lg md:leading-relaxed">
+            <Mixed>{fact.text}</Mixed>
+          </p>
+        </article>
+        <div className="flex flex-col gap-8 md:order-first">
           <Thumb>
             <button type="button" onClick={another} className="btn-primary w-full">
               {category ? "Une autre de cette rubrique" : "Une autre anecdote"}
@@ -102,22 +119,6 @@ export default function FunFactsContent({
             }}
           />
         </div>
-        {/* The prerender knows neither the day nor the address: it only holds the place. */}
-        <article ref={page} tabIndex={-1} className={cn("min-w-0 focus-visible:outline-none", !ready && "invisible")}>
-          <p className="mb-6 flex justify-between gap-4 border-b border-rule pb-2 text-sm text-soft">
-            <span>{categories.find((c) => c.key === fact.category)?.label}</span>
-            <span className="tabular-nums">
-              {fact === ofTheDay ? `L’anecdote du ${date}` : `${funFacts.indexOf(fact) + 1} / ${funFacts.length}`}
-            </span>
-          </p>
-          {fact.native && <FactWord lang={lang} native={fact.native} romanization={fact.romanization} />}
-          <h2 className="mt-6 max-w-[26ch] text-2xl text-balance md:text-3xl">
-            <Mixed>{fact.title}</Mixed>
-          </h2>
-          <p className="mt-4 max-w-[60ch] md:text-lg md:leading-relaxed">
-            <Mixed>{fact.text}</Mixed>
-          </p>
-        </article>
         <p role="status" className="sr-only">
           {read.length > 0 && fact.title}
         </p>

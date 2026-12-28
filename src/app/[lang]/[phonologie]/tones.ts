@@ -39,8 +39,6 @@ export function recordAnswer(pairId: string, right: boolean): ToneProgress {
 
 export const ACQUIRED = { answers: 3, rate: 80 };
 
-export const successRate = ({ correct, total }: PairProgress) => Math.round((correct / total) * 100);
-
 export const isAcquired = (p: PairProgress | undefined) =>
   !!p && p.correct >= ACQUIRED.answers && p.correct / p.total >= ACQUIRED.rate / 100;
 
