@@ -30,7 +30,8 @@ export async function generateMetadata({
 }) {
   const { lang, phonologie } = await params;
   const language = getLanguage(lang);
-  return phonologie === language?.phonology.slug ? { title: language.phonology.label } : {};
+  if (phonologie !== language?.phonology.slug) notFound();
+  return { title: language.phonology.label };
 }
 
 export default async function PhonologyPage({

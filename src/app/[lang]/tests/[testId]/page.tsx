@@ -22,10 +22,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang, testId } = await params;
   const language = getLanguage(lang);
-  if (!language) return {};
-  const { getTestById } = await testsData(language.code);
-  const test = getTestById(testId);
-  return test ? { title: `${levelName(language, test.level)}, test blanc`, description: test.description } : {};
+  const test = language && (await testsData(language.code)).getTestById(testId);
+  if (!test) notFound();
+  return { title: `${levelName(language, test.level)}, test blanc`, description: test.description };
 }
 
 export default async function TestRoute({

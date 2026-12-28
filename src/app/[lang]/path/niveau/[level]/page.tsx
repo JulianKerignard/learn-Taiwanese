@@ -20,7 +20,8 @@ export async function generateMetadata({
   const { lang, level } = await params;
   const language = getLanguage(lang);
   const found = language && courseMeta(language.code).levels.find((l) => l.slug === level);
-  return found ? { title: found.title, description: found.description } : {};
+  if (!found) notFound();
+  return { title: found.title, description: found.description };
 }
 
 export default async function LevelPage({

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 /**
@@ -5,6 +6,10 @@ import { notFound } from "next/navigation";
  * be the page of the whole site; from here, `not-found.tsx` answers for the
  * edition, with its navigation.
  */
+export function generateMetadata(): Metadata {
+  notFound();
+}
+
 export default function Missing() {
   notFound();
 }
