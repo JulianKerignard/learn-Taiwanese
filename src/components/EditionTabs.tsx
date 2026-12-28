@@ -65,7 +65,6 @@ export default function EditionTabs({ lang }: { lang: LanguageSegment }) {
             href={active ? langHref(segment) : swapSegment(pathname, segment)}
             data-edition={edition.code}
             aria-current={active ? "true" : undefined}
-            aria-label={active ? `${edition.name}, accueil` : `Passer au ${edition.name.toLowerCase()}`}
             className={cn(
               "flex min-h-11 items-center gap-1.5 rounded-t-md px-3 text-sm font-semibold transition-colors",
               active ? "bg-spot text-white" : "text-soft hover:bg-wash hover:text-spot-ink"
@@ -74,7 +73,11 @@ export default function EditionTabs({ lang }: { lang: LanguageSegment }) {
             <span aria-hidden="true" className="chinese text-xl leading-none">
               {edition.glyph}
             </span>
-            {edition.shortName}
+            <span>
+              {!active && <span className="sr-only">Passer au </span>}
+              {edition.shortName}
+              {active && <span className="sr-only">, accueil</span>}
+            </span>
           </IntentLink>
         );
       })}

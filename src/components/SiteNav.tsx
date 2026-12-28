@@ -26,7 +26,7 @@ export function TopBar({ lang }: { lang: LanguageSegment }) {
 
   return (
     <header className={cn("top-bar relative z-50 bg-white", isSitting(lang, pathname) ? "max-lg:hidden" : "lg:sticky lg:top-0")}>
-      <div className="mx-auto flex h-14 max-w-[calc(70rem+2*var(--gutter))] items-center gap-6 pr-(--gutter) pl-[calc(var(--gutter)-0.75rem)] md:pl-(--gutter)">
+      <div className="mx-auto flex h-14 max-w-[calc(70rem+2*var(--gutter))] items-center gap-3 pr-(--gutter) lg:gap-6 pl-[calc(var(--gutter)-0.75rem)] md:pl-(--gutter)">
         <EditionTabs lang={lang} />
         <nav aria-label="Navigation principale" className="hidden flex-1 items-center gap-5 self-end pl-4 lg:flex">
           {families(lang).map((family) => (
@@ -53,7 +53,7 @@ export function TopBar({ lang }: { lang: LanguageSegment }) {
             </IntentLink>
           ))}
         </nav>
-        <div className="ml-auto flex min-h-11 items-center self-end">
+        <div className="ml-auto flex min-h-11 min-w-0 items-center self-end">
           <Account lang={lang} />
         </div>
       </div>

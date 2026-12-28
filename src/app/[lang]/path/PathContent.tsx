@@ -121,7 +121,7 @@ function LevelTab({
       <span className={cn("block text-xl leading-none font-extrabold [font-stretch:88%] md:text-3xl", !active && "text-soft group-hover:text-ink")}>
         {levelShortName(language, level.level)}
       </span>
-      <Tally value={done} max={ids.length} label="" className="mt-3 max-md:hidden" />
+      <Tally value={done} max={ids.length} className="mt-3 max-md:hidden" />
       <span className="mt-2 block text-sm text-soft tabular-nums">
         {done > 0 ? `${done} / ${ids.length}` : ids.length > 0 ? `${ids.length} unités` : "bientôt"}
       </span>

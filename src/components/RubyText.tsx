@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/cn";
+import { pinyinSyllables } from "@/lib/pinyin";
 import { useContentLang } from "./ContentLanguage";
 import { SideReading } from "./Squares";
 import type { Segment } from "@/types";
@@ -29,15 +30,14 @@ const HAN = /[\u4e00-\u9fff\u3400-\u4dbf]/;
 /** Punctuation that may not start a line: kept with the character before it. */
 const CLOSING = /[，。！？、；：」』）…]/;
 
-/**
- * Splits a reading into syllables aligned with Chinese characters.
- * Pinyin and reading are both whitespace-separated, one syllable per term.
- */
+/** Gives each Chinese character its syllable. Zhuyin always separates them; pinyin is written by words. */
 function alignReadingToChars(native: string, reading: string): { char: string; reading: string; closing: string }[] {
-  const syllables = reading
-    .replace(/[，。！？、；：""''（）…—]/g, "")
-    .split(/[\s]+/)
-    .filter(Boolean);
+  const syllables =
+    pinyinSyllables(native, reading) ??
+    reading
+      .replace(/[，。！？、；：""''（）…—]/g, "")
+      .split(/[\s]+/)
+      .filter(Boolean);
 
   const result: { char: string; reading: string; closing: string }[] = [];
   let next = 0;

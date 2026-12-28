@@ -420,6 +420,7 @@ function Copy({
                         romanization={card.romanization}
                         segments={usesFurigana(language) ? cardSegments(card) : null}
                         showReading
+                        readingSize="sm"
                       />
                     </span>
                     <span className="block">{card.back}</span>

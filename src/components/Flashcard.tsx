@@ -205,7 +205,7 @@ interface ChoiceModeProps {
   children: ReactNode;
 }
 
-function ListeningMode({ card, distractors, onAnswer, children }: ChoiceModeProps & { card: SM2Card }) {
+function ListeningMode({ card, displayMode, distractors, answered, onAnswer, children }: Omit<ModeProps, "furigana"> & ChoiceModeProps) {
   const contentLang = useContentLang();
   const [options] = useState(() => buildOptions(card.front, distractors.map((d) => d.front), "?"));
   const [played, setPlayed] = useState(false);
@@ -231,19 +231,30 @@ function ListeningMode({ card, distractors, onAnswer, children }: ChoiceModeProp
         )
       }
     >
-      <button
-        type="button"
-        data-reveal=""
-        onClick={play}
-        aria-label={played ? "Réécouter le mot" : "Écouter le mot"}
-        className={cn(
-          "grid size-36 cursor-pointer place-items-center rounded-md transition-colors",
-          played ? "text-spot ring-[1.5px] ring-spot ring-inset hover:bg-wash" : "bg-spot text-white hover:bg-spot-ink"
-        )}
-      >
-        <Speaker playing={playing} className="size-16" />
-      </button>
-      {!played && <p className="text-soft">Appuie pour écouter.</p>}
+      <div className="flex items-center gap-5">
+        <button
+          type="button"
+          data-reveal=""
+          onClick={play}
+          aria-label={played ? "Réécouter le mot" : "Écouter le mot"}
+          className={cn(
+            "grid size-36 shrink-0 cursor-pointer place-items-center rounded-md transition-colors",
+            played ? "text-spot ring-[1.5px] ring-spot ring-inset hover:bg-wash" : "bg-spot text-white hover:bg-spot-ink"
+          )}
+        >
+          <Speaker playing={playing} className="size-16" />
+        </button>
+        {/* Beside the speaker, so that the answer pushes nothing down. */}
+        <div className="min-w-0 flex-1">
+          {!played && <p className="text-soft">Appuie pour écouter.</p>}
+          {answered && (
+            <>
+              <p className="text-xl leading-tight font-bold wrap-break-word md:text-2xl">{card.back}</p>
+              <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="mt-1.5 block" />
+            </>
+          )}
+        </div>
+      </div>
       {/* Without sound the card cannot be answered: read what it would have said. */}
       {silent && (
         <p role="alert">
@@ -443,7 +454,7 @@ function FlashcardView({ card, mode, onGrade, furigana = false, distractors = []
       );
     case "listening":
       return (
-        <ListeningMode card={card} distractors={others} answered={answered} onAnswer={setCorrect}>
+        <ListeningMode card={card} displayMode={displayMode} distractors={others} answered={answered} onAnswer={setCorrect}>
           {grades}
         </ListeningMode>
       );

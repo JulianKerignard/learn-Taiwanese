@@ -49,6 +49,9 @@
   --text-4xl: 3.25rem;
   --text-4xl--line-height: 1.02;
 
+  /* Where the six sections and a name fit in the top bar. Under it, the tab bar. */
+  --breakpoint-lg: 74rem;
+
   /* Paper is cut square. */
   --radius-sm: 2px;
   --radius-md: 3px;
@@ -116,7 +119,7 @@
   }
 
   :root:not([data-sitting]):has(.tab-bar) {
-    @media (width < 64rem) {
+    @media (width < theme(--breakpoint-lg)) {
       --bar: calc(4rem + env(safe-area-inset-bottom));
     }
   }
@@ -149,8 +152,10 @@
     -webkit-text-stroke: var(--pen-stroke) currentColor;
   }
 
-  /* Inherited as a length: a reading would take the outline of its character. */
+  /* Pinyin or rōmaji over a character: printed, not written. */
   rt:not(.chinese) {
+    font-family: var(--font-sans);
+    font-weight: 400;
     -webkit-text-stroke-width: 0;
   }
 
@@ -184,7 +189,7 @@
     display: none;
   }
 
-  @media (width < 64rem) {
+  @media (width < theme(--breakpoint-lg)) {
     :root[data-sitting] .top-bar {
       display: none;
     }
@@ -315,6 +320,11 @@
     justify-items: center;
     padding-inline: 4% 3%;
     font-size: calc(var(--cell) * 0.66) !important;
+  }
+
+  /* A sheet's last column ends at the edge of a phone's screen. */
+  .squares-bare > .square-read {
+    padding-inline: 1% 8%;
   }
 
   /* ── Readings ─────────────────────────────────────────────── */

@@ -7,12 +7,14 @@ Application web pour apprendre le **mandarin taïwanais** ou le **japonais**, co
 | Mandarin taïwanais | **[juliankerignard.fr/taiwan](https://juliankerignard.fr/taiwan)** | HSK |
 | Japonais | **[juliankerignard.fr/japon](https://juliankerignard.fr/japon)** | JLPT |
 
+L'interface est dessinée comme un **cahier d'exercices** : des carreaux d'écriture, une encre par édition (bleue pour le japonais, verte pour le mandarin), un stylo rouge qui ne sert qu'à corriger. Les règles sont dans [`DESIGN.md`](DESIGN.md).
+
 ## Fonctionnalités
 
 Tout ce qui suit existe dans les deux éditions, sauf mention contraire.
 
 ### Apprendre à lire les kana (japonais)
-- Cours dédié à `/japon/kana`, premier lien du menu et première carte de l'accueil tant que les hiragana de base ne sont pas maîtrisés
+- Cours dédié à `/japon/kana`, proposé en premier sur l'accueil tant que les hiragana de base ne sont pas maîtrisés
 - **Séance du jour** (onglet par défaut) : objectif de 15 ou 30 minutes ; les signes dont la révision est due passent d'abord (intervalles de 1, 2, 4, 7 puis 14 jours), puis les leçons suivantes dans l'ordre de l'alphabet (freinées quand plus de 40 signes attendent), une consolidation qui remplit le temps et quelques mots à lire ; série de jours consécutifs et historique de la semaine, synchronisés avec le compte
 - Tableau interactif des hiragana et katakana : 46 signes de base, 25 avec (han)dakuten, 33 sons contractés (yōon), les combinaisons du katakana pour les sons étrangers (ファ, ティ…), っ et ー
 - Parcours leçon par leçon : chaque leçon présente quelques signes avec un moyen mnémotechnique et l'audio, puis un quiz
@@ -22,7 +24,7 @@ Tout ce qui suit existe dans les deux éditions, sauf mention contraire.
 - Une fois 40 des 46 hiragana de base maîtrisés, le rōmaji disparaît des cartes de révision au profit des kana (désactivable dans les réglages de la page Progression) ; les kanji des cartes portent leurs furigana
 
 ### Apprendre les kanji (japonais)
-- Cours dédié à `/japon/kanji`, juste après les kana dans le menu ; le cours de kana le propose dès que les hiragana sont presque tous maîtrisés
+- Cours dédié à `/japon/kanji`, juste après les kana ; le cours de kana le propose dès que les hiragana sont presque tous maîtrisés
 - Les leçons suivent le parcours : chaque unité apporte ses kanji nouveaux (une leçon par unité), puis ceux des leçons thématiques et des lectures graduées
 - Pour chaque kanji : sens, lectures on et kun, nombre de traits, niveau JLPT, moyen mnémotechnique pour les plus fréquents et jusqu'à quatre mots du cours avec furigana et audio
 - Quiz en trois formes : kanji → sens, lecture d'un mot, mot → kanji manquant
@@ -38,6 +40,7 @@ Tout ce qui suit existe dans les deux éditions, sauf mention contraire.
 - **HSK 1** : 40 questions (écoute + lecture), 40 minutes
 - **HSK 2** : 60 questions (écoute + lecture), 55 minutes
 - **JLPT N5** : 68 questions, 90 minutes
+- **JLPT N4** : 72 questions, 115 minutes
 - Compte à rebours, navigation libre, résultats par section
 
 ### Révision intelligente (FSRS)
@@ -68,12 +71,10 @@ Tout ce qui suit existe dans les deux éditions, sauf mention contraire.
 ### Gamification
 - XP par révision, niveaux (100 × N XP par niveau, jusqu'au niveau 60)
 - Série quotidienne avec multiplicateurs (×1,5 dès 7 jours, ×2 dès 30 jours)
-- 14 succès à débloquer
+- Une carte de tampons, un par jour d'étude, et 14 succès à débloquer
 
 ### Leçons thématiques
-Leçons indépendantes du parcours, chacune avec vocabulaire, phrases, quiz et notes culturelles.
-- **Mandarin** (10) : bases, survie, restaurant, transport, shopping, logement, social, travail, santé, culture
-- **Japonais** (6) : bases, survie, restaurant, transport, social, culture
+Dix leçons par édition, indépendantes du parcours, chacune avec vocabulaire, phrases, quiz et notes culturelles : bases, survie, restaurant, transport, achats, logement, vie sociale, travail, santé, culture.
 
 ### Comptes et synchronisation
 La progression vit dans le `localStorage` du navigateur. Se connecter (nom d'utilisateur seul, sans mot de passe) permet de la synchroniser entre appareils. Il n'y a pas de secret par compte : quiconque connaît un nom d'utilisateur peut s'y connecter. Aucune donnée sensible ne doit donc être synchronisée. Voir `CLAUDE.md` pour le modèle de menace.
@@ -156,6 +157,7 @@ src/
 │       └── tone-pairs.ts / pitch-accent.ts
 ├── lib/
 │   ├── language.ts           # Registre des éditions (URL, voix, niveaux, phonologie)
+│   ├── sections.ts           # Rubriques de la navigation, pages « séance » sans barre
 │   ├── fsrs.ts               # Répétition espacée et composition des sessions
 │   ├── storage.ts            # localStorage, clés préfixées par édition
 │   ├── use-client-state.ts   # État initialisé côté navigateur après l'hydratation
@@ -190,11 +192,11 @@ Les composants client n'importent jamais `@/data/<lang>/course` (le catalogue co
 | Niveau  | Unités | Vocabulaire |
 |---------|--------|-------------|
 | JLPT N5 | 20     | 297 mots    |
-| JLPT N4 | 12     | 186 mots    |
+| JLPT N4 | 20     | 305 mots    |
 | JLPT N3 | 9      | 151 mots    |
 | JLPT N2 | 3      | 54 mots     |
 
-**44 unités en 8 chapitres, 846 entrées au dictionnaire, 6 leçons, 9 textes de lecture, 1 examen blanc (68 questions)**
+**52 unités en 8 chapitres, 1 000 entrées au dictionnaire, 10 leçons, 9 textes de lecture, 2 examens blancs (140 questions)**
 
 ## Audio
 

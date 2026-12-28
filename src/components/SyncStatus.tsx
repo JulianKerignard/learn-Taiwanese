@@ -24,8 +24,9 @@ export default function SyncStatus() {
     <span
       role="status"
       aria-live="polite"
+      data-failed={failed || undefined}
       title={failed ? (state.message ?? "La progression n'est plus sauvegardée sur le serveur") : label}
-      className={cn("flex items-center text-xs", failed ? "font-bold text-pen" : "text-ok")}
+      className={cn("flex items-center text-xs", failed ? "text-right font-bold text-pen sm:whitespace-nowrap" : "shrink-0 text-ok")}
     >
       {failed ? label : <span className="sr-only">{label}</span>}
       {!failed && <Tick className={cn("size-4", state.status === "syncing" && "animate-pulse opacity-50")} />}
