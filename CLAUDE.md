@@ -117,12 +117,14 @@ page's first step and the first row of the course path. Never test for Japanese 
   read. The plan is frozen at start; each step's questions are built as it begins. Days are
   stored under `KEYS.kanaDaily` (`KanaDaily`: goal + per-day seconds/answers/learned/done),
   synced as `kana_daily` (days unioned, max per field); `dailyStreak()` counts finished days
-  ending today or yesterday. Finishing a session also calls `updateStreak()` and
-  `addStudyTime()`.
+  ending today or yesterday. Finishing a session also calls `stampDay()` and
+  `addStudyTime()`. A session left halfway is kept under `KEYS.kanaSession` until the evening
+  (never synced): `pausedSession()` finds it again, and the home page offers it.
 - **Shared pieces**: `src/components/signs/` holds what the kana and the kanji courses have in
   common: the sign whose ink follows its mastery (`Ink.tsx`), the quiz, the drill, the marked
   copy, the lesson rows. A sitting is a view of the page, named in the URL's hash
-  (`useHashView()`): Back leaves the sitting, not the page.
+  (`useHashView()`): Back leaves the sitting, not the page. An open sign has its own history entry
+  (`useSheetSign.ts`), outside the URL.
 - **Rōmaji** is wāpuro-style Hepburn without macrons (コーヒー "koohii"), and the converter in
   `src/lib/kana.ts` is the grader. `npm run validate` (ja) recomputes every sign's and word's
   rōmaji with it, checks the table counts (46 basic, 25 dakuten, 33 yōon per script), that
@@ -144,7 +146,7 @@ only for editions that have it), the "Kanji" tab right after Kana, and the kana 
   standalone lessons and graded readings write ("Hors parcours"). Adding vocabulary to a unit
   can therefore move a kanji between lessons; the progress, keyed by the character, survives.
 - **The server page** (`src/app/[lang]/kanji/page.tsx`) derives the lessons and up to four
-  example words per kanji (`examplesFor()`, course words first), and sends each word once with
+  example words per kanji (`examplesFor()`, in the order of the path), and sends each word once with
   its furigana `segments`; kanji reference words by index. The client never sees a corpus.
 - **Mastery** reuses the kana Leitner boxes (`nextBox`, `MASTERED_BOX`) under
   `KEYS.kanjiProgress`, keyed by the character, synced as `kanji_progress`. The recommended
@@ -153,6 +155,14 @@ only for editions that have it), the "Kanji" tab right after Kana, and the kana 
 - **Quiz** (`kanji-ui.ts`): kanji → meaning, reading of an example word, word → missing kanji.
   `buildKanjiOptions()` guarantees no two options share a meaning, or a reading when the
   reading is printed.
+
+### Pronunciation (Mandarin)
+
+The corpus writes the Mandarin of Taiwan, which is what the voice says: 東西 dōngxī, 朋友 péngyǒu,
+星期 xīngqí, 垃圾 lèsè, with a neutral tone only where Taiwan has one (漂亮 piàoliang, 覺得 juéde).
+不 and 一 are written with the tone they take in the sentence (bú yào, yí ge). Zhuyin follows from
+the pinyin through `toZhuyin()` in `src/lib/zhuyin.ts`, the neutral dot before its syllable (˙ㄇㄚ);
+`npm run validate` fails on a word whose two readings disagree.
 
 ### Rōmaji weaning and furigana
 

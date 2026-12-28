@@ -117,7 +117,8 @@ and end on a `MarkedCopy`.
 | `Stamp`, `TopMark`, `ScoreMark`, `Tick`, `Cross` | The red pen: a day done, a faultless copy (はなまる, 甲上), a grade, a verdict. |
 | `StampCard` | One square per day, stamped. |
 | `Piles` | A quantity per day, in squares piled five to a row: the only chart. |
-| `signs/*` | What the kana and kanji courses share: a sign in its ink, a wall of them, a quiz, a drill, a marked copy. |
+| `signs/*` | What the kana and kanji courses share: a sign in its ink, a wall of them, a quiz, a drill, a marked copy, the key to its ink (`InkKey`) and its count (`InkCount`). |
+| `Listen` | The large speaker of a listening question; writes what it would have said when there is no sound. |
 | `AudioButton`, `Speaker` | Hear it. A speaker is the only icon beside a word. |
 | `RubyText`, `PinyinDisplay` | A sentence with its readings; the readings alone. |
 | `Mixed` | French text holding words of the language: sets each in the right hand and `lang`. |
