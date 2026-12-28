@@ -18,7 +18,7 @@ export const unit84: CourseUnit = {
         {
           type: "text",
           content:
-            "Lisez ce message LINE entre deux colocataires. Essayez de comprendre le sens général avant de regarder les questions.",
+            "Lis ce message LINE entre deux colocataires. Essaie de comprendre le sens général avant de regarder les questions.",
         },
         {
           type: "example",
@@ -45,7 +45,7 @@ export const unit84: CourseUnit = {
         {
           type: "text",
           content:
-            "Lisez cette annonce d'appartement trouvée sur 591.com.tw, le site le plus populaire à Taïwan pour chercher un logement. Identifiez les informations clés : type, prix, ce qui est inclus.",
+            "Lis cette annonce d'appartement trouvée sur 591.com.tw, le site le plus populaire à Taïwan pour chercher un logement. Identifie les informations clés : type, prix, ce qui est inclus.",
         },
         {
           type: "example",
@@ -72,7 +72,7 @@ export const unit84: CourseUnit = {
         {
           type: "text",
           content:
-            "Lisez cet avis laissé sur Google Maps pour un restaurant de 牛肉麵 (soupe de nouilles au bœuf), le plat emblématique de Taïwan. Comprenez l'opinion générale du client.",
+            "Lis cet avis laissé sur Google Maps pour un restaurant de 牛肉麵 (soupe de nouilles au bœuf), le plat emblématique de Taïwan. Comprends l'opinion générale du client.",
         },
         {
           type: "example",
@@ -88,7 +88,7 @@ export const unit84: CourseUnit = {
         {
           type: "tip",
           content:
-            "Q (prononcé comme la lettre en anglais) est un adjectif typiquement taïwanais qui décrit une texture agréablement élastique et rebondissante. On l'utilise pour les nouilles, le bubble tea (les perles de tapioca), le mochi, etc. C'est un mot que vous entendrez constamment à Taïwan !",
+            "Q (prononcé comme la lettre en anglais) est un adjectif typiquement taïwanais qui décrit une texture agréablement élastique et rebondissante. On l'utilise pour les nouilles, le bubble tea (les perles de tapioca), le mochi, etc. C'est un mot que tu entendras constamment à Taïwan !",
         },
       ],
     },

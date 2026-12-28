@@ -18,7 +18,7 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Les mots de position en chinois sont essentiels pour se repérer et donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Maîtriser ces mots vous permettra de vous orienter à Taïwan et de comprendre les indications des passants.",
+            "Les mots de position en chinois sont essentiels pour se repérer et donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Maîtriser ces mots te permettra de t'orienter à Taïwan et de comprendre les indications des passants.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit65: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour retenir les mots de position, pensez-les par paires opposées : 上/下 (dessus/dessous), 裡/外 (dedans/dehors), 前/後 (devant/derrière), 左/右 (gauche/droite). Le suffixe 面 ou 邊 transforme ces caractères de direction en mots de position complets. C'est un système très logique et régulier.",
+            "Pour retenir les mots de position, pense-les par paires opposées : 上/下 (dessus/dessous), 裡/外 (dedans/dehors), 前/後 (devant/derrière), 左/右 (gauche/droite). Le suffixe 面 ou 邊 transforme ces caractères de direction en mots de position complets. C'est un système très logique et régulier.",
         },
       ],
     },
@@ -106,7 +106,7 @@ export const unit65: CourseUnit = {
           romanization: "gōngyuán lí chēzhàn hěn yuǎn ma?",
           translation: "Le parc est-il loin de la gare ?",
           content:
-            "Pour poser la question sur la distance, ajoutez simplement 嗎 à la fin. Réponses possibles : 很近 (très proche), 不遠 (pas loin), 有一點遠 (un peu loin), 很遠 (très loin). On peut aussi demander avec 多遠 : 從這裡到車站多遠？ (c'est à quelle distance d'ici à la gare ?).",
+            "Pour poser la question sur la distance, ajoute simplement 嗎 à la fin. Réponses possibles : 很近 (très proche), 不遠 (pas loin), 有一點遠 (un peu loin), 很遠 (très loin). On peut aussi demander avec 多遠 : 從這裡到車站多遠？ (c'est à quelle distance d'ici à la gare ?).",
         },
         {
           type: "comparison",
@@ -116,7 +116,7 @@ export const unit65: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous demandez votre chemin à Taïwan, commencez par 請問 et utilisez ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taïwanais sont très serviables et feront souvent un effort considérable pour vous guider — certains vous accompagneront même !",
+            "Quand tu demandes ton chemin à Taïwan, commence par 請問 et utilise ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taïwanais sont très serviables et feront souvent un effort considérable pour te guider — certains t'accompagneront même !",
         },
       ],
     },
@@ -148,7 +148,7 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Les adresses taïwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taïwanaise 「走」都通 sont vos meilleurs alliés.",
+            "Les adresses taïwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taïwanaise 「走」都通 sont tes meilleurs alliés.",
         },
         {
           type: "example",
@@ -161,7 +161,7 @@ export const unit65: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil pratique : quand vous prenez un taxi à Taïwan, montrez l'adresse écrite en chinois sur votre téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilisez aussi les convenience stores comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
+            "Conseil pratique : quand tu prends un taxi à Taïwan, montre l'adresse écrite en chinois sur ton téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilise aussi les convenience stores comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
         },
       ],
     },

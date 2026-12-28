@@ -57,7 +57,7 @@ export const unit70: CourseUnit = {
         {
           type: "tip",
           content:
-            "Vérifiez votre maîtrise : pouvez-vous faire une phrase avec 是, une avec 有, une avec 在, et transformer chacune en question avec 嗎 ? Si oui, vous avez une base solide !",
+            "Vérifie ta maîtrise : peux-tu faire une phrase avec 是, une avec 有, une avec 在, et transformer chacune en question avec 嗎 ? Si oui, tu as une base solide !",
         },
       ],
     },
@@ -103,7 +103,7 @@ export const unit70: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce de révision : classez le vocabulaire par thème dans votre tête. Quand vous apprenez un mot nouveau, rattachez-le à sa catégorie. Cela facilite la mémorisation et le rappel.",
+            "Astuce de révision : classe le vocabulaire par thème dans ta tête. Quand tu apprends un mot nouveau, rattache-le à sa catégorie. Cela facilite la mémorisation et le rappel.",
         },
       ],
     },
@@ -152,7 +152,7 @@ export const unit70: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour ce checkpoint, vous devez pouvoir décrire votre journée type, donner des directions, et faire un achat simple au convenience store entièrement en chinois. Entraînez-vous à voix haute !",
+            "Pour ce checkpoint, tu dois pouvoir décrire ta journée type, donner des directions, et faire un achat simple au convenience store entièrement en chinois. Entraîne-toi à voix haute !",
         },
       ],
     },

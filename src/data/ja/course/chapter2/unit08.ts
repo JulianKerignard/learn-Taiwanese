@@ -18,7 +18,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français a un seul « bonjour » qui couvre la journée entière. Le japonais en a trois, et le choix ne dépend pas de la personne en face de vous mais de l'heure qu'il est. おはようございます court du lever jusqu'au milieu de la matinée, こんにちは prend le relais jusqu'à la tombée du jour, こんばんは s'installe ensuite. Les seuils ne sont pas légiférés à la minute près, mais un Japonais les sent, et une erreur s'entend immédiatement.",
+            "Le français a un seul « bonjour » qui couvre la journée entière. Le japonais en a trois, et le choix ne dépend pas de la personne en face de toi mais de l'heure qu'il est. おはようございます court du lever jusqu'au milieu de la matinée, こんにちは prend le relais jusqu'à la tombée du jour, こんばんは s'installe ensuite. Les seuils ne sont pas légiférés à la minute près, mais un Japonais les sent, et une erreur s'entend immédiatement.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit08: CourseUnit = {
           romanization: "ohayou gozaimasu.",
           translation: "Bonjour. (le matin)",
           content:
-            "La formule vient de 早い, « tôt » : littéralement « il est tôt ». ございます est la queue polie ; ありがとう en reçoit une identique. La forme courte おはよう s'adresse aux proches et à quelqu'un placé sous vous dans la hiérarchie : dans une entreprise, l'employé dit おはようございます au chef, qui peut répondre おはよう. La différence de longueur porte toute la différence de rang.",
+            "La formule vient de 早い, « tôt » : littéralement « il est tôt ». ございます est la queue polie ; ありがとう en reçoit une identique. La forme courte おはよう s'adresse aux proches et à quelqu'un placé sous toi dans la hiérarchie : dans une entreprise, l'employé dit おはようございます au chef, qui peut répondre おはよう. La différence de longueur porte toute la différence de rang.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit08: CourseUnit = {
           romanization: "konnichiwa.",
           translation: "Bonjour. (dans la journée)",
           content:
-            "Regardez la fin du mot : il s'écrit は et se prononce « wa ». Ce n'est pas une fantaisie orthographique, c'est un reste de particule — la phrase complète, aujourd'hui tronquée, commençait par « quant à ce jour… ». On ne l'écrit donc jamais こんにちわ, et l'unité suivante montre que cette même particule は se prononce « wa » partout ailleurs.",
+            "Regarde la fin du mot : il s'écrit は et se prononce « wa ». Ce n'est pas une fantaisie orthographique, c'est un reste de particule — la phrase complète, aujourd'hui tronquée, commençait par « quant à ce jour… ». On ne l'écrit donc jamais こんにちわ, et l'unité suivante montre que cette même particule は se prononce « wa » partout ailleurs.",
         },
         {
           type: "warning",
@@ -71,7 +71,7 @@ export const unit08: CourseUnit = {
           romanization: "arigatou gozaimasu.",
           translation: "Merci beaucoup.",
           content:
-            "C'est la forme par défaut avec un inconnu, un commerçant, un collègue, un supérieur. Prenez-la systématiquement tant que vous ne maîtrisez pas les rangs : personne ne vous reprochera d'être trop poli, alors qu'un ありがとう trop court envers un supérieur s'entend tout de suite.",
+            "C'est la forme par défaut avec un inconnu, un commerçant, un collègue, un supérieur. Prends-la systématiquement tant que tu ne maîtrises pas les rangs : personne ne te reprochera d'être trop poli, alors qu'un ありがとう trop court envers un supérieur s'entend tout de suite.",
         },
         {
           type: "comparison",
@@ -105,7 +105,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "すみません est le mot le plus utile du japonais quotidien, et le plus déroutant pour un francophone, parce qu'il sert à deux choses que le français sépare : s'excuser et interpeller quelqu'un. Le lien apparaît dès qu'on regarde le sens littéral — « cela ne se règle pas », c'est-à-dire « je reste en dette envers vous ». Que vous ayez marché sur un pied ou que vous interrompiez une personne occupée, vous créez la même dette. D'où un seul mot pour les deux.",
+            "すみません est le mot le plus utile du japonais quotidien, et le plus déroutant pour un francophone, parce qu'il sert à deux choses que le français sépare : s'excuser et interpeller quelqu'un. Le lien apparaît dès qu'on regarde le sens littéral — « cela ne se règle pas », c'est-à-dire « je reste en dette envers vous ». Que tu aies marché sur un pied ou que tu interrompes une personne occupée, tu crées la même dette. D'où un seul mot pour les deux.",
         },
         {
           type: "example",
@@ -131,7 +131,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "すみません sert aussi à remercier quand le service rendu vous a coûté quelque chose à l'autre. Si un collègue se déplace pour vous, すみません est plus juste que ありがとうございます : vous reconnaissez le dérangement plutôt que le seul bienfait. C'est une nuance que le français n'a pas et qui, une fois comprise, rend le japonais beaucoup plus naturel.",
+            "すみません sert aussi à remercier quand le service rendu t'a coûté quelque chose à l'autre. Si un collègue se déplace pour toi, すみません est plus juste que ありがとうございます : tu reconnais le dérangement plutôt que le seul bienfait. C'est une nuance que le français n'a pas et qui, une fois comprise, rend le japonais beaucoup plus naturel.",
         },
         {
           type: "tip",
@@ -147,7 +147,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "Tous les manuels donnent さようなら pour « au revoir ». C'est exact et pourtant trompeur. Dans la vie réelle, さようなら marque une séparation longue ou définitive : un élève à son professeur en fin d'année, une personne qu'on ne reverra pas avant longtemps. Lancé à un collègue un mardi soir, il sonne solennel, presque comme un adieu — et vos interlocuteurs le remarqueront.",
+            "Tous les manuels donnent さようなら pour « au revoir ». C'est exact et pourtant trompeur. Dans la vie réelle, さようなら marque une séparation longue ou définitive : un élève à son professeur en fin d'année, une personne qu'on ne reverra pas avant longtemps. Lancé à un collègue un mardi soir, il sonne solennel, presque comme un adieu — et tes interlocuteurs le remarqueront.",
         },
         {
           type: "example",
@@ -155,7 +155,7 @@ export const unit08: CourseUnit = {
           romanization: "otsukaresama desu.",
           translation: "Merci pour votre travail.",
           content:
-            "Voici la vraie formule de départ au travail. Littéralement « vous êtes fatigué », comprenez « vous avez fourni un effort et je le reconnais ». On la dit en partant, en croisant quelqu'un dans un couloir, en ouvrant un appel interne. La variante au passé, おつかれさまでした, clôt la journée. Attention : ごくろうさま a le même sens mais ne se dit que vers un subordonné — jamais à un supérieur.",
+            "Voici la vraie formule de départ au travail. Littéralement « vous êtes fatigué », comprends « vous avez fourni un effort et je le reconnais ». On la dit en partant, en croisant quelqu'un dans un couloir, en ouvrant un appel interne. La variante au passé, おつかれさまでした, clôt la journée. Attention : ごくろうさま a le même sens mais ne se dit que vers un subordonné — jamais à un supérieur.",
         },
         {
           type: "example",
@@ -192,7 +192,7 @@ export const unit08: CourseUnit = {
       "Une journée de bureau à Tokyo, du matin au soir. Rien n'est dit ici qui ne se dise réellement dans une entreprise japonaise.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "おはようございます。",
         romanization: "ohayou gozaimasu.",
         french: "Bonjour.",
@@ -205,7 +205,7 @@ export const unit08: CourseUnit = {
         french: "Bonjour.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、おねがいします。",
         romanization: "sumimasen, onegaishimasu.",
         french: "Excusez-moi — je vous le demande. (en tendant un document)",
@@ -219,7 +219,7 @@ export const unit08: CourseUnit = {
         note: "どうぞ accompagne tout ce qu'on tend ou tout accès qu'on accorde. Il appelle presque toujours un remerciement en retour.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ありがとうございます。",
         romanization: "arigatou gozaimasu.",
         french: "Merci beaucoup.",
@@ -232,7 +232,7 @@ export const unit08: CourseUnit = {
         note: "Le soir venu. C'est la phrase de celui qui quitte le bureau le premier, jamais un simple さようなら.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "おつかれさまです。また明日。",
         romanization: "otsukaresama desu. mata ashita.",
         french: "Merci pour votre travail. À demain.",
@@ -244,7 +244,7 @@ export const unit08: CourseUnit = {
   keyPoints: [
     "Trois salutations selon l'heure : おはようございます le matin, こんにちは dans la journée, こんばんは le soir. C'est l'heure qui décide, pas l'interlocuteur.",
     "こんにちは et こんばんは se terminent par le kana は, toujours prononcé « wa » : c'est une ancienne particule. On n'écrit jamais こんにちわ.",
-    "La politesse se mesure à la longueur : どうも, puis ありがとう, puis ありがとうございます. Par défaut, prenez la forme la plus longue.",
+    "La politesse se mesure à la longueur : どうも, puis ありがとう, puis ありがとうございます. Par défaut, prends la forme la plus longue.",
     "すみません sert à la fois à s'excuser et à interpeller. Appeler un serveur avec すみません est la norme au Japon, pas une impolitesse.",
     "さようなら est réservé aux séparations longues. Au travail, on part en disant おつかれさまです, et また明日 entre collègues proches.",
   ],

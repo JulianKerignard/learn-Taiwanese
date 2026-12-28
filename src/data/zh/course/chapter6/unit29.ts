@@ -18,7 +18,7 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "En 20 unités, vous avez appris les structures fondamentales du chinois mandarin. Voici un récapitulatif des 10 patterns les plus importants. Avec ces structures, vous pouvez exprimer environ 80% de ce que vous voulez dire au quotidien.",
+            "En 20 unités, tu as appris les structures fondamentales du chinois mandarin. Voici un récapitulatif des 10 patterns les plus importants. Avec ces structures, tu peux exprimer environ 80% de ce que tu veux dire au quotidien.",
         },
         {
           type: "text",
@@ -38,12 +38,12 @@ export const unit29: CourseUnit = {
           translation:
             "Bien que mon chinois ne soit pas encore très bon, parce que je pratique tous les jours, j'ai beaucoup progressé.",
           content:
-            "Cette phrase combine 雖然...但是, 因為...所以, 每天都, et 的. Vous pouvez construire des phrases complexes avec ces outils.",
+            "Cette phrase combine 雖然...但是, 因為...所以, 每天都, et 的. Tu peux construire des phrases complexes avec ces outils.",
         },
         {
           type: "tip",
           content:
-            "Vous n'avez pas besoin de connaître toute la grammaire chinoise pour communiquer. Ces 10 structures + 500 mots de vocabulaire = conversations fluides au quotidien. La suite, c'est du perfectionnement.",
+            "Tu n'as pas besoin de connaître toute la grammaire chinoise pour communiquer. Ces 10 structures + 500 mots de vocabulaire = conversations fluides au quotidien. La suite, c'est du perfectionnement.",
         },
       ],
     },
@@ -54,12 +54,12 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Votre apprentissage ne fait que commencer. Voici les meilleures ressources pour continuer à progresser depuis Taïwan ou depuis la France.",
+            "Ton apprentissage ne fait que commencer. Voici les meilleures ressources pour continuer à progresser depuis Taïwan ou depuis la France.",
         },
         {
           type: "text",
           content:
-            "Applications indispensables :\n- Pleco : LE dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, flashcards, et OCR (scannez un caractère avec votre caméra).\n- Anki : flashcards avec répétition espacée. Téléchargez un deck TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taïwanais qui apprennent le français.",
+            "Applications indispensables :\n- Pleco : LE dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, flashcards, et OCR (scanne un caractère avec ta caméra).\n- Anki : flashcards avec répétition espacée. Télécharge un deck TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taïwanais qui apprennent le français.",
         },
         {
           type: "text",
@@ -69,7 +69,7 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Écoles de langue à Taïwan :\n- NTNU MTC (師大國語中心) : la plus réputée, à Taipei.\n- TLI (台灣語文學院) : cours intensifs, plusieurs villes.\n- NTU ICLP (台大國際華語研習所) : programme académique avancé.\n- Cours privés : 300-600 NT$/heure (9-18 euros), trouvez un tuteur sur iTalki.",
+            "Écoles de langue à Taïwan :\n- NTNU MTC (師大國語中心) : la plus réputée, à Taipei.\n- TLI (台灣語文學院) : cours intensifs, plusieurs villes.\n- NTU ICLP (台大國際華語研習所) : programme académique avancé.\n- Cours privés : 300-600 NT$/heure (9-18 euros), trouve un tuteur sur iTalki.",
         },
         {
           type: "example",
@@ -83,7 +83,7 @@ export const unit29: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil numéro un : parlez. Parlez avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taïwanais sont parmi les personnes les plus patientes et bienveillantes du monde avec les apprenants de chinois. Faites des erreurs, ils vous encourageront.",
+            "Conseil numéro un : parle. Parle avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taïwanais sont parmi les personnes les plus patientes et bienveillantes du monde avec les apprenants de chinois. Fais des erreurs, ils t'encourageront.",
         },
       ],
     },
@@ -94,7 +94,7 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Le taïwanais (台語 táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taïwan, parlée par environ 70% de la population. Même si vous apprenez le mandarin, vous entendrez ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
+            "Le taïwanais (台語 táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taïwan, parlée par environ 70% de la population. Même si tu apprends le mandarin, tu entendras ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
         },
         {
           type: "example",
@@ -102,7 +102,7 @@ export const unit29: CourseUnit = {
           romanization: "zhè jiā cāntīng chāo zàn de!",
           translation: "Ce restaurant est trop génial !",
           content:
-            "讚 (zàn) vient du taïwanais. Ça signifie « super / génial / top ». Vous le verrez partout : sur les réseaux sociaux, dans les conversations. C'est aussi le mot pour « like » sur Facebook en chinois.",
+            "讚 (zàn) vient du taïwanais. Ça signifie « super / génial / top ». Tu le verras partout : sur les réseaux sociaux, dans les conversations. C'est aussi le mot pour « like » sur Facebook en chinois.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit29: CourseUnit = {
           romanization: "zhège hó-khang de, kuài qù mǎi!",
           translation: "C'est une bonne affaire, va vite acheter !",
           content:
-            "好康 (hó-khang en taïwanais) = bonne affaire / bon plan. Utilisé pour les promotions, les bons deals. Vous le verrez sur les publicités et dans les groupes Facebook.",
+            "好康 (hó-khang en taïwanais) = bonne affaire / bon plan. Utilisé pour les promotions, les bons deals. Tu le verras sur les publicités et dans les groupes Facebook.",
         },
         {
           type: "example",
@@ -131,7 +131,7 @@ export const unit29: CourseUnit = {
         {
           type: "tip",
           content:
-            "Utiliser quelques mots de 台語 dans votre mandarin impressionnera énormément les Taïwanais. C'est un signe que vous vous intéressez vraiment à leur culture, pas juste au « chinois standard ». Essayez de dire 讚 ou 歹勢 et observez leur réaction.",
+            "Utiliser quelques mots de 台語 dans ton mandarin impressionnera énormément les Taïwanais. C'est un signe que tu t'intéresses vraiment à leur culture, pas juste au « chinois standard ». Essaie de dire 讚 ou 歹勢 et observe leur réaction.",
         },
       ],
     },
@@ -196,7 +196,7 @@ export const unit29: CourseUnit = {
     "Ressources clés : Pleco (dictionnaire), Anki (flashcards), HelloTalk (échange). Objectif : TOCFL niveau 2 (1000 mots).",
     "Le taïwanais (台語) est omniprésent : 讚 (super), 歹勢 (pardon), 好康 (bon plan), 衝啊 (fonce).",
     "Le meilleur conseil : parler avec les gens. Les Taïwanais sont patients et encourageants avec les apprenants.",
-    "Après ces 20 unités, vous avez les bases pour survivre, communiquer et commencer à vous intégrer à Taïwan.",
+    "Après ces 20 unités, tu as les bases pour survivre, communiquer et commencer à t'intégrer à Taïwan.",
   ],
 
   vocabulary: [

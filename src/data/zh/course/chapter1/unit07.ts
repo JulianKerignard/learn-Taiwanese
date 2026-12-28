@@ -45,17 +45,17 @@ export const unit07: CourseUnit = {
         {
           type: "tip",
           content:
-            "幾 vs 多少 : utilisez 幾 quand vous attendez un petit nombre (幾個人？ combien de personnes ? — probablement moins de 10). Utilisez 多少 pour les prix ou les grands nombres (多少錢？combien ça coûte ?). En cas de doute, 多少 marche partout.",
+            "幾 vs 多少 : utilise 幾 quand tu attends un petit nombre (幾個人？ combien de personnes ? — probablement moins de 10). Utilise 多少 pour les prix ou les grands nombres (多少錢？combien ça coûte ?). En cas de doute, 多少 marche partout.",
         },
         {
           type: "tip",
           content:
-            "**呢** (ne) est une particule magique pour retourner une question. Après avoir répondu, ajoutez 呢 pour demander « et toi ? » : — 我很好，你呢？(Je vais bien, et toi ?) — 我是法國人，你呢？(Je suis français, et toi ?). 呢 peut aussi exprimer « où est... ? » : 我的手機呢？(Où est mon téléphone ?)",
+            "**呢** (ne) est une particule magique pour retourner une question. Après avoir répondu, ajoute 呢 pour demander « et toi ? » : — 我很好，你呢？(Je vais bien, et toi ?) — 我是法國人，你呢？(Je suis français, et toi ?). 呢 peut aussi exprimer « où est... ? » : 我的手機呢？(Où est mon téléphone ?)",
         },
         {
           type: "text",
           content:
-            "POURQUOI le chinois ne fait pas d'inversion sujet-verbe pour les questions ? Parce que le chinois utilise un système BEAUCOUP plus simple et logique. Le mot interrogatif se met EXACTEMENT là où irait la réponse dans la phrase. C'est comme un trou à remplir :\n\n你叫什麼名字？ (Tu t'appelles QUEL nom ?) → 我叫 Julian (Je m'appelle Julian)\n你住在哪裡？ (Tu habites OÙ ?) → 我住在台北 (J'habite à Taipei)\n你幾歲？ (Tu as COMBIEN d'années ?) → 我二十五歲 (J'ai 25 ans)\n\nVous voyez ? La structure de la phrase ne change JAMAIS entre la question et la réponse. Seul le mot interrogatif est remplacé par la réponse. C'est d'une logique implacable comparé au français où on inverse le sujet, on ajoute 'est-ce que', on change l'intonation... Le chinois est plus simple — une fois que vous avez compris ce principe, vous pouvez poser N'IMPORTE quelle question.",
+            "POURQUOI le chinois ne fait pas d'inversion sujet-verbe pour les questions ? Parce que le chinois utilise un système BEAUCOUP plus simple et logique. Le mot interrogatif se met EXACTEMENT là où irait la réponse dans la phrase. C'est comme un trou à remplir :\n\n你叫什麼名字？ (Tu t'appelles QUEL nom ?) → 我叫 Julian (Je m'appelle Julian)\n你住在哪裡？ (Tu habites OÙ ?) → 我住在台北 (J'habite à Taipei)\n你幾歲？ (Tu as COMBIEN d'années ?) → 我二十五歲 (J'ai 25 ans)\n\nTu vois ? La structure de la phrase ne change JAMAIS entre la question et la réponse. Seul le mot interrogatif est remplacé par la réponse. C'est d'une logique implacable comparé au français où on inverse le sujet, on ajoute 'est-ce que', on change l'intonation... Le chinois est plus simple — une fois que tu as compris ce principe, tu peux poser N'IMPORTE quelle question.",
         },
         {
           type: "comparison",
@@ -113,7 +113,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 — Avec 嗎 (la plus simple, pour les débutants)** :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 — Avec A不A (plus naturelle à l'oral)** :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taïwan.\n\n**Version 3 — Avec un mot interrogatif (pas applicable ici)** :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taïwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilisez 嗎 en cas de doute.",
+            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 — Avec 嗎 (la plus simple, pour les débutants)** :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 — Avec A不A (plus naturelle à l'oral)** :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taïwan.\n\n**Version 3 — Avec un mot interrogatif (pas applicable ici)** :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taïwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilise 嗎 en cas de doute.",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois questions qui vous sauveront la vie à Taïwan au quotidien. Apprenez-les par cœur avant même de comprendre chaque caractère. La survie d'abord, la grammaire ensuite.",
+            "Trois questions qui te sauveront la vie à Taïwan au quotidien. Apprends-les par cœur avant même de comprendre chaque caractère. La survie d'abord, la grammaire ensuite.",
         },
         {
           type: "example",
@@ -148,17 +148,17 @@ export const unit07: CourseUnit = {
           romanization: "zěnme qù?",
           translation: "Comment on y va ?",
           content:
-            "Pour demander son chemin. Ajoutez le lieu : 台北車站怎麼去？(Comment aller à la gare de Taipei ?)",
+            "Pour demander son chemin. Ajoute le lieu : 台北車站怎麼去？(Comment aller à la gare de Taipei ?)",
         },
         {
           type: "tip",
           content:
-            "Au marché de nuit, pointez un plat du doigt et dites 這個多少錢？(zhège duōshǎo qián? — ça coûte combien ?). Le vendeur vous répondra avec un nombre. Si c'est trop rapide, montrez votre téléphone et demandez-lui de taper le prix.",
+            "Au marché de nuit, pointe un plat du doigt et dis 這個多少錢？(zhège duōshǎo qián? — ça coûte combien ?). Le vendeur te répondra avec un nombre. Si c'est trop rapide, montre ton téléphone et demande-lui de taper le prix.",
         },
         {
           type: "text",
           content:
-            "Autre question utile : 可以嗎？(kěyǐ ma? — c'est possible ? / je peux ?). Vous pouvez pointer quelque chose et ajouter 可以嗎？ pour demander la permission. C'est poli et passe-partout.",
+            "Autre question utile : 可以嗎？(kěyǐ ma? — c'est possible ? / je peux ?). Tu peux pointer quelque chose et ajouter 可以嗎？ pour demander la permission. C'est poli et passe-partout.",
         },
         {
           type: "text",
@@ -175,7 +175,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Préparez-vous — voici les 10 questions que les Taïwanais vous poseront le plus souvent. Apprenez les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taïwan ?\n3. 你為什麼來台灣？ → Pourquoi Taïwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on vous le demande PENDANT que vous parlez chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taïwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taïwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taïwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir Unit 04 — c'est normal ici)",
+            "Prépare-toi — voici les 10 questions que les Taïwanais te poseront le plus souvent. Apprends les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taïwan ?\n3. 你為什麼來台灣？ → Pourquoi Taïwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on te le demande PENDANT que tu parles chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taïwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taïwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taïwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir Unit 04 — c'est normal ici)",
         },
         {
           type: "tip",
@@ -191,7 +191,7 @@ export const unit07: CourseUnit = {
       "Tu es perdu dans le quartier de Ximending (西門町) à Taipei et cherches la station de métro.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "不好意思，請問捷運站在哪裡？",
         romanization: "bù hǎo yìsi, qǐngwèn jiéyùn zhàn zài nǎlǐ?",
         french: "Excusez-moi, où est la station de métro ?",
@@ -204,7 +204,7 @@ export const unit07: CourseUnit = {
         french: "La station de métro ? Tu veux aller où ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "我要去台北車站。怎麼去？",
         romanization: "wǒ yào qù Táiběi chēzhàn. zěnme qù?",
         french: "Je veux aller à la gare de Taipei. Comment y aller ?",
@@ -216,7 +216,7 @@ export const unit07: CourseUnit = {
         french: "C'est tout près ! Marche tout droit, tourne à gauche et tu y es.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "好，謝謝！多少時間？",
         romanization: "hǎo, xièxiè! duōshǎo shíjiān?",
         french: "OK, merci ! C'est combien de temps ?",

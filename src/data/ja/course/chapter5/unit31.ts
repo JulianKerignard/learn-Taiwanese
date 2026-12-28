@@ -26,7 +26,7 @@ export const unit31: CourseUnit = {
           romanization: "basu yori densha no hou ga hayai desu.",
           translation: "Le train est plus rapide que le bus.",
           content:
-            "Repérez l'ordre : ce qui précède より est ce à quoi on compare, donc le perdant. Un francophone lit la phrase de gauche à droite et croit spontanément que バス est le sujet — c'est l'inverse. Retenez le réflexe : dès que vous voyez より, le vrai sujet est plus loin, avec のほうが.",
+            "Repère l'ordre : ce qui précède より est ce à quoi on compare, donc le perdant. Un francophone lit la phrase de gauche à droite et croit spontanément que バス est le sujet — c'est l'inverse. Retiens le réflexe : dès que tu vois より, le vrai sujet est plus loin, avec のほうが.",
         },
         {
           type: "text",
@@ -79,7 +79,7 @@ export const unit31: CourseUnit = {
           romanization: "nihon ryouri no naka de, sushi ga ichiban suki desu.",
           translation: "Parmi la cuisine japonaise, c'est le sushi que je préfère.",
           content:
-            "Notez le が sur すし et non は : la phrase répond à une question implicite (« lequel ? ») et désigne un élément à l'exclusion des autres. C'est exactement l'emploi de が vu avec les questions — un superlatif est une réponse exhaustive, donc が.",
+            "Note le が sur すし et non は : la phrase répond à une question implicite (« lequel ? ») et désigne un élément à l'exclusion des autres. C'est exactement l'emploi de が vu avec les questions — un superlatif est une réponse exhaustive, donc が.",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit31: CourseUnit = {
           romanization: "kono kotoba wa zenzen wakarimasen. amari tsukaimasen kara.",
           translation: "Ce mot, je ne le comprends pas du tout. Parce qu'on ne l'emploie pas beaucoup.",
           content:
-            "全然 est le degré zéro absolu, あまり un simple « pas trop ». L'erreur du francophone est de calquer « pas du tout » en fin de phrase : 全然 se place devant le verbe, jamais après. On entend aussi 全然大丈夫 (« aucun problème ») à l'affirmatif chez les jeunes, mais c'est du registre familier — ne l'écrivez pas et ne l'utilisez pas au travail.",
+            "全然 est le degré zéro absolu, あまり un simple « pas trop ». L'erreur du francophone est de calquer « pas du tout » en fin de phrase : 全然 se place devant le verbe, jamais après. On entend aussi 全然大丈夫 (« aucun problème ») à l'affirmatif chez les jeunes, mais c'est du registre familier — ne l'écris pas et ne l'utilise pas au travail.",
         },
       ],
     },
@@ -132,7 +132,7 @@ export const unit31: CourseUnit = {
           romanization: "kono kooto wa chotto takasugimasu.",
           translation: "Ce manteau est un peu trop cher.",
           content:
-            "Avec un adjectif, on retire le い final : 高い → 高すぎる. Un adjectif en な perd son な : 静か → 静かすぎる, 便利 → 便利すぎる. Le ちょっと placé devant n'annule pas l'excès, il l'adoucit — c'est la formule exacte à sortir en boutique pour signaler qu'un prix vous dépasse sans vexer le vendeur.",
+            "Avec un adjectif, on retire le い final : 高い → 高すぎる. Un adjectif en な perd son な : 静か → 静かすぎる, 便利 → 便利すぎる. Le ちょっと placé devant n'annule pas l'excès, il l'adoucit — c'est la formule exacte à sortir en boutique pour signaler qu'un prix te dépasse sans vexer le vendeur.",
         },
         {
           type: "example",
@@ -148,12 +148,12 @@ export const unit31: CourseUnit = {
           romanization: "kono kanji wa oboenikui desu.",
           translation: "Ce kanji est difficile à retenir.",
           content:
-            "にくい n'est pas synonyme de 難しい. 難しい dit que la chose est difficile en soi ; にくい dit que la chose se prête mal à l'action : この道は夜、歩きにくいです (cette rue est pénible à parcourir la nuit) ne signifie pas que marcher soit difficile. Cherchez toujours le verbe : c'est lui qui porte la gêne.",
+            "にくい n'est pas synonyme de 難しい. 難しい dit que la chose est difficile en soi ; にくい dit que la chose se prête mal à l'action : この道は夜、歩きにくいです (cette rue est pénible à parcourir la nuit) ne signifie pas que marcher soit difficile. Cherche toujours le verbe : c'est lui qui porte la gêne.",
         },
         {
           type: "warning",
           content:
-            "Piège d'homophonie : やすい collé à un radical veut dire « facile à », alors que 安い tout seul veut dire « bon marché ». 安いカメラ = un appareil pas cher ; 使いやすいカメラ = un appareil facile à utiliser. À l'oral, seule la présence du radical verbal devant vous permet de trancher.",
+            "Piège d'homophonie : やすい collé à un radical veut dire « facile à », alors que 安い tout seul veut dire « bon marché ». 安いカメラ = un appareil pas cher ; 使いやすいカメラ = un appareil facile à utiliser. À l'oral, seule la présence du radical verbal devant te permet de trancher.",
         },
       ],
     },
@@ -172,7 +172,7 @@ export const unit31: CourseUnit = {
           romanization: "ashita, nomi ni ikimasen ka. — ashita wa chotto...",
           translation: "On va boire un verre demain ? — Demain, c'est un peu…",
           content:
-            "C'est un non, sans ambiguïté aucune pour un Japonais. La suite de la phrase n'existe pas et ne doit pas être réclamée : demander どうしてですか met votre interlocuteur en difficulté. La bonne réaction est de refermer aussitôt : 「そうですか、また今度」 (« d'accord, une autre fois »).",
+            "C'est un non, sans ambiguïté aucune pour un Japonais. La suite de la phrase n'existe pas et ne doit pas être réclamée : demander どうしてですか met ton interlocuteur en difficulté. La bonne réaction est de refermer aussitôt : 「そうですか、また今度」 (« d'accord, une autre fois »).",
         },
         {
           type: "text",
@@ -182,12 +182,12 @@ export const unit31: CourseUnit = {
         {
           type: "comparison",
           content:
-            "「いいえ、行きません」 est parfaitement grammatical, et pourtant vous ne l'entendrez presque jamais en réponse à une invitation. Le いいえ franc est réservé aux questions de fait (「学生ですか」「いいえ、会社員です」). Refuser une proposition et corriger une information ne mobilisent pas le même registre : confondre les deux est la faute de ton la plus fréquente chez les débutants.",
+            "「いいえ、行きません」 est parfaitement grammatical, et pourtant tu ne l'entendras presque jamais en réponse à une invitation. Le いいえ franc est réservé aux questions de fait (「学生ですか」「いいえ、会社員です」). Refuser une proposition et corriger une information ne mobilisent pas le même registre : confondre les deux est la faute de ton la plus fréquente chez les débutants.",
         },
         {
           type: "tip",
           content:
-            "Le mécanisme joue aussi dans l'autre sens. Invitez avec 〜ませんか plutôt qu'avec un impératif : la forme négative laisse d'emblée la porte de sortie ouverte, et votre interlocuteur pourra refuser sans effort. Et rappelez-vous que ちょっと garde son sens littéral ailleurs : ちょっと待ってください、ちょっとすみません — là, c'est bien « un instant ».",
+            "Le mécanisme joue aussi dans l'autre sens. Invite avec 〜ませんか plutôt qu'avec un impératif : la forme négative laisse d'emblée la porte de sortie ouverte, et ton interlocuteur pourra refuser sans effort. Et rappelle-toi que ちょっと garde son sens littéral ailleurs : ちょっと待ってください、ちょっとすみません — là, c'est bien « un instant ».",
         },
       ],
     },

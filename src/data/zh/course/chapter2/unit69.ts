@@ -23,7 +23,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation A : Vous êtes au marché de nuit et il fait très chaud. Vous décrivez la situation.",
+            "Situation A : Tu es au marché de nuit et il fait très chaud. Tu décris la situation.",
         },
         {
           type: "example",
@@ -36,7 +36,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous avez mal à la tête après avoir mangé trop de stinky tofu.",
+            "Situation B : Tu as mal à la tête après avoir mangé trop de stinky tofu.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Il pleut et vous n'avez pas de veste.",
+            "Situation C : Il pleut et tu n'as pas de veste.",
         },
         {
           type: "example",
@@ -68,12 +68,12 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette section vous entraîne à utiliser les adjectifs, les couleurs et les tailles pour décrire des objets et des personnes dans des situations réelles.",
+            "Cette section t'entraîne à utiliser les adjectifs, les couleurs et les tailles pour décrire des objets et des personnes dans des situations réelles.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous faites du shopping au marché de Ximending et vous cherchez un vêtement précis.",
+            "Situation A : Tu fais du shopping au marché de Ximending et tu cherches un vêtement précis.",
         },
         {
           type: "example",
@@ -86,7 +86,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous comparez deux restaurants avec un ami.",
+            "Situation B : Tu compares deux restaurants avec un ami.",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous décrivez quelqu'un que vous cherchez dans la foule.",
+            "Situation C : Tu décris quelqu'un que tu cherches dans la foule.",
         },
         {
           type: "example",
@@ -118,12 +118,12 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette section vous entraîne à parler de votre famille, à saluer correctement selon le contexte, et à gérer des situations sociales courantes à Taïwan.",
+            "Cette section t'entraîne à parler de ta famille, à saluer correctement selon le contexte, et à gérer des situations sociales courantes à Taïwan.",
         },
         {
           type: "text",
           content:
-            "Situation A : Votre ami taïwanais vous présente à sa famille. Vous vous présentez poliment.",
+            "Situation A : Ton ami taïwanais te présente à sa famille. Tu te présentes poliment.",
         },
         {
           type: "example",
@@ -136,7 +136,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : On vous demande des nouvelles de votre famille.",
+            "Situation B : On te demande des nouvelles de ta famille.",
         },
         {
           type: "example",
@@ -149,7 +149,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous quittez une soirée chez des amis taïwanais. Vous remerciez et prenez congé.",
+            "Situation C : Tu quittes une soirée chez des amis taïwanais. Tu remercies et prends congé.",
         },
         {
           type: "example",
@@ -164,7 +164,7 @@ export const unit69: CourseUnit = {
   ],
 
   keyPoints: [
-    "Mots du quotidien : croisez les champs lexicaux — météo + nourriture (今天很熱，我想喝冰的), corps + nourriture (吃太多了，頭很痛), météo + vêtements (下雨了，沒帶外套).",
+    "Mots du quotidien : croise les champs lexicaux — météo + nourriture (今天很熱，我想喝冰的), corps + nourriture (吃太多了，頭很痛), météo + vêtements (下雨了，沒帶外套).",
     "Décrire et comparer : 大一點 (un peu plus grand), 比較 + adjectif (comparaison), couleur + 的 (celui qui est de cette couleur), 穿 + couleur + 衣服 (décrire quelqu'un).",
     "Famille et relations : 叔叔 / 阿姨 (pour s'adresser aux aînés), 我家有...個人 (présenter sa famille), 先走了 (prendre congé poliment).",
     "Stratégie de mémorisation : associer les mots à des situations vécues plutôt qu'à des listes. Un mot utilisé dans trois contextes différents est trois fois mieux ancré qu'un mot révisé trois fois de la même manière.",
@@ -214,12 +214,12 @@ export const unit69: CourseUnit = {
       type: "comprehension",
       question:
         "Ton ami dit : 「下雨了，你有沒有帶傘？」 Que te demande-t-il ?",
-      correctAnswer: "Si vous avez apporté un parapluie",
+      correctAnswer: "Si tu as apporté un parapluie",
       options: [
-        "Si vous avez apporté un parapluie",
-        "Si vous voulez sortir sous la pluie",
-        "Si vous aimez la pluie",
-        "Si vous avez froid",
+        "Si tu as apporté un parapluie",
+        "Si tu veux sortir sous la pluie",
+        "Si tu aimes la pluie",
+        "Si tu as froid",
       ],
     },
     {

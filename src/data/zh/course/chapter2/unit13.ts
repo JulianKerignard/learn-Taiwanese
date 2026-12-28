@@ -18,7 +18,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici un tableau récapitulatif de TOUS les patterns grammaticaux vus dans les unités 1 à 12. Si un pattern vous semble flou, retournez à l'unité correspondante pour le retravailler en profondeur.",
+            "Voici un tableau récapitulatif de TOUS les patterns grammaticaux vus dans les unités 1 à 12. Si un pattern te semble flou, retourne à l'unité correspondante pour le retravailler en profondeur.",
         },
         {
           type: "text",
@@ -59,12 +59,12 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "4. QUESTIONS avec 嗎 — Ajoutez 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taïwanais ?). Vu dans l'unité 4.",
+            "4. QUESTIONS avec 嗎 — Ajoute 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taïwanais ?). Vu dans l'unité 4.",
         },
         {
           type: "text",
           content:
-            "5. QUESTIONS A不A — Alternative à 嗎 : répétez le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taïwanais ?). Plus direct que 嗎, très courant à l'oral à Taïwan. Vu dans l'unité 4.",
+            "5. QUESTIONS A不A — Alternative à 嗎 : répète le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taïwanais ?). Plus direct que 嗎, très courant à l'oral à Taïwan. Vu dans l'unité 4.",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit13: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si un de ces patterns vous semble encore flou, retournez à l'unité correspondante. Ce checkpoint ne remplace pas l'apprentissage — il sert à identifier vos lacunes et à les combler.",
+            "Si un de ces patterns te semble encore flou, retourne à l'unité correspondante. Ce checkpoint ne remplace pas l'apprentissage — il sert à identifier tes lacunes et à les combler.",
         },
       ],
     },
@@ -136,7 +136,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Exercice de reconnaissance — Identifiez les tons de ces 10 mots vus dans les unités précédentes :",
+            "Exercice de reconnaissance — Identifie les tons de ces 10 mots vus dans les unités précédentes :",
         },
         {
           type: "example",
@@ -176,12 +176,12 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Tone pairs avec le vocabulaire déjà appris — Pratiquez ces enchaînements : 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 重要 (4+4), 漂亮 (4+neutre).",
+            "Tone pairs avec le vocabulaire déjà appris — Pratique ces enchaînements : 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 重要 (4+4), 漂亮 (4+neutre).",
         },
         {
           type: "tip",
           content:
-            "Méthode de révision : prenez 5 mots de la liste ci-dessus chaque jour et prononcez-les 10 fois chacun en exagérant les tons. Concentrez-vous sur les combinaisons qui vous posent problème (souvent 3+3 et 2+4).",
+            "Méthode de révision : prends 5 mots de la liste ci-dessus chaque jour et prononce-les 10 fois chacun en exagérant les tons. Concentre-toi sur les combinaisons qui te posent problème (souvent 3+3 et 2+4).",
         },
       ],
     },
@@ -192,7 +192,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici les 20 classificateurs vus dans les unités 1 à 12. Pour chacun, rappelez-vous la catégorie d'objets et au moins 2 exemples.",
+            "Voici les 20 classificateurs vus dans les unités 1 à 12. Pour chacun, rappelle-toi la catégorie d'objets et au moins 2 exemples.",
         },
         {
           type: "text",
@@ -217,7 +217,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Exercice mental : pour chaque situation ci-dessous, trouvez le classificateur correct. 1) Commander un café → 杯. 2) Acheter deux livres → 本. 3) Appeler un taxi → 輛. 4) Trois chats → 隻. 5) Un pantalon → 條. 6) Une photo → 張. 7) Deux bouteilles de bière → 瓶. 8) Une paire de chaussures → 雙.",
+            "Exercice mental : pour chaque situation ci-dessous, trouve le classificateur correct. 1) Commander un café → 杯. 2) Acheter deux livres → 本. 3) Appeler un taxi → 輛. 4) Trois chats → 隻. 5) Un pantalon → 條. 6) Une photo → 張. 7) Deux bouteilles de bière → 瓶. 8) Une paire de chaussures → 雙.",
         },
         {
           type: "example",
@@ -232,7 +232,7 @@ export const unit13: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au restaurant, les trois classificateurs les plus utiles sont 杯 (boissons), 碗 (bols de soupe/riz/nouilles) et 盤 (plats servis dans une assiette). Mémorisez ces trois-là en priorité pour survivre au quotidien.",
+            "Au restaurant, les trois classificateurs les plus utiles sont 杯 (boissons), 碗 (bols de soupe/riz/nouilles) et 盤 (plats servis dans une assiette). Mémorise ces trois-là en priorité pour survivre au quotidien.",
         },
       ],
     },

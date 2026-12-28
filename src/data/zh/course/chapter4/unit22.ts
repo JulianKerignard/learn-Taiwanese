@@ -47,7 +47,7 @@ export const unit22: CourseUnit = {
           romanization: "xià ge yuè wǒ huì qù Táizhōng.",
           translation: "Le mois prochain, j'irai à Taichung.",
           content:
-            "會 indique le futur. Négation : 不會去 (je n'irai pas). Ne confondez pas avec 了 : 我去了台中 = j'y suis allé (passé accompli).",
+            "會 indique le futur. Négation : 不會去 (je n'irai pas). Ne confonds pas avec 了 : 我去了台中 = j'y suis allé (passé accompli).",
         },
         {
           type: "comparison",
@@ -57,7 +57,7 @@ export const unit22: CourseUnit = {
         {
           type: "tip",
           content:
-            "Test rapide : si vous pouvez ajouter « dans ma vie » à la phrase, c'est 過. Si c'est « déjà fait / c'est arrivé », c'est 了. Si c'est « va se passer / sait faire », c'est 會.",
+            "Test rapide : si tu peux ajouter « dans ma vie » à la phrase, c'est 過. Si c'est « déjà fait / c'est arrivé », c'est 了. Si c'est « va se passer / sait faire », c'est 會.",
         },
       ],
     },
@@ -101,7 +101,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Politesse : 不好意思 vs 對不起\n\n不好意思 = gêne légère, déranger quelqu'un, situation quotidienne. Usage : 90% des situations.\n對不起 = vraie faute, excuses sincères. Usage : quand on a réellement causé un tort.\n\nAstuce : si vous ne savez pas lequel utiliser, 不好意思 est presque toujours le bon choix à Taïwan.",
+            "Politesse : 不好意思 vs 對不起\n\n不好意思 = gêne légère, déranger quelqu'un, situation quotidienne. Usage : 90% des situations.\n對不起 = vraie faute, excuses sincères. Usage : quand on a réellement causé un tort.\n\nAstuce : si tu ne sais pas lequel utiliser, 不好意思 est presque toujours le bon choix à Taïwan.",
         },
         {
           type: "tip",
@@ -142,7 +142,7 @@ export const unit22: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour mémoriser : regroupez le vocabulaire par situation de vie. Imaginez-vous dans chaque scène (chercher un appartement, rencontrer quelqu'un, téléphoner) et pratiquez les phrases-clés à voix haute.",
+            "Pour mémoriser : regroupe le vocabulaire par situation de vie. Imagine-toi dans chaque scène (chercher un appartement, rencontrer quelqu'un, téléphoner) et pratique les phrases-clés à voix haute.",
         },
       ],
     },

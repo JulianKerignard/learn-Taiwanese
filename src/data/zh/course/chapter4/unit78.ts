@@ -116,7 +116,7 @@ export const unit78: CourseUnit = {
         {
           type: "tip",
           content:
-            "Sur 蝦皮, cherchez les vendeurs avec le badge 蝦皮商城 (Shopee Mall) — ce sont des vendeurs vérifiés, avec une meilleure politique de retour. Les vendeurs ordinaires sont des particuliers, et la qualité peut varier.",
+            "Sur 蝦皮, cherche les vendeurs avec le badge 蝦皮商城 (Shopee Mall) — ce sont des vendeurs vérifiés, avec une meilleure politique de retour. Les vendeurs ordinaires sont des particuliers, et la qualité peut varier.",
         },
       ],
     },
@@ -169,7 +169,7 @@ export const unit78: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous avez un problème, allez dans 我的訂單 (wǒ de dìngdān, mes commandes) puis cliquez sur 退貨/退款 (tuìhuò/tuìkuǎn, retour/remboursement). La plateforme fera l'intermédiaire avec le vendeur.",
+            "Si tu as un problème, va dans 我的訂單 (wǒ de dìngdān, mes commandes) puis clique sur 退貨/退款 (tuìhuò/tuìkuǎn, retour/remboursement). La plateforme fera l'intermédiaire avec le vendeur.",
         },
       ],
     },

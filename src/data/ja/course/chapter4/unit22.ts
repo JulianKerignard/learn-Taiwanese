@@ -18,7 +18,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous savez déjà nier poliment : 食べません、行きません. Mais ません est une terminaison de politesse, pas une forme de base : on ne peut rien construire dessus. La négation qui sert de socle grammatical est la forme en ない, et elle s'obtient à partir des mêmes groupes que la forme en て. Sans elle, la moitié de cette unité est inaccessible.",
+            "Tu sais déjà nier poliment : 食べません、行きません. Mais ません est une terminaison de politesse, pas une forme de base : on ne peut rien construire dessus. La négation qui sert de socle grammatical est la forme en ない, et elle s'obtient à partir des mêmes groupes que la forme en て. Sans elle, la moitié de cette unité est inaccessible.",
         },
         {
           type: "text",
@@ -46,7 +46,7 @@ export const unit22: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînez-vous sur une seule série de dix verbes, mais complète : dictionnaire, ます, て, ない, なくて, なければ. Passer par les six colonnes du même verbe fixe mieux les mécanismes que conjuguer cinquante verbes à une seule forme.",
+            "Entraîne-toi sur une seule série de dix verbes, mais complète : dictionnaire, ます, て, ない, なくて, なければ. Passer par les six colonnes du même verbe fixe mieux les mécanismes que conjuguer cinquante verbes à une seule forme.",
         },
       ],
     },
@@ -78,7 +78,7 @@ export const unit22: CourseUnit = {
           romanization: "kono heya ni haitte wa ikemasen.",
           translation: "Il est interdit d'entrer dans cette pièce.",
           content:
-            "Notez que 入る est du premier groupe malgré son apparence : 入ります → 入って, jamais 「入いて」. À l'oral, は se prononce wa et fusionne souvent avec ce qui précède : 入っちゃいけません est la version familière et très courante de la même phrase.",
+            "Note que 入る est du premier groupe malgré son apparence : 入ります → 入って, jamais 「入いて」. À l'oral, は se prononce wa et fusionne souvent avec ce qui précède : 入っちゃいけません est la version familière et très courante de la même phrase.",
         },
         {
           type: "comparison",
@@ -117,7 +117,7 @@ export const unit22: CourseUnit = {
         {
           type: "warning",
           content:
-            "C'est ici que le francophone se trompe presque à coup sûr. なければなりません est une double négation qui se traduit par une affirmation. En lisant 靴を脱がなければなりません, le réflexe est de comprendre « il ne faut pas enlever ses chaussures » — le sens exact est l'inverse : « il faut enlever ses chaussures ». Prenez l'habitude de repérer le bloc なければなりません d'un seul tenant, sans essayer de traduire ses morceaux.",
+            "C'est ici que le francophone se trompe presque à coup sûr. なければなりません est une double négation qui se traduit par une affirmation. En lisant 靴を脱がなければなりません, le réflexe est de comprendre « il ne faut pas enlever ses chaussures » — le sens exact est l'inverse : « il faut enlever ses chaussures ». Prends l'habitude de repérer le bloc なければなりません d'un seul tenant, sans essayer de traduire ses morceaux.",
         },
         {
           type: "example",
@@ -130,12 +130,12 @@ export const unit22: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ないといけません dit la même chose et s'entend beaucoup plus dans la conversation : 行かないといけません = « il faut que j'y aille ». なければなりません appartient à l'écrit, aux règlements et au discours formel ; ないといけません à la parole quotidienne. Comprenez les deux, produisez d'abord ないといけません si vous parlez, なければなりません si vous écrivez.",
+            "ないといけません dit la même chose et s'entend beaucoup plus dans la conversation : 行かないといけません = « il faut que j'y aille ». なければなりません appartient à l'écrit, aux règlements et au discours formel ; ないといけません à la parole quotidienne. Comprends les deux, produis d'abord ないといけません si tu parles, なければなりません si tu écris.",
         },
         {
           type: "tip",
           content:
-            "Mémorisez les quatre formules comme un carré, pas comme une liste : てもいいです (permis) s'oppose à てはいけません (interdit) ; なくてもいいです (facultatif) s'oppose à なければなりません (obligatoire). La ligne du haut porte sur ce qu'on fait, celle du bas sur ce qu'on ne fait pas.",
+            "Mémorise les quatre formules comme un carré, pas comme une liste : てもいいです (permis) s'oppose à てはいけません (interdit) ; なくてもいいです (facultatif) s'oppose à なければなりません (obligatoire). La ligne du haut porte sur ce qu'on fait, celle du bas sur ce qu'on ne fait pas.",
         },
       ],
     },
@@ -146,7 +146,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Japon affiche ses règles partout, et rarement avec les formes que vous venez d'apprendre : les panneaux préfèrent des noms compacts. 禁煙 (interdiction de fumer), 立入禁止 (accès interdit), 使用禁止 (hors service). Le kanji 禁 signale à lui seul l'interdiction — savoir le reconnaître vous évite bien des maladresses même sans lire le reste.",
+            "Le Japon affiche ses règles partout, et rarement avec les formes que tu viens d'apprendre : les panneaux préfèrent des noms compacts. 禁煙 (interdiction de fumer), 立入禁止 (accès interdit), 使用禁止 (hors service). Le kanji 禁 signale à lui seul l'interdiction — savoir le reconnaître t'évite bien des maladresses même sans lire le reste.",
         },
         {
           type: "text",
@@ -164,7 +164,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Dans un ryokan, on vous exposera le règlement en arrivant, et il tombera exactement dans les catégories de cette unité : l'heure au-delà de laquelle il faut être rentré, la nécessité de se laver avant d'entrer dans le bain, l'interdiction d'y mettre sa serviette, les repas servis à heure fixe. Écouter ce discours avec les quatre formules en tête suffit à le comprendre presque entièrement.",
+            "Dans un ryokan, on t'exposera le règlement en arrivant, et il tombera exactement dans les catégories de cette unité : l'heure au-delà de laquelle il faut être rentré, la nécessité de se laver avant d'entrer dans le bain, l'interdiction d'y mettre sa serviette, les repas servis à heure fixe. Écouter ce discours avec les quatre formules en tête suffit à le comprendre presque entièrement.",
         },
         {
           type: "tip",
@@ -256,8 +256,8 @@ export const unit22: CourseUnit = {
     "Forme en ない : deuxième groupe, ます tombe et ない s'ajoute (食べない) ; premier groupe, le kana devant ます passe de la ligne い à la ligne あ (書かない) — sauf les verbes en い, qui passent par わ (払わない). Irréguliers : しない et 来ない (こない).",
     "Le carré à mémoriser : てもいいです (permis) contre てはいけません (interdit), なくてもいいです (facultatif) contre なければなりません (obligatoire).",
     "なければなりません est une double négation qui se traduit par une affirmation : 靴を脱がなければなりません = « il FAUT enlever ses chaussures », et non le contraire.",
-    "Dans la conversation, préférez ないといけません pour l'obligation et ないでください pour demander à quelqu'un de s'abstenir ; てはいけません est la formule des règlements et de l'autorité.",
-    "Sur le terrain, le kanji 禁 signale l'interdiction (禁煙、立入禁止) et ご遠慮ください formule poliment une interdiction réelle. Devant un doute, demandez avec 〜てもいいですか plutôt que d'agir puis de vous excuser.",
+    "Dans la conversation, préfère ないといけません pour l'obligation et ないでください pour demander à quelqu'un de s'abstenir ; てはいけません est la formule des règlements et de l'autorité.",
+    "Sur le terrain, le kanji 禁 signale l'interdiction (禁煙、立入禁止) et ご遠慮ください formule poliment une interdiction réelle. Devant un doute, demande avec 〜てもいいですか plutôt que d'agir puis de t'excuser.",
   ],
 
   vocabulary: [

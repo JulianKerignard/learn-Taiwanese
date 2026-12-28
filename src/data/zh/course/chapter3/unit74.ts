@@ -98,7 +98,7 @@ export const unit74: CourseUnit = {
         {
           type: "comparison",
           content:
-            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant à l'oral, surtout à Taïwan. 和 est plus formel/écrit. À l'oral taïwanais, préférez 跟.",
+            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant à l'oral, surtout à Taïwan. 和 est plus formel/écrit. À l'oral taïwanais, préfère 跟.",
         },
       ],
     },

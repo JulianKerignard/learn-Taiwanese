@@ -39,7 +39,7 @@ export const unit14: CourseUnit = {
           romanization: "niku o tabemasen.",
           translation: "Je ne mange pas de viande.",
           content:
-            "Une seule forme couvre « je n'en mange pas en ce moment », « je n'en mange jamais » et « je n'en mangerai pas ». C'est la phrase à connaître par cœur si vous êtes végétarien : au restaurant, にくを食べません est compris immédiatement, là où une explication longue ne le sera pas.",
+            "Une seule forme couvre « je n'en mange pas en ce moment », « je n'en mange jamais » et « je n'en mangerai pas ». C'est la phrase à connaître par cœur si tu es végétarien : au restaurant, にくを食べません est compris immédiatement, là où une explication longue ne le sera pas.",
         },
         {
           type: "text",
@@ -49,12 +49,12 @@ export const unit14: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux réflexes francophones à couper tout de suite. Un : ne cherchez pas à fabriquer « je vais manger » avec un verbe auxiliaire — 食べます le dit déjà. Deux : ne mettez jamais です après un verbe en ます. ×食べますです n'existe pas ; です sert aux noms et aux adjectifs, ます se suffit à lui-même.",
+            "Deux réflexes francophones à couper tout de suite. Un : ne cherche pas à fabriquer « je vais manger » avec un verbe auxiliaire — 食べます le dit déjà. Deux : ne mets jamais です après un verbe en ます. ×食べますです n'existe pas ; です sert aux noms et aux adjectifs, ます se suffit à lui-même.",
         },
         {
           type: "tip",
           content:
-            "Apprenez chaque verbe par paire : forme du dictionnaire et forme en ます (飲む / 飲みます). Les dictionnaires et les manuels de grammaire listent toujours la première, la vie courante emploie la seconde. Savoir passer de l'une à l'autre est exactement l'objet de la section suivante.",
+            "Apprends chaque verbe par paire : forme du dictionnaire et forme en ます (飲む / 飲みます). Les dictionnaires et les manuels de grammaire listent toujours la première, la vie courante emploie la seconde. Savoir passer de l'une à l'autre est exactement l'objet de la section suivante.",
         },
       ],
     },
@@ -96,7 +96,7 @@ export const unit14: CourseUnit = {
           romanization: "ato de denwa shimasu.",
           translation: "Je téléphonerai plus tard.",
           content:
-            "する est la machine à fabriquer des verbes du japonais : accolé à un nom, il le transforme en action. でんわ (le téléphone) devient でんわします (téléphoner), そうじ (le ménage) devient そうじします. Chaque nom d'activité que vous apprenez vous offre donc un verbe gratuit.",
+            "する est la machine à fabriquer des verbes du japonais : accolé à un nom, il le transforme en action. でんわ (le téléphone) devient でんわします (téléphoner), そうじ (le ménage) devient そうじします. Chaque nom d'activité que tu apprends t'offre donc un verbe gratuit.",
         },
         {
           type: "tip",
@@ -138,7 +138,7 @@ export const unit14: CourseUnit = {
         {
           type: "comparison",
           content:
-            "コーヒーを飲みますか。 demande un fait : buvez-vous du café ? いっしょに飲みませんか。 est une invitation : « on en prendrait bien un ensemble ? ». La question négative en ませんか est la façon normale et polie de proposer quelque chose au Japon, parce qu'elle laisse ouverte la possibilité de refuser. Poser 飲みますか pour inviter sonne comme un sondage.",
+            "コーヒーを飲みますか。 demande un fait : bois-tu du café ? いっしょに飲みませんか。 est une invitation : « on en prendrait bien un ensemble ? ». La question négative en ませんか est la façon normale et polie de proposer quelque chose au Japon, parce qu'elle laisse ouverte la possibilité de refuser. Poser 飲みますか pour inviter sonne comme un sondage.",
         },
         {
           type: "warning",
@@ -159,7 +159,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous allez entendre ます en permanence dès l'aéroport : les annonces de train, les caissiers, les serveurs, les guichets parlent tous à cette forme, souvent avec des formules encore plus polies bâties dessus. Commencer par ます signifie qu'on peut s'adresser à n'importe qui dès le premier jour sans risquer d'être impoli — c'est exactement pour cette raison que tous les manuels japonais l'enseignent avant la forme neutre.",
+            "Tu vas entendre ます en permanence dès l'aéroport : les annonces de train, les caissiers, les serveurs, les guichets parlent tous à cette forme, souvent avec des formules encore plus polies bâties dessus. Commencer par ます signifie qu'on peut s'adresser à n'importe qui dès le premier jour sans risquer d'être impoli — c'est exactement pour cette raison que tous les manuels japonais l'enseignent avant la forme neutre.",
         },
         {
           type: "example",
@@ -167,17 +167,17 @@ export const unit14: CourseUnit = {
           romanization: "nihongo ga wakarimasu ka.",
           translation: "Vous comprenez le japonais ?",
           content:
-            "わかります n'est pas un verbe d'action mais un verbe d'état : son complément se marque avec が, pas avec を. ×日本語をわかります est l'une des fautes les plus répandues chez les apprenants francophones, parce que le français dit « comprendre quelque chose ». Retenez la phrase entière plutôt que la règle.",
+            "わかります n'est pas un verbe d'action mais un verbe d'état : son complément se marque avec が, pas avec を. ×日本語をわかります est l'une des fautes les plus répandues chez les apprenants francophones, parce que le français dit « comprendre quelque chose ». Retiens la phrase entière plutôt que la règle.",
         },
         {
           type: "warning",
           content:
-            "Évitez あなた (« vous »). あなたは行きますか sonne froid, voire condescendant, alors que le pronom paraît neutre en français. On emploie le nom de la personne suivi de さん — 田中さんは行きますか — ou, le plus souvent, on ne dit rien du tout : le contexte suffit.",
+            "Évite あなた (« vous »). あなたは行きますか sonne froid, voire condescendant, alors que le pronom paraît neutre en français. On emploie le nom de la personne suivi de さん — 田中さんは行きますか — ou, le plus souvent, on ne dit rien du tout : le contexte suffit.",
         },
         {
           type: "tip",
           content:
-            "Méthode concrète : pour chaque nouveau verbe, notez trois choses sur la même fiche — la forme du dictionnaire, la forme en ます, le groupe. 飲む / 飲みます / godan. Quinze verbes traités ainsi valent mieux que cinquante appris comme des mots isolés, parce que vous pourrez les conjuguer.",
+            "Méthode concrète : pour chaque nouveau verbe, note trois choses sur la même fiche — la forme du dictionnaire, la forme en ます, le groupe. 飲む / 飲みます / godan. Quinze verbes traités ainsi valent mieux que cinquante appris comme des mots isolés, parce que tu pourras les conjuguer.",
         },
       ],
     },

@@ -59,7 +59,7 @@ export const unit19: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, on préfère envoyer un message LINE plutôt que d'appeler. Si quelqu'un vous dit 我傳給你 (wǒ chuán gěi nǐ, je te l'envoie), il parle d'un message LINE, pas d'un SMS. Le SMS est quasiment mort à Taïwan.",
+            "À Taïwan, on préfère envoyer un message LINE plutôt que d'appeler. Si quelqu'un te dit 我傳給你 (wǒ chuán gěi nǐ, je te l'envoie), il parle d'un message LINE, pas d'un SMS. Le SMS est quasiment mort à Taïwan.",
         },
       ],
     },
@@ -70,7 +70,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Dès votre arrivée à Taïwan, la première chose à faire est d'acheter une carte SIM. Les comptoirs des opérateurs sont disponibles directement à l'aéroport de Taoyuan. Voici les structures pour vous en sortir.",
+            "Dès ton arrivée à Taïwan, la première chose à faire est d'acheter une carte SIM. Les comptoirs des opérateurs sont disponibles directement à l'aéroport de Taoyuan. Voici les structures pour t'en sortir.",
         },
         {
           type: "text",
@@ -144,7 +144,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Donner son LINE est plus courant que donner son numéro de téléphone. Quand quelqu'un demande 你的LINE是什麼？(quel est ton LINE ?), il veut votre identifiant LINE, pas votre numéro. L'expression 加LINE (jiā LINE, ajouter sur LINE) est utilisée des dizaines de fois par jour.",
+            "Donner son LINE est plus courant que donner son numéro de téléphone. Quand quelqu'un demande 你的LINE是什麼？(quel est ton LINE ?), il veut ton identifiant LINE, pas ton numéro. L'expression 加LINE (jiā LINE, ajouter sur LINE) est utilisée des dizaines de fois par jour.",
         },
         {
           type: "text",
@@ -159,7 +159,7 @@ export const unit19: CourseUnit = {
         {
           type: "tip",
           content:
-            "Premier réflexe en arrivant à Taïwan : télécharger LINE, créer un compte, et mettre une photo de profil. Quand quelqu'un vous dit 加我 (jiā wǒ, ajoute-moi), sortez votre QR code LINE. C'est le premier geste social numérique à Taïwan.",
+            "Premier réflexe en arrivant à Taïwan : télécharger LINE, créer un compte, et mettre une photo de profil. Quand quelqu'un te dit 加我 (jiā wǒ, ajoute-moi), sors ton QR code LINE. C'est le premier geste social numérique à Taïwan.",
         },
       ],
     },

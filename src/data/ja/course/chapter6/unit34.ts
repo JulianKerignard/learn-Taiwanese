@@ -34,7 +34,7 @@ export const unit34: CourseUnit = {
           romanization: "itsumo osewa ni natte orimasu.",
           translation: "Merci de votre confiance. (formule d'ouverture professionnelle)",
           content:
-            "Mot à mot : « je reçois toujours vos bons soins ». C'est le bonjour du monde du travail, prononcé même à quelqu'un qu'on n'a jamais eu au bout du fil, du moment que les deux entreprises travaillent ensemble. N'essayez pas de la traduire, elle n'a pas d'équivalent français : traitez-la comme un bloc unique.",
+            "Mot à mot : « je reçois toujours vos bons soins ». C'est le bonjour du monde du travail, prononcé même à quelqu'un qu'on n'a jamais eu au bout du fil, du moment que les deux entreprises travaillent ensemble. N'essaie pas de la traduire, elle n'a pas d'équivalent français : traite-la comme un bloc unique.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit34: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prenez trois notes pendant que l'autre parle : 会社名 (l'entreprise), お名前 (le nom), ご用件 (l'objet de l'appel). C'est exactement ce qu'on vous demandera ensuite, et c'est ce qui vous évite de faire répéter — 恐れ入りますが、もう一度お願いいたします étant tout de même préférable à une erreur de transmission.",
+            "Prends trois notes pendant que l'autre parle : 会社名 (l'entreprise), お名前 (le nom), ご用件 (l'objet de l'appel). C'est exactement ce qu'on te demandera ensuite, et c'est ce qui t'évite de faire répéter — 恐れ入りますが、もう一度お願いいたします étant tout de même préférable à une erreur de transmission.",
         },
       ],
     },
@@ -97,7 +97,7 @@ export const unit34: CourseUnit = {
         {
           type: "tip",
           content:
-            "恐れ入りますが sert d'amortisseur devant n'importe quelle demande : 恐れ入りますが、お名前をもう一度お願いいたします. Placez-le systématiquement avant une requête — sans ce coussin, une demande directe passe pour brutale, même formulée en 敬語 impeccable.",
+            "恐れ入りますが sert d'amortisseur devant n'importe quelle demande : 恐れ入りますが、お名前をもう一度お願いいたします. Place-le systématiquement avant une requête — sans ce coussin, une demande directe passe pour brutale, même formulée en 敬語 impeccable.",
         },
       ],
     },
@@ -184,12 +184,12 @@ export const unit34: CourseUnit = {
         {
           type: "warning",
           content:
-            "了解しました est très répandu à l'écrit entre collègues, mais mal reçu d'un junior vers un supérieur ou vers un client, où il passe pour désinvolte. Le débat existe entre Japonais eux-mêmes ; en tant qu'étranger, tranchez-le simplement : 承知しました dans tous les cas où vous hésitez.",
+            "了解しました est très répandu à l'écrit entre collègues, mais mal reçu d'un junior vers un supérieur ou vers un client, où il passe pour désinvolte. Le débat existe entre Japonais eux-mêmes ; en tant qu'étranger, tranche-le simplement : 承知しました dans tous les cas où tu hésites.",
         },
         {
           type: "tip",
           content:
-            "Ne confondez pas 打ち合わせ et 会議. Le 打ち合わせ réunit deux ou trois personnes pour caler un point de travail, sans formalisme. La 会議 est convoquée, a un ordre du jour et donne lieu à un 議事録, le compte rendu. Proposer un 打ち合わせ engage beaucoup moins votre interlocuteur.",
+            "Ne confonds pas 打ち合わせ et 会議. Le 打ち合わせ réunit deux ou trois personnes pour caler un point de travail, sans formalisme. La 会議 est convoquée, a un ordre du jour et donne lieu à un 議事録, le compte rendu. Proposer un 打ち合わせ engage beaucoup moins ton interlocuteur.",
         },
       ],
     },

@@ -68,7 +68,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces exercices combinent plusieurs points de grammaire dans une même phrase. C'est le niveau de complexité que vous rencontrerez dans les conversations réelles à Taïwan.",
+            "Ces exercices combinent plusieurs points de grammaire dans une même phrase. C'est le niveau de complexité que tu rencontreras dans les conversations réelles à Taïwan.",
         },
         {
           type: "example",
@@ -100,42 +100,42 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "5 mini-situations à résoudre en chinois. Pour chaque situation, construisez la phrase appropriée en combinant les points de grammaire des chapitres 3-4. Vérifiez ensuite avec la correction.",
+            "5 mini-situations à résoudre en chinois. Pour chaque situation, construis la phrase appropriée en combinant les points de grammaire des chapitres 3-4. Vérifie ensuite avec la correction.",
         },
         {
           type: "example",
           native: "我吃過臭豆腐，很好吃！",
           romanization: "wǒ chī guò chòudòufu, hěn hǎochī!",
           translation: "J'ai déjà mangé du tofu puant, c'est délicieux !",
-          content: "Situation 1 : Un ami vous demande si vous avez goûté le tofu puant.",
+          content: "Situation 1 : Un ami te demande si tu as goûté le tofu puant.",
         },
         {
           type: "example",
           native: "這件比那件貴，可是比較好看。",
           romanization: "zhè jiàn bǐ nà jiàn guì, kěshì bǐjiào hǎokàn.",
           translation: "Celui-ci est plus cher que celui-là, mais plus joli.",
-          content: "Situation 2 : Vous comparez deux vêtements dans un magasin.",
+          content: "Situation 2 : Tu compares deux vêtements dans un magasin.",
         },
         {
           type: "example",
           native: "不好意思，我不會說中文，你會說英文嗎？",
           romanization: "bù hǎo yìsi, wǒ bú huì shuō Zhōngwén, nǐ huì shuō Yīngwén ma?",
           translation: "Excusez-moi, je ne sais pas parler chinois, vous parlez anglais ?",
-          content: "Situation 3 : Vous êtes perdu et demandez de l'aide.",
+          content: "Situation 3 : Tu es perdu et demande de l'aide.",
         },
         {
           type: "example",
           native: "我來台灣以後，天氣變熱了。",
           romanization: "wǒ lái Táiwān yǐhòu, tiānqì biàn rè le.",
           translation: "Depuis que je suis arrivé à Taïwan, le temps est devenu chaud.",
-          content: "Situation 4 : Vous décrivez le changement de météo depuis votre arrivée.",
+          content: "Situation 4 : Tu décris le changement de météo depuis ton arrivée.",
         },
         {
           type: "example",
           native: "我覺得台灣的夜市是最好玩的。",
           romanization: "wǒ juéde Táiwān de yèshì shì zuì hǎowán de.",
           translation: "Je trouve que les marchés de nuit de Taïwan sont les plus amusants.",
-          content: "Situation 5 : Vous donnez votre opinion sur les marchés de nuit.",
+          content: "Situation 5 : Tu donnes ton opinion sur les marchés de nuit.",
         },
       ],
     },

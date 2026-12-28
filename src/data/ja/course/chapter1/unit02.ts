@@ -18,7 +18,7 @@ export const unit02: CourseUnit = {
         {
           type: "text",
           content:
-            "Le principe de l'unité 1 continue : une consonne se combine aux cinq voyelles dans l'ordre a-i-u-e-o. La consonne s donne donc さ し す せ そ. Mais la deuxième case ne se lit pas « si » : elle se lit « shi ». Ce n'est pas un caprice, c'est une évolution phonétique régulière — devant い, le s japonais s'est déplacé vers l'arrière du palais. Retenez la conséquence pratique : la more « si » n'existe pas en japonais standard.",
+            "Le principe de l'unité 1 continue : une consonne se combine aux cinq voyelles dans l'ordre a-i-u-e-o. La consonne s donne donc さ し す せ そ. Mais la deuxième case ne se lit pas « si » : elle se lit « shi ». Ce n'est pas un caprice, c'est une évolution phonétique régulière — devant い, le s japonais s'est déplacé vers l'arrière du palais. Retiens la conséquence pratique : la more « si » n'existe pas en japonais standard.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit02: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne dites jamais « si ». Un francophone lit spontanément し comme le « si » de « ainsi », et le mot devient inintelligible pour une oreille japonaise, parce qu'aucun mot japonais ne contient cette more. La bonne cible est le « chi » de « chic », en un seul temps.",
+            "Ne dis jamais « si ». Un francophone lit spontanément し comme le « si » de « ainsi », et le mot devient inintelligible pour une oreille japonaise, parce qu'aucun mot japonais ne contient cette more. La bonne cible est le « chi » de « chic », en un seul temps.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit02: CourseUnit = {
           romanization: "sushi",
           translation: "Les sushis",
           content:
-            "Deux mores, deux temps égaux : « su-shi ». Le う de す reste plat, lèvres non arrondies (le piège de l'unité 1), donc ce n'est pas « sou-chi ». Notez au passage qu'il n'y a pas de marque de pluriel : すし désigne indifféremment un sushi ou une assiette entière.",
+            "Deux mores, deux temps égaux : « su-shi ». Le う de す reste plat, lèvres non arrondies (le piège de l'unité 1), donc ce n'est pas « sou-chi ». Note au passage qu'il n'y a pas de marque de pluriel : すし désigne indifféremment un sushi ou une assiette entière.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit02: CourseUnit = {
         {
           type: "tip",
           content:
-            "Écrivez la ligne entière en la prononçant à voix haute, dix fois, puis relisez-la de droite à gauche pour casser l'effet de récitation. Tant que vous récitez « sa-shi-su-se-so » d'un bloc pour retrouver un kana isolé, vous ne le lisez pas encore.",
+            "Écris la ligne entière en la prononçant à voix haute, dix fois, puis relis-la de droite à gauche pour casser l'effet de récitation. Tant que tu récites « sa-shi-su-se-so » d'un bloc pour retrouver un kana isolé, tu ne le lis pas encore.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit02: CourseUnit = {
           romanization: "ta chi tsu te to",
           translation: "ta — chi — tsu — té — to",
           content:
-            "ち est presque l'image en miroir de さ : c'est la confusion visuelle la plus fréquente à ce stade, comparez-les côte à côte dès maintenant. つ et し sont deux traits uniques courbés, mais つ se développe horizontalement et し verticalement.",
+            "ち est presque l'image en miroir de さ : c'est la confusion visuelle la plus fréquente à ce stade, compare-les côte à côte dès maintenant. つ et し sont deux traits uniques courbés, mais つ se développe horizontalement et し verticalement.",
         },
         {
           type: "text",
@@ -86,12 +86,12 @@ export const unit02: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparez つき (la lune) et すき (aimé, apprécié). Si vous relâchez le « t » initial, la lune devient un adjectif d'affection : deux mots courants séparés par une seule attaque de langue. C'est le test le plus honnête pour savoir si votre つ est en place.",
+            "Compare つき (la lune) et すき (aimé, apprécié). Si tu relâches le « t » initial, la lune devient un adjectif d'affection : deux mots courants séparés par une seule attaque de langue. C'est le test le plus honnête pour savoir si ton つ est en place.",
         },
         {
           type: "tip",
           content:
-            "Méthode d'entraînement : prononcez le mot français « chats » suivi d'un « ou » très bref — « chats-ou » — puis retirez le « cha ». Il reste « tsou ». Serrez ensuite la durée jusqu'à obtenir un seul temps et défaites l'arrondi des lèvres. Enregistrez-vous : votre oreille se trompe, le micro non.",
+            "Méthode d'entraînement : prononce le mot français « chats » suivi d'un « ou » très bref — « chats-ou » — puis retire le « cha ». Il reste « tsou ». Serre ensuite la durée jusqu'à obtenir un seul temps et défais l'arrondi des lèvres. Enregistre-toi : ton oreille se trompe, le micro non.",
         },
       ],
     },
@@ -115,7 +115,7 @@ export const unit02: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ぬ et ね ont la même boucle croisée à droite ; seule la partie gauche les distingue, verticale pour ね, oblique pour ぬ. Prenez l'habitude de regarder la gauche du signe avant la droite : c'est là que se joue la différence dans toute cette ligne.",
+            "ぬ et ね ont la même boucle croisée à droite ; seule la partie gauche les distingue, verticale pour ね, oblique pour ぬ. Prends l'habitude de regarder la gauche du signe avant la droite : c'est là que se joue la différence dans toute cette ligne.",
         },
         {
           type: "example",
@@ -123,7 +123,7 @@ export const unit02: CourseUnit = {
           romanization: "neko",
           translation: "Le chat",
           content:
-            "ね de cette unité, こ de l'unité 1. La hauteur chute après la première more : NE-ko. Le mot s'écrit aussi bien en hiragana qu'avec son kanji, et vous le verrez partout — le chat est omniprésent dans la signalétique et la publicité japonaises.",
+            "ね de cette unité, こ de l'unité 1. La hauteur chute après la première more : NE-ko. Le mot s'écrit aussi bien en hiragana qu'avec son kanji, et tu le verras partout — le chat est omniprésent dans la signalétique et la publicité japonaises.",
         },
         {
           type: "example",
@@ -131,12 +131,12 @@ export const unit02: CourseUnit = {
           romanization: "inu",
           translation: "Le chien",
           content:
-            "Schéma inverse de ねこ : la chute arrive après la deuxième more, donc i-NU, et ce qui suit le mot redescend. Entraînez les deux mots en alternance, c'est votre première paire d'accents contrastés.",
+            "Schéma inverse de ねこ : la chute arrive après la deuxième more, donc i-NU, et ce qui suit le mot redescend. Entraîne les deux mots en alternance, c'est ta première paire d'accents contrastés.",
         },
         {
           type: "warning",
           content:
-            "Deux confusions vous attendent à l'unité suivante : ね contre れ, et ぬ contre め. Notez-les dès maintenant sur votre fiche, parce qu'elles arrivent au moment où vous croirez la ligne な acquise.",
+            "Deux confusions t'attendent à l'unité suivante : ね contre れ, et ぬ contre め. Note-les dès maintenant sur ta fiche, parce qu'elles arrivent au moment où tu croiras la ligne な acquise.",
         },
       ],
     },
@@ -147,12 +147,12 @@ export const unit02: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous connaissez vingt-cinq kana, soit un peu plus de la moitié du syllabaire de base. L'objectif change de nature : il ne s'agit plus de déchiffrer signe par signe mais de reconnaître le mot entier d'un coup d'œil, comme vous le faites en français. Le décodage lettre à lettre est une étape normale, pas un objectif.",
+            "Tu connais vingt-cinq kana, soit un peu plus de la moitié du syllabaire de base. L'objectif change de nature : il ne s'agit plus de déchiffrer signe par signe mais de reconnaître le mot entier d'un coup d'œil, comme tu le fais en français. Le décodage lettre à lettre est une étape normale, pas un objectif.",
         },
         {
           type: "tip",
           content:
-            "Chronométrez-vous. Prenez dix mots de l'unité et visez trois secondes par mot, puis une seconde. La lecture fluide s'obtient par la vitesse imposée, pas par la relecture attentive.",
+            "Chronométre-toi. Prends dix mots de l'unité et vise trois secondes par mot, puis une seconde. La lecture fluide s'obtient par la vitesse imposée, pas par la relecture attentive.",
         },
         {
           type: "example",
@@ -160,7 +160,7 @@ export const unit02: CourseUnit = {
           romanization: "chikatetsu",
           translation: "Le métro",
           content:
-            "Quatre mores, quatre kana, tous vus dans les unités 1 et 2 : ち-か-て-つ. Mot indispensable dès votre premier jour à Tokyo ou Osaka, et bon test pour votre つ final. Schéma plat : rien ne redescend.",
+            "Quatre mores, quatre kana, tous vus dans les unités 1 et 2 : ち-か-て-つ. Mot indispensable dès ton premier jour à Tokyo ou Osaka, et bon test pour ton つ final. Schéma plat : rien ne redescend.",
         },
         {
           type: "example",
@@ -168,12 +168,12 @@ export const unit02: CourseUnit = {
           romanization: "Tanaka",
           translation: "Tanaka (nom de famille)",
           content:
-            "L'un des noms de famille les plus répandus du Japon. Au Japon le nom de famille précède le prénom, et c'est lui que l'on emploie pour s'adresser aux gens : on vous appellera par votre nom suivi de « -san », jamais par votre prénom seul dans un cadre professionnel.",
+            "L'un des noms de famille les plus répandus du Japon. Au Japon le nom de famille précède le prénom, et c'est lui que l'on emploie pour s'adresser aux gens : on t'appellera par ton nom suivi de « -san », jamais par ton prénom seul dans un cadre professionnel.",
         },
         {
           type: "text",
           content:
-            "Test de sortie : lisez à voix haute, sans rōmaji et sans hésitation, すし、いす、した、そこ、そと、たかい、つき、なつ、なに、ねこ、いぬ、のど、にく、さかな、ちかてつ. Si un mot vous arrête plus d'une seconde, isolez le kana responsable et réécrivez-le vingt fois.",
+            "Test de sortie : lis à voix haute, sans rōmaji et sans hésitation, すし、いす、した、そこ、そと、たかい、つき、なつ、なに、ねこ、いぬ、のど、にく、さかな、ちかてつ. Si un mot t'arrête plus d'une seconde, isole le kana responsable et réécris-le vingt fois.",
         },
       ],
     },
@@ -184,7 +184,7 @@ export const unit02: CourseUnit = {
       "Au comptoir d'un petit restaurant de sushis. Chaque réplique n'utilise que les kana des unités 1 et 2.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すし？",
         romanization: "sushi?",
         french: "Des sushis ?",
@@ -195,10 +195,10 @@ export const unit02: CourseUnit = {
         native: "そこ。",
         romanization: "soko.",
         french: "Là.",
-        note: "そこ désigne un endroit proche de votre interlocuteur, alors que ここ (unité 1) désigne l'endroit où vous êtes.",
+        note: "そこ désigne un endroit proche de ton interlocuteur, alors que ここ (unité 1) désigne l'endroit où tu es.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "たかい？",
         romanization: "takai?",
         french: "C'est cher ?",
@@ -211,7 +211,7 @@ export const unit02: CourseUnit = {
         note: "La négation d'un adjectif en -い se forme en -くない. Tu n'as rien à retenir ici, seulement à lire.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "さかな？",
         romanization: "sakana?",
         french: "Du poisson ?",

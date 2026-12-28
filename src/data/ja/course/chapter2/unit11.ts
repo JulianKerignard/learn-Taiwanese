@@ -36,7 +36,7 @@ export const unit11: CourseUnit = {
         {
           type: "warning",
           content:
-            "Erreur classique du francophone : traduire mécaniquement « ça » par これ. Si l'objet est dans les mains de votre interlocuteur, これ est faux, même s'il est à trente centimètres de vous : il faut それ. Inversement, ne réservez pas あれ à ce qui est très loin — あれ est simplement « hors de nos deux sphères ».",
+            "Erreur classique du francophone : traduire mécaniquement « ça » par これ. Si l'objet est dans les mains de ton interlocuteur, これ est faux, même s'il est à trente centimètres de toi : il faut それ. Inversement, ne réserve pas あれ à ce qui est très loin — あれ est simplement « hors de nos deux sphères ».",
         },
         {
           type: "text",
@@ -46,7 +46,7 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour ancrer les trois formes, entraînez-vous chez vous avec un seul objet : dans la main → これ, posé de l'autre côté de la table → それ (en imaginant quelqu'un assis là), à l'autre bout de la pièce → あれ. Dites-le à voix haute en déplaçant l'objet. Dix minutes suffisent à installer le réflexe.",
+            "Pour ancrer les trois formes, entraîne-toi chez toi avec un seul objet : dans la main → これ, posé de l'autre côté de la table → それ (en imaginant quelqu'un assis là), à l'autre bout de la pièce → あれ. Dis-le à voix haute en déplaçant l'objet. Dix minutes suffisent à installer le réflexe.",
         },
       ],
     },
@@ -78,7 +78,7 @@ export const unit11: CourseUnit = {
         {
           type: "warning",
           content:
-            "Les deux fautes symétriques : ×この は高いです (この employé seul) et ×これ本です (これ suivi d'un nom). Le test est simple : si vous nommez la chose, prenez この ; si vous ne la nommez pas, prenez これ.",
+            "Les deux fautes symétriques : ×この は高いです (この employé seul) et ×これ本です (これ suivi d'un nom). Le test est simple : si tu nommes la chose, prends この ; si tu ne la nommes pas, prends これ.",
         },
         {
           type: "comparison",
@@ -88,7 +88,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La même famille couvre les lieux et les directions : ここ・そこ・あそこ (ici, là, là-bas) et こちら・そちら・あちら (par ici, par là — plus polis, ils servent aussi à dire « celui-ci » avec déférence). Retenez la seule irrégularité de tout le tableau : la série des lieux donne あそこ, jamais あこ.",
+            "La même famille couvre les lieux et les directions : ここ・そこ・あそこ (ici, là, là-bas) et こちら・そちら・あちら (par ici, par là — plus polis, ils servent aussi à dire « celui-ci » avec déférence). Retiens la seule irrégularité de tout le tableau : la série des lieux donne あそこ, jamais あこ.",
         },
         {
           type: "tip",
@@ -120,12 +120,12 @@ export const unit11: CourseUnit = {
           romanization: "dono kasa ga takai desu ka.",
           translation: "Quel parapluie est cher ?",
           content:
-            "どの est un déterminant, exactement comme この : il lui faut un nom. ×どのですか n'existe pas ; pour poser la question sans nommer l'objet, il faut passer à どれ. Notez encore le が imposé par l'interrogatif.",
+            "どの est un déterminant, exactement comme この : il lui faut un nom. ×どのですか n'existe pas ; pour poser la question sans nommer l'objet, il faut passer à どれ. Note encore le が imposé par l'interrogatif.",
         },
         {
           type: "text",
           content:
-            "La question d'identification de base est これは何ですか。 Sa réponse renverse naturellement le démonstratif : ce qui est これ pour vous est それ pour votre interlocuteur, il répondra donc それは…です。 Ce basculement surprend au début ; il est en réalité la preuve que le système des sphères est bien compris de part et d'autre.",
+            "La question d'identification de base est これは何ですか。 Sa réponse renverse naturellement le démonstratif : ce qui est これ pour toi est それ pour ton interlocuteur, il répondra donc それは…です。 Ce basculement surprend au début ; il est en réalité la preuve que le système des sphères est bien compris de part et d'autre.",
         },
         {
           type: "example",
@@ -133,7 +133,7 @@ export const unit11: CourseUnit = {
           romanization: "kore wa nan desu ka.",
           translation: "Qu'est-ce que c'est ?",
           content:
-            "Vous tenez l'objet, donc これ. La réponse typique du vendeur sera それはおみやげです (c'est un souvenir), avec それ puisque l'objet est chez vous. Attention à la lecture : 何 se lit なん devant です, jamais なに.",
+            "Tu tiens l'objet, donc これ. La réponse typique du vendeur sera それはおみやげです (c'est un souvenir), avec それ puisque l'objet est chez toi. Attention à la lecture : 何 se lit なん devant です, jamais なに.",
         },
         {
           type: "warning",
@@ -149,7 +149,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Le personnel de vente n'emploie presque jamais これ・それ・あれ pour parler des articles : il dit こちら・そちら・あちら. Ce n'est pas une question de distance mais de registre — こちら est la forme déférente. « こちらは千二百円です » est ce que vous entendrez. De votre côté, répondre これ est parfaitement normal : le client n'a pas à se hausser au même niveau de politesse.",
+            "Le personnel de vente n'emploie presque jamais これ・それ・あれ pour parler des articles : il dit こちら・そちら・あちら. Ce n'est pas une question de distance mais de registre — こちら est la forme déférente. « こちらは千二百円です » est ce que tu entendras. De ton côté, répondre これ est parfaitement normal : le client n'a pas à se hausser au même niveau de politesse.",
         },
         {
           type: "example",
@@ -157,12 +157,12 @@ export const unit11: CourseUnit = {
           romanization: "kochira wa ikaga desu ka.",
           translation: "Et celui-ci, qu'en pensez-vous ?",
           content:
-            "いかが est la version polie de どう. La phrase est la formule standard du commerce japonais : le vendeur propose un article en le désignant par こちら, jamais par これ. La reconnaître vous évite de chercher un mot que vous connaissez déjà sous une autre forme.",
+            "いかが est la version polie de どう. La phrase est la formule standard du commerce japonais : le vendeur propose un article en le désignant par こちら, jamais par これ. La reconnaître t'évite de chercher un mot que tu connais déjà sous une autre forme.",
         },
         {
           type: "text",
           content:
-            "Pour acheter, la structure est ...をください. Avec un démonstratif : これをください (« celui-ci, s'il vous plaît »). À l'oral rapide on entend souvent これください, sans particule : c'est courant et acceptable en boutique, mais gardez を à l'écrit et dans un cadre formel.",
+            "Pour acheter, la structure est ...をください. Avec un démonstratif : これをください (« celui-ci, s'il vous plaît »). À l'oral rapide on entend souvent これください, sans particule : c'est courant et acceptable en boutique, mais garde を à l'écrit et dans un cadre formel.",
         },
         {
           type: "warning",
@@ -172,12 +172,12 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "あれ a une seconde vie comme interjection : « あれ？ » prononcé avec une intonation montante signifie « tiens ? », « ah bon ? » — l'objet cherché n'est pas là, la carte ne passe pas, la porte est fermée. Vous l'entendrez plusieurs fois par jour, et il ne s'agit pas du démonstratif.",
+            "あれ a une seconde vie comme interjection : « あれ？ » prononcé avec une intonation montante signifie « tiens ? », « ah bon ? » — l'objet cherché n'est pas là, la carte ne passe pas, la porte est fermée. Tu l'entendras plusieurs fois par jour, et il ne s'agit pas du démonstratif.",
         },
         {
           type: "tip",
           content:
-            "En konbini, écoutez la structure « こちらは〜円になります ». Ce になります à la place de です est du langage commercial standardisé ; il n'est pas incorrect, mais ne l'imitez pas — en tant que client, dites です.",
+            "En konbini, écoute la structure « こちらは〜円になります ». Ce になります à la place de です est du langage commercial standardisé ; il n'est pas incorrect, mais ne l'imite pas — en tant que client, dis です.",
         },
       ],
     },
@@ -188,7 +188,7 @@ export const unit11: CourseUnit = {
       "Dans une boutique de souvenirs. Trois objets sont placés à trois endroits différents : un dans tes mains, un derrière le comptoir, un sur une étagère haute. C'est exactement la situation qui oppose これ, それ et あれ.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、これは何ですか。",
         romanization: "sumimasen, kore wa nan desu ka.",
         french: "Excusez-moi, qu'est-ce que c'est ?",
@@ -202,7 +202,7 @@ export const unit11: CourseUnit = {
         note: "Elle parle du même objet que toi, mais il est dans ta sphère : de sa bouche il sort それ.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "あれもおみやげですか。",
         romanization: "are mo omiyage desu ka.",
         french: "Et cela là-bas, c'est aussi un souvenir ?",
@@ -216,7 +216,7 @@ export const unit11: CourseUnit = {
         note: "あちら et non あれ : le personnel de vente reste sur la série polie.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "あのかさはいくらですか。",
         romanization: "ano kasa wa ikura desu ka.",
         french: "Combien coûte ce parapluie-là ?",
@@ -230,7 +230,7 @@ export const unit11: CourseUnit = {
         note: "八百 devient はっぴゃく : révision directe de l'unité précédente.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "じゃあ、あれをください。",
         romanization: "jaa, are o kudasai.",
         french: "Alors, je prends celui-là.",
@@ -244,7 +244,7 @@ export const unit11: CourseUnit = {
     "これ・それ・あれ sont des pronoms autonomes ; この・その・あの sont des déterminants et exigent un nom : この本, jamais ×これ本 ni この employé seul.",
     "Interrogatifs : どれ (lequel) et どの + nom. Un mot interrogatif en position de sujet prend が, jamais は : どれが…ですか。",
     "何 se lit なん devant です et devant les compteurs (何ですか, 何歳), et なに devant を et が (何をしますか).",
-    "En boutique, le personnel dit こちら・そちら・あちら à la place de これ・それ・あれ ; en tant que client, vous pouvez rester sur これ.",
+    "En boutique, le personnel dit こちら・そちら・あちら à la place de これ・それ・あれ ; en tant que client, tu peux rester sur これ.",
   ],
 
   vocabulary: [

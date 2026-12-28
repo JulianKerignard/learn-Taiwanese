@@ -18,7 +18,7 @@ export const unit77: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour exprimer une action en cours (équivalent du présent continu anglais « -ing »), le chinois utilise 在, 正在, ou 呢. À l'oral taïwanais, les trois sont interchangeables et combinables. C'est un approfondissement de ce que vous avez appris plus tôt.",
+            "Pour exprimer une action en cours (équivalent du présent continu anglais « -ing »), le chinois utilise 在, 正在, ou 呢. À l'oral taïwanais, les trois sont interchangeables et combinables. C'est un approfondissement de ce que tu as appris plus tôt.",
         },
         {
           type: "example",

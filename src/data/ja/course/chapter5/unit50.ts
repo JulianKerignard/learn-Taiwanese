@@ -26,7 +26,7 @@ export const unit50: CourseUnit = {
           romanization: "ima kara dekakeru tokoro desu.",
           translation: "Je suis sur le point de sortir.",
           content:
-            "L'action n'a pas encore commencé, mais elle est imminente. C'est la réponse classique au téléphone quand on vous appelle au moment où vous enfilez vos chaussures.",
+            "L'action n'a pas encore commencé, mais elle est imminente. C'est la réponse classique au téléphone quand on t'appelle au moment où tu enfiles tes chaussures.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit50: CourseUnit = {
           romanization: "ima, bangohan o tabete iru tokoro desu.",
           translation: "Je suis en plein dîner.",
           content:
-            "ているところ insiste davantage que ています seul : vous êtes au milieu de l'action, et c'est pour cela que vous ne pouvez pas faire autre chose. La phrase sert souvent d'excuse polie : « rappelle-moi plus tard ».",
+            "ているところ insiste davantage que ています seul : tu es au milieu de l'action, et c'est pour cela que tu ne peux pas faire autre chose. La phrase sert souvent d'excuse polie : « rappelle-moi plus tard ».",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit50: CourseUnit = {
         {
           type: "tip",
           content:
-            "Retenez la série avec un seul verbe : 食べるところ (sur le point de manger), 食べているところ (en train de manger), 食べたところ (je viens de manger). Trois photos du même instant, à quelques minutes d'écart.",
+            "Retiens la série avec un seul verbe : 食べるところ (sur le point de manger), 食べているところ (en train de manger), 食べたところ (je viens de manger). Trois photos du même instant, à quelques minutes d'écart.",
         },
       ],
     },
@@ -76,12 +76,12 @@ export const unit50: CourseUnit = {
         {
           type: "warning",
           content:
-            "たばかり se comporte comme un nom : on dit 来たばかりです et 来たばかりなので, 来たばかりの人 (« quelqu'un qui vient d'arriver »). Ne l'enchaînez pas directement à un verbe : 「来たばかりします」 n'existe pas.",
+            "たばかり se comporte comme un nom : on dit 来たばかりです et 来たばかりなので, 来たばかりの人 (« quelqu'un qui vient d'arriver »). Ne l'enchaîne pas directement à un verbe : 「来たばかりします」 n'existe pas.",
         },
         {
           type: "tip",
           content:
-            "Pour vous excuser de vos fautes en japonais, 日本語を始めたばかりなので… (« je viens de commencer le japonais, alors… ») est parfait. Les Japonais y répondront presque toujours par un compliment.",
+            "Pour t'excuser de tes fautes en japonais, 日本語を始めたばかりなので… (« je viens de commencer le japonais, alors… ») est parfait. Les Japonais y répondront presque toujours par un compliment.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit50: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Le contraire de あとで est 前に (unité 24) : 寝る前に歯を磨きます (« je me brosse les dents avant de dormir »), 歯を磨いたあとで寝ます (« je me couche après m'être brossé les dents »). Notez l'asymétrie : 前に suit la forme dictionnaire, あとで la forme en た — logique, puisque l'action de référence est à venir dans le premier cas et accomplie dans le second.",
+            "Le contraire de あとで est 前に (unité 24) : 寝る前に歯を磨きます (« je me brosse les dents avant de dormir »), 歯を磨いたあとで寝ます (« je me couche après m'être brossé les dents »). Note l'asymétrie : 前に suit la forme dictionnaire, あとで la forme en た — logique, puisque l'action de référence est à venir dans le premier cas et accomplie dans le second.",
         },
       ],
     },
@@ -147,7 +147,7 @@ export const unit50: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au téléphone, si l'on vous appelle au mauvais moment, 今、ちょっと出かけるところなので、あとでかけ直してもいいですか (« je suis sur le point de sortir, je peux vous rappeler ? ») est poli et parfaitement naturel.",
+            "Au téléphone, si l'on t'appelle au mauvais moment, 今、ちょっと出かけるところなので、あとでかけ直してもいいですか (« je suis sur le point de sortir, je peux vous rappeler ? ») est poli et parfaitement naturel.",
         },
       ],
     },

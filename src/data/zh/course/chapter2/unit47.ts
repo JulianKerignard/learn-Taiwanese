@@ -36,12 +36,12 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "PAIRES DE TONS À PRATIQUER — 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 漂亮 (4+neutre). Prononcez chaque paire 5 fois en exagérant les tons.",
+            "PAIRES DE TONS À PRATIQUER — 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 漂亮 (4+neutre). Prononce chaque paire 5 fois en exagérant les tons.",
         },
         {
           type: "tip",
           content:
-            "Méthode de révision : choisissez 5 mots difficiles chaque jour et prononcez-les 10 fois. Concentrez-vous sur les enchaînements ton 3 + ton 3 et ton 2 + ton 4, les plus délicats pour les francophones.",
+            "Méthode de révision : choisis 5 mots difficiles chaque jour et prononce-les 10 fois. Concentre-toi sur les enchaînements ton 3 + ton 3 et ton 2 + ton 4, les plus délicats pour les francophones.",
         },
       ],
     },
@@ -76,7 +76,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "QUESTIONS — 嗎 (ma) : ajoutez en fin de phrase pour une question oui/non (你是台灣人嗎？). 呢 (ne) : retourne la question (我很好，你呢？). A不A : forme directe (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment).",
+            "QUESTIONS — 嗎 (ma) : ajoute en fin de phrase pour une question oui/non (你是台灣人嗎？). 呢 (ne) : retourne la question (我很好，你呢？). A不A : forme directe (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment).",
         },
         {
           type: "text",
@@ -95,7 +95,7 @@ export const unit47: CourseUnit = {
         {
           type: "tip",
           content:
-            "En cas de doute sur le classificateur, utilisez 個 (gè). Les Taïwanais vous comprendront et apprécieront l'effort, même si ce n'est pas le classificateur idéal.",
+            "En cas de doute sur le classificateur, utilise 個 (gè). Les Taïwanais te comprendront et apprécieront l'effort, même si ce n'est pas le classificateur idéal.",
         },
       ],
     },
@@ -145,7 +145,7 @@ export const unit47: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous pouvez vous présenter, commander à manger, demander votre chemin et fixer un rendez-vous, vous maîtrisez les bases de survie HSK 1 à Taïwan. Bravo !",
+            "Si tu peux te présenter, commander à manger, demander ton chemin et fixer un rendez-vous, tu maîtrises les bases de survie HSK 1 à Taïwan. Bravo !",
         },
       ],
     },

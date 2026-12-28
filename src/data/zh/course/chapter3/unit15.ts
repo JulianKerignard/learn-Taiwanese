@@ -52,12 +52,12 @@ export const unit15: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparaison FR/ZH : en français, « j'ai mangé » peut exprimer un passé composé (hier j'ai mangé) OU un accompli (j'ai mangé, je suis rassasié). En chinois, 我吃了飯 exprime UNIQUEMENT l'accompli — le fait que l'action est terminée avec un résultat — PEU IMPORTE le moment. Dès que vous pensez « 了 = passé », vous faites fausse route.",
+            "Comparaison FR/ZH : en français, « j'ai mangé » peut exprimer un passé composé (hier j'ai mangé) OU un accompli (j'ai mangé, je suis rassasié). En chinois, 我吃了飯 exprime UNIQUEMENT l'accompli — le fait que l'action est terminée avec un résultat — PEU IMPORTE le moment. Dès que tu penses « 了 = passé », tu fais fausse route.",
         },
         {
           type: "warning",
           content:
-            "Ne traduisez JAMAIS 了 par « passé composé » dans votre tête. Pensez plutôt : « action bouclée, résultat atteint ». Cela vous évitera des erreurs dès que 了 apparaît dans un contexte futur ou conditionnel.",
+            "Ne traduis JAMAIS 了 par « passé composé » dans ta tête. Pense plutôt : « action bouclée, résultat atteint ». Cela t'évitera des erreurs dès que 了 apparaît dans un contexte futur ou conditionnel.",
         },
       ],
     },
@@ -123,12 +123,12 @@ export const unit15: CourseUnit = {
           romanization: "tā zǒu le",
           translation: "Il est parti",
           content:
-            "了 après 走. Notez que ce 了 est à la fois verbal et en fin de phrase — ce sera approfondi dans l'unité 21.",
+            "了 après 走. Note que ce 了 est à la fois verbal et en fin de phrase — ce sera approfondi dans l'unité 21.",
         },
         {
           type: "tip",
           content:
-            "Si vous hésitez sur le placement de 了, appliquez la règle mécanique : trouvez le verbe, mettez 了 juste après. Tout ce qui suit 了 est le complément. Verbe + 了 + (complément). C'est aussi simple que ça.",
+            "Si tu hésites sur le placement de 了, applique la règle mécanique : trouve le verbe, mets 了 juste après. Tout ce qui suit 了 est le complément. Verbe + 了 + (complément). C'est aussi simple que ça.",
         },
         {
           type: "text",
@@ -238,7 +238,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Maintenant, mettons en pratique. L'objectif est de développer un réflexe : identifier si 了 est nécessaire, puis le placer correctement. Analysez chaque phrase et demandez-vous : est-ce un événement spécifique et accompli ? Si oui, 了 après le verbe. Si non, pas de 了.",
+            "Maintenant, mettons en pratique. L'objectif est de développer un réflexe : identifier si 了 est nécessaire, puis le placer correctement. Analyse chaque phrase et demande-toi : est-ce un événement spécifique et accompli ? Si oui, 了 après le verbe. Si non, pas de 了.",
         },
         {
           type: "example",
@@ -271,7 +271,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Exercice mental : pour chaque phrase que vous construisez, posez-vous 3 questions. 1) Est-ce une action ponctuelle avec un résultat ? → 了. 2) Est-ce une habitude ou un état ? → pas de 了. 3) Est-ce une négation au passé ? → 沒 + verbe, pas de 了.",
+            "Exercice mental : pour chaque phrase que tu construis, pose-toi 3 questions. 1) Est-ce une action ponctuelle avec un résultat ? → 了. 2) Est-ce une habitude ou un état ? → pas de 了. 3) Est-ce une négation au passé ? → 沒 + verbe, pas de 了.",
         },
         {
           type: "example",

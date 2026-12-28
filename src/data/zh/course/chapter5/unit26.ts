@@ -31,7 +31,7 @@ export const unit26: CourseUnit = {
           romanization: "nǐ chī le ma?",
           translation: "Tu as mangé ?",
           content:
-            "了 et 嗎 sont en ton neutre. Ils sont courts, légers, presque « avalés ». Ne les prononcez pas avec un ton plein.",
+            "了 et 嗎 sont en ton neutre. Ils sont courts, légers, presque « avalés ». Ne les prononce pas avec un ton plein.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit26: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne cherchez pas à prononcer chaque ton « parfaitement ». Concentrez-vous sur le rythme global de la phrase. Les natifs ne prononcent pas chaque ton de manière isolée — ils les enchaînent dans un flux naturel.",
+            "Ne cherche pas à prononcer chaque ton « parfaitement ». Concentre-toi sur le rythme global de la phrase. Les natifs ne prononcent pas chaque ton de manière isolée — ils les enchaînent dans un flux naturel.",
         },
       ],
     },
@@ -65,27 +65,27 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Erreur 1 : Confondre ton 2 (montant) et ton 3 (descendant-montant).\n\nLe français n'a pas de ton montant isolé. Les Français ont tendance à prononcer le ton 2 comme un ton 3 trop long.\n\nSolution : le ton 2 est COURT et monte vite, comme quand vous dites « hein ? » en français. Le ton 3 descend d'abord puis remonte.\n\nMots d'exemple : 十 (shí², dix) vs 是 (shì⁴, être) — ne confondez pas. 人 (rén², personne) — montée rapide.",
+            "Erreur 1 : Confondre ton 2 (montant) et ton 3 (descendant-montant).\n\nLe français n'a pas de ton montant isolé. Les Français ont tendance à prononcer le ton 2 comme un ton 3 trop long.\n\nSolution : le ton 2 est COURT et monte vite, comme quand tu dis « hein ? » en français. Le ton 3 descend d'abord puis remonte.\n\nMots d'exemple : 十 (shí², dix) vs 是 (shì⁴, être) — ne confonds pas. 人 (rén², personne) — montée rapide.",
         },
         {
           type: "text",
           content:
-            "Erreur 2 : Ton 4 trop doux.\n\nEn français, on ne descend jamais brusquement. Les Français « adoucissent » la chute du ton 4, ce qui le rend inaudible.\n\nSolution : le ton 4 est ABRUPT, comme un ordre sec. Imaginez que vous dites « non ! » avec colère. La descente doit être rapide et nette.\n\nMots d'exemple : 是 (shì⁴), 去 (qù⁴), 大 (dà⁴), 對 (duì⁴) — prononcez-les comme des mini-explosions.",
+            "Erreur 2 : Ton 4 trop doux.\n\nEn français, on ne descend jamais brusquement. Les Français « adoucissent » la chute du ton 4, ce qui le rend inaudible.\n\nSolution : le ton 4 est ABRUPT, comme un ordre sec. Imagine que tu dis « non ! » avec colère. La descente doit être rapide et nette.\n\nMots d'exemple : 是 (shì⁴), 去 (qù⁴), 大 (dà⁴), 對 (duì⁴) — prononce-les comme des mini-explosions.",
         },
         {
           type: "text",
           content:
-            "Erreur 3 : Le ton 3 « complet » au lieu du « half-third ».\n\nEn conversation rapide, le ton 3 ne remonte presque jamais. On ne prononce que la partie descendante (le « half-third tone » ou « demi-ton 3 »). Si vous remontez systématiquement, ça sonne artificiel.\n\nSolution : devant un ton 1, 2 ou 4, prononcez le ton 3 uniquement comme une descente basse. La remontée n'arrive que devant un autre ton 3 (sandhi) ou en isolation.\n\nExemple : 你好 (ní hǎo) — le premier 你 (normalement ton 3) devient ton 2 devant 好 (ton 3). C'est le sandhi tonal.",
+            "Erreur 3 : Le ton 3 « complet » au lieu du « half-third ».\n\nEn conversation rapide, le ton 3 ne remonte presque jamais. On ne prononce que la partie descendante (le « half-third tone » ou « demi-ton 3 »). Si tu remontes systématiquement, ça sonne artificiel.\n\nSolution : devant un ton 1, 2 ou 4, prononce le ton 3 uniquement comme une descente basse. La remontée n'arrive que devant un autre ton 3 (sandhi) ou en isolation.\n\nExemple : 你好 (ní hǎo) — le premier 你 (normalement ton 3) devient ton 2 devant 好 (ton 3). C'est le sandhi tonal.",
         },
         {
           type: "text",
           content:
-            "Erreur 4 : Confondre les tone pairs 2+4 et 4+2.\n\n明天 (míng²tiān¹) vs 問題 (wèn⁴tí²) — l'ordre des tons change le rythme complètement. Les Français ont du mal à maintenir la distinction quand les mots s'enchaînent.\n\nSolution : exagérez le contraste. Sur 2+4 (montée-descente), pensez à une montagne. Sur 4+2 (descente-montée), pensez à une vallée.",
+            "Erreur 4 : Confondre les tone pairs 2+4 et 4+2.\n\n明天 (míng²tiān¹) vs 問題 (wèn⁴tí²) — l'ordre des tons change le rythme complètement. Les Français ont du mal à maintenir la distinction quand les mots s'enchaînent.\n\nSolution : exagère le contraste. Sur 2+4 (montée-descente), pense à une montagne. Sur 4+2 (descente-montée), pense à une vallée.",
         },
         {
           type: "text",
           content:
-            "Erreur 5 : L'intonation française interfère.\n\nEn français, la voix monte en fin de question. En chinois, l'intonation de la question est portée par 嗎 ou la structure A不A, PAS par la mélodie de la phrase. Monter la voix en fin de phrase peut changer les tons et créer de la confusion.\n\nSolution : gardez les tons stables même en posant une question. C'est 嗎 qui fait le travail, pas votre intonation.",
+            "Erreur 5 : L'intonation française interfère.\n\nEn français, la voix monte en fin de question. En chinois, l'intonation de la question est portée par 嗎 ou la structure A不A, PAS par la mélodie de la phrase. Monter la voix en fin de phrase peut changer les tons et créer de la confusion.\n\nSolution : garde les tons stables même en posant une question. C'est 嗎 qui fait le travail, pas ton intonation.",
         },
         {
           type: "warning",
@@ -101,12 +101,12 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Reprenons 30 mots-clés du cours entier, organisés par tone pair. Pratiquez chaque groupe en exagérant les contrastes tonaux.",
+            "Reprenons 30 mots-clés du cours entier, organisés par tone pair. Pratique chaque groupe en exagérant les contrastes tonaux.",
         },
         {
           type: "text",
           content:
-            "Ton 1 + Ton 1 : 今天 (jīntiān), 中文 (zhōngwén), 咖啡 (kāfēi), 星期 (xīngqī)\nTon 1 + Ton 2 : 台灣 (Táiwān — attention, c'est 2+1), 天氣 (tiānqí — 1+2? non, tiānqì = 1+4!)\nTon 1 + Ton 4 : 工作 (gōngzuò), 生活 (shēnghuó — 1+2!)\n\nCorrigeons : organisé correctement —\n\n1+1 : 今天 (jīntiān), 星期 (xīngqī), 飛機 (fēijī)\n1+2 : 生活 (shēnghuó), 中國 (zhōngguó), 開心 (kāixīn — 1+1!)\n\nExercice mental : cherchez le ton de chaque mot AVANT de le prononcer.",
+            "Ton 1 + Ton 1 : 今天 (jīntiān), 中文 (zhōngwén), 咖啡 (kāfēi), 星期 (xīngqī)\nTon 1 + Ton 2 : 台灣 (Táiwān — attention, c'est 2+1), 天氣 (tiānqí — 1+2? non, tiānqì = 1+4!)\nTon 1 + Ton 4 : 工作 (gōngzuò), 生活 (shēnghuó — 1+2!)\n\nCorrigeons : organisé correctement —\n\n1+1 : 今天 (jīntiān), 星期 (xīngqī), 飛機 (fēijī)\n1+2 : 生活 (shēnghuó), 中國 (zhōngguó), 開心 (kāixīn — 1+1!)\n\nExercice mental : cherche le ton de chaque mot AVANT de le prononcer.",
         },
         {
           type: "text",
@@ -116,22 +116,22 @@ export const unit26: CourseUnit = {
         {
           type: "tip",
           content:
-            "Vous voyez ? Même trier les tons est un exercice difficile. C'est normal. L'important est de PRATIQUER : écoutez des Taïwanais sur YouTube (志祺七七, 阿滴英文) et imitez leur rythme. Ne cherchez pas la perfection ton par ton — cherchez le flux naturel.",
+            "Tu vois ? Même trier les tons est un exercice difficile. C'est normal. L'important est de PRATIQUER : écoute des Taïwanais sur YouTube (志祺七七, 阿滴英文) et imite leur rythme. Ne cherche pas la perfection ton par ton — cherche le flux naturel.",
         },
         {
           type: "text",
           content:
-            "Le mandarin taïwanais a une prosodie distinctive : plus douce, plus mélodique, moins 'coupante' que le mandarin de Pékin. Les tons 3 sont souvent prononcés très bas sans remontée (半三聲 half-third). Le ton 2 est parfois plus plat qu'en mandarin standard. Le rythme général est plus lent et plus 'chantant'. Pour sonner naturel à Taïwan, ne prononcez pas les tons de manière trop marquée — l'exagération sonne 'continental' (大陸腔).",
+            "Le mandarin taïwanais a une prosodie distinctive : plus douce, plus mélodique, moins 'coupante' que le mandarin de Pékin. Les tons 3 sont souvent prononcés très bas sans remontée (半三聲 half-third). Le ton 2 est parfois plus plat qu'en mandarin standard. Le rythme général est plus lent et plus 'chantant'. Pour sonner naturel à Taïwan, ne prononce pas les tons de manière trop marquée — l'exagération sonne 'continental' (大陸腔).",
         },
         {
           type: "text",
           content:
-            "Exercice avancé — les tons dans les phrases longues : dans une phrase de 10+ syllabes, les tons individuels se 'compressent'. Le ton 1 reste haut mais moins intense. Les tons 2 et 3 se neutralisent dans les syllabes non-accentuées. Seul le dernier mot de chaque groupe rythmique garde son ton plein. Écoutez un podcast taïwanais et essayez de suivre le contour tonal : vous remarquerez que ça ne ressemble PAS à des tons isolés enchaînés.",
+            "Exercice avancé — les tons dans les phrases longues : dans une phrase de 10+ syllabes, les tons individuels se 'compressent'. Le ton 1 reste haut mais moins intense. Les tons 2 et 3 se neutralisent dans les syllabes non-accentuées. Seul le dernier mot de chaque groupe rythmique garde son ton plein. Écoute un podcast taïwanais et essaie de suivre le contour tonal : tu remarqueras que ça ne ressemble PAS à des tons isolés enchaînés.",
         },
         {
           type: "text",
           content:
-            "Astuce finale : les podcasts et YouTube sont vos meilleurs alliés pour les tons. Recommandations taïwanaises :\n- 志祺七七 (Shasha77) : actualité, rythme naturel\n- 阿滴英文 (Ray Du English) : contenu bilingue\n- 台灣吧 Taiwan Bar : histoire de Taïwan, animations sous-titrées\n- N'importe quel drama taïwanais sur Netflix avec sous-titres chinois\n\nÉcoutez 15 minutes par jour et répétez à voix haute. En 3 mois, vos tons seront naturels.",
+            "Astuce finale : les podcasts et YouTube sont tes meilleurs alliés pour les tons. Recommandations taïwanaises :\n- 志祺七七 (Shasha77) : actualité, rythme naturel\n- 阿滴英文 (Ray Du English) : contenu bilingue\n- 台灣吧 Taiwan Bar : histoire de Taïwan, animations sous-titrées\n- N'importe quel drama taïwanais sur Netflix avec sous-titres chinois\n\nÉcoute 15 minutes par jour et répète à voix haute. En 3 mois, tes tons seront naturels.",
         },
       ],
     },

@@ -41,7 +41,7 @@ export const unit52: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour demander comment on dit quelque chose, la question figée est 「〜」は日本語で何と言いますか : 「merci」は日本語で何と言いますか. Apprenez-la par cœur : c'est la phrase la plus utile de tout apprenant.",
+            "Pour demander comment on dit quelque chose, la question figée est 「〜」は日本語で何と言いますか : 「merci」は日本語で何と言いますか. Apprends-la par cœur : c'est la phrase la plus utile de tout apprenant.",
         },
       ],
     },
@@ -73,7 +73,7 @@ export const unit52: CourseUnit = {
         {
           type: "warning",
           content:
-            "Après un nom ou un adjectif en な, だ disparaît devant か : 本当かどうか (et non 「本当だかどうか」), 便利かどうか. Et ne confondez pas か et かどうか : 「何時に来るかどうか」 est une faute, parce que 何時 fait déjà de la phrase une question ouverte.",
+            "Après un nom ou un adjectif en な, だ disparaît devant か : 本当かどうか (et non 「本当だかどうか」), 便利かどうか. Et ne confonds pas か et かどうか : 「何時に来るかどうか」 est une faute, parce que 何時 fait déjà de la phrase une question ouverte.",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const unit52: CourseUnit = {
           romanization: "buchou ni, houkokusho o ashita made ni dasu you ni iwaremashita.",
           translation: "Le chef m'a demandé de rendre le rapport d'ici demain.",
           content:
-            "言われました : passif de 言う (unité 29). Vous rapportez une consigne reçue, et le passif la présente comme telle. までに : « au plus tard pour ».",
+            "言われました : passif de 言う (unité 29). Tu rapportes une consigne reçue, et le passif la présente comme telle. までに : « au plus tard pour ».",
         },
         {
           type: "text",
@@ -129,12 +129,12 @@ export const unit52: CourseUnit = {
           romanization: "buchou, eebiishii-sha no Suzuki-sama kara odenwa ga arimashita. sanji ni mou ichido odenwa kudasaru to no koto desu.",
           translation: "Monsieur, M. Suzuki de la société ABC a appelé. Il rappellera à trois heures.",
           content:
-            "様 (plus respectueux que さん) pour le client extérieur, お電話 et くださる, honorifiques, pour ce que fait le client, et とのことです pour transmettre sans déformer. Vous verrez ce registre en détail au niveau suivant ; retenez ici la structure du rapport.",
+            "様 (plus respectueux que さん) pour le client extérieur, お電話 et くださる, honorifiques, pour ce que fait le client, et とのことです pour transmettre sans déformer. Tu verras ce registre en détail au niveau suivant ; retiens ici la structure du rapport.",
         },
         {
           type: "tip",
           content:
-            "Quand on vous demande de transmettre un message, confirmez avant de raccrocher : 三時にお電話をいただけるということですね (« donc, vous rappellerez à trois heures, c'est bien cela ? »). Répéter l'essentiel est une marque de sérieux, pas de lenteur.",
+            "Quand on te demande de transmettre un message, confirme avant de raccrocher : 三時にお電話をいただけるということですね (« donc, vous rappellerez à trois heures, c'est bien cela ? »). Répéter l'essentiel est une marque de sérieux, pas de lenteur.",
         },
         {
           type: "text",

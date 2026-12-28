@@ -26,7 +26,7 @@ export const unit20: CourseUnit = {
           romanization: "kinou, rokuji ni okimashita.",
           translation: "Hier, je me suis levé à six heures.",
           content:
-            "起きます devient 起きました, et rien d'autre ne change dans la phrase. Le marqueur temporel きのう se place en tête, l'heure garde son に comme au présent. Notez qu'il n'y a pas d'auxiliaire à choisir : là où le français hésite entre « je me suis levé » et « j'ai levé », le japonais n'a qu'une seule forme.",
+            "起きます devient 起きました, et rien d'autre ne change dans la phrase. Le marqueur temporel きのう se place en tête, l'heure garde son に comme au présent. Note qu'il n'y a pas d'auxiliaire à choisir : là où le français hésite entre « je me suis levé » et « j'ai levé », le japonais n'a qu'une seule forme.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit20: CourseUnit = {
           romanization: "asagohan wa tabemasen deshita.",
           translation: "Je n'ai pas pris de petit-déjeuner.",
           content:
-            "La négation passée s'obtient en collant でした derrière ません : 食べません → 食べませんでした. Le は sur あさごはん n'est pas un hasard : il pose le petit-déjeuner en contraste, « le petit-déjeuner, lui, je ne l'ai pas pris ». Prononcez le tout d'un seul souffle, tabemasen-deshita, sans pause avant でした.",
+            "La négation passée s'obtient en collant でした derrière ません : 食べません → 食べませんでした. Le は sur あさごはん n'est pas un hasard : il pose le petit-déjeuner en contraste, « le petit-déjeuner, lui, je ne l'ai pas pris ». Prononce le tout d'un seul souffle, tabemasen-deshita, sans pause avant でした.",
         },
         {
           type: "warning",
@@ -49,7 +49,7 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "Exercice quotidien qui marche : chaque soir, dites à voix haute cinq choses que vous avez faites dans la journée, chacune avec un verbe en ました. Vous fixerez la forme bien plus vite qu'en récitant des tableaux de conjugaison.",
+            "Exercice quotidien qui marche : chaque soir, dis à voix haute cinq choses que tu as fais dans la journée, chacune avec un verbe en ました. Tu fixeras la forme bien plus vite qu'en récitant des tableaux de conjugaison.",
         },
       ],
     },
@@ -68,12 +68,12 @@ export const unit20: CourseUnit = {
           romanization: "kono kaban wa takakatta desu.",
           translation: "Ce sac était cher.",
           content:
-            "高い perd son い et devient 高かった ; です suit sans bouger. Si vous supprimez です vous obtenez 高かった, la version familière, parfaitement correcte entre amis. C'est la preuve que le passé est déjà dans l'adjectif : です n'est qu'une couche de politesse posée par-dessus.",
+            "高い perd son い et devient 高かった ; です suit sans bouger. Si tu supprimes です tu obtiens 高かった, la version familière, parfaitement correcte entre amis. C'est la preuve que le passé est déjà dans l'adjectif : です n'est qu'une couche de politesse posée par-dessus.",
         },
         {
           type: "warning",
           content:
-            "「高いでした」 est faux, et c'est le calque direct de « était cher » : le francophone met le passé sur le verbe être. En japonais, l'adjectif en い ne laisse jamais です porter son passé. Si vous entendez sortir de votre bouche un い suivi de でした, corrigez immédiatement en かったです.",
+            "「高いでした」 est faux, et c'est le calque direct de « était cher » : le francophone met le passé sur le verbe être. En japonais, l'adjectif en い ne laisse jamais です porter son passé. Si tu entends sortir de ta bouche un い suivi de でした, corrige immédiatement en かったです.",
         },
         {
           type: "example",
@@ -86,7 +86,7 @@ export const unit20: CourseUnit = {
         {
           type: "comparison",
           content:
-            "いい (bon, bien) est le seul irrégulier vraiment fréquent : son passé est よかったです, et sa négation passée よくなかったです. 「いかったです」 et 「いいでした」 n'existent pas. Retenez-le comme un bloc : よかった sert cent fois par jour, ne serait-ce que dans よかったですね (« tant mieux ! »).",
+            "いい (bon, bien) est le seul irrégulier vraiment fréquent : son passé est よかったです, et sa négation passée よくなかったです. 「いかったです」 et 「いいでした」 n'existent pas. Retiens-le comme un bloc : よかった sert cent fois par jour, ne serait-ce que dans よかったですね (« tant mieux ! »).",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois schémas à garder en tête, et rien de plus. Verbe : 行きました / 行きませんでした. Adjectif en い : 高かったです / 高くなかったです. Nom ou adjectif en な : 雨でした / 雨じゃなかったです. Avant de parler, identifiez la famille du mot qui termine votre phrase — c'est ce réflexe, et non la mémorisation, qui fait disparaître 「高いでした」.",
+            "Trois schémas à garder en tête, et rien de plus. Verbe : 行きました / 行きませんでした. Adjectif en い : 高かったです / 高くなかったです. Nom ou adjectif en な : 雨でした / 雨じゃなかったです. Avant de parler, identifie la famille du mot qui termine ta phrase — c'est ce réflexe, et non la mémorisation, qui fait disparaître 「高いでした」.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit20: CourseUnit = {
           romanization: "mazu, uchi de asagohan o tabemashita. sorekara, eki ni ikimashita.",
           translation: "D'abord j'ai mangé chez moi. Ensuite je suis allé à la gare.",
           content:
-            "まず annonce que le récit démarre : votre interlocuteur sait qu'une suite arrive et ne vous coupera pas. それから relie deux actions dans l'ordre chronologique et reste neutre — il n'exprime ni cause ni conséquence, seulement la succession.",
+            "まず annonce que le récit démarre : ton interlocuteur sait qu'une suite arrive et ne te coupera pas. それから relie deux actions dans l'ordre chronologique et reste neutre — il n'exprime ni cause ni conséquence, seulement la succession.",
         },
         {
           type: "example",
@@ -126,7 +126,7 @@ export const unit20: CourseUnit = {
           romanization: "sono ato, tomodachi ni aimashita. saigo ni, uchi ni kaerimashita.",
           translation: "Après ça j'ai retrouvé un ami. Pour finir je suis rentré chez moi.",
           content:
-            "そのあと contient その : il exige un événement déjà mentionné, on ne commence donc jamais un récit par そのあと. さいごに signale explicitement que vous rendez la parole. Attention à 会います, qui se construit avec に et non を : 友だちに会いました.",
+            "そのあと contient その : il exige un événement déjà mentionné, on ne commence donc jamais un récit par そのあと. さいごに signale explicitement que tu rends la parole. Attention à 会います, qui se construit avec に et non を : 友だちに会いました.",
         },
         {
           type: "text",
@@ -141,7 +141,7 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans la conversation réelle, un récit se donne en trois ou quatre phrases, puis on rend la parole. La question qui relance est どうでしたか (« c'était comment ? ») et celle qui renvoie la balle est 〜さんは？. Un monologue de dix phrases met votre interlocuteur mal à l'aise ; l'alternance rapide est la norme.",
+            "Dans la conversation réelle, un récit se donne en trois ou quatre phrases, puis on rend la parole. La question qui relance est どうでしたか (« c'était comment ? ») et celle qui renvoie la balle est 〜さんは？. Un monologue de dix phrases met ton interlocuteur mal à l'aise ; l'alternance rapide est la norme.",
         },
       ],
     },
@@ -152,7 +152,7 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "Passez à la production. Chaque soir, écrivez cinq phrases sur votre journée : une avec un nom ou un adjectif en な (…でした), deux avec des verbes (…ました), une négative (…ませんでした), une avec un adjectif en い (…かったです). Cette contrainte vous force à balayer les trois schémas au lieu de réutiliser toujours le même.",
+            "Passe à la production. Chaque soir, écris cinq phrases sur ta journée : une avec un nom ou un adjectif en な (…でした), deux avec des verbes (…ました), une négative (…ませんでした), une avec un adjectif en い (…かったです). Cette contrainte te force à balayer les trois schémas au lieu de réutiliser toujours le même.",
         },
         {
           type: "example",
@@ -160,17 +160,17 @@ export const unit20: CourseUnit = {
           romanization: "kinou wa ame deshita. uchi de hon o yomimashita. amari omoshirokunakatta desu.",
           translation: "Hier il a plu. J'ai lu à la maison. Ce n'était pas très intéressant.",
           content:
-            "Les trois familles dans trois phrases : nom + でした, verbe en ました, adjectif en い au négatif passé. Remarquez que le sujet n'est jamais exprimé — 読みました suffit à dire « j'ai lu », puisque sans indication contraire la phrase parle de vous.",
+            "Les trois familles dans trois phrases : nom + でした, verbe en ました, adjectif en い au négatif passé. Remarque que le sujet n'est jamais exprimé — 読みました suffit à dire « j'ai lu », puisque sans indication contraire la phrase parle de toi.",
         },
         {
           type: "tip",
           content:
-            "Enregistrez-vous en train de lire votre récit, puis réécoutez-vous le lendemain. Les erreurs de type 高いでした s'entendent immédiatement sur un enregistrement, alors qu'elles passent inaperçues au moment où on parle.",
+            "Enregistre-toi en train de lire ton récit, puis réécoute-toi le lendemain. Les erreurs de type 高いでした s'entendent immédiatement sur un enregistrement, alors qu'elles passent inaperçues au moment où on parle.",
         },
         {
           type: "text",
           content:
-            "Cette unité clôt le niveau N5. Faites le compte de ce que vous savez faire : vous présenter et demander à quelqu'un qui il est, compter et demander un prix, désigner un objet et le situer, donner l'heure et un jour, commander et payer au restaurant, acheter en magasin, prendre le train et demander votre chemin, et maintenant raconter au passé ce que vous avez fait. C'est très exactement ce qu'on attend d'un voyageur autonome au Japon.",
+            "Cette unité clôt le niveau N5. Fais le compte de ce que tu sais faire : te présenter et demander à quelqu'un qui il est, compter et demander un prix, désigner un objet et le situer, donner l'heure et un jour, commander et payer au restaurant, acheter en magasin, prendre le train et demander ton chemin, et maintenant raconter au passé ce que tu as fait. C'est très exactement ce qu'on attend d'un voyageur autonome au Japon.",
         },
         {
           type: "tip",
@@ -235,7 +235,7 @@ export const unit20: CourseUnit = {
     "Adjectif en い : c'est lui qui porte le passé, 高かったです / 高くなかったです. 「高いでした」 n'existe pas, et いい devient よかったです.",
     "Nom ou adjectif en な : le passé est sur です — 雨でした, げんきじゃなかったです (variante formelle じゃありませんでした).",
     "Un récit se structure : まず、それから、そのあと、さいごに ; et les repères きのう、おととい、先週、先月 se placent en tête sans particule に.",
-    "Bilan du N5 : vous savez vous présenter, compter, demander un prix et l'heure, commander, vous déplacer — et raconter au passé. Avec どうでしたか et 〜さんは？ vous tenez une conversation, pas seulement des phrases.",
+    "Bilan du N5 : tu sais te présenter, compter, demander un prix et l'heure, commander, te déplacer — et raconter au passé. Avec どうでしたか et 〜さんは？ tu tiens une conversation, pas seulement des phrases.",
   ],
 
   vocabulary: [

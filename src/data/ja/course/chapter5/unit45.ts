@@ -18,7 +18,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Imaginez une porte qui s'ouvre. Le français a deux façons de le dire : « j'ouvre la porte » (quelqu'un agit) et « la porte s'ouvre » (on constate). Il y parvient avec un seul verbe, auquel il ajoute un pronom réfléchi. Le japonais emploie deux verbes différents : 開ける (あける) pour l'action d'un agent, qu'on appelle 他動詞 (verbe transitif), et 開く (あく) pour ce qui arrive à la chose, qu'on appelle 自動詞 (verbe intransitif).",
+            "Imagine une porte qui s'ouvre. Le français a deux façons de le dire : « j'ouvre la porte » (quelqu'un agit) et « la porte s'ouvre » (on constate). Il y parvient avec un seul verbe, auquel il ajoute un pronom réfléchi. Le japonais emploie deux verbes différents : 開ける (あける) pour l'action d'un agent, qu'on appelle 他動詞 (verbe transitif), et 開く (あく) pour ce qui arrive à la chose, qu'on appelle 自動詞 (verbe intransitif).",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit45: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour savoir quel verbe prendre, demandez-vous si vous pouvez ajouter « par quelqu'un » à la phrase française. « La porte a été ouverte par Marie » : c'est l'action de Marie, prenez le transitif 開ける. « La porte s'est ouverte » sans responsable : prenez l'intransitif 開く.",
+            "Pour savoir quel verbe prendre, demande-toi si tu peux ajouter « par quelqu'un » à la phrase française. « La porte a été ouverte par Marie » : c'est l'action de Marie, prends le transitif 開ける. « La porte s'est ouverte » sans responsable : prends l'intransitif 開く.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Deuxième moule, 〜す (transitif) / autre terminaison (intransitif) : 消す / 消える, 出す / 出る, 落とす / 落ちる, 壊す / 壊れる, 起こす / 起きる, 直す / 直る. La règle qui en découle souffre très peu d'exceptions : un verbe terminé en す est presque toujours transitif. Si vous hésitez entre deux verbes et que l'un finit en す, c'est lui qui prend を.",
+            "Deuxième moule, 〜す (transitif) / autre terminaison (intransitif) : 消す / 消える, 出す / 出る, 落とす / 落ちる, 壊す / 壊れる, 起こす / 起きる, 直す / 直る. La règle qui en découle souffre très peu d'exceptions : un verbe terminé en す est presque toujours transitif. Si tu hésites entre deux verbes et que l'un finit en す, c'est lui qui prend を.",
         },
         {
           type: "example",
@@ -86,12 +86,12 @@ export const unit45: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Le français connaît le même phénomène, mais sur une poignée de verbes : « lever / se lever », « asseoir / s'asseoir », « tomber / faire tomber ». Le japonais en compte plusieurs centaines. La bonne nouvelle, c'est que le français se sert presque toujours du pronominal là où le japonais emploie l'intransitif : « s'ouvrir, s'éteindre, s'arrêter, se casser ». Si la traduction naturelle est pronominale, prenez l'intransitif.",
+            "Le français connaît le même phénomène, mais sur une poignée de verbes : « lever / se lever », « asseoir / s'asseoir », « tomber / faire tomber ». Le japonais en compte plusieurs centaines. La bonne nouvelle, c'est que le français se sert presque toujours du pronominal là où le japonais emploie l'intransitif : « s'ouvrir, s'éteindre, s'arrêter, se casser ». Si la traduction naturelle est pronominale, prends l'intransitif.",
         },
         {
           type: "tip",
           content:
-            "Apprenez chaque verbe avec sa particule, jamais seul : 「〜を開ける・〜が開く」、「〜を消す・〜が消える」. Une carte de révision qui porte les deux formes et leurs particules vaut mieux que deux cartes séparées.",
+            "Apprends chaque verbe avec sa particule, jamais seul : 「〜を開ける・〜が開く」、「〜を消す・〜が消える」. Une carte de révision qui porte les deux formes et leurs particules vaut mieux que deux cartes séparées.",
         },
       ],
     },
@@ -102,7 +102,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous connaissez 〜ている pour l'action en cours (食べています, « je suis en train de manger »). Posé sur un intransitif de changement, il prend un tout autre sens : il décrit l'état qui résulte d'un changement déjà accompli. 窓が開いています ne veut pas dire « la fenêtre est en train de s'ouvrir » mais « la fenêtre est ouverte » — elle s'est ouverte à un moment, et elle l'est restée.",
+            "Tu connais 〜ている pour l'action en cours (食べています, « je suis en train de manger »). Posé sur un intransitif de changement, il prend un tout autre sens : il décrit l'état qui résulte d'un changement déjà accompli. 窓が開いています ne veut pas dire « la fenêtre est en train de s'ouvrir » mais « la fenêtre est ouverte » — elle s'est ouverte à un moment, et elle l'est restée.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit45: CourseUnit = {
           romanization: "sumimasen, saifu ga ochite imasu yo.",
           translation: "Excusez-moi, votre portefeuille est par terre.",
           content:
-            "Mot à mot « le portefeuille est tombé et se trouve là ». Vous n'accusez personne de l'avoir fait tomber, vous signalez un état. よ attire l'attention de l'autre sur une information qu'il n'a pas.",
+            "Mot à mot « le portefeuille est tombé et se trouve là ». Tu n'accuses personne de l'avoir fait tomber, tu signales un état. よ attire l'attention de l'autre sur une information qu'il n'a pas.",
         },
         {
           type: "comparison",
@@ -128,12 +128,12 @@ export const unit45: CourseUnit = {
         {
           type: "warning",
           content:
-            "Pour dire « cet ordinateur est cassé », ne cherchez pas d'adjectif : このパソコンは壊れています. Et surtout pas 「壊れました」 si vous décrivez l'état actuel. 壊れました raconte l'événement (« il est tombé en panne ») ; 壊れています décrit la situation (« il est en panne »). Au guichet de réparation, c'est la seconde qu'on attend.",
+            "Pour dire « cet ordinateur est cassé », ne cherche pas d'adjectif : このパソコンは壊れています. Et surtout pas 「壊れました」 si tu décris l'état actuel. 壊れました raconte l'événement (« il est tombé en panne ») ; 壊れています décrit la situation (« il est en panne »). Au guichet de réparation, c'est la seconde qu'on attend.",
         },
         {
           type: "tip",
           content:
-            "Il existe une troisième construction, 〜てある sur un transitif (窓が開けてある, « la fenêtre a été laissée ouverte, exprès »), qui ajoute l'idée d'une intention. Elle est traitée avec les auxiliaires d'aspect, au niveau N3. Pour l'instant, retenez le couple de base : intransitif + ている pour tout état constaté.",
+            "Il existe une troisième construction, 〜てある sur un transitif (窓が開けてある, « la fenêtre a été laissée ouverte, exprès »), qui ajoute l'idée d'une intention. Elle est traitée avec les auxiliaires d'aspect, au niveau N3. Pour l'instant, retiens le couple de base : intransitif + ている pour tout état constaté.",
         },
       ],
     },
@@ -157,17 +157,17 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Mais l'intransitif a un revers. Quand c'est vous qui avez causé un problème, l'employer donne l'impression que vous esquivez. Si vous cassez un verre chez quelqu'un, 「コップが割れました」 (« le verre s'est cassé ») sonne comme une excuse d'enfant. On attend le transitif, qui assume : すみません、コップを割りました.",
+            "Mais l'intransitif a un revers. Quand c'est toi qui as causé un problème, l'employer donne l'impression que tu esquives. Si tu casses un verre chez quelqu'un, 「コップが割れました」 (« le verre s'est cassé ») sonne comme une excuse d'enfant. On attend le transitif, qui assume : すみません、コップを割りました.",
         },
         {
           type: "tip",
           content:
-            "Règle pratique : intransitif pour annoncer, informer ou décrire ; transitif pour reconnaître ce que vous avez fait. Plus vous êtes responsable, plus le transitif est poli.",
+            "Règle pratique : intransitif pour annoncer, informer ou décrire ; transitif pour reconnaître ce que tu as fait. Plus tu es responsable, plus le transitif est poli.",
         },
         {
           type: "warning",
           content:
-            "Inversement, n'employez pas le transitif pour parler de l'erreur d'un autre en sa présence. 「部長がデータを消しました」 devant le chef revient à pointer du doigt ; データが消えましたね (« les données ont disparu ») laisse chacun sauver la face. Le choix entre les deux verbes est aussi un choix de relation.",
+            "Inversement, n'emploie pas le transitif pour parler de l'erreur d'un autre en sa présence. 「部長がデータを消しました」 devant le chef revient à pointer du doigt ; データが消えましたね (« les données ont disparu ») laisse chacun sauver la face. Le choix entre les deux verbes est aussi un choix de relation.",
         },
       ],
     },
@@ -248,7 +248,7 @@ export const unit45: CourseUnit = {
     "La particule suit le verbe : transitif → la chose prend を (ドアを開ける) ; intransitif → elle devient sujet et prend が (ドアが開く).",
     "Trois moules : える / あ段 + る (始める / 始まる, 閉める / 閉まる) ; す / autre terminaison (消す / 消える, 出す / 出る, 落とす / 落ちる) — un verbe en す est presque toujours transitif ; et quelques paires irrégulières (入れる / 入る, つける / つく).",
     "Intransitif + ている décrit l'état résultant : 窓が開いています (« la fenêtre est ouverte »), このパソコンは壊れています (« cet ordinateur est en panne »). Transitif + ている reste une action en cours.",
-    "L'intransitif sert à annoncer sans désigner de responsable (電車が遅れました). Quand la faute est la vôtre, le transitif qui l'assume est plus poli : コップを割りました.",
+    "L'intransitif sert à annoncer sans désigner de responsable (電車が遅れました). Quand la faute est la tienne, le transitif qui l'assume est plus poli : コップを割りました.",
   ],
 
   vocabulary: [

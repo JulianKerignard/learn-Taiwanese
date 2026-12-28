@@ -18,7 +18,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous connaissez déjà une quinzaine de classificateurs. Voici le tableau complet des 30 classificateurs les plus courants, organisés par catégorie. Avec ceux-ci, vous couvrez 95% des situations quotidiennes.",
+            "Tu connais déjà une quinzaine de classificateurs. Voici le tableau complet des 30 classificateurs les plus courants, organisés par catégorie. Avec ceux-ci, tu couvres 95% des situations quotidiennes.",
         },
         {
           type: "text",
@@ -66,7 +66,7 @@ export const unit28: CourseUnit = {
         {
           type: "tip",
           content:
-            "Règle d'or : si vous ne connaissez pas le classificateur, utilisez 個. C'est le joker universel. 一個東西 (un truc), 一個問題 (une question)... personne ne vous jugera. Mieux vaut utiliser 個 que de bloquer en pleine conversation.",
+            "Règle d'or : si tu ne connais pas le classificateur, utilise 個. C'est le joker universel. 一個東西 (un truc), 一個問題 (une question)... personne ne te jugera. Mieux vaut utiliser 個 que de bloquer en pleine conversation.",
         },
       ],
     },
@@ -77,7 +77,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "Voyons les classificateurs en action dans 4 situations concrètes que vous vivrez à Taïwan.",
+            "Voyons les classificateurs en action dans 4 situations concrètes que tu vivras à Taïwan.",
         },
         {
           type: "text",
@@ -111,7 +111,7 @@ export const unit28: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce finale : les classificateurs sont comme les articles en français — les étrangers qui apprennent le français confondent « le/la/les » aussi. Avec la pratique et l'immersion, les bons classificateurs deviendront naturels. En attendant, 個 est votre meilleur ami.",
+            "Astuce finale : les classificateurs sont comme les articles en français — les étrangers qui apprennent le français confondent « le/la/les » aussi. Avec la pratique et l'immersion, les bons classificateurs deviendront naturels. En attendant, 個 est ton meilleur ami.",
         },
       ],
     },
@@ -122,12 +122,12 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est l'heure du test ! Pour chaque nom, trouvez le classificateur correct. Pensez à la forme, à la catégorie, et à l'usage.",
+            "C'est l'heure du test ! Pour chaque nom, trouve le classificateur correct. Pense à la forme, à la catégorie, et à l'usage.",
         },
         {
           type: "text",
           content:
-            "Associez le classificateur :\n1. 鞋子 (chaussures) → ?\n2. 歌 (chanson) → ?\n3. 大樓 (immeuble) → ?\n4. 飯 (repas) → ?\n5. 電腦 (ordinateur) → ?\n6. 信 (lettre) → ?\n7. 菜 (plat de cuisine) → ?\n8. 傘 (parapluie) → ?\n9. 筆 (stylo) → ?\n10. 房間 (chambre) → ?",
+            "Associe le classificateur :\n1. 鞋子 (chaussures) → ?\n2. 歌 (chanson) → ?\n3. 大樓 (immeuble) → ?\n4. 飯 (repas) → ?\n5. 電腦 (ordinateur) → ?\n6. 信 (lettre) → ?\n7. 菜 (plat de cuisine) → ?\n8. 傘 (parapluie) → ?\n9. 筆 (stylo) → ?\n10. 房間 (chambre) → ?",
         },
         {
           type: "text",
@@ -142,7 +142,7 @@ export const unit28: CourseUnit = {
         {
           type: "tip",
           content:
-            "Score : 8/10 ou plus = excellent. 6-7/10 = bon, continuez. Moins de 6 = relisez la section 1 et réessayez. Les classificateurs, c'est comme le vélo : une fois que ça rentre, ça ne s'oublie plus.",
+            "Score : 8/10 ou plus = excellent. 6-7/10 = bon, continue. Moins de 6 = relis la section 1 et réessaie. Les classificateurs, c'est comme le vélo : une fois que ça rentre, ça ne s'oublie plus.",
         },
       ],
     },
@@ -203,7 +203,7 @@ export const unit28: CourseUnit = {
   keyPoints: [
     "30 classificateurs couvrent 95% des situations : 個 (universel), 杯/碗/瓶 (contenants), 隻/輛/台 (animaux/véhicules/machines), 張/條/本 (formes), 件/套/份 (ensembles).",
     "Nouveaux classificateurs essentiels : 雙 (paires), 棟 (bâtiments), 層 (étages), 間 (pièces), 頓 (repas), 場 (événements), 首 (chansons), 封 (lettres), 道 (plats), 把 (poignée), 支 (fin/long).",
-    "En cas de doute, utilisez 個 — c'est le classificateur joker. Les Taïwanais le font aussi dans la conversation rapide.",
+    "En cas de doute, utilise 個 — c'est le classificateur joker. Les Taïwanais le font aussi dans la conversation rapide.",
     "Les classificateurs révèlent la façon chinoise de catégoriser le monde : par forme (張, 條, 支), par contenant (杯, 碗, 瓶), par usage (把, 台, 套).",
   ],
 

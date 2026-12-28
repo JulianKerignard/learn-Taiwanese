@@ -26,7 +26,7 @@ export const unit38: CourseUnit = {
           romanization: "ashita no kaigi no tame ni, shiryou o kopii shite okimasu.",
           translation: "Je vais photocopier les documents pour la réunion de demain.",
           content:
-            "Sans ておく, 「資料をコピーします」 serait correct mais dirait seulement que l'action aura lieu. ておく ajoute l'information qui compte au bureau : c'est fait d'avance, et vous n'aurez plus à y penser demain. C'est cette nuance que le francophone laisse tomber, parce que le français la porte dans un adverbe (« à l'avance ») que l'on oublie de traduire.",
+            "Sans ておく, 「資料をコピーします」 serait correct mais dirait seulement que l'action aura lieu. ておく ajoute l'information qui compte au bureau : c'est fait d'avance, et tu n'auras plus à y penser demain. C'est cette nuance que le francophone laisse tomber, parce que le français la porte dans un adverbe (« à l'avance ») que l'on oublie de traduire.",
         },
         {
           type: "example",
@@ -47,12 +47,12 @@ export const unit38: CourseUnit = {
         {
           type: "tip",
           content:
-            "À l'oral, ておく se contracte en とく et でおく en どく : 買っておく → 買っとく, 見ておく → 見とく, 読んでおく → 読んどく, 飲んでおく → 飲んどく. Au passé : 買っといた, 読んどいた. Vous n'êtes pas obligé de les produire, mais vous devez les reconnaître : dans une conversation entre collègues, la forme pleine est minoritaire.",
+            "À l'oral, ておく se contracte en とく et でおく en どく : 買っておく → 買っとく, 見ておく → 見とく, 読んでおく → 読んどく, 飲んでおく → 飲んどく. Au passé : 買っといた, 読んどいた. Tu n'es pas obligé de les produire, mais tu dois les reconnaître : dans une conversation entre collègues, la forme pleine est minoritaire.",
         },
         {
           type: "warning",
           content:
-            "Ne confondez pas 〜ておく avec 〜ている. 「宿題をしておく」 = je fais les devoirs maintenant pour être tranquille plus tard. 「宿題をしている」 = je suis en train de les faire. L'auxiliaire おく ne parle jamais du moment de l'action, seulement de son utilité future.",
+            "Ne confonds pas 〜ておく avec 〜ている. 「宿題をしておく」 = je fais les devoirs maintenant pour être tranquille plus tard. 「宿題をしている」 = je suis en train de les faire. L'auxiliaire おく ne parle jamais du moment de l'action, seulement de son utilité future.",
         },
       ],
     },
@@ -94,12 +94,12 @@ export const unit38: CourseUnit = {
         {
           type: "warning",
           content:
-            "ちゃう et じゃう sont exclusivement oraux : dans un courriel professionnel ou un rapport, écrivez てしまう. Et n'abusez pas de l'auxiliaire : un apprenant qui met てしまう partout donne l'impression de s'excuser en permanence. Réservez-le aux cas où vous voulez vraiment marquer l'achèvement ou le regret.",
+            "ちゃう et じゃう sont exclusivement oraux : dans un courriel professionnel ou un rapport, écris てしまう. Et n'abuse pas de l'auxiliaire : un apprenant qui met てしまう partout donne l'impression de s'excuser en permanence. Réserve-le aux cas où tu veux vraiment marquer l'achèvement ou le regret.",
         },
         {
           type: "text",
           content:
-            "Deux adverbes lèvent l'ambiguïté quand vous parlez et vous aident à repérer la valeur quand vous écoutez : うっかり (par inadvertance) et つい (malgré soi, sans le vouloir). 「うっかり忘れてしまった」 ne peut être qu'un regret. 「つい食べすぎちゃった」 dit qu'on n'a pas su s'arrêter. À l'inverse, もう et 全部 orientent vers l'achèvement.",
+            "Deux adverbes lèvent l'ambiguïté quand tu parles et t'aident à repérer la valeur quand tu écoutes : うっかり (par inadvertance) et つい (malgré soi, sans le vouloir). 「うっかり忘れてしまった」 ne peut être qu'un regret. 「つい食べすぎちゃった」 dit qu'on n'a pas su s'arrêter. À l'inverse, もう et 全部 orientent vers l'achèvement.",
         },
       ],
     },
@@ -110,7 +110,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est le point le plus discriminant de l'unité, et il repose sur une distinction que le français ne fait pas. 〜てある se construit sur un verbe transitif et décrit l'état qui résulte d'une action volontaire : quelqu'un a agi, dans un but, et le résultat est là sous vos yeux. L'auteur de l'action n'est pas nommé — il est simplement impliqué. L'objet, lui, se marque par が et non par を : 窓が開けてある.",
+            "C'est le point le plus discriminant de l'unité, et il repose sur une distinction que le français ne fait pas. 〜てある se construit sur un verbe transitif et décrit l'état qui résulte d'une action volontaire : quelqu'un a agi, dans un but, et le résultat est là sous tes yeux. L'auteur de l'action n'est pas nommé — il est simplement impliqué. L'objet, lui, se marque par が et non par を : 窓が開けてある.",
         },
         {
           type: "example",
@@ -139,12 +139,12 @@ export const unit38: CourseUnit = {
           romanization: "tsukue no ue ni memo ga oite aru.",
           translation: "Un mot est posé sur le bureau.",
           content:
-            "Traduction française plate, mais le japonais dit davantage : ce mot n'est pas tombé là, on l'a posé pour vous. C'est pour cela que てある abonde dans les descriptions de lieux — une chambre d'hôtel, une salle préparée, un bureau que l'on découvre au matin.",
+            "Traduction française plate, mais le japonais dit davantage : ce mot n'est pas tombé là, on l'a posé pour toi. C'est pour cela que てある abonde dans les descriptions de lieux — une chambre d'hôtel, une salle préparée, un bureau que l'on découvre au matin.",
         },
         {
           type: "warning",
           content:
-            "Avec un verbe transitif, 〜ている ne décrit pas un état mais une action en cours : 「窓を開けている」 = il est en train d'ouvrir la fenêtre. Trois phrases, trois sens, et une seule fenêtre : 窓が開いている (elle est ouverte), 窓が開けてある (on l'a ouverte exprès), 窓を開けている (quelqu'un l'ouvre en ce moment). Relisez-les jusqu'à ce que le tri soit immédiat.",
+            "Avec un verbe transitif, 〜ている ne décrit pas un état mais une action en cours : 「窓を開けている」 = il est en train d'ouvrir la fenêtre. Trois phrases, trois sens, et une seule fenêtre : 窓が開いている (elle est ouverte), 窓が開けてある (on l'a ouverte exprès), 窓を開けている (quelqu'un l'ouvre en ce moment). Relis-les jusqu'à ce que le tri soit immédiat.",
         },
         {
           type: "comparison",
@@ -169,27 +169,27 @@ export const unit38: CourseUnit = {
           translation:
             "Les préparatifs de demain sont faits. J'ai aussi imprimé les documents. Seulement, j'ai oublié d'y écrire mon nom.",
           content:
-            "Les trois auxiliaires dans trois phrases, et chacun à sa place : してある présente un état acquis, しておいた raconte une action d'anticipation, 忘れてしまった marque l'accident irréversible. Remplacez-les l'un par l'autre et le passage devient incohérent — c'est le meilleur test de compréhension que vous puissiez vous imposer.",
+            "Les trois auxiliaires dans trois phrases, et chacun à sa place : してある présente un état acquis, しておいた raconte une action d'anticipation, 忘れてしまった marque l'accident irréversible. Remplace-les l'un par l'autre et le passage devient incohérent — c'est le meilleur test de compréhension que tu puisses t'imposer.",
         },
         {
           type: "tip",
           content:
-            "Entraînement de reconnaissance : prenez cinq phrases avec les formes pleines et prononcez-les contractées — 予約しておいた → 予約しといた, 忘れてしまった → 忘れちゃった, 読んでしまった → 読んじゃった. Faites-le à voix haute jusqu'à ce que la contraction se défasse automatiquement à l'écoute. C'est l'obstacle numéro un en conversation réelle.",
+            "Entraînement de reconnaissance : prends cinq phrases avec les formes pleines et prononce-les contractées — 予約しておいた → 予約しといた, 忘れてしまった → 忘れちゃった, 読んでしまった → 読んじゃった. Fais-le à voix haute jusqu'à ce que la contraction se défasse automatiquement à l'écoute. C'est l'obstacle numéro un en conversation réelle.",
         },
         {
           type: "text",
           content:
-            "Exercice de production, quotidien et court : chaque soir, décrivez votre lendemain en trois phrases, une par auxiliaire. Ce que vous avez déjà préparé (〜てある), ce que vous ferez ce soir pour être tranquille (〜ておく), ce que vous avez raté aujourd'hui (〜てしまった). La contrainte force à balayer les trois valeurs au lieu de rabattre tout sur celle que vous préférez.",
+            "Exercice de production, quotidien et court : chaque soir, décris ton lendemain en trois phrases, une par auxiliaire. Ce que tu as déjà préparé (〜てある), ce que tu feras ce soir pour être tranquille (〜ておく), ce que tu as raté aujourd'hui (〜てしまった). La contrainte force à balayer les trois valeurs au lieu de rabattre tout sur celle que tu préfères.",
         },
         {
           type: "warning",
           content:
-            "Piège de traduction depuis le français : « c'est réservé » se dit 予約してある et non 予約されている. Le passif existe en japonais, mais il attire l'attention sur celui qui subit l'action ; てある, lui, présente un état préparé pour vous. Dans la vie courante, てある est de loin le plus fréquent des deux.",
+            "Piège de traduction depuis le français : « c'est réservé » se dit 予約してある et non 予約されている. Le passif existe en japonais, mais il attire l'attention sur celui qui subit l'action ; てある, lui, présente un état préparé pour toi. Dans la vie courante, てある est de loin le plus fréquent des deux.",
         },
         {
           type: "tip",
           content:
-            "Là où ces formes se ramassent en quantité : les consignes affichées et les messages de collègues. Regardez les panneaux d'un ryokan ou d'une salle de réunion — 「靴はここに置いてあります」、「エアコンはつけておいてください」 — et vous verrez les trois auxiliaires travailler dans leur milieu naturel.",
+            "Là où ces formes se ramassent en quantité : les consignes affichées et les messages de collègues. Regarde les panneaux d'un ryokan ou d'une salle de réunion — 「靴はここに置いてあります」、「エアコンはつけておいてください」 — et tu verras les trois auxiliaires travailler dans leur milieu naturel.",
         },
       ],
     },

@@ -26,12 +26,12 @@ export const unit35: CourseUnit = {
           romanization: "atama ga itai desu.",
           translation: "J'ai mal à la tête.",
           content:
-            "Notez qu'aucun pronom personnel n'apparaît : sans indication contraire, la phrase parle de vous. Changez simplement le nom pour changer de zone — のどが痛いです、お腹が痛いです、背中が痛いです. La structure ne bouge jamais.",
+            "Note qu'aucun pronom personnel n'apparaît : sans indication contraire, la phrase parle de toi. Change simplement le nom pour changer de zone — のどが痛いです、お腹が痛いです、背中が痛いです. La structure ne bouge jamais.",
         },
         {
           type: "text",
           content:
-            "Trois familles de symptômes, trois constructions à ne pas mélanger. Une douleur localisée passe par 〜が痛い. Un état mesurable ou visible passe par ある ou 出る : 熱があります、せきが出ます、鼻水が出ます. Une sensation diffuse, subjective, que rien ne mesure de l'extérieur, passe par 〜がする : めまいがします、吐き気がします、寒気がします. Choisir le mauvais verbe ne vous rend pas seulement maladroit, cela vous rend difficile à comprendre.",
+            "Trois familles de symptômes, trois constructions à ne pas mélanger. Une douleur localisée passe par 〜が痛い. Un état mesurable ou visible passe par ある ou 出る : 熱があります、せきが出ます、鼻水が出ます. Une sensation diffuse, subjective, que rien ne mesure de l'extérieur, passe par 〜がする : めまいがします、吐き気がします、寒気がします. Choisir le mauvais verbe ne te rend pas seulement maladroit, cela te rend difficile à comprendre.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit35: CourseUnit = {
           romanization: "mikka mae kara netsu ga arimasu.",
           translation: "J'ai de la fièvre depuis trois jours.",
           content:
-            "〜前から fixe le point de départ d'un état qui dure encore. C'est l'information que le médecin demandera systématiquement, avant même la nature du symptôme : いつからですか. Préparez la réponse à l'avance, elle vaut plus qu'un vocabulaire médical étendu.",
+            "〜前から fixe le point de départ d'un état qui dure encore. C'est l'information que le médecin demandera systématiquement, avant même la nature du symptôme : いつからですか. Prépare la réponse à l'avance, elle vaut plus qu'un vocabulaire médical étendu.",
         },
         {
           type: "example",
@@ -47,12 +47,12 @@ export const unit35: CourseUnit = {
           romanization: "kesa kara memai ga shimasu.",
           translation: "J'ai des vertiges depuis ce matin.",
           content:
-            "する désigne ici une sensation qui vous traverse, pas une action que vous accomplissez. Le même する sert pour les odeurs et les bruits : いいにおいがします、変な音がします. Retenez le groupe entier, il est très rentable.",
+            "する désigne ici une sensation qui te traverse, pas une action que tu accomplis. Le même する sert pour les odeurs et les bruits : いいにおいがします、変な音がします. Retiens le groupe entier, il est très rentable.",
         },
         {
           type: "warning",
           content:
-            "「私は熱です」 est faux et s'entend très souvent. La fièvre est quelque chose que l'on a, jamais quelque chose que l'on est : 熱があります. De même, ouvrir la consultation par 「病気です」 annonce une maladie déclarée alors que le médecin attend des symptômes — commencez par ce que vous ressentez, il posera le diagnostic.",
+            "「私は熱です」 est faux et s'entend très souvent. La fièvre est quelque chose que l'on a, jamais quelque chose que l'on est : 熱があります. De même, ouvrir la consultation par 「病気です」 annonce une maladie déclarée alors que le médecin attend des symptômes — commence par ce que tu ressens, il posera le diagnostic.",
         },
         {
           type: "tip",
@@ -68,7 +68,7 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "Deux structures partagent la terminaison そうです et signifient exactement le contraire. Le そう d'apparence se greffe sur le radical du verbe ou sur l'adjectif amputé de son い : 降りそうです、痛そうです、元気そうです. Il dit ce que vos yeux constatent. Le そう de rapport, lui, se greffe sur la forme neutre complète : 降るそうです、痛いそうです、元気だそうです. Il dit ce qu'on vous a raconté. La forme du mot qui précède est le seul indice, et il est décisif.",
+            "Deux structures partagent la terminaison そうです et signifient exactement le contraire. Le そう d'apparence se greffe sur le radical du verbe ou sur l'adjectif amputé de son い : 降りそうです、痛そうです、元気そうです. Il dit ce que tes yeux constatent. Le そう de rapport, lui, se greffe sur la forme neutre complète : 降るそうです、痛いそうです、元気だそうです. Il dit ce qu'on t'a raconté. La forme du mot qui précède est le seul indice, et il est décisif.",
         },
         {
           type: "example",
@@ -76,7 +76,7 @@ export const unit35: CourseUnit = {
           romanization: "ame ga furisou desu.",
           translation: "On dirait qu'il va pleuvoir.",
           content:
-            "降ります perd son ます et garde son radical 降り, auquel そう s'accroche. Vous êtes dehors, le ciel est noir : c'est votre œil qui parle. Aucune source extérieure n'est invoquée, et personne ne vous a rien dit.",
+            "降ります perd son ます et garde son radical 降り, auquel そう s'accroche. Tu es dehors, le ciel est noir : c'est ton œil qui parle. Aucune source extérieure n'est invoquée, et personne ne t'a rien dit.",
         },
         {
           type: "comparison",
@@ -118,12 +118,12 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "〜てください n'est pas la traduction de « s'il vous plaît » : c'est une consigne. Le médecin vous dit 口を開けてください, le guichetier vous dit ここに記入してください — dans ce sens, tout va bien. Adressée par vous à un professionnel que vous ne connaissez pas, la même forme sonne comme un ordre poliment emballé. L'échelle réelle monte ainsi : 〜て、〜てください、〜てくれませんか、〜てもらえませんか、〜ていただけませんか、〜ていただけないでしょうか.",
+            "〜てください n'est pas la traduction de « s'il vous plaît » : c'est une consigne. Le médecin te dit 口を開けてください, le guichetier te dit ここに記入してください — dans ce sens, tout va bien. Adressée par toi à un professionnel que tu ne connais pas, la même forme sonne comme un ordre poliment emballé. L'échelle réelle monte ainsi : 〜て、〜てください、〜てくれませんか、〜てもらえませんか、〜ていただけませんか、〜ていただけないでしょうか.",
         },
         {
           type: "text",
           content:
-            "Le mécanisme mérite d'être décomposé, parce qu'il se réutilise partout. いただく est l'équivalent humble de もらう : vous vous abaissez, donc vous rehaussez l'autre. Le potentiel いただける ne demande plus l'acte mais la possibilité de l'acte, ce qui laisse une porte de sortie. Enfin la tournure négative interrogative ませんか présuppose que la réponse puisse être non. Trois couches, trois pas de recul : c'est cette accumulation, et non un mot magique, qui produit la politesse.",
+            "Le mécanisme mérite d'être décomposé, parce qu'il se réutilise partout. いただく est l'équivalent humble de もらう : tu t'abaisses, donc tu rehausses l'autre. Le potentiel いただける ne demande plus l'acte mais la possibilité de l'acte, ce qui laisse une porte de sortie. Enfin la tournure négative interrogative ませんか présuppose que la réponse puisse être non. Trois couches, trois pas de recul : c'est cette accumulation, et non un mot magique, qui produit la politesse.",
         },
         {
           type: "example",
@@ -131,7 +131,7 @@ export const unit35: CourseUnit = {
           romanization: "mou ichido setsumei shite itadakemasen ka.",
           translation: "Pourriez-vous m'expliquer encore une fois ?",
           content:
-            "La phrase à connaître par cœur avant tout rendez-vous administratif ou médical. Elle vous autorise à faire répéter autant de fois que nécessaire sans jamais paraître exigeant, ce qui vaut mieux que de hocher la tête sur une posologie mal comprise.",
+            "La phrase à connaître par cœur avant tout rendez-vous administratif ou médical. Elle t'autorise à faire répéter autant de fois que nécessaire sans jamais paraître exigeant, ce qui vaut mieux que de hocher la tête sur une posologie mal comprise.",
         },
         {
           type: "example",
@@ -144,12 +144,12 @@ export const unit35: CourseUnit = {
         {
           type: "comparison",
           content:
-            "〜ていただけますか et 〜ていただけませんか sont tous deux polis, mais la forme négative est plus déférente car elle envisage explicitement le refus. Au guichet, prenez la négative par défaut. Pour monter encore d'un cran dans une demande lourde : 〜ていただけないでしょうか.",
+            "〜ていただけますか et 〜ていただけませんか sont tous deux polis, mais la forme négative est plus déférente car elle envisage explicitement le refus. Au guichet, prends la négative par défaut. Pour monter encore d'un cran dans une demande lourde : 〜ていただけないでしょうか.",
         },
         {
           type: "tip",
           content:
-            "Faites précéder la demande d'une amorce : すみませんが… ou, si la personne est visiblement occupée, お忙しいところすみませんが…. Et pour formuler un souhait plutôt qu'une requête : 〜ていただけると助かります, littéralement « cela m'aiderait beaucoup ».",
+            "Fais précéder la demande d'une amorce : すみませんが… ou, si la personne est visiblement occupée, お忙しいところすみませんが…. Et pour formuler un souhait plutôt qu'une requête : 〜ていただけると助かります, littéralement « cela m'aiderait beaucoup ».",
         },
       ],
     },
@@ -173,7 +173,7 @@ export const unit35: CourseUnit = {
           romanization: "koko ni inkan o onegai shimasu.",
           translation: "Votre sceau ici, s'il vous plaît.",
           content:
-            "Aucun verbe dans cette phrase : お願いします porte à lui seul la demande. Vous entendrez la même structure partout, de la banque au bureau de poste. Comprendre お願いします comme « faites ceci maintenant » vous évitera bien des silences gênés.",
+            "Aucun verbe dans cette phrase : お願いします porte à lui seul la demande. Tu entendras la même structure partout, de la banque au bureau de poste. Comprendre お願いします comme « faites ceci maintenant » t'évitera bien des silences gênés.",
         },
         {
           type: "text",
@@ -188,7 +188,7 @@ export const unit35: CourseUnit = {
         {
           type: "warning",
           content:
-            "Emportez systématiquement plus de pièces que nécessaire : passeport, 在留カード, 印鑑, livret bancaire, justificatif d'adresse. Un document manquant ne se négocie pas et n'est pas contourné par un employé compréhensif : la démarche s'arrête et vous revenez. Ce n'est pas de la mauvaise volonté, c'est une culture du dossier complet.",
+            "Emporte systématiquement plus de pièces que nécessaire : passeport, 在留カード, 印鑑, livret bancaire, justificatif d'adresse. Un document manquant ne se négocie pas et n'est pas contourné par un employé compréhensif : la démarche s'arrête et tu reviens. Ce n'est pas de la mauvaise volonté, c'est une culture du dossier complet.",
         },
       ],
     },
@@ -253,8 +253,8 @@ export const unit35: CourseUnit = {
   keyPoints: [
     "La partie du corps est le sujet : 頭が痛いです, jamais avec を. L'adjectif 痛い remplace à lui seul le verbe français « avoir mal ».",
     "Un symptôme, un verbe : 痛い pour une douleur localisée, ある ou 出る pour ce qui se mesure (熱があります、せきが出ます), する pour les sensations diffuses (めまいがします、吐き気がします).",
-    "Une syllabe sépare deux sens opposés : 降りそうです décrit ce que vous voyez, 降るそうです rapporte ce qu'on vous a dit. みたいです reste le registre prudent du patient.",
-    "〜ていただけませんか empile trois adoucisseurs — humble いただく, potentiel いただける, question négative. C'est le niveau attendu vers un médecin ou un guichetier ; 〜てください est la forme qu'eux emploient envers vous.",
+    "Une syllabe sépare deux sens opposés : 降りそうです décrit ce que tu vois, 降るそうです rapporte ce qu'on t'a dit. みたいです reste le registre prudent du patient.",
+    "〜ていただけませんか empile trois adoucisseurs — humble いただく, potentiel いただける, question négative. C'est le niveau attendu vers un médecin ou un guichetier ; 〜てください est la forme qu'eux emploient envers toi.",
     "Au guichet : 保険証、在留カード、印鑑. L'assurance maladie est obligatoire dès trois mois de résidence, le patient paie 30 %, et une pièce manquante arrête net la démarche.",
   ],
 

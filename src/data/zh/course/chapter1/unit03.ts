@@ -18,12 +18,12 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "En mandarin, la plupart des mots ont deux syllabes ou plus. Prononcer un ton isolé est relativement simple, mais les enchaîner dans un mot de deux syllabes change la donne. Votre bouche et votre gorge doivent passer d'une hauteur à une autre de manière fluide. C'est pourquoi les « tone pairs » (combinaisons de deux tons) sont l'unité fondamentale de la pratique des tons.",
+            "En mandarin, la plupart des mots ont deux syllabes ou plus. Prononcer un ton isolé est relativement simple, mais les enchaîner dans un mot de deux syllabes change la donne. Ta bouche et ta gorge doivent passer d'une hauteur à une autre de manière fluide. C'est pourquoi les « tone pairs » (combinaisons de deux tons) sont l'unité fondamentale de la pratique des tons.",
         },
         {
           type: "text",
           content:
-            "Il y a 4 tons × 5 possibilités (tons 1-4 + neutre) = 20 combinaisons. Nous allons passer en revue les 16 principales (sans le ton neutre) avec des mots réels. Conseil : ne les travaillez pas toutes d'un coup. Prenez 2-3 combinaisons par jour pendant une semaine.",
+            "Il y a 4 tons × 5 possibilités (tons 1-4 + neutre) = 20 combinaisons. Nous allons passer en revue les 16 principales (sans le ton neutre) avec des mots réels. Conseil : ne les travaille pas toutes d'un coup. Prends 2-3 combinaisons par jour pendant une semaine.",
         },
         {
           type: "text",
@@ -40,7 +40,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton 1 + Ton 2 : La voix commence haute et plate, puis monte sur la deuxième syllabe. Imaginez un plongeoir : vous êtes en haut, puis vous remontez encore plus haut.",
+            "Ton 1 + Ton 2 : La voix commence haute et plate, puis monte sur la deuxième syllabe. Imagine un plongeoir : tu es en haut, puis tu remontes encore plus haut.",
         },
         {
           type: "example",
@@ -221,7 +221,7 @@ export const unit03: CourseUnit = {
         {
           type: "tip",
           content:
-            "Méthode de pratique : choisissez 3 combinaisons par jour. Pour chacune, prenez les 2-3 mots exemples ci-dessus et répétez-les 10 fois chacun. En une semaine, vous aurez couvert les 16 combinaisons principales. La deuxième semaine, mélangez-les aléatoirement.",
+            "Méthode de pratique : choisis 3 combinaisons par jour. Pour chacune, prends les 2-3 mots exemples ci-dessus et répète-les 10 fois chacun. En une semaine, tu auras couvert les 16 combinaisons principales. La deuxième semaine, mélange-les aléatoirement.",
         },
       ],
     },
@@ -232,7 +232,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Le sandhi tonal est un phénomène phonétique où un ton change en fonction du ton qui le suit. Ce n'est pas une règle qu'on « décide » d'appliquer — c'est un ajustement naturel que font tous les locuteurs natifs sans y penser. Votre objectif : comprendre les règles pour que ça devienne automatique.",
+            "Le sandhi tonal est un phénomène phonétique où un ton change en fonction du ton qui le suit. Ce n'est pas une règle qu'on « décide » d'appliquer — c'est un ajustement naturel que font tous les locuteurs natifs sans y penser. Ton objectif : comprendre les règles pour que ça devienne automatique.",
         },
         {
           type: "text",
@@ -324,7 +324,7 @@ export const unit03: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne cherchez pas à « penser » ces changements de ton en parlant. Les règles de sandhi doivent devenir des réflexes musculaires, pas des calculs conscients. Quand vous entendez un natif dire 不是, votre cerveau enregistre automatiquement bú shì. Écoutez beaucoup, répétez beaucoup, et le sandhi viendra naturellement. Le jour où vous l'appliquerez sans y penser, c'est que vous avez atteint le bon niveau.",
+            "Ne cherche pas à « penser » ces changements de ton en parlant. Les règles de sandhi doivent devenir des réflexes musculaires, pas des calculs conscients. Quand tu entends un natif dire 不是, ton cerveau enregistre automatiquement bú shì. Écoute beaucoup, répète beaucoup, et le sandhi viendra naturellement. Le jour où tu l'appliqueras sans y penser, c'est que tu as atteint le bon niveau.",
         },
       ],
     },
@@ -335,7 +335,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : les Taïwanais sont extrêmement patients avec les apprenants étrangers et ils devinent beaucoup par le contexte. Si vous dites mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Cependant, certaines confusions de tons créent de vrais malentendus — ou des situations hilarantes.",
+            "La bonne nouvelle : les Taïwanais sont extrêmement patients avec les apprenants étrangers et ils devinent beaucoup par le contexte. Si tu dis mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Cependant, certaines confusions de tons créent de vrais malentendus — ou des situations hilarantes.",
         },
         {
           type: "example",
@@ -343,7 +343,7 @@ export const unit03: CourseUnit = {
           romanization: "wèn vs wěn",
           translation: "demander vs embrasser",
           content:
-            "Vous vouliez dire « Je veux vous demander quelque chose » (問) mais avec le mauvais ton, ça devient « Je veux vous embrasser » (吻). Un classique des cours de mandarin.",
+            "Tu voulais dire « Je veux vous demander quelque chose » (問) mais avec le mauvais ton, ça devient « Je veux vous embrasser » (吻). Un classique des cours de mandarin.",
         },
         {
           type: "example",
@@ -359,7 +359,7 @@ export const unit03: CourseUnit = {
           romanization: "bēizi vs bèizi",
           translation: "verre / tasse vs couverture",
           content:
-            "Au magasin : « Je cherche une couverture » (被子) au lieu de « Je cherche un verre » (杯子). Le vendeur vous emmène au mauvais rayon.",
+            "Au magasin : « Je cherche une couverture » (被子) au lieu de « Je cherche un verre » (杯子). Le vendeur t'emmène au mauvais rayon.",
         },
         {
           type: "text",
@@ -374,7 +374,7 @@ export const unit03: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil pratique : regardez des émissions taïwanaises (dramas, variétés) pour vous habituer aux tons taïwanais. Le mandarin de Taïwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les YouTubers taïwanais sont une excellente ressource gratuite pour entraîner votre oreille.",
+            "Conseil pratique : regarde des émissions taïwanaises (dramas, variétés) pour t'habituer aux tons taïwanais. Le mandarin de Taïwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les YouTubers taïwanais sont une excellente ressource gratuite pour entraîner ton oreille.",
         },
       ],
     },
@@ -385,7 +385,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "L'exercice le plus efficace pour les tons est le travail sur les « minimal pairs » : des mots qui ne diffèrent que par le ton. Si vous pouvez distinguer et produire ces paires, vos tons sont bons.",
+            "L'exercice le plus efficace pour les tons est le travail sur les « minimal pairs » : des mots qui ne diffèrent que par le ton. Si tu peux distinguer et produire ces paires, tes tons sont bons.",
         },
         {
           type: "example",
@@ -411,12 +411,12 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Méthode d'entraînement : 1) Écoutez un mot et identifiez le ton de chaque syllabe. 2) Répétez le mot en exagérant les tons. 3) Enregistrez-vous et comparez avec l'original. 4) Pratiquez les minimal pairs en alternance rapide : mǎi-mài-mǎi-mài.",
+            "Méthode d'entraînement : 1) Écoute un mot et identifie le ton de chaque syllabe. 2) Répète le mot en exagérant les tons. 3) Enregistre-toi et compare avec l'original. 4) Pratique les minimal pairs en alternance rapide : mǎi-mài-mǎi-mài.",
         },
         {
           type: "tip",
           content:
-            "Application concrète : quand vous apprenez un nouveau mot, ne mémorisez JAMAIS le son sans le ton. Le mot et son ton forment un tout indissociable. 明天 n'est pas « ming tian » mais « míngtiān » — le ton fait partie intégrante du mot, comme les lettres d'un mot français.",
+            "Application concrète : quand tu apprends un nouveau mot, ne mémorise JAMAIS le son sans le ton. Le mot et son ton forment un tout indissociable. 明天 n'est pas « ming tian » mais « míngtiān » — le ton fait partie intégrante du mot, comme les lettres d'un mot français.",
         },
       ],
     },
@@ -427,7 +427,7 @@ export const unit03: CourseUnit = {
       "Au marché de nuit de Shilin (士林夜市). Un malentendu de tons crée une situation comique.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "老闆，我要十個水餃。",
         romanization: "lǎobǎn, wǒ yào shí ge shuǐjiǎo.",
         french: "Patron, je veux dix raviolis.",
@@ -440,7 +440,7 @@ export const unit03: CourseUnit = {
         french: "OK, dix raviolis. Autre chose ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "我也要一碗湯。",
         romanization: "wǒ yě yào yì wǎn tāng.",
         french: "Je veux aussi un bol de soupe.",
@@ -453,7 +453,7 @@ export const unit03: CourseUnit = {
         french: "Un bol de... sucre ? Tu veux de l'eau sucrée ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "不是不是！湯！喝的湯！",
         romanization: "búshì búshì! tāng! hē de tāng!",
         french: "Non non ! De la soupe ! De la soupe à boire !",
@@ -468,11 +468,11 @@ export const unit03: CourseUnit = {
   },
 
   keyPoints: [
-    "Les tone pairs (combinaisons de deux tons) sont l'unité fondamentale de pratique — travaillez-les 2-3 par jour.",
+    "Les tone pairs (combinaisons de deux tons) sont l'unité fondamentale de pratique — travaille-les 2-3 par jour.",
     "Sandhi 3+3 : le premier ton 3 se prononce ton 2 (你好 → ní hǎo). C'est automatique chez les natifs.",
     "不 (bù) → bú devant un ton 4. 一 (yī) → yí devant un ton 4, yì devant un ton 1/2/3.",
     "Le ton 3 taïwanais est souvent un « half third » (la voix descend sans remonter), c'est normal et correct.",
-    "Ne mémorisez jamais un mot sans son ton — le ton fait partie intégrante du mot comme les lettres en français.",
+    "Ne mémorise jamais un mot sans son ton — le ton fait partie intégrante du mot comme les lettres en français.",
   ],
 
   vocabulary: [

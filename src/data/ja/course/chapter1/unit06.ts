@@ -18,7 +18,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Il reste cinq lignes et deux signes isolés : ハ ヒ フ ヘ ホ, マ ミ ム メ モ, ヤ ユ ヨ, ラ リ ル レ ロ, puis ワ et ン. Avec eux le tableau des katakana est complet — quarante-six signes de base, exactement les mêmes cases que les hiragana. Vous n'apprenez donc pas un second système, vous apprenez un second habillage du même système. La ligne ヤ n'a que trois signes, comme en hiragana : les cases yi et ye n'existent pas en japonais moderne.",
+            "Il reste cinq lignes et deux signes isolés : ハ ヒ フ ヘ ホ, マ ミ ム メ モ, ヤ ユ ヨ, ラ リ ル レ ロ, puis ワ et ン. Avec eux le tableau des katakana est complet — quarante-six signes de base, exactement les mêmes cases que les hiragana. Tu n'apprends donc pas un second système, tu apprends un second habillage du même système. La ligne ヤ n'a que trois signes, comme en hiragana : les cases yi et ye n'existent pas en japonais moderne.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit06: CourseUnit = {
           romanization: "ha hi fu he ho",
           translation: "ha — hi — fu — he — ho",
           content:
-            "フ n'est pas le « fou » français : la consonne se produit entre les deux lèvres, sans que les dents inférieures touchent la lèvre supérieure. Soufflez comme pour éteindre une bougie. C'est un f très léger, presque un h soufflé, et c'est lui qui note tous les f étrangers.",
+            "フ n'est pas le « fou » français : la consonne se produit entre les deux lèvres, sans que les dents inférieures touchent la lèvre supérieure. Souffle comme pour éteindre une bougie. C'est un f très léger, presque un h soufflé, et c'est lui qui note tous les f étrangers.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit06: CourseUnit = {
           romanization: "ra ri ru re ro",
           translation: "ra — ri — rou — ré — ro",
           content:
-            "La consonne de la ligne ラ est un simple battement de la langue contre le palais, à mi-chemin entre le r roulé, le l et le d français. Ce n'est jamais le r grasseyé de Paris. Retenez bien cette ligne : c'est elle qui reçoit tous les l étrangers, et elle apparaît dans presque tous les mots empruntés.",
+            "La consonne de la ligne ラ est un simple battement de la langue contre le palais, à mi-chemin entre le r roulé, le l et le d français. Ce n'est jamais le r grasseyé de Paris. Retiens bien cette ligne : c'est elle qui reçoit tous les l étrangers, et elle apparaît dans presque tous les mots empruntés.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit06: CourseUnit = {
           romanization: "ha ba pa",
           translation: "ha — ba — pa",
           content:
-            "Un même signe, trois sons. Les deux traits sonorisent la consonne, le rond la transforme en p. C'est ce mécanisme qui donne パン (le pain), ビール (la bière), パソコン (l'ordinateur) : trois mots que vous croiserez le premier jour au Japon.",
+            "Un même signe, trois sons. Les deux traits sonorisent la consonne, le rond la transforme en p. C'est ce mécanisme qui donne パン (le pain), ビール (la bière), パソコン (l'ordinateur) : trois mots que tu croiseras le premier jour au Japon.",
         },
         {
           type: "text",
@@ -94,12 +94,12 @@ export const unit06: CourseUnit = {
           romanization: "kafe / paatii / fairu",
           translation: "le café (le lieu) — la fête — le fichier",
           content:
-            "Décomposez : フ + petit ェ donne fe, テ + petit ィ donne ti, フ + petit ァ donne fa. Le petit kana ne compte pas comme une more séparée, il modifie la voyelle du kana qui le précède. パーティー fait donc quatre mores : pa-a-ti-i.",
+            "Décompose : フ + petit ェ donne fe, テ + petit ィ donne ti, フ + petit ァ donne fa. Le petit kana ne compte pas comme une more séparée, il modifie la voyelle du kana qui le précède. パーティー fait donc quatre mores : pa-a-ti-i.",
         },
         {
           type: "comparison",
           content:
-            "Le signe ヴ (vu) et ses dérivés ヴァ ヴィ ヴェ ヴォ existent pour noter le v, mais l'usage courant leur préfère la ligne バ : on écrit aujourd'hui バイオリン plutôt que ヴァイオリン, ビーナス plutôt que ヴィーナス. Gardez ヴ en lecture passive, il survit surtout dans des noms de marque et des transcriptions soignées.",
+            "Le signe ヴ (vu) et ses dérivés ヴァ ヴィ ヴェ ヴォ existent pour noter le v, mais l'usage courant leur préfère la ligne バ : on écrit aujourd'hui バイオリン plutôt que ヴァイオリン, ビーナス plutôt que ヴィーナス. Garde ヴ en lecture passive, il survit surtout dans des noms de marque et des transcriptions soignées.",
         },
       ],
     },
@@ -123,7 +123,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Quelle voyelle ajoute-t-on ? Par défaut ウ : milk devient ミルク, gas devient ガス, beef devient ビーフ. Mais après t et d, c'est オ : hint donne ヒント, bed donne ベッド, card donne カード. Cette règle à deux branches couvre l'immense majorité des cas et vous permet de deviner un mot que vous n'avez jamais vu.",
+            "Quelle voyelle ajoute-t-on ? Par défaut ウ : milk devient ミルク, gas devient ガス, beef devient ビーフ. Mais après t et d, c'est オ : hint donne ヒント, bed donne ベッド, card donne カード. Cette règle à deux branches couvre l'immense majorité des cas et te permet de deviner un mot que tu n'as jamais vu.",
         },
         {
           type: "example",
@@ -136,17 +136,17 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Le l et le r étrangers tombent tous les deux dans la ligne ラ, sans distinction : light et right donnent l'un comme l'autre ライト. Cette fusion explique aussi la difficulté symétrique des Japonais quand ils apprennent le français ou l'anglais. Pour vous, c'est une bonne nouvelle : vous n'avez pas à choisir, il n'y a qu'une seule ligne possible.",
+            "Le l et le r étrangers tombent tous les deux dans la ligne ラ, sans distinction : light et right donnent l'un comme l'autre ライト. Cette fusion explique aussi la difficulté symétrique des Japonais quand ils apprennent le français ou l'anglais. Pour toi, c'est une bonne nouvelle : tu n'as pas à choisir, il n'y a qu'une seule ligne possible.",
         },
         {
           type: "tip",
           content:
-            "Dernière étape de la machine : la troncation. Un emprunt trop long est coupé, généralement autour de trois ou quatre mores. supermarket donne スーパー, department store donne デパート, apartment donne アパート, convenience store donne コンビニ, television donne テレビ. Quand un mot vous semble incomplet, cherchez le mot étranger long derrière.",
+            "Dernière étape de la machine : la troncation. Un emprunt trop long est coupé, généralement autour de trois ou quatre mores. supermarket donne スーパー, department store donne デパート, apartment donne アパート, convenience store donne コンビニ, television donne テレビ. Quand un mot te semble incomplet, cherche le mot étranger long derrière.",
         },
         {
           type: "warning",
           content:
-            "L'erreur francophone typique est de lire les katakana avec les habitudes du français : nasaliser, avaler la voyelle finale, appuyer sur la dernière syllabe. レストラン ne se dit pas « restoran » à la française mais re-su-to-ra-n, cinq mores de durée égale, sans nasale sur le ラン. Prononcez chaque more, y compris celles que le mot d'origine n'avait pas.",
+            "L'erreur francophone typique est de lire les katakana avec les habitudes du français : nasaliser, avaler la voyelle finale, appuyer sur la dernière syllabe. レストラン ne se dit pas « restoran » à la française mais re-su-to-ra-n, cinq mores de durée égale, sans nasale sur le ラン. Prononce chaque more, y compris celles que le mot d'origine n'avait pas.",
         },
       ],
     },
@@ -157,7 +157,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Les katakana sont partout : cartes de restaurant, rayons de konbini, panneaux de gare, notices, vocabulaire informatique. Pour un voyageur, savoir les lire vite est la compétence au meilleur rendement de tout le japonais débutant — bien avant les kanji. Une bonne partie de ce que vous lirez sera un mot que vous connaissez déjà, simplement rhabillé.",
+            "Les katakana sont partout : cartes de restaurant, rayons de konbini, panneaux de gare, notices, vocabulaire informatique. Pour un voyageur, savoir les lire vite est la compétence au meilleur rendement de tout le japonais débutant — bien avant les kanji. Une bonne partie de ce que tu liras sera un mot que tu connais déjà, simplement rhabillé.",
         },
         {
           type: "text",
@@ -175,7 +175,7 @@ export const unit06: CourseUnit = {
         {
           type: "warning",
           content:
-            "Méfiez-vous des mots qui ont l'air anglais sans l'être : サラリーマン désigne un employé de bureau, コンセント une prise électrique, マンション un immeuble d'habitation ordinaire, ワンピース une robe. Ces créations japonaises se lisent en katakana comme les autres, mais deviner leur sens à partir de l'anglais vous égarera.",
+            "Méfie-toi des mots qui ont l'air anglais sans l'être : サラリーマン désigne un employé de bureau, コンセント une prise électrique, マンション un immeuble d'habitation ordinaire, ワンピース une robe. Ces créations japonaises se lisent en katakana comme les autres, mais deviner leur sens à partir de l'anglais t'égarera.",
         },
         {
           type: "example",
@@ -188,7 +188,7 @@ export const unit06: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînement concret : dans un konbini ou devant n'importe quel emballage, lisez le katakana more par more à voix haute, puis seulement après essayez de reconnaître le mot d'origine. Faire l'inverse — deviner d'abord — vous fait sauter des mores et installe une lecture approximative.",
+            "Entraînement concret : dans un konbini ou devant n'importe quel emballage, lis le katakana more par more à voix haute, puis seulement après essaie de reconnaître le mot d'origine. Faire l'inverse — deviner d'abord — te fait sauter des mores et installe une lecture approximative.",
         },
       ],
     },
@@ -206,7 +206,7 @@ export const unit06: CourseUnit = {
         note: "Formule d'accueil systématique dans tous les commerces. On n'y répond pas : elle ne demande rien.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "コーヒーとパン、おねがいします。",
         romanization: "koohii to pan, onegai shimasu.",
         french: "Un café et un pain, s'il vous plaît.",
@@ -217,10 +217,10 @@ export const unit06: CourseUnit = {
         native: "ホットですか、アイスですか。",
         romanization: "hotto desu ka, aisu desu ka.",
         french: "Chaud ou glacé ?",
-        note: "ホット (hot) et アイス (ice) servent uniquement à ce choix, et on l'entend partout. Notez le ッ de ホット, la trace du t anglais.",
+        note: "ホット (hot) et アイス (ice) servent uniquement à ce choix, et on l'entend partout. Note le ッ de ホット, la trace du t anglais.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "アイスで、おねがいします。",
         romanization: "aisu de, onegai shimasu.",
         french: "Glacé, s'il vous plaît.",

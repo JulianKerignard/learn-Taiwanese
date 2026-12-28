@@ -18,22 +18,22 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, TOUT le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si vous vivez à Taïwan, travaillez avec des Taïwanais ou voulez lire les annotations de prononciation dans les livres locaux, le zhuyin est indispensable.",
+            "À Taïwan, TOUT le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si tu vis à Taïwan, travailles avec des Taïwanais ou veux lire les annotations de prononciation dans les livres locaux, le zhuyin est indispensable.",
         },
         {
           type: "text",
           content:
-            "Les claviers taïwanais sont en zhuyin. Quand un Taïwanais tape sur son téléphone ou son ordinateur, il utilise les symboles ㄅㄆㄇㄈ, pas les lettres latines du pinyin. Si vous regardez un clavier à Taïwan, vous verrez des symboles zhuyin imprimés sur chaque touche à côté des lettres latines.",
+            "Les claviers taïwanais sont en zhuyin. Quand un Taïwanais tape sur son téléphone ou son ordinateur, il utilise les symboles ㄅㄆㄇㄈ, pas les lettres latines du pinyin. Si tu regardes un clavier à Taïwan, tu verras des symboles zhuyin imprimés sur chaque touche à côté des lettres latines.",
         },
         {
           type: "text",
           content:
-            "Les livres pour enfants, les manuels scolaires et les dictionnaires taïwanais utilisent le zhuyin comme aide de lecture. Les petits caractères zhuyin sont placés verticalement à droite des caractères chinois. C'est le furigana taïwanais. Si vous voulez lire un livre annoté pour débutants acheté à Taïwan, il sera en zhuyin, pas en pinyin.",
+            "Les livres pour enfants, les manuels scolaires et les dictionnaires taïwanais utilisent le zhuyin comme aide de lecture. Les petits caractères zhuyin sont placés verticalement à droite des caractères chinois. C'est le furigana taïwanais. Si tu veux lire un livre annoté pour débutants acheté à Taïwan, il sera en zhuyin, pas en pinyin.",
         },
         {
           type: "text",
           content:
-            "Un avantage majeur du zhuyin : il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais votre cerveau fait l'association malgré vous. Le zhuyin utilise des symboles propres au mandarin — pas de confusion possible.",
+            "Un avantage majeur du zhuyin : il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais ton cerveau fait l'association malgré toi. Le zhuyin utilise des symboles propres au mandarin — pas de confusion possible.",
         },
         {
           type: "tip",
@@ -192,12 +192,12 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le clavier Zhuyin sur un ordinateur taïwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, activez le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Vous tapez les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que TOUS les Taïwanais tapent au quotidien.\n\nAstuce : même si vous utilisez le Pinyin pour taper (plus facile au début), APPRENEZ le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taïwanais\n- Utiliser un ordinateur taïwanais\n- Impressionner vos amis taïwanais",
+            "Le clavier Zhuyin sur un ordinateur taïwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, active le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Tu tapes les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que TOUS les Taïwanais tapent au quotidien.\n\nAstuce : même si tu utilises le Pinyin pour taper (plus facile au début), APPRENDS le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taïwanais\n- Utiliser un ordinateur taïwanais\n- Impressionner tes amis taïwanais",
         },
         {
           type: "warning",
           content:
-            "Attention — ces sons Zhuyin n'existent PAS en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a RIEN à voir avec le 'r' français — il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune' ! C'est un des rares sons où le français aide. Les Taïwanais qui apprennent le français ont du mal avec ce son, mais VOUS l'avez déjà.",
+            "Attention — ces sons Zhuyin n'existent PAS en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a RIEN à voir avec le 'r' français — il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune' ! C'est un des rares sons où le français aide. Les Taïwanais qui apprennent le français ont du mal avec ce son, mais VOUS l'as déjà.",
         },
         {
           type: "text",
@@ -223,7 +223,7 @@ export const unit31: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : en zhuyin, le ton 1 n'a PAS de marque, contrairement au pinyin où on écrit le macron (ˉ). Si vous voyez ㄇㄚ sans marque de ton, c'est mā (ton 1), pas un ton neutre.",
+            "Attention : en zhuyin, le ton 1 n'a PAS de marque, contrairement au pinyin où on écrit le macron (ˉ). Si tu vois ㄇㄚ sans marque de ton, c'est mā (ton 1), pas un ton neutre.",
         },
         {
           type: "example",
@@ -265,7 +265,7 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Exercice : prenez 5 mots que vous connaissez en pinyin et essayez de les réécrire en zhuyin. Commencez par 你好, 謝謝, 台灣, 我是, 很好. Vérifiez ensuite avec les exemples ci-dessus.",
+            "Exercice : prends 5 mots que tu connais en pinyin et essaie de les réécrire en zhuyin. Commence par 你好, 謝謝, 台灣, 我是, 很好. Vérifie ensuite avec les exemples ci-dessus.",
         },
       ],
     },
@@ -286,7 +286,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Le processus de frappe : 1) Tapez la consonne initiale. 2) Tapez la médiane (si nécessaire). 3) Tapez la voyelle finale. 4) Tapez le ton (sauf ton 1 : appuyez directement sur Espace). 5) Sélectionnez le caractère parmi les candidats proposés.",
+            "Le processus de frappe : 1) Tape la consonne initiale. 2) Tape la médiane (si nécessaire). 3) Tape la voyelle finale. 4) Tape le ton (sauf ton 1 : appuie directement sur Espace). 5) Sélectionne le caractère parmi les candidats proposés.",
         },
         {
           type: "example",
@@ -304,7 +304,7 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce d'immersion : changez le clavier de votre téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taïwanais tapent en zhuyin à une vitesse incroyable — ils ont commencé à 6 ans. Vous pouvez aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour vous entraîner sans changer votre clavier principal.",
+            "Astuce d'immersion : change le clavier de ton téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taïwanais tapent en zhuyin à une vitesse incroyable — ils ont commencé à 6 ans. Tu peux aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour t'entraîner sans changer ton clavier principal.",
         },
         {
           type: "text",
@@ -320,7 +320,7 @@ export const unit31: CourseUnit = {
       "Tu demandes à ton ami taïwanais 小明 (Xiǎo Míng) comment écrire un mot en zhuyin.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "小明，「漂亮」的注音怎麼寫？",
         romanization: "Xiǎo Míng, 'piàoliang' de zhùyīn zěnme xiě?",
         french: "Xiao Ming, comment on écrit « piàoliang » en zhuyin ?",
@@ -332,7 +332,7 @@ export const unit31: CourseUnit = {
         french: "ㄆㄧㄠˋ ˙ㄌㄧㄤ. Tu apprends le zhuyin ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "對，我想用注音打字。拼音太慢了。",
         romanization: "duì, wǒ xiǎng yòng zhùyīn dǎzì. pīnyīn tài màn le.",
         french: "Oui, je veux taper en zhuyin. Le pinyin c'est trop lent.",
@@ -344,7 +344,7 @@ export const unit31: CourseUnit = {
         french: "Très bien ! Tu peux d'abord pratiquer ㄅㄆㄇㄈ, doucement.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "你們小時候怎麼學的？",
         romanization: "nǐmen xiǎoshíhòu zěnme xué de?",
         french: "Comment vous avez appris quand vous étiez petits ?",

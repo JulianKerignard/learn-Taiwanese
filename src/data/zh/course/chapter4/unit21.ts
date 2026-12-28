@@ -18,7 +18,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Dans l'unité 15, vous avez appris le 了 verbal (了₁), placé juste après le verbe pour marquer l'accomplissement d'une action. Il existe un DEUXIÈME type de 了 (了₂), placé EN FIN DE PHRASE. Ce 了₂ ne marque pas l'accomplissement d'une action mais un CHANGEMENT DE SITUATION : quelque chose est différent de ce qu'il était avant.",
+            "Dans l'unité 15, tu as appris le 了 verbal (了₁), placé juste après le verbe pour marquer l'accomplissement d'une action. Il existe un DEUXIÈME type de 了 (了₂), placé EN FIN DE PHRASE. Ce 了₂ ne marque pas l'accomplissement d'une action mais un CHANGEMENT DE SITUATION : quelque chose est différent de ce qu'il était avant.",
         },
         {
           type: "text",
@@ -94,7 +94,7 @@ export const unit21: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne confondez JAMAIS 我沒吃 (je n'ai pas mangé — négation du passé) et 我不吃了 (je ne mange plus — changement de situation). C'est l'une des erreurs les plus fréquentes chez les apprenants.",
+            "Ne confonds JAMAIS 我沒吃 (je n'ai pas mangé — négation du passé) et 我不吃了 (je ne mange plus — changement de situation). C'est l'une des erreurs les plus fréquentes chez les apprenants.",
         },
       ],
     },
@@ -140,7 +140,7 @@ export const unit21: CourseUnit = {
           romanization: "tài rè le!",
           translation: "Il fait trop chaud !",
           content:
-            "Plainte universelle à Taïwan de mai à octobre. Vous direz cette phrase des centaines de fois.",
+            "Plainte universelle à Taïwan de mai à octobre. Tu diras cette phrase des centaines de fois.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit21: CourseUnit = {
         {
           type: "tip",
           content:
-            "太...了 est votre couteau suisse expressif. À Taïwan, utilisez-le généreusement : 太好吃了 devant la nourriture, 太好了 quand on vous annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
+            "太...了 est ton couteau suisse expressif. À Taïwan, utilise-le généreusement : 太好吃了 devant la nourriture, 太好了 quand on t'annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
         },
       ],
     },
@@ -250,12 +250,12 @@ export const unit21: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne paniquez pas devant les double 了. C'est un pattern naturel qui viendra avec la pratique. L'essentiel : si la phrase a une durée + deux 了, cela signifie « depuis [durée] et ça continue ». C'est l'équivalent du « present perfect continuous » anglais (I have been living here for 2 years).",
+            "Ne panique pas devant les double 了. C'est un pattern naturel qui viendra avec la pratique. L'essentiel : si la phrase a une durée + deux 了, cela signifie « depuis [durée] et ça continue ». C'est l'équivalent du « present perfect continuous » anglais (I have been living here for 2 years).",
         },
         {
           type: "text",
           content:
-            "Comparez : 我學了三個月 (j'ai étudié pendant trois mois — c'est fini, 了₁ seul) vs 我學了三個月了 (j'étudie depuis trois mois — c'est en cours, double 了). Le 了₂ final fait toute la différence.",
+            "Compare : 我學了三個月 (j'ai étudié pendant trois mois — c'est fini, 了₁ seul) vs 我學了三個月了 (j'étudie depuis trois mois — c'est en cours, double 了). Le 了₂ final fait toute la différence.",
         },
         {
           type: "example",
@@ -275,7 +275,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la synthèse pour identifier quel 了 vous avez devant vous. C'est une compétence clé qui deviendra un réflexe avec la pratique.",
+            "Voici la synthèse pour identifier quel 了 tu as devant toi. C'est une compétence clé qui deviendra un réflexe avec la pratique.",
         },
         {
           type: "text",
@@ -295,7 +295,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Astuce pratique pour les phrases ambiguës : quand le verbe est en fin de phrase (他走了, 我懂了), les deux sens se superposent et c'est normal. Ne cherchez pas à trancher : le 了 est à la fois complétif et indicateur de changement. C'est la beauté de la langue chinoise — une seule particule porte les deux sens simultanément.",
+            "Astuce pratique pour les phrases ambiguës : quand le verbe est en fin de phrase (他走了, 我懂了), les deux sens se superposent et c'est normal. Ne cherche pas à trancher : le 了 est à la fois complétif et indicateur de changement. C'est la beauté de la langue chinoise — une seule particule porte les deux sens simultanément.",
         },
         {
           type: "example",
@@ -316,7 +316,7 @@ export const unit21: CourseUnit = {
         {
           type: "tip",
           content:
-            "En résumé : 了 après le verbe + avant complément = 了₁ (accompli). 了 en fin de phrase = 了₂ (changement). 了 après le verbe en fin de phrase = les deux à la fois. Double 了 avec une durée = en cours depuis... Ne cherchez pas la perfection théorique : avec la pratique, le bon 了 viendra naturellement.",
+            "En résumé : 了 après le verbe + avant complément = 了₁ (accompli). 了 en fin de phrase = 了₂ (changement). 了 après le verbe en fin de phrase = les deux à la fois. Double 了 avec une durée = en cours depuis... Ne cherche pas la perfection théorique : avec la pratique, le bon 了 viendra naturellement.",
         },
       ],
     },

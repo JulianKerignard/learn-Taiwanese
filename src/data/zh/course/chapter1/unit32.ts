@@ -71,7 +71,7 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous comptez les traits d'un caractère, chaque changement de direction dans un trait continu (comme les 折 et 鉤) compte comme UN seul trait, pas deux. Par exemple, 口 a 3 traits, pas 4.",
+            "Quand tu comptes les traits d'un caractère, chaque changement de direction dans un trait continu (comme les 折 et 鉤) compte comme UN seul trait, pas deux. Par exemple, 口 a 3 traits, pas 4.",
         },
       ],
     },
@@ -87,7 +87,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "L'ordre des traits (筆順 bǐshùn) n'est pas une convention arbitraire. Il existe pour 3 raisons pratiques :\n\n1. **Fluidité d'écriture** : L'ordre correct permet d'enchaîner les traits de manière fluide sans lever le stylo inutilement. C'est comme l'écriture cursive en français — il y a un ordre naturel pour que la main coule.\n\n2. **Proportions correctes** : En suivant l'ordre standard, les proportions du caractère sont naturellement bonnes. Si vous écrivez les traits dans le désordre, le caractère sera déséquilibré.\n\n3. **Reconnaissance** : Quand vous verrez quelqu'un écrire à la main (au tableau, sur un formulaire), vous pourrez suivre si vous connaissez l'ordre. C'est aussi essentiel pour les dictionnaires qui classent par nombre de traits.\n\nLes 8 traits de base du chinois :\n- 横 (héng) — trait horizontal → : de gauche à droite, comme souligner un mot\n- 竖 (shù) — trait vertical ↓ : de haut en bas, comme tracer une barre\n- 撇 (piě) — trait diagonal gauche ↙ : du haut-droite vers le bas-gauche\n- 捺 (nà) — trait diagonal droit ↘ : du haut-gauche vers le bas-droite, avec une pression qui augmente en fin\n- 点 (diǎn) — point : un toucher court, comme poser une goutte d'encre\n- 提 (tí) — trait montant ↗ : du bas-gauche vers le haut-droite, rapide\n- 折 (zhé) — angle/coude : un trait qui change de direction (comme un L ou un Z)\n- 钩 (gōu) — crochet : un trait qui se termine par un petit retour (comme un J)",
+            "L'ordre des traits (筆順 bǐshùn) n'est pas une convention arbitraire. Il existe pour 3 raisons pratiques :\n\n1. **Fluidité d'écriture** : L'ordre correct permet d'enchaîner les traits de manière fluide sans lever le stylo inutilement. C'est comme l'écriture cursive en français — il y a un ordre naturel pour que la main coule.\n\n2. **Proportions correctes** : En suivant l'ordre standard, les proportions du caractère sont naturellement bonnes. Si tu écris les traits dans le désordre, le caractère sera déséquilibré.\n\n3. **Reconnaissance** : Quand tu verras quelqu'un écrire à la main (au tableau, sur un formulaire), tu pourras suivre si tu connais l'ordre. C'est aussi essentiel pour les dictionnaires qui classent par nombre de traits.\n\nLes 8 traits de base du chinois :\n- 横 (héng) — trait horizontal → : de gauche à droite, comme souligner un mot\n- 竖 (shù) — trait vertical ↓ : de haut en bas, comme tracer une barre\n- 撇 (piě) — trait diagonal gauche ↙ : du haut-droite vers le bas-gauche\n- 捺 (nà) — trait diagonal droit ↘ : du haut-gauche vers le bas-droite, avec une pression qui augmente en fin\n- 点 (diǎn) — point : un toucher court, comme poser une goutte d'encre\n- 提 (tí) — trait montant ↗ : du bas-gauche vers le haut-droite, rapide\n- 折 (zhé) — angle/coude : un trait qui change de direction (comme un L ou un Z)\n- 钩 (gōu) — crochet : un trait qui se termine par un petit retour (comme un J)",
         },
         {
           type: "text",
@@ -180,7 +180,7 @@ export const unit32: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : certains caractères combinent plusieurs règles. Par exemple, 大 (dà, grand) : horizontal d'abord (règle 3), puis 撇 (gauche, règle 2), puis 捺 (droite, règle 2). En cas de doute, consultez un dictionnaire avec animations de traits — l'application Pleco est excellente pour ça.",
+            "Attention : certains caractères combinent plusieurs règles. Par exemple, 大 (dà, grand) : horizontal d'abord (règle 3), puis 撇 (gauche, règle 2), puis 捺 (droite, règle 2). En cas de doute, consulte un dictionnaire avec animations de traits — l'application Pleco est excellente pour ça.",
         },
       ],
     },
@@ -296,12 +296,12 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous rencontrez un caractère inconnu, cherchez d'abord le radical. Il vous donnera un indice sur la catégorie sémantique. Un caractère avec 氵 est probablement lié à l'eau, un avec 口 à la bouche ou au langage, un avec 釒 au métal. Ce n'est pas infaillible, mais ça aide énormément.",
+            "Quand tu rencontres un caractère inconnu, cherche d'abord le radical. Il te donnera un indice sur la catégorie sémantique. Un caractère avec 氵 est probablement lié à l'eau, un avec 口 à la bouche ou au langage, un avec 釒 au métal. Ce n'est pas infaillible, mais ça aide énormément.",
         },
         {
           type: "text",
           content:
-            "Les 30 radicaux les plus fréquents à connaître (ils apparaissent dans des centaines de caractères) :\n\n**Liés au corps humain :**\n- 人/亻 (rén, personne) : 你, 他, 們, 住 — un bonhomme stylisé qui marche\n- 口 (kǒu, bouche) : 吃, 喝, 吧, 嗎 — un carré = une bouche ouverte\n- 女 (nǚ, femme) : 好, 她, 媽, 姐 — une femme agenouillée (forme ancienne)\n- 手/扌 (shǒu, main) : 打, 找, 把, 拿 — une main avec 5 doigts\n- 心/忄 (xīn, cœur) : 想, 感, 情, 快 — émotions et pensées\n- 目 (mù, œil) : 看, 睡, 眼 — un œil vertical avec des cils\n\n**Liés à la nature :**\n- 水/氵 (shuǐ, eau) : 海, 河, 湖, 洗 — 3 gouttes d'eau\n- 火/灬 (huǒ, feu) : 熱, 煮, 烤, 燒 — des flammes\n- 木 (mù, arbre) : 林, 森, 樹, 本 — un arbre avec racines et branches\n- 山 (shān, montagne) : 出 — 3 pics montagneux\n- 日 (rì, soleil) : 明, 時, 早, 晚 — le soleil dans un cadre\n- 月 (yuè, lune) : 有, 朋, 期 — un croissant de lune\n\n**Liés aux actions/concepts :**\n- 言/讠 (yán, parole) : 說, 話, 語, 請 — tout ce qui est langage\n- 走 (zǒu, marcher) : 起, 超, 趕 — mouvement\n- 食/飠 (shí, manger) : 飯, 飽, 餐 — nourriture\n- 金/钅 (jīn, métal) : 錢, 銀, 鐵 — métaux et argent\n\nQuand vous rencontrez un caractère inconnu, cherchez le radical — il vous donne un INDICE sur le sens. 氵(eau) + quelque chose = probablement lié à l'eau. 忄(cœur) + quelque chose = probablement une émotion.",
+            "Les 30 radicaux les plus fréquents à connaître (ils apparaissent dans des centaines de caractères) :\n\n**Liés au corps humain :**\n- 人/亻 (rén, personne) : 你, 他, 們, 住 — un bonhomme stylisé qui marche\n- 口 (kǒu, bouche) : 吃, 喝, 吧, 嗎 — un carré = une bouche ouverte\n- 女 (nǚ, femme) : 好, 她, 媽, 姐 — une femme agenouillée (forme ancienne)\n- 手/扌 (shǒu, main) : 打, 找, 把, 拿 — une main avec 5 doigts\n- 心/忄 (xīn, cœur) : 想, 感, 情, 快 — émotions et pensées\n- 目 (mù, œil) : 看, 睡, 眼 — un œil vertical avec des cils\n\n**Liés à la nature :**\n- 水/氵 (shuǐ, eau) : 海, 河, 湖, 洗 — 3 gouttes d'eau\n- 火/灬 (huǒ, feu) : 熱, 煮, 烤, 燒 — des flammes\n- 木 (mù, arbre) : 林, 森, 樹, 本 — un arbre avec racines et branches\n- 山 (shān, montagne) : 出 — 3 pics montagneux\n- 日 (rì, soleil) : 明, 時, 早, 晚 — le soleil dans un cadre\n- 月 (yuè, lune) : 有, 朋, 期 — un croissant de lune\n\n**Liés aux actions/concepts :**\n- 言/讠 (yán, parole) : 說, 話, 語, 請 — tout ce qui est langage\n- 走 (zǒu, marcher) : 起, 超, 趕 — mouvement\n- 食/飠 (shí, manger) : 飯, 飽, 餐 — nourriture\n- 金/钅 (jīn, métal) : 錢, 銀, 鐵 — métaux et argent\n\nQuand tu rencontres un caractère inconnu, cherche le radical — il te donne un INDICE sur le sens. 氵(eau) + quelque chose = probablement lié à l'eau. 忄(cœur) + quelque chose = probablement une émotion.",
         },
       ],
     },
@@ -312,7 +312,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "Maintenant que vous connaissez les traits et les radicaux, décomposons ensemble des caractères que vous avez déjà appris. Cet exercice vous montre que chaque caractère a une logique interne — ce ne sont pas des dessins arbitraires.",
+            "Maintenant que tu connais les traits et les radicaux, décomposons ensemble des caractères que tu as déjà appris. Cet exercice te montre que chaque caractère a une logique interne — ce ne sont pas des dessins arbitraires.",
         },
         {
           type: "example",
@@ -397,12 +397,12 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prenez l'habitude de décomposer chaque nouveau caractère que vous apprenez : identifiez le radical (sens) et le composant phonétique (son). Cela rend la mémorisation beaucoup plus efficace que le par-cœur visuel.",
+            "Prends l'habitude de décomposer chaque nouveau caractère que tu apprends : identifie le radical (sens) et le composant phonétique (son). Cela rend la mémorisation beaucoup plus efficace que le par-cœur visuel.",
         },
         {
           type: "tip",
           content:
-            "Comment pratiquer l'écriture au quotidien :\n\n1. **Papier millimétré chinois** (米字格 ou 田字格) : des carrés divisés en 4 ou 8 zones pour guider les proportions. Achetez-en dans n'importe quelle papeterie à Taïwan (文具店) — c'est ce que les enfants taïwanais utilisent.\n\n2. **La méthode 'copier 10 fois'** : pour chaque nouveau caractère, écrivez-le 10 fois en suivant l'ordre des traits. Les 3 premières fois, regardez le modèle. Les 7 suivantes, essayez de mémoire. Si vous bloquez, regardez à nouveau.\n\n3. **Apps recommandées** : Pleco (dictionnaire avec animation des traits), Skritter (écriture avec correction en temps réel).\n\n4. **Objectif réaliste** : 5 caractères par jour = 150 par mois = 900 en 6 mois. C'est largement suffisant pour le quotidien.\n\n5. **Astuce Taïwan** : au lieu de pratiquer sur du papier, pratiquez en écrivant des messages sur LINE en caractères manuscrits. Les Taïwanais adorent les messages écrits à la main.",
+            "Comment pratiquer l'écriture au quotidien :\n\n1. **Papier millimétré chinois** (米字格 ou 田字格) : des carrés divisés en 4 ou 8 zones pour guider les proportions. Achètes-en dans n'importe quelle papeterie à Taïwan (文具店) — c'est ce que les enfants taïwanais utilisent.\n\n2. **La méthode 'copier 10 fois'** : pour chaque nouveau caractère, écris-le 10 fois en suivant l'ordre des traits. Les 3 premières fois, regarde le modèle. Les 7 suivantes, essaie de mémoire. Si tu bloques, regarde à nouveau.\n\n3. **Apps recommandées** : Pleco (dictionnaire avec animation des traits), Skritter (écriture avec correction en temps réel).\n\n4. **Objectif réaliste** : 5 caractères par jour = 150 par mois = 900 en 6 mois. C'est largement suffisant pour le quotidien.\n\n5. **Astuce Taïwan** : au lieu de pratiquer sur du papier, pratique en écrivant des messages sur LINE en caractères manuscrits. Les Taïwanais adorent les messages écrits à la main.",
         },
       ],
     },
@@ -413,7 +413,7 @@ export const unit32: CourseUnit = {
       "À la librairie 誠品 (Chéngpǐn / Eslite), tu cherches un cahier de pratique des caractères.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "請問，有沒有練習寫字的本子？",
         romanization: "qǐngwèn, yǒu méiyǒu liànxí xiězì de běnzi?",
         french: "Excusez-moi, vous avez des cahiers pour pratiquer l'écriture ?",
@@ -426,7 +426,7 @@ export const unit32: CourseUnit = {
           "Oui, quel type voulez-vous ? On a des grilles à neuf cases et des grilles à quatre cases.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "田字格的好了。我剛開始學寫中文字。",
         romanization: "tiánzìgé de hǎo le. wǒ gāng kāishǐ xué xiě Zhōngwén zì.",
         french:
@@ -440,7 +440,7 @@ export const unit32: CourseUnit = {
           "Alors tu peux d'abord pratiquer les traits de base, comme horizontal, vertical, descendant gauche, descendant droit.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "筆順很重要嗎？",
         romanization: "bǐshùn hěn zhòngyào ma?",
         french: "L'ordre des traits, c'est important ?",

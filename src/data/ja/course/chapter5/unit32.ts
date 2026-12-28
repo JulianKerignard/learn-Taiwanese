@@ -34,7 +34,7 @@ export const unit32: CourseUnit = {
           romanization: "nihongo o oshieru sensei",
           translation: "Le professeur qui enseigne le japonais",
           content:
-            "Même construction, rôle inverse : ici 先生 est le sujet de 教える, alors que 本 était le complément d'objet de 買った. Le japonais n'a aucun marqueur pour distinguer les deux cas. Un professeur qu'on enseigne n'a pas de sens, un livre qui achète non plus : c'est votre connaissance du monde qui tranche, pas la grammaire.",
+            "Même construction, rôle inverse : ici 先生 est le sujet de 教える, alors que 本 était le complément d'objet de 買った. Le japonais n'a aucun marqueur pour distinguer les deux cas. Un professeur qu'on enseigne n'a pas de sens, un livre qui achète non plus : c'est ta connaissance du monde qui tranche, pas la grammaire.",
         },
         {
           type: "text",
@@ -44,12 +44,12 @@ export const unit32: CourseUnit = {
         {
           type: "warning",
           content:
-            "「昨日買いました本」 est agrammatical, et c'est le premier réflexe d'un débutant qui n'a appris que la forme polie. Souvenez-vous du partage des tâches : la forme neutre construit la phrase, la forme polie l'achève. Un ました au milieu d'une phrase est presque toujours une erreur.",
+            "「昨日買いました本」 est agrammatical, et c'est le premier réflexe d'un débutant qui n'a appris que la forme polie. Souviens-toi du partage des tâches : la forme neutre construit la phrase, la forme polie l'achève. Un ました au milieu d'une phrase est presque toujours une erreur.",
         },
         {
           type: "comparison",
           content:
-            "À l'oral, ce renversement coûte cher au francophone : « le livre que j'ai acheté hier » se planifie de gauche à droite, 昨日買った本 se planifie à l'envers. Vous devez décider du nom-tête d'abord, puis prononcer tout le reste avant lui. Tant que vous traduisez mot à mot, vous restez bloqué ; l'entraînement consiste à partir du nom et à construire vers l'arrière.",
+            "À l'oral, ce renversement coûte cher au francophone : « le livre que j'ai acheté hier » se planifie de gauche à droite, 昨日買った本 se planifie à l'envers. Tu dois décider du nom-tête d'abord, puis prononcer tout le reste avant lui. Tant que tu traduis mot à mot, tu restes bloqué ; l'entraînement consiste à partir du nom et à construire vers l'arrière.",
         },
       ],
     },
@@ -68,12 +68,12 @@ export const unit32: CourseUnit = {
           romanization: "haha ga tsukutta ryouri wa oishii desu.",
           translation: "Le plat que ma mère a préparé est bon.",
           content:
-            "Deux étages dans la phrase. À l'intérieur : 母が作った, avec が. À l'extérieur : 料理は, thème de la phrase principale. Repérez le は : il vous dit toujours où se termine le groupe nominal et où commence la phrase.",
+            "Deux étages dans la phrase. À l'intérieur : 母が作った, avec が. À l'extérieur : 料理は, thème de la phrase principale. Repère le は : il te dit toujours où se termine le groupe nominal et où commence la phrase.",
         },
         {
           type: "warning",
           content:
-            "L'erreur typique du francophone est 「わたしは昨日買った本…」 pour dire « le livre que j'ai acheté hier ». Avec は, わたし devient le thème de toute la phrase, et l'auditeur attend un commentaire sur vous, pas sur le livre. Dites わたしが買った本, ou mieux, supprimez le sujet : si le contexte est clair, 買った本 suffit.",
+            "L'erreur typique du francophone est 「わたしは昨日買った本…」 pour dire « le livre que j'ai acheté hier ». Avec は, わたし devient le thème de toute la phrase, et l'auditeur attend un commentaire sur toi, pas sur le livre. Dis わたしが買った本, ou mieux, supprime le sujet : si le contexte est clair, 買った本 suffit.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit32: CourseUnit = {
           romanization: "watashi ga suki na mise wa eki no chikaku ni arimasu.",
           translation: "Le magasin que j'aime est près de la gare.",
           content:
-            "好き est un adjectif en な : dans le déterminant il garde son な devant le nom, et le sujet interne わたし prend が. Notez qu'ici の serait également possible : わたしの好きな店, formulation très courante.",
+            "好き est un adjectif en な : dans le déterminant il garde son な devant le nom, et le sujet interne わたし prend が. Note qu'ici の serait également possible : わたしの好きな店, formulation très courante.",
         },
         {
           type: "text",
@@ -94,12 +94,12 @@ export const unit32: CourseUnit = {
           romanization: "kinou tomodachi to itta mise de tabeta ryouri wa totemo oishikatta desu.",
           translation: "Le plat que j'ai mangé dans le restaurant où je suis allé hier avec un ami était très bon.",
           content:
-            "Méthode de décodage, à appliquer mécaniquement : cherchez le は ou le point final, prenez le nom qui le précède (料理), puis remontez vers la gauche jusqu'au verbe neutre qui le gouverne (食べた), puis identifiez son lieu (店で), puis constatez que 店 est à son tour déterminé par 行った. On lit de droite à gauche, par paliers, et la phrase s'ouvre.",
+            "Méthode de décodage, à appliquer mécaniquement : cherche le は ou le point final, prends le nom qui le précède (料理), puis remonte vers la gauche jusqu'au verbe neutre qui le gouverne (食べた), puis identifie son lieu (店で), puis constate que 店 est à son tour déterminé par 行った. On lit de droite à gauche, par paliers, et la phrase s'ouvre.",
         },
         {
           type: "tip",
           content:
-            "Entraînez-vous sur des groupes nominaux isolés avant d'attaquer des phrases : わたしが住んでいる町、父が撮った写真、日本語で書いた手紙. Dix minutes par jour sur ce type de blocs valent mieux qu'une heure de traduction linéaire — c'est le réflexe de remontée qu'on installe, pas du vocabulaire.",
+            "Entraîne-toi sur des groupes nominaux isolés avant d'attaquer des phrases : わたしが住んでいる町、父が撮った写真、日本語で書いた手紙. Dix minutes par jour sur ce type de blocs valent mieux qu'une heure de traduction linéaire — c'est le réflexe de remontée qu'on installe, pas du vocabulaire.",
         },
       ],
     },
@@ -144,7 +144,7 @@ export const unit32: CourseUnit = {
         {
           type: "warning",
           content:
-            "「行きますとき」、「勉強しますあいだ」 sont faux. Ces deux mots sont des noms, et rien de poli ne peut se glisser devant un nom. Si vous entendez ます au milieu de votre propre phrase, arrêtez-vous et repassez en forme neutre.",
+            "「行きますとき」、「勉強しますあいだ」 sont faux. Ces deux mots sont des noms, et rien de poli ne peut se glisser devant un nom. Si tu entends ます au milieu de ta propre phrase, arrête-toi et repasse en forme neutre.",
         },
       ],
     },
@@ -176,7 +176,7 @@ export const unit32: CourseUnit = {
           romanization: "tomodachi ga utau no o kikimashita.",
           translation: "J'ai entendu mon ami chanter.",
           content:
-            "Verbe de perception, donc の obligatoire — 「歌うことを聞きました」 est faux. Et remarquez le sujet interne 友だちが : le が des relatives, encore une fois, parce que la proposition est enchâssée.",
+            "Verbe de perception, donc の obligatoire — 「歌うことを聞きました」 est faux. Et remarque le sujet interne 友だちが : le が des relatives, encore une fois, parce que la proposition est enchâssée.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "C'est ici que la lecture de textes réels devient possible. Une phrase de journal n'est presque jamais compliquée : c'est un empilement de déterminants devant un nom, terminé par un verbe. Trouvez le nom-tête, remontez vers la gauche, isolez chaque forme neutre — la longueur cesse d'être un obstacle.",
+            "C'est ici que la lecture de textes réels devient possible. Une phrase de journal n'est presque jamais compliquée : c'est un empilement de déterminants devant un nom, terminé par un verbe. Trouve le nom-tête, remonte vers la gauche, isole chaque forme neutre — la longueur cesse d'être un obstacle.",
         },
       ],
     },

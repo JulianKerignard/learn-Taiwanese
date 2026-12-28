@@ -50,12 +50,12 @@ export const unit62: CourseUnit = {
           romanization: "jīntiān shì qíngtiān, méiyǒu yún.",
           translation: "Aujourd'hui c'est un jour ensoleillé, il n'y a pas de nuages.",
           content:
-            "晴天 (qíngtiān) = jour ensoleillé, 陰天 (yīntiān) = jour nuageux/couvert. Ces deux mots sont très utiles pour décrire la météo. 雲 (yún) = nuage. En regardant les prévisions météo à Taïwan, vous verrez souvent ces termes.",
+            "晴天 (qíngtiān) = jour ensoleillé, 陰天 (yīntiān) = jour nuageux/couvert. Ces deux mots sont très utiles pour décrire la météo. 雲 (yún) = nuage. En regardant les prévisions météo à Taïwan, tu verras souvent ces termes.",
         },
         {
           type: "tip",
           content:
-            "À Taïwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emportez toujours un parapluie (傘, sǎn) — les averses soudaines sont fréquentes !",
+            "À Taïwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emporte toujours un parapluie (傘, sǎn) — les averses soudaines sont fréquentes !",
         },
       ],
     },
@@ -145,7 +145,7 @@ export const unit62: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand un Taïwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Répondez 對啊，越來越熱了 (duì a, yuè lái yuè rè le — oui, il fait de plus en plus chaud) pour montrer que vous maîtrisez la conversation météo !",
+            "Quand un Taïwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Réponds 對啊，越來越熱了 (duì a, yuè lái yuè rè le — oui, il fait de plus en plus chaud) pour montrer que tu maîtrises la conversation météo !",
         },
       ],
     },

@@ -55,7 +55,7 @@ export const unit81: CourseUnit = {
         {
           type: "warning",
           content:
-            "IMPORTANT culturel : à Taïwan, commenter le physique de quelqu'un n'est PAS impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand) — c'est considéré comme une observation amicale, pas une critique. Ne soyez pas offensé !",
+            "IMPORTANT culturel : à Taïwan, commenter le physique de quelqu'un n'est PAS impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand) — c'est considéré comme une observation amicale, pas une critique. Ne sois pas offensé !",
         },
         {
           type: "tip",
@@ -174,7 +174,7 @@ export const unit81: CourseUnit = {
         {
           type: "tip",
           content:
-            "À 五分埔, si vous achetez plusieurs articles chez le même vendeur, vous pouvez demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányi ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne !",
+            "À 五分埔, si tu achètes plusieurs articles chez le même vendeur, tu peux demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányi ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne !",
         },
       ],
     },

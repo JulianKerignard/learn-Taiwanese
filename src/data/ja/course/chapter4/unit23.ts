@@ -26,7 +26,7 @@ export const unit23: CourseUnit = {
           romanization: "rokujou no wan kee, yachin nanaman en.",
           translation: "Un 1K de six tatami, 70 000 yens de loyer.",
           content:
-            "畳 se lit たたみ quand il désigne l'objet, mais じょう quand il compte : 六畳 = ろくじょう. C'est un compteur, au même titre que 人 ou 本. Six tatami font environ dix mètres carrés — retenez la règle de trois : un 畳 vaut à peu près 1,6 m².",
+            "畳 se lit たたみ quand il désigne l'objet, mais じょう quand il compte : 六畳 = ろくじょう. C'est un compteur, au même titre que 人 ou 本. Six tatami font environ dix mètres carrés — retiens la règle de trois : un 畳 vaut à peu près 1,6 m².",
         },
         {
           type: "text",
@@ -39,7 +39,7 @@ export const unit23: CourseUnit = {
           romanization: "ni eru dii kee no manshon, eki kara toho happun.",
           translation: "Un 2LDK en immeuble, à huit minutes à pied de la gare.",
           content:
-            "Deux chambres, plus un séjour-cuisine commun : c'est le format familial standard au Japon. Notez que la surface totale n'est pas toujours indiquée en 畳 dans ce cas — les annonces passent au 平米 (へいべい), le mètre carré, dès que le logement dépasse une pièce.",
+            "Deux chambres, plus un séjour-cuisine commun : c'est le format familial standard au Japon. Note que la surface totale n'est pas toujours indiquée en 畳 dans ce cas — les annonces passent au 平米 (へいべい), le mètre carré, dès que le logement dépasse une pièce.",
         },
         {
           type: "warning",
@@ -49,7 +49,7 @@ export const unit23: CourseUnit = {
         {
           type: "tip",
           content:
-            "La taille du tatami varie selon les régions : le 京間 de Kyoto fait environ 1,82 m², le 江戸間 de Tokyo environ 1,55 m². Un six-畳 à Tokyo est donc sensiblement plus petit qu'un six-畳 à Kyoto. Quand la surface compte vraiment, cherchez le chiffre en 平米 plutôt que le nombre de tatami.",
+            "La taille du tatami varie selon les régions : le 京間 de Kyoto fait environ 1,82 m², le 江戸間 de Tokyo environ 1,55 m². Un six-畳 à Tokyo est donc sensiblement plus petit qu'un six-畳 à Kyoto. Quand la surface compte vraiment, cherche le chiffre en 平米 plutôt que le nombre de tatami.",
         },
       ],
     },
@@ -73,12 +73,12 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 徒歩 des annonces n'est pas une estimation libre : la profession applique une convention selon laquelle une minute vaut quatre-vingts mètres. 徒歩五分 signifie donc exactement quatre cents mètres de trajet. Cette distance ignore les feux rouges, les côtes et les escaliers de la gare. En pratique, comptez un tiers de temps en plus, et beaucoup plus si la sortie de la gare est à l'opposé.",
+            "Le 徒歩 des annonces n'est pas une estimation libre : la profession applique une convention selon laquelle une minute vaut quatre-vingts mètres. 徒歩五分 signifie donc exactement quatre cents mètres de trajet. Cette distance ignore les feux rouges, les côtes et les escaliers de la gare. En pratique, compte un tiers de temps en plus, et beaucoup plus si la sortie de la gare est à l'opposé.",
         },
         {
           type: "warning",
           content:
-            "Ne confondez pas まで et までに. まで décrit une durée continue, jusqu'à un terme ; までに fixe une échéance à ne pas dépasser. 六時まで待ちます = j'attends jusqu'à six heures. 六時までに来てください = venez avant six heures. Cette distinction sert tous les jours, à commencer par l'horaire de sortie des poubelles.",
+            "Ne confonds pas まで et までに. まで décrit une durée continue, jusqu'à un terme ; までに fixe une échéance à ne pas dépasser. 六時まで待ちます = j'attends jusqu'à six heures. 六時までに来てください = viens avant six heures. Cette distinction sert tous les jours, à commencer par l'horaire de sortie des poubelles.",
         },
         {
           type: "example",
@@ -91,7 +91,7 @@ export const unit23: CourseUnit = {
         {
           type: "tip",
           content:
-            "Trois questions couvrent l'essentiel d'une visite : 駅から何分ですか (à combien de minutes de la gare ?), コンビニは近いですか (y a-t-il une supérette à proximité ?), 家賃はいくらですか (combien coûte le loyer ?). Posez-les dans cet ordre, l'agent enchaînera de lui-même sur les frais.",
+            "Trois questions couvrent l'essentiel d'une visite : 駅から何分ですか (à combien de minutes de la gare ?), コンビニは近いですか (y a-t-il une supérette à proximité ?), 家賃はいくらですか (combien coûte le loyer ?). Pose-les dans cet ordre, l'agent enchaînera de lui-même sur les frais.",
         },
       ],
     },
@@ -110,7 +110,7 @@ export const unit23: CourseUnit = {
           romanization: "ongaku o kikinagara, heya o souji shimasu.",
           translation: "Je fais le ménage en écoutant de la musique.",
           content:
-            "La phrase parle du ménage, pas de la musique : c'est そうじします qui est le verbe principal. Inverser les deux (「そうじしながら音楽を聞きます」) reste grammatical mais change le propos — on parlerait alors de l'écoute. Décidez d'abord ce que vous voulez annoncer, mettez le reste en ながら.",
+            "La phrase parle du ménage, pas de la musique : c'est そうじします qui est le verbe principal. Inverser les deux (「そうじしながら音楽を聞きます」) reste grammatical mais change le propos — on parlerait alors de l'écoute. Décide d'abord ce que tu veux annoncer, mets le reste en ながら.",
         },
         {
           type: "warning",
@@ -133,7 +133,7 @@ export const unit23: CourseUnit = {
         {
           type: "tip",
           content:
-            "Test rapide avant de parler : si vous pouvez remplacer le premier verbe par « tout en… » sans que la phrase devienne bancale, ながら convient. Sinon, coupez en deux phrases. Deux phrases correctes valent toujours mieux qu'une longue phrase fausse.",
+            "Test rapide avant de parler : si tu peux remplacer le premier verbe par « tout en… » sans que la phrase devienne bancale, ながら convient. Sinon, coupe en deux phrases. Deux phrases correctes valent toujours mieux qu'une longue phrase fausse.",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 保証人 est le vrai obstacle. La location japonaise exige traditionnellement un garant : une personne résidant au Japon, avec des revenus vérifiables, qui s'engage à payer à votre place. Un étranger fraîchement arrivé n'en a évidemment aucun. La solution courante est la 保証会社, une société de cautionnement qui joue ce rôle contre environ un demi-mois de loyer à l'entrée, puis une cotisation annuelle. Beaucoup d'agences l'imposent désormais même aux locataires japonais.",
+            "Le 保証人 est le vrai obstacle. La location japonaise exige traditionnellement un garant : une personne résidant au Japon, avec des revenus vérifiables, qui s'engage à payer à ta place. Un étranger fraîchement arrivé n'en a évidemment aucun. La solution courante est la 保証会社, une société de cautionnement qui joue ce rôle contre environ un demi-mois de loyer à l'entrée, puis une cotisation annuelle. Beaucoup d'agences l'imposent désormais même aux locataires japonais.",
         },
         {
           type: "warning",
@@ -169,7 +169,7 @@ export const unit23: CourseUnit = {
         {
           type: "tip",
           content:
-            "On ne perce pas les murs. Le bail impose le 原状回復, la remise en état d'origine, et chaque trou de vis se déduit du 敷金 à la sortie. Les Japonais s'équipent donc de 突っ張り棒 (barres de tension calées entre deux murs) et de crochets adhésifs repositionnables. Prenez des photos datées de chaque défaut le jour de l'entrée dans les lieux : c'est votre seule protection lors de l'état des lieux de sortie.",
+            "On ne perce pas les murs. Le bail impose le 原状回復, la remise en état d'origine, et chaque trou de vis se déduit du 敷金 à la sortie. Les Japonais s'équipent donc de 突っ張り棒 (barres de tension calées entre deux murs) et de crochets adhésifs repositionnables. Prends des photos datées de chaque défaut le jour de l'entrée dans les lieux : c'est ta seule protection lors de l'état des lieux de sortie.",
         },
       ],
     },

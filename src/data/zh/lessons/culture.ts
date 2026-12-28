@@ -37,7 +37,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Pendant le Nouvel An chinois, tout ferme : restaurants, magasins, transports. Préparez-vous en faisant des courses à l'avance. Les congés durent environ une semaine. C'est aussi la période la plus chère pour voyager. Si vous êtes invité au réveillon d'une famille taïwanaise, apportez des fruits de qualité, ne portez pas de blanc ou noir (couleurs de deuil), et préparez des 紅包 pour les enfants de la famille.",
+          "Pendant le Nouvel An chinois, tout ferme : restaurants, magasins, transports. Prépare-toi en faisant des courses à l'avance. Les congés durent environ une semaine. C'est aussi la période la plus chère pour voyager. Si tu es invité au réveillon d'une famille taïwanaise, apporte des fruits de qualité, ne porte pas de blanc ou noir (couleurs de deuil), et prépare des 紅包 pour les enfants de la famille.",
       },
     ],
   },
@@ -58,7 +58,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taïwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si vous n'êtes pas croyant, assister au passage de la procession est une expérience culturelle inoubliable : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin, et l'énergie collective des fidèles.",
+          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taïwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si tu n'es pas croyant, assister au passage de la procession est une expérience culturelle inoubliable : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin, et l'énergie collective des fidèles.",
       },
       {
         type: "example",
@@ -77,12 +77,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Règles de base dans un temple taïwanais : ne passez pas par la porte centrale (réservée aux dieux), entrez par la droite et sortez par la gauche. Ne pointez pas les statues du doigt. Ne photographiez pas sans permission. Habillez-vous décemment (pas de shorts trop courts ni de débardeurs). Si vous voulez brûler de l'encens, regardez d'abord comment font les autres et imitez-les — ou demandez poliment au gardien du temple.",
+          "Règles de base dans un temple taïwanais : ne passe pas par la porte centrale (réservée aux dieux), entre par la droite et sors par la gauche. Ne pointe pas les statues du doigt. Ne photographie pas sans permission. Habille-toi décemment (pas de shorts trop courts ni de débardeurs). Si tu veux brûler de l'encens, regarde d'abord comment font les autres et imite-les — ou demande poliment au gardien du temple.",
       },
       {
         type: "tip",
         content:
-          "Même si vous n'êtes pas croyant, visiter les temples taïwanais est une expérience culturelle majeure. Les temples les plus emblématiques : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung — l'un des plus grands monastères bouddhistes du monde.",
+          "Même si tu n'es pas croyant, visiter les temples taïwanais est une expérience culturelle majeure. Les temples les plus emblématiques : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung — l'un des plus grands monastères bouddhistes du monde.",
       },
     ],
   },
@@ -108,7 +108,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les différences culturelles du quotidien : les Taïwanais utilisent le yuan taïwanais (新台幣, Xīn Táibì, NT$) et non le yuan chinois (人民幣, Rénmínbì, RMB). Le système de paiement principal est les espèces et les cartes, pas WeChat Pay ou Alipay. On utilise LINE au lieu de WeChat. Le calendrier officiel à Taïwan suit l'ère de la République (民國, Mínguó) : 2025 correspond à l'an 114 de la République de Chine (中華民國, Zhōnghuá Mínguó). Vous verrez cette numérotation sur les documents officiels et les dates de péremption.",
+          "Les différences culturelles du quotidien : les Taïwanais utilisent le yuan taïwanais (新台幣, Xīn Táibì, NT$) et non le yuan chinois (人民幣, Rénmínbì, RMB). Le système de paiement principal est les espèces et les cartes, pas WeChat Pay ou Alipay. On utilise LINE au lieu de WeChat. Le calendrier officiel à Taïwan suit l'ère de la République (民國, Mínguó) : 2025 correspond à l'an 114 de la République de Chine (中華民國, Zhōnghuá Mínguó). Tu verras cette numérotation sur les documents officiels et les dates de péremption.",
       },
       {
         type: "example",
@@ -120,12 +120,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Le sujet de la relation Taïwan-Chine est extrêmement sensible. Ne dites JAMAIS que Taïwan fait partie de la Chine (台灣是中國的一部分) devant un Taïwanais — c'est offensant pour la majorité d'entre eux. Évitez aussi de comparer constamment Taïwan à la Chine. Taïwan est Taïwan. Traitez-le comme un pays à part entière (même si le statut diplomatique est compliqué), respectez l'identité taïwanaise, et vous serez bien accueilli.",
+          "Le sujet de la relation Taïwan-Chine est extrêmement sensible. Ne dis JAMAIS que Taïwan fait partie de la Chine (台灣是中國的一部分) devant un Taïwanais — c'est offensant pour la majorité d'entre eux. Évite aussi de comparer constamment Taïwan à la Chine. Taïwan est Taïwan. Traite-le comme un pays à part entière (même si le statut diplomatique est compliqué), respecte l'identité taïwanaise, et tu seras bien accueilli.",
       },
       {
         type: "tip",
         content:
-          "Le nom officiel complet de Taïwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on vous demande d'où vous venez et que vous répondez 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste — les Taïwanais adorent la France (la culture, la cuisine, Paris, le vin).",
+          "Le nom officiel complet de Taïwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on te demande d'où tu viens et que tu réponds 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste — les Taïwanais adorent la France (la culture, la cuisine, Paris, le vin).",
       },
     ],
   },
@@ -377,7 +377,7 @@ const cultureLesson: Lesson = {
     "La Fête de la Mi-Automne (中秋節) est unique à Taïwan pour son barbecue (烤肉) généralisé — une tradition née d'une publicité des années 1980 ! En Chine, on mange des gâteaux de lune sans BBQ.",
     "媽祖 (Mazu) est la déesse la plus vénérée à Taïwan. Le pèlerinage annuel de Dajia Mazu attire des centaines de milliers de personnes sur 340 km en 9 jours — l'un des plus grands événements religieux au monde.",
     "Ne jamais dire que Taïwan « fait partie de la Chine » devant un Taïwanais. L'identité taïwanaise est forte et de plus en plus distincte de l'identité chinoise. Respecter cette identité est fondamental pour de bonnes relations.",
-    "Le calendrier taïwanais suit l'ère 民國 (Minguo, République) : 2025 = 民國 114. Vous verrez cette numérotation sur les documents officiels, les dates de péremption et les formulaires administratifs.",
+    "Le calendrier taïwanais suit l'ère 民國 (Minguo, République) : 2025 = 民國 114. Tu verras cette numérotation sur les documents officiels, les dates de péremption et les formulaires administratifs.",
   ],
   quiz: [
     {

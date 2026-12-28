@@ -18,7 +18,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "は ひ ふ へ ほ suit le schéma habituel, avec une case déviante : ふ. Le h japonais est plus léger que le « h » aspiré anglais ; devant い il se palatalise et ひ prend un frottement au niveau du palais, proche du « ch » allemand de « ich ». Retenez aussi, sans encore l'exploiter, que は et へ ont un second emploi comme particules grammaticales, où elles se lisent « wa » et « e » — nous y revenons à la dernière section.",
+            "は ひ ふ へ ほ suit le schéma habituel, avec une case déviante : ふ. Le h japonais est plus léger que le « h » aspiré anglais ; devant い il se palatalise et ひ prend un frottement au niveau du palais, proche du « ch » allemand de « ich ». Retiens aussi, sans encore l'exploiter, que は et へ ont un second emploi comme particules grammaticales, où elles se lisent « wa » et « e » — nous y revenons à la dernière section.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit03: CourseUnit = {
         {
           type: "tip",
           content:
-            "Placez votre main à plat devant la bouche. Sur un « f » français vous sentez un jet concentré et étroit ; sur un ふ correct, le souffle est plus large et plus diffus. C'est un contrôle fiable, contrairement à votre oreille qui traduit automatiquement vers le son français le plus proche.",
+            "Place ta main à plat devant la bouche. Sur un « f » français tu sens un jet concentré et étroit ; sur un ふ correct, le souffle est plus large et plus diffus. C'est un contrôle fiable, contrairement à ton oreille qui traduit automatiquement vers le son français le plus proche.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "La ligne ま est entièrement régulière : ma-mi-mu-me-mo, sans aucune exception de prononciation, et le m japonais est celui du français. Toute la difficulté est graphique. め rejoint le groupe des kana à boucle que vous avez rencontré à l'unité 2, et c'est avec ぬ qu'il se confond, jamais avec autre chose.",
+            "La ligne ま est entièrement régulière : ma-mi-mu-me-mo, sans aucune exception de prononciation, et le m japonais est celui du français. Toute la difficulté est graphique. め rejoint le groupe des kana à boucle que tu as rencontré à l'unité 2, et c'est avec ぬ qu'il se confond, jamais avec autre chose.",
         },
         {
           type: "example",
@@ -68,7 +68,7 @@ export const unit03: CourseUnit = {
           romanization: "ma mi mu me mo",
           translation: "ma — mi — mou — mé — mo",
           content:
-            "め et ぬ ont exactement le même départ ; ぬ se termine par une boucle croisée fermée, め s'arrête avant et laisse la courbe ouverte. Regardez toujours la fin du dernier trait pour trancher entre les deux.",
+            "め et ぬ ont exactement le même départ ; ぬ se termine par une boucle croisée fermée, め s'arrête avant et laisse la courbe ouverte. Regarde toujours la fin du dernier trait pour trancher entre les deux.",
         },
         {
           type: "text",
@@ -81,12 +81,12 @@ export const unit03: CourseUnit = {
           romanization: "ya yu yo",
           translation: "ya — you — yo",
           content:
-            "Trois signes seulement, donc trois cases vides dans le tableau : ne les cherchez pas, elles n'existent pas. ゆ et ゅ sont le même dessin à deux tailles, et cette différence de taille change la lecture — un détail à repérer dès maintenant sur les enseignes.",
+            "Trois signes seulement, donc trois cases vides dans le tableau : ne les cherche pas, elles n'existent pas. ゆ et ゅ sont le même dessin à deux tailles, et cette différence de taille change la lecture — un détail à repérer dès maintenant sur les enseignes.",
         },
         {
           type: "tip",
           content:
-            "À ce stade, testez-vous dans le désordre. Réciter le tableau ligne par ligne donne l'illusion de savoir : écrivez les kana sur des cartes, mélangez-les, et visez une reconnaissance immédiate hors de tout contexte.",
+            "À ce stade, teste-toi dans le désordre. Réciter le tableau ligne par ligne donne l'illusion de savoir : écris les kana sur des cartes, mélange-les, et vise une reconnaissance immédiate hors de tout contexte.",
         },
       ],
     },
@@ -97,12 +97,12 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la ligne qui décide de votre accent. Le r japonais n'a rien à voir avec le r français : il se produit à l'avant de la bouche, la pointe de la langue frappant une seule fois la crête située juste derrière les dents du haut. C'est un battement, très bref, articulatoirement bien plus proche du « l » ou du r simple espagnol de « pero » que de quoi que ce soit en français.",
+            "Voici la ligne qui décide de ton accent. Le r japonais n'a rien à voir avec le r français : il se produit à l'avant de la bouche, la pointe de la langue frappant une seule fois la crête située juste derrière les dents du haut. C'est un battement, très bref, articulatoirement bien plus proche du « l » ou du r simple espagnol de « pero » que de quoi que ce soit en français.",
         },
         {
           type: "warning",
           content:
-            "Le r français se prononce dans la gorge : c'est le trait d'accent le plus audible chez un francophone qui parle japonais, plus encore que les voyelles. Un auditeur japonais qui entend un « l » approximatif comprend le mot ; le r raclé de la gorge, lui, ne ressemble à aucun son de sa langue. En cas de doute, visez le « l ».",
+            "Le r français se prononce dans la gorge : c'est le trait d'accent le plus audible chez un francophone qui parle japonais, plus encore que les voyelles. Un auditeur japonais qui entend un « l » approximatif comprend le mot ; le r raclé de la gorge, lui, ne ressemble à aucun son de sa langue. En cas de doute, vise le « l ».",
         },
         {
           type: "example",
@@ -110,7 +110,7 @@ export const unit03: CourseUnit = {
           romanization: "ra ri ru re ro",
           translation: "ra — ri — rou — ré — ro",
           content:
-            "Prononcez d'abord « la li lou lé lo » en français, puis raccourcissez le contact de la langue jusqu'à ce qu'il ne reste qu'un choc instantané. Vous êtes alors dans la zone correcte : le japonais ne distingue pas r et l, et toute la plage entre les deux est acceptée.",
+            "Prononce d'abord « la li lou lé lo » en français, puis raccourcis le contact de la langue jusqu'à ce qu'il ne reste qu'un choc instantané. Tu es alors dans la zone correcte : le japonais ne distingue pas r et l, et toute la plage entre les deux est acceptée.",
         },
         {
           type: "comparison",
@@ -131,12 +131,12 @@ export const unit03: CourseUnit = {
           romanization: "ringo",
           translation: "La pomme",
           content:
-            "Trois mores : り, ん et ご. Le petit signe à droite de こ s'appelle dakuten et transforme « ko » en « go » — c'est le sujet de l'unité suivante, contentez-vous ici de lire le mot. Aucune chute de hauteur non plus.",
+            "Trois mores : り, ん et ご. Le petit signe à droite de こ s'appelle dakuten et transforme « ko » en « go » — c'est le sujet de l'unité suivante, contente-toi ici de lire le mot. Aucune chute de hauteur non plus.",
         },
         {
           type: "tip",
           content:
-            "Exercice de dix secondes, plusieurs fois par jour : alternez « la-ra-la-ra » en essayant de rendre les deux indiscernables. Le jour où vous n'entendez plus la différence, votre battement est en place.",
+            "Exercice de dix secondes, plusieurs fois par jour : alterne « la-ra-la-ra » en essayant de rendre les deux indiscernables. Le jour où tu n'entends plus la différence, ton battement est en place.",
         },
       ],
     },
@@ -147,7 +147,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "La dernière rangée est incomplète : il ne reste que わ, plus を réservée à un seul usage grammatical. Les signes ゐ et ゑ, qui occupaient les cases manquantes, sont sortis de l'usage au XXe siècle et vous ne les rencontrerez que sur de vieilles enseignes. ん se tient à part, hors du tableau, et c'est le seul kana de tout le système à ne pas contenir de voyelle.",
+            "La dernière rangée est incomplète : il ne reste que わ, plus を réservée à un seul usage grammatical. Les signes ゐ et ゑ, qui occupaient les cases manquantes, sont sortis de l'usage au XXe siècle et tu ne les rencontreras que sur de vieilles enseignes. ん se tient à part, hors du tableau, et c'est le seul kana de tout le système à ne pas contenir de voyelle.",
         },
         {
           type: "example",
@@ -183,7 +183,7 @@ export const unit03: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le syllabaire de base est complet : 46 signes. Tout ce qui suit n'est plus un nouveau dessin mais une modification de ces signes — le dakuten de l'unité 4, les voyelles longues, les combinaisons avec les petits kana. Verrouillez donc ces 46 formes maintenant, elles ne changeront plus jamais.",
+            "Le syllabaire de base est complet : 46 signes. Tout ce qui suit n'est plus un nouveau dessin mais une modification de ces signes — le dakuten de l'unité 4, les voyelles longues, les combinaisons avec les petits kana. Verrouille donc ces 46 formes maintenant, elles ne changeront plus jamais.",
         },
       ],
     },
@@ -200,7 +200,7 @@ export const unit03: CourseUnit = {
         french: "Les cerisiers !",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "きれい。",
         romanization: "kirei.",
         french: "C'est beau.",
@@ -214,7 +214,7 @@ export const unit03: CourseUnit = {
         note: "あそこ désigne un endroit éloigné des deux interlocuteurs, après ここ (ici) et そこ (là, près de vous).",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "そう。",
         romanization: "sou.",
         french: "Oui, c'est ça.",
@@ -226,7 +226,7 @@ export const unit03: CourseUnit = {
         french: "Tiens, un chat.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ねこも はなみ。",
         romanization: "neko mo hanami.",
         french: "Le chat aussi fait hanami.",

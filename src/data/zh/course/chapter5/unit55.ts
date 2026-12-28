@@ -18,7 +18,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les parties du corps en chinois est essentiel, surtout si vous devez consulter un médecin à Taïwan. La plupart des mots désignant des parties du corps sont des mots simples ou des composés très logiques. Pour décrire un symptôme, on utilise souvent la partie du corps + 痛 (tòng, avoir mal) ou + 不舒服 (bù shūfu, ne pas être à l'aise).",
+            "Connaître les parties du corps en chinois est essentiel, surtout si tu dois consulter un médecin à Taïwan. La plupart des mots désignant des parties du corps sont des mots simples ou des composés très logiques. Pour décrire un symptôme, on utilise souvent la partie du corps + 痛 (tòng, avoir mal) ou + 不舒服 (bù shūfu, ne pas être à l'aise).",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit55: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour décrire une douleur, vous pouvez préciser l'intensité : 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 很痛 (hěn tòng, très mal), 痛死了 (tòng sǐ le, mal à en mourir — expression courante et exagérée). Le médecin vous demandera souvent de noter votre douleur de 1 à 10.",
+            "Pour décrire une douleur, tu peux préciser l'intensité : 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 很痛 (hěn tòng, très mal), 痛死了 (tòng sǐ le, mal à en mourir — expression courante et exagérée). Le médecin te demandera souvent de noter ta douleur de 1 à 10.",
         },
       ],
     },
@@ -69,7 +69,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "哪裡不舒服？(nǎlǐ bù shūfu?) est LA question clé que le médecin vous posera. Littéralement « où pas confortable ? », elle signifie « qu'est-ce qui ne va pas ? » ou « où avez-vous mal ? ». La réponse suit la structure : partie du corps + symptôme.",
+            "哪裡不舒服？(nǎlǐ bù shūfu?) est LA question clé que le médecin te posera. Littéralement « où pas confortable ? », elle signifie « qu'est-ce qui ne va pas ? » ou « où avez-vous mal ? ». La réponse suit la structure : partie du corps + symptôme.",
         },
         {
           type: "example",
@@ -107,7 +107,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "應該 (yīnggāi) signifie « devoir, il faudrait que ». C'est le mot clé pour donner des conseils ou des recommandations. Structure : sujet + 應該 + verbe. Le médecin l'utilise pour ses prescriptions, et vous pouvez l'utiliser pour conseiller quelqu'un.",
+            "應該 (yīnggāi) signifie « devoir, il faudrait que ». C'est le mot clé pour donner des conseils ou des recommandations. Structure : sujet + 應該 + verbe. Le médecin l'utilise pour ses prescriptions, et tu peux l'utiliser pour conseiller quelqu'un.",
         },
         {
           type: "example",
@@ -168,7 +168,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "Les 藥局 (yàojú, pharmacies) sont omniprésentes à Taïwan. On peut y acheter des médicaments sans ordonnance (成藥, chéngyào), mais de nombreux médicaments sont directement fournis par le médecin après la consultation à la 診所, inclus dans le prix de la visite. Le pharmacien (藥師, yàoshī) peut aussi vous conseiller pour des problèmes mineurs.",
+            "Les 藥局 (yàojú, pharmacies) sont omniprésentes à Taïwan. On peut y acheter des médicaments sans ordonnance (成藥, chéngyào), mais de nombreux médicaments sont directement fournis par le médecin après la consultation à la 診所, inclus dans le prix de la visite. Le pharmacien (藥師, yàoshī) peut aussi te conseiller pour des problèmes mineurs.",
         },
         {
           type: "example",
@@ -180,7 +180,7 @@ export const unit55: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous êtes étranger à Taïwan et que vous n'avez pas de carte 健保, vous pouvez quand même consulter dans une 診所 ou un 醫院 — vous paierez simplement le tarif complet (自費, zìfèi). Une consultation en 診所 coûte environ 300-600 NT$ (8-16 €), médicaments inclus. C'est remarquablement abordable comparé à la France !",
+            "Si tu es étranger à Taïwan et que tu n'as pas de carte 健保, tu peux quand même consulter dans une 診所 ou un 醫院 — tu paieras simplement le tarif complet (自費, zìfèi). Une consultation en 診所 coûte environ 300-600 NT$ (8-16 €), médicaments inclus. C'est remarquablement abordable comparé à la France !",
         },
       ],
     },

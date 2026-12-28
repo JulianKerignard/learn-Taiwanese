@@ -18,7 +18,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taïwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et votre relation avec l'interlocuteur, vous utiliserez des expressions très différentes. Maîtriser ces formules vous permettra de paraître naturel et de créer immédiatement une bonne impression.",
+            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taïwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et ta relation avec l'interlocuteur, tu utiliseras des expressions très différentes. Maîtriser ces formules te permettra de paraître naturel et de créer immédiatement une bonne impression.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit64: CourseUnit = {
           romanization: "zàijiàn!",
           translation: "Au revoir !",
           content:
-            "再見 (zàijiàn) signifie littéralement « se revoir ». C'est la formule d'au revoir la plus standard. À Taïwan, on entend aussi 拜拜 (bàibài, de l'anglais « bye-bye »), très courant dans le langage quotidien. Entre amis, 掰掰 (bāibāi) est une variante écrite informelle que vous verrez souvent dans les messages LINE.",
+            "再見 (zàijiàn) signifie littéralement « se revoir ». C'est la formule d'au revoir la plus standard. À Taïwan, on entend aussi 拜拜 (bàibài, de l'anglais « bye-bye »), très courant dans le langage quotidien. Entre amis, 掰掰 (bāibāi) est une variante écrite informelle que tu verras souvent dans les messages LINE.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit64: CourseUnit = {
         {
           type: "tip",
           content:
-            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taïwan. Les Taïwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. C'est le couteau suisse de la politesse taïwanaise. Apprenez-la par cœur !",
+            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taïwan. Les Taïwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. C'est le couteau suisse de la politesse taïwanaise. Apprends-la par cœur !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "La politesse est fondamentale en chinois. Deux structures clés vous permettront de formuler des demandes avec élégance : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Maîtriser ces formes est essentiel pour naviguer dans la vie quotidienne à Taïwan sans paraître impoli.",
+            "La politesse est fondamentale en chinois. Deux structures clés te permettront de formuler des demandes avec élégance : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Maîtriser ces formes est essentiel pour naviguer dans la vie quotidienne à Taïwan sans paraître impoli.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit64: CourseUnit = {
           romanization: "qǐngwèn, xǐshǒujiān zài nǎlǐ?",
           translation: "Excusez-moi, où sont les toilettes ?",
           content:
-            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est LA formule pour commencer poliment une question à un inconnu. 請問 + votre question. Vous l'entendrez et l'utiliserez des dizaines de fois par jour à Taïwan. C'est bien plus courant que 不好意思 pour introduire une question.",
+            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est LA formule pour commencer poliment une question à un inconnu. 請問 + ta question. Tu l'entendras et l'utiliseras des dizaines de fois par jour à Taïwan. C'est bien plus courant que 不好意思 pour introduire une question.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit64: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, il vaut toujours mieux être trop poli que pas assez. En cas de doute, commencez par 請問 ou 不好意思 et utilisez 可以嗎 à la fin de vos requêtes. Les Taïwanais apprécient énormément la politesse et seront beaucoup plus enclins à vous aider si vous formulez vos demandes avec respect.",
+            "À Taïwan, il vaut toujours mieux être trop poli que pas assez. En cas de doute, commence par 請問 ou 不好意思 et utilise 可以嗎 à la fin de tes requêtes. Les Taïwanais apprécient énormément la politesse et seront beaucoup plus enclins à t'aider si tu formules tes demandes avec respect.",
         },
       ],
     },
@@ -135,7 +135,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ chī bǎo le méi?",
           translation: "Tu as mangé ? (littéralement : tu as mangé à satiété ?)",
           content:
-            "Voici la salutation taïwanaise par excellence ! 吃飽了沒？ n'est PAS une vraie question sur votre repas — c'est l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Répondez simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
+            "Voici la salutation taïwanaise par excellence ! 吃飽了沒？ n'est PAS une vraie question sur ton repas — c'est l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Réponds simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ yào qù nǎlǐ?",
           translation: "Tu vas où ?",
           content:
-            "Autre salutation courante entre voisins et connaissances. Comme 吃飽了沒, ce n'est pas une vraie question — on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzǒu, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne soyez pas surpris ou offensé — c'est de la politesse !",
+            "Autre salutation courante entre voisins et connaissances. Comme 吃飽了沒, ce n'est pas une vraie question — on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzǒu, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne sois pas surpris ou offensé — c'est de la politesse !",
         },
         {
           type: "text",

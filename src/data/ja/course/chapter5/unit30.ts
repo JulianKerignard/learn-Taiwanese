@@ -31,7 +31,7 @@ export const unit30: CourseUnit = {
         {
           type: "warning",
           content:
-            "書かせる (causatif) et 書かれる (passif) ne diffèrent que par un kana, et ils disent des choses opposées : l'un vous met en position de décideur, l'autre en position de victime. À l'oral, la différence tient à un せ contre un れ. Écoutez-la, et surtout ne l'improvisez pas : 部長に書かれました et 部長に書かせました n'ont rien à voir.",
+            "書かせる (causatif) et 書かれる (passif) ne diffèrent que par un kana, et ils disent des choses opposées : l'un te met en position de décideur, l'autre en position de victime. À l'oral, la différence tient à un せ contre un れ. Écoute-la, et surtout ne l'improvise pas : 部長に書かれました et 部長に書かせました n'ont rien à voir.",
         },
         {
           type: "example",
@@ -39,12 +39,12 @@ export const unit30: CourseUnit = {
           romanization: "buchou wa watashi o oosaka ni shucchou sasemashita.",
           translation: "Le chef m'a envoyé en déplacement à Osaka.",
           content:
-            "出張する n'a pas de complément d'objet : la personne envoyée prend donc を. Notez au passage que le français dispose d'un verbe unique (« envoyer ») là où le japonais compose : décision + verbe d'action. C'est pour cela que le causatif est si productif — il fabrique des dizaines de verbes que le japonais n'a pas en propre.",
+            "出張する n'a pas de complément d'objet : la personne envoyée prend donc を. Note au passage que le français dispose d'un verbe unique (« envoyer ») là où le japonais compose : décision + verbe d'action. C'est pour cela que le causatif est si productif — il fabrique des dizaines de verbes que le japonais n'a pas en propre.",
         },
         {
           type: "tip",
           content:
-            "Contrôle rapide pour les godan : partez de la forme en ない. 待たない → 待たせる. 泳がない → 泳がせる. 手伝わない → 手伝わせる. La base en あ段 est déjà faite, il ne reste qu'à substituer せる à ない.",
+            "Contrôle rapide pour les godan : pars de la forme en ない. 待たない → 待たせる. 泳がない → 泳がせる. 手伝わない → 手伝わせる. La base en あ段 est déjà faite, il ne reste qu'à substituer せる à ない.",
         },
       ],
     },
@@ -55,7 +55,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est ici que se joue la correction de vos phrases, et la règle est mécanique. Si le verbe est intransitif — 行く、帰る、走る、泳ぐ、休む、泣く、参加する — la personne à qui l'on fait faire prend を. Si le verbe est transitif — 食べる、持つ、書く、掃除する — elle prend に, tout simplement parce que を est déjà occupé par l'objet. Avant de construire la phrase, posez-vous une seule question : ce verbe a-t-il un complément d'objet ? La particule en découle.",
+            "C'est ici que se joue la correction de tes phrases, et la règle est mécanique. Si le verbe est intransitif — 行く、帰る、走る、泳ぐ、休む、泣く、参加する — la personne à qui l'on fait faire prend を. Si le verbe est transitif — 食べる、持つ、書く、掃除する — elle prend に, tout simplement parce que を est déjà occupé par l'objet. Avant de construire la phrase, pose-toi une seule question : ce verbe a-t-il un complément d'objet ? La particule en découle.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit30: CourseUnit = {
           romanization: "sensei wa kodomotachi o puuru de oyogasemashita.",
           translation: "Le professeur a fait nager les enfants à la piscine.",
           content:
-            "泳ぐ ne prend jamais de complément d'objet : la place de を est libre, les enfants la prennent. Remarquez que で reste le で de lieu habituel — le causatif ne modifie aucune des autres particules de la phrase, il ne touche qu'à celle de la personne.",
+            "泳ぐ ne prend jamais de complément d'objet : la place de を est libre, les enfants la prennent. Remarque que で reste le で de lieu habituel — le causatif ne modifie aucune des autres particules de la phrase, il ne touche qu'à celle de la personne.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit30: CourseUnit = {
           romanization: "buchou wa watashi ni omoi nimotsu o motasemashita.",
           translation: "Le chef m'a fait porter les bagages lourds.",
           content:
-            "持つ est transitif : 荷物を occupe la place de を, donc 私 bascule sur に. Comparez avec l'exemple précédent — même structure, même intention, particule différente, et la seule variable est la transitivité du verbe.",
+            "持つ est transitif : 荷物を occupe la place de を, donc 私 bascule sur に. Compare avec l'exemple précédent — même structure, même intention, particule différente, et la seule variable est la transitivité du verbe.",
         },
         {
           type: "warning",
@@ -81,12 +81,12 @@ export const unit30: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Avec un verbe intransitif, に reste possible et change la couleur : 子どもを行かせました suggère qu'on l'y envoie, qu'il ait envie ou non ; 子どもに行かせました suggère qu'il voulait y aller et qu'on l'a laissé faire. を pousse vers la contrainte, に vers la permission. Cette nuance est réelle mais fine : tant qu'elle n'est pas assurée, appliquez la règle de transitivité.",
+            "Avec un verbe intransitif, に reste possible et change la couleur : 子どもを行かせました suggère qu'on l'y envoie, qu'il ait envie ou non ; 子どもに行かせました suggère qu'il voulait y aller et qu'on l'a laissé faire. を pousse vers la contrainte, に vers la permission. Cette nuance est réelle mais fine : tant qu'elle n'est pas assurée, applique la règle de transitivité.",
         },
         {
           type: "tip",
           content:
-            "Fabriquez-vous deux phrases modèles et récitez-les jusqu'à ce qu'elles viennent seules : 母は私に野菜を食べさせました (transitif → に) et 先生は学生を走らせました (intransitif → を). Vous n'aurez ensuite qu'à comparer votre verbe à l'un des deux.",
+            "Fabrique-toi deux phrases modèles et récite-les jusqu'à ce qu'elles viennent seules : 母は私に野菜を食べさせました (transitif → に) et 先生は学生を走らせました (intransitif → を). Tu n'auras ensuite qu'à comparer ton verbe à l'un des deux.",
         },
       ],
     },
@@ -113,22 +113,22 @@ export const unit30: CourseUnit = {
           romanization: "chichi wa watashi ni sukina daigaku o erabasete kuremashita.",
           translation: "Mon père m'a laissé choisir l'université que je voulais.",
           content:
-            "〜させてくれる lève toute ambiguïté : くれる signale un bienfait reçu, donc une permission accordée, jamais une contrainte. C'est l'outil le plus sûr pour dire « laisser faire ». Sa symétrique 〜させてあげる s'emploie quand c'est vous qui accordez la permission à quelqu'un de plus bas dans la hiérarchie ou plus jeune.",
+            "〜させてくれる lève toute ambiguïté : くれる signale un bienfait reçu, donc une permission accordée, jamais une contrainte. C'est l'outil le plus sûr pour dire « laisser faire ». Sa symétrique 〜させてあげる s'emploie quand c'est toi qui accordes la permission à quelqu'un de plus bas dans la hiérarchie ou plus jeune.",
         },
         {
           type: "tip",
           content:
-            "Deux adverbes fixent aussi la lecture à eux seuls : 自由に〜させる (laisser faire librement) et 無理に〜させる (forcer). 息子には自由に決めさせています / 子どもに無理をさせないでください. Quand le contexte ne suffit pas, ajoutez-en un plutôt que de laisser planer le doute.",
+            "Deux adverbes fixent aussi la lecture à eux seuls : 自由に〜させる (laisser faire librement) et 無理に〜させる (forcer). 息子には自由に決めさせています / 子どもに無理をさせないでください. Quand le contexte ne suffit pas, ajoutes-en un plutôt que de laisser planer le doute.",
         },
         {
           type: "warning",
           content:
-            "Ne dirigez jamais un causatif vers un supérieur. 「部長に説明させます」 signifie « je vais faire expliquer le chef » : vous vous placez au-dessus de lui, c'est une faute grave de registre. Pour la même idée on emploie 〜ていただく : 部長に説明していただきます (« je vais demander au chef de bien vouloir expliquer »).",
+            "Ne dirige jamais un causatif vers un supérieur. 「部長に説明させます」 signifie « je vais faire expliquer le chef » : tu te places au-dessus de lui, c'est une faute grave de registre. Pour la même idée on emploie 〜ていただく : 部長に説明していただきます (« je vais demander au chef de bien vouloir expliquer »).",
         },
         {
           type: "text",
           content:
-            "À la lecture, réunissez trois indices avant de trancher : qui est le sujet, quelle est sa position par rapport à l'autre, et l'action est-elle désirable. Un patron + des heures supplémentaires donnent une contrainte ; un parent + un jeu vidéo donnent une permission. Le japonais compte sur ce calcul, il ne le fait pas à votre place.",
+            "À la lecture, réunis trois indices avant de trancher : qui est le sujet, quelle est sa position par rapport à l'autre, et l'action est-elle désirable. Un patron + des heures supplémentaires donnent une contrainte ; un parent + un jeu vidéo donnent une permission. Le japonais compte sur ce calcul, il ne le fait pas à ta place.",
         },
       ],
     },
@@ -139,7 +139,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Empilez le passif sur le causatif et vous obtenez させられる : on m'a fait faire quelque chose, et je l'ai mal vécu. C'est la forme la plus lourde du japonais, et l'une des plus employées. Formation : ichidan 食べる → 食べさせられる ; する → させられる ; 来る → 来させられる. Les godan contractent 〜せられる en 〜される : 待たせられる devient 待たされる, 書かせられる devient 書かされる. Seule exception, les godan en す ne contractent pas, sous peine de bégaiement : 話させられる et non 「話さされる」.",
+            "Empile le passif sur le causatif et tu obtiens させられる : on m'a fait faire quelque chose, et je l'ai mal vécu. C'est la forme la plus lourde du japonais, et l'une des plus employées. Formation : ichidan 食べる → 食べさせられる ; する → させられる ; 来る → 来させられる. Les godan contractent 〜せられる en 〜される : 待たせられる devient 待たされる, 書かせられる devient 書かされる. Seule exception, les godan en す ne contractent pas, sous peine de bégaiement : 話させられる et non 「話さされる」.",
         },
         {
           type: "example",
@@ -152,7 +152,7 @@ export const unit30: CourseUnit = {
         {
           type: "warning",
           content:
-            "Trois formes issues du même verbe, à ne pas confondre : 待たせました (j'ai fait attendre quelqu'un), 待たされました (on m'a fait attendre), 待たれました (quelqu'un m'a attendu, avec une nuance de gêne). お待たせしました, que vous entendrez dans tous les restaurants du Japon, est la version humble de la première : « désolé de vous avoir fait attendre ».",
+            "Trois formes issues du même verbe, à ne pas confondre : 待たせました (j'ai fait attendre quelqu'un), 待たされました (on m'a fait attendre), 待たれました (quelqu'un m'a attendu, avec une nuance de gêne). お待たせしました, que tu entendras dans tous les restaurants du Japon, est la version humble de la première : « désolé de vous avoir fait attendre ».",
         },
         {
           type: "example",
@@ -173,12 +173,12 @@ export const unit30: CourseUnit = {
           romanization: "sumimasen, kyou wa sukoshi hayaku kaerasete itadakemasen ka.",
           translation: "Excusez-moi, pourriez-vous me permettre de partir un peu plus tôt aujourd'hui ?",
           content:
-            "帰る (godan) → 帰らせる → 帰らせて + いただけませんか. La forme négative interrogative いただけませんか laisse à l'autre la possibilité de refuser sans perdre la face, ce qui est exactement le but. C'est la phrase à connaître par cœur avant votre premier jour dans une entreprise japonaise.",
+            "帰る (godan) → 帰らせる → 帰らせて + いただけませんか. La forme négative interrogative いただけませんか laisse à l'autre la possibilité de refuser sans perdre la face, ce qui est exactement le but. C'est la phrase à connaître par cœur avant ton premier jour dans une entreprise japonaise.",
         },
         {
           type: "tip",
           content:
-            "〜させていただきます (« je vais me permettre de… ») est omniprésent en entreprise, y compris là où le français n'annoncerait rien : 説明させていただきます avant une présentation, 参加させていただきます pour accepter une invitation. Elle ne demande pas vraiment la permission : elle signale que vous agissez avec l'accord tacite de l'autre.",
+            "〜させていただきます (« je vais me permettre de… ») est omniprésent en entreprise, y compris là où le français n'annoncerait rien : 説明させていただきます avant une présentation, 参加させていただきます pour accepter une invitation. Elle ne demande pas vraiment la permission : elle signale que tu agis avec l'accord tacite de l'autre.",
         },
       ],
     },
@@ -257,7 +257,7 @@ export const unit30: CourseUnit = {
     "Une seule forme pour deux sens opposés, « faire faire » et « laisser faire » : c'est la hiérarchie et le caractère désirable de l'action qui tranchent. 〜させてくれる et 〜させてあげる signalent explicitement la permission.",
     "Particules : verbe intransitif → la personne prend を (先生は学生を走らせました) ; verbe transitif → elle prend に, car を est déjà pris par l'objet (母は私に野菜を食べさせました). Jamais deux を dans une même proposition.",
     "Le causatif-passif させられる exprime la contrainte subie et toujours mal vécue : 残業させられました. Les godan contractent 〜せられる en 〜される (待たせられる → 待たされる), sauf ceux en す : 話させられる.",
-    "〜させてください et 〜させていただけませんか demandent la permission de faire soi-même : 説明させてください、早く帰らせていただけませんか. Et n'adressez jamais un causatif à un supérieur — employez 〜ていただく.",
+    "〜させてください et 〜させていただけませんか demandent la permission de faire soi-même : 説明させてください、早く帰らせていただけませんか. Et n'adresse jamais un causatif à un supérieur — emploie 〜ていただく.",
   ],
 
   vocabulary: [

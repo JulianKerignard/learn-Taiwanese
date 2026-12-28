@@ -31,17 +31,17 @@ export const unit05: CourseUnit = {
           romanization: "nekutai to suutsu",
           translation: "Une cravate et un costume",
           content:
-            "Deux emprunts, et ils ne s'écrivent jamais autrement qu'en katakana. Remarquez qu'ils sont composés uniquement des signes de cette unité : ネ ク タ イ, puis ス ー ツ. La particule と (« et ») reste, elle, en hiragana : la grammaire est toujours en hiragana, jamais en katakana.",
+            "Deux emprunts, et ils ne s'écrivent jamais autrement qu'en katakana. Remarque qu'ils sont composés uniquement des signes de cette unité : ネ ク タ イ, puis ス ー ツ. La particule と (« et ») reste, elle, en hiragana : la grammaire est toujours en hiragana, jamais en katakana.",
         },
         {
           type: "text",
           content:
-            "Votre nom et votre pays s'écriront en katakana toute votre vie au Japon : sur les formulaires de banque, les registres d'hôtel, les ordonnances. C'est la première chose pratique à savoir écrire, avant même de savoir lire un menu. Un nom français est transcrit sur le son, pas sur l'orthographe — ce qui donne parfois des résultats surprenants.",
+            "Ton nom et ton pays s'écriront en katakana toute ta vie au Japon : sur les formulaires de banque, les registres d'hôtel, les ordonnances. C'est la première chose pratique à savoir écrire, avant même de savoir lire un menu. Un nom français est transcrit sur le son, pas sur l'orthographe — ce qui donne parfois des résultats surprenants.",
         },
         {
           type: "tip",
           content:
-            "Au Japon les katakana sont partout dans la rue : enseignes, menus, emballages, notices. C'est le syllabaire le plus rentable à lire vite, parce que derrière chaque mot se cache souvent un mot anglais ou français que vous connaissez déjà. Lire un rayon de supérette à voix haute est un excellent exercice.",
+            "Au Japon les katakana sont partout dans la rue : enseignes, menus, emballages, notices. C'est le syllabaire le plus rentable à lire vite, parce que derrière chaque mot se cache souvent un mot anglais ou français que tu connais déjà. Lire un rayon de supérette à voix haute est un excellent exercice.",
         },
         {
           type: "warning",
@@ -57,7 +57,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Comme le système sonore est identique à celui des hiragana, vous connaissez déjà toutes les lectures de cette unité : seules les formes sont neuves. Les katakana viennent de fragments de kanji, abrégés par les moines qui annotaient les textes savants du continent — d'où leur allure anguleuse, faite de traits droits et de peu de gestes. カ est le kanji 加 amputé, チ vient de 千, ト de 止, ウ de 宇.",
+            "Comme le système sonore est identique à celui des hiragana, tu connais déjà toutes les lectures de cette unité : seules les formes sont neuves. Les katakana viennent de fragments de kanji, abrégés par les moines qui annotaient les textes savants du continent — d'où leur allure anguleuse, faite de traits droits et de peu de gestes. カ est le kanji 加 amputé, チ vient de 千, ト de 止, ウ de 宇.",
         },
         {
           type: "example",
@@ -65,7 +65,7 @@ export const unit05: CourseUnit = {
           romanization: "a i u e o / ka ki ku ke ko",
           translation: "a i ou é o / ka ki kou ké ko",
           content:
-            "Comparez avec あいうえお et かきくけこ : les lectures sont exactement les mêmes, dans le même ordre. Quatre signes ressemblent franchement à leur hiragana et sont donc gratuits : カ (か sans la boucle), キ, セ et テ. Les autres sont à apprendre comme des formes nouvelles.",
+            "Compare avec あいうえお et かきくけこ : les lectures sont exactement les mêmes, dans le même ordre. Quatre signes ressemblent franchement à leur hiragana et sont donc gratuits : カ (か sans la boucle), キ, セ et テ. Les autres sont à apprendre comme des formes nouvelles.",
         },
         {
           type: "example",
@@ -91,7 +91,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "Écrivez les katakana dans un carré imaginaire, avec des traits nets et des angles francs. Les katakana d'un débutant sont reconnaissables à leurs courbes molles : la forme repose sur la rectitude des traits, pas sur leur longueur. Trois ou quatre traits par signe, jamais plus.",
+            "Écris les katakana dans un carré imaginaire, avec des traits nets et des angles francs. Les katakana d'un débutant sont reconnaissables à leurs courbes molles : la forme repose sur la rectitude des traits, pas sur leur longueur. Trois ou quatre traits par signe, jamais plus.",
         },
       ],
     },
@@ -102,12 +102,12 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "La difficulté des katakana n'est pas la lecture, elle est la discrimination visuelle. Trois paires piègent tous les apprenants, et elles piègent d'autant plus qu'elles apparaissent dans des mots très fréquents. Apprenez-les comme des paires, jamais isolément : c'est le contraste qui se mémorise.",
+            "La difficulté des katakana n'est pas la lecture, elle est la discrimination visuelle. Trois paires piègent tous les apprenants, et elles piègent d'autant plus qu'elles apparaissent dans des mots très fréquents. Apprends-les comme des paires, jamais isolément : c'est le contraste qui se mémorise.",
         },
         {
           type: "comparison",
           content:
-            "シ contre ツ. Dans シ, les deux petits traits sont à gauche, empilés verticalement, et le trait long balaie du bas vers la droite en remontant — comme le hiragana し, qui descend puis remonte à droite. Dans ツ, les deux petits traits sont en haut, côte à côte, et le trait long descend vers la gauche — comme le hiragana つ, qui part à droite puis plonge à gauche. Rattachez chaque katakana à son hiragana et la paire cesse d'être un problème.",
+            "シ contre ツ. Dans シ, les deux petits traits sont à gauche, empilés verticalement, et le trait long balaie du bas vers la droite en remontant — comme le hiragana し, qui descend puis remonte à droite. Dans ツ, les deux petits traits sont en haut, côte à côte, et le trait long descend vers la gauche — comme le hiragana つ, qui part à droite puis plonge à gauche. Rattache chaque katakana à son hiragana et la paire cesse d'être un problème.",
         },
         {
           type: "comparison",
@@ -117,17 +117,17 @@ export const unit05: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ク contre ワ. ク est étroite et pointue : l'angle en haut à droite est marqué, et le second trait plonge en oblique vers la gauche. ワ est large, presque carrée en haut, et son épaule gauche descend à la verticale. Ajoutez ウ à la comparaison : c'est exactement ワ coiffée d'un petit trait.",
+            "ク contre ワ. ク est étroite et pointue : l'angle en haut à droite est marqué, et le second trait plonge en oblique vers la gauche. ワ est large, presque carrée en haut, et son épaule gauche descend à la verticale. Ajoute ウ à la comparaison : c'est exactement ワ coiffée d'un petit trait.",
         },
         {
           type: "warning",
           content:
-            "Deux confusions supplémentaires vous attendent dans les signes de cette unité. ヌ et ス se distinguent par un trait de plus dans ヌ. Et ノ, ソ, ン se réduisent tous les trois à des traits obliques : ノ est un trait seul, ソ et ン en ont deux. C'est le genre de détail qui disparaît dans une police fine sur une enseigne au néon.",
+            "Deux confusions supplémentaires t'attendent dans les signes de cette unité. ヌ et ス se distinguent par un trait de plus dans ヌ. Et ノ, ソ, ン se réduisent tous les trois à des traits obliques : ノ est un trait seul, ソ et ン en ont deux. C'est le genre de détail qui disparaît dans une police fine sur une enseigne au néon.",
         },
         {
           type: "tip",
           content:
-            "En lecture réelle, ne décodez pas signe par signe : lisez le mot entier et laissez le sens trancher. コンビニ existe, コソビニ non ; タクシー existe, タワシー non. Votre vocabulaire fait le travail de désambiguïsation bien plus vite que votre œil, ce qui est une raison de plus d'apprendre les emprunts par cœur.",
+            "En lecture réelle, ne décode pas signe par signe : lis le mot entier et laisse le sens trancher. コンビニ existe, コソビニ non ; タクシー existe, タワシー non. Ton vocabulaire fait le travail de désambiguïsation bien plus vite que ton œil, ce qui est une raison de plus d'apprendre les emprunts par cœur.",
         },
       ],
     },
@@ -156,7 +156,7 @@ export const unit05: CourseUnit = {
         {
           type: "warning",
           content:
-            "Prononcer un emprunt à l'anglaise, ou à la française, est le meilleur moyen de ne pas être compris. Demandez un « café » dans un café japonais et vous obtiendrez un silence poli ; demandez コーヒー en quatre mores et on vous sert. La forme katakana est la forme correcte du mot en japonais, pas une approximation à corriger.",
+            "Prononcer un emprunt à l'anglaise, ou à la française, est le meilleur moyen de ne pas être compris. Demande un « café » dans un café japonais et tu obtiendras un silence poli ; demande コーヒー en quatre mores et on te sert. La forme katakana est la forme correcte du mot en japonais, pas une approximation à corriger.",
         },
         {
           type: "example",
@@ -169,7 +169,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prenez l'habitude de lire un mot en katakana à voix haute puis de deviner son origine : c'est le raccourci le plus rentable pour un francophone. Et guettez les emprunts au français, plus nombreux qu'on ne croit : アンケート (de « enquête ») veut dire questionnaire, ズボン (de « jupon ») veut dire pantalon.",
+            "Prends l'habitude de lire un mot en katakana à voix haute puis de deviner son origine : c'est le raccourci le plus rentable pour un francophone. Et guette les emprunts au français, plus nombreux qu'on ne croit : アンケート (de « enquête ») veut dire questionnaire, ズボン (de « jupon ») veut dire pantalon.",
         },
       ],
     },
@@ -187,7 +187,7 @@ export const unit05: CourseUnit = {
         note: "Formule d'accueil systématique dans tous les commerces. On n'y répond pas : un signe de tête suffit.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "コーヒーとケーキ、おねがいします。",
         romanization: "koohii to keeki, onegai shimasu.",
         french: "Un café et un gâteau, s'il vous plaît.",
@@ -201,7 +201,7 @@ export const unit05: CourseUnit = {
         note: "セット désigne la formule boisson + plat, affichée sur presque tous les menus.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "はい。カードでおねがいします。",
         romanization: "hai. kaado de onegai shimasu.",
         french: "Oui. Par carte, s'il vous plaît.",

@@ -9,12 +9,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Taïwan est l'un des pays les plus accueillants au monde pour les étrangers, et faire des amis y est étonnamment facile — à condition de connaître les bons canaux. Le premier et le plus efficace : les language exchanges (語言交換, yǔyán jiāohuàn). Le concept est simple : vous aidez un Taïwanais à pratiquer son français ou son anglais, et en échange il vous aide avec votre chinois. Ces échanges ont lieu dans des cafés, des bibliothèques, ou via des applications comme HelloTalk et Tandem. À Taipei, des événements de language exchange sont organisés chaque semaine dans des bars et cafés — cherchez « Taipei Language Exchange » sur Facebook ou Meetup. C'est un terreau fertile pour les amitiés, et beaucoup d'expatriés ont rencontré leur meilleur ami taïwanais lors de ces sessions.",
+          "Taïwan est l'un des pays les plus accueillants au monde pour les étrangers, et faire des amis y est étonnamment facile — à condition de connaître les bons canaux. Le premier et le plus efficace : les language exchanges (語言交換, yǔyán jiāohuàn). Le concept est simple : tu aides un Taïwanais à pratiquer son français ou son anglais, et en échange il t'aide avec ton chinois. Ces échanges ont lieu dans des cafés, des bibliothèques, ou via des applications comme HelloTalk et Tandem. À Taipei, des événements de language exchange sont organisés chaque semaine dans des bars et cafés — cherche « Taipei Language Exchange » sur Facebook ou Meetup. C'est un terreau fertile pour les amitiés, et beaucoup d'expatriés ont rencontré leur meilleur ami taïwanais lors de ces sessions.",
       },
       {
         type: "text",
         content:
-          "Les groupes Facebook sont le nerf social de la vie expat à Taïwan. Rejoignez « Foreigners in Taïwan », « Taipei Expats », les groupes spécifiques à votre ville, et surtout les groupes d'intérêt : randonnée, vélo, cuisine, musique, jeux de société. Les Taïwanais utilisent massivement Facebook (contrairement à d'autres pays asiatiques où il est délaissé) et rejoignent volontiers ces communautés mixtes. Le sport est un autre excellent vecteur social : inscrivez-vous dans une salle de sport, un cours de yoga, une équipe de basketball ou de badminton. Les Taïwanais adorent le sport collectif et intégreront facilement un étranger motivé.",
+          "Les groupes Facebook sont le nerf social de la vie expat à Taïwan. Rejoins « Foreigners in Taïwan », « Taipei Expats », les groupes spécifiques à ta ville, et surtout les groupes d'intérêt : randonnée, vélo, cuisine, musique, jeux de société. Les Taïwanais utilisent massivement Facebook (contrairement à d'autres pays asiatiques où il est délaissé) et rejoignent volontiers ces communautés mixtes. Le sport est un autre excellent vecteur social : inscris-toi dans une salle de sport, un cours de yoga, une équipe de basketball ou de badminton. Les Taïwanais adorent le sport collectif et intégreront facilement un étranger motivé.",
       },
       {
         type: "example",
@@ -35,12 +35,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "LINE est l'application de messagerie numéro un à Taïwan — pas WhatsApp, pas WeChat. Si vous rencontrez quelqu'un et voulez rester en contact, demandez son LINE ID. La phrase magique : 可以加你的LINE嗎？(Kěyǐ jiā nǐ de LINE ma? — Est-ce que je peux t'ajouter sur LINE ?). C'est l'équivalent taïwanais de « on échange nos numéros ? ».",
+          "LINE est l'application de messagerie numéro un à Taïwan — pas WhatsApp, pas WeChat. Si tu rencontres quelqu'un et veux rester en contact, demande son LINE ID. La phrase magique : 可以加你的LINE嗎？(Kěyǐ jiā nǐ de LINE ma? — Est-ce que je peux t'ajouter sur LINE ?). C'est l'équivalent taïwanais de « on échange nos numéros ? ».",
       },
       {
         type: "warning",
         content:
-          "Les Taïwanais sont extrêmement aimables et diront souvent « oui, on devrait se voir ! » (我們應該約出來！) par politesse, sans forcément avoir l'intention de donner suite. Ne le prenez pas personnellement. Si quelqu'un annule trois fois de suite, il essaie probablement de décliner poliment sans vous dire non directement — c'est un code culturel important à comprendre.",
+          "Les Taïwanais sont extrêmement aimables et diront souvent « oui, on devrait se voir ! » (我們應該約出來！) par politesse, sans forcément avoir l'intention de donner suite. Ne le prends pas personnellement. Si quelqu'un annule trois fois de suite, il essaie probablement de décliner poliment sans te dire non directement — c'est un code culturel important à comprendre.",
       },
     ],
   },
@@ -51,7 +51,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le KTV (卡拉OK, kǎlā OK) est LE loisir national taïwanais. Oubliez le karaoké occidental minable dans un bar bruyant — le KTV taïwanais, c'est des salles privées luxueuses (包廂, bāoxiāng) avec écran géant, système son professionnel, et service de nourriture et boissons livré directement dans votre salle. Les chaînes principales sont 好樂迪 (Holiday KTV) et 錢櫃 (Cashbox). On y va entre amis, en famille, entre collègues, ou même en rendez-vous amoureux. Les prix varient de 200 à 500 NT$ par personne pour 3 heures. L'ambiance est festive et décontractée — personne ne juge votre voix. Le KTV est une institution sociale, et refuser une invitation au KTV est presque aussi impoli que refuser une invitation à dîner.",
+          "Le KTV (卡拉OK, kǎlā OK) est LE loisir national taïwanais. Oublie le karaoké occidental minable dans un bar bruyant — le KTV taïwanais, c'est des salles privées luxueuses (包廂, bāoxiāng) avec écran géant, système son professionnel, et service de nourriture et boissons livré directement dans ta salle. Les chaînes principales sont 好樂迪 (Holiday KTV) et 錢櫃 (Cashbox). On y va entre amis, en famille, entre collègues, ou même en rendez-vous amoureux. Les prix varient de 200 à 500 NT$ par personne pour 3 heures. L'ambiance est festive et décontractée — personne ne juge ta voix. Le KTV est une institution sociale, et refuser une invitation au KTV est presque aussi impoli que refuser une invitation à dîner.",
       },
       {
         type: "text",
@@ -80,7 +80,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Pour le KTV, apprenez quelques chansons chinoises populaires — même si vous chantez mal, les Taïwanais adoreront votre effort. Suggestions pour débutants : 月亮代表我的心 (Yuèliàng dàibiǎo wǒ de xīn, « La lune représente mon cœur ») de Teresa Teng — c'est LA chanson que tout le monde connaît. Ou 小幸運 (Xiǎo xìngyùn) de Hebe Tien pour un choix plus moderne.",
+          "Pour le KTV, apprends quelques chansons chinoises populaires — même si tu chantes mal, les Taïwanais adoreront ton effort. Suggestions pour débutants : 月亮代表我的心 (Yuèliàng dàibiǎo wǒ de xīn, « La lune représente mon cœur ») de Teresa Teng — c'est LA chanson que tout le monde connaît. Ou 小幸運 (Xiǎo xìngyùn) de Hebe Tien pour un choix plus moderne.",
       },
     ],
   },
@@ -91,7 +91,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "L'expression 我請你 (wǒ qǐng nǐ, « je t'invite ») est au cœur de la culture sociale taïwanaise. Quand quelqu'un dit 我請你, cela signifie qu'il paie l'addition — et il est sincère. À Taïwan, la bataille pour l'addition est un sport national. Dans un groupe d'amis ou de collègues, plusieurs personnes se disputeront le droit de payer, parfois avec une énergie comique. La règle implicite : l'aîné paie pour le cadet, le supérieur hiérarchique pour le subordonné, celui qui a invité paie. En tant qu'étranger, on vous invitera souvent — acceptez avec gratitude la première fois, puis insistez pour payer la fois suivante. Le va-et-vient de l'invitation réciproque est un ciment social essentiel.",
+          "L'expression 我請你 (wǒ qǐng nǐ, « je t'invite ») est au cœur de la culture sociale taïwanaise. Quand quelqu'un dit 我請你, cela signifie qu'il paie l'addition — et il est sincère. À Taïwan, la bataille pour l'addition est un sport national. Dans un groupe d'amis ou de collègues, plusieurs personnes se disputeront le droit de payer, parfois avec une énergie comique. La règle implicite : l'aîné paie pour le cadet, le supérieur hiérarchique pour le subordonné, celui qui a invité paie. En tant qu'étranger, on t'invitera souvent — accepte avec gratitude la première fois, puis insiste pour payer la fois suivante. Le va-et-vient de l'invitation réciproque est un ciment social essentiel.",
       },
       {
         type: "example",
@@ -108,7 +108,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le dating à Taïwan a ses propres codes. Les applications (Tinder, Bumble, Pairs) sont populaires, mais les Taïwanais préfèrent souvent rencontrer quelqu'un via leur cercle social — les amis communs jouent un rôle d'entremetteurs. La notion de « confession » (告白, gàobái) est importante : contrairement à la France où la relation évolue graduellement, à Taïwan il y a souvent un moment formel où l'un des deux dit 我喜歡你，你願意跟我在一起嗎？(Wǒ xǐhuān nǐ, nǐ yuànyì gēn wǒ zài yìqǐ ma? — Je t'aime bien, tu veux sortir avec moi ?). Sans cette confession, vous n'êtes pas officiellement en couple, même si vous vous voyez régulièrement.",
+          "Le dating à Taïwan a ses propres codes. Les applications (Tinder, Bumble, Pairs) sont populaires, mais les Taïwanais préfèrent souvent rencontrer quelqu'un via leur cercle social — les amis communs jouent un rôle d'entremetteurs. La notion de « confession » (告白, gàobái) est importante : contrairement à la France où la relation évolue graduellement, à Taïwan il y a souvent un moment formel où l'un des deux dit 我喜歡你，你願意跟我在一起嗎？(Wǒ xǐhuān nǐ, nǐ yuànyì gēn wǒ zài yìqǐ ma? — Je t'aime bien, tu veux sortir avec moi ?). Sans cette confession, tu n'es pas officiellement en couple, même si tu te vois régulièrement.",
       },
       {
         type: "example",
@@ -121,12 +121,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Le « non » direct est rare à Taïwan. Les Taïwanais préfèrent des formules indirectes : 再看看 (zài kàn kàn, « on verra »), 我考慮一下 (wǒ kǎolǜ yíxià, « j'y réfléchis »), 最近比較忙 (zuìjìn bǐjiào máng, « je suis assez occupé ces temps-ci »). Apprenez à lire entre les lignes — ces expressions signifient souvent « non, mais je ne veux pas te blesser en le disant directement ».",
+          "Le « non » direct est rare à Taïwan. Les Taïwanais préfèrent des formules indirectes : 再看看 (zài kàn kàn, « on verra »), 我考慮一下 (wǒ kǎolǜ yíxià, « j'y réfléchis »), 最近比較忙 (zuìjìn bǐjiào máng, « je suis assez occupé ces temps-ci »). Apprends à lire entre les lignes — ces expressions signifient souvent « non, mais je ne veux pas te blesser en le disant directement ».",
       },
       {
         type: "tip",
         content:
-          "Si un Taïwanais vous invite à manger et insiste pour payer, laissez-le faire après une protestation polie (不好意思, bùhǎoyìsi). Puis la prochaine fois, c'est VOUS qui insistez pour payer. Ce va-et-vient est la base de la réciprocité sociale à Taïwan. Celui qui ne rend jamais l'invitation perd la face — et fait perdre la face à l'autre.",
+          "Si un Taïwanais t'invite à manger et insiste pour payer, laisse-le faire après une protestation polie (不好意思, bùhǎoyìsi). Puis la prochaine fois, c'est TOI qui insistes pour payer. Ce va-et-vient est la base de la réciprocité sociale à Taïwan. Celui qui ne rend jamais l'invitation perd la face — et fait perdre la face à l'autre.",
       },
     ],
   },
@@ -380,11 +380,11 @@ const socialLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "La « bataille de l'addition » (搶著付錢, qiǎng zhe fù qián) est un rituel social à Taïwan. Chacun insiste pour payer, parfois physiquement en poussant la main de l'autre. La règle : l'aîné, l'invitant ou le supérieur paie. En tant qu'invité étranger, laissez-vous inviter la première fois, puis rendez la pareille.",
+    "La « bataille de l'addition » (搶著付錢, qiǎng zhe fù qián) est un rituel social à Taïwan. Chacun insiste pour payer, parfois physiquement en poussant la main de l'autre. La règle : l'aîné, l'invitant ou le supérieur paie. En tant qu'invité étranger, laisse-toi inviter la première fois, puis rends la pareille.",
     "LINE est l'application de communication numéro un à Taïwan. Tout passe par LINE : vie sociale, travail, notifications gouvernementales, livraisons. Demander le LINE de quelqu'un est la première étape de toute nouvelle relation à Taïwan.",
-    "Ne donnez jamais de montre en cadeau à Taïwan — 送鐘 (sòng zhōng, offrir une horloge) sonne comme 送終 (sòng zhōng, accompagner aux funérailles). Évitez aussi les parapluies, les couteaux, et tout ce qui vient par quatre.",
+    "Ne donne jamais de montre en cadeau à Taïwan — 送鐘 (sòng zhōng, offrir une horloge) sonne comme 送終 (sòng zhōng, accompagner aux funérailles). Évite aussi les parapluies, les couteaux, et tout ce qui vient par quatre.",
     "Le KTV (karaoké en salle privée) est une institution sociale à Taïwan. C'est souvent le lieu de sortie par défaut entre amis, collègues ou lors de rendez-vous amoureux. Il n'est pas rare d'y passer 4-5 heures d'affilée.",
-    "Le concept de 面子 (miànzi, la face) est central dans les interactions sociales. Ne faites jamais perdre la face à quelqu'un en public — ne le critiquez pas, ne le contredisez pas directement, ne refusez pas sèchement une proposition.",
+    "Le concept de 面子 (miànzi, la face) est central dans les interactions sociales. Ne fais jamais perdre la face à quelqu'un en public — ne le critique pas, ne le contredis pas directement, ne refuse pas sèchement une proposition.",
   ],
   quiz: [
     {

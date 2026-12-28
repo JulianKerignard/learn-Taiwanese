@@ -36,7 +36,7 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne déduisez jamais le groupe d'un verbe de sa terminaison en -eru ou -iru. 帰る (かえる, rentrer), 入る (はいる, entrer), 走る (はしる, courir), 知る (しる, savoir) et 切る (きる, couper) se terminent par る mais appartiennent au groupe 1. C'est le piège le plus coûteux de tout le N4, parce qu'il contamine ensuite la forme en て, la potentielle et la négative.",
+            "Ne déduis jamais le groupe d'un verbe de sa terminaison en -eru ou -iru. 帰る (かえる, rentrer), 入る (はいる, entrer), 走る (はしる, courir), 知る (しる, savoir) et 切る (きる, couper) se terminent par る mais appartiennent au groupe 1. C'est le piège le plus coûteux de tout le N4, parce qu'il contamine ensuite la forme en て, la potentielle et la négative.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit24: CourseUnit = {
         {
           type: "tip",
           content:
-            "La forme dictionnaire est aussi la forme familière du présent : 「行く？」 entre amis vaut 「行きますか」. C'est pratique mais dangereux au bureau : employée seule devant un supérieur ou un client, elle sonne brutale. Tant que vous n'êtes pas certain du registre, gardez ます pour parler et réservez la forme dictionnaire à l'intérieur des constructions ci-dessous, où elle est obligatoire et parfaitement polie.",
+            "La forme dictionnaire est aussi la forme familière du présent : 「行く？」 entre amis vaut 「行きますか」. C'est pratique mais dangereux au bureau : employée seule devant un supérieur ou un client, elle sonne brutale. Tant que tu n'es pas certain du registre, garde ます pour parler et réserve la forme dictionnaire à l'intérieur des constructions ci-dessous, où elle est obligatoire et parfaitement polie.",
         },
       ],
     },
@@ -107,7 +107,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Point qui simplifie tout : quel que soit le groupe de départ, le verbe potentiel obtenu se termine par える ou られる et se conjugue désormais comme un verbe du groupe 2. 書ける donne 書けます, 書けない, 書けました. Vous n'avez donc qu'une seule conjugaison à connaître après la transformation, et c'est la plus régulière des deux.",
+            "Point qui simplifie tout : quel que soit le groupe de départ, le verbe potentiel obtenu se termine par える ou られる et se conjugue désormais comme un verbe du groupe 2. 書ける donne 書けます, 書けない, 書けました. Tu n'as donc qu'une seule conjugaison à connaître après la transformation, et c'est la plus régulière des deux.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "を s'entend dans la langue parlée, surtout quand l'objet est long ou quand on insiste sur la volonté. Mais が est la norme enseignée et la seule réponse attendue en examen. Installez le réflexe mécaniquement : dès que le verbe passe au potentiel, relisez la phrase et changez le を de l'objet en が.",
+            "を s'entend dans la langue parlée, surtout quand l'objet est long ou quand on insiste sur la volonté. Mais が est la norme enseignée et la seule réponse attendue en examen. Installe le réflexe mécaniquement : dès que le verbe passe au potentiel, relis la phrase et change le を de l'objet en が.",
         },
         {
           type: "example",
@@ -133,12 +133,12 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "Vous entendrez 食べれる, 見れる, 来れる : c'est le ら抜き言葉, la potentielle du groupe 2 amputée de son ら. Le phénomène est massif à l'oral, en particulier chez les moins de quarante ans, et il a une logique — il distingue la potentielle du passif, que 食べられる confond. Il reste néanmoins tenu pour incorrect à l'écrit et dans un cadre professionnel. Comprenez-le, ne l'écrivez pas.",
+            "Tu entendras 食べれる, 見れる, 来れる : c'est le ら抜き言葉, la potentielle du groupe 2 amputée de son ら. Le phénomène est massif à l'oral, en particulier chez les moins de quarante ans, et il a une logique — il distingue la potentielle du passif, que 食べられる confond. Il reste néanmoins tenu pour incorrect à l'écrit et dans un cadre professionnel. Comprends-le, ne l'écris pas.",
         },
         {
           type: "comparison",
           content:
-            "Ne confondez pas 見られる avec 見える, ni 聞ける avec 聞こえる. 見える et 聞こえる décrivent une perception qui s'impose sans qu'on la cherche : 富士山が見えます = « on voit le mont Fuji d'ici ». 見られる suppose une démarche : 富士山が見られます = « on a la possibilité d'aller le voir ». Même distinction entre 音が聞こえます (le bruit parvient à mes oreilles) et 音楽が聞けます (j'ai les moyens d'écouter de la musique).",
+            "Ne confonds pas 見られる avec 見える, ni 聞ける avec 聞こえる. 見える et 聞こえる décrivent une perception qui s'impose sans qu'on la cherche : 富士山が見えます = « on voit le mont Fuji d'ici ». 見られる suppose une démarche : 富士山が見られます = « on a la possibilité d'aller le voir ». Même distinction entre 音が聞こえます (le bruit parvient à mes oreilles) et 音楽が聞けます (j'ai les moyens d'écouter de la musique).",
         },
       ],
     },
@@ -157,7 +157,7 @@ export const unit24: CourseUnit = {
           romanization: "nihon ni kuru mae ni, nihongo o benkyou shimashita.",
           translation: "Avant de venir au Japon, j'ai étudié le japonais.",
           content:
-            "来る reste à la forme dictionnaire alors que la venue est passée depuis longtemps. Si vous écrivez 「来た前に」, la phrase devient agrammaticale. Retenez la formule brute : devant 前に, jamais de passé.",
+            "来る reste à la forme dictionnaire alors que la venue est passée depuis longtemps. Si tu écris 「来た前に」, la phrase devient agrammaticale. Retiens la formule brute : devant 前に, jamais de passé.",
         },
         {
           type: "text",
@@ -180,12 +180,12 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "〜たことがある est incompatible avec une date. 「先週、京都に行ったことがあります」 est faux : dès qu'un événement est situé dans le calendrier, on repasse à 行きました. La règle pratique : si vous pouvez ajouter « déjà, une fois dans ma vie », utilisez ことがある ; si vous pouvez ajouter « hier, la semaine dernière », utilisez ました.",
+            "〜たことがある est incompatible avec une date. 「先週、京都に行ったことがあります」 est faux : dès qu'un événement est situé dans le calendrier, on repasse à 行きました. La règle pratique : si tu peux ajouter « déjà, une fois dans ma vie », utilise ことがある ; si tu peux ajouter « hier, la semaine dernière », utilise ました.",
         },
         {
           type: "comparison",
           content:
-            "Un seul た sépare deux sens sans rapport. 〜たことがあります = « il m'est déjà arrivé de », une expérience passée. 〜ることがあります, avec la forme dictionnaire, = « il m'arrive de », une habitude occasionnelle : 日本語で夢を見ることがあります (il m'arrive de rêver en japonais). Vérifiez toujours la forme du verbe devant こと avant de traduire.",
+            "Un seul た sépare deux sens sans rapport. 〜たことがあります = « il m'est déjà arrivé de », une expérience passée. 〜ることがあります, avec la forme dictionnaire, = « il m'arrive de », une habitude occasionnelle : 日本語で夢を見ることがあります (il m'arrive de rêver en japonais). Vérifie toujours la forme du verbe devant こと avant de traduire.",
         },
       ],
     },

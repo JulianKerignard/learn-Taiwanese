@@ -75,7 +75,7 @@ export const unit51: CourseUnit = {
           native: "我不是日本人。",
           romanization: "wǒ bú shì rìběn rén.",
           translation: "Je ne suis pas japonais.",
-          content: "不 + 是 = négation de « être ». Notez le sandhi : bú devant shì (4e ton).",
+          content: "不 + 是 = négation de « être ». Note le sandhi : bú devant shì (4e ton).",
         },
         {
           type: "text",
@@ -113,7 +113,7 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "個 (gè) — universel, passe-partout. 一個人 (une personne). En cas de doute, utilisez 個.\n杯 (bēi) — boissons. 一杯茶 (une tasse de thé).\n碗 (wǎn) — bols. 一碗麵 (un bol de nouilles).\n本 (běn) — livres. 三本書 (trois livres).\n張 (zhāng) — objets plats. 一張票 (un billet).\n位 (wèi) — personnes (poli). 兩位客人 (deux invités).",
+            "個 (gè) — universel, passe-partout. 一個人 (une personne). En cas de doute, utilise 個.\n杯 (bēi) — boissons. 一杯茶 (une tasse de thé).\n碗 (wǎn) — bols. 一碗麵 (un bol de nouilles).\n本 (běn) — livres. 三本書 (trois livres).\n張 (zhāng) — objets plats. 一張票 (un billet).\n位 (wèi) — personnes (poli). 兩位客人 (deux invités).",
         },
         {
           type: "warning",

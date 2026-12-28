@@ -26,12 +26,12 @@ export const unit09: CourseUnit = {
           romanization: "watashi wa gakusei desu.",
           translation: "Je suis étudiant.",
           content:
-            "Trois blocs : わたし désigne le thème, は annonce qu'on va parler à son sujet, 学生です est le commentaire. Cherchez le mot qui traduit « suis » : il n'y en a pas. です n'est pas un verbe d'action, c'est une clôture polie qui relie le thème à ce qu'on en dit.",
+            "Trois blocs : わたし désigne le thème, は annonce qu'on va parler à son sujet, 学生です est le commentaire. Cherche le mot qui traduit « suis » : il n'y en a pas. です n'est pas un verbe d'action, c'est une clôture polie qui relie le thème à ce qu'on en dit.",
         },
         {
           type: "warning",
           content:
-            "La particule は se lit « wa », jamais « ha ». C'est l'erreur numéro un des débutants et elle s'entend à chaque phrase. Dans un mot ordinaire, は garde bien sa valeur « ha » : はい, はな. Mais dès qu'elle est isolée derrière un groupe nominal, donc dès qu'elle est particule, elle se prononce « wa ». Vous avez déjà rencontré le phénomène figé dans こんにちは.",
+            "La particule は se lit « wa », jamais « ha ». C'est l'erreur numéro un des débutants et elle s'entend à chaque phrase. Dans un mot ordinaire, は garde bien sa valeur « ha » : はい, はな. Mais dès qu'elle est isolée derrière un groupe nominal, donc dès qu'elle est particule, elle se prononce « wa ». Tu as déjà rencontré le phénomène figé dans こんにちは.",
         },
         {
           type: "text",
@@ -46,7 +46,7 @@ export const unit09: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prononcez です comme « dèss », le う final s'assourdit presque complètement. Même chose pour la terminaison ます de おねがいします. Un francophone qui articule « dessou » se signale immédiatement, alors que le problème n'est ni de grammaire ni de vocabulaire.",
+            "Prononce です comme « dèss », le う final s'assourdit presque complètement. Même chose pour la terminaison ます de おねがいします. Un francophone qui articule « dessou » se signale immédiatement, alors que le problème n'est ni de grammaire ni de vocabulaire.",
         },
       ],
     },
@@ -81,17 +81,17 @@ export const unit09: CourseUnit = {
           romanization: "furansujin no gakusei",
           translation: "Un étudiant français",
           content:
-            "の ne marque pas seulement la possession : il sert aussi à qualifier, à situer une appartenance. Notez au passage le caractère 人 : lu ひと lorsqu'il est seul (« la personne »), il se lit じん en suffixe de nationalité, dans 日本人 comme dans フランス人.",
+            "の ne marque pas seulement la possession : il sert aussi à qualifier, à situer une appartenance. Note au passage le caractère 人 : lu ひと lorsqu'il est seul (« la personne »), il se lit じん en suffixe de nationalité, dans 日本人 comme dans フランス人.",
         },
         {
           type: "warning",
           content:
-            "Ne renversez pas l'ordre : 先生のわたし ne veut pas dire « mon professeur » mais « moi qui suis professeur ». Comme le japonais n'a ni article ni accord pour rattraper l'erreur, inverser les deux noms change purement et simplement le sens de la phrase, sans qu'aucune faute de grammaire ne signale le problème.",
+            "Ne renverse pas l'ordre : 先生のわたし ne veut pas dire « mon professeur » mais « moi qui suis professeur ». Comme le japonais n'a ni article ni accord pour rattraper l'erreur, inverser les deux noms change purement et simplement le sens de la phrase, sans qu'aucune faute de grammaire ne signale le problème.",
         },
         {
           type: "tip",
           content:
-            "Le nom qui suit の peut rester implicite quand le contexte le donne. À la question « à qui est-ce ? », わたしのです suffit : « c'est le mien ». Cette ellipse est très courante à l'oral et vous évite de répéter un mot que tout le monde a en tête.",
+            "Le nom qui suit の peut rester implicite quand le contexte le donne. À la question « à qui est-ce ? », わたしのです suffit : « c'est le mien ». Cette ellipse est très courante à l'oral et t'évite de répéter un mot que tout le monde a en tête.",
         },
       ],
     },
@@ -110,7 +110,7 @@ export const unit09: CourseUnit = {
           romanization: "watashi wa nihonjin ja nai desu.",
           translation: "Je ne suis pas japonais.",
           content:
-            "Comparez avec わたしは日本人です : seul le bloc final change. C'est la forme la plus courante à l'oral, dans une conversation ordinaire entre adultes. じゃ est une contraction de では, ce qui explique la parenté des deux formes ci-dessous.",
+            "Compare avec わたしは日本人です : seul le bloc final change. C'est la forme la plus courante à l'oral, dans une conversation ordinaire entre adultes. じゃ est une contraction de では, ce qui explique la parenté des deux formes ci-dessous.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit09: CourseUnit = {
           romanization: "watashi wa kaishain de wa arimasen.",
           translation: "Je ne suis pas salarié.",
           content:
-            "Registre nettement plus formel : écrits administratifs, annonces, discours, entretien d'embauche. Remarquez que le は de では se prononce encore « wa » — c'est la même particule, une fois de plus. À l'oral courant, cette forme sonne raide.",
+            "Registre nettement plus formel : écrits administratifs, annonces, discours, entretien d'embauche. Remarque que le は de では se prononce encore « wa » — c'est la même particule, une fois de plus. À l'oral courant, cette forme sonne raide.",
         },
         {
           type: "comparison",
@@ -128,12 +128,12 @@ export const unit09: CourseUnit = {
         {
           type: "warning",
           content:
-            "Erreur fréquente : découper じゃないです et dire 日本人ないです ou glisser la négation devant le nom. Le bloc fonctionne d'un seul tenant et se pose après le nom, jamais avant. De même, ne cherchez pas à traduire le « pas » français par un mot séparé : il n'existe pas.",
+            "Erreur fréquente : découper じゃないです et dire 日本人ないです ou glisser la négation devant le nom. Le bloc fonctionne d'un seul tenant et se pose après le nom, jamais avant. De même, ne cherche pas à traduire le « pas » français par un mot séparé : il n'existe pas.",
         },
         {
           type: "text",
           content:
-            "Pour interroger, il suffit d'ajouter か à la fin : 学生ですか。 L'ordre des mots ne change pas, il n'y a pas d'inversion comme en français. L'unité suivante détaille les questions ; retenez pour l'instant que か se pose en dernier et qu'à l'écrit il rend le point d'interrogation facultatif.",
+            "Pour interroger, il suffit d'ajouter か à la fin : 学生ですか。 L'ordre des mots ne change pas, il n'y a pas d'inversion comme en français. L'unité suivante détaille les questions ; retiens pour l'instant que か se pose en dernier et qu'à l'écrit il rend le point d'interrogation facultatif.",
         },
       ],
     },
@@ -157,7 +157,7 @@ export const unit09: CourseUnit = {
         {
           type: "warning",
           content:
-            "N'ajoutez jamais さん à votre propre nom. わたしは田中さんです fait sourire, parce que さん est une marque de respect qu'on ne s'accorde pas à soi-même. On se présente en disant 田中です, sans suffixe et souvent sans même わたしは.",
+            "N'ajoute jamais さん à ton propre nom. わたしは田中さんです fait sourire, parce que さん est une marque de respect qu'on ne s'accorde pas à soi-même. On se présente en disant 田中です, sans suffixe et souvent sans même わたしは.",
         },
         {
           type: "example",
@@ -175,7 +175,7 @@ export const unit09: CourseUnit = {
         {
           type: "tip",
           content:
-            "La présentation type tient en quatre temps : はじめまして, puis le nom, puis l'origine ou la profession, puis よろしくおねがいします. Rien de plus n'est attendu, et rallonger passe mal. Préparez ces quatre phrases une fois pour toutes, elles vous serviront des dizaines de fois.",
+            "La présentation type tient en quatre temps : はじめまして, puis le nom, puis l'origine ou la profession, puis よろしくおねがいします. Rien de plus n'est attendu, et rallonger passe mal. Prépare ces quatre phrases une fois pour toutes, elles te serviront des dizaines de fois.",
         },
       ],
     },
@@ -186,7 +186,7 @@ export const unit09: CourseUnit = {
       "Premier jour dans une école de langue à Tokyo. Tu engages la conversation avec une personne assise à côté de toi.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "はじめまして。わたしはマリーです。",
         romanization: "hajimemashite. watashi wa Marii desu.",
         french: "Enchantée. Je m'appelle Marie.",
@@ -207,14 +207,14 @@ export const unit09: CourseUnit = {
         note: "Il dit マリーさん et non あなた. Le nom suivi de さん remplace le « vous » français.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "はい、フランス人です。学生です。",
         romanization: "hai, furansujin desu. gakusei desu.",
         french: "Oui, je suis française. Je suis étudiante.",
         note: "Deux phrases sans thème exprimé : il est déjà connu, donc il disparaît.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "田中さんは学生ですか。",
         romanization: "Tanaka-san wa gakusei desu ka.",
         french: "Et vous, monsieur Tanaka, vous êtes étudiant ?",
@@ -227,7 +227,7 @@ export const unit09: CourseUnit = {
         note: "La négation remplace です par じゃないです ; l'ordre des mots ne bouge pas d'un caractère.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "よろしくおねがいします。",
         romanization: "yoroshiku onegaishimasu.",
         french: "Ravie de faire votre connaissance.",

@@ -18,7 +18,7 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "Prenez la forme en た, ajoutez り, et terminez par する : 掃除したり、洗濯したりします. La construction énumère deux ou trois activités à titre d'exemples, en laissant entendre qu'il y en a d'autres. C'est le « entre autres » du japonais. Le temps et la politesse ne se marquent qu'une fois, sur le する final : しました、します、したい.",
+            "Prends la forme en た, ajoute り, et termine par する : 掃除したり、洗濯したりします. La construction énumère deux ou trois activités à titre d'exemples, en laissant entendre qu'il y en a d'autres. C'est le « entre autres » du japonais. Le temps et la politesse ne se marquent qu'une fois, sur le する final : しました、します、したい.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit51: CourseUnit = {
         {
           type: "comparison",
           content:
-            "〜て enchaîne des actions dans l'ordre (起きて、顔を洗って、朝ご飯を食べます : c'est une séquence). 〜たり〜たり donne des exemples sans ordre (本を読んだり、音楽を聞いたりします : ce sont des activités parmi d'autres). Si l'ordre compte, prenez て ; s'il s'agit d'exemples, prenez たり.",
+            "〜て enchaîne des actions dans l'ordre (起きて、顔を洗って、朝ご飯を食べます : c'est une séquence). 〜たり〜たり donne des exemples sans ordre (本を読んだり、音楽を聞いたりします : ce sont des activités parmi d'autres). Si l'ordre compte, prends て ; s'il s'agit d'exemples, prends たり.",
         },
         {
           type: "text",
@@ -41,7 +41,7 @@ export const unit51: CourseUnit = {
         {
           type: "warning",
           content:
-            "N'oubliez pas le する final. 「映画を見たり、買い物に行ったりです」 s'entend à l'oral familier, mais la forme standard, celle de l'examen et de l'écrit, se termine par します. Et chaque verbe de la liste prend たり, pas seulement le premier.",
+            "N'oublie pas le する final. 「映画を見たり、買い物に行ったりです」 s'entend à l'oral familier, mais la forme standard, celle de l'examen et de l'écrit, se termine par します. Et chaque verbe de la liste prend たり, pas seulement le premier.",
         },
       ],
     },
@@ -84,7 +84,7 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme en た + ほうがいい : « tu ferais mieux de ». Forme en ない + ほうがいい : « tu ferais mieux de ne pas ». ほう est « le côté », celui de la comparaison (unité 31) : littéralement « le côté où tu l'as fait est meilleur ». Remarquez l'asymétrie : forme en た au positif, mais forme en ない (et non なかった) au négatif.",
+            "Forme en た + ほうがいい : « tu ferais mieux de ». Forme en ない + ほうがいい : « tu ferais mieux de ne pas ». ほう est « le côté », celui de la comparaison (unité 31) : littéralement « le côté où tu l'as fait est meilleur ». Remarque l'asymétrie : forme en た au positif, mais forme en ない (et non なかった) au négatif.",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit51: CourseUnit = {
         {
           type: "warning",
           content:
-            "〜たほうがいいです est un conseil appuyé, presque un avertissement. Adressé à un supérieur ou à quelqu'un qui ne vous a rien demandé, il paraît présomptueux. Pour adoucir, ajoutez と思います ou かもしれません : 早めに予約したほうがいいと思います.",
+            "〜たほうがいいです est un conseil appuyé, presque un avertissement. Adressé à un supérieur ou à quelqu'un qui ne t'a rien demandé, il paraît présomptueux. Pour adoucir, ajoute と思います ou かもしれません : 早めに予約したほうがいいと思います.",
         },
         {
           type: "comparison",
@@ -134,12 +134,12 @@ export const unit51: CourseUnit = {
         {
           type: "tip",
           content:
-            "Face à un supérieur, une question vaut mieux qu'un conseil : 早めに出たほうがいいでしょうか (« vaudrait-il mieux partir tôt ? »). Vous soumettez votre idée à son jugement au lieu de la lui imposer, et c'est lui qui décide.",
+            "Face à un supérieur, une question vaut mieux qu'un conseil : 早めに出たほうがいいでしょうか (« vaudrait-il mieux partir tôt ? »). Tu soumets ton idée à son jugement au lieu de la lui imposer, et c'est lui qui décide.",
         },
         {
           type: "warning",
           content:
-            "Quand un Japonais vous dit 〜ないほうがいいですよ, prenez-le au sérieux : c'est déjà une mise en garde nette, qu'il a probablement hésité à formuler. Il n'ira pas plus loin dans l'insistance.",
+            "Quand un Japonais te dit 〜ないほうがいいですよ, prends-le au sérieux : c'est déjà une mise en garde nette, qu'il a probablement hésité à formuler. Il n'ira pas plus loin dans l'insistance.",
         },
       ],
     },
@@ -209,7 +209,7 @@ export const unit51: CourseUnit = {
     "〜て enchaîne une séquence ordonnée ; 〜たり donne un échantillon. Deux contraires en たり décrivent une alternance : 行ったり来たりする.",
     "Forme neutre + し (だし après un nom ou un adjectif en な) : accumuler des raisons qui vont dans le même sens. 近いし、安いし、いいです.",
     "Conseil : forme en た + ほうがいい (行ったほうがいい) ; mise en garde : forme en ない + ほうがいい (しないほうがいい), jamais 「しなかったほうがいい」.",
-    "ほうがいい est appuyé : adoucissez-le avec と思います, ou préférez 〜たらどうですか. Face à un supérieur, posez une question plutôt que de conseiller.",
+    "ほうがいい est appuyé : adoucis-le avec と思います, ou préfère 〜たらどうですか. Face à un supérieur, pose une question plutôt que de conseiller.",
   ],
 
   vocabulary: [

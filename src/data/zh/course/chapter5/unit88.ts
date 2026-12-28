@@ -18,7 +18,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "Félicitations ! Vous arrivez au terme du niveau HSK 2. Voici un résumé de tout ce que vous maîtrisez maintenant.",
+            "Félicitations ! Tu arrives au terme du niveau HSK 2. Voici un résumé de tout ce que tu maîtrises maintenant.",
         },
         {
           type: "text",
@@ -33,17 +33,17 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "COMPÉTENCES — Vous pouvez : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), vous débrouiller dans la plupart des situations pratiques à Taïwan (restaurant, marché, transport, logement, médecin), et exprimer des opinions, des comparaisons et des nuances.",
+            "COMPÉTENCES — Tu peux : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), te débrouiller dans la plupart des situations pratiques à Taïwan (restaurant, marché, transport, logement, médecin), et exprimer des opinions, des comparaisons et des nuances.",
         },
         {
           type: "text",
           content:
-            "NIVEAU — Votre niveau correspond à : HSK 2 (nouveau standard) / TOCFL Band A2. Cela signifie que vous pouvez gérer la plupart des situations de la vie quotidienne de manière autonome. C'est un accomplissement majeur !",
+            "NIVEAU — Ton niveau correspond à : HSK 2 (nouveau standard) / TOCFL Band A2. Cela signifie que tu peux gérer la plupart des situations de la vie quotidienne de manière autonome. C'est un accomplissement majeur !",
         },
         {
           type: "tip",
           content:
-            "Le HSK 2 correspond environ à 6-12 mois d'étude intensive. Avoir atteint ce niveau montre que vous avez construit des bases solides. La suite (HSK 3) vous amènera vers la fluidité réelle et la capacité de discuter de sujets plus abstraits.",
+            "Le HSK 2 correspond environ à 6-12 mois d'étude intensive. Avoir atteint ce niveau montre que tu as construit des bases solides. La suite (HSK 3) t'amènera vers la fluidité réelle et la capacité de discuter de sujets plus abstraits.",
         },
       ],
     },
@@ -54,7 +54,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici des ressources pour continuer votre apprentissage au-delà du HSK 2 et viser le HSK 3.",
+            "Voici des ressources pour continuer ton apprentissage au-delà du HSK 2 et viser le HSK 3.",
         },
         {
           type: "text",
@@ -69,7 +69,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "SÉRIES ET FILMS — Commencez par des dramas taïwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, série), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
+            "SÉRIES ET FILMS — Commence par des dramas taïwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, série), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
         },
         {
           type: "text",
@@ -95,7 +95,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "Apprendre le chinois est l'un des défis les plus ambitieux qu'un francophone puisse relever. Chaque caractère appris, chaque phrase comprise, chaque conversation réussie est une victoire. Vous avez parcouru un chemin énorme depuis le tout début.",
+            "Apprendre le chinois est l'un des défis les plus ambitieux qu'un francophone puisse relever. Chaque caractère appris, chaque phrase comprise, chaque conversation réussie est une victoire. Tu as parcouru un chemin énorme depuis le tout début.",
         },
         {
           type: "example",
@@ -114,7 +114,7 @@ export const unit88: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'oubliez pas : la meilleure façon de consolider votre HSK 2 est de VIVRE en chinois. Parlez avec vos amis taïwanais, commandez en chinois au restaurant, lisez les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taïwan est votre meilleure salle de classe !)",
+            "N'oublie pas : la meilleure façon de consolider ton HSK 2 est de VIVRE en chinois. Parle avec tes amis taïwanais, commande en chinois au restaurant, lis les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taïwan est votre meilleure salle de classe !)",
         },
       ],
     },
@@ -122,7 +122,7 @@ export const unit88: CourseUnit = {
 
   keyPoints: [
     "HSK 2 = ~1000 mots, 10 structures grammaticales essentielles, TOCFL Band A2.",
-    "Vous pouvez gérer la plupart des situations quotidiennes à Taïwan de manière autonome.",
+    "Tu peux gérer la plupart des situations quotidiennes à Taïwan de manière autonome.",
     "Pour le HSK 3 : écoles de langue (NTNU, NTU), podcasts, séries taïwanaises, applications.",
     "La clé de la progression : pratiquer chaque jour, ne pas avoir peur de faire des erreurs.",
     "加油！每天進步一點點，你一定會成功的！",

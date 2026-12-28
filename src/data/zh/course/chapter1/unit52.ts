@@ -52,7 +52,7 @@ export const unit52: CourseUnit = {
         {
           type: "tip",
           content:
-            "En chinois, les adjectifs fonctionnent différemment du français. Pour dire « c'est grand », on dit 很大 (hěn dà) avec l'intensifieur 很, et PAS 是大. Le verbe 是 n'est pas utilisé avec les adjectifs simples. C'est une erreur très fréquente chez les francophones débutants. Retenez : 是 + nom, 很 + adjectif.",
+            "En chinois, les adjectifs fonctionnent différemment du français. Pour dire « c'est grand », on dit 很大 (hěn dà) avec l'intensifieur 很, et PAS 是大. Le verbe 是 n'est pas utilisé avec les adjectifs simples. C'est une erreur très fréquente chez les francophones débutants. Retiens : 是 + nom, 很 + adjectif.",
         },
       ],
     },

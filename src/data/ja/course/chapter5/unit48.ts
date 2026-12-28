@@ -58,7 +58,7 @@ export const unit48: CourseUnit = {
           romanization: "ushiro no hito ni mo kikoeru you ni, ookii koe de hanashite kudasai.",
           translation: "Parlez fort, pour que les gens du fond entendent aussi.",
           content:
-            "聞こえる (« être audible ») n'est pas une action qu'on décide : ce sont les gens du fond qui entendent, pas vous. Vous ne pouvez que parler fort pour le favoriser. D'où ように.",
+            "聞こえる (« être audible ») n'est pas une action qu'on décide : ce sont les gens du fond qui entendent, pas toi. Tu ne peux que parler fort pour le favoriser. D'où ように.",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit48: CourseUnit = {
           romanization: "wasurenai you ni, techou ni kaite okimasu.",
           translation: "Je le note dans mon agenda pour ne pas oublier.",
           content:
-            "La forme en ない + ように est la manière standard de dire « pour ne pas ». Oublier n'est pas une action qu'on décide ; ne pas oublier non plus. 〜ておく (« faire à l'avance ») sera étudié au niveau suivant ; ici, retenez simplement la tournure.",
+            "La forme en ない + ように est la manière standard de dire « pour ne pas ». Oublier n'est pas une action qu'on décide ; ne pas oublier non plus. 〜ておく (« faire à l'avance ») sera étudié au niveau suivant ; ici, retiens simplement la tournure.",
         },
         {
           type: "comparison",
@@ -76,7 +76,7 @@ export const unit48: CourseUnit = {
         {
           type: "tip",
           content:
-            "Vous retrouverez ce ように à la fin des vœux et des souhaits : 合格しますように (« pourvu que je réussisse ! »), écrit sur les tablettes votives des sanctuaires, les 絵馬. Le locuteur ne contrôle pas le résultat et s'en remet aux dieux : c'est exactement le sens de ように.",
+            "Tu retrouveras ce ように à la fin des vœux et des souhaits : 合格しますように (« pourvu que je réussisse ! »), écrit sur les tablettes votives des sanctuaires, les 絵馬. Le locuteur ne contrôle pas le résultat et s'en remet aux dieux : c'est exactement le sens de ように.",
         },
       ],
     },
@@ -87,7 +87,7 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous avez déjà croisé から, placé à la fin de la proposition qui donne la cause : 暑いから、窓を開けます. ので dit presque la même chose, mais sur un autre ton. から met en avant la raison du locuteur : c'est son avis, son choix, sa justification. ので présente la cause comme un fait objectif, une suite logique que l'autre peut constater lui-même. Il en résulte que ので est plus doux, et préféré pour s'excuser ou demander quelque chose.",
+            "Tu as déjà croisé から, placé à la fin de la proposition qui donne la cause : 暑いから、窓を開けます. ので dit presque la même chose, mais sur un autre ton. から met en avant la raison du locuteur : c'est son avis, son choix, sa justification. ので présente la cause comme un fait objectif, une suite logique que l'autre peut constater lui-même. Il en résulte que ので est plus doux, et préféré pour s'excuser ou demander quelque chose.",
         },
         {
           type: "example",
@@ -132,17 +132,17 @@ export const unit48: CourseUnit = {
           romanization: "sumimasen, chotto netsu ga aru node, kyou wa hayaku kaette mo ii desu ka.",
           translation: "Excusez-moi, j'ai un peu de fièvre, est-ce que je peux rentrer plus tôt aujourd'hui ?",
           content:
-            "Ordre japonais : excuse, raison avec ので, puis demande. Le français aurait tendance à commencer par la demande. Si vous inversez, la demande paraît brusque, même avec des formes polies.",
+            "Ordre japonais : excuse, raison avec ので, puis demande. Le français aurait tendance à commencer par la demande. Si tu inverses, la demande paraît brusque, même avec des formes polies.",
         },
         {
           type: "tip",
           content:
-            "Dans une lettre ou un courriel formel, vous verrez aussi ですので et ましたので : 資料をお送りしましたので、ご確認ください. C'est le registre le plus soutenu de ので, courant en entreprise.",
+            "Dans une lettre ou un courriel formel, tu verras aussi ですので et ましたので : 資料をお送りしましたので、ご確認ください. C'est le registre le plus soutenu de ので, courant en entreprise.",
         },
         {
           type: "warning",
           content:
-            "Ne vous étonnez pas qu'on ne vous demande pas de précisions sur votre 用事 (« un empêchement »). La politesse veut qu'on ne demande pas de quoi il s'agit. Et symétriquement, si quelqu'un refuse par 用事があるので, ne cherchez pas à savoir lequel.",
+            "Ne t'étonne pas qu'on ne te demande pas de précisions sur ton 用事 (« un empêchement »). La politesse veut qu'on ne demande pas de quoi il s'agit. Et symétriquement, si quelqu'un refuse par 用事があるので, ne cherche pas à savoir lequel.",
         },
       ],
     },

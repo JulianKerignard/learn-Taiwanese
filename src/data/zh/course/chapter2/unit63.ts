@@ -18,7 +18,7 @@ export const unit63: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les parties du corps est essentiel dans la vie quotidienne, que ce soit pour aller chez le médecin, décrire une douleur, ou simplement parler de soi. En chinois, beaucoup de mots du corps sont composés de deux caractères, souvent avec une logique descriptive. Par exemple, 眼睛 (yeux) combine 眼 (œil) et 睛 (pupille). Cette logique vous aidera à mémoriser le vocabulaire.",
+            "Connaître les parties du corps est essentiel dans la vie quotidienne, que ce soit pour aller chez le médecin, décrire une douleur, ou simplement parler de soi. En chinois, beaucoup de mots du corps sont composés de deux caractères, souvent avec une logique descriptive. Par exemple, 眼睛 (yeux) combine 眼 (œil) et 睛 (pupille). Cette logique t'aidera à mémoriser le vocabulaire.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit63: CourseUnit = {
           romanization: "bízi, zuǐba, ěrduǒ",
           translation: "Nez, bouche, oreilles",
           content:
-            "Ces trois mots désignent les organes sensoriels du visage. 鼻子 (bízi, nez), 嘴巴 (zuǐba, bouche) et 耳朵 (ěrduǒ, oreilles). Remarquez que ces mots prennent tous un suffixe léger (子, 巴, 朵) qui est caractéristique du chinois parlé. Sans ces suffixes, les caractères seuls (鼻, 嘴, 耳) sont plus littéraires.",
+            "Ces trois mots désignent les organes sensoriels du visage. 鼻子 (bízi, nez), 嘴巴 (zuǐba, bouche) et 耳朵 (ěrduǒ, oreilles). Remarque que ces mots prennent tous un suffixe léger (子, 巴, 朵) qui est caractéristique du chinois parlé. Sans ces suffixes, les caractères seuls (鼻, 嘴, 耳) sont plus littéraires.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour parler de douleur, utilisez le caractère 痛 (tòng, avoir mal) après la partie du corps : 頭痛 (mal de tête), 肚子痛 (mal au ventre), 牙齒痛 (mal aux dents). C'est la structure la plus simple et la plus directe pour décrire une douleur.",
+            "Pour parler de douleur, utilise le caractère 痛 (tòng, avoir mal) après la partie du corps : 頭痛 (mal de tête), 肚子痛 (mal au ventre), 牙齒痛 (mal aux dents). C'est la structure la plus simple et la plus directe pour décrire une douleur.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Chez le médecin à Taïwan, vous entendrez souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Répondez simplement : 我的 + partie du corps + 痛/不舒服. Cette phrase peut littéralement vous sauver la vie !",
+            "Chez le médecin à Taïwan, tu entendras souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Réponds simplement : 我的 + partie du corps + 痛/不舒服. Cette phrase peut littéralement te sauver la vie !",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous visitez Taïwan, essayez un massage des pieds (腳底按摩). C'est une expérience incontournable ! Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux — les Taïwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace) ! Préparez-vous à crier un peu.",
+            "Si tu visites Taïwan, essaie un massage des pieds (腳底按摩). C'est une expérience incontournable ! Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux — les Taïwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace) ! Prépare-toi à crier un peu.",
         },
       ],
     },

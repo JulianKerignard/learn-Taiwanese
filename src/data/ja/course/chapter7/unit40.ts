@@ -49,7 +49,7 @@ export const unit40: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'apprenez jamais une onomatopée par sa traduction seule : elle ne veut rien dire hors situation. Apprenez-la toujours dans son couple habituel — おなかがぺこぺこ、頭がずきずき、ぐっすり寝る. C'est le collocatif qui la rend utilisable, pas la définition.",
+            "N'apprends jamais une onomatopée par sa traduction seule : elle ne veut rien dire hors situation. Apprends-la toujours dans son couple habituel — おなかがぺこぺこ、頭がずきずき、ぐっすり寝る. C'est le collocatif qui la rend utilisable, pas la définition.",
         },
       ],
     },
@@ -91,7 +91,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "La particule と apparaît souvent derrière l'onomatopée : ざあざあと降る、はっと気づく. Devant les formes redoublées elle est facultative et plutôt écrite ; devant les formes courtes en っと elle est intégrée au mot et ne se retire pas. À l'oral courant, laissez-la tomber sur les redoublements : きらきら光る est plus naturel que きらきらと光る.",
+            "La particule と apparaît souvent derrière l'onomatopée : ざあざあと降る、はっと気づく. Devant les formes redoublées elle est facultative et plutôt écrite ; devant les formes courtes en っと elle est intégrée au mot et ne se retire pas. À l'oral courant, laisse-la tomber sur les redoublements : きらきら光る est plus naturel que きらきらと光る.",
         },
         {
           type: "warning",
@@ -107,7 +107,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la démonstration la plus nette de leur nécessité. Un médecin japonais ne demande pas seulement où vous avez mal, il demande どんな痛みですか — quel genre de douleur. Et il attend une onomatopée, parce que c'est le seul outil dont la langue dispose pour qualifier une sensation. Répondre 痛いです ne l'aide pas plus que « j'ai mal » ne suffit à un médecin français à qui l'on refuserait de préciser.",
+            "Voici la démonstration la plus nette de leur nécessité. Un médecin japonais ne demande pas seulement où tu as mal, il demande どんな痛みですか — quel genre de douleur. Et il attend une onomatopée, parce que c'est le seul outil dont la langue dispose pour qualifier une sensation. Répondre 痛いです ne l'aide pas plus que « j'ai mal » ne suffit à un médecin français à qui l'on refuserait de préciser.",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit40: CourseUnit = {
           romanization: "mikka mae kara atama ga zukizuki shimasu.",
           translation: "Depuis trois jours j'ai la tête qui lance.",
           content:
-            "ずきずき décrit une douleur pulsatile, qui bat au rythme du cœur. Ses voisines : がんがん pour un martèlement lourd, ちくちく pour des piqûres fines, きりきり pour une crampe aiguë à l'estomac, しくしく pour une douleur sourde et continue. Le diagnostic dépend du mot que vous choisissez.",
+            "ずきずき décrit une douleur pulsatile, qui bat au rythme du cœur. Ses voisines : がんがん pour un martèlement lourd, ちくちく pour des piqûres fines, きりきり pour une crampe aiguë à l'estomac, しくしく pour une douleur sourde et continue. Le diagnostic dépend du mot que tu choisis.",
         },
         {
           type: "example",
@@ -128,7 +128,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Au restaurant, le vocabulaire des textures est presque entièrement onomatopéique, et il n'a aucun équivalent français. さくさく pour ce qui croustille sous la dent, もちもち pour l'élasticité moelleuse d'une pâte, とろとろ pour ce qui fond, しゃきしゃき pour un légume croquant et frais, ふわふわ pour un pancake aérien. Sans ces mots, la seule chose que vous puissiez dire d'un plat est おいしい.",
+            "Au restaurant, le vocabulaire des textures est presque entièrement onomatopéique, et il n'a aucun équivalent français. さくさく pour ce qui croustille sous la dent, もちもち pour l'élasticité moelleuse d'une pâte, とろとろ pour ce qui fond, しゃきしゃき pour un légume croquant et frais, ふわふわ pour un pancake aérien. Sans ces mots, la seule chose que tu puisses dire d'un plat est おいしい.",
         },
         {
           type: "example",
@@ -152,7 +152,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Le piège de cette classe de mots est qu'on la comprend bien avant de l'employer. La compréhension vient vite parce que le contexte porte le sens ; la production ne vient jamais toute seule, parce qu'aucune phrase française ne vous rappellera qu'il faut une onomatopée à cet endroit. Il faut donc les provoquer volontairement pendant quelques semaines.",
+            "Le piège de cette classe de mots est qu'on la comprend bien avant de l'employer. La compréhension vient vite parce que le contexte porte le sens ; la production ne vient jamais toute seule, parce qu'aucune phrase française ne te rappellera qu'il faut une onomatopée à cet endroit. Il faut donc les provoquer volontairement pendant quelques semaines.",
         },
         {
           type: "example",
@@ -160,7 +160,7 @@ export const unit40: CourseUnit = {
           romanization: "kinou wa gussuri nemashita.",
           translation: "Hier j'ai dormi profondément.",
           content:
-            "ぐっすり ne se dit qu'avec le sommeil : c'est un collocatif fermé, on ne l'emploie avec rien d'autre. Notez qu'il fonctionne ici en adverbe nu, sans と ni する — le montage le plus économique et le plus fréquent.",
+            "ぐっすり ne se dit qu'avec le sommeil : c'est un collocatif fermé, on ne l'emploie avec rien d'autre. Note qu'il fonctionne ici en adverbe nu, sans と ni する — le montage le plus économique et le plus fréquent.",
         },
         {
           type: "example",
@@ -173,17 +173,17 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Méthode qui fonctionne : choisissez trois situations que vous vivez tous les jours — le repas, le trajet, le coucher — et imposez-vous une onomatopée par situation. Dites-la à voix haute même seul. Au bout d'une semaine le mot arrive sans effort, et c'est le seul critère qui compte : une onomatopée que vous devez chercher n'est pas encore acquise.",
+            "Méthode qui fonctionne : choisis trois situations que tu vis tous les jours — le repas, le trajet, le coucher — et impose-toi une onomatopée par situation. Dis-la à voix haute même seul. Au bout d'une semaine le mot arrive sans effort, et c'est le seul critère qui compte : une onomatopée que tu dois chercher n'est pas encore acquise.",
         },
         {
           type: "tip",
           content:
-            "Le manga et la publicité japonaise sont les meilleurs corpus, parce que l'onomatopée y est collée à l'image qui en donne le sens exact. Relevez-en trois par lecture, notez le contexte et non la traduction, et vérifiez toujours le mot qui les accompagne — c'est le couple qu'il faut mémoriser.",
+            "Le manga et la publicité japonaise sont les meilleurs corpus, parce que l'onomatopée y est collée à l'image qui en donne le sens exact. Relèves-en trois par lecture, note le contexte et non la traduction, et vérifie toujours le mot qui les accompagne — c'est le couple qu'il faut mémoriser.",
         },
         {
           type: "warning",
           content:
-            "Ne fabriquez pas les vôtres. Le système paraît si régulier qu'on est tenté d'inventer par analogie, mais chaque onomatopée est un mot du lexique, avec un sens fixé et des collocations fermées. 「おなかがきらきらです」 est aussi absurde en japonais qu'en français, alors que la formation est impeccable.",
+            "Ne fabrique pas les tiens. Le système paraît si régulier qu'on est tenté d'inventer par analogie, mais chaque onomatopée est un mot du lexique, avec un sens fixé et des collocations fermées. 「おなかがきらきらです」 est aussi absurde en japonais qu'en français, alors que la formation est impeccable.",
         },
       ],
     },
@@ -250,7 +250,7 @@ export const unit40: CourseUnit = {
     "Trois moules de formation : redoublement ABAB pour ce qui dure ou se répète (きらきら), 〜っと pour l'événement bref (はっと), 〜り pour un état accompli (ぐっすり、ぴったり).",
     "Quatre montages : + する (どきどきする), + です (おなかがぺこぺこです), adverbe nu devant le verbe (ぐっすり寝る), + の devant un nom (もちもちのパン).",
     "Chez le médecin la question est どんな痛みですか : ずきずき、がんがん、ちくちく、ひりひり ne sont pas des synonymes, ils orientent le diagnostic. Au restaurant, さくさく、もちもち、こってり、さっぱり sont le seul vocabulaire des textures.",
-    "Apprenez-les toujours par couple avec leur collocatif, jamais par leur traduction seule, et n'en inventez pas : la formation est régulière, le lexique ne l'est pas.",
+    "Apprends-les toujours par couple avec leur collocatif, jamais par leur traduction seule, et n'en invente pas : la formation est régulière, le lexique ne l'est pas.",
   ],
 
   vocabulary: [

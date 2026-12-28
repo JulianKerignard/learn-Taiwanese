@@ -23,7 +23,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : la plupart des classificateurs suivent une LOGIQUE visuelle. Si vous visualisez la forme de l'objet, vous pouvez souvent deviner le bon classificateur. Les choses longues et fines utilisent 條. Les choses plates utilisent 張. Les animaux utilisent 隻. Les machines utilisent 台. Ce n'est pas arbitraire — c'est un système de classification par la forme et la nature.",
+            "La bonne nouvelle : la plupart des classificateurs suivent une LOGIQUE visuelle. Si tu visualises la forme de l'objet, tu peux souvent deviner le bon classificateur. Les choses longues et fines utilisent 條. Les choses plates utilisent 張. Les animaux utilisent 隻. Les machines utilisent 台. Ce n'est pas arbitraire — c'est un système de classification par la forme et la nature.",
         },
         {
           type: "example",
@@ -53,7 +53,7 @@ export const unit06: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce mnémotechnique : quand vous apprenez un nouveau nom, imaginez-le visuellement. Est-ce que c'est long ? → 條. Plat ? → 張. Un animal ? → 隻. Un véhicule ? → 輛. Si rien ne colle → 個 (le classificateur universel).",
+            "Astuce mnémotechnique : quand tu apprends un nouveau nom, imagine-le visuellement. Est-ce que c'est long ? → 條. Plat ? → 張. Un animal ? → 隻. Un véhicule ? → 輛. Si rien ne colle → 個 (le classificateur universel).",
         },
       ],
     },
@@ -64,7 +64,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici les 15 classificateurs les plus fréquents du mandarin, organisés par catégorie logique. Pour chacun, mémorisez le classificateur + 2-3 noms associés. C'est plus efficace que d'apprendre des listes.",
+            "Voici les 15 classificateurs les plus fréquents du mandarin, organisés par catégorie logique. Pour chacun, mémorise le classificateur + 2-3 noms associés. C'est plus efficace que d'apprendre des listes.",
         },
         {
           type: "text",
@@ -223,7 +223,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Au restaurant à Taïwan, vous utiliserez des classificateurs à chaque commande. Le serveur vous demandera 幾位？(jǐ wèi? — combien de personnes ?) et vous commanderez avec les bons classificateurs de contenants.",
+            "Au restaurant à Taïwan, tu utiliseras des classificateurs à chaque commande. Le serveur te demandera 幾位？(jǐ wèi? — combien de personnes ?) et tu commanderas avec les bons classificateurs de contenants.",
         },
         {
           type: "example",
@@ -237,7 +237,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Au marché traditionnel (傳統市場), vous entendrez un classificateur spécial : 斤 (jīn). C'est l'unité de poids taïwanaise, qui vaut environ 600 grammes (pas 500g comme en Chine continentale). Quand le vendeur dit 一斤五十塊 (yì jīn wǔshí kuài), ça veut dire « 50 dollars taïwanais les 600g ».",
+            "Au marché traditionnel (傳統市場), tu entendras un classificateur spécial : 斤 (jīn). C'est l'unité de poids taïwanaise, qui vaut environ 600 grammes (pas 500g comme en Chine continentale). Quand le vendeur dit 一斤五十塊 (yì jīn wǔshí kuài), ça veut dire « 50 dollars taïwanais les 600g ».",
         },
         {
           type: "example",
@@ -263,7 +263,7 @@ export const unit06: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous ne connaissez pas le bon classificateur, utilisez 個 (gè). C'est le classificateur universel. Les Taïwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français — pas élégant mais fonctionnel. Avec le temps, vous remplacerez les 個 par les classificateurs corrects.",
+            "Quand tu ne connais pas le bon classificateur, utilise 個 (gè). C'est le classificateur universel. Les Taïwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français — pas élégant mais fonctionnel. Avec le temps, tu remplaceras les 個 par les classificateurs corrects.",
         },
       ],
     },
@@ -274,7 +274,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Les exercices suivants vous entraînent à choisir le bon classificateur. La méthode : visualisez l'objet, identifiez sa caractéristique dominante (forme, nature, contenant), puis sélectionnez le classificateur correspondant.",
+            "Les exercices suivants t'entraînent à choisir le bon classificateur. La méthode : visualise l'objet, identifie sa caractéristique dominante (forme, nature, contenant), puis sélectionne le classificateur correspondant.",
         },
         {
           type: "text",
@@ -319,7 +319,7 @@ export const unit06: CourseUnit = {
       "Au supermarché 全聯 (PX Mart) à Taipei. Tu fais tes courses et demandes de l'aide à un employé.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "請問，牛奶在哪裡？",
         romanization: "qǐngwèn, niúnǎi zài nǎlǐ?",
         french: "Excusez-moi, où est le lait ?",
@@ -331,7 +331,7 @@ export const unit06: CourseUnit = {
         french: "Là-bas. Vous en voulez combien de bouteilles ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "兩瓶牛奶，一瓶果汁。還有，我要一包米。",
         romanization: "liǎng píng niúnǎi, yì píng guǒzhī. háiyǒu, wǒ yào yì bāo mǐ.",
         french:
@@ -346,7 +346,7 @@ export const unit06: CourseUnit = {
           "D'accord. Vous avez besoin de combien de paires de baguettes ? Aujourd'hui c'est un acheté un offert.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "太好了！我要三雙。一共多少錢？",
         romanization: "tài hǎo le! wǒ yào sān shuāng. yígòng duōshǎo qián?",
         french: "Super ! J'en veux trois paires. Combien ça fait en tout ?",
@@ -367,7 +367,7 @@ export const unit06: CourseUnit = {
     "Les classificateurs catégorisent les objets par leur FORME ou NATURE — ce n'est pas arbitraire.",
     "Structure obligatoire : nombre + classificateur + nom. Jamais nombre + nom directement.",
     "條 = long/fin, 張 = plat, 隻 = animaux, 輛 = véhicules, 件 = vêtements/affaires, 本 = livres.",
-    "En cas de doute, utilisez 個 — c'est le classificateur universel, toujours compris.",
+    "En cas de doute, utilise 個 — c'est le classificateur universel, toujours compris.",
     "À Taïwan : 斤 (jīn ≈ 600g) au marché, 台 (tái) pour les machines, 杯 pour le bubble tea.",
   ],
 

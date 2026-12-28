@@ -18,7 +18,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "いくら est un mot interrogatif au même titre que どこ (où) ou 何 (quoi) : il occupe la place de l'information manquante dans la phrase, sans inversion ni auxiliaire. La question minimale est donc いくらですか, et elle suffit dès que l'objet est sous les yeux. Ajoutez これは devant pour désigner explicitement ce que vous montrez.",
+            "いくら est un mot interrogatif au même titre que どこ (où) ou 何 (quoi) : il occupe la place de l'information manquante dans la phrase, sans inversion ni auxiliaire. La question minimale est donc いくらですか, et elle suffit dès que l'objet est sous les yeux. Ajoute これは devant pour désigner explicitement ce que tu montres.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit17: CourseUnit = {
           romanization: "kore wa ikura desu ka.",
           translation: "Combien coûte ceci ?",
           content:
-            "は pose l'objet montré comme thème : « ceci, c'est combien ». Montrer du doigt en même temps est parfaitement normal en boutique. Si vous ne pouvez pas désigner l'objet, remplacez これ par son nom : このシャツはいくらですか。",
+            "は pose l'objet montré comme thème : « ceci, c'est combien ». Montrer du doigt en même temps est parfaitement normal en boutique. Si tu ne peux pas désigner l'objet, remplace これ par son nom : このシャツはいくらですか。",
         },
         {
           type: "example",
@@ -34,17 +34,17 @@ export const unit17: CourseUnit = {
           romanization: "zenbu de ikura desu ka.",
           translation: "Ça fait combien en tout ?",
           content:
-            "ぜんぶ = la totalité, et で délimite ici le cadre du calcul : « dans l'ensemble ». Phrase utile quand vous posez plusieurs articles sur le comptoir et que vous voulez le total avant de sortir votre portefeuille.",
+            "ぜんぶ = la totalité, et で délimite ici le cadre du calcul : « dans l'ensemble ». Phrase utile quand tu poses plusieurs articles sur le comptoir et que tu veux le total avant de sortir ton portefeuille.",
         },
         {
           type: "warning",
           content:
-            "N'utilisez pas どのくらい pour un prix. Cette expression sert aux durées, aux distances et aux quantités (« combien de temps », « à quelle distance »). Pour de l'argent, c'est いくら, sans exception.",
+            "N'utilise pas どのくらい pour un prix. Cette expression sert aux durées, aux distances et aux quantités (« combien de temps », « à quelle distance »). Pour de l'argent, c'est いくら, sans exception.",
         },
         {
           type: "tip",
           content:
-            "Les montants sont annoncés très vite et souvent avec になります : 千二百円になります。 Si vous n'attrapez pas le chiffre, もういちどおねがいします (encore une fois, s'il vous plaît) est la bonne réponse — et de toute façon le total s'affiche en gros sur l'écran de la caisse.",
+            "Les montants sont annoncés très vite et souvent avec になります : 千二百円になります。 Si tu n'attrapes pas le chiffre, もういちどおねがいします (encore une fois, s'il vous plaît) est la bonne réponse — et de toute façon le total s'affiche en gros sur l'écran de la caisse.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "La série générique est celle en つ : ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ. Elle s'arrête à neuf, puis vient とお (dix) et au-delà on passe à d'autres compteurs. Elle convient à presque tous les objets inanimés dont vous ignorez le compteur exact. Stratégie de débutant : utilisez つ partout jusqu'à neuf — c'est vague mais jamais fautif.",
+            "La série générique est celle en つ : ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ. Elle s'arrête à neuf, puis vient とお (dix) et au-delà on passe à d'autres compteurs. Elle convient à presque tous les objets inanimés dont tu ignores le compteur exact. Stratégie de débutant : utilise つ partout jusqu'à neuf — c'est vague mais jamais fautif.",
         },
         {
           type: "example",
@@ -68,7 +68,7 @@ export const unit17: CourseUnit = {
           romanization: "kore o futatsu kudasai.",
           translation: "Deux de ceux-ci, s'il vous plaît.",
           content:
-            "Notez l'ordre des mots : objet + を + nombre + verbe. Le nombre se place juste devant le verbe, et non devant le nom comme en français. On ne dit pas 二つこれをください : la quantité vient après ce qu'elle quantifie.",
+            "Note l'ordre des mots : objet + を + nombre + verbe. Le nombre se place juste devant le verbe, et non devant le nom comme en français. On ne dit pas 二つこれをください : la quantité vient après ce qu'elle quantifie.",
         },
         {
           type: "text",
@@ -115,7 +115,7 @@ export const unit17: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne dites pas あの人は高いです pour « cette personne est grande » : cela signifie qu'elle coûte cher. Pour la taille d'une personne, le japonais passe par 背が高い (せがたかい), littéralement « le dos est haut ». C'est une des erreurs les plus visibles chez les francophones.",
+            "Ne dis pas あの人は高いです pour « cette personne est grande » : cela signifie qu'elle coûte cher. Pour la taille d'une personne, le japonais passe par 背が高い (せがたかい), littéralement « le dos est haut ». C'est une des erreurs les plus visibles chez les francophones.",
         },
         {
           type: "example",
@@ -123,7 +123,7 @@ export const unit17: CourseUnit = {
           romanization: "motto ookii no wa arimasu ka.",
           translation: "Vous en avez un plus grand ?",
           content:
-            "Trois mécanismes en une phrase. もっと = davantage, placé devant l'adjectif. の remplace le nom déjà connu, exactement comme le « un » de « un plus grand ». ありますか demande l'existence en stock. Changez seulement l'adjectif : もっと小さいの、もっと安いの。",
+            "Trois mécanismes en une phrase. もっと = davantage, placé devant l'adjectif. の remplace le nom déjà connu, exactement comme le « un » de « un plus grand ». ありますか demande l'existence en stock. Change seulement l'adjectif : もっと小さいの、もっと安いの。",
         },
         {
           type: "text",
@@ -133,7 +133,7 @@ export const unit17: CourseUnit = {
         {
           type: "tip",
           content:
-            "Trois phrases couvrent 90 % d'un achat : これはいくらですか (le prix), もっと大きいのはありますか (une variante), これをください (je le prends). Apprenez-les comme des blocs, elles se réutilisent telles quelles dans tous les commerces.",
+            "Trois phrases couvrent 90 % d'un achat : これはいくらですか (le prix), もっと大きいのはありますか (une variante), これをください (je le prends). Apprends-les comme des blocs, elles se réutilisent telles quelles dans tous les commerces.",
         },
       ],
     },
@@ -149,22 +149,22 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "À la caisse, un petit plateau est posé devant vous : on y dépose ses billets et ses pièces au lieu de les tendre dans la main. La monnaie vous est souvent rendue de la même façon, comptée à voix haute devant vous. Le geste évite les pièces qui tombent, rend le comptage vérifiable, et maintient une distance polie — le tendre directement en main n'est pas une faute grave, mais cela se remarque.",
+            "À la caisse, un petit plateau est posé devant toi : on y dépose ses billets et ses pièces au lieu de les tendre dans la main. La monnaie t'est souvent rendue de la même façon, comptée à voix haute devant toi. Le geste évite les pièces qui tombent, rend le comptage vérifiable, et maintient une distance polie — le tendre directement en main n'est pas une faute grave, mais cela se remarque.",
         },
         {
           type: "text",
           content:
-            "Sur les étiquettes, deux mentions reviennent : 税込 (ぜいこみ, taxe comprise) et 税抜 (ぜいぬき, hors taxe). La taxe à la consommation est de 10 %, ramenée à 8 % sur l'alimentation à emporter. L'affichage du prix taxe comprise est obligatoire, mais beaucoup d'étiquettes montrent les deux chiffres, le prix hors taxe en gros caractères et le prix réel en petit. Prenez le réflexe de chercher le nombre marqué 税込.",
+            "Sur les étiquettes, deux mentions reviennent : 税込 (ぜいこみ, taxe comprise) et 税抜 (ぜいぬき, hors taxe). La taxe à la consommation est de 10 %, ramenée à 8 % sur l'alimentation à emporter. L'affichage du prix taxe comprise est obligatoire, mais beaucoup d'étiquettes montrent les deux chiffres, le prix hors taxe en gros caractères et le prix réel en petit. Prends le réflexe de chercher le nombre marqué 税込.",
         },
         {
           type: "text",
           content:
-            "L'emballage est systématique et rapide : articles fragiles enveloppés, produits chauds et froids séparés, adhésif posé sur le sac. On vous demandera 袋はいりますか (ふくろはいりますか, voulez-vous un sac ?) — les sacs plastique sont payants depuis 2020, quelques yens pièce. Autre question fréquente au konbini : おはしはおつけしますか (faut-il joindre des baguettes ?).",
+            "L'emballage est systématique et rapide : articles fragiles enveloppés, produits chauds et froids séparés, adhésif posé sur le sac. On te demandera 袋はいりますか (ふくろはいりますか, voulez-vous un sac ?) — les sacs plastique sont payants depuis 2020, quelques yens pièce. Autre question fréquente au konbini : おはしはおつけしますか (faut-il joindre des baguettes ?).",
         },
         {
           type: "warning",
           content:
-            "Pour refuser, いりません (je n'en ai pas besoin) est sans ambiguïté. だいじょうぶです s'emploie couramment dans le même sens, mais reste flou : littéralement « ça ira », il s'entend parfois comme un accord. Si vous ne voulez vraiment pas de sac, dites いりません.",
+            "Pour refuser, いりません (je n'en ai pas besoin) est sans ambiguïté. だいじょうぶです s'emploie couramment dans le même sens, mais reste flou : littéralement « ça ira », il s'entend parfois comme un accord. Si tu ne veux vraiment pas de sac, dis いりません.",
         },
         {
           type: "tip",
@@ -180,7 +180,7 @@ export const unit17: CourseUnit = {
       "Dans une boutique de vêtements, tu as repéré un T-shirt sur un présentateur mais il te paraît petit.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、これはいくらですか。",
         romanization: "sumimasen, kore wa ikura desu ka.",
         french: "Excusez-moi, combien coûte ceci ?",
@@ -192,7 +192,7 @@ export const unit17: CourseUnit = {
         french: "Deux mille yens.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "もっと大きいのはありますか。",
         romanization: "motto ookii no wa arimasu ka.",
         french: "Vous en avez un plus grand ?",
@@ -205,7 +205,7 @@ export const unit17: CourseUnit = {
         french: "Oui, celui-ci.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "じゃあ、それを一枚ください。",
         romanization: "jaa, sore o ichimai kudasai.",
         french: "Alors je prends celui-là.",

@@ -18,7 +18,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan possède un réseau de transports en commun excellent, surtout autour de Taipei. Voici les principaux moyens de transport que vous utiliserez au quotidien.",
+            "Taïwan possède un réseau de transports en commun excellent, surtout autour de Taipei. Voici les principaux moyens de transport que tu utiliseras au quotidien.",
         },
         {
           type: "example",
@@ -56,17 +56,17 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les taxis taïwanais sont très sûrs. Les chauffeurs utilisent le compteur sans essayer de vous arnaquer. Si vous ne parlez pas chinois, montrez l'adresse en caractères sur votre téléphone : ils comprendront immédiatement.",
+            "Les taxis taïwanais sont très sûrs. Les chauffeurs utilisent le compteur sans essayer de t'arnaquer. Si tu ne parles pas chinois, montre l'adresse en caractères sur ton téléphone : ils comprendront immédiatement.",
         },
         {
           type: "text",
           content:
-            "Taïwan a l'un des meilleurs systèmes de transport public d'Asie. Voici le guide complet :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Deux règles essentielles :\n1. Le paiement varie : certains bus, on paie en MONTANT (上車付費), d'autres en DESCENDANT (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demandez au chauffeur 上車刷嗎？(je bipe en montant ?) La règle d'or : bipez votre EasyCard en montant ET en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuyez sur le bouton rouge 下車鈴 (sonnette de descente) AVANT votre arrêt. Les arrêts sont annoncés en mandarin, taïwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut LEVER LA MAIN quand vous le voyez arriver. Ce n'est pas comme en France — si vous ne faites pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1.25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais — montrez l'adresse en caractères sur votre téléphone. Uber existe aussi (叫Uber). LINE TAXI est très populaire (intégré à l'app LINE). Appelez le chauffeur 師傅 (shīfu, « maître ») — c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taïwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1,490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réservez sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert TOUTE l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prenez le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
+            "Taïwan a l'un des meilleurs systèmes de transport public d'Asie. Voici le guide complet :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Deux règles essentielles :\n1. Le paiement varie : certains bus, on paie en MONTANT (上車付費), d'autres en DESCENDANT (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demande au chauffeur 上車刷嗎？(je bipe en montant ?) La règle d'or : bipe ton EasyCard en montant ET en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuie sur le bouton rouge 下車鈴 (sonnette de descente) AVANT ton arrêt. Les arrêts sont annoncés en mandarin, taïwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut LEVER LA MAIN quand tu le vois arriver. Ce n'est pas comme en France — si tu ne fais pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1.25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais — montre l'adresse en caractères sur ton téléphone. Uber existe aussi (叫Uber). LINE TAXI est très populaire (intégré à l'app LINE). Appelle le chauffeur 師傅 (shīfu, « maître ») — c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taïwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1,490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réserve sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert TOUTE l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prends le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
         },
         {
           type: "tip",
           content:
-            "La 悠遊卡 (EasyCard) est votre meilleur investissement à Taïwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), tout convenience store (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que vous chargez\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de convenience stores, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), convenience stores, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscrivez votre EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : gardez toujours au moins 100 NT$ sur votre carte pour les urgences transport",
+            "La 悠遊卡 (EasyCard) est ton meilleur investissement à Taïwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), tout convenience store (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que tu charges\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de convenience stores, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), convenience stores, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscris ton EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : garde toujours au moins 100 NT$ sur ta carte pour les urgences transport",
         },
         {
           type: "text",
@@ -76,7 +76,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Le scooter est le roi de la route à Taïwan — 14 millions de scooters pour 23 millions d'habitants. Pour un étranger, les options sans permis taïwanais : les scooters électriques en libre-service GoShare (by Gogoro) et iRent (~2,5 NT$/minute, inscription via l'app avec permis international). Pour une location longue durée : ~2,000-3,000 NT$/mois dans les boutiques près des gares ou quartiers étudiants. La règle la plus déroutante pour un Européen : le virage à gauche en deux temps (兩段式左轉 liǎng duàn shì zuǒ zhuǎn, « hook turn »). Sur les grands boulevards, les scooters ne tournent PAS à gauche directement — ils avancent jusqu'au coin, pivotent de 90°, et attendent le feu vert perpendiculaire. Le casque est obligatoire (amende 500 NT$). Si vous n'êtes pas à l'aise, le combo MRT + bus + YouBike + taxi couvre 95% des besoins en ville.",
+            "Le scooter est le roi de la route à Taïwan — 14 millions de scooters pour 23 millions d'habitants. Pour un étranger, les options sans permis taïwanais : les scooters électriques en libre-service GoShare (by Gogoro) et iRent (~2,5 NT$/minute, inscription via l'app avec permis international). Pour une location longue durée : ~2,000-3,000 NT$/mois dans les boutiques près des gares ou quartiers étudiants. La règle la plus déroutante pour un Européen : le virage à gauche en deux temps (兩段式左轉 liǎng duàn shì zuǒ zhuǎn, « hook turn »). Sur les grands boulevards, les scooters ne tournent PAS à gauche directement — ils avancent jusqu'au coin, pivotent de 90°, et attendent le feu vert perpendiculaire. Le casque est obligatoire (amende 500 NT$). Si tu n'es pas à l'aise, le combo MRT + bus + YouBike + taxi couvre 95% des besoins en ville.",
         },
         {
           type: "tip",
@@ -86,7 +86,7 @@ export const unit11: CourseUnit = {
         {
           type: "warning",
           content:
-            "Pièges courants des transports à Taïwan :\n- **Le bus qui ne s'arrête pas** : à Taïwan, les bus ne s'arrêtent PAS automatiquement à chaque arrêt. Vous devez LEVER LA MAIN quand le bus arrive pour qu'il s'arrête. Si personne ne lève la main et personne ne sonne pour descendre, le bus passe sans s'arrêter.\n- **La direction du MRT** : vérifiez le terminus affiché sur le quai. 'Direction 淡水' = vous allez vers le nord. Les Taïwanais utilisent le nom du terminus, pas 'nord/sud'.\n- **Les heures de pointe** : 7h30-9h30 et 17h-19h30. Le MRT est BONDÉ. Laissez sortir les gens avant d'entrer (c'est la règle stricte).\n- **Le dernier MRT** : vers minuit. Après ça, taxi ou bus de nuit (路線通宵 ou 夜間公車).",
+            "Pièges courants des transports à Taïwan :\n- **Le bus qui ne s'arrête pas** : à Taïwan, les bus ne s'arrêtent PAS automatiquement à chaque arrêt. Tu dois LEVER LA MAIN quand le bus arrive pour qu'il s'arrête. Si personne ne lève la main et personne ne sonne pour descendre, le bus passe sans s'arrêter.\n- **La direction du MRT** : vérifie le terminus affiché sur le quai. 'Direction 淡水' = tu vas vers le nord. Les Taïwanais utilisent le nom du terminus, pas 'nord/sud'.\n- **Les heures de pointe** : 7h30-9h30 et 17h-19h30. Le MRT est BONDÉ. Laisse sortir les gens avant d'entrer (c'est la règle stricte).\n- **Le dernier MRT** : vers minuit. Après ça, taxi ou bus de nuit (路線通宵 ou 夜間公車).",
         },
       ],
     },
@@ -97,7 +97,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La structure de base pour dire où vous allez : 我要去 + lieu (wǒ yào qù + lieu) = « Je veux aller à... ». 去 (qù) signifie « aller » et c'est le verbe de déplacement le plus important.",
+            "La structure de base pour dire où tu vas : 我要去 + lieu (wǒ yào qù + lieu) = « Je veux aller à... ». 去 (qù) signifie « aller » et c'est le verbe de déplacement le plus important.",
         },
         {
           type: "example",
@@ -109,14 +109,14 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour dire quel transport vous prenez, utilisez 坐 (zuò, prendre/s'asseoir dans) + moyen de transport.",
+            "Pour dire quel transport tu prends, utilise 坐 (zuò, prendre/s'asseoir dans) + moyen de transport.",
         },
         {
           type: "example",
           native: "我坐捷運去",
           romanization: "wǒ zuò jiéyùn qù",
           translation: "J'y vais en MRT",
-          content: "坐 + transport + 去 : la structure pour indiquer comment vous vous déplacez.",
+          content: "坐 + transport + 去 : la structure pour indiquer comment tu te déplaces.",
         },
         {
           type: "example",
@@ -147,7 +147,7 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans le bus, appuyez sur le bouton rouge 下車 (xià chē) un arrêt avant le vôtre pour signaler que vous descendez. Le bus ne s'arrête pas automatiquement à chaque arrêt.",
+            "Dans le bus, appuie sur le bouton rouge 下車 (xià chē) un arrêt avant le tien pour signaler que tu descends. Le bus ne s'arrête pas automatiquement à chaque arrêt.",
         },
       ],
     },
@@ -163,21 +163,21 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous pouvez acheter une 悠遊卡 dans n'importe quelle station de MRT ou convenience store pour 100 NT$ (non remboursable). Il existe des versions collector avec des designs mignons (personnages de dessins animés, Hello Kitty, etc.) qui sont très populaires.",
+            "Tu peux acheter une 悠遊卡 dans n'importe quelle station de MRT ou convenience store pour 100 NT$ (non remboursable). Il existe des versions collector avec des designs mignons (personnages de dessins animés, Hello Kitty, etc.) qui sont très populaires.",
         },
         {
           type: "example",
           native: "我要加值",
           romanization: "wǒ yào jiāzhí",
           translation: "Je veux recharger (ma carte)",
-          content: "加值 (jiāzhí) = recharger. Vous pouvez recharger aux bornes du MRT ou au comptoir des convenience stores.",
+          content: "加值 (jiāzhí) = recharger. Tu peux recharger aux bornes du MRT ou au comptoir des convenience stores.",
         },
         {
           type: "example",
           native: "可以加值五百嗎？",
           romanization: "kěyǐ jiāzhí wǔbǎi ma?",
           translation: "Je peux recharger 500 (NT$) ?",
-          content: "Au comptoir du 7-Eleven, donnez votre carte et dites le montant.",
+          content: "Au comptoir du 7-Eleven, donne ta carte et dis le montant.",
         },
         {
           type: "text",
@@ -187,7 +187,7 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce : dans le MRT, la 悠遊卡 vous fait économiser par rapport aux tickets individuels. En bus, vous bénéficiez aussi de correspondances gratuites MRT-bus dans un délai d'une heure.",
+            "Astuce : dans le MRT, la 悠遊卡 te fait économiser par rapport aux tickets individuels. En bus, tu bénéficies aussi de correspondances gratuites MRT-bus dans un délai d'une heure.",
         },
       ],
     },
@@ -198,7 +198,7 @@ export const unit11: CourseUnit = {
       "Tu prends le MRT pour aller à Taipei 101, puis tu attrapes un taxi pour rentrer.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "請問，去台北一零一要坐哪一線？",
         romanization: "qǐngwèn, qù Táiběi yī líng yī yào zuò nǎ yī xiàn?",
         french: "Excusez-moi, pour aller à Taipei 101, quelle ligne je prends ?",
@@ -210,7 +210,7 @@ export const unit11: CourseUnit = {
         french: "Tu prends la ligne rouge jusqu'à la station Taipei 101.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "要轉線嗎？",
         romanization: "yào zhuǎn xiàn ma?",
         french: "Il faut changer de ligne ?",
@@ -223,7 +223,7 @@ export const unit11: CourseUnit = {
         note: "不用 (bùyòng) = pas besoin. 直接 (zhíjiē) = directement.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "謝謝！（後來坐計程車）師傅，我要去西門町。",
         romanization: "xièxiè! (hòulái zuò jìchéngchē) shīfu, wǒ yào qù Xīméndīng.",
         french: "Merci ! (plus tard, dans un taxi) Monsieur, je veux aller à Ximending.",

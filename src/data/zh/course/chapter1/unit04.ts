@@ -43,17 +43,17 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, les gens donnent souvent un nom anglais ou un surnom en plus de leur nom chinois. Ne soyez pas surpris si quelqu'un vous dit « 我叫 Kevin » — c'est très courant. Vous pouvez aussi vous choisir un nom chinois, les Taïwanais adorent ça !",
+            "À Taïwan, les gens donnent souvent un nom anglais ou un surnom en plus de leur nom chinois. Ne sois pas surpris si quelqu'un te dit « 我叫 Kevin » — c'est très courant. Tu peux aussi te choisir un nom chinois, les Taïwanais adorent ça !",
         },
         {
           type: "warning",
           content:
-            "你好 (nǐ hǎo) est un salut neutre et assez formel. Les Taïwanais ne l'utilisent presque jamais entre eux au quotidien. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à « hi ») ou 欸 (èi), ou simplement un sourire et un hochement de tête. 你好 est réservé aux premières rencontres et aux situations formelles. En tant que débutant, utilisez-le — c'est toujours correct. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
+            "你好 (nǐ hǎo) est un salut neutre et assez formel. Les Taïwanais ne l'utilisent presque jamais entre eux au quotidien. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à « hi ») ou 欸 (èi), ou simplement un sourire et un hochement de tête. 你好 est réservé aux premières rencontres et aux situations formelles. En tant que débutant, utilise-le — c'est toujours correct. Mais sache que quand tu progresseras, tu l'utiliseras de moins en moins.",
         },
         {
           type: "warning",
           content:
-            "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. La façon courante de « saluer » est de commenter ce que fait la personne : 你要去哪裡？(Tu vas où ?) ou 吃飽了嗎？(Tu as mangé ?). Ces questions ne demandent pas de réponse précise — ce sont des formules sociales.",
+            "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Si quelqu'un te dit 你好嗎？, c'est généralement parce qu'il sait que tu as été malade ou que tu traverses une période difficile. La façon courante de « saluer » est de commenter ce que fait la personne : 你要去哪裡？(Tu vas où ?) ou 吃飽了嗎？(Tu as mangé ?). Ces questions ne demandent pas de réponse précise — ce sont des formules sociales.",
         },
         {
           type: "text",
@@ -63,12 +63,12 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "Presque tous les Taïwanais de moins de 40 ans ont un **nom anglais** (English name) qu'ils utilisent avec les étrangers. C'est une tradition qui vient de l'école primaire où le professeur d'anglais donne un nom anglais à chaque élève. Certains choisissent des noms classiques (David, Amy), d'autres des noms créatifs (Rainbow, Apple, Fish). Ne soyez pas surpris et ne vous moquez pas — c'est culturellement important. Vous pouvez aussi choisir un nom chinois : demandez à un ami taïwanais de vous en choisir un, c'est un beau geste d'intégration.",
+            "Presque tous les Taïwanais de moins de 40 ans ont un **nom anglais** (English name) qu'ils utilisent avec les étrangers. C'est une tradition qui vient de l'école primaire où le professeur d'anglais donne un nom anglais à chaque élève. Certains choisissent des noms classiques (David, Amy), d'autres des noms créatifs (Rainbow, Apple, Fish). Ne sois pas surpris et ne te moque pas — c'est culturellement important. Tu peux aussi choisir un nom chinois : demande à un ami taïwanais de t'en choisir un, c'est un beau geste d'intégration.",
         },
         {
           type: "warning",
           content:
-            "À Taïwan, l'âge détermine le niveau de respect. C'est POURQUOI la question 你幾歲？(quel âge as-tu ?) n'est pas indiscrète — c'est une nécessité sociale pour savoir comment s'adresser à quelqu'un. Quelqu'un de plus âgé = 哥哥/姐姐 (grand frère/grande sœur, même si ce n'est pas votre famille). Quelqu'un de plus jeune = 弟弟/妹妹 (petit frère/petite sœur). Au travail, on ajoute 學長/學姐 pour les anciens. Ne JAMAIS appeler quelqu'un de plus âgé par son prénom sans titre — c'est comme dire 'tu' au lieu de 'vous' à votre patron en France, mais en pire.",
+            "À Taïwan, l'âge détermine le niveau de respect. C'est POURQUOI la question 你幾歲？(quel âge as-tu ?) n'est pas indiscrète — c'est une nécessité sociale pour savoir comment s'adresser à quelqu'un. Quelqu'un de plus âgé = 哥哥/姐姐 (grand frère/grande sœur, même si ce n'est pas ta famille). Quelqu'un de plus jeune = 弟弟/妹妹 (petit frère/petite sœur). Au travail, on ajoute 學長/學姐 pour les anciens. Ne JAMAIS appeler quelqu'un de plus âgé par son prénom sans titre — c'est comme dire 'tu' au lieu de 'vous' à ton patron en France, mais en pire.",
         },
       ],
     },
@@ -79,7 +79,7 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le script pas à pas de votre toute première interaction en mandarin à Taïwan, expliqué mot par mot. L'objectif n'est pas la perfection — c'est d'oser et de communiquer.",
+            "Voici le script pas à pas de ta toute première interaction en mandarin à Taïwan, expliqué mot par mot. L'objectif n'est pas la perfection — c'est d'oser et de communiquer.",
         },
         {
           type: "example",
@@ -93,12 +93,12 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "呢 (ne) est une particule magique qui renvoie la question précédente à l'interlocuteur sans avoir à la reformuler. Si quelqu'un vous demande 你叫什麼名字？et que vous répondez puis ajoutez 你呢？, cela équivaut à « et toi, comment t'appelles-tu ? ». C'est un raccourci conversationnel extrêmement pratique.",
+            "呢 (ne) est une particule magique qui renvoie la question précédente à l'interlocuteur sans avoir à la reformuler. Si quelqu'un te demande 你叫什麼名字？et que tu réponds puis ajoutes 你呢？, cela équivaut à « et toi, comment t'appelles-tu ? ». C'est un raccourci conversationnel extrêmement pratique.",
         },
         {
           type: "tip",
           content:
-            "N'ayez pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
+            "N'aie pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Tu affineras avec le temps.",
         },
       ],
     },
@@ -185,7 +185,7 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce sociale : après vous être présenté, proposez d'échanger vos LINE (l'application de messagerie n°1 à Taïwan, pas WhatsApp). Dire « 我們加 LINE 好嗎？» (wǒmen jiā LINE hǎo ma? — On s'ajoute sur LINE ?) est la façon standard de garder contact.",
+            "Astuce sociale : après t'être présenté, propose d'échanger tes LINE (l'application de messagerie n°1 à Taïwan, pas WhatsApp). Dire « 我們加 LINE 好嗎？» (wǒmen jiā LINE hǎo ma? — On s'ajoute sur LINE ?) est la façon standard de garder contact.",
         },
         {
           type: "text",
@@ -195,17 +195,17 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Les cartes de visite (名片 míngpiàn) sont encore très utilisées dans le contexte professionnel. On les donne et reçoit à deux mains, en les regardant avec attention. Ne glissez jamais une carte dans votre poche arrière — c'est considéré comme irrespectueux.",
+            "Les cartes de visite (名片 míngpiàn) sont encore très utilisées dans le contexte professionnel. On les donne et reçoit à deux mains, en les regardant avec attention. Ne glisse jamais une carte dans ta poche arrière — c'est considéré comme irrespectueux.",
         },
         {
           type: "text",
           content:
-            "Si quelqu'un vous donne sa carte de visite (名片 míngpiàn) à Taïwan, il y a un protocole strict :\n- Recevez-la avec LES DEUX MAINS (pas une seule main, c'est irrespectueux)\n- Lisez-la attentivement pendant quelques secondes (ne la mettez pas directement dans votre poche)\n- Si vous êtes assis, posez-la devant vous sur la table pendant la conversation\n- Ne JAMAIS écrire dessus ou la plier\n- Ne JAMAIS la mettre dans votre poche arrière (vous vous asseyez sur la personne symboliquement)\nCe rituel vient de la culture confucéenne du respect. La carte représente la personne.",
+            "Si quelqu'un te donne sa carte de visite (名片 míngpiàn) à Taïwan, il y a un protocole strict :\n- Reçois-la avec LES DEUX MAINS (pas une seule main, c'est irrespectueux)\n- Lis-la attentivement pendant quelques secondes (ne la mets pas directement dans ta poche)\n- Si tu es assis, pose-la devant toi sur la table pendant la conversation\n- Ne JAMAIS écrire dessus ou la plier\n- Ne JAMAIS la mettre dans ta poche arrière (tu t'assieds sur la personne symboliquement)\nCe rituel vient de la culture confucéenne du respect. La carte représente la personne.",
         },
         {
           type: "text",
           content:
-            "Une présentation typique entre Taïwanais suit ce schéma :\n1. Bonjour + nom complet + d'où je viens : 你好，我叫陳美玲，我是台北人。\n2. Ce que je fais (profession OU école) : 我在大學教英文。(J'enseigne l'anglais à l'université)\n3. Âge (souvent demandé rapidement) : 你幾歲？/ 你哪一年的？(tu es de quelle année ?)\n4. Échange de LINE (pas de numéro de téléphone !) : 加個LINE吧！(Ajoutons-nous sur LINE !)\n\nPour un étranger, on vous demandera en plus : 你從哪裡來？(d'où viens-tu ?), 你來台灣多久了？(depuis combien de temps es-tu à Taïwan ?), 你為什麼來台灣？(pourquoi Taïwan ?).",
+            "Une présentation typique entre Taïwanais suit ce schéma :\n1. Bonjour + nom complet + d'où je viens : 你好，我叫陳美玲，我是台北人。\n2. Ce que je fais (profession OU école) : 我在大學教英文。(J'enseigne l'anglais à l'université)\n3. Âge (souvent demandé rapidement) : 你幾歲？/ 你哪一年的？(tu es de quelle année ?)\n4. Échange de LINE (pas de numéro de téléphone !) : 加個LINE吧！(Ajoutons-nous sur LINE !)\n\nPour un étranger, on te demandera en plus : 你從哪裡來？(d'où viens-tu ?), 你來台灣多久了？(depuis combien de temps es-tu à Taïwan ?), 你為什麼來台灣？(pourquoi Taïwan ?).",
         },
       ],
     },
@@ -222,7 +222,7 @@ export const unit04: CourseUnit = {
         french: "Salut ! Tu es le nouveau coloc ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "是，我是。我叫 Julian，很高興認識你！",
         romanization: "shì, wǒ shì. wǒ jiào Julian, hěn gāoxìng rènshì nǐ!",
         french: "Oui, c'est moi. Je m'appelle Julian, enchanté !",
@@ -234,7 +234,7 @@ export const unit04: CourseUnit = {
         french: "Je m'appelle Xiao Mei. Tu viens d'où ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "我是法國人。你呢？",
         romanization: "wǒ shì Fǎguó rén. nǐ ne?",
         french: "Je suis français. Et toi ?",
@@ -247,7 +247,7 @@ export const unit04: CourseUnit = {
         french: "Je suis taïwanaise. Tu fais quoi comme travail ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "我是學生。你也是學生嗎？",
         romanization: "wǒ shì xuéshēng. nǐ yě shì xuéshēng ma?",
         french: "Je suis étudiant. Tu es étudiante aussi ?",

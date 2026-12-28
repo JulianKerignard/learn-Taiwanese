@@ -18,7 +18,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand on fait connaissance à Taïwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On vous demandera depuis combien de temps vous êtes là, pourquoi vous êtes venu, comment vous trouvez le pays. Voici les structures essentielles pour y répondre.",
+            "Quand on fait connaissance à Taïwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On te demandera depuis combien de temps tu es là, pourquoi tu es venu, comment tu trouves le pays. Voici les structures essentielles pour y répondre.",
         },
         {
           type: "text",
@@ -37,7 +37,7 @@ export const unit18: CourseUnit = {
           native: "我來了三個月了",
           romanization: "wǒ lái le sān ge yuè le",
           translation: "Ça fait trois mois que je suis là",
-          content: "Notez les deux 了 : le premier après 來 (action accomplie), le deuxième en fin de phrase (situation qui continue).",
+          content: "Note les deux 了 : le premier après 來 (action accomplie), le deuxième en fin de phrase (situation qui continue).",
         },
         {
           type: "text",
@@ -101,7 +101,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Activités courantes : 看電影 (kàn diànyǐng, regarder un film), 聽音樂 (tīng yīnyuè, écouter de la musique), 運動 (yùndòng, faire du sport). Remarquez la simplicité : 看 (regarder) + 電影 (film), 聽 (écouter) + 音樂 (musique).",
+            "Activités courantes : 看電影 (kàn diànyǐng, regarder un film), 聽音樂 (tīng yīnyuè, écouter de la musique), 運動 (yùndòng, faire du sport). Remarque la simplicité : 看 (regarder) + 電影 (film), 聽 (écouter) + 音樂 (musique).",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit18: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les Taïwanais adorent demander vos hobbies. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture) — mentionner la nourriture est toujours un succès, 旅行 (voyager), et 看劇 (kàn jù, regarder des séries). Si vous dites 我喜歡吃 (j'aime manger), vous êtes instantanément ami avec tout le monde.",
+            "Les Taïwanais adorent demander tes hobbies. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture) — mentionner la nourriture est toujours un succès, 旅行 (voyager), et 看劇 (kàn jù, regarder des séries). Si tu dis 我喜歡吃 (j'aime manger), tu es instantanément ami avec tout le monde.",
         },
       ],
     },
@@ -143,7 +143,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Préparez-vous : les Taïwanais posent des questions qui seraient jugées très personnelles en France. Votre âge, votre salaire, si vous avez un(e) copain/copine, pourquoi vous n'êtes pas marié... Tout cela est considéré comme normal et amical. Ce n'est pas de l'indiscrétion, c'est de l'intérêt sincère.",
+            "Prépare-toi : les Taïwanais posent des questions qui seraient jugées très personnelles en France. Ton âge, ton salaire, si tu as un(e) copain/copine, pourquoi tu n'es pas marié... Tout cela est considéré comme normal et amical. Ce n'est pas de l'indiscrétion, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
@@ -162,12 +162,12 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Ne vous vexez pas, et ne mentez pas non plus (ça se retourne contre vous). Si vous ne voulez pas répondre, souriez et détournez avec humour : 秘密 (mìmì, c'est un secret !) ou changez de sujet.",
+            "Ne te vexe pas, et ne mens pas non plus (ça se retourne contre toi). Si tu ne veux pas répondre, souris et détourne avec humour : 秘密 (mìmì, c'est un secret !) ou change de sujet.",
         },
         {
           type: "text",
           content:
-            "Le 語言交換 (yǔyán jiāohuàn, language exchange) est un excellent moyen de faire connaissance à Taïwan. Le concept : vous pratiquez le chinois avec un Taïwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
+            "Le 語言交換 (yǔyán jiāohuàn, language exchange) est un excellent moyen de faire connaissance à Taïwan. Le concept : tu pratiques le chinois avec un Taïwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
         },
         {
           type: "example",
@@ -179,27 +179,27 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "吃飯了嗎？(chīfàn le ma?, tu as mangé ?) est la version taïwanaise de « ça va ? ». Ne soyez pas étonné si un collègue ou un voisin vous salue ainsi. Répondez 吃了 (oui) ou 還沒 (pas encore) et la conversation enchaîne naturellement.",
+            "吃飯了嗎？(chīfàn le ma?, tu as mangé ?) est la version taïwanaise de « ça va ? ». Ne sois pas étonné si un collègue ou un voisin te salue ainsi. Réponds 吃了 (oui) ou 還沒 (pas encore) et la conversation enchaîne naturellement.",
         },
         {
           type: "comparison",
           content:
-            "En France, demander l'âge ou le salaire de quelqu'un qu'on vient de rencontrer est impoli. À Taïwan, c'est la norme. L'âge détermine la politesse (vouvoiement en quelque sorte : 你 vs les termes de respect). Le salaire est un sujet de conversation comme un autre. Adaptez-vous : ce qui compte, c'est de rester naturel et ouvert.",
+            "En France, demander l'âge ou le salaire de quelqu'un qu'on vient de rencontrer est impoli. À Taïwan, c'est la norme. L'âge détermine la politesse (vouvoiement en quelque sorte : 你 vs les termes de respect). Le salaire est un sujet de conversation comme un autre. Adapte-toi : ce qui compte, c'est de rester naturel et ouvert.",
         },
         {
           type: "text",
           content:
-            "À Taïwan, les questions personnelles sont NORMALES et pas considérées comme indiscrètes. On vous demandera votre âge (幾歲), si vous avez un(e) petit(e) ami(e) (有沒有男/女朋友), combien vous gagnez (薪水多少), et pourquoi vous n'êtes pas marié(e). Ne soyez pas offensé — c'est de la curiosité bienveillante. Répondez avec le sourire ou esquivez poliment (秘密 mìmì = c'est un secret).",
+            "À Taïwan, les questions personnelles sont NORMALES et pas considérées comme indiscrètes. On te demandera ton âge (幾歲), si tu as un(e) petit(e) ami(e) (有沒有男/女朋友), combien tu gagnes (薪水多少), et pourquoi tu n'es pas marié(e). Ne sois pas offensé — c'est de la curiosité bienveillante. Réponds avec le sourire ou esquive poliment (秘密 mìmì = c'est un secret).",
         },
         {
           type: "text",
           content:
-            "Le 語言交換 (language exchange) est LA méthode #1 pour se faire des amis à Taïwan. Comment ça marche : vous trouvez un(e) Taïwanais(e) qui veut pratiquer le français (ou l'anglais), vous vous retrouvez dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne vous laissez pas piéger dans le 'tout en anglais' — insistez sur le 50/50.",
+            "Le 語言交換 (language exchange) est LA méthode #1 pour se faire des amis à Taïwan. Comment ça marche : tu trouves un(e) Taïwanais(e) qui veut pratiquer le français (ou l'anglais), tu te retrouves dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne te laisse pas piéger dans le 'tout en anglais' — insiste sur le 50/50.",
         },
         {
           type: "text",
           content:
-            "Inviter et être invité à Taïwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite PAIE pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, acceptez gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le weekend).",
+            "Inviter et être invité à Taïwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite PAIE pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, accepte gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le weekend).",
         },
       ],
     },

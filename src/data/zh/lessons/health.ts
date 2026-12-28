@@ -14,7 +14,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le système distingue deux types d'établissements : les 診所 (zhěnsuǒ, cliniques) et les 醫院 (yīyuàn, hôpitaux). Les 診所 sont de petites cliniques de quartier, souvent spécialisées (médecine générale, dermatologie, ORL, dentaire, etc.). C'est là que vous irez pour les problèmes courants : rhume, grippe, douleurs, allergies, vaccins. Pas besoin de rendez-vous — vous vous présentez, vous prenez un numéro (掛號, guàhào), vous attendez, et vous voyez le médecin en 10-30 minutes. Les 醫院 sont les hôpitaux pour les cas sérieux : chirurgie, examens approfondis, urgences. Les grands hôpitaux comme 台大醫院 (NTU Hospital), 長庚 (Chang Gung) ou 榮總 (Veterans General Hospital) sont d'excellent niveau.",
+          "Le système distingue deux types d'établissements : les 診所 (zhěnsuǒ, cliniques) et les 醫院 (yīyuàn, hôpitaux). Les 診所 sont de petites cliniques de quartier, souvent spécialisées (médecine générale, dermatologie, ORL, dentaire, etc.). C'est là que tu iras pour les problèmes courants : rhume, grippe, douleurs, allergies, vaccins. Pas besoin de rendez-vous — tu te présentes, tu prends un numéro (掛號, guàhào), tu attends, et tu vois le médecin en 10-30 minutes. Les 醫院 sont les hôpitaux pour les cas sérieux : chirurgie, examens approfondis, urgences. Les grands hôpitaux comme 台大醫院 (NTU Hospital), 長庚 (Chang Gung) ou 榮總 (Veterans General Hospital) sont d'excellent niveau.",
       },
       {
         type: "example",
@@ -26,17 +26,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les pharmacies (藥局, yàojú) à Taïwan sont partout et facilement identifiables par leur croix verte. Contrairement à la France, beaucoup de médicaments sont disponibles sans ordonnance (成藥, chéngyào), y compris certains antibiotiques légers et anti-inflammatoires. Le pharmacien (藥師, yàoshī) est une ressource précieuse : il peut vous conseiller pour des problèmes mineurs sans avoir à consulter un médecin. Les chaînes comme 大樹藥局 (Dashu) ou 屈臣氏 (Watsons) sont omniprésentes. Si le médecin vous prescrit des médicaments, ceux-ci sont généralement préparés et distribués directement à la clinique — pas besoin de faire un détour à la pharmacie.",
+          "Les pharmacies (藥局, yàojú) à Taïwan sont partout et facilement identifiables par leur croix verte. Contrairement à la France, beaucoup de médicaments sont disponibles sans ordonnance (成藥, chéngyào), y compris certains antibiotiques légers et anti-inflammatoires. Le pharmacien (藥師, yàoshī) est une ressource précieuse : il peut te conseiller pour des problèmes mineurs sans avoir à consulter un médecin. Les chaînes comme 大樹藥局 (Dashu) ou 屈臣氏 (Watsons) sont omniprésentes. Si le médecin te prescrit des médicaments, ceux-ci sont généralement préparés et distribués directement à la clinique — pas besoin de faire un détour à la pharmacie.",
       },
       {
         type: "comparison",
         content:
-          "Coûts avec le NHI (approximatifs) : consultation en clinique 150-300 NT$ (4-8€), consultation spécialiste 200-400 NT$ (5-10€), urgences 450-750 NT$ (12-20€), hospitalisation (une nuit, chambre partagée) 300-600 NT$ (8-15€), médicaments prescrits inclus dans la consultation ou 50-200 NT$ supplémentaires. Sans le NHI : multipliez par 3-5. Le NHI est financé par des cotisations mensuelles de 750-1,500 NT$ selon le revenu.",
+          "Coûts avec le NHI (approximatifs) : consultation en clinique 150-300 NT$ (4-8€), consultation spécialiste 200-400 NT$ (5-10€), urgences 450-750 NT$ (12-20€), hospitalisation (une nuit, chambre partagée) 300-600 NT$ (8-15€), médicaments prescrits inclus dans la consultation ou 50-200 NT$ supplémentaires. Sans le NHI : multiplie par 3-5. Le NHI est financé par des cotisations mensuelles de 750-1,500 NT$ selon le revenu.",
       },
       {
         type: "tip",
         content:
-          "En tant qu'étranger avec un ARC (Alien Resident Certificate), vous avez accès au NHI après 6 mois de résidence. Pendant les 6 premiers mois, souscrivez une assurance privée ou préparez-vous à payer de votre poche — ce qui reste très abordable comparé à d'autres pays. Votre carte NHI (健保卡, jiànbǎo kǎ) est une carte à puce que vous présentez partout.",
+          "En tant qu'étranger avec un ARC (Alien Resident Certificate), tu as accès au NHI après 6 mois de résidence. Pendant les 6 premiers mois, souscris une assurance privée ou prépare-toi à payer de ta poche — ce qui reste très abordable comparé à d'autres pays. Ta carte NHI (健保卡, jiànbǎo kǎ) est une carte à puce que tu présentes partout.",
       },
     ],
   },
@@ -47,7 +47,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Décrire ses symptômes en chinois suit une structure simple et logique : 我 + partie du corps + 痛/不舒服 (wǒ + body part + tòng/bù shūfú). 痛 (tòng) signifie « avoir mal » et 不舒服 (bù shūfú) signifie « ne pas se sentir bien / inconfortable ». Exemples : 我頭痛 (wǒ tóu tòng, j'ai mal à la tête), 我肚子痛 (wǒ dùzi tòng, j'ai mal au ventre), 我喉嚨痛 (wǒ hóulóng tòng, j'ai mal à la gorge). Pour être plus précis, ajoutez un adverbe : 很痛 (hěn tòng, très mal), 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 越來越痛 (yuè lái yuè tòng, de plus en plus mal).",
+          "Décrire ses symptômes en chinois suit une structure simple et logique : 我 + partie du corps + 痛/不舒服 (wǒ + body part + tòng/bù shūfú). 痛 (tòng) signifie « avoir mal » et 不舒服 (bù shūfú) signifie « ne pas se sentir bien / inconfortable ». Exemples : 我頭痛 (wǒ tóu tòng, j'ai mal à la tête), 我肚子痛 (wǒ dùzi tòng, j'ai mal au ventre), 我喉嚨痛 (wǒ hóulóng tòng, j'ai mal à la gorge). Pour être plus précis, ajoute un adverbe : 很痛 (hěn tòng, très mal), 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 越來越痛 (yuè lái yuè tòng, de plus en plus mal).",
       },
       {
         type: "example",
@@ -67,7 +67,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le médecin vous posera des questions standard. Les plus courantes : 哪裡不舒服？(Nǎlǐ bù shūfú? — Où est-ce que ça ne va pas ?), 痛多久了？(Tòng duō jiǔ le? — Ça fait mal depuis combien de temps ?), 有沒有過敏？(Yǒu méiyǒu guòmǐn? — Avez-vous des allergies ?), 有沒有吃藥？(Yǒu méiyǒu chī yào? — Prenez-vous des médicaments ?). Après l'examen, il vous expliquera le diagnostic et la prescription. Les médicaments sont généralement conditionnés en sachets individuels (一包, yī bāo) avec les instructions de dosage écrites dessus : 一天三次 (yì tiān sān cì, trois fois par jour), 飯後吃 (fàn hòu chī, à prendre après le repas), 飯前吃 (fàn qián chī, à prendre avant le repas).",
+          "Le médecin te posera des questions standard. Les plus courantes : 哪裡不舒服？(Nǎlǐ bù shūfú? — Où est-ce que ça ne va pas ?), 痛多久了？(Tòng duō jiǔ le? — Ça fait mal depuis combien de temps ?), 有沒有過敏？(Yǒu méiyǒu guòmǐn? — Avez-vous des allergies ?), 有沒有吃藥？(Yǒu méiyǒu chī yào? — Prenez-vous des médicaments ?). Après l'examen, il t'expliquera le diagnostic et la prescription. Les médicaments sont généralement conditionnés en sachets individuels (一包, yī bāo) avec les instructions de dosage écrites dessus : 一天三次 (yì tiān sān cì, trois fois par jour), 飯後吃 (fàn hòu chī, à prendre après le repas), 飯前吃 (fàn qián chī, à prendre avant le repas).",
       },
       {
         type: "example",
@@ -87,12 +87,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Si vous avez des allergies médicamenteuses (藥物過敏, yàowù guòmǐn), informez TOUJOURS le médecin et le pharmacien. L'expression clé : 我對___過敏 (Wǒ duì ___ guòmǐn, « Je suis allergique à ___ »). Préparez cette phrase à l'avance avec le nom du médicament concerné. Si vous ne connaissez pas le nom en chinois, montrez la boîte ou dites le nom anglais — les médecins taïwanais ont une bonne formation en anglais médical.",
+          "Si tu as des allergies médicamenteuses (藥物過敏, yàowù guòmǐn), informe TOUJOURS le médecin et le pharmacien. L'expression clé : 我對___過敏 (Wǒ duì ___ guòmǐn, « Je suis allergique à ___ »). Prépare cette phrase à l'avance avec le nom du médicament concerné. Si tu ne connais pas le nom en chinois, montre la boîte ou dis le nom anglais — les médecins taïwanais ont une bonne formation en anglais médical.",
       },
       {
         type: "tip",
         content:
-          "Les médicaments taïwanais sont souvent sous forme de poudre en sachet plutôt que de comprimés. C'est normal et courant — la médecine chinoise a influencé cette pratique. Le goût est souvent amer, mais les sachets sont pré-dosés et pratiques. Mélangez la poudre avec de l'eau tiède si le goût est trop fort.",
+          "Les médicaments taïwanais sont souvent sous forme de poudre en sachet plutôt que de comprimés. C'est normal et courant — la médecine chinoise a influencé cette pratique. Le goût est souvent amer, mais les sachets sont pré-dosés et pratiques. Mélange la poudre avec de l'eau tiède si le goût est trop fort.",
       },
     ],
   },
@@ -103,7 +103,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "En cas d'urgence à Taïwan : le numéro des pompiers et ambulances est le 119, le numéro de la police est le 110. Ces numéros fonctionnent même sans carte SIM. L'ambulance est gratuite et les temps d'intervention sont rapides, surtout en ville. Aux urgences (急診, jízhěn), le triage fonctionne par niveau de gravité : les cas vitaux passent en premier, les cas moins urgents attendent — parfois longtemps. Apportez votre carte NHI, votre ARC, et si possible un ami taïwanais pour vous aider avec la communication. Les grands hôpitaux de Taipei ont souvent du personnel anglophone, mais ce n'est pas garanti dans les petites villes.",
+          "En cas d'urgence à Taïwan : le numéro des pompiers et ambulances est le 119, le numéro de la police est le 110. Ces numéros fonctionnent même sans carte SIM. L'ambulance est gratuite et les temps d'intervention sont rapides, surtout en ville. Aux urgences (急診, jízhěn), le triage fonctionne par niveau de gravité : les cas vitaux passent en premier, les cas moins urgents attendent — parfois longtemps. Apporte ta carte NHI, ton ARC, et si possible un ami taïwanais pour t'aider avec la communication. Les grands hôpitaux de Taipei ont souvent du personnel anglophone, mais ce n'est pas garanti dans les petites villes.",
       },
       {
         type: "example",
@@ -120,7 +120,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "L'expression 多喝水 (duō hē shuǐ, « bois plus d'eau ») est la prescription universelle à Taïwan, quel que soit votre problème. Mal à la tête ? 多喝水. Rhume ? 多喝水. Fatigue ? 多喝水. Rupture amoureuse ? 多喝水. C'est devenu un mème culturel que les Taïwanais utilisent avec autodérision. Mais blague à part, dans un climat subtropical humide et chaud, l'hydratation est effectivement cruciale — et les médecins taïwanais ont raison de le rappeler. Emportez toujours une bouteille d'eau, surtout l'été.",
+          "L'expression 多喝水 (duō hē shuǐ, « bois plus d'eau ») est la prescription universelle à Taïwan, quel que soit ton problème. Mal à la tête ? 多喝水. Rhume ? 多喝水. Fatigue ? 多喝水. Rupture amoureuse ? 多喝水. C'est devenu un mème culturel que les Taïwanais utilisent avec autodérision. Mais blague à part, dans un climat subtropical humide et chaud, l'hydratation est effectivement cruciale — et les médecins taïwanais ont raison de le rappeler. Emporte toujours une bouteille d'eau, surtout l'été.",
       },
       {
         type: "example",
@@ -141,12 +141,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "La dengue (登革熱, dēnggé rè) est présente dans le sud de Taïwan, surtout pendant la saison des pluies. Utilisez du répulsif anti-moustique, portez des manches longues le soir, et consultez immédiatement si vous avez une forte fièvre avec des douleurs articulaires après une piqûre de moustique. Le virus ne se transmet pas entre humains.",
+          "La dengue (登革熱, dēnggé rè) est présente dans le sud de Taïwan, surtout pendant la saison des pluies. Utilise du répulsif anti-moustique, porte des manches longues le soir, et consulte immédiatement si tu as une forte fièvre avec des douleurs articulaires après une piqûre de moustique. Le virus ne se transmet pas entre humains.",
       },
       {
         type: "tip",
         content:
-          "Téléchargez l'application 全民健保快易通 (NHI Express) — elle vous permet de trouver des cliniques et hôpitaux à proximité, de vérifier votre historique médical, et de gérer votre carte NHI virtuellement. L'interface est en chinois mais fonctionnelle avec un traducteur.",
+          "Télécharge l'application 全民健保快易通 (NHI Express) — elle te permet de trouver des cliniques et hôpitaux à proximité, de vérifier ton historique médical, et de gérer ta carte NHI virtuellement. L'interface est en chinois mais fonctionnelle avec un traducteur.",
       },
     ],
   },
@@ -409,7 +409,7 @@ const healthLesson: Lesson = {
   ],
   culturalNotes: [
     "Le NHI (全民健保) taïwanais est classé parmi les meilleurs systèmes de santé au monde. Une consultation coûte 150-300 NT$ (4-8€) tout compris. Les étrangers résidents y ont accès après 6 mois.",
-    "多喝水 (duō hē shuǐ, « bois plus d'eau ») est devenu un mème culturel à Taïwan. C'est le conseil que vous recevrez pour TOUT problème de santé, du rhume à la dépression. Les Taïwanais en rient eux-mêmes, mais dans un climat subtropical, l'hydratation est effectivement cruciale.",
+    "多喝水 (duō hē shuǐ, « bois plus d'eau ») est devenu un mème culturel à Taïwan. C'est le conseil que tu recevras pour TOUT problème de santé, du rhume à la dépression. Les Taïwanais en rient eux-mêmes, mais dans un climat subtropical, l'hydratation est effectivement cruciale.",
     "La médecine chinoise traditionnelle (中醫) est largement pratiquée et couverte par le NHI. Beaucoup de Taïwanais consultent à la fois un médecin occidental et un praticien de médecine chinoise pour le même problème. L'acupuncture et les herbes médicinales sont très populaires.",
     "Numéros d'urgence à Taïwan : 119 pour les pompiers et ambulances, 110 pour la police. Ces numéros fonctionnent même sans carte SIM dans le téléphone.",
   ],

@@ -18,7 +18,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français a donner et recevoir. Le japonais a あげる, くれる et もらう, et le verbe se choisit selon la direction du transfert par rapport à vous. Il ne s'agit pas d'une nuance de style : le japonais place le locuteur au centre du monde décrit, et tout ce qui va vers ce centre se dit autrement que ce qui s'en éloigne. Votre groupe — famille, entreprise, équipe — compte comme vous-même dans ce calcul.",
+            "Le français a donner et recevoir. Le japonais a あげる, くれる et もらう, et le verbe se choisit selon la direction du transfert par rapport à toi. Il ne s'agit pas d'une nuance de style : le japonais place le locuteur au centre du monde décrit, et tout ce qui va vers ce centre se dit autrement que ce qui s'en éloigne. Ton groupe — famille, entreprise, équipe — compte comme toi-même dans ce calcul.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit26: CourseUnit = {
           romanization: "Tanaka-san ga hana o kuremashita.",
           translation: "M. Tanaka m'a offert des fleurs.",
           content:
-            "Même événement, vu depuis moi. Le sujet reste le donneur, marqué par が, mais le verbe change parce que le mouvement vient vers moi. 私に est presque toujours omis : くれる le dit déjà. Notez le が plutôt que は — on annonce une nouvelle information, pas un thème.",
+            "Même événement, vu depuis moi. Le sujet reste le donneur, marqué par が, mais le verbe change parce que le mouvement vient vers moi. 私に est presque toujours omis : くれる le dit déjà. Note le が plutôt que は — on annonce une nouvelle information, pas un thème.",
         },
         {
           type: "warning",
@@ -57,7 +57,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Le groupe déborde de votre personne. 山田さんが妹におみやげをくれました est correct : ma sœur fait partie de mon groupe, donc le cadeau vient vers « nous ». Au bureau, un cadeau fait à un collègue de votre service par un client se dira aussi くれました. Avant de choisir le verbe, demandez-vous non pas « qui donne ? » mais « le mouvement va-t-il vers mon camp ? ».",
+            "Le groupe déborde de ta personne. 山田さんが妹におみやげをくれました est correct : ma sœur fait partie de mon groupe, donc le cadeau vient vers « nous ». Au bureau, un cadeau fait à un collègue de ton service par un client se dira aussi くれました. Avant de choisir le verbe, demande-toi non pas « qui donne ? » mais « le mouvement va-t-il vers mon camp ? ».",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Les trois mêmes verbes s'accrochent à une forme en て et cessent alors de parler d'objets : ils parlent d'actions faites pour quelqu'un. Le japonais marque explicitement ce que le français laisse implicite — le bénéfice. Décrire un service rendu sans てくれる n'est pas une faute de grammaire, mais donne une phrase froide, purement factuelle, qui s'entend comme un manque de reconnaissance.",
+            "Les trois mêmes verbes s'accrochent à une forme en て et cessent alors de parler d'objets : ils parlent d'actions fais pour quelqu'un. Le japonais marque explicitement ce que le français laisse implicite — le bénéfice. Décrire un service rendu sans てくれる n'est pas une faute de grammaire, mais donne une phrase froide, purement factuelle, qui s'entend comme un manque de reconnaissance.",
         },
         {
           type: "example",
@@ -76,7 +76,7 @@ export const unit26: CourseUnit = {
           romanization: "tomodachi ga shukudai o tetsudatte kuremashita.",
           translation: "Un ami m'a aidé pour mes devoirs.",
           content:
-            "Comparez avec 友だちが宿題を手伝いました : grammaticalement correct, mais cela décrit une aide apportée à quelqu'un d'indéterminé et me laisse hors du tableau. くれました dit à la fois que j'en ai bénéficié et que je le reconnais.",
+            "Compare avec 友だちが宿題を手伝いました : grammaticalement correct, mais cela décrit une aide apportée à quelqu'un d'indéterminé et me laisse hors du tableau. くれました dit à la fois que j'en ai bénéficié et que je le reconnais.",
         },
         {
           type: "example",
@@ -89,7 +89,7 @@ export const unit26: CourseUnit = {
         {
           type: "warning",
           content:
-            "〜てあげます adressé au bénéficiaire lui-même met en avant la faveur que vous lui faites. 「荷物を持ってあげましょうか」 dit à un client ou à un supérieur est déplacé : cela revient à annoncer votre propre générosité. La formule neutre est お持ちしましょうか. Entre amis proches, てあげる passe sans problème.",
+            "〜てあげます adressé au bénéficiaire lui-même met en avant la faveur que tu lui fais. 「荷物を持ってあげましょうか」 dit à un client ou à un supérieur est déplacé : cela revient à annoncer ta propre générosité. La formule neutre est お持ちしましょうか. Entre amis proches, てあげる passe sans problème.",
         },
         {
           type: "example",
@@ -113,7 +113,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Dès qu'un supérieur entre dans l'échange — professeur, chef de service, client, aîné — les verbes changent d'étage. くれる devient くださる, forme respectueuse qui élève le donneur ; もらう devient いただく, forme modeste qui vous abaisse. Ce ne sont pas des options de style dans un cadre professionnel : employer くれました pour parler d'un cadeau du directeur passe pour de la familiarité déplacée.",
+            "Dès qu'un supérieur entre dans l'échange — professeur, chef de service, client, aîné — les verbes changent d'étage. くれる devient くださる, forme respectueuse qui élève le donneur ; もらう devient いただく, forme modeste qui t'abaisse. Ce ne sont pas des options de style dans un cadre professionnel : employer くれました pour parler d'un cadeau du directeur passe pour de la familiarité déplacée.",
         },
         {
           type: "example",
@@ -121,7 +121,7 @@ export const unit26: CourseUnit = {
           romanization: "buchou ga shiryou o kudasaimashita.",
           translation: "Le chef de service m'a donné les documents.",
           content:
-            "くださる est irrégulier : sa forme polie est くださいます, jamais 「くださります」, et son impératif poli est ください — celui que vous employez depuis vos premières leçons dans 待ってください. C'est le même verbe : « faites-moi la faveur de… ».",
+            "くださる est irrégulier : sa forme polie est くださいます, jamais 「くださります」, et son impératif poli est ください — celui que tu emploies depuis tes premières leçons dans 待ってください. C'est le même verbe : « faites-moi la faveur de… ».",
         },
         {
           type: "example",
@@ -129,22 +129,22 @@ export const unit26: CourseUnit = {
           romanization: "sensei ni hon o itadakimashita.",
           translation: "J'ai reçu un livre du professeur.",
           content:
-            "いただく est le もらう modeste : la source garde に (ou から), et c'est moi qui me place plus bas. Vous connaissez déjà le mot : いただきます, avant de manger, veut dire littéralement « je reçois humblement » — ce qui est dans l'assiette vient de quelqu'un.",
+            "いただく est le もらう modeste : la source garde に (ou から), et c'est moi qui me place plus bas. Tu connais déjà le mot : いただきます, avant de manger, veut dire littéralement « je reçois humblement » — ce qui est dans l'assiette vient de quelqu'un.",
         },
         {
           type: "warning",
           content:
-            "さしあげる existe comme forme modeste de あげる, mais elle traîne le défaut de てあげる : dire à un professeur 「本をさしあげます」 revient à lui annoncer votre largesse. On préfère un verbe neutre — 本をお渡しします — ou, mieux, on lui tend l'objet en disant simplement どうぞ. Gardez さしあげる pour le récit et les formules figées du commerce.",
+            "さしあげる existe comme forme modeste de あげる, mais elle traîne le défaut de てあげる : dire à un professeur 「本をさしあげます」 revient à lui annoncer ta largesse. On préfère un verbe neutre — 本をお渡しします — ou, mieux, on lui tend l'objet en disant simplement どうぞ. Garde さしあげる pour le récit et les formules figées du commerce.",
         },
         {
           type: "comparison",
           content:
-            "書いてください et 書いていただけますか demandent la même chose. La première est un ordre poli : elle suppose que l'autre va s'exécuter. La seconde interroge sa disponibilité et lui laisse la sortie. Vers un supérieur ou un client, prenez systématiquement la seconde.",
+            "書いてください et 書いていただけますか demandent la même chose. La première est un ordre poli : elle suppose que l'autre va s'exécuter. La seconde interroge sa disponibilité et lui laisse la sortie. Vers un supérieur ou un client, prends systématiquement la seconde.",
         },
         {
           type: "text",
           content:
-            "Un réflexe simple pour trier : posez d'abord la direction (vers moi ou vers l'autre), puis l'étage (au-dessus, à égalité). Vers moi + supérieur = くださる ou いただく selon le sujet que vous choisissez. Vers l'autre + supérieur = ni あげる ni さしあげる, mais un verbe neutre. Vers l'autre + égal ou plus jeune = あげる sans complexe.",
+            "Un réflexe simple pour trier : pose d'abord la direction (vers moi ou vers l'autre), puis l'étage (au-dessus, à égalité). Vers moi + supérieur = くださる ou いただく selon le sujet que tu choisis. Vers l'autre + supérieur = ni あげる ni さしあげる, mais un verbe neutre. Vers l'autre + égal ou plus jeune = あげる sans complexe.",
         },
       ],
     },
@@ -178,7 +178,7 @@ export const unit26: CourseUnit = {
           romanization: "shucchou no omiyage desu. minasan de douzo.",
           translation: "C'est un souvenir de mon déplacement. Servez-vous.",
           content:
-            "L'お土産 rapportée de voyage pour les collègues obéit à la même logique de dette : vous êtes parti pendant qu'ils travaillaient. D'où le format standard — une boîte de gâteaux emballés individuellement, que chacun prend quand il passe, sans avoir à remercier en face.",
+            "L'お土産 rapportée de voyage pour les collègues obéit à la même logique de dette : tu es parti pendant qu'ils travaillaient. D'où le format standard — une boîte de gâteaux emballés individuellement, que chacun prend quand il passe, sans avoir à remercier en face.",
         },
         {
           type: "warning",
@@ -255,7 +255,7 @@ export const unit26: CourseUnit = {
   keyPoints: [
     "Trois verbes pour deux du français : あげる (je donne à autrui, ou un tiers à un tiers), くれる (on donne à moi ou à mon groupe), もらう (je reçois, source en に ou から).",
     "くれる n'a aucun équivalent français, et c'est là que se produit la faute : 「田中さんが私に花をあげました」 n'est pas maladroit, il est agrammatical.",
-    "Le calcul ne porte pas sur les personnes mais sur la direction : famille, équipe et entreprise comptent comme vous — 山田さんが妹におみやげをくれました.",
+    "Le calcul ne porte pas sur les personnes mais sur la direction : famille, équipe et entreprise comptent comme toi — 山田さんが妹におみやげをくれました.",
     "Sur la forme en て, ces verbes marquent le service rendu : 手伝ってくれました met en avant celui qui aide, 手伝ってもらいました me place en sujet. Omettre てくれる rend la phrase froide.",
     "Vers le haut : くれる → くださる, もらう → いただく, 〜ていただけますか comme demande polie, et さしあげる qu'on ne dit jamais au bénéficiaire. Côté usages, l'お中元 et l'お歳暮 se règlent par une お礼状 et non par un cadeau en retour, et l'on remercie une seconde fois à la rencontre suivante.",
   ],

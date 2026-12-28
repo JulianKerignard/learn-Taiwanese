@@ -23,7 +23,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "La construction combine multiplication et addition autour de 十. Onze = 十一 (じゅういち), soit dix-un. Vingt = 二十 (にじゅう), soit deux-dix. Trente-cinq = 三十五 (さんじゅうご), soit trois-dix-cinq. Tout nombre jusqu'à 99 s'obtient ainsi, dans cet ordre, sans exception. Vous savez déjà compter jusqu'à cent : il ne vous reste qu'à gagner en vitesse.",
+            "La construction combine multiplication et addition autour de 十. Onze = 十一 (じゅういち), soit dix-un. Vingt = 二十 (にじゅう), soit deux-dix. Trente-cinq = 三十五 (さんじゅうご), soit trois-dix-cinq. Tout nombre jusqu'à 99 s'obtient ainsi, dans cet ordre, sans exception. Tu sais déjà compter jusqu'à cent : il ne te reste qu'à gagner en vitesse.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit10: CourseUnit = {
           romanization: "yonjuuni",
           translation: "Quarante-deux",
           content:
-            "Lisez le nombre exactement comme il s'écrit : 4-10-2. La difficulté n'est pas la structure, elle est mécanique : un locuteur natif enchaîne よんじゅうに en un seul souffle, sans pause entre les blocs. Entraînez-vous à le dire d'un trait plutôt qu'à le calculer.",
+            "Lis le nombre exactement comme il s'écrit : 4-10-2. La difficulté n'est pas la structure, elle est mécanique : un locuteur natif enchaîne よんじゅうに en un seul souffle, sans pause entre les blocs. Entraîne-toi à le dire d'un trait plutôt qu'à le calculer.",
         },
         {
           type: "example",
@@ -39,17 +39,17 @@ export const unit10: CourseUnit = {
           romanization: "kyuujuukyuu",
           translation: "Quatre-vingt-dix-neuf",
           content:
-            "Le plus grand nombre avant le palier des centaines. Remarquez qu'aucun 一 n'apparaît devant 十 : dix se dit じゅう tout court, et いちじゅう n'existe pas. Le 一 ne revient qu'à partir de 一万.",
+            "Le plus grand nombre avant le palier des centaines. Remarque qu'aucun 一 n'apparaît devant 十 : dix se dit じゅう tout court, et いちじゅう n'existe pas. Le 一 ne revient qu'à partir de 一万.",
         },
         {
           type: "warning",
           content:
-            "Deux réflexes de francophone à corriger tout de suite. Ne dites jamais いちじゅう pour 10. Et n'insérez aucun mot de liaison entre les chiffres : 二十五 se dit にじゅうご, jamais にじゅう と ご — le « et » de « vingt et un » n'a pas d'équivalent.",
+            "Deux réflexes de francophone à corriger tout de suite. Ne dis jamais いちじゅう pour 10. Et n'insère aucun mot de liaison entre les chiffres : 二十五 se dit にじゅうご, jamais にじゅう と ご — le « et » de « vingt et un » n'a pas d'équivalent.",
         },
         {
           type: "tip",
           content:
-            "Travaillez sur des nombres qui désignent quelque chose plutôt que sur une récitation à vide : votre numéro de téléphone, les numéros de quai dans une gare, les étages d'un grand magasin, les prix d'un menu en ligne. La mémoire des nombres utiles tient ; celle des séries abstraites s'efface en trois jours.",
+            "Travaille sur des nombres qui désignent quelque chose plutôt que sur une récitation à vide : ton numéro de téléphone, les numéros de quai dans une gare, les étages d'un grand magasin, les prix d'un menu en ligne. La mémoire des nombres utiles tient ; celle des séries abstraites s'efface en trois jours.",
         },
       ],
     },
@@ -65,7 +65,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Par défaut — chiffre isolé, prix, quantités, la plupart des compteurs — on emploie よん, なな, きゅう : よんひゃく (400), ななせん (7 000), きゅうじゅう (90). C'est ce que dit une caissière, c'est ce que vous devez dire. し et しち ne disparaissent pas pour autant : ils survivent dans la récitation apprise à l'école (いち、に、さん、し、ご、ろく、しち、はち、きゅう、じゅう) et dans un noyau de mots figés, essentiellement les dates et les heures.",
+            "Par défaut — chiffre isolé, prix, quantités, la plupart des compteurs — on emploie よん, なな, きゅう : よんひゃく (400), ななせん (7 000), きゅうじゅう (90). C'est ce que dit une caissière, c'est ce que tu dois dire. し et しち ne disparaissent pas pour autant : ils survivent dans la récitation apprise à l'école (いち、に、さん、し、ご、ろく、しち、はち、きゅう、じゅう) et dans un noyau de mots figés, essentiellement les dates et les heures.",
         },
         {
           type: "example",
@@ -86,7 +86,7 @@ export const unit10: CourseUnit = {
         {
           type: "warning",
           content:
-            "Dans une gare, au téléphone, à un guichet, le personnel dit systématiquement なな et jamais しち : しち et いち se confondent dès qu'il y a du bruit. Adoptez le même réflexe chaque fois qu'un chiffre doit passer sans ambiguïté — numéro de chambre, montant, numéro de vol.",
+            "Dans une gare, au téléphone, à un guichet, le personnel dit systématiquement なな et jamais しち : しち et いち se confondent dès qu'il y a du bruit. Adopte le même réflexe chaque fois qu'un chiffre doit passer sans ambiguïté — numéro de chambre, montant, numéro de vol.",
         },
         {
           type: "tip",
@@ -110,7 +110,7 @@ export const unit10: CourseUnit = {
           romanization: "ichiman en",
           translation: "Dix mille yens",
           content:
-            "Dix mille n'est pas 十千 : c'est un palier neuf, 一万, et le 一 y est obligatoire — まんえん seul ne se dit pas. Comparez avec 千円 (せんえん, mille yens), qui se passe très bien de 一. C'est le billet le plus courant du pays, celui qu'on vous rend au distributeur.",
+            "Dix mille n'est pas 十千 : c'est un palier neuf, 一万, et le 一 y est obligatoire — まんえん seul ne se dit pas. Compare avec 千円 (せんえん, mille yens), qui se passe très bien de 一. C'est le billet le plus courant du pays, celui qu'on te rend au distributeur.",
         },
         {
           type: "example",
@@ -118,12 +118,12 @@ export const unit10: CourseUnit = {
           romanization: "juugoman en",
           translation: "Cent cinquante mille yens",
           content:
-            "Cent cinquante mille se pense en japonais comme quinze fois dix mille : 十五万. Le découpage français « cent / cinquante / mille » n'a aucun équivalent, il faut convertir. C'est exactement l'obstacle qui vous attend devant une annonce de loyer ou un devis.",
+            "Cent cinquante mille se pense en japonais comme quinze fois dix mille : 十五万. Le découpage français « cent / cinquante / mille » n'a aucun équivalent, il faut convertir. C'est exactement l'obstacle qui t'attend devant une annonce de loyer ou un devis.",
         },
         {
           type: "text",
           content:
-            "Le tableau vaut d'être appris une fois pour toutes : 十万 = 100 000, 百万 = 1 000 000, 千万 = 10 000 000, 一億 (いちおく) = 100 000 000. Méthode pratique pour lire un montant écrit : coupez-le quatre chiffres avant la fin, lisez la partie gauche normalement, ajoutez 万, puis lisez le reste.",
+            "Le tableau vaut d'être appris une fois pour toutes : 十万 = 100 000, 百万 = 1 000 000, 千万 = 10 000 000, 一億 (いちおく) = 100 000 000. Méthode pratique pour lire un montant écrit : coupe-le quatre chiffres avant la fin, lis la partie gauche normalement, ajoute 万, puis lis le reste.",
         },
         {
           type: "warning",
@@ -138,7 +138,7 @@ export const unit10: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînez-vous sur des montants réels : un ramen 950円 (きゅうひゃくごじゅうえん), un ticket de métro 180円, une nuit d'hôtel 12,000円, un loyer 85,000円 (はちまんごせんえん). Lisez-les à voix haute jusqu'à ce que le passage par le français disparaisse.",
+            "Entraîne-toi sur des montants réels : un ramen 950円 (きゅうひゃくごじゅうえん), un ticket de métro 180円, une nuit d'hôtel 12,000円, un loyer 85,000円 (はちまんごせんえん). Lis-les à voix haute jusqu'à ce que le passage par le français disparaisse.",
         },
       ],
     },
@@ -157,7 +157,7 @@ export const unit10: CourseUnit = {
           romanization: "kore wa ikura desu ka.",
           translation: "Combien coûte ceci ?",
           content:
-            "いくら est le mot interrogatif du prix et il occupe dans la phrase la place exacte de la réponse. これ sert à désigner l'objet que vous tenez ou touchez — le système これ／それ／あれ est détaillé à l'unité suivante. En boutique, montrer l'objet et dire いくらですか suffit à faire l'achat.",
+            "いくら est le mot interrogatif du prix et il occupe dans la phrase la place exacte de la réponse. これ sert à désigner l'objet que tu tiens ou touches — le système これ／それ／あれ est détaillé à l'unité suivante. En boutique, montrer l'objet et dire いくらですか suffit à faire l'achat.",
         },
         {
           type: "example",
@@ -183,7 +183,7 @@ export const unit10: CourseUnit = {
         {
           type: "warning",
           content:
-            "Demander l'âge d'un adulte est délicat au Japon comme en France, mais pour une autre raison : l'âge y détermine le registre de langue et la place dans un groupe, donc la question surgit vite entre collègues ou entre étudiants. Si vous devez la poser, dites おいくつですか — なんさい à un adulte sonne enfantin, presque impoli.",
+            "Demander l'âge d'un adulte est délicat au Japon comme en France, mais pour une autre raison : l'âge y détermine le registre de langue et la place dans un groupe, donc la question surgit vite entre collègues ou entre étudiants. Si tu dois la poser, dis おいくつですか — なんさい à un adulte sonne enfantin, presque impoli.",
         },
         {
           type: "tip",
@@ -199,7 +199,7 @@ export const unit10: CourseUnit = {
       "Dans une boutique de souvenirs. Tu demandes un prix, tu le trouves élevé, la vendeuse te propose autre chose. Tous les montants de la scène révisent les liaisons de l'unité.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、これはいくらですか。",
         romanization: "sumimasen, kore wa ikura desu ka.",
         french: "Excusez-moi, combien coûte ceci ?",
@@ -213,7 +213,7 @@ export const unit10: CourseUnit = {
         note: "八百 se dit はっぴゃく, jamais はちひゃく. Note aussi le それ : de son point de vue, l'objet est dans ta sphère.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ちょっと高いですね。",
         romanization: "chotto takai desu ne.",
         french: "C'est un peu cher.",
@@ -227,7 +227,7 @@ export const unit10: CourseUnit = {
         note: "Le personnel de vente dit こちら là où tu dirais これ : c'est la forme déférente du commerce.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "じゃあ、それをください。",
         romanization: "jaa, sore o kudasai.",
         french: "Alors, je prends celui-là.",

@@ -18,12 +18,12 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais possède deux 〜そうだ rigoureusement homographes et de sens opposés. L'un rapporte une information reçue de l'extérieur — la télévision, un collègue, un article. L'autre livre une impression tirée de vos propres yeux. Rien ne les distingue à l'oreille : seule la forme du mot qui précède そう tranche. C'est le point de bascule de toute l'unité, et le seul endroit du programme où une syllabe mal choisie retourne complètement le sens d'une phrase.",
+            "Le japonais possède deux 〜そうだ rigoureusement homographes et de sens opposés. L'un rapporte une information reçue de l'extérieur — la télévision, un collègue, un article. L'autre livre une impression tirée de tes propres yeux. Rien ne les distingue à l'oreille : seule la forme du mot qui précède そう tranche. C'est le point de bascule de toute l'unité, et le seul endroit du programme où une syllabe mal choisie retourne complètement le sens d'une phrase.",
         },
         {
           type: "text",
           content:
-            "Le そうだ de ouï-dire (伝聞) se colle à la forme neutre complète, telle quelle, sans rien lui retirer. Verbe : 降るそうだ、降ったそうだ、降らないそうだ. Adjectif en い : 高いそうだ. Adjectif en な et nom : on garde le だ — 元気だそうだ、雨だそうだ. Retenez ce だ, il est la signature du ouï-dire : c'est lui qui vous évitera de confondre les deux constructions.",
+            "Le そうだ de ouï-dire (伝聞) se colle à la forme neutre complète, telle quelle, sans rien lui retirer. Verbe : 降るそうだ、降ったそうだ、降らないそうだ. Adjectif en い : 高いそうだ. Adjectif en な et nom : on garde le だ — 元気だそうだ、雨だそうだ. Retiens ce だ, il est la signature du ouï-dire : c'est lui qui t'évitera de confondre les deux constructions.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit39: CourseUnit = {
           romanization: "tenki yohou ni yoru to, ashita wa ame da sou desu.",
           translation: "D'après la météo, il pleuvra demain.",
           content:
-            "〜によると nomme explicitement la source et appelle presque toujours そうだ derrière lui : les deux fonctionnent en paire. Notez le だ après 雨 : sans lui, 「雨そうです」 n'existe pas. Ici vous ne prenez aucune responsabilité sur l'information, vous la faites suivre intacte.",
+            "〜によると nomme explicitement la source et appelle presque toujours そうだ derrière lui : les deux fonctionnent en paire. Note le だ après 雨 : sans lui, 「雨そうです」 n'existe pas. Ici tu ne prends aucune responsabilité sur l'information, tu la fais suivre intacte.",
         },
         {
           type: "text",
@@ -51,7 +51,7 @@ export const unit39: CourseUnit = {
         {
           type: "tip",
           content:
-            "Test rapide avant d'ouvrir la bouche : demandez-vous si vous pourriez ajouter 「〜と聞きました」 à la fin. Si oui, c'est du ouï-dire, il faut la forme neutre complète. Si vous êtes en train de regarder la chose, c'est l'apparence, et il faut couper la terminaison.",
+            "Test rapide avant d'ouvrir la bouche : demande-toi si tu pourrais ajouter 「〜と聞きました」 à la fin. Si oui, c'est du ouï-dire, il faut la forme neutre complète. Si tu es en train de regarder la chose, c'est l'apparence, et il faut couper la terminaison.",
         },
       ],
     },
@@ -62,12 +62,12 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces trois formes se traduisent toutes par « on dirait que » ou « il paraît que », et le francophone les emploie donc au hasard. Elles ne sont pourtant pas interchangeables : elles se distinguent par la nature de ce sur quoi vous vous appuyez. ようだ repose sur des indices que vous avez constatés vous-même ; らしい repose sur ce qui circule autour de vous ; みたいだ est la variante orale de ようだ.",
+            "Ces trois formes se traduisent toutes par « on dirait que » ou « il paraît que », et le francophone les emploie donc au hasard. Elles ne sont pourtant pas interchangeables : elles se distinguent par la nature de ce sur quoi tu t'appuies. ようだ repose sur des indices que tu as constatés toi-même ; らしい repose sur ce qui circule autour de toi ; みたいだ est la variante orale de ようだ.",
         },
         {
           type: "text",
           content:
-            "ようだ se construit comme un adjectif en な attaché à ce qui précède : verbe et adjectif en い à la forme neutre + ようだ, adjectif en な + な + ようだ, nom + の + ようだ. Ce の est l'erreur la plus fréquente : 「風邪ようです」 est faux, il faut 風邪のようです. Le sens est une déduction assumée : vous avez vu quelque chose, vous en tirez une conclusion et vous la présentez comme la vôtre.",
+            "ようだ se construit comme un adjectif en な attaché à ce qui précède : verbe et adjectif en い à la forme neutre + ようだ, adjectif en な + な + ようだ, nom + の + ようだ. Ce の est l'erreur la plus fréquente : 「風邪ようです」 est faux, il faut 風邪のようです. Le sens est une déduction assumée : tu as vu quelque chose, tu en tires une conclusion et tu la présentes comme la tienne.",
         },
         {
           type: "example",
@@ -80,12 +80,12 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "みたいだ dit exactement la même chose dans un registre parlé. Sa construction est plus simple : il se colle directement au nom, sans の — 風邪みたいです、子供みたいです. En réunion, dans un courriel professionnel ou à l'écrit, préférez ようだ ; entre collègues au déjeuner, みたいだ est la forme naturelle et ようだ sonnerait guindé.",
+            "みたいだ dit exactement la même chose dans un registre parlé. Sa construction est plus simple : il se colle directement au nom, sans の — 風邪みたいです、子供みたいです. En réunion, dans un courriel professionnel ou à l'écrit, préfère ようだ ; entre collègues au déjeuner, みたいだ est la forme naturelle et ようだ sonnerait guindé.",
         },
         {
           type: "text",
           content:
-            "らしい s'attache lui aussi directement au nom, et signale que l'information vous vient de l'extérieur sans que vous puissiez ou vouliez en citer la source : la rumeur du bureau, ce qui se dit. Il est moins engageant que そうだ, qui suppose une source identifiable, et moins personnel que ようだ, qui suppose vos propres yeux. C'est la forme du « il paraît que » prudent.",
+            "らしい s'attache lui aussi directement au nom, et signale que l'information te vient de l'extérieur sans que tu puisses ou veuilles en citer la source : la rumeur du bureau, ce qui se dit. Il est moins engageant que そうだ, qui suppose une source identifiable, et moins personnel que ようだ, qui suppose tes propres yeux. C'est la forme du « il paraît que » prudent.",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit39: CourseUnit = {
           romanization: "eki no mae de jiko ga atta rashii desu yo.",
           translation: "Il paraît qu'il y a eu un accident devant la gare.",
           content:
-            "Vous n'avez rien vu et vous ne citez personne : quelqu'un l'a dit, cela circule. Avec そうです la phrase impliquerait une source précise que vous pourriez nommer ; avec ようです elle impliquerait que vous êtes passé devant et avez constaté les dégâts.",
+            "Tu n'as rien vu et tu ne cites personne : quelqu'un l'a dit, cela circule. Avec そうです la phrase impliquerait une source précise que tu pourrais nommer ; avec ようです elle impliquerait que tu es passé devant et as constaté les dégâts.",
         },
         {
           type: "comparison",
@@ -109,7 +109,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "はずだ ne relève plus de l'information reçue mais du raisonnement. Vous partez d'un fait que vous tenez pour acquis et vous en déduisez ce qui doit en découler : « puisque X, alors normalement Y ». Il se construit comme ようだ — nom + の + はずだ, adjectif en な + な + はずだ, verbe et adjectif en い à la forme neutre + はずだ.",
+            "はずだ ne relève plus de l'information reçue mais du raisonnement. Tu pars d'un fait que tu tiens pour acquis et tu en déduis ce qui doit en découler : « puisque X, alors normalement Y ». Il se construit comme ようだ — nom + の + はずだ, adjectif en な + な + はずだ, verbe et adjectif en い à la forme neutre + はずだ.",
         },
         {
           type: "example",
@@ -117,7 +117,7 @@ export const unit39: CourseUnit = {
           romanization: "kuji no densha ni notta kara, mou tsuite iru hazu desu.",
           translation: "Il a pris le train de neuf heures, donc il devrait déjà être arrivé.",
           content:
-            "La prémisse est explicite (から), la conclusion suit. はずです n'exprime ni un espoir ni une information reçue : c'est le résultat d'un calcul que votre interlocuteur peut refaire lui-même. Si la prémisse est fausse, la conclusion tombe — et c'est précisément ce que la forme suivante permet de dire.",
+            "La prémisse est explicite (から), la conclusion suit. はずです n'exprime ni un espoir ni une information reçue : c'est le résultat d'un calcul que ton interlocuteur peut refaire lui-même. Si la prémisse est fausse, la conclusion tombe — et c'est précisément ce que la forme suivante permet de dire.",
         },
         {
           type: "example",
@@ -125,7 +125,7 @@ export const unit39: CourseUnit = {
           romanization: "sanji ni tsuku hazu deshita ga, densha ga okuremashita.",
           translation: "J'étais censé arriver à trois heures, mais le train a eu du retard.",
           content:
-            "はずでした dit qu'une attente ne s'est pas réalisée. C'est la formule d'excuse standard quand un plan tombe à l'eau : elle explique que vous aviez tout prévu correctement. Sa cousine はずがない affirme l'inverse — 彼が知っているはずがありません, « il est impossible qu'il soit au courant ».",
+            "はずでした dit qu'une attente ne s'est pas réalisée. C'est la formule d'excuse standard quand un plan tombe à l'eau : elle explique que tu avais tout prévu correctement. Sa cousine はずがない affirme l'inverse — 彼が知っているはずがありません, « il est impossible qu'il soit au courant ».",
         },
         {
           type: "text",
@@ -135,7 +135,7 @@ export const unit39: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Ne confondez pas べきだ avec なければなりません, vu plus tôt. なければなりません dit une nécessité imposée par les circonstances ou le règlement : ビザを取らなければなりません. べきだ dit une conviction personnelle sur ce qui est bien : 学生はもっと本を読むべきです. Traduire les deux par « il faut » écrase une distinction que le japonais tient soigneusement.",
+            "Ne confonds pas べきだ avec なければなりません, vu plus tôt. なければなりません dit une nécessité imposée par les circonstances ou le règlement : ビザを取らなければなりません. べきだ dit une conviction personnelle sur ce qui est bien : 学生はもっと本を読むべきです. Traduire les deux par « il faut » écrase une distinction que le japonais tient soigneusement.",
         },
         {
           type: "warning",
@@ -151,12 +151,12 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Le point culturel décide de la valeur de tout ce chapitre. En français, dire « il pleuvra demain » alors qu'on l'a simplement entendu à la radio ne choque personne : le contexte suffit. En japonais, la même phrase nue, 明日は雨です, revendique une connaissance directe. Sans marqueur, vous vous présentez comme la source de l'information — ce qui, sur un sujet que vous ne maîtrisez pas, sonne présomptueux et met votre interlocuteur mal à l'aise.",
+            "Le point culturel décide de la valeur de tout ce chapitre. En français, dire « il pleuvra demain » alors qu'on l'a simplement entendu à la radio ne choque personne : le contexte suffit. En japonais, la même phrase nue, 明日は雨です, revendique une connaissance directe. Sans marqueur, tu te présentes comme la source de l'information — ce qui, sur un sujet que tu ne maîtrises pas, sonne présomptueux et met ton interlocuteur mal à l'aise.",
         },
         {
           type: "text",
           content:
-            "Quatre questions suffisent à choisir, et dans cet ordre. Qui l'a dit, et pourriez-vous le citer ? そうだ. Cela circule sans source claire ? らしい. Vous l'avez constaté vous-même et vous en déduisez quelque chose ? ようだ à l'écrit, みたいだ à l'oral. Vous ne faites que raisonner à partir d'un fait connu ? はずだ. Si aucune ne s'applique, c'est que vous savez vraiment — et alors seulement vous affirmez sans marqueur.",
+            "Quatre questions suffisent à choisir, et dans cet ordre. Qui l'a dit, et pourrais-tu le citer ? そうだ. Cela circule sans source claire ? らしい. Tu l'as constaté toi-même et tu en déduis quelque chose ? ようだ à l'écrit, みたいだ à l'oral. Tu ne fais que raisonner à partir d'un fait connu ? はずだ. Si aucune ne s'applique, c'est que tu sais vraiment — et alors seulement tu affirmes sans marqueur.",
         },
         {
           type: "example",
@@ -164,22 +164,22 @@ export const unit39: CourseUnit = {
           romanization: "Tanaka-san wa raigetsu kaisha o yameru rashii desu ga, jitsu wa mada tashika de wa arimasen.",
           translation: "Il paraît que M. Tanaka quitte l'entreprise le mois prochain, mais en fait ce n'est pas encore sûr.",
           content:
-            "らしい annonce d'emblée que l'information est de seconde main ; la seconde proposition le confirme. Cette double précaution est la norme quand on parle de quelqu'un en son absence, et elle vous protège si l'information se révèle fausse.",
+            "らしい annonce d'emblée que l'information est de seconde main ; la seconde proposition le confirme. Cette double précaution est la norme quand on parle de quelqu'un en son absence, et elle te protège si l'information se révèle fausse.",
         },
         {
           type: "warning",
           content:
-            "Erreur de francophone la plus visible : empiler les marqueurs. 「行くらしいそうです」、「降りそうなようです」 ne se disent pas. On choisit un marqueur et un seul par proposition. Si vous voulez vraiment cumuler deux niveaux, il faut deux phrases.",
+            "Erreur de francophone la plus visible : empiler les marqueurs. 「行くらしいそうです」、「降りそうなようです」 ne se disent pas. On choisit un marqueur et un seul par proposition. Si tu veux vraiment cumuler deux niveaux, il faut deux phrases.",
         },
         {
           type: "tip",
           content:
-            "Entraînement concret : prenez trois titres de la presse japonaise du jour et reformulez chacun trois fois, avec そうです, puis らしいです, puis ようです. Dites à voix haute ce que chaque version implique sur ce que vous savez. En une semaine le réflexe se déplace du raisonnement vers l'automatisme.",
+            "Entraînement concret : prends trois titres de la presse japonaise du jour et reformule chacun trois fois, avec そうです, puis らしいです, puis ようです. Dis à voix haute ce que chaque version implique sur ce que tu sais. En une semaine le réflexe se déplace du raisonnement vers l'automatisme.",
         },
         {
           type: "text",
           content:
-            "Dernier réflexe à installer : quand on vous transmet une information et que vous la retransmettez, le marqueur doit suivre. Un collègue vous dit 会議は三時からです ; en le répétant à un tiers, vous direz 会議は三時からだそうです. Omettre le marqueur revient à vous porter garant d'une heure que vous n'avez pas vérifiée — et c'est vous qu'on viendra chercher si elle est fausse.",
+            "Dernier réflexe à installer : quand on te transmet une information et que tu la retransmets, le marqueur doit suivre. Un collègue te dit 会議は三時からです ; en le répétant à un tiers, tu diras 会議は三時からだそうです. Omettre le marqueur revient à te porter garant d'une heure que tu n'as pas vérifiée — et c'est toi qu'on viendra chercher si elle est fausse.",
         },
       ],
     },
@@ -236,7 +236,7 @@ export const unit39: CourseUnit = {
 
   keyPoints: [
     "Deux 〜そうだ opposés : forme neutre complète + そうだ = ouï-dire (雨だそうです) ; terminaison amputée + そう = apparence (降りそうです、おいしそうです). Irréguliers : いい → よさそう, ない → なさそう.",
-    "ようだ s'appuie sur vos propres indices (nom + の + ようだ) ; みたいだ en est la variante orale, collée directement au nom ; らしい signale une information qui circule sans source citable.",
+    "ようだ s'appuie sur tes propres indices (nom + の + ようだ) ; みたいだ en est la variante orale, collée directement au nom ; らしい signale une information qui circule sans source citable.",
     "はずだ est un raisonnement, pas une information : はずでした dit qu'une attente a été déçue, はずがない qu'une chose est impossible.",
     "べきだ juge ce qui est moralement juste — négation obligatoire en べきではない — et ne se dirige pas vers un supérieur. Il ne remplace pas なければなりません, qui dit la contrainte.",
     "Affirmer sans marqueur revient à se porter garant de l'information. Un seul marqueur par proposition : 「行くらしいそうです」 n'existe pas.",

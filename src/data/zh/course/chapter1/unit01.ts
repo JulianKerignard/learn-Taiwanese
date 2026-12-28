@@ -18,7 +18,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Le chinois mandarin est radicalement différent du français, mais c'est justement ce qui le rend fascinant. Oubliez tout ce que vous connaissez de la grammaire française : pas de conjugaison, pas de genre masculin/féminin, pas de pluriel marqué. Le verbe reste toujours le même, quelle que soit la personne ou le temps.",
+            "Le chinois mandarin est radicalement différent du français, mais c'est justement ce qui le rend fascinant. Oublie tout ce que tu connais de la grammaire française : pas de conjugaison, pas de genre masculin/féminin, pas de pluriel marqué. Le verbe reste toujours le même, quelle que soit la personne ou le temps.",
         },
         {
           type: "comparison",
@@ -33,7 +33,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Cette logique compositionnelle est omniprésente : 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) — un « véhicule à feu ». Une fois que vous comprenez cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
+            "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Cette logique compositionnelle est omniprésente : 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) — un « véhicule à feu ». Une fois que tu comprends cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
         },
         {
           type: "example",
@@ -59,12 +59,12 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Deuxième bonne nouvelle : les caractères suivent une logique. Ce ne sont pas des dessins aléatoires. Les radicaux (composants récurrents) vous donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus vous en apprenez, plus les suivants deviennent faciles.",
+            "Deuxième bonne nouvelle : les caractères suivent une logique. Ce ne sont pas des dessins aléatoires. Les radicaux (composants récurrents) te donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus tu en apprends, plus les suivants deviennent faciles.",
         },
         {
           type: "text",
           content:
-            "Troisième bonne nouvelle — et elle est de taille si vous venez à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue.",
+            "Troisième bonne nouvelle — et elle est de taille si tu viens à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si ta prononciation est approximative, même si tes tons sont bancals, les gens feront l'effort de te comprendre, t'encourageront, et se montreront souvent émus que tu fasses l'effort d'apprendre leur langue.",
         },
         {
           type: "text",
@@ -74,7 +74,7 @@ export const unit01: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
+            "Ne te laisse pas décourager par les personnes qui te répondent en anglais quand tu essaies de parler chinois. Ce n'est pas parce que ton chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou te faciliter la vie. Insiste poliment en chinois : c'est la meilleure façon de progresser.",
         },
         {
           type: "tip",
@@ -154,17 +154,17 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "L'étymologie visuelle des caractères aide énormément à la mémorisation. Le caractère 木 (mù) représente un arbre. Deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité). Le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes et une crinière. 魚 (yú, poisson) montrait un poisson avec sa tête et sa queue. Connaître ces origines transforme l'apprentissage : au lieu de mémoriser des traits abstraits, vous voyez des images.",
+            "L'étymologie visuelle des caractères aide énormément à la mémorisation. Le caractère 木 (mù) représente un arbre. Deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité). Le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes et une crinière. 魚 (yú, poisson) montrait un poisson avec sa tête et sa queue. Connaître ces origines transforme l'apprentissage : au lieu de mémoriser des traits abstraits, tu vois des images.",
         },
         {
           type: "tip",
           content:
-            "Les radicaux sont des composants récurrents qui donnent un indice sur le sens. Le radical 水 (eau, souvent écrit 氵 sur le côté) apparaît dans 河 (rivière), 海 (mer), 湖 (lac), 洗 (laver). Si vous voyez 氵 dans un caractère, il y a de bonnes chances que ça ait un rapport avec l'eau !",
+            "Les radicaux sont des composants récurrents qui donnent un indice sur le sens. Le radical 水 (eau, souvent écrit 氵 sur le côté) apparaît dans 河 (rivière), 海 (mer), 湖 (lac), 洗 (laver). Si tu vois 氵 dans un caractère, il y a de bonnes chances que ça ait un rapport avec l'eau !",
         },
         {
           type: "text",
           content:
-            "Pas de panique sur le nombre de caractères. Il existe des dizaines de milliers de caractères, mais connaître environ 500 caractères vous donne accès à 75 % des textes courants. Avec 1 000, vous atteignez 90 %. On y va pas à pas.",
+            "Pas de panique sur le nombre de caractères. Il existe des dizaines de milliers de caractères, mais connaître environ 500 caractères te donne accès à 75 % des textes courants. Avec 1 000, tu atteins 90 %. On y va pas à pas.",
         },
       ],
     },
@@ -175,7 +175,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Comme les caractères ne vous disent pas comment les prononcer, il faut un système de transcription phonétique. Il en existe deux principaux.",
+            "Comme les caractères ne te disent pas comment les prononcer, il faut un système de transcription phonétique. Il en existe deux principaux.",
         },
         {
           type: "text",
@@ -197,7 +197,7 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans ce cours, on utilisera les deux systèmes. Le pinyin pour faciliter votre apprentissage au début, et le zhuyin pour que vous puissiez lire les panneaux et les menus à Taïwan. Petit à petit, vous vous habituerez au zhuyin.",
+            "Dans ce cours, on utilisera les deux systèmes. Le pinyin pour faciliter ton apprentissage au début, et le zhuyin pour que tu puisses lire les panneaux et les menus à Taïwan. Petit à petit, tu t'habitueras au zhuyin.",
         },
       ],
     },

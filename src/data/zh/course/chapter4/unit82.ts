@@ -71,7 +71,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Le mariage (結婚, jiéhūn) à Taïwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. Tradition incontournable : les 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de votre relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). IMPORTANT : toujours un nombre pair, jamais avec le chiffre 4 !",
+            "Le mariage (結婚, jiéhūn) à Taïwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. Tradition incontournable : les 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de ta relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). IMPORTANT : toujours un nombre pair, jamais avec le chiffre 4 !",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, parler de sa famille est une conversation courante et tout à fait normale. On vous demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour vous.",
+            "À Taïwan, parler de sa famille est une conversation courante et tout à fait normale. On te demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour toi.",
         },
         {
           type: "example",

@@ -18,7 +18,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Le système numérique chinois est d'une logique implacable. Une fois que vous connaissez les chiffres de 1 à 10, vous pouvez compter jusqu'à 99 sans apprendre un seul mot de plus. 11 = 十一 (dix-un), 20 = 二十 (deux-dix), 35 = 三十五 (trois-dix-cinq). C'est purement mathématique.",
+            "Le système numérique chinois est d'une logique implacable. Une fois que tu connais les chiffres de 1 à 10, tu peux compter jusqu'à 99 sans apprendre un seul mot de plus. 11 = 十一 (dix-un), 20 = 二十 (deux-dix), 35 = 三十五 (trois-dix-cinq). C'est purement mathématique.",
         },
         {
           type: "example",
@@ -43,7 +43,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "En Chine et à Taïwan, on compte de 1 à 10 sur une seule main ! Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que vous ne connaissez pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
+            "En Chine et à Taïwan, on compte de 1 à 10 sur une seule main ! Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que tu ne connais pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
         },
       ],
     },
@@ -59,7 +59,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : 個 (ge) est le classificateur universel. Quand vous ne connaissez pas le bon classificateur, utilisez 個. Les Taïwanais comprendront. C'est un peu familier, mais personne ne vous en voudra.",
+            "La bonne nouvelle : 個 (ge) est le classificateur universel. Quand tu ne connais pas le bon classificateur, utilise 個. Les Taïwanais comprendront. C'est un peu familier, mais personne ne t'en voudra.",
         },
         {
           type: "example",
@@ -80,7 +80,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "Classificateurs essentiels pour survivre à Taïwan : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taïwanais). Avec ces cinq-là, vous couvrez 80 % des situations.",
+            "Classificateurs essentiels pour survivre à Taïwan : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taïwanais). Avec ces cinq-là, tu couvres 80 % des situations.",
         },
         {
           type: "warning",
@@ -145,7 +145,7 @@ export const unit05: CourseUnit = {
       "Tu appelles un propriétaire pour visiter un appartement à Taipei.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "你好，我想看房子。",
         romanization: "nǐ hǎo, wǒ xiǎng kàn fángzi.",
         french: "Bonjour, je voudrais visiter l'appartement.",
@@ -157,7 +157,7 @@ export const unit05: CourseUnit = {
         french: "D'accord, quand est-ce que ça t'arrange ?",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "明天可以嗎？星期六。",
         romanization: "míngtiān kěyǐ ma? xīngqīliù.",
         french: "Demain, c'est possible ? Samedi.",
@@ -170,7 +170,7 @@ export const unit05: CourseUnit = {
         note: "好不好 (hǎo bù hǎo) est une structure A-不-A pour poser une question.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "好，兩點見！",
         romanization: "hǎo, liǎng diǎn jiàn!",
         french: "D'accord, à 14h !",

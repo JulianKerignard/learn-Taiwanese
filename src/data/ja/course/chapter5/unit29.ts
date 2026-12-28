@@ -39,12 +39,12 @@ export const unit29: CourseUnit = {
           romanization: "sensei ni homeraremashita.",
           translation: "Le professeur m'a félicité.",
           content:
-            "Retenez la place des rôles : celui qui subit est le sujet, resté implicite ici parce que c'est vous ; celui qui agit se marque par に. Cette phrase se traduirait maladroitement par « j'ai été félicité par le professeur » — le français préfère l'actif, le japonais préfère garder la personne dont on parle en position de sujet.",
+            "Retiens la place des rôles : celui qui subit est le sujet, resté implicite ici parce que c'est toi ; celui qui agit se marque par に. Cette phrase se traduirait maladroitement par « j'ai été félicité par le professeur » — le français préfère l'actif, le japonais préfère garder la personne dont on parle en position de sujet.",
         },
         {
           type: "tip",
           content:
-            "Méthode de contrôle pour les godan : partez de la forme en ない. 読まない → retirez ない, ajoutez れる → 読まれる. 言わない → 言われる. La base est déjà calculée, vous ne pouvez pas vous tromper de voyelle.",
+            "Méthode de contrôle pour les godan : pars de la forme en ない. 読まない → retire ない, ajoute れる → 読まれる. 言わない → 言われる. La base est déjà calculée, tu ne peux pas te tromper de voyelle.",
         },
       ],
     },
@@ -84,7 +84,7 @@ export const unit29: CourseUnit = {
           romanization: "kono gakkou wa hyakunen mae ni tateraremashita.",
           translation: "Cette école a été construite il y a cent ans.",
           content:
-            "Ici l'agent est absent, et c'est volontaire : personne ne s'intéresse au maçon. C'est le seul cas où un sujet inanimé passe sans effort, parce qu'aucun être humain n'est concerné par l'événement. Notez le に de 百年前に, qui marque le repère temporel et n'a rien à voir avec l'agent.",
+            "Ici l'agent est absent, et c'est volontaire : personne ne s'intéresse au maçon. C'est le seul cas où un sujet inanimé passe sans effort, parce qu'aucun être humain n'est concerné par l'événement. Note le に de 百年前に, qui marque le repère temporel et n'a rien à voir avec l'agent.",
         },
         {
           type: "warning",
@@ -121,12 +121,12 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Comment le reconnaître à la lecture : un verbe au passif qui n'a visiblement pas de complément d'objet, un agent en に souvent inattendu (雨に、犬に、隣の人に), et une suite négative. Comment le produire : demandez-vous si l'événement vous a dérangé. Si oui, le passif est non seulement possible, il est attendu. Rester à l'actif donne une phrase correcte mais froide, qui laisse votre interlocuteur se demander pourquoi vous racontez ça.",
+            "Comment le reconnaître à la lecture : un verbe au passif qui n'a visiblement pas de complément d'objet, un agent en に souvent inattendu (雨に、犬に、隣の人に), et une suite négative. Comment le produire : demande-toi si l'événement t'a dérangé. Si oui, le passif est non seulement possible, il est attendu. Rester à l'actif donne une phrase correcte mais froide, qui laisse ton interlocuteur se demander pourquoi tu racontes ça.",
         },
         {
           type: "warning",
           content:
-            "L'erreur typique du francophone n'est pas de mal former le passif : c'est de ne pas y penser. Vous direz 雨が降りました、子どもが泣きました、友だちが来ました, trois phrases irréprochables mais qui ne disent pas que vous avez subi. À l'inverse, n'exprimez pas la victime avec 私は sauf pour contraster : elle se déduit, et 「私は雨に降られました」 sonne lourd.",
+            "L'erreur typique du francophone n'est pas de mal former le passif : c'est de ne pas y penser. Tu diras 雨が降りました、子どもが泣きました、友だちが来ました, trois phrases irréprochables mais qui ne disent pas que tu as subi. À l'inverse, n'exprime pas la victime avec 私は sauf pour contraster : elle se déduit, et 「私は雨に降られました」 sonne lourd.",
         },
         {
           type: "example",
@@ -150,7 +150,7 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Deuxième construction contre-intuitive : quand l'événement touche un objet qui vous appartient, c'est vous qui devenez sujet, et l'objet garde を. 財布を盗まれました, littéralement « je me suis fait voler quant au portefeuille ». Le français comme l'anglais promeuvent l'objet au rang de sujet ; le japonais promeut le propriétaire, parce que c'est lui qui subit. Le を survit donc à la mise au passif, ce qui déroute au début et devient vite un réflexe.",
+            "Deuxième construction contre-intuitive : quand l'événement touche un objet qui t'appartient, c'est toi qui deviens sujet, et l'objet garde を. 財布を盗まれました, littéralement « je me suis fait voler quant au portefeuille ». Le français comme l'anglais promeuvent l'objet au rang de sujet ; le japonais promeut le propriétaire, parce que c'est lui qui subit. Le を survit donc à la mise au passif, ce qui déroute au début et devient vite un réflexe.",
         },
         {
           type: "example",
@@ -158,7 +158,7 @@ export const unit29: CourseUnit = {
           romanization: "densha de saifu o nusumaremashita. hannin wa mada wakatte imasen.",
           translation: "Je me suis fait voler mon portefeuille dans le train. On ne sait pas encore qui c'était.",
           content:
-            "Ne dites pas 私の財布を盗まれました : le の私 est déjà contenu dans le fait que vous êtes la victime, et l'ajouter alourdit. Notez aussi qu'aucun agent n'est exprimé — on ne sait pas qui a volé. Le passif permet précisément de raconter l'événement sans avoir à nommer un coupable.",
+            "Ne dis pas 私の財布を盗まれました : le の私 est déjà contenu dans le fait que tu es la victime, et l'ajouter alourdit. Note aussi qu'aucun agent n'est exprimé — on ne sait pas qui a volé. Le passif permet précisément de raconter l'événement sans avoir à nommer un coupable.",
         },
         {
           type: "example",
@@ -166,12 +166,12 @@ export const unit29: CourseUnit = {
           romanization: "otouto ni keeki o taberaremashita.",
           translation: "Mon petit frère m'a mangé mon gâteau.",
           content:
-            "Le modèle complet : victime implicite, agent en に, objet en を, verbe au passif. Comparez avec 弟がケーキを食べました, qui rapporte simplement un fait. La version passive ajoute que le gâteau était le vôtre et que vous êtes lésé — deux informations que le français ne peut placer qu'avec un possessif et un ton.",
+            "Le modèle complet : victime implicite, agent en に, objet en を, verbe au passif. Compare avec 弟がケーキを食べました, qui rapporte simplement un fait. La version passive ajoute que le gâteau était le tien et que tu es lésé — deux informations que le français ne peut placer qu'avec un possessif et un ton.",
         },
         {
           type: "comparison",
           content:
-            "私の財布が盗まれました est grammatical, mais c'est le registre du procès-verbal : la phrase parle de l'objet. 私は財布を盗まれました parle de vous. Quand vous êtes la victime, la seconde est la seule naturelle ; réservez la première à un rapport écrit.",
+            "私の財布が盗まれました est grammatical, mais c'est le registre du procès-verbal : la phrase parle de l'objet. 私は財布を盗まれました parle de toi. Quand tu es la victime, la seconde est la seule naturelle ; réserve la première à un rapport écrit.",
         },
         {
           type: "text",
@@ -189,7 +189,7 @@ export const unit29: CourseUnit = {
         {
           type: "tip",
           content:
-            "〜と言われています (« on dit que ») est la formule à retenir en priorité : elle vous permet d'avancer une information sans en assumer la source, ce qui est très valorisé au Japon. 日本の夏は年々暑くなっていると言われています. Vous la lirez dans chaque article de presse.",
+            "〜と言われています (« on dit que ») est la formule à retenir en priorité : elle te permet d'avancer une information sans en assumer la source, ce qui est très valorisé au Japon. 日本の夏は年々暑くなっていると言われています. Tu la liras dans chaque article de presse.",
         },
       ],
     },
@@ -266,9 +266,9 @@ export const unit29: CourseUnit = {
   keyPoints: [
     "Formation : godan → base en あ + れる (読む → 読まれる ; les verbes en う prennent わ : 言う → 言われる) ; ichidan → られる (褒める → 褒められる) ; する → される ; 来る → 来られる. Le verbe passif se conjugue ensuite comme un ichidan.",
     "L'agent se marque par に : 先生に叱られました. Avec les verbes de création (作る、書く、建てる), l'écrit soigné préfère によって.",
-    "Le passif de préjudice (迷惑の受身) n'existe pas en français : 雨に降られました dit que vous avez subi la pluie. Il s'applique même aux verbes sans complément d'objet — 降る、泣く、来る — et appelle presque toujours une conséquence négative.",
-    "Quand on vous prend quelque chose, l'objet garde を : 財布を盗まれました, 足を踏まれました. C'est le propriétaire qui devient sujet, pas la chose.",
-    "Dans la presse et les annonces, le passif efface l'agent : 結果は来週発表されます、〜と言われています. Mais ne traduisez jamais mécaniquement un passif français : l'actif ou un simple thème en は est souvent plus japonais.",
+    "Le passif de préjudice (迷惑の受身) n'existe pas en français : 雨に降られました dit que tu as subi la pluie. Il s'applique même aux verbes sans complément d'objet — 降る、泣く、来る — et appelle presque toujours une conséquence négative.",
+    "Quand on te prend quelque chose, l'objet garde を : 財布を盗まれました, 足を踏まれました. C'est le propriétaire qui devient sujet, pas la chose.",
+    "Dans la presse et les annonces, le passif efface l'agent : 結果は来週発表されます、〜と言われています. Mais ne traduis jamais mécaniquement un passif français : l'actif ou un simple thème en は est souvent plus japonais.",
   ],
 
   vocabulary: [

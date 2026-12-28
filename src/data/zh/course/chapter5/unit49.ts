@@ -103,7 +103,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "On peut aussi utiliser 如果 sans 就, ou 就 sans 如果, quand le contexte est clair. Cependant, dans l'apprentissage, il vaut mieux utiliser la paire complète pour la clarté. Notez que 就 se place toujours AVANT le verbe dans la proposition de conséquence.",
+            "On peut aussi utiliser 如果 sans 就, ou 就 sans 如果, quand le contexte est clair. Cependant, dans l'apprentissage, il vaut mieux utiliser la paire complète pour la clarté. Note que 就 se place toujours AVANT le verbe dans la proposition de conséquence.",
         },
         {
           type: "example",
@@ -157,7 +157,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "L'expression 加油 (jiāyóu, courage !) que nous avons vue dans l'unité précédente est omniprésente quand on parle de projets et d'avenir. Les Taïwanais s'encouragent mutuellement avec beaucoup de chaleur. Avant un examen, un entretien ou un nouveau départ, vous entendrez toujours 加油！",
+            "L'expression 加油 (jiāyóu, courage !) que nous avons vue dans l'unité précédente est omniprésente quand on parle de projets et d'avenir. Les Taïwanais s'encouragent mutuellement avec beaucoup de chaleur. Avant un examen, un entretien ou un nouveau départ, tu entendras toujours 加油！",
         },
         {
           type: "example",
@@ -174,7 +174,7 @@ export const unit49: CourseUnit = {
         {
           type: "tip",
           content:
-            "En conversation, demander ses projets à quelqu'un montre de l'intérêt. Essayez : 你接下來有什麼打算？(nǐ jiēxiàlái yǒu shénme dǎsuàn?, quels sont tes projets pour la suite ?). C'est une excellente question pour approfondir une conversation.",
+            "En conversation, demander ses projets à quelqu'un montre de l'intérêt. Essaie : 你接下來有什麼打算？(nǐ jiēxiàlái yǒu shénme dǎsuàn?, quels sont tes projets pour la suite ?). C'est une excellente question pour approfondir une conversation.",
         },
       ],
     },

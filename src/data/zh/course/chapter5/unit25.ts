@@ -18,7 +18,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour parler de fêtes et de traditions, vous aurez besoin d'exprimer la fréquence (chaque jour, chaque année), la participation et le moment précis.",
+            "Pour parler de fêtes et de traditions, tu auras besoin d'exprimer la fréquence (chaque jour, chaque année), la participation et le moment précis.",
         },
         {
           type: "example",
@@ -105,19 +105,19 @@ export const unit25: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le calendrier chinois est lunaire. Les dates des fêtes changent chaque année dans le calendrier occidental. Vérifiez les dates avant de voyager, car les transports sont bondés pendant les grandes fêtes.",
+            "Le calendrier chinois est lunaire. Les dates des fêtes changent chaque année dans le calendrier occidental. Vérifie les dates avant de voyager, car les transports sont bondés pendant les grandes fêtes.",
         },
         {
           type: "text",
           content:
-            "Les fêtes taïwanaises rythment l'année. Voici les 3 incontournables expliquées en profondeur :\n\n過年 / 春節 — Nouvel An Chinois (janvier-février) :\nC'est LA fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant PAIR (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets NEUFS (allez à la banque avant les fêtes pour les échanger), ne PAS ouvrir l'enveloppe devant le donneur (c'est impoli — attendez d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1,600 à 6,000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). TOUT est fermé — restaurants, magasins, même les 7-Eleven ont des horaires réduits. Faites vos courses AVANT. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節 — Fête de la Lune (septembre) :\nLa fête du barbecue ! Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire géniale associant la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) — des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête — offrir des pomelos est une tradition.\n\n端午節 — Festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans — les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur — c'est comme le débat pain au chocolat vs chocolatine en France.",
+            "Les fêtes taïwanaises rythment l'année. Voici les 3 incontournables expliquées en profondeur :\n\n過年 / 春節 — Nouvel An Chinois (janvier-février) :\nC'est LA fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant PAIR (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets NEUFS (va à la banque avant les fêtes pour les échanger), ne PAS ouvrir l'enveloppe devant le donneur (c'est impoli — attends d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1,600 à 6,000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). TOUT est fermé — restaurants, magasins, même les 7-Eleven ont des horaires réduits. Fais tes courses AVANT. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節 — Fête de la Lune (septembre) :\nLa fête du barbecue ! Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire géniale associant la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) — des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête — offrir des pomelos est une tradition.\n\n端午節 — Festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans — les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur — c'est comme le débat pain au chocolat vs chocolatine en France.",
         },
         {
           type: "example",
           native: "你喜歡吃北部粽還是南部粽？",
           romanization: "nǐ xǐhuān chī běibù zòng háishì nánbù zòng?",
           translation: "Tu préfères les zongzi du nord ou du sud ?",
-          content: "Question qui déclenche un débat passionné chez les Taïwanais. Choisissez votre camp avec prudence !",
+          content: "Question qui déclenche un débat passionné chez les Taïwanais. Choisis ton camp avec prudence !",
         },
         {
           type: "example",
@@ -163,7 +163,7 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "Tabous importants : ne JAMAIS planter vos baguettes verticalement dans un bol de riz — c'est un geste réservé aux offrandes pour les morts. C'est l'une des pires choses que vous puissiez faire à table.",
+            "Tabous importants : ne JAMAIS planter tes baguettes verticalement dans un bol de riz — c'est un geste réservé aux offrandes pour les morts. C'est l'une des pires choses que tu puisses faire à table.",
         },
         {
           type: "text",
@@ -181,7 +181,7 @@ export const unit25: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous visitez un temple, vous pouvez tirer les 筊杯 (jiǎobēi, blocs de divination) et les 籤 (qiān, bâtonnets de divination). C'est gratuit et les gardiens du temple vous expliqueront comment faire.",
+            "Quand tu visites un temple, tu peux tirer les 筊杯 (jiǎobēi, blocs de divination) et les 籤 (qiān, bâtonnets de divination). C'est gratuit et les gardiens du temple t'expliqueront comment faire.",
         },
       ],
     },

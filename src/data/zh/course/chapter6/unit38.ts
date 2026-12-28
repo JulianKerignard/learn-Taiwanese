@@ -137,7 +137,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Exemples en contexte taïwanais :\n\n請進來！(qǐng jìnlái!) — Entrez s'il vous plaît !\n我要出去。(wǒ yào chūqù.) — Je vais sortir.\n你先上來！(nǐ xiān shànglái!) — Monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) — Je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) — Il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) — Viens vite par ici !",
+            "Exemples en contexte taïwanais :\n\n請進來！(qǐng jìnlái!) — Entre s'il vous plaît !\n我要出去。(wǒ yào chūqù.) — Je vais sortir.\n你先上來！(nǐ xiān shànglái!) — Monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) — Je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) — Il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) — Viens vite par ici !",
         },
       ],
     },

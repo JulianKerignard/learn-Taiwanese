@@ -127,7 +127,7 @@ export const unit72: CourseUnit = {
         {
           type: "text",
           content:
-            "Les compléments de résultat et leurs formes potentielles sont partout dans la vie à Taïwan. Voici des situations concrètes que vous rencontrerez forcément.",
+            "Les compléments de résultat et leurs formes potentielles sont partout dans la vie à Taïwan. Voici des situations concrètes que tu rencontreras forcément.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit72: CourseUnit = {
           romanization: "bù hǎo yìsi, wǒ tīng bù dǒng, kěyǐ shuō màn yìdiǎn ma?",
           translation: "Excusez-moi, je ne comprends pas, pouvez-vous parler plus lentement ?",
           content:
-            "Au restaurant ou dans un magasin, 聽不懂 est votre meilleur ami. Les Taïwanais parleront alors plus lentement ou utiliseront des gestes.",
+            "Au restaurant ou dans un magasin, 聽不懂 est ton meilleur ami. Les Taïwanais parleront alors plus lentement ou utiliseront des gestes.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit72: CourseUnit = {
           romanization: "wǒ zhǎo bú dào gōngchē zhàn.",
           translation: "Je ne trouve pas l'arrêt de bus.",
           content:
-            "找不到 — quand vous cherchez quelque chose sans succès. Très utile pour demander de l'aide dans la rue.",
+            "找不到 — quand tu cherches quelque chose sans succès. Très utile pour demander de l'aide dans la rue.",
         },
         {
           type: "example",
@@ -167,7 +167,7 @@ export const unit72: CourseUnit = {
           romanization: "zhè běn shū wǒ kàn bù dǒng.",
           translation: "Ce livre, je ne le comprends pas (en le lisant).",
           content:
-            "看不懂 = lire sans comprendre. Notez la différence avec 聽不懂 (écouter sans comprendre).",
+            "看不懂 = lire sans comprendre. Note la différence avec 聽不懂 (écouter sans comprendre).",
         },
       ],
     },

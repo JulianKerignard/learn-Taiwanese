@@ -173,7 +173,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour la forme négative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise PAS 不比 pour une simple négation de comparaison. 不比 existe mais a un sens différent et plus avancé (« n'est pas forcément plus... que »). Au niveau débutant, tenez-vous à 沒有.",
+            "Pour la forme négative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise PAS 不比 pour une simple négation de comparaison. 不比 existe mais a un sens différent et plus avancé (« n'est pas forcément plus... que »). Au niveau débutant, tiens-toi à 沒有.",
         },
         {
           type: "example",
@@ -191,7 +191,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Maintenant que vous savez exprimer des opinions, il faut comprendre comment les Taïwanais les expriment (ou plutôt les évitent). À Taïwan, la communication est souvent indirecte. On préfère l'harmonie sociale à l'expression brute de ses pensées. Dire directement « c'est mauvais » ou « je n'aime pas » peut mettre mal à l'aise.",
+            "Maintenant que tu sais exprimer des opinions, il faut comprendre comment les Taïwanais les expriment (ou plutôt les évitent). À Taïwan, la communication est souvent indirecte. On préfère l'harmonie sociale à l'expression brute de ses pensées. Dire directement « c'est mauvais » ou « je n'aime pas » peut mettre mal à l'aise.",
         },
         {
           type: "text",
@@ -225,12 +225,12 @@ export const unit14: CourseUnit = {
         {
           type: "comparison",
           content:
-            "En France, on valorise l'opinion tranchée : « C'est nul » ou « C'est génial ». À Taïwan, on nuance : 還可以 (ça peut aller), 不錯啊 (pas mal quand même). Si un Taïwanais dit 還好, ne pensez pas qu'il est indifférent. Il est juste poli. Et si vous dites « ce restaurant est mauvais », votre ami taïwanais pourrait être gêné, surtout s'il l'a choisi.",
+            "En France, on valorise l'opinion tranchée : « C'est nul » ou « C'est génial ». À Taïwan, on nuance : 還可以 (ça peut aller), 不錯啊 (pas mal quand même). Si un Taïwanais dit 還好, ne pense pas qu'il est indifférent. Il est juste poli. Et si tu dis « ce restaurant est mauvais », ton ami taïwanais pourrait être gêné, surtout s'il l'a choisi.",
         },
         {
           type: "text",
           content:
-            "Les Taïwanais évitent la confrontation directe. Quand quelqu'un demande votre avis et que vous n'aimez pas quelque chose, vous ne dites JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Vous dites 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on vous propose quelque chose que vous ne voulez pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taïwan. Si vous êtes trop direct, les Taïwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de vous reproposer quoi que ce soit.",
+            "Les Taïwanais évitent la confrontation directe. Quand quelqu'un demande ton avis et que tu n'aimes pas quelque chose, tu ne dis JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Tu dis 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on te propose quelque chose que tu ne veux pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taïwan. Si tu es trop direct, les Taïwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de te reproposer quoi que ce soit.",
         },
         {
           type: "text",
@@ -249,12 +249,12 @@ export const unit14: CourseUnit = {
           native: "這個可能不太適合我",
           romanization: "zhège kěnéng bú tài shìhé wǒ",
           translation: "Ça ne me convient peut-être pas",
-          content: "Double adoucissement : 可能 (peut-être) + 不太 (pas trop). La personne en face comprend que vous n'aimez pas, mais personne ne perd la face.",
+          content: "Double adoucissement : 可能 (peut-être) + 不太 (pas trop). La personne en face comprend que tu n'aimes pas, mais personne ne perd la face.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : quand on vous demande 怎麼樣？ (c'est comment ?), commencez par 不錯 (pas mal / plutôt bien). C'est poli, positif, et parfaitement adapté à la culture. Vous pouvez ensuite préciser avec 可是... (mais...) si vous avez une critique.",
+            "Conseil pratique : quand on te demande 怎麼樣？ (c'est comment ?), commence par 不錯 (pas mal / plutôt bien). C'est poli, positif, et parfaitement adapté à la culture. Tu peux ensuite préciser avec 可是... (mais...) si tu as une critique.",
         },
       ],
     },

@@ -82,7 +82,7 @@ export const unit60: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, les adjectifs se comportent comme des verbes d'état. Trois structures essentielles permettent de les utiliser au quotidien : l'affirmation avec 很, la négation avec 不, et la comparaison avec 比. Maîtriser ces trois structures vous permettra d'exprimer la grande majorité de vos opinions.",
+            "En chinois, les adjectifs se comportent comme des verbes d'état. Trois structures essentielles permettent de les utiliser au quotidien : l'affirmation avec 很, la négation avec 不, et la comparaison avec 比. Maîtriser ces trois structures te permettra d'exprimer la grande majorité de tes opinions.",
         },
         {
           type: "example",
@@ -127,12 +127,12 @@ export const unit60: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Récapitulatif des trois structures : affirmation 很+adj (台灣很熱 = Taïwan est chaud), négation 不+adj (今天不熱 = Aujourd'hui il ne fait pas chaud), comparaison A+比+B+adj (台灣比法國熱 = Taïwan est plus chaud que la France). Ces trois structures couvrent 90% de vos besoins pour exprimer des qualités.",
+            "Récapitulatif des trois structures : affirmation 很+adj (台灣很熱 = Taïwan est chaud), négation 不+adj (今天不熱 = Aujourd'hui il ne fait pas chaud), comparaison A+比+B+adj (台灣比法國熱 = Taïwan est plus chaud que la France). Ces trois structures couvrent 90% de tes besoins pour exprimer des qualités.",
         },
         {
           type: "tip",
           content:
-            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit JAMAIS 台灣是熱 pour « Taïwan est chaud ». On dit 台灣很熱. Retenez la règle d'or : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
+            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit JAMAIS 台灣是熱 pour « Taïwan est chaud ». On dit 台灣很熱. Retiens la règle d'or : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
         },
       ],
     },
@@ -177,7 +177,7 @@ export const unit60: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour un Français à Taïwan, adoptez cette stratégie : utilisez 有一點 + adjectif négatif pour les critiques légères, et réservez 太...了 pour les exclamations positives (太好了！太好吃了！). Pour les opinions négatives fortes, utilisez 不太 + adjectif positif : 不太好 (pas très bon) au lieu de 很壞 (très mauvais). Vos interlocuteurs taïwanais apprécieront cette délicatesse.",
+            "Pour un Français à Taïwan, adopte cette stratégie : utilise 有一點 + adjectif négatif pour les critiques légères, et réserve 太...了 pour les exclamations positives (太好了！太好吃了！). Pour les opinions négatives fortes, utilise 不太 + adjectif positif : 不太好 (pas très bon) au lieu de 很壞 (très mauvais). Tes interlocuteurs taïwanais apprécieront cette délicatesse.",
         },
       ],
     },

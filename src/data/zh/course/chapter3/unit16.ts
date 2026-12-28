@@ -103,7 +103,7 @@ export const unit16: CourseUnit = {
           romanization: "wǒ méi chī guò chòudòufu",
           translation: "Je n'ai jamais mangé de tofu puant",
           content:
-            "沒 + verbe + 過 : le 過 reste ! Comparez : 我沒吃 (je n'ai pas mangé) vs 我沒吃過 (je n'ai JAMAIS mangé).",
+            "沒 + verbe + 過 : le 過 reste ! Compare : 我沒吃 (je n'ai pas mangé) vs 我沒吃過 (je n'ai JAMAIS mangé).",
         },
         {
           type: "tip",
@@ -220,7 +220,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le moment de synthèse. Avec 了 (unité 15), 過, et 會, vous disposez des trois outils aspectuels et temporels fondamentaux du chinois. Chacun répond à une question différente et s'utilise dans un contexte précis.",
+            "Voici le moment de synthèse. Avec 了 (unité 15), 過, et 會, tu disposes des trois outils aspectuels et temporels fondamentaux du chinois. Chacun répond à une question différente et s'utilise dans un contexte précis.",
         },
         {
           type: "comparison",
@@ -230,7 +230,7 @@ export const unit16: CourseUnit = {
         {
           type: "tip",
           content:
-            "Règle de choix rapide : 了 = événement spécifique accompli (« quand ? » a une réponse). 過 = expérience générale (« déjà/jamais »). 會 = futur ou capacité (« va/sait »). Si vous pouvez ajouter « hier » ou « ce matin » → 了. Si vous pouvez ajouter « dans ma vie » → 過. Si vous pouvez ajouter « demain » ou « savoir » → 會.",
+            "Règle de choix rapide : 了 = événement spécifique accompli (« quand ? » a une réponse). 過 = expérience générale (« déjà/jamais »). 會 = futur ou capacité (« va/sait »). Si tu peux ajouter « hier » ou « ce matin » → 了. Si tu peux ajouter « dans ma vie » → 過. Si tu peux ajouter « demain » ou « savoir » → 會.",
         },
         {
           type: "text",
@@ -266,7 +266,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Maintenant que vous savez exprimer le passé accompli (了), l'expérience (過), et le futur (會), il vous faut des connecteurs pour lier vos phrases et construire un récit fluide. Voici les quatre structures de connexion les plus utilisées.",
+            "Maintenant que tu sais exprimer le passé accompli (了), l'expérience (過), et le futur (會), il te faut des connecteurs pour lier tes phrases et construire un récit fluide. Voici les quatre structures de connexion les plus utilisées.",
         },
         {
           type: "text",
@@ -279,7 +279,7 @@ export const unit16: CourseUnit = {
           romanization: "yīnwèi xiàyǔ le, suǒyǐ wǒ méi chūmén",
           translation: "Parce qu'il a plu, je ne suis pas sorti",
           content:
-            "因為 + cause，所以 + conséquence. Notez le 了 après 下雨 (l'accomplissement de la pluie).",
+            "因為 + cause，所以 + conséquence. Note le 了 après 下雨 (l'accomplissement de la pluie).",
         },
         {
           type: "text",
@@ -337,7 +337,7 @@ export const unit16: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ces connecteurs sont le ciment de vos récits. Sans eux, vos phrases restent isolées. Avec eux, vous pouvez raconter une journée, expliquer une décision, ou décrire un plan. Pratiquez-les en combinaison avec 了, 過, et 會.",
+            "Ces connecteurs sont le ciment de tes récits. Sans eux, tes phrases restent isolées. Avec eux, tu peux raconter une journée, expliquer une décision, ou décrire un plan. Pratique-les en combinaison avec 了, 過, et 會.",
         },
       ],
     },

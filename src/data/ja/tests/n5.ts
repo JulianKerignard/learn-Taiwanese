@@ -78,7 +78,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "たかい",
     options: ["たかい", "たがい", "ながい", "こうい"],
     optionsHint: ["takai", "tagai", "nagai", "koui"],
-    hint: "長 (ながい) ressemble beaucoup à 高 : vérifiez lequel est écrit avant de choisir.",
+    hint: "長 (ながい) ressemble beaucoup à 高 : vérifie lequel est écrit avant de choisir.",
   },
   {
     id: "n5-v-07",

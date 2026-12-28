@@ -177,7 +177,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "CONNECTEURS LOGIQUES — 因為...所以... (parce que... donc...), 雖然...但是... (bien que... mais...), 不但...而且... (non seulement... mais aussi...). Ces structures donnent de la fluidité et de la nuance à votre expression.",
+            "CONNECTEURS LOGIQUES — 因為...所以... (parce que... donc...), 雖然...但是... (bien que... mais...), 不但...而且... (non seulement... mais aussi...). Ces structures donnent de la fluidité et de la nuance à ton expression.",
         },
         {
           type: "example",
@@ -191,7 +191,7 @@ export const unit50: CourseUnit = {
         {
           type: "tip",
           content:
-            "Félicitations ! Si vous maîtrisez les structures 了/過/會, les comparaisons avec 比, les conditions avec 如果...就..., et les connecteurs logiques, vous avez atteint le niveau HSK 2 / TOCFL Niveau 2. Vous pouvez mener des conversations substantielles en chinois.",
+            "Félicitations ! Si tu maîtrises les structures 了/過/會, les comparaisons avec 比, les conditions avec 如果...就..., et les connecteurs logiques, tu as atteint le niveau HSK 2 / TOCFL Niveau 2. Tu peux mener des conversations substantielles en chinois.",
         },
       ],
     },

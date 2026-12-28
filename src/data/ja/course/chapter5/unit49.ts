@@ -18,7 +18,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Prenez la forme en て et ajoutez も : 雨が降っても, « même s'il pleut ». Le résultat annoncé dans la seconde partie ne dépend pas de la condition : il aura lieu de toute façon. Adjectif en い : 高い → 高くても ; adjectif en な et nom : 静かでも、雨でも. Au négatif : 行かなくても, « même sans y aller » — c'est la base du なくてもいい de l'unité 22.",
+            "Prends la forme en て et ajoute も : 雨が降っても, « même s'il pleut ». Le résultat annoncé dans la seconde partie ne dépend pas de la condition : il aura lieu de toute façon. Adjectif en い : 高い → 高くても ; adjectif en な et nom : 静かでも、雨でも. Au négatif : 行かなくても, « même sans y aller » — c'est la base du なくてもいい de l'unité 22.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit49: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour mémoriser, retenez ce couple : 雨が降ったら、行きません (« s'il pleut, je n'irai pas ») / 雨が降っても、行きます (« même s'il pleut, j'irai »). Même début, mais たら fait dépendre le résultat de la condition, alors que ても coupe ce lien : la décision finale s'inverse.",
+            "Pour mémoriser, retiens ce couple : 雨が降ったら、行きません (« s'il pleut, je n'irai pas ») / 雨が降っても、行きます (« même s'il pleut, j'irai »). Même début, mais たら fait dépendre le résultat de la condition, alors que ても coupe ce lien : la décision finale s'inverse.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit49: CourseUnit = {
           romanization: "isshoukenmei benkyou shita noni, shiken ni ochite shimaimashita.",
           translation: "J'ai eu beau travailler de toutes mes forces, j'ai raté l'examen.",
           content:
-            "試験に落ちる, « échouer à un examen » (l'intransitif de l'unité 33). 〜てしまいました renforce le regret ; cet auxiliaire sera étudié au niveau suivant, retenez ici qu'il accompagne souvent のに.",
+            "試験に落ちる, « échouer à un examen » (l'intransitif de l'unité 33). 〜てしまいました renforce le regret ; cet auxiliaire sera étudié au niveau suivant, retiens ici qu'il accompagne souvent のに.",
         },
         {
           type: "warning",
@@ -105,7 +105,7 @@ export const unit49: CourseUnit = {
           romanization: "kono mise wa takai desu ga, totemo oishii desu.",
           translation: "Ce restaurant est cher, mais c'est très bon.",
           content:
-            "Opposition simple, sans émotion particulière. Comparez avec 高いのに、おいしくない (« c'est cher, et pourtant ce n'est même pas bon ») : のに ajoute l'agacement.",
+            "Opposition simple, sans émotion particulière. Compare avec 高いのに、おいしくない (« c'est cher, et pourtant ce n'est même pas bon ») : のに ajoute l'agacement.",
         },
         {
           type: "text",
@@ -118,7 +118,7 @@ export const unit49: CourseUnit = {
           romanization: "anou, kono chikaku ni yuubinkyoku ga aru to kiita n desu kedo...",
           translation: "Euh, on m'a dit qu'il y avait une poste près d'ici…",
           content:
-            "La phrase s'arrête sur けど, et la question (« où est-elle ? ») n'est jamais posée. L'interlocuteur la devine et vous répond. C'est la façon la plus courante et la plus polie d'aborder un inconnu.",
+            "La phrase s'arrête sur けど, et la question (« où est-elle ? ») n'est jamais posée. L'interlocuteur la devine et te répond. C'est la façon la plus courante et la plus polie d'aborder un inconnu.",
         },
         {
           type: "tip",
@@ -134,7 +134,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "のに est un mot chargé. Il est parfaitement naturel quand vous parlez de vous-même (早く寝たのに、眠い, « je me suis couché tôt et pourtant j'ai sommeil ») ou dans une conversation entre proches. Dirigé vers quelqu'un en face de vous, en revanche, il devient un reproche direct, et le japonais évite ce genre de confrontation ouverte.",
+            "のに est un mot chargé. Il est parfaitement naturel quand tu parles de toi-même (早く寝たのに、眠い, « je me suis couché tôt et pourtant j'ai sommeil ») ou dans une conversation entre proches. Dirigé vers quelqu'un en face de toi, en revanche, il devient un reproche direct, et le japonais évite ce genre de confrontation ouverte.",
         },
         {
           type: "example",
@@ -152,7 +152,7 @@ export const unit49: CourseUnit = {
         {
           type: "warning",
           content:
-            "Méfiez-vous du ton de la phrase qu'on vous adresse : un のに en fin de phrase, dit par un Japonais, signale presque toujours un mécontentement ou un regret, même si le reste est poli. C'est un indice à ne pas manquer.",
+            "Méfie-toi du ton de la phrase qu'on t'adresse : un のに en fin de phrase, dit par un Japonais, signale presque toujours un mécontentement ou un regret, même si le reste est poli. C'est un indice à ne pas manquer.",
         },
       ],
     },
@@ -218,7 +218,7 @@ export const unit49: CourseUnit = {
     "Mot interrogatif + ても : « avoir beau », « quel que soit ». いくら食べても、何度聞いても、だれに聞いても.",
     "Forme neutre + のに (な + のに après un nom ou un adjectif en な) : « alors que », sur un fait réel qui contredit l'attente, avec surprise ou dépit. Jamais d'ordre ni de demande après のに.",
     "けど / が : « mais », sans émotion ; が est plus soutenu. Ils servent aussi à introduire un sujet et à laisser une question en suspens : 郵便局があると聞いたんですけど…",
-    "のに dirigé vers quelqu'un est un reproche. Face à un supérieur ou à un client, préférez けど / が et une question.",
+    "のに dirigé vers quelqu'un est un reproche. Face à un supérieur ou à un client, préfère けど / が et une question.",
   ],
 
   vocabulary: [

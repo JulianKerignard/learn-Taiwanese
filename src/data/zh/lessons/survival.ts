@@ -9,12 +9,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Quand vous arrivez à Taïwan sans parler chinois, il y a un moment de vertige. Les panneaux sont en caractères, les gens parlent vite, et votre anglais ne fonctionne pas aussi bien que vous l'espériez. La bonne nouvelle : avec une trentaine de phrases bien choisies, vous pouvez survivre à 90% des situations quotidiennes. Ces phrases ne sont pas classées par thème grammatical mais par situation réelle — parce que dans la vraie vie, vous n'avez pas besoin de savoir conjuguer, vous avez besoin de trouver les toilettes, acheter à manger, et rentrer chez vous.",
+          "Quand tu arrives à Taïwan sans parler chinois, il y a un moment de vertige. Les panneaux sont en caractères, les gens parlent vite, et ton anglais ne fonctionne pas aussi bien que tu l'espérais. La bonne nouvelle : avec une trentaine de phrases bien choisies, tu peux survivre à 90% des situations quotidiennes. Ces phrases ne sont pas classées par thème grammatical mais par situation réelle — parce que dans la vraie vie, tu n'as pas besoin de savoir conjuguer, tu as besoin de trouver les toilettes, acheter à manger, et rentrer chez toi.",
       },
       {
         type: "text",
         content:
-          "DEMANDER — Toute question à un inconnu doit commencer par 請問 (qǐngwèn). Ce n'est pas simplement « excusez-moi » — c'est une formule qui signifie littéralement « je demande poliment » et qui indique à votre interlocuteur que vous allez lui poser une question. Sans ce préambule, aborder quelqu'un directement avec votre question peut sembler brusque. C'est l'équivalent de lever la main avant de parler. En France, on peut interpeller quelqu'un avec « pardon, vous savez où est... ? ». À Taïwan, 請問 remplit exactement cette fonction — mais elle est quasi obligatoire. Utilisez-la systématiquement.",
+          "DEMANDER — Toute question à un inconnu doit commencer par 請問 (qǐngwèn). Ce n'est pas simplement « excusez-moi » — c'est une formule qui signifie littéralement « je demande poliment » et qui indique à ton interlocuteur que tu vas lui poser une question. Sans ce préambule, aborder quelqu'un directement avec ta question peut sembler brusque. C'est l'équivalent de lever la main avant de parler. En France, on peut interpeller quelqu'un avec « pardon, vous savez où est... ? ». À Taïwan, 請問 remplit exactement cette fonction — mais elle est quasi obligatoire. Utilise-la systématiquement.",
       },
       {
         type: "example",
@@ -33,7 +33,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "REMERCIER — 謝謝 (xiè xiè) est universel et fonctionne partout. Mais à Taïwan, les gens ajoutent souvent un geste : un petit hochement de tête, ou les deux mains jointes en signe de gratitude. Pour dire « merci beaucoup », dites 非常感謝 (fēicháng gǎnxiè) — c'est plus formel et plus intense. Dans un contexte décontracté, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant chez les jeunes. Et quand quelqu'un vous remercie, répondez 不客氣 (bú kèqì, « de rien », littéralement « ne sois pas poli ») ou 不會 (bú huì, « c'est rien », version très taïwanaise et décontractée).",
+          "REMERCIER — 謝謝 (xiè xiè) est universel et fonctionne partout. Mais à Taïwan, les gens ajoutent souvent un geste : un petit hochement de tête, ou les deux mains jointes en signe de gratitude. Pour dire « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè) — c'est plus formel et plus intense. Dans un contexte décontracté, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant chez les jeunes. Et quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien », littéralement « ne sois pas poli ») ou 不會 (bú huì, « c'est rien », version très taïwanaise et décontractée).",
       },
       {
         type: "example",
@@ -52,7 +52,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "S'EXCUSER — C'est ici que les nuances taïwanaises sont cruciales. Il existe trois niveaux d'excuse, et les confondre peut créer des malentendus. Le premier niveau est 不好意思 (bù hǎo yìsi), l'expression la plus utilisée à Taïwan. Littéralement « embarrassé », elle s'emploie pour attirer l'attention de quelqu'un, pour une gêne mineure (bousculer quelqu'un dans le métro, arriver 2 minutes en retard), ou même comme préambule poli (« excusez-moi de vous déranger... »). C'est l'huile sociale de Taïwan — vous l'entendrez des dizaines de fois par jour. Le deuxième niveau est 對不起 (duìbùqǐ), qui est une vraie excuse, chargée d'un sentiment de faute. Littéralement « je ne peux pas faire face » (sous-entendu : à la honte de ce que j'ai fait). C'est pour les erreurs sérieuses : avoir cassé quelque chose, avoir blessé quelqu'un, avoir manqué un engagement important. Le troisième niveau est 抱歉 (bàoqiàn), qui est l'excuse la plus formelle et la plus grave, utilisée dans les contextes professionnels ou officiels. Si un magasin est en rupture de stock, l'employé dira 很抱歉 (hěn bàoqiàn, « je suis sincèrement désolé »).",
+          "S'EXCUSER — C'est ici que les nuances taïwanaises sont cruciales. Il existe trois niveaux d'excuse, et les confondre peut créer des malentendus. Le premier niveau est 不好意思 (bù hǎo yìsi), l'expression la plus utilisée à Taïwan. Littéralement « embarrassé », elle s'emploie pour attirer l'attention de quelqu'un, pour une gêne mineure (bousculer quelqu'un dans le métro, arriver 2 minutes en retard), ou même comme préambule poli (« excusez-moi de vous déranger... »). C'est l'huile sociale de Taïwan — tu l'entendras des dizaines de fois par jour. Le deuxième niveau est 對不起 (duìbùqǐ), qui est une vraie excuse, chargée d'un sentiment de faute. Littéralement « je ne peux pas faire face » (sous-entendu : à la honte de ce que j'ai fait). C'est pour les erreurs sérieuses : avoir cassé quelque chose, avoir blessé quelqu'un, avoir manqué un engagement important. Le troisième niveau est 抱歉 (bàoqiàn), qui est l'excuse la plus formelle et la plus grave, utilisée dans les contextes professionnels ou officiels. Si un magasin est en rupture de stock, l'employé dira 很抱歉 (hěn bàoqiàn, « je suis sincèrement désolé »).",
       },
       {
         type: "example",
@@ -63,7 +63,7 @@ const sections: CourseSection[] = [
       },
       {
         type: "example",
-        content: "Excuse sincère — vous avez fait une erreur",
+        content: "Excuse sincère — tu as fait une erreur",
         native: "對不起，是我的錯。",
         romanization: "Duìbùqǐ, shì wǒ de cuò.",
         translation: "Pardon, c'est ma faute.",
@@ -90,7 +90,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "SE DÉPLACER — Les phrases de direction sont simples à Taïwan grâce à la structure logique du chinois. 左邊 (zuǒbiān, à gauche), 右邊 (yòubiān, à droite), 直走 (zhí zǒu, tout droit), 前面 (qiánmiàn, devant), 後面 (hòumiàn, derrière). Pour demander son chemin : ...在哪裡？(...zài nǎlǐ? — où est... ?). Pour prendre un taxi : 我要去... (wǒ yào qù... — je veux aller à...) suivi de l'adresse ou du nom du lieu. Le chauffeur de taxi comprendra même si votre prononciation est approximative — montrez l'adresse sur votre téléphone en dernier recours.",
+          "SE DÉPLACER — Les phrases de direction sont simples à Taïwan grâce à la structure logique du chinois. 左邊 (zuǒbiān, à gauche), 右邊 (yòubiān, à droite), 直走 (zhí zǒu, tout droit), 前面 (qiánmiàn, devant), 後面 (hòumiàn, derrière). Pour demander son chemin : ...在哪裡？(...zài nǎlǐ? — où est... ?). Pour prendre un taxi : 我要去... (wǒ yào qù... — je veux aller à...) suivi de l'adresse ou du nom du lieu. Le chauffeur de taxi comprendra même si ta prononciation est approximative — montre l'adresse sur ton téléphone en dernier recours.",
       },
       {
         type: "example",
@@ -102,7 +102,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "URGENCE — Certaines phrases doivent être prêtes dans votre tête pour les moments critiques. 救命！(jiùmìng! — Au secours !) est le cri d'alarme universel. 請幫幫我 (qǐng bāng bāng wǒ — aidez-moi s'il vous plaît) est plus calme mais tout aussi efficace. 我需要看醫生 (wǒ xūyào kàn yīshēng — j'ai besoin de voir un médecin). 請叫警察 (qǐng jiào jǐngchá — appelez la police). 請叫救護車 (qǐng jiào jiùhùchē — appelez une ambulance). En cas d'urgence médicale à Taïwan, composez le 119. Pour la police, composez le 110. Ces numéros sont l'INVERSE de ceux de la Chine continentale — ne les confondez pas.",
+          "URGENCE — Certaines phrases doivent être prêtes dans ta tête pour les moments critiques. 救命！(jiùmìng! — Au secours !) est le cri d'alarme universel. 請幫幫我 (qǐng bāng bāng wǒ — aidez-moi s'il vous plaît) est plus calme mais tout aussi efficace. 我需要看醫生 (wǒ xūyào kàn yīshēng — j'ai besoin de voir un médecin). 請叫警察 (qǐng jiào jǐngchá — appelez la police). 請叫救護車 (qǐng jiào jiùhùchē — appelez une ambulance). En cas d'urgence médicale à Taïwan, compose le 119. Pour la police, compose le 110. Ces numéros sont l'INVERSE de ceux de la Chine continentale — ne les confonds pas.",
       },
       {
         type: "example",
@@ -114,7 +114,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention de quelqu'un, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si vous ne deviez retenir qu'une seule expression de cette liste, ce serait celle-ci.",
+          "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention de quelqu'un, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si tu ne devais retenir qu'une seule expression de cette liste, ce serait celle-ci.",
       },
     ],
   },
@@ -125,12 +125,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Vous ne pouvez pas encore lire le chinois couramment, mais il existe une cinquantaine de caractères qu'on voit absolument partout à Taïwan — sur les panneaux, dans le métro, sur les devantures de magasins, dans les ascenseurs. Connaître ces caractères, c'est passer de « je suis complètement perdu » à « je comprends l'essentiel de mon environnement ». Ce ne sont pas des mots de vocabulaire abstraits — ce sont des informations pratiques de survie urbaine.",
+          "Tu ne peux pas encore lire le chinois couramment, mais il existe une cinquantaine de caractères qu'on voit absolument partout à Taïwan — sur les panneaux, dans le métro, sur les devantures de magasins, dans les ascenseurs. Connaître ces caractères, c'est passer de « je suis complètement perdu » à « je comprends l'essentiel de mon environnement ». Ce ne sont pas des mots de vocabulaire abstraits — ce sont des informations pratiques de survie urbaine.",
       },
       {
         type: "text",
         content:
-          "Les panneaux de base — ENTRÉE et SORTIE. Deux caractères que vous verrez dans chaque bâtiment, chaque station de métro, chaque parking : 出口 (chūkǒu, sortie) et 入口 (rùkǒu, entrée). 出 signifie « sortir » et 口 signifie « bouche, ouverture ». Une sortie est littéralement une « bouche de sortie ». 入 signifie « entrer ». Ces caractères sont souvent accompagnés de flèches, mais pas toujours. Dans le MRT de Taipei, les sorties sont numérotées : 出口1, 出口2, etc. Apprenez-les — c'est votre GPS de base.",
+          "Les panneaux de base — ENTRÉE et SORTIE. Deux caractères que tu verras dans chaque bâtiment, chaque station de métro, chaque parking : 出口 (chūkǒu, sortie) et 入口 (rùkǒu, entrée). 出 signifie « sortir » et 口 signifie « bouche, ouverture ». Une sortie est littéralement une « bouche de sortie ». 入 signifie « entrer ». Ces caractères sont souvent accompagnés de flèches, mais pas toujours. Dans le MRT de Taipei, les sorties sont numérotées : 出口1, 出口2, etc. Apprends-les — c'est ton GPS de base.",
       },
       {
         type: "example",
@@ -150,7 +150,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (jìnzhǐ xīyān, interdiction de fumer), 禁止拍照 (jìnzhǐ pāizhào, interdiction de photographier), 禁止飲食 (jìnzhǐ yǐnshí, interdiction de manger et boire — dans le MRT !). 小心 (xiǎoxīn, attention/prudence) : 小心地滑 (xiǎoxīn dì huá, attention sol glissant), 小心階梯 (xiǎoxīn jiētī, attention marches). 危險 (wēixiǎn, danger) est le panneau le plus sérieux — quand vous le voyez, ne passez pas.",
+          "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (jìnzhǐ xīyān, interdiction de fumer), 禁止拍照 (jìnzhǐ pāizhào, interdiction de photographier), 禁止飲食 (jìnzhǐ yǐnshí, interdiction de manger et boire — dans le MRT !). 小心 (xiǎoxīn, attention/prudence) : 小心地滑 (xiǎoxīn dì huá, attention sol glissant), 小心階梯 (xiǎoxīn jiētī, attention marches). 危險 (wēixiǎn, danger) est le panneau le plus sérieux — quand tu le vois, ne passe pas.",
       },
       {
         type: "example",
@@ -163,7 +163,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux du MRT de Taipei sont un cours de chinois à eux seuls. 月台 (yuètái, quai) — littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) — quand vous devez changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) — la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les convenience stores, et même certains taxis. 儲值 (chǔzhí, recharger) — vous verrez ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT de Taipei est l'un des meilleurs du monde : propre, ponctuel, climatisé, bon marché. Maîtrisez son vocabulaire et vous maîtrisez la ville.",
+          "Les panneaux du MRT de Taipei sont un cours de chinois à eux seuls. 月台 (yuètái, quai) — littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) — quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) — la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les convenience stores, et même certains taxis. 儲值 (chǔzhí, recharger) — tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT de Taipei est l'un des meilleurs du monde : propre, ponctuel, climatisé, bon marché. Maîtrise son vocabulaire et tu maîtrises la ville.",
       },
       {
         type: "example",
@@ -216,37 +216,37 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La communication non-verbale à Taïwan est un monde en soi, et ignorer ses codes peut mener à des malentendus ou à des situations gênantes. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir — tout cela suit des règles différentes de la France. Comprendre ces codes est aussi important que de connaître les mots, car le langage du corps parle avant vous.",
+          "La communication non-verbale à Taïwan est un monde en soi, et ignorer ses codes peut mener à des malentendus ou à des situations gênantes. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir — tout cela suit des règles différentes de la France. Comprendre ces codes est aussi important que de connaître les mots, car le langage du corps parle avant toi.",
       },
       {
         type: "text",
         content:
-          "POINTER — En France, on pointe du doigt sans y penser. À Taïwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilisez la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointez avec la main ouverte plutôt qu'avec un seul doigt. Pour compter sur ses doigts, la méthode est aussi différente : les Taïwanais peuvent compter jusqu'à 10 sur une seule main grâce à un système de gestes spécifique. Le chiffre 6 se fait avec le pouce et le petit doigt tendus (comme le « hang loose » américain), le 7 en joignant le bout de tous les doigts, le 8 en tendant le pouce et l'index en L, le 9 en repliant l'index, le 10 en croisant les index ou en serrant le poing.",
+          "POINTER — En France, on pointe du doigt sans y penser. À Taïwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilise la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointe avec la main ouverte plutôt qu'avec un seul doigt. Pour compter sur ses doigts, la méthode est aussi différente : les Taïwanais peuvent compter jusqu'à 10 sur une seule main grâce à un système de gestes spécifique. Le chiffre 6 se fait avec le pouce et le petit doigt tendus (comme le « hang loose » américain), le 7 en joignant le bout de tous les doigts, le 8 en tendant le pouce et l'index en L, le 9 en repliant l'index, le 10 en croisant les index ou en serrant le poing.",
       },
       {
         type: "text",
         content:
-          "LA TÊTE — Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter absolument à Taïwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps — c'est le siège de l'âme. Même ébouriffer les cheveux d'un enfant en signe d'affection, geste courant en France, peut choquer certains Taïwanais. Si vous voulez montrer de l'affection à un enfant, tapotez-lui l'épaule ou le dos. Cette sensibilité s'étend aux statues et représentations religieuses : ne touchez jamais la tête d'une statue dans un temple.",
+          "LA TÊTE — Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter absolument à Taïwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps — c'est le siège de l'âme. Même ébouriffer les cheveux d'un enfant en signe d'affection, geste courant en France, peut choquer certains Taïwanais. Si tu veux montrer de l'affection à un enfant, tapote-lui l'épaule ou le dos. Cette sensibilité s'étend aux statues et représentations religieuses : ne touche jamais la tête d'une statue dans un temple.",
       },
       {
         type: "tip",
         content:
-          "Au temple : retirez votre chapeau, ne pointez pas les statues, ne touchez pas les offrandes, et si vous voulez prendre des photos, demandez d'abord si c'est autorisé. La plupart des temples le permettent, mais il est poli de demander.",
+          "Au temple : retire ton chapeau, ne pointe pas les statues, ne touche pas les offrandes, et si tu veux prendre des photos, demande d'abord si c'est autorisé. La plupart des temples le permettent, mais il est poli de demander.",
       },
       {
         type: "text",
         content:
-          "DONNER ET RECEVOIR — À Taïwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Quand quelqu'un vous tend sa carte de visite à deux mains, prenez-la à deux mains, regardez-la brièvement (c'est une marque de considération), puis rangez-la soigneusement — jamais dans la poche arrière de votre pantalon, ce qui serait perçu comme un manque de respect. Pour l'argent, la même règle s'applique : quand vous payez au marché ou dans un petit restaurant, tendre le billet à deux mains est plus poli. Dans les magasins modernes, vous pouvez simplement poser l'argent dans le petit plateau prévu à cet effet sur le comptoir.",
+          "DONNER ET RECEVOIR — À Taïwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Quand quelqu'un te tend sa carte de visite à deux mains, prends-la à deux mains, regarde-la brièvement (c'est une marque de considération), puis range-la soigneusement — jamais dans la poche arrière de ton pantalon, ce qui serait perçu comme un manque de respect. Pour l'argent, la même règle s'applique : quand tu paies au marché ou dans un petit restaurant, tendre le billet à deux mains est plus poli. Dans les magasins modernes, tu peux simplement poser l'argent dans le petit plateau prévu à cet effet sur le comptoir.",
       },
       {
         type: "tip",
         content:
-          "Quand on vous offre un cadeau à Taïwan, ne l'ouvrez pas immédiatement devant la personne (sauf si elle vous y invite). C'est l'opposé de la culture française où on ouvre le cadeau devant le donneur. À Taïwan, ouvrir le cadeau en privé est considéré comme plus délicat — cela évite au donneur un potentiel embarras si le cadeau ne vous plaît pas.",
+          "Quand on t'offre un cadeau à Taïwan, ne l'ouvre pas immédiatement devant la personne (sauf si elle te y invite). C'est l'opposé de la culture française où on ouvre le cadeau devant le donneur. À Taïwan, ouvrir le cadeau en privé est considéré comme plus délicat — cela évite au donneur un potentiel embarras si le cadeau ne te plaît pas.",
       },
       {
         type: "text",
         content:
-          "LA SALUTATION PHYSIQUE — Oubliez la bise. Oubliez les accolades. À Taïwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel, surtout avec des interlocuteurs habitués aux échanges internationaux, mais ce n'est pas le réflexe local. Si quelqu'un vous tend la main, serrez-la — mais ne soyez pas surpris si elle est plus molle qu'en France : une poignée de main ferme « à la française » ou « à l'américaine » peut être perçue comme agressive. La distance physique est plus proche qu'en France dans la foule (métro, marchés de nuit), mais plus grande dans les conversations en tête-à-tête. Ne soyez pas surpris si un Taïwanais vous parle à 80 cm de distance là où un Français se tiendrait à 50 cm.",
+          "LA SALUTATION PHYSIQUE — Oublie la bise. Oublie les accolades. À Taïwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel, surtout avec des interlocuteurs habitués aux échanges internationaux, mais ce n'est pas le réflexe local. Si quelqu'un te tend la main, serre-la — mais ne sois pas surpris si elle est plus molle qu'en France : une poignée de main ferme « à la française » ou « à l'américaine » peut être perçue comme agressive. La distance physique est plus proche qu'en France dans la foule (métro, marchés de nuit), mais plus grande dans les conversations en tête-à-tête. Ne sois pas surpris si un Taïwanais te parle à 80 cm de distance là où un Français se tiendrait à 50 cm.",
       },
       {
         type: "warning",
@@ -256,12 +256,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Évitez de parler fort en public, surtout dans le MRT (métro). Les Taïwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux — même les téléphones sont en mode vibreur. Les Français ont la réputation d'être bruyants à l'étranger — ne confirmez pas le stéréotype.",
+          "Évite de parler fort en public, surtout dans le MRT (métro). Les Taïwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux — même les téléphones sont en mode vibreur. Les Français ont la réputation d'être bruyants à l'étranger — ne confirme pas le stéréotype.",
       },
       {
         type: "tip",
         content:
-          "Le sourire est votre meilleur outil de communication à Taïwan. Quand vous ne comprenez pas, souriez. Quand vous êtes perdu, souriez et demandez de l'aide. Quand vous faites une gaffe, souriez et dites 不好意思. Le sourire taïwanais n'est pas qu'une politesse — c'est un lubrifiant social qui ouvre toutes les portes.",
+          "Le sourire est ton meilleur outil de communication à Taïwan. Quand tu ne comprends pas, souris. Quand tu es perdu, souris et demande de l'aide. Quand tu fais une gaffe, souris et dis 不好意思. Le sourire taïwanais n'est pas qu'une politesse — c'est un lubrifiant social qui ouvre toutes les portes.",
       },
     ],
   },
@@ -272,12 +272,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Il existe en mandarin taïwanais un ensemble d'expressions courtes, presque des réflexes verbaux, que les Taïwanais utilisent constamment dans la conversation. Ce ne sont pas des phrases complètes — ce sont des interjections, des confirmations, des marqueurs d'écoute, des petites réactions qui montrent que vous participez activement à l'échange. Les maîtriser ne vous rendra pas « fluent », mais elles vous rendront naturel. Un étranger qui répond 好的 (hǎo de) au lieu de « OK » ou qui lâche un 真的嗎 (zhēn de ma) au bon moment sera immédiatement perçu comme quelqu'un qui s'intègre.",
+          "Il existe en mandarin taïwanais un ensemble d'expressions courtes, presque des réflexes verbaux, que les Taïwanais utilisent constamment dans la conversation. Ce ne sont pas des phrases complètes — ce sont des interjections, des confirmations, des marqueurs d'écoute, des petites réactions qui montrent que tu participes activement à l'échange. Les maîtriser ne te rendra pas « fluent », mais elles te rendront naturel. Un étranger qui répond 好的 (hǎo de) au lieu de « OK » ou qui lâche un 真的嗎 (zhēn de ma) au bon moment sera immédiatement perçu comme quelqu'un qui s'intègre.",
       },
       {
         type: "text",
         content:
-          "等一下 (děng yíxià) — « Attends une seconde ». Expression extrêmement fréquente. Vous l'entendrez dans les restaurants (le serveur qui vous demande de patienter), dans la rue (quelqu'un qui cherche dans son sac), au téléphone (quelqu'un qui vous met en attente). Utilisez-la quand quelqu'un vous parle trop vite et que vous avez besoin de temps pour comprendre : 等一下，我想一下 (děng yíxià, wǒ xiǎng yíxià — « une seconde, laissez-moi réfléchir »). Sa version plus courte et plus décontractée est 等等 (děng děng).",
+          "等一下 (děng yíxià) — « Attends une seconde ». Expression extrêmement fréquente. Tu l'entendras dans les restaurants (le serveur qui te demande de patienter), dans la rue (quelqu'un qui cherche dans son sac), au téléphone (quelqu'un qui te met en attente). Utilise-la quand quelqu'un te parle trop vite et que tu as besoin de temps pour comprendre : 等一下，我想一下 (děng yíxià, wǒ xiǎng yíxià — « une seconde, laissez-moi réfléchir »). Sa version plus courte et plus décontractée est 等等 (děng děng).",
       },
       {
         type: "example",
@@ -289,7 +289,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "好的 (hǎo de) — « D'accord / OK ». C'est le « OK » taïwanais, prononcé doucement, souvent avec un hochement de tête. Il indique l'accord, la compréhension, l'acceptation. Quelqu'un vous donne une instruction ? 好的. Le serveur annonce que votre plat sera prêt dans 5 minutes ? 好的. C'est la réponse par défaut quand vous comprenez et acceptez ce qu'on vous dit. Ses variantes : 好 (hǎo, plus court et plus décontracté), 好啊 (hǎo a, plus enthousiaste), 好好好 (hǎo hǎo hǎo, « oui oui oui » — marque d'empressement ou d'acquiescement rapide).",
+          "好的 (hǎo de) — « D'accord / OK ». C'est le « OK » taïwanais, prononcé doucement, souvent avec un hochement de tête. Il indique l'accord, la compréhension, l'acceptation. Quelqu'un te donne une instruction ? 好的. Le serveur annonce que ton plat sera prêt dans 5 minutes ? 好的. C'est la réponse par défaut quand tu comprends et acceptes ce qu'on te dit. Ses variantes : 好 (hǎo, plus court et plus décontracté), 好啊 (hǎo a, plus enthousiaste), 好好好 (hǎo hǎo hǎo, « oui oui oui » — marque d'empressement ou d'acquiescement rapide).",
       },
       {
         type: "example",
@@ -301,7 +301,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "對啊 (duì a) — « C'est vrai / Exactement / Tout à fait ». Expression de confirmation et d'accord. Quand quelqu'un dit quelque chose et que vous voulez montrer que vous êtes d'accord ou que vous confirmez : 對啊. C'est plus fort que 好的 — ce n'est pas juste « ok » mais « oui, c'est exactement ça ». Variantes : 對 (duì, plus neutre), 對對對 (duì duì duì, « oui oui oui, exactement »), 沒錯 (méi cuò, « c'est correct, pas d'erreur »).",
+          "對啊 (duì a) — « C'est vrai / Exactement / Tout à fait ». Expression de confirmation et d'accord. Quand quelqu'un dit quelque chose et que tu veux montrer que tu es d'accord ou que tu confirmes : 對啊. C'est plus fort que 好的 — ce n'est pas juste « ok » mais « oui, c'est exactement ça ». Variantes : 對 (duì, plus neutre), 對對對 (duì duì duì, « oui oui oui, exactement »), 沒錯 (méi cuò, « c'est correct, pas d'erreur »).",
       },
       {
         type: "example",
@@ -314,7 +314,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "真的嗎 (zhēn de ma) — « Vraiment ?! / C'est vrai ? ». Expression de surprise, d'incrédulité, ou simplement de politesse conversationnelle pour montrer que vous écoutez activement. Quelqu'un vous raconte quelque chose d'intéressant ? 真的嗎？ — vous montrez que vous êtes engagé dans la conversation. C'est l'équivalent du « Ah bon ?! » français. Variantes : 真的假的 (zhēn de jiǎ de, « vrai ou faux ? » — plus exclamatif et jeune), 是嗎 (shì ma, « ah oui ? » — plus neutre).",
+          "真的嗎 (zhēn de ma) — « Vraiment ?! / C'est vrai ? ». Expression de surprise, d'incrédulité, ou simplement de politesse conversationnelle pour montrer que tu écoutes activement. Quelqu'un te raconte quelque chose d'intéressant ? 真的嗎？ — tu montres que tu es engagé dans la conversation. C'est l'équivalent du « Ah bon ?! » français. Variantes : 真的假的 (zhēn de jiǎ de, « vrai ou faux ? » — plus exclamatif et jeune), 是嗎 (shì ma, « ah oui ? » — plus neutre).",
       },
       {
         type: "example",
@@ -327,7 +327,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "沒問題 (méi wèntí) — « Pas de problème ». L'expression rassurante par excellence. Quelqu'un vous demande un service ? 沒問題. Un commerçant peut-il vous livrer demain ? 沒問題. Vous vous excusez d'un petit retard ? L'autre répond 沒問題. C'est aussi l'expression qu'utilisent les chauffeurs de taxi quand vous montrez l'adresse sur votre téléphone : 沒問題！ signifie « j'ai compris, on y va ».",
+          "沒問題 (méi wèntí) — « Pas de problème ». L'expression rassurante par excellence. Quelqu'un te demande un service ? 沒問題. Un commerçant peut-il te livrer demain ? 沒問題. Tu t'excuses d'un petit retard ? L'autre répond 沒問題. C'est aussi l'expression qu'utilisent les chauffeurs de taxi quand tu montres l'adresse sur ton téléphone : 沒問題！ signifie « j'ai compris, on y va ».",
       },
       {
         type: "example",
@@ -339,7 +339,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "差不多 (chàbuduō) — « À peu près / Plus ou moins / Presque pareil ». Cette expression est un pilier de la mentalité taïwanaise (et chinoise en général). Elle exprime l'approximation, le « c'est assez bien comme ça ». Quelqu'un vous demande si vous parlez chinois ? 差不多 (« un peu, plus ou moins »). Un plat est similaire à un autre ? 差不多. C'est aussi une philosophie de vie — ne pas chercher la perfection absolue, accepter que « suffisamment bon » est souvent suffisant. Cette expression a même donné naissance à un essai satirique célèbre de Hu Shi (胡適) en 1919 : « Monsieur À-Peu-Près » (差不多先生), critiquant ce trait culturel.",
+          "差不多 (chàbuduō) — « À peu près / Plus ou moins / Presque pareil ». Cette expression est un pilier de la mentalité taïwanaise (et chinoise en général). Elle exprime l'approximation, le « c'est assez bien comme ça ». Quelqu'un te demande si tu parles chinois ? 差不多 (« un peu, plus ou moins »). Un plat est similaire à un autre ? 差不多. C'est aussi une philosophie de vie — ne pas chercher la perfection absolue, accepter que « suffisamment bon » est souvent suffisant. Cette expression a même donné naissance à un essai satirique célèbre de Hu Shi (胡適) en 1919 : « Monsieur À-Peu-Près » (差不多先生), critiquant ce trait culturel.",
       },
       {
         type: "example",
@@ -351,7 +351,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "算了 (suàn le) — « Laisse tomber / Tant pis ». Expression de résignation ou de lâcher-prise. Vous vouliez acheter quelque chose mais c'est trop cher ? 算了. Quelqu'un essaie de vous expliquer quelque chose mais n'y arrive pas ? 算了算了 (suàn le suàn le). Ce n'est pas négatif — c'est pragmatique. C'est l'art de ne pas insister, de passer à autre chose. C'est aussi parfois une façon polie de décliner : « 要不要再來一杯？» (tu veux un autre verre ?) — « 算了，我喝夠了 » (non, ça va, j'ai assez bu).",
+          "算了 (suàn le) — « Laisse tomber / Tant pis ». Expression de résignation ou de lâcher-prise. Tu voulais acheter quelque chose mais c'est trop cher ? 算了. Quelqu'un essaie de t'expliquer quelque chose mais n'y arrive pas ? 算了算了 (suàn le suàn le). Ce n'est pas négatif — c'est pragmatique. C'est l'art de ne pas insister, de passer à autre chose. C'est aussi parfois une façon polie de décliner : « 要不要再來一杯？» (tu veux un autre verre ?) — « 算了，我喝夠了 » (non, ça va, j'ai assez bu).",
       },
       {
         type: "example",
@@ -363,7 +363,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "慢慢來 (màn man lái) — « Prends ton temps / Pas de presse ». C'est peut-être l'expression qui résume le mieux l'ambiance taïwanaise. Quand vous vous excusez de ne pas comprendre assez vite : 慢慢來. Quand un ami vous attend mais que vous n'êtes pas prêt : 慢慢來. Quand vous apprenez le chinois et que vous vous sentez nul : 慢慢來 — « prends ton temps, ça viendra ». C'est une expression de patience, de bienveillance, et d'absence de jugement. Les Taïwanais l'utilisent constamment et sincèrement. Si vous ne devez retenir qu'une seule expression de cette leçon, retenez celle-ci : 慢慢來. C'est un mantra.",
+          "慢慢來 (màn man lái) — « Prends ton temps / Pas de presse ». C'est peut-être l'expression qui résume le mieux l'ambiance taïwanaise. Quand tu t'excuses de ne pas comprendre assez vite : 慢慢來. Quand un ami t'attend mais que tu n'es pas prêt : 慢慢來. Quand tu apprends le chinois et que tu te sens nul : 慢慢來 — « prends ton temps, ça viendra ». C'est une expression de patience, de bienveillance, et d'absence de jugement. Les Taïwanais l'utilisent constamment et sincèrement. Si tu ne dois retenir qu'une seule expression de cette leçon, retiens celle-ci : 慢慢來. C'est un mantra.",
       },
       {
         type: "example",
@@ -375,12 +375,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "慢慢來 (mànmàn lái) est l'expression qui résume le mieux l'attitude taïwanaise. Littéralement « viens lentement ». On vous la dira quand vous cherchez vos mots en chinois, quand vous apprenez quelque chose de nouveau, quand vous êtes stressé. C'est une invitation à la détente, pas une critique de votre vitesse. Si vous ne devez retenir qu'une expression de cette leçon pour vous sentir chez vous à Taïwan, c'est celle-ci.",
+          "慢慢來 (mànmàn lái) est l'expression qui résume le mieux l'attitude taïwanaise. Littéralement « viens lentement ». On te la dira quand tu cherches tes mots en chinois, quand tu apprends quelque chose de nouveau, quand tu es stressé. C'est une invitation à la détente, pas une critique de ta vitesse. Si tu ne dois retenir qu'une expression de cette leçon pour te sentir chez toi à Taïwan, c'est celle-ci.",
       },
       {
         type: "text",
         content:
-          "聽不懂 (tīng bù dǒng) — « Je ne comprends pas (ce que j'entends) ». C'est l'expression de survie ultime pour un débutant. Quand quelqu'un vous parle en chinois et que vous ne comprenez rien : 聽不懂 (tīng bù dǒng). Littéralement « écouter - ne pas - comprendre ». La plupart des Taïwanais ralentiront immédiatement, simplifieront leur phrase, ou passeront à l'anglais. Variante écrite : 看不懂 (kàn bù dǒng — « je ne comprends pas ce que je lis »), utile quand quelqu'un vous montre un texte.",
+          "聽不懂 (tīng bù dǒng) — « Je ne comprends pas (ce que j'entends) ». C'est l'expression de survie ultime pour un débutant. Quand quelqu'un te parle en chinois et que tu ne comprends rien : 聽不懂 (tīng bù dǒng). Littéralement « écouter - ne pas - comprendre ». La plupart des Taïwanais ralentiront immédiatement, simplifieront leur phrase, ou passeront à l'anglais. Variante écrite : 看不懂 (kàn bù dǒng — « je ne comprends pas ce que je lis »), utile quand quelqu'un te montre un texte.",
       },
       {
         type: "example",
@@ -393,7 +393,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "沒關係 (méi guānxì) — « Ce n'est pas grave / Pas de souci ». C'est la réponse bienveillante par excellence. Quelqu'un s'excuse auprès de vous ? 沒關係. Vous faites tomber quelque chose dans un magasin ? Le commerçant dira 沒關係. Un ami annule un rendez-vous ? 沒關係. C'est l'expression de la tolérance et de la compréhension — deux valeurs centrales dans la culture taïwanaise.",
+          "沒關係 (méi guānxì) — « Ce n'est pas grave / Pas de souci ». C'est la réponse bienveillante par excellence. Quelqu'un s'excuse auprès de toi ? 沒關係. Tu fais tomber quelque chose dans un magasin ? Le commerçant dira 沒關係. Un ami annule un rendez-vous ? 沒關係. C'est l'expression de la tolérance et de la compréhension — deux valeurs centrales dans la culture taïwanaise.",
       },
       {
         type: "example",
@@ -600,8 +600,8 @@ const survivalLesson: Lesson = {
   ],
   culturalNotes: [
     "Le numéro d'urgence à Taïwan est le 110 pour la police et le 119 pour les pompiers/ambulances (l'inverse de la Chine continentale).",
-    "Les Taïwanais sont réputés pour leur gentillesse envers les étrangers. N'hésitez pas à demander de l'aide, beaucoup de jeunes Taïwanais parlent un peu anglais.",
-    "À Taïwan, on vous demandera souvent 你吃飯了嗎？(Tu as mangé ?) comme salutation. Répondez simplement 吃了 (Oui, j'ai mangé) ou 還沒 (Pas encore).",
+    "Les Taïwanais sont réputés pour leur gentillesse envers les étrangers. N'hésite pas à demander de l'aide, beaucoup de jeunes Taïwanais parlent un peu anglais.",
+    "À Taïwan, on te demandera souvent 你吃飯了嗎？(Tu as mangé ?) comme salutation. Réponds simplement 吃了 (Oui, j'ai mangé) ou 還沒 (Pas encore).",
     "L'expression 不好意思 (bù hǎo yìsi) est plus courante que 對不起 à Taïwan. Elle s'utilise pour s'excuser poliment ou attirer l'attention de quelqu'un.",
   ],
   quiz: [

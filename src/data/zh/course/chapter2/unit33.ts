@@ -18,12 +18,12 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 1 : Vous entrez dans un 7-Eleven (七仔 qīzǎi en taïwanais, ou 便利商店 biànlì shāngdiàn). Vous voulez acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taïwan sont habitués aux clients étrangers — mais tout se passe en mandarin.",
+            "Scénario 1 : Tu entres dans un 7-Eleven (七仔 qīzǎi en taïwanais, ou 便利商店 biànlì shāngdiàn). Tu veux acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taïwan sont habitués aux clients étrangers — mais tout se passe en mandarin.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous prenez un bento dans le frigo et vous allez au comptoir. Vous voulez demander à l'employé de le réchauffer au micro-ondes.",
+            "Situation A : Tu prends un bento dans le frigo et tu vas au comptoir. Tu veux demander à l'employé de le réchauffer au micro-ondes.",
         },
         {
           type: "example",
@@ -36,7 +36,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous remarquez que le magasin fait payer les sacs plastiques (2 NT$ à Taïwan). Vous avez oublié votre sac réutilisable.",
+            "Situation B : Tu remarques que le magasin fait payer les sacs plastiques (2 NT$ à Taïwan). Tu as oublié ton sac réutilisable.",
         },
         {
           type: "example",
@@ -49,7 +49,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 2 : Vous voulez recharger votre carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan — la EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
+            "Scénario 2 : Tu veux recharger ta carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan — la EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
         },
         {
           type: "example",
@@ -68,12 +68,12 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Vous êtes au marché de nuit (夜市 yèshì). Les stands de street food sont partout, l'odeur de tofu puant flotte dans l'air. Vous vous arrêtez devant un stand de nouilles au bœuf.",
+            "Scénario 3 : Tu es au marché de nuit (夜市 yèshì). Les stands de street food sont partout, l'odeur de tofu puant flotte dans l'air. Tu t'arrêtes devant un stand de nouilles au bœuf.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous commandez un bol de nouilles au bœuf, et vous précisez que vous ne voulez pas épicé.",
+            "Situation A : Tu commandes un bol de nouilles au bœuf, et tu précises que tu ne veux pas épicé.",
         },
         {
           type: "example",
@@ -86,7 +86,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous voulez savoir combien ça coûte.",
+            "Situation B : Tu veux savoir combien ça coûte.",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous goûtez et c'est délicieux.",
+            "Situation C : Tu goûtes et c'est délicieux.",
         },
         {
           type: "example",
@@ -112,7 +112,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 4 : Vous avez besoin de trouver les toilettes dans le marché de nuit. Vous demandez à un passant.",
+            "Scénario 4 : Tu as besoin de trouver les toilettes dans le marché de nuit. Tu demandes à un passant.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit33: CourseUnit = {
           romanization: "bùhǎoyìsi, cèsuǒ zài nǎlǐ?",
           translation: "Excusez-moi, où sont les toilettes ?",
           content:
-            "不好意思 (bùhǎoyìsi) = excusez-moi (plus courant que 請問 dans la rue). 廁所 (cèsuǒ) = toilettes. 在哪裡 (zài nǎlǐ) = où est-ce ?",
+            "不好意思 (bùhǎoyìsi) = excuse-moi (plus courant que 請問 dans la rue). 廁所 (cèsuǒ) = toilettes. 在哪裡 (zài nǎlǐ) = où est-ce ?",
         },
       ],
     },
@@ -131,12 +131,12 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 5 : Vous voulez prendre le MRT (捷運 jiéyùn) de Taipei pour aller à Taipei 101. Vous êtes à la station et vous avez besoin d'informations.",
+            "Scénario 5 : Tu veux prendre le MRT (捷運 jiéyùn) de Taipei pour aller à Taipei 101. Tu es à la station et tu as besoin d'informations.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous expliquez que vous voulez prendre le MRT jusqu'à Taipei 101.",
+            "Situation A : Tu expliques que tu veux prendre le MRT jusqu'à Taipei 101.",
         },
         {
           type: "example",
@@ -149,7 +149,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous arrivez à la bonne station mais vous ne savez pas quelle sortie prendre.",
+            "Situation B : Tu arrives à la bonne station mais tu ne sais pas quelle sortie prendre.",
         },
         {
           type: "example",
@@ -162,7 +162,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous voulez savoir combien de stations il reste avant votre arrêt.",
+            "Situation C : Tu veux savoir combien de stations il reste avant ton arrêt.",
         },
         {
           type: "example",
@@ -170,7 +170,7 @@ export const unit33: CourseUnit = {
           romanization: "hái yǒu jǐ zhàn?",
           translation: "Il reste combien de stations ?",
           content:
-            "還有 (hái yǒu) = il reste encore. 幾站 (jǐ zhàn) = combien de stations. Question utile quand vous n'avez pas de signal pour vérifier sur votre téléphone.",
+            "還有 (hái yǒu) = il reste encore. 幾站 (jǐ zhàn) = combien de stations. Question utile quand tu n'as pas de signal pour vérifier sur ton téléphone.",
         },
       ],
     },

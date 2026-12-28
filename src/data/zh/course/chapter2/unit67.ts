@@ -34,7 +34,7 @@ export const unit67: CourseUnit = {
           romanization: "jiézhàng, fāpiào",
           translation: "Payer / régler, reçu / facture",
           content:
-            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taïwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle ! Les Taïwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On vous demandera souvent 發票要不要？(tu veux le reçu ?).",
+            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taïwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle ! Les Taïwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On te demandera souvent 發票要不要？(tu veux le reçu ?).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit67: CourseUnit = {
           romanization: "jiārè, wéibōlú",
           translation: "Réchauffer, micro-ondes",
           content:
-            "加熱 : 加 (ajouter) + 熱 (chaleur) = réchauffer. 微波爐 : 微波 (micro-ondes) + 爐 (four). Quand vous achetez un bento ou un plat préparé, le caissier vous demandera 要加熱嗎？(yào jiārè ma?, vous voulez qu'on le réchauffe ?). Répondez 好，麻煩你 (hǎo, máfan nǐ, oui s'il vous plaît).",
+            "加熱 : 加 (ajouter) + 熱 (chaleur) = réchauffer. 微波爐 : 微波 (micro-ondes) + 爐 (four). Quand tu achètes un bento ou un plat préparé, le caissier te demandera 要加熱嗎？(yào jiārè ma?, vous voulez qu'on le réchauffe ?). Réponds 好，麻煩你 (hǎo, máfan nǐ, oui s'il vous plaît).",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "En entrant dans un convenience store à Taïwan, vous entendrez toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on vous dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
+            "En entrant dans un convenience store à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "Au convenience store, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Maîtriser ces trois formes vous permettra de gérer toute interaction au comptoir.",
+            "Au convenience store, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Maîtriser ces trois formes te permettra de gérer toute interaction au comptoir.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit67: CourseUnit = {
           romanization: "yào bùyào jiārè?",
           translation: "Voulez-vous qu'on le réchauffe ?",
           content:
-            "要不要 (yào bùyào) = voulez-vous ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (bùyòng, pas besoin).",
+            "要不要 (yào bùyào) = veux-tu ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (bùyòng, pas besoin).",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit67: CourseUnit = {
           romanization: "yào bùyào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les convenience stores taïwanais. On vous posera cette question à chaque achat. Si vous avez la carte de fidélité, répondez 要 (yào, oui). Sinon, dites 不用，謝謝 (bùyòng, xièxie, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les convenience stores taïwanais. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
         },
         {
           type: "example",
@@ -124,7 +124,7 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au convenience store, le caissier parle vite ! Voici les phrases que vous entendrez le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Préparez vos réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
+            "Au convenience store, le caissier parle vite ! Voici les phrases que tu entendras le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Prépare tes réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
         },
       ],
     },
@@ -151,7 +151,7 @@ export const unit67: CourseUnit = {
           romanization: "wǒ de bāoguǒ dào le, wǒ qù chāoshāng qǔjiàn.",
           translation: "Mon colis est arrivé, je vais le récupérer au convenience store.",
           content:
-            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand vous commandez en ligne, vous pouvez choisir de vous faire livrer au convenience store le plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si vous n'êtes pas chez vous la journée — et c'est gratuit ou presque !",
+            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand tu commandes en ligne, tu peux choisir de te faire livrer au convenience store le plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si tu n'es pas chez toi la journée — et c'est gratuit ou presque !",
         },
         {
           type: "example",
@@ -169,7 +169,7 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce de local : les promotions sont très fréquentes dans les convenience stores taïwanais. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achetez-en un, recevez-en un gratuit. Regardez les affiches près des rayons boissons — il y a presque toujours une promo !",
+            "Astuce de local : les promotions sont très fréquentes dans les convenience stores taïwanais. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achètes-en un, reçois-en un gratuit. Regarde les affiches près des rayons boissons — il y a presque toujours une promo !",
         },
       ],
     },
@@ -435,11 +435,11 @@ export const unit67: CourseUnit = {
       type: "comprehension",
       question:
         "Un caissier te demande 要不要加熱？. Que te propose-t-il ?",
-      correctAnswer: "De réchauffer votre nourriture au micro-ondes",
+      correctAnswer: "De réchauffer ta nourriture au micro-ondes",
       options: [
-        "De réchauffer votre nourriture au micro-ondes",
-        "De vous donner un sac plastique",
-        "De vous inscrire au programme de fidélité",
+        "De réchauffer ta nourriture au micro-ondes",
+        "De te donner un sac plastique",
+        "De t'inscrire au programme de fidélité",
         "De payer par carte bancaire",
       ],
     },

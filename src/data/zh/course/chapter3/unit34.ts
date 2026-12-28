@@ -18,7 +18,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous avez appris les trois particules temporelles/aspectuelles fondamentales du mandarin : 了 (action accomplie), 過 (expérience de vie) et 會 (futur/capacité). Dans cette section, vous allez les utiliser en contexte réel. Traduisez chaque phrase du français vers le chinois.",
+            "Tu as appris les trois particules temporelles/aspectuelles fondamentales du mandarin : 了 (action accomplie), 過 (expérience de vie) et 會 (futur/capacité). Dans cette section, tu vas les utiliser en contexte réel. Traduis chaque phrase du français vers le chinois.",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Les structures de comparaison sont essentielles pour exprimer des opinions. Rappel : A 比 B + adjectif (A est plus [adj] que B). 更 + adjectif (encore plus [adj]). 最 + adjectif (le plus [adj]). 覺得 (penser, trouver que). Mettez-les en pratique.",
+            "Les structures de comparaison sont essentielles pour exprimer des opinions. Rappel : A 比 B + adjectif (A est plus [adj] que B). 更 + adjectif (encore plus [adj]). 最 + adjectif (le plus [adj]). 覺得 (penser, trouver que). Mets-les en pratique.",
         },
         {
           type: "example",
@@ -144,7 +144,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Les connecteurs transforment des phrases isolées en discours fluide. Rappel : 因為...所以... (parce que...donc...), 可是/但是 (mais), 先...然後/再... (d'abord...puis...). Construisez des phrases complexes.",
+            "Les connecteurs transforment des phrases isolées en discours fluide. Rappel : 因為...所以... (parce que...donc...), 可是/但是 (mais), 先...然後/再... (d'abord...puis...). Construis des phrases complexes.",
         },
         {
           type: "example",

@@ -116,7 +116,7 @@ export const unit80: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les 網紅 (influenceurs) taïwanais sont souvent des YouTubers qui font des reviews de restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taïwanais est un excellent moyen de pratiquer votre chinois !",
+            "Les 網紅 (influenceurs) taïwanais sont souvent des YouTubers qui font des reviews de restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taïwanais est un excellent moyen de pratiquer ton chinois !",
         },
       ],
     },

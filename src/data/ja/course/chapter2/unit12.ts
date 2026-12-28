@@ -26,7 +26,7 @@ export const unit12: CourseUnit = {
           romanization: "deguchi no tonari ni toire ga arimasu.",
           translation: "Il y a des toilettes à côté de la sortie.",
           content:
-            "Des toilettes ne se déplacent pas seules : あります. Observez surtout l'ordre des blocs — le lieu d'abord, la chose ensuite, le verbe tout à la fin. Le japonais va du cadre vers le détail, exactement à l'inverse du français qui annonce la chose puis la situe.",
+            "Des toilettes ne se déplacent pas seules : あります. Observe surtout l'ordre des blocs — le lieu d'abord, la chose ensuite, le verbe tout à la fin. Le japonais va du cadre vers le détail, exactement à l'inverse du français qui annonce la chose puis la situe.",
         },
         {
           type: "example",
@@ -44,12 +44,12 @@ export const unit12: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Et les plantes, les insectes ? Un arbre prend あります car il est planté là ; un insecte prend います car il bouge. La ligne de partage utile n'est donc pas « vivant / non vivant » mais « capable de se déplacer seul / immobile ». Retenez la version courte : personnes et animaux → います, tout le reste → あります.",
+            "Et les plantes, les insectes ? Un arbre prend あります car il est planté là ; un insecte prend います car il bouge. La ligne de partage utile n'est donc pas « vivant / non vivant » mais « capable de se déplacer seul / immobile ». Retiens la version courte : personnes et animaux → います, tout le reste → あります.",
         },
         {
           type: "tip",
           content:
-            "Entraînez-vous par paires immédiates, à voix haute : 人が います / トイレが あります, ねこが います / 出口が あります. Le verbe doit sortir sans réfléchir, sinon il ne sortira pas non plus dans une vraie conversation.",
+            "Entraîne-toi par paires immédiates, à voix haute : 人が います / トイレが あります, ねこが います / 出口が あります. Le verbe doit sortir sans réfléchir, sinon il ne sortira pas non plus dans une vraie conversation.",
         },
       ],
     },
@@ -73,7 +73,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Il existe une seconde version, avec は : [chose] は [lieu] に あります. Le point de départ change. ここに トイレが あります répond à « qu'est-ce qu'il y a ici ? ». トイレは ここに あります répond à « où sont les toilettes ? » : on parle des toilettes, et on donne leur position. Retenez pour l'instant que ce dont on parle déjà prend は, et que la chose nouvelle prend が.",
+            "Il existe une seconde version, avec は : [chose] は [lieu] に あります. Le point de départ change. ここに トイレが あります répond à « qu'est-ce qu'il y a ici ? ». トイレは ここに あります répond à « où sont les toilettes ? » : on parle des toilettes, et on donne leur position. Retiens pour l'instant que ce dont on parle déjà prend は, et que la chose nouvelle prend が.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit12: CourseUnit = {
           romanization: "toire wa naka ni arimasu.",
           translation: "Les toilettes sont à l'intérieur.",
           content:
-            "La question portait sur les toilettes : elles sont le thème, donc は, et l'information neuve est 中に. Notez que le français bascule ici sur le verbe « être » alors que le japonais garde le même あります. Un seul verbe japonais, deux traductions françaises selon le point de vue.",
+            "La question portait sur les toilettes : elles sont le thème, donc は, et l'information neuve est 中に. Note que le français bascule ici sur le verbe « être » alors que le japonais garde le même あります. Un seul verbe japonais, deux traductions françaises selon le point de vue.",
         },
         {
           type: "text",
@@ -94,12 +94,12 @@ export const unit12: CourseUnit = {
           romanization: "kono chikaku ni konbini wa arimasen ka.",
           translation: "Il n'y aurait pas un konbini dans le coin ?",
           content:
-            "La forme négative interrogative ...ませんか adoucit la demande : c'est ainsi qu'on aborde un inconnu dans la rue au Japon, plutôt que par une question frontale. Repérez は à la place de が, réflexe quasi systématique dès qu'il y a négation.",
+            "La forme négative interrogative ...ませんか adoucit la demande : c'est ainsi qu'on aborde un inconnu dans la rue au Japon, plutôt que par une question frontale. Repère は à la place de が, réflexe quasi systématique dès qu'il y a négation.",
         },
         {
           type: "tip",
           content:
-            "Mémorisez la phrase-outil すみません、___ は ありますか。 (Excusez-moi, est-ce qu'il y a ___ ?). Un seul moule dans lequel vous glissez n'importe quel nom : il résout à lui seul une bonne moitié des situations pratiques d'un séjour.",
+            "Mémorise la phrase-outil すみません、___ は ありますか。 (Excusez-moi, est-ce qu'il y a ___ ?). Un seul moule dans lequel tu glisses n'importe quel nom : il résout à lui seul une bonne moitié des situations pratiques d'un séjour.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit12: CourseUnit = {
           romanization: "deguchi no mae ni hito ga imasu.",
           translation: "Il y a quelqu'un devant la sortie.",
           content:
-            "Trois briques empilées : 出口の (de la sortie) + 前 (le devant) + に (marque de lieu). Le français aligne les mêmes éléments dans l'ordre inverse. Prenez l'habitude de construire du repère vers la zone, et non de traduire mot à mot.",
+            "Trois briques empilées : 出口の (de la sortie) + 前 (le devant) + に (marque de lieu). Le français aligne les mêmes éléments dans l'ordre inverse. Prends l'habitude de construire du repère vers la zone, et non de traduire mot à mot.",
         },
         {
           type: "comparison",
@@ -133,7 +133,7 @@ export const unit12: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne calquez pas « sur la table » par un うえに isolé. うえ exige son repère à gauche : テーブルの うえに. Une phrase qui commence par うえに sans nom devant sonne comme un « au-dessus de » suspendu dans le vide, et l'interlocuteur attendra la suite.",
+            "Ne calque pas « sur la table » par un うえに isolé. うえ exige son repère à gauche : テーブルの うえに. Une phrase qui commence par うえに sans nom devant sonne comme un « au-dessus de » suspendu dans le vide, et l'interlocuteur attendra la suite.",
         },
         {
           type: "example",
@@ -146,7 +146,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Exercice de trente secondes, faisable dans n'importe quelle pièce : nommez cinq objets autour de vous avec leur position complète, テレビの まえに, かばんの 中に. Les huit mots de position se fixent en deux jours par cette méthode, alors qu'une liste apprise par cœur s'efface en une semaine.",
+            "Exercice de trente secondes, faisable dans n'importe quelle pièce : nomme cinq objets autour de toi avec leur position complète, テレビの まえに, かばんの 中に. Les huit mots de position se fixent en deux jours par cette méthode, alors qu'une liste apprise par cœur s'efface en une semaine.",
         },
       ],
     },
@@ -157,7 +157,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "L'unité précédente a posé これ / それ / あれ / どれ pour les objets. Les lieux suivent exactement le même découpage : ここ est l'endroit où je suis, そこ l'endroit où vous êtes, あそこ un endroit éloigné de nous deux, どこ l'endroit inconnu, celui de la question. Une fois ce schéma en tête, il se réplique sur toute une famille de mots.",
+            "L'unité précédente a posé これ / それ / あれ / どれ pour les objets. Les lieux suivent exactement le même découpage : ここ est l'endroit où je suis, そこ l'endroit où tu es, あそこ un endroit éloigné de nous deux, どこ l'endroit inconnu, celui de la question. Une fois ce schéma en tête, il se réplique sur toute une famille de mots.",
         },
         {
           type: "example",
@@ -165,7 +165,7 @@ export const unit12: CourseUnit = {
           romanization: "toire wa doko desu ka.",
           translation: "Où sont les toilettes ?",
           content:
-            "La question la plus utile du voyage. Notez qu'on emploie です et non あります : ___ は どこですか demande une localisation en bloc. どこに ありますか est également correct, un peu plus insistant sur l'emplacement exact.",
+            "La question la plus utile du voyage. Note qu'on emploie です et non あります : ___ は どこですか demande une localisation en bloc. どこに ありますか est également correct, un peu plus insistant sur l'emplacement exact.",
         },
         {
           type: "example",
@@ -173,17 +173,17 @@ export const unit12: CourseUnit = {
           romanization: "asoko desu.",
           translation: "C'est là-bas.",
           content:
-            "La réponse réelle se limitera souvent à ce seul mot, accompagné d'un geste de la main. あそこ suppose que l'endroit est visible mais éloigné des deux interlocuteurs ; s'il est près de votre interlocuteur, il dira そこ.",
+            "La réponse réelle se limitera souvent à ce seul mot, accompagné d'un geste de la main. あそこ suppose que l'endroit est visible mais éloigné des deux interlocuteurs ; s'il est près de ton interlocuteur, il dira そこ.",
         },
         {
           type: "comparison",
           content:
-            "そこ se calibre sur l'autre, pas sur la distance absolue. Au téléphone, そこ désigne l'endroit où se trouve votre interlocuteur, fût-il à l'autre bout du pays. C'est la logique qui gouverne tout le système : la sphère du locuteur, celle de l'interlocuteur, puis le reste du monde.",
+            "そこ se calibre sur l'autre, pas sur la distance absolue. Au téléphone, そこ désigne l'endroit où se trouve ton interlocuteur, fût-il à l'autre bout du pays. C'est la logique qui gouverne tout le système : la sphère du locuteur, celle de l'interlocuteur, puis le reste du monde.",
         },
         {
           type: "tip",
           content:
-            "Version polie : こちら, そちら, あちら, どちら. Le personnel des gares, des hôtels et des grands magasins n'emploie pratiquement qu'elle — こちらです (c'est par ici), どちらですか. Vous l'entendrez plus souvent que ここ, apprenez au moins à la reconnaître.",
+            "Version polie : こちら, そちら, あちら, どちら. Le personnel des gares, des hôtels et des grands magasins n'emploie pratiquement qu'elle — こちらです (c'est par ici), どちらですか. Tu l'entendras plus souvent que ここ, apprends au moins à la reconnaître.",
         },
         {
           type: "text",
@@ -199,7 +199,7 @@ export const unit12: CourseUnit = {
       "Dans une gare de Tokyo, à l'heure de pointe. Tu cherches les toilettes, puis un konbini. L'employé répond vite : concentre-toi sur la particule に et sur le mot de position qui la précède.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません。トイレは どこですか。",
         romanization: "sumimasen. toire wa doko desu ka.",
         french: "Excusez-moi. Où sont les toilettes ?",
@@ -213,7 +213,7 @@ export const unit12: CourseUnit = {
         note: "あそこ : loin de vous deux, mais visible. Puis la précision avec となり, contigu à la sortie.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ありがとうございます。ここに コンビニも ありますか。",
         romanization: "arigatou gozaimasu. koko ni konbini mo arimasu ka.",
         french: "Merci beaucoup. Est-ce qu'il y a aussi un konbini ici ?",
@@ -227,7 +227,7 @@ export const unit12: CourseUnit = {
         note: "あの 出口 : le déterminant あの de l'unité 11 désigne une sortie éloignée des deux interlocuteurs, celle qu'il montre du doigt.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "中に 人が たくさん いますね。",
         romanization: "naka ni hito ga takusan imasu ne.",
         french: "Il y a beaucoup de monde à l'intérieur, dites donc.",
@@ -247,7 +247,7 @@ export const unit12: CourseUnit = {
     "あります pour ce qui ne se déplace pas seul, います pour les personnes et les animaux : le japonais tranche là où le français dit « il y a » dans tous les cas.",
     "La structure de base est [lieu] に [chose] が あります : に étiquette l'endroit, が désigne la chose dont on affirme l'existence, le verbe ferme la phrase.",
     "うえ, した, なか, そと, まえ, うしろ, となり, ちかく sont des noms, pas des prépositions : on les accroche au repère avec の, puis on ajoute に (駅の 前に).",
-    "ここ / そこ / あそこ / どこ reprennent le découpage de これ / それ / あれ / どれ : chez moi, chez vous, loin des deux, inconnu.",
+    "ここ / そこ / あそこ / どこ reprennent le découpage de これ / それ / あれ / どれ : chez moi, chez toi, loin des deux, inconnu.",
     "Négation sur le verbe : ありません, いません — et が cède presque toujours la place à は dans une phrase négative.",
   ],
 
@@ -334,10 +334,10 @@ export const unit12: CourseUnit = {
       id: "unit-12-ex7",
       type: "comprehension",
       question: "そこ désigne quel endroit exactement ?",
-      correctAnswer: "L'endroit où se trouve votre interlocuteur",
+      correctAnswer: "L'endroit où se trouve ton interlocuteur",
       options: [
-        "L'endroit où se trouve votre interlocuteur",
-        "L'endroit où vous vous trouvez",
+        "L'endroit où se trouve ton interlocuteur",
+        "L'endroit où tu te trouves",
         "Un endroit éloigné de vous deux",
         "Un endroit dont personne ne connaît la position",
       ],

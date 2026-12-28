@@ -52,12 +52,12 @@ export const unit43: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux autres signes de service reviennent sans cesse. 〜も marque le franchissement d'un seuil ou l'ajout d'un élément aggravant : 死者、100人も. Et 〜との／〜と marque la parole rapportée : 首相、辞任の意向と — « le Premier ministre aurait l'intention de démissionner, selon nos informations ». Ne lisez jamais ces particules avec leur valeur ordinaire.",
+            "Deux autres signes de service reviennent sans cesse. 〜も marque le franchissement d'un seuil ou l'ajout d'un élément aggravant : 死者、100人も. Et 〜との／〜と marque la parole rapportée : 首相、辞任の意向と — « le Premier ministre aurait l'intention de démissionner, selon nos informations ». Ne lis jamais ces particules avec leur valeur ordinaire.",
         },
         {
           type: "tip",
           content:
-            "Prenez l'habitude mécanique de relire tout titre en le reconstruisant à voix haute en japonais complet : 政府、来年度予算案を決定 devient 政府は来年度予算案を決定した. Trois semaines de cet exercice et vous ne verrez plus la forme tronquée comme un obstacle.",
+            "Prends l'habitude mécanique de relire tout titre en le reconstruisant à voix haute en japonais complet : 政府、来年度予算案を決定 devient 政府は来年度予算案を決定した. Trois semaines de cet exercice et tu ne verras plus la forme tronquée comme un obstacle.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "La deuxième difficulté n'est pas grammaticale mais lexicale. La presse et l'administration fabriquent leurs mots en empilant des kanji lus en on'yomi, sans aucun okurigana : rien dans les kana ne vient vous aider. Ces composés se lisent selon une règle stable — le dernier bloc porte le sens principal, tout ce qui précède le modifie. On les décompose donc de droite à gauche, par paquets de deux kanji.",
+            "La deuxième difficulté n'est pas grammaticale mais lexicale. La presse et l'administration fabriquent leurs mots en empilant des kanji lus en on'yomi, sans aucun okurigana : rien dans les kana ne vient t'aider. Ces composés se lisent selon une règle stable — le dernier bloc porte le sens principal, tout ce qui précède le modifie. On les décompose donc de droite à gauche, par paquets de deux kanji.",
         },
         {
           type: "example",
@@ -76,7 +76,7 @@ export const unit43: CourseUnit = {
           romanization: "kansen kakudai boushi taisaku",
           translation: "Mesures de prévention de la propagation de l'infection.",
           content:
-            "Huit kanji, un seul mot, aucune particule. Découpez : 感染 ｜ 拡大 ｜ 防止 ｜ 対策. Le noyau est 対策 (les mesures) ; elles portent sur 防止 (la prévention) ; de quoi ? de 拡大 (la propagation) ; de quoi ? de 感染 (l'infection). Le français remonte la chaîne avec des « de » successifs, le japonais la descend sans rien dire.",
+            "Huit kanji, un seul mot, aucune particule. Découpe : 感染 ｜ 拡大 ｜ 防止 ｜ 対策. Le noyau est 対策 (les mesures) ; elles portent sur 防止 (la prévention) ; de quoi ? de 拡大 (la propagation) ; de quoi ? de 感染 (l'infection). Le français remonte la chaîne avec des « de » successifs, le japonais la descend sans rien dire.",
         },
         {
           type: "example",
@@ -92,17 +92,17 @@ export const unit43: CourseUnit = {
           romanization: "kirokuteki ooame",
           translation: "Des pluies d'une intensité sans précédent.",
           content:
-            "Le suffixe 〜的 transforme n'importe quel nom en modificateur. 記録 c'est le record, 記録的 c'est « qui relève du record ». Notez que 大雨 se lit ici en kun'yomi (おおあめ) : les composés de la météo mélangent volontiers les deux lectures, il faut les apprendre comme des blocs.",
+            "Le suffixe 〜的 transforme n'importe quel nom en modificateur. 記録 c'est le record, 記録的 c'est « qui relève du record ». Note que 大雨 se lit ici en kun'yomi (おおあめ) : les composés de la météo mélangent volontiers les deux lectures, il faut les apprendre comme des blocs.",
         },
         {
           type: "tip",
           content:
-            "Devant une chaîne de six kanji ou plus, ne cherchez pas le mot au dictionnaire : il n'y est probablement pas, parce qu'il a été fabriqué pour l'occasion. Découpez en paires, traduisez chaque paire, remontez. C'est exactement ce que fait un lecteur japonais qui rencontre le composé pour la première fois.",
+            "Devant une chaîne de six kanji ou plus, ne cherche pas le mot au dictionnaire : il n'y est probablement pas, parce qu'il a été fabriqué pour l'occasion. Découpe en paires, traduis chaque paire, remonte. C'est exactement ce que fait un lecteur japonais qui rencontre le composé pour la première fois.",
         },
         {
           type: "warning",
           content:
-            "Ne traduisez jamais un composé kanji par kanji vers le français. 対策 n'est pas « politique contre », 見込み n'est pas « vue dedans ». Le sens du bloc de deux kanji est lexicalisé : il s'apprend comme un mot, pas comme une addition. Le calque produit des contresens qui ont l'air plausibles, ce qui est le pire des cas.",
+            "Ne traduis jamais un composé kanji par kanji vers le français. 対策 n'est pas « politique contre », 見込み n'est pas « vue dedans ». Le sens du bloc de deux kanji est lexicalisé : il s'apprend comme un mot, pas comme une addition. Le calque produit des contresens qui ont l'air plausibles, ce qui est le pire des cas.",
         },
       ],
     },
@@ -113,7 +113,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Les formulaires, règlements, contrats et avis affichés relèvent d'un registre appelé 公文書. Il obéit à trois règles simples : pas de です／ます, forme neutre partout ; pas de sujet exprimé quand il est évident ; et des tournures figées qui ont chacune une valeur juridique précise. Ce style n'est pas plus poli que le vôtre, il est impersonnel — personne ne parle, c'est le texte qui dispose.",
+            "Les formulaires, règlements, contrats et avis affichés relèvent d'un registre appelé 公文書. Il obéit à trois règles simples : pas de です／ます, forme neutre partout ; pas de sujet exprimé quand il est évident ; et des tournures figées qui ont chacune une valeur juridique précise. Ce style n'est pas plus poli que le tien, il est impersonnel — personne ne parle, c'est le texte qui dispose.",
         },
         {
           type: "example",
@@ -126,7 +126,7 @@ export const unit43: CourseUnit = {
         {
           type: "warning",
           content:
-            "C'est le point qui piège tout le monde. 提出すること ne veut pas dire « le fait de remettre », mais « à remettre, obligatoirement ». On rencontre aussi la variante nominale 提出のこと, strictement équivalente. Un avis qui se termine par こと est un ordre : si vous le lisez comme une description, vous manquez une échéance.",
+            "C'est le point qui piège tout le monde. 提出すること ne veut pas dire « le fait de remettre », mais « à remettre, obligatoirement ». On rencontre aussi la variante nominale 提出のこと, strictement équivalente. Un avis qui se termine par こと est un ordre : si tu le lis comme une description, tu manques une échéance.",
         },
         {
           type: "example",
@@ -134,7 +134,7 @@ export const unit43: CourseUnit = {
           romanization: "moushikomi wa, hitori ikkai ni kagiru.",
           translation: "Les candidatures sont limitées à une par personne.",
           content:
-            "〜に限る exprime une restriction stricte : rien au-delà. Sa forme adverbiale 〜に限り s'emploie en tête de phrase pour désigner le seul public concerné — 学生に限り、入館は無料とする (l'entrée est gratuite pour les étudiants uniquement). Ne le confondez pas avec 〜に限らず, qui dit exactement l'inverse : « sans se limiter à ».",
+            "〜に限る exprime une restriction stricte : rien au-delà. Sa forme adverbiale 〜に限り s'emploie en tête de phrase pour désigner le seul public concerné — 学生に限り、入館は無料とする (l'entrée est gratuite pour les étudiants uniquement). Ne le confonds pas avec 〜に限らず, qui dit exactement l'inverse : « sans se limiter à ».",
         },
         {
           type: "example",
@@ -142,17 +142,17 @@ export const unit43: CourseUnit = {
           romanization: "riyou ryoukin wa, maitsuki matsujitsu made ni shiharau mono to suru.",
           translation: "Les frais d'utilisation sont payables au plus tard le dernier jour de chaque mois.",
           content:
-            "〜ものとする est la formule des contrats. Elle ne décrit pas ce qui se passe, elle institue ce qui vaudra entre les parties : « il est convenu que », « sera réputé ». Vous ne l'emploierez presque jamais vous-même, mais vous la lirez dans chaque bail, chaque contrat de travail et chaque conditions générales d'utilisation.",
+            "〜ものとする est la formule des contrats. Elle ne décrit pas ce qui se passe, elle institue ce qui vaudra entre les parties : « il est convenu que », « sera réputé ». Tu ne l'emploieras presque jamais toi-même, mais tu la liras dans chaque bail, chaque contrat de travail et chaque conditions générales d'utilisation.",
         },
         {
           type: "comparison",
           content:
-            "Le même ordre monte en impersonnalité : 提出してください s'adresse à vous et reste une demande ; 提出しなければならない énonce une obligation dont vous êtes le sujet ; 提出すること est une consigne sans destinataire nommé, valable pour quiconque lit l'avis. C'est ce dernier degré, et lui seul, que vous verrez affiché sur un mur.",
+            "Le même ordre monte en impersonnalité : 提出してください s'adresse à toi et reste une demande ; 提出しなければならない énonce une obligation dont tu es le sujet ; 提出すること est une consigne sans destinataire nommé, valable pour quiconque lit l'avis. C'est ce dernier degré, et lui seul, que tu verras affiché sur un mur.",
         },
         {
           type: "tip",
           content:
-            "Apprenez les mots-outils du registre, ils reviennent partout : および (et), または (ou), ただし (toutefois — introduit systématiquement l'exception qui vous concerne), なお (par ailleurs), 直ちに (immédiatement), 速やかに (sans délai), 当該 (ledit). Lire le ただし d'un règlement avant tout le reste est un excellent réflexe.",
+            "Apprends les mots-outils du registre, ils reviennent partout : および (et), または (ou), ただし (toutefois — introduit systématiquement l'exception qui te concerne), なお (par ailleurs), 直ちに (immédiatement), 速やかに (sans délai), 当該 (ledit). Lire le ただし d'un règlement avant tout le reste est un excellent réflexe.",
         },
       ],
     },
@@ -163,7 +163,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la compétence réellement évaluée au N2, et réellement utile au travail : sortir cinq informations d'un article sans en comprendre chaque mot. Qui ? quoi ? quand ? où ? quelle ampleur ? Un article de presse japonais est construit pour cela. Le 見出し donne le fait, le chapeau (リード, une à deux phrases) répond aux cinq questions, le corps ajoute les détails et les citations. Si vous décrochez au troisième paragraphe, vous avez déjà l'essentiel.",
+            "Voici la compétence réellement évaluée au N2, et réellement utile au travail : sortir cinq informations d'un article sans en comprendre chaque mot. Qui ? quoi ? quand ? où ? quelle ampleur ? Un article de presse japonais est construit pour cela. Le 見出し donne le fait, le chapeau (リード, une à deux phrases) répond aux cinq questions, le corps ajoute les détails et les citations. Si tu décroches au troisième paragraphe, tu as déjà l'essentiel.",
         },
         {
           type: "example",
@@ -191,12 +191,12 @@ export const unit43: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le piège du dictionnaire : chercher chaque mot inconnu détruit la lecture. Vous perdez le fil, vous oubliez le début, et vous n'avez au bout du compte extrait aucune information. Lisez l'article entier une fois sans rien chercher, formulez à voix haute ce que vous avez compris, et seulement ensuite vérifiez trois mots — pas plus.",
+            "Le piège du dictionnaire : chercher chaque mot inconnu détruit la lecture. Tu perds le fil, tu oublies le début, et tu n'as au bout du compte extrait aucune information. Lis l'article entier une fois sans rien chercher, formule à voix haute ce que tu as compris, et seulement ensuite vérifie trois mots — pas plus.",
         },
         {
           type: "tip",
           content:
-            "Routine efficace : trois titres par jour sur NHK NEWS WEB, chronomètre à trente secondes par titre. Passez à l'article complet seulement quand les titres ne vous résistent plus. NHK NEWS WEB EASY, avec ses furigana et sa syntaxe simplifiée, est une bonne rampe d'accès mais ne remplace pas le texte réel : sa langue n'est pas celle de la presse.",
+            "Routine efficace : trois titres par jour sur NHK NEWS WEB, chronomètre à trente secondes par titre. Passe à l'article complet seulement quand les titres ne te résistent plus. NHK NEWS WEB EASY, avec ses furigana et sa syntaxe simplifiée, est une bonne rampe d'accès mais ne remplace pas le texte réel : sa langue n'est pas celle de la presse.",
         },
       ],
     },

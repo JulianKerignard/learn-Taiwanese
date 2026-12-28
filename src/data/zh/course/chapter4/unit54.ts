@@ -187,7 +187,7 @@ export const unit54: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous voyagez en train régional (火車), pensez à réserver à l'avance pour les trajets populaires comme Taipei-Hualien, surtout pendant les vacances. Le site de la Taiwan Railways (台鐵, Táitiě) permet de réserver en ligne. Pour le 高鐵, vous pouvez acheter des billets en promotion (早鳥票, zǎoniǎo piào, billets early bird) avec jusqu'à 35% de réduction !",
+            "Si tu voyages en train régional (火車), pense à réserver à l'avance pour les trajets populaires comme Taipei-Hualien, surtout pendant les vacances. Le site de la Taiwan Railways (台鐵, Táitiě) permet de réserver en ligne. Pour le 高鐵, tu peux acheter des billets en promotion (早鳥票, zǎoniǎo piào, billets early bird) avec jusqu'à 35% de réduction !",
         },
       ],
     },

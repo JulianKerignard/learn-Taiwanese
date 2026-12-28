@@ -18,12 +18,12 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, deux numéros d'urgence à connaître absolument : 110 pour la police (警察 jǐngchá) et 119 pour les pompiers et les ambulances (消防 xiāofáng). Gravez-les dans votre mémoire.",
+            "À Taïwan, deux numéros d'urgence à connaître absolument : 110 pour la police (警察 jǐngchá) et 119 pour les pompiers et les ambulances (消防 xiāofáng). Grave-les dans ta mémoire.",
         },
         {
           type: "warning",
           content:
-            "110 = police. 119 = pompiers/ambulance. C'est l'inverse de la France (17 police, 18 pompiers). Ne confondez pas !",
+            "110 = police. 119 = pompiers/ambulance. C'est l'inverse de la France (17 police, 18 pompiers). Ne confonds pas !",
         },
         {
           type: "example",
@@ -56,7 +56,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Taïwan est un pays très sûr. Le taux de criminalité est l'un des plus bas au monde. Vous pouvez vous promener la nuit sans crainte dans la plupart des quartiers. Les urgences les plus fréquentes pour les touristes sont liées à la santé (chaleur, nourriture inhabituelle).",
+            "Taïwan est un pays très sûr. Le taux de criminalité est l'un des plus bas au monde. Tu peux te promener la nuit sans crainte dans la plupart des quartiers. Les urgences les plus fréquentes pour les touristes sont liées à la santé (chaleur, nourriture inhabituelle).",
         },
       ],
     },
@@ -79,7 +79,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour décrire vos symptômes, la structure la plus simple est : 我 + partie du corps + 痛 (tòng, douleur). Le médecin comprendra immédiatement.",
+            "Pour décrire tes symptômes, la structure la plus simple est : 我 + partie du corps + 痛 (tòng, douleur). Le médecin comprendra immédiatement.",
         },
         {
           type: "example",
@@ -112,7 +112,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans les cliniques (診所), la consultation + les médicaments coûtent souvent moins de 300 NT$ (environ 9 euros) avec la carte de santé nationale. Sans assurance, comptez 500 à 1000 NT$. C'est très abordable comparé à la France ou aux USA.",
+            "Dans les cliniques (診所), la consultation + les médicaments coûtent souvent moins de 300 NT$ (environ 9 euros) avec la carte de santé nationale. Sans assurance, compte 500 à 1000 NT$. C'est très abordable comparé à la France ou aux USA.",
         },
         {
           type: "tip",
@@ -134,12 +134,12 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est un PARADIS pour les végétariens. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture — environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les convenience stores proposent des bentos végétariens. MAIS attention : le végétarisme bouddhiste exclut aussi les « cinq pungents » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si vous dites 素食, on vous servira sans viande NI ail NI oignon. Pour du végétarien « occidental » avec ail et oignon, précisez : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
+            "Taïwan est un PARADIS pour les végétariens. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture — environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les convenience stores proposent des bentos végétariens. MAIS attention : le végétarisme bouddhiste exclut aussi les « cinq pungents » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si tu dis 素食, on te servira sans viande NI ail NI oignon. Pour du végétarien « occidental » avec ail et oignon, précise : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
         },
         {
           type: "text",
           content:
-            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, pas de cinq pungents. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherchez ces symboles sur les emballages dans les convenience stores.",
+            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, pas de cinq pungents. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherche ces symboles sur les emballages dans les convenience stores.",
         },
         {
           type: "example",
@@ -152,7 +152,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "L'eau du robinet n'est PAS potable à Taïwan. Ne buvez jamais l'eau du robinet directement. Les restaurants fournissent généralement de l'eau bouillie (開水 kāishuǐ) ou du thé gratuitement. Les fontaines d'eau potable (飲水機 yǐnshuǐ jī) sont courantes dans les parcs, stations de MRT et bâtiments publics — elles distribuent de l'eau filtrée. Apportez toujours une gourde réutilisable.",
+            "L'eau du robinet n'est PAS potable à Taïwan. Ne bois jamais l'eau du robinet directement. Les restaurants fournissent généralement de l'eau bouillie (開水 kāishuǐ) ou du thé gratuitement. Les fontaines d'eau potable (飲水機 yǐnshuǐ jī) sont courantes dans les parcs, stations de MRT et bâtiments publics — elles distribuent de l'eau filtrée. Apporte toujours une gourde réutilisable.",
         },
       ],
     },
@@ -168,12 +168,12 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Si vous êtes résident à Taïwan (ARC), vous êtes couvert par la NHI après 6 mois. En tant que touriste, vous devrez payer de votre poche, mais les prix restent très raisonnables. Une consultation chez un généraliste coûte environ 500 à 800 NT$ (15 à 25 euros) sans NHI.",
+            "Si tu es résident à Taïwan (ARC), tu es couvert par la NHI après 6 mois. En tant que touriste, tu devras payer de ta poche, mais les prix restent très raisonnables. Une consultation chez un généraliste coûte environ 500 à 800 NT$ (15 à 25 euros) sans NHI.",
         },
         {
           type: "text",
           content:
-            "Les pharmacies (藥局) sont très répandues et le pharmacien peut vous conseiller pour les problèmes courants sans consultation médicale : rhume, maux de tête, problèmes digestifs. Beaucoup de pharmaciens parlent un peu anglais.",
+            "Les pharmacies (藥局) sont très répandues et le pharmacien peut te conseiller pour les problèmes courants sans consultation médicale : rhume, maux de tête, problèmes digestifs. Beaucoup de pharmaciens parlent un peu anglais.",
         },
         {
           type: "example",
@@ -187,27 +187,27 @@ export const unit12: CourseUnit = {
           native: "一天吃幾次？",
           romanization: "yì tiān chī jǐ cì?",
           translation: "Combien de fois par jour (faut-il en prendre) ?",
-          content: "Demandez toujours la posologie. 次 (cì) = fois.",
+          content: "Demande toujours la posologie. 次 (cì) = fois.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : téléchargez l'application « 健保快易通 » (NHI Express) qui vous permet de trouver les cliniques et hôpitaux proches, de consulter les horaires et même de réserver en ligne. Disponible en anglais.",
+            "Conseil pratique : télécharge l'application « 健保快易通 » (NHI Express) qui te permet de trouver les cliniques et hôpitaux proches, de consulter les horaires et même de réserver en ligne. Disponible en anglais.",
         },
         {
           type: "text",
           content:
-            "Le système de santé taïwanais est considéré comme l'un des meilleurs au monde. Voici tout ce qu'un étranger doit savoir :\n\n**全民健保 NHI (National Health Insurance)** :\n- Couvre 99.9% de la population taïwanaise\n- Si vous avez un ARC (Alien Resident Certificate) et travaillez à Taïwan, vous êtes AUTOMATIQUEMENT inscrit après 6 mois de résidence\n- Coût : ~750 NT$/mois (~19€), souvent partagé avec l'employeur\n- Couverture : consultations, hospitalisation, médicaments, urgences, dentaire, médecine traditionnelle chinoise\n- Copaiement : 50-420 NT$ par visite (moins de 10€ !)\n\n**Sans NHI** (touristes ou résidents < 6 mois) :\n- Vous pouvez quand même consulter, mais vous payez le plein tarif\n- Consultation en clinique : ~500-800 NT$ (12-20€)\n- Urgences à l'hôpital : ~1,000-3,000 NT$ (25-75€)\n- C'est toujours BEAUCOUP moins cher qu'en France ou aux USA\n\n**Où aller selon le problème** :\n- **Rhume, fièvre, petits problèmes** : 診所 (zhěnsuǒ, clinique de quartier). Il y en a littéralement à chaque coin de rue. Pas besoin de rendez-vous — prenez un numéro et attendez (rarement plus de 30 minutes).\n- **Problèmes plus sérieux** : 醫院 (yīyuàn, hôpital). Les grands hôpitaux ont des services d'urgence 24/7. Hôpitaux réputés à Taipei : 台大醫院 (NTU Hospital), 榮總 (Taipei Veterans General Hospital), 長庚 (Chang Gung).\n- **Médicaments simples** : 藥局 (yàojú, pharmacie). Les pharmaciens taïwanais sont très compétents et peuvent recommander des médicaments sans ordonnance pour les problèmes courants.",
+            "Le système de santé taïwanais est considéré comme l'un des meilleurs au monde. Voici tout ce qu'un étranger doit savoir :\n\n**全民健保 NHI (National Health Insurance)** :\n- Couvre 99.9% de la population taïwanaise\n- Si tu as un ARC (Alien Resident Certificate) et travaille à Taïwan, tu es AUTOMATIQUEMENT inscrit après 6 mois de résidence\n- Coût : ~750 NT$/mois (~19€), souvent partagé avec l'employeur\n- Couverture : consultations, hospitalisation, médicaments, urgences, dentaire, médecine traditionnelle chinoise\n- Copaiement : 50-420 NT$ par visite (moins de 10€ !)\n\n**Sans NHI** (touristes ou résidents < 6 mois) :\n- Tu peux quand même consulter, mais tu paies le plein tarif\n- Consultation en clinique : ~500-800 NT$ (12-20€)\n- Urgences à l'hôpital : ~1,000-3,000 NT$ (25-75€)\n- C'est toujours BEAUCOUP moins cher qu'en France ou aux USA\n\n**Où aller selon le problème** :\n- **Rhume, fièvre, petits problèmes** : 診所 (zhěnsuǒ, clinique de quartier). Il y en a littéralement à chaque coin de rue. Pas besoin de rendez-vous — prends un numéro et attends (rarement plus de 30 minutes).\n- **Problèmes plus sérieux** : 醫院 (yīyuàn, hôpital). Les grands hôpitaux ont des services d'urgence 24/7. Hôpitaux réputés à Taipei : 台大醫院 (NTU Hospital), 榮總 (Taipei Veterans General Hospital), 長庚 (Chang Gung).\n- **Médicaments simples** : 藥局 (yàojú, pharmacie). Les pharmaciens taïwanais sont très compétents et peuvent recommander des médicaments sans ordonnance pour les problèmes courants.",
         },
         {
           type: "text",
           content:
-            "Les phrases qui peuvent vous sauver la vie :\n\n**Décrire la douleur** :\n- 我 + partie du corps + 痛 (j'ai mal au/à la...)\n- 我頭痛 (mal à la tête), 我肚子痛 (mal au ventre), 我牙齒痛 (mal aux dents)\n- 很痛 (très mal), 一點點痛 (un peu mal)\n- 從什麼時候開始？ (depuis quand ?) → 從昨天開始 (depuis hier)\n\n**Décrire les symptômes** :\n- 發燒 (fièvre) — le médecin prendra votre température : 幾度？(combien de degrés ?)\n- 咳嗽 (toux), 流鼻水 (nez qui coule), 喉嚨痛 (mal de gorge)\n- 拉肚子 (diarrhée) — courant les premières semaines à cause du changement d'alimentation\n- 過敏 (allergie) — 我對花生過敏 (allergique aux cacahuètes)\n- 我吐了 (j'ai vomi)\n\n**Au moment de payer** :\n- 有健保嗎？ (vous avez la NHI ?) → 有 ou 沒有\n- 掛號費 (frais d'inscription) : 50-150 NT$\n- 藥費 (frais de médicaments) : souvent inclus dans la NHI",
+            "Les phrases qui peuvent te sauver la vie :\n\n**Décrire la douleur** :\n- 我 + partie du corps + 痛 (j'ai mal au/à la...)\n- 我頭痛 (mal à la tête), 我肚子痛 (mal au ventre), 我牙齒痛 (mal aux dents)\n- 很痛 (très mal), 一點點痛 (un peu mal)\n- 從什麼時候開始？ (depuis quand ?) → 從昨天開始 (depuis hier)\n\n**Décrire les symptômes** :\n- 發燒 (fièvre) — le médecin prendra ta température : 幾度？(combien de degrés ?)\n- 咳嗽 (toux), 流鼻水 (nez qui coule), 喉嚨痛 (mal de gorge)\n- 拉肚子 (diarrhée) — courant les premières semaines à cause du changement d'alimentation\n- 過敏 (allergie) — 我對花生過敏 (allergique aux cacahuètes)\n- 我吐了 (j'ai vomi)\n\n**Au moment de payer** :\n- 有健保嗎？ (vous avez la NHI ?) → 有 ou 沒有\n- 掛號費 (frais d'inscription) : 50-150 NT$\n- 藥費 (frais de médicaments) : souvent inclus dans la NHI",
         },
         {
           type: "tip",
           content:
-            "Particularités médicales taïwanaises que les Français ne connaissent pas :\n- **La médecine traditionnelle chinoise (中醫 zhōngyī)** est COUVERTE par la NHI. Vous pouvez consulter un médecin traditionnel pour de l'acupuncture (針灸), des massages thérapeutiques (推拿), ou des herbes (中藥) — tout est remboursé. Les Taïwanais combinent souvent médecine occidentale et traditionnelle.\n- **Les pharmacies de nuit** : contrairement à la France, beaucoup de pharmacies sont ouvertes tard (jusqu'à 22h-23h) et certaines 24/7 dans les quartiers animés.\n- **Le concept de 上火 (shànghuǒ)** : les Taïwanais croient que certains aliments sont 'chauds' (炸雞 poulet frit, 麻辣 épicé) et causent des inflammations. Si vous avez des boutons ou mal à la gorge, un Taïwanais vous dira 你上火了 et vous recommandera de boire du thé d'orge (大麥茶) ou une soupe de haricots verts (綠豆湯).\n- **多喝水** (bois beaucoup d'eau) : c'est LE conseil médical universel à Taïwan. Quel que soit votre problème, un Taïwanais vous dira 多喝水. C'est devenu un mème.",
+            "Particularités médicales taïwanaises que les Français ne connaissent pas :\n- **La médecine traditionnelle chinoise (中醫 zhōngyī)** est COUVERTE par la NHI. Tu peux consulter un médecin traditionnel pour de l'acupuncture (針灸), des massages thérapeutiques (推拿), ou des herbes (中藥) — tout est remboursé. Les Taïwanais combinent souvent médecine occidentale et traditionnelle.\n- **Les pharmacies de nuit** : contrairement à la France, beaucoup de pharmacies sont ouvertes tard (jusqu'à 22h-23h) et certaines 24/7 dans les quartiers animés.\n- **Le concept de 上火 (shànghuǒ)** : les Taïwanais croient que certains aliments sont 'chauds' (炸雞 poulet frit, 麻辣 épicé) et causent des inflammations. Si tu as des boutons ou mal à la gorge, un Taïwanais te dira 你上火了 et te recommandera de boire du thé d'orge (大麥茶) ou une soupe de haricots verts (綠豆湯).\n- **多喝水** (bois beaucoup d'eau) : c'est LE conseil médical universel à Taïwan. Quel que soit ton problème, un Taïwanais te dira 多喝水. C'est devenu un mème.",
         },
       ],
     },
@@ -218,7 +218,7 @@ export const unit12: CourseUnit = {
       "Tu as attrapé un rhume et tu vas à la pharmacie (藥局) près de chez toi.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "你好，我感冒了。",
         romanization: "nǐ hǎo, wǒ gǎnmào le.",
         french: "Bonjour, j'ai un rhume.",
@@ -231,7 +231,7 @@ export const unit12: CourseUnit = {
         note: "症狀 (zhèngzhuàng) = symptômes.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "頭痛，還有一點發燒。",
         romanization: "tóu tòng, háiyǒu yìdiǎn fāshāo.",
         french: "Mal de tête, et un peu de fièvre.",
@@ -244,7 +244,7 @@ export const unit12: CourseUnit = {
         note: "有效 (yǒuxiào) = efficace. 飯後 (fànhòu) = après les repas.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "好的，多少錢？",
         romanization: "hǎo de, duōshǎo qián?",
         french: "D'accord, c'est combien ?",

@@ -44,12 +44,12 @@ export const unit19: CourseUnit = {
         {
           type: "comparison",
           content:
-            "高くないです et 高くありません disent la même chose ; la seconde est plus formelle et plus écrite, la première est ce que vous entendrez dans la rue. Côté な : しずかじゃないです à l'oral, しずかではありません à l'écrit ou dans un discours soigné. Apprenez d'abord les formes en ないです, elles passent partout.",
+            "高くないです et 高くありません disent la même chose ; la seconde est plus formelle et plus écrite, la première est ce que tu entendras dans la rue. Côté な : しずかじゃないです à l'oral, しずかではありません à l'écrit ou dans un discours soigné. Apprends d'abord les formes en ないです, elles passent partout.",
         },
         {
           type: "text",
           content:
-            "Comment reconnaître la classe d'un mot inconnu ? Le test fiable est celui de la négation, pas celui de la terminaison. Essayez くない : si 高くない fonctionne, c'est un adjectif en い. S'il faut passer par じゃない, comme きれいじゃない, c'est un adjectif en な. Le dictionnaire note d'ailleurs ces derniers avec leur な entre parenthèses : しずか(な), 便利(な).",
+            "Comment reconnaître la classe d'un mot inconnu ? Le test fiable est celui de la négation, pas celui de la terminaison. Essaie くない : si 高くない fonctionne, c'est un adjectif en い. S'il faut passer par じゃない, comme きれいじゃない, c'est un adjectif en な. Le dictionnaire note d'ailleurs ces derniers avec leur な entre parenthèses : しずか(な), 便利(な).",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Placé devant un nom, l'adjectif en い s'y colle directement : 高い切符, 新しい部屋, 小さい駅. L'adjectif en な, lui, exige la particule な qui lui donne son nom : しずかな部屋, 便利な駅, 有名な店. Ce な n'apparaît que dans cette position, jamais ailleurs. Retenez la règle sous cette forme : な devant un nom, です en fin de phrase, jamais les deux.",
+            "Placé devant un nom, l'adjectif en い s'y colle directement : 高い切符, 新しい部屋, 小さい駅. L'adjectif en な, lui, exige la particule な qui lui donne son nom : しずかな部屋, 便利な駅, 有名な店. Ce な n'apparaît que dans cette position, jamais ailleurs. Retiens la règle sous cette forme : な devant un nom, です en fin de phrase, jamais les deux.",
         },
         {
           type: "example",
@@ -86,12 +86,12 @@ export const unit19: CourseUnit = {
         {
           type: "tip",
           content:
-            "La classe est une propriété du mot, pas une règle à recalculer. Notez-la dès la première rencontre, sous la forme しずか(な), 便利(な), 有名(な) — exactement comme un francophone apprend le genre d'un nom allemand avec son article. Cinq secondes au moment de la fiche, contre des années d'hésitation ensuite.",
+            "La classe est une propriété du mot, pas une règle à recalculer. Note-la dès la première rencontre, sous la forme しずか(な), 便利(な), 有名(な) — exactement comme un francophone apprend le genre d'un nom allemand avec son article. Cinq secondes au moment de la fiche, contre des années d'hésitation ensuite.",
         },
         {
           type: "comparison",
           content:
-            "Observez 元気 dans ses trois positions : 元気です (en fin de phrase, sans な), 元気な人 (devant un nom, avec な), お元気ですか (la salutation, sans な). Le mot ne change jamais, seul son entourage bouge. C'est vrai de tous les adjectifs en な sans exception.",
+            "Observe 元気 dans ses trois positions : 元気です (en fin de phrase, sans な), 元気な人 (devant un nom, avec な), お元気ですか (la salutation, sans な). Le mot ne change jamais, seul son entourage bouge. C'est vrai de tous les adjectifs en な sans exception.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit19: CourseUnit = {
           romanization: "kono heya wa ano heya yori yasui desu.",
           translation: "Cette chambre est moins chère que celle-là.",
           content:
-            "Point remarquable : le japonais n'a pas non plus de « moins ». Pour dire « moins cher », on retourne l'adjectif et on dit « meilleur marché » avec 安い. Prenez l'habitude de chercher l'adjectif inverse plutôt que de construire une négation, qui sonnerait lourde et scolaire.",
+            "Point remarquable : le japonais n'a pas non plus de « moins ». Pour dire « moins cher », on retourne l'adjectif et on dit « meilleur marché » avec 安い. Prends l'habitude de chercher l'adjectif inverse plutôt que de construire une négation, qui sonnerait lourde et scolaire.",
         },
         {
           type: "example",
@@ -126,7 +126,7 @@ export const unit19: CourseUnit = {
           romanization: "kono mise ga ichiban yuumei desu.",
           translation: "C'est ce magasin qui est le plus célèbre.",
           content:
-            "いちばん placé juste avant l'adjectif fabrique le superlatif. Notez le が au lieu de は : on désigne un élément précis à l'intérieur d'un ensemble, et が sert justement à l'identifier. On délimite souvent cet ensemble avec 〜のなかで : 日本のなかでいちばん…",
+            "いちばん placé juste avant l'adjectif fabrique le superlatif. Note le が au lieu de は : on désigne un élément précis à l'intérieur d'un ensemble, et が sert justement à l'identifier. On délimite souvent cet ensemble avec 〜のなかで : 日本のなかでいちばん…",
         },
         {
           type: "tip",
@@ -150,7 +150,7 @@ export const unit19: CourseUnit = {
           romanization: "kono heya wa atarashikute shizuka desu.",
           translation: "Cette chambre est neuve et calme.",
           content:
-            "新しい devient 新しくて pour se lier au suivant, et しずか ferme la phrase avec です. Dans l'autre sens : しずかで新しいです. Ne liez jamais deux adjectifs avec と : cette particule ne relie que des noms, et le calque du français « et » est une des erreurs les plus fréquentes à ce stade.",
+            "新しい devient 新しくて pour se lier au suivant, et しずか ferme la phrase avec です. Dans l'autre sens : しずかで新しいです. Ne lie jamais deux adjectifs avec と : cette particule ne relie que des noms, et le calque du français « et » est une des erreurs les plus fréquentes à ce stade.",
         },
         {
           type: "tip",
@@ -165,7 +165,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Objectif concret de fin d'unité : décrire votre logement, votre ville et votre dernier repas avec trois adjectifs chacun, moitié en い moitié en な, puis reprendre chaque phrase à la négative et au passé. Si 高かったです, きれいじゃなかったです et おいしくなかったです sortent sans hésitation, la mécanique des deux classes est acquise.",
+            "Objectif concret de fin d'unité : décrire ton logement, ta ville et ton dernier repas avec trois adjectifs chacun, moitié en い moitié en な, puis reprendre chaque phrase à la négative et au passé. Si 高かったです, きれいじゃなかったです et おいしくなかったです sortent sans hésitation, la mécanique des deux classes est acquise.",
         },
       ],
     },
@@ -176,7 +176,7 @@ export const unit19: CourseUnit = {
       "Dans une agence immobilière, à Kyoto. Tu cherches un logement et l'employé te présente deux chambres.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "しずかな部屋がいいです。",
         romanization: "shizuka na heya ga ii desu.",
         french: "Je voudrais une chambre calme.",
@@ -190,7 +190,7 @@ export const unit19: CourseUnit = {
         note: "新しくて enchaîne deux adjectifs. が en milieu de phrase signifie « mais » ; 少し adoucit le jugement, comme presque toujours en japonais.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "もう一つの部屋はどうですか。",
         romanization: "mou hitotsu no heya wa dou desu ka.",
         french: "Et l'autre chambre ?",
@@ -204,7 +204,7 @@ export const unit19: CourseUnit = {
         note: "こちらより安い : le japonais dit « meilleur marché que », il n'a pas de tournure avec « moins ».",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "どちらがしずかですか。",
         romanization: "dochira ga shizuka desu ka.",
         french: "Laquelle est la plus calme ?",

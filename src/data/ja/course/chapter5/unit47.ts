@@ -18,7 +18,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "Vous savez dire qu'une chose devient autre avec なる : 上手になる, 暖かくなる. Pour qu'une action devienne possible ou habituelle, le japonais ajoute ようになる à la forme dictionnaire du verbe. Le cas le plus fréquent est la forme potentielle (unité 24) : 話せるようになる, « devenir capable de parler » ; 読めるようになる, « arriver à lire ».",
+            "Tu sais dire qu'une chose devient autre avec なる : 上手になる, 暖かくなる. Pour qu'une action devienne possible ou habituelle, le japonais ajoute ようになる à la forme dictionnaire du verbe. Le cas le plus fréquent est la forme potentielle (unité 24) : 話せるようになる, « devenir capable de parler » ; 読めるようになる, « arriver à lire ».",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit47: CourseUnit = {
           romanization: "Nihon ni kite kara, maiasa hayaku okiru you ni narimashita.",
           translation: "Depuis que je suis au Japon, j'ai pris l'habitude de me lever tôt tous les matins.",
           content:
-            "Avec un verbe ordinaire, ようになる décrit une nouvelle habitude. Personne ne vous y a obligé : la vie au Japon a fini par l'installer. C'est la construction idéale pour raconter comment on a changé.",
+            "Avec un verbe ordinaire, ようになる décrit une nouvelle habitude. Personne ne t'y a obligé : la vie au Japon a fini par l'installer. C'est la construction idéale pour raconter comment on a changé.",
         },
         {
           type: "warning",
@@ -55,7 +55,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "Remplacez なる par する et vous passez du changement subi à l'effort volontaire. Forme dictionnaire ou forme en ない + ようにする : « faire en sorte de », « s'efforcer de ». Au présent progressif, 〜ようにしています décrit une règle de vie qu'on s'applique depuis un moment.",
+            "Remplace なる par する et tu passes du changement subi à l'effort volontaire. Forme dictionnaire ou forme en ない + ようにする : « faire en sorte de », « s'efforcer de ». Au présent progressif, 〜ようにしています décrit une règle de vie qu'on s'applique depuis un moment.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit47: CourseUnit = {
           romanization: "kenkou no tame ni, mainichi yasai o taberu you ni shite imasu.",
           translation: "Pour ma santé, je m'efforce de manger des légumes tous les jours.",
           content:
-            "La nuance d'effort est essentielle : vous n'y arrivez peut-être pas toujours, mais vous y veillez. 毎日野菜を食べています affirmerait un fait ; ようにしています avoue qu'il faut s'y tenir.",
+            "La nuance d'effort est essentielle : tu n'y arrives peut-être pas toujours, mais tu y veilles. 毎日野菜を食べています affirmerait un fait ; ようにしています avoue qu'il faut s'y tenir.",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit47: CourseUnit = {
           romanization: "rainen, Nihon no daigaku ni ryuugaku suru koto ni shimashita.",
           translation: "J'ai décidé de partir étudier dans une université japonaise l'an prochain.",
           content:
-            "ことにしました annonce une décision que vous venez de prendre, et que vous assumez. Elle est plus ferme que 〜ようと思います (unité 25) : là, vous pensez le faire ; ici, c'est décidé.",
+            "ことにしました annonce une décision que tu viens de prendre, et que tu assumes. Elle est plus ferme que 〜ようと思います (unité 25) : là, tu penses le faire ; ici, c'est décidé.",
         },
         {
           type: "example",
@@ -124,7 +124,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Japonais emploient souvent ことになりました même pour des décisions qu'ils ont prises eux-mêmes. 結婚することになりました (« il se trouve que je vais me marier ») est la façon standard d'annoncer un mariage, alors que personne d'autre n'a décidé à votre place. La tournure présente la nouvelle comme un fait accompli par les circonstances : on ne se met pas en avant, on informe.",
+            "Les Japonais emploient souvent ことになりました même pour des décisions qu'ils ont prises eux-mêmes. 結婚することになりました (« il se trouve que je vais me marier ») est la façon standard d'annoncer un mariage, alors que personne d'autre n'a décidé à ta place. La tournure présente la nouvelle comme un fait accompli par les circonstances : on ne se met pas en avant, on informe.",
         },
         {
           type: "example",
@@ -137,12 +137,12 @@ export const unit47: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour les bonnes résolutions, en revanche, ことにする est de mise : 今年から毎日日本語の日記を書くことにしました. Vous prenez un engagement, et vous le revendiquez. Les résolutions du Nouvel An, 新年の目標, se disent volontiers ainsi.",
+            "Pour les bonnes résolutions, en revanche, ことにする est de mise : 今年から毎日日本語の日記を書くことにしました. Tu prends un engagement, et tu le revendiques. Les résolutions du Nouvel An, 新年の目標, se disent volontiers ainsi.",
         },
         {
           type: "warning",
           content:
-            "Face à une annonce en ことになりました, ne demandez pas « pourquoi avez-vous décidé ça ? ». La tournure signale justement que la personne ne veut pas entrer dans les raisons. Félicitez (おめでとうございます) ou exprimez un regret (寂しくなりますね, « vous allez nous manquer »), sans creuser.",
+            "Face à une annonce en ことになりました, ne demande pas « pourquoi avez-vous décidé ça ? ». La tournure signale justement que la personne ne veut pas entrer dans les raisons. Félicite (おめでとうございます) ou exprime un regret (寂しくなりますね, « vous allez nous manquer »), sans creuser.",
         },
       ],
     },

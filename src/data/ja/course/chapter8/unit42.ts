@@ -18,7 +18,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "Six expressions bâties sur に structurent presque tout l'écrit argumenté japonais, et elles se confondent parce que le français les traduit toutes par « dans », « concernant », « pour » ou « par ». La traduction est donc une impasse. Ce qui les départage est une question à poser à la phrase : dans quel cadre ? sur quel thème ? vers quelle cible ? par quel agent ? à quel titre ? du point de vue de qui ? Six questions, six formes. Tant que vous traduisez, vous confondez ; dès que vous posez la question, l'hésitation disparaît.",
+            "Six expressions bâties sur に structurent presque tout l'écrit argumenté japonais, et elles se confondent parce que le français les traduit toutes par « dans », « concernant », « pour » ou « par ». La traduction est donc une impasse. Ce qui les départage est une question à poser à la phrase : dans quel cadre ? sur quel thème ? vers quelle cible ? par quel agent ? à quel titre ? du point de vue de qui ? Six questions, six formes. Tant que tu traduis, tu confonds ; dès que tu poses la question, l'hésitation disparaît.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit42: CourseUnit = {
           romanization: "gendai shakai ni oite, jouhou no ryou wa zouka shitsutsu aru.",
           translation: "Dans la société contemporaine, le volume d'information ne cesse de croître.",
           content:
-            "において répond à « dans quel cadre ? » — un lieu, une époque, un domaine. C'est le で formel : à l'oral on dirait 現代社会では. Devant un nom, la forme devient における : 「日本における教育制度」. Retenez que において n'introduit jamais un moyen ni un agent, seulement une scène à l'intérieur de laquelle le fait se produit.",
+            "において répond à « dans quel cadre ? » — un lieu, une époque, un domaine. C'est le で formel : à l'oral on dirait 現代社会では. Devant un nom, la forme devient における : 「日本における教育制度」. Retiens que において n'introduit jamais un moyen ni un agent, seulement une scène à l'intérieur de laquelle le fait se produit.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit42: CourseUnit = {
           romanization: "seifu wa kono mondai ni taishite, atarashii taisaku o totta.",
           translation: "Face à ce problème, le gouvernement a pris de nouvelles mesures.",
           content:
-            "に対して répond à « vers quelle cible ? ». Quelque chose est dirigé vers le terme qu'il introduit : une action, une mesure, une attitude. D'où 「学生に対して厳しい」 — la sévérité vise les étudiants. Remplacez ici に対して par に関して et la phrase devient étrange : on ne prend pas des mesures « au sujet de », on les prend « contre ».",
+            "に対して répond à « vers quelle cible ? ». Quelque chose est dirigé vers le terme qu'il introduit : une action, une mesure, une attitude. D'où 「学生に対して厳しい」 — la sévérité vise les étudiants. Remplace ici に対して par に関して et la phrase devient étrange : on ne prend pas des mesures « au sujet de », on les prend « contre ».",
         },
         {
           type: "comparison",
@@ -52,7 +52,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "に対して a un second emploi, purement contrastif, qui sert de charpente aux textes argumentés : A に対して B met deux termes en regard, comme le français « alors que ». Après un verbe ou un adjectif, la forme s'allonge en のに対して : 「都市部では人口が増えているのに対して、地方では減少している。」 Repérer ce のに対して dans un paragraphe vous donne d'un coup les deux pôles de la comparaison, avant même d'avoir lu le détail des chiffres.",
+            "に対して a un second emploi, purement contrastif, qui sert de charpente aux textes argumentés : A に対して B met deux termes en regard, comme le français « alors que ». Après un verbe ou un adjectif, la forme s'allonge en のに対して : 「都市部では人口が増えているのに対して、地方では減少している。」 Repérer ce のに対して dans un paragraphe te donne d'un coup les deux pôles de la comparaison, avant même d'avoir lu le détail des chiffres.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "によって porte en réalité quatre valeurs distinctes, et c'est ce qui le rend difficile. Agent du passif, comme ci-dessus. Moyen ou méthode : 「話し合いによって解決する」. Cause : 「地震によって多くの家が倒れた」. Enfin variation, au sens de « selon » : 「人によって考え方が違う」. Ce n'est pas la forme qui vous renseigne mais le verbe : un verbe de différence (違う、異なる、変わる) impose la lecture « selon », un passif impose l'agent, un verbe de destruction impose la cause.",
+            "によって porte en réalité quatre valeurs distinctes, et c'est ce qui le rend difficile. Agent du passif, comme ci-dessus. Moyen ou méthode : 「話し合いによって解決する」. Cause : 「地震によって多くの家が倒れた」. Enfin variation, au sens de « selon » : 「人によって考え方が違う」. Ce n'est pas la forme qui te renseigne mais le verbe : un verbe de différence (違う、異なる、変わる) impose la lecture « selon », un passif impose l'agent, un verbe de destruction impose la cause.",
         },
         {
           type: "example",
@@ -100,7 +100,7 @@ export const unit42: CourseUnit = {
         {
           type: "warning",
           content:
-            "L'erreur la plus tenace du niveau N2 consiste à écrire にとって là où il faut に対して. 「私にとって厳しい」 signifie « c'est dur pour moi, de mon point de vue » ; 「私に対して厳しい」 signifie « il est sévère envers moi ». Les deux sont grammaticales, elles ne disent pas la même chose, et un correcteur ne vous accordera aucune indulgence. Test unique : regardez le prédicat. Jugement porté sur une situation, にとって. Comportement dirigé vers quelqu'un, に対して.",
+            "L'erreur la plus tenace du niveau N2 consiste à écrire にとって là où il faut に対して. 「私にとって厳しい」 signifie « c'est dur pour moi, de mon point de vue » ; 「私に対して厳しい」 signifie « il est sévère envers moi ». Les deux sont grammaticales, elles ne disent pas la même chose, et un correcteur ne t'accordera aucune indulgence. Test unique : regarde le prédicat. Jugement porté sur une situation, にとって. Comportement dirigé vers quelqu'un, に対して.",
         },
         {
           type: "comparison",
@@ -161,7 +161,7 @@ export const unit42: CourseUnit = {
         {
           type: "comparison",
           content:
-            "どころか et ばかりか escaladent tous les deux, mais dans des directions opposées, et les confondre inverse le sens d'un paragraphe entier. 「安いどころか、かなり高い」 nie le premier terme : ce n'est pas bon marché du tout. 「安いばかりか、味もいい」 le garde et renchérit : non seulement c'est bon marché, mais c'est bon. Devant l'un de ces deux mots, demandez-vous toujours si l'auteur détruit son premier terme ou s'il s'appuie dessus.",
+            "どころか et ばかりか escaladent tous les deux, mais dans des directions opposées, et les confondre inverse le sens d'un paragraphe entier. 「安いどころか、かなり高い」 nie le premier terme : ce n'est pas bon marché du tout. 「安いばかりか、味もいい」 le garde et renchérit : non seulement c'est bon marché, mais c'est bon. Devant l'un de ces deux mots, demande-toi toujours si l'auteur détruit son premier terme ou s'il s'appuie dessus.",
         },
       ],
     },
@@ -172,7 +172,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "La compréhension écrite du N2 ne récompense pas celui qui connaît le plus de mots, mais celui qui reconstruit le plus vite l'architecture du raisonnement. Adoptez donc deux passages. Premier passage : dictionnaire fermé, vous ne cherchez que les connecteurs, et vous répondez à trois questions — où est la thèse, où sont les concessions, où est la conclusion. Second passage seulement : le lexique, qui se laisse alors deviner parce que vous savez déjà quelle fonction chaque phrase occupe.",
+            "La compréhension écrite du N2 ne récompense pas celui qui connaît le plus de mots, mais celui qui reconstruit le plus vite l'architecture du raisonnement. Adopte donc deux passages. Premier passage : dictionnaire fermé, tu ne cherches que les connecteurs, et tu réponds à trois questions — où est la thèse, où sont les concessions, où est la conclusion. Second passage seulement : le lexique, qui se laisse alors deviner parce que tu sais déjà quelle fonction chaque phrase occupe.",
         },
         {
           type: "text",
@@ -188,7 +188,7 @@ export const unit42: CourseUnit = {
           translation:
             "Certes, ce système a des avantages. Mais pour les usagers les démarches sont complexes et, même si elles s'améliorent, la charge reste lourde. Il faut donc revoir le dispositif.",
           content:
-            "Quatre marqueurs suffisent à donner tout le plan : 確かに annonce une concession, しかし la retourne, 〜つつある + とはいえ concèdent une seconde fois sans céder sur le fond, したがって conclut. Notez にとって, qui installe le point de vue depuis lequel la difficulté est évaluée. Vous connaissez la structure du paragraphe sans avoir eu besoin de savoir ce que signifient 手続き ni 負担.",
+            "Quatre marqueurs suffisent à donner tout le plan : 確かに annonce une concession, しかし la retourne, 〜つつある + とはいえ concèdent une seconde fois sans céder sur le fond, したがって conclut. Note にとって, qui installe le point de vue depuis lequel la difficulté est évaluée. Tu connais la structure du paragraphe sans avoir eu besoin de savoir ce que signifient 手続き ni 負担.",
         },
         {
           type: "warning",
@@ -198,7 +198,7 @@ export const unit42: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînement quotidien de dix minutes : prenez un éditorial de quotidien, surlignez uniquement les connecteurs et ne lisez rien d'autre, puis écrivez le plan en français en trois lignes. Relisez ensuite le texte en entier pour vérifier votre plan. Vous verrez que le nombre de connecteurs réellement employés est très limité, et que ce sont toujours les mêmes qui reviennent.",
+            "Entraînement quotidien de dix minutes : prends un éditorial de quotidien, surligne uniquement les connecteurs et ne lis rien d'autre, puis écris le plan en français en trois lignes. Relis ensuite le texte en entier pour vérifier ton plan. Tu verras que le nombre de connecteurs réellement employés est très limité, et que ce sont toujours les mêmes qui reviennent.",
         },
         {
           type: "text",

@@ -63,7 +63,7 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taïwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taïwan, utilisez toujours les termes taïwanais !",
+            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taïwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taïwan, utilise toujours les termes taïwanais !",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir décrire un problème technique est indispensable au quotidien. Les situations les plus courantes : 手機壞了 (téléphone cassé), 網路好慢 (internet lent), 忘記密碼 (mot de passe oublié), 電腦當機了 (ordinateur planté). Voici comment expliquer votre problème et demander de l'aide.",
+            "Savoir décrire un problème technique est indispensable au quotidien. Les situations les plus courantes : 手機壞了 (téléphone cassé), 網路好慢 (internet lent), 忘記密碼 (mot de passe oublié), 電腦當機了 (ordinateur planté). Voici comment expliquer ton problème et demander de l'aide.",
         },
         {
           type: "example",
@@ -119,7 +119,7 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour demander de l'aide dans un magasin tech : 不好意思，我的手機有問題... (excusez-moi, j'ai un problème avec mon téléphone...). Les magasins 燦坤 (Tsannkuen) et 順發 (Sunfar) sont les grandes chaînes d'électronique à Taïwan. Les Apple Store et les réparateurs de rue (很多在光華商場, le marché tech de Taipei) peuvent aussi vous aider.",
+            "Pour demander de l'aide dans un magasin tech : 不好意思，我的手機有問題... (excuse-moi, j'ai un problème avec mon téléphone...). Les magasins 燦坤 (Tsannkuen) et 順發 (Sunfar) sont les grandes chaînes d'électronique à Taïwan. Les Apple Store et les réparateurs de rue (很多在光華商場, le marché tech de Taipei) peuvent aussi t'aider.",
         },
       ],
     },
@@ -164,7 +164,7 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous êtes passionné de tech, visitez 光華商場 (Guānghuá shāngchǎng) à Taipei — c'est le paradis de l'électronique ! Plusieurs étages de boutiques vendant composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est le Akihabara taïwanais.",
+            "Si tu es passionné de tech, visite 光華商場 (Guānghuá shāngchǎng) à Taipei — c'est le paradis de l'électronique ! Plusieurs étages de boutiques vendant composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est le Akihabara taïwanais.",
         },
       ],
     },

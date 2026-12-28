@@ -31,7 +31,7 @@ export const unit13: CourseUnit = {
           romanization: "tomodachi to densha de Toukyou ni ikimasu.",
           translation: "Je vais à Tokyo en train avec un ami.",
           content:
-            "Trois blocs, trois étiquettes : と dit avec qui, で dit par quel moyen, に dit vers où. Retirez les particules et la phrase devient inintelligible même avec les bons mots dans le bon ordre. Elles ne sont pas des ornements, elles portent toute la syntaxe.",
+            "Trois blocs, trois étiquettes : と dit avec qui, で dit par quel moyen, に dit vers où. Retire les particules et la phrase devient inintelligible même avec les bons mots dans le bon ordre. Elles ne sont pas des ornements, elles portent toute la syntaxe.",
         },
         {
           type: "warning",
@@ -41,7 +41,7 @@ export const unit13: CourseUnit = {
         {
           type: "tip",
           content:
-            "Apprenez chaque verbe avec la particule qui l'accompagne, comme un bloc indissociable : ～に 行く (aller à), ～を 見る (regarder), ～に あう (rencontrer), ～に のる (monter dans). Retenir のる seul ne sert à rien ; retenir でんしゃに のる sert dès le premier quai de gare.",
+            "Apprends chaque verbe avec la particule qui l'accompagne, comme un bloc indissociable : ～に 行く (aller à), ～を 見る (regarder), ～に あう (rencontrer), ～に のる (monter dans). Retenir のる seul ne sert à rien ; retenir でんしゃに のる sert dès le premier quai de gare.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit13: CourseUnit = {
           romanization: "watashi wa gakusei desu.",
           translation: "Moi, je suis étudiant.",
           content:
-            "は annonce le thème : « quant à moi ». On ne compare avec personne, on installe simplement le sujet de la conversation, et l'interlocuteur sait que les phrases suivantes parleront encore de vous. C'est la structure de présentation vue au début du chapitre.",
+            "は annonce le thème : « quant à moi ». On ne compare avec personne, on installe simplement le sujet de la conversation, et l'interlocuteur sait que les phrases suivantes parleront encore de toi. C'est la structure de présentation vue au début du chapitre.",
         },
         {
           type: "example",
@@ -73,7 +73,7 @@ export const unit13: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ねこが います / ねこは そこに います. La première phrase signale une existence neuve : « il y a un chat », vous venez de le remarquer. La seconde parle d'un chat déjà en question et donne sa position : « le chat, il est là ». Mots identiques, statut de l'information inversé — c'est cela que は et が encodent.",
+            "ねこが います / ねこは そこに います. La première phrase signale une existence neuve : « il y a un chat », tu viens de le remarquer. La seconde parle d'un chat déjà en question et donne sa position : « le chat, il est là ». Mots identiques, statut de l'information inversé — c'est cela que は et が encodent.",
         },
         {
           type: "text",
@@ -83,12 +83,12 @@ export const unit13: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne traduisez jamais は par « le / la » ni が par « un / une ». Ces particules ne sont pas des articles et ne disent rien du caractère défini ou indéfini du nom. Elles disent ce que le locuteur considère comme acquis et ce qu'il présente comme neuf. Un francophone qui cherche un article se trompera une fois sur deux.",
+            "Ne traduis jamais は par « le / la » ni が par « un / une ». Ces particules ne sont pas des articles et ne disent rien du caractère défini ou indéfini du nom. Elles disent ce que le locuteur considère comme acquis et ce qu'il présente comme neuf. Un francophone qui cherche un article se trompera une fois sur deux.",
         },
         {
           type: "tip",
           content:
-            "Quand vous hésitez, posez-vous une seule question : mon interlocuteur sait-il déjà de quoi je parle ? Oui → は. Non, je le lui apprends ou je le désigne → が. Ce test grossier donne la bonne réponse dans la grande majorité des phrases de la vie courante.",
+            "Quand tu hésites, pose-toi une seule question : mon interlocuteur sait-il déjà de quoi je parle ? Oui → は. Non, je le lui apprends ou je le désigne → が. Ce test grossier donne la bonne réponse dans la grande majorité des phrases de la vie courante.",
         },
       ],
     },
@@ -107,7 +107,7 @@ export const unit13: CourseUnit = {
           romanization: "eiga o mimasu.",
           translation: "Je regarde un film.",
           content:
-            "を se prononce « o », jamais « wo », mais s'écrit avec le kana を réservé à cet usage unique. Dès que vous voyez を dans une phrase, vous savez que le mot qui précède est l'objet du verbe. C'est la particule la plus simple du japonais parce qu'elle n'a qu'une seule fonction.",
+            "を se prononce « o », jamais « wo », mais s'écrit avec le kana を réservé à cet usage unique. Dès que tu vois を dans une phrase, tu sais que le mot qui précède est l'objet du verbe. C'est la particule la plus simple du japonais parce qu'elle n'a qu'une seule fonction.",
         },
         {
           type: "comparison",
@@ -120,7 +120,7 @@ export const unit13: CourseUnit = {
           romanization: "sanji ni eki de aimashou.",
           translation: "Retrouvons-nous à la gare à 3 heures.",
           content:
-            "Deux emplois différents dans une phrase de cinq mots : に pour l'heure précise, で pour le lieu où se passe la rencontre. Notez que les heures et les jours de la semaine prennent に, mais que きょう, あした, まいにち n'en prennent aucune — les repères de temps relatifs se passent de particule.",
+            "Deux emplois différents dans une phrase de cinq mots : に pour l'heure précise, で pour le lieu où se passe la rencontre. Note que les heures et les jours de la semaine prennent に, mais que きょう, あした, まいにち n'en prennent aucune — les repères de temps relatifs se passent de particule.",
         },
         {
           type: "text",
@@ -130,7 +130,7 @@ export const unit13: CourseUnit = {
         {
           type: "warning",
           content:
-            "へ et に ne sont pas strictement interchangeables, mais au niveau débutant へ est presque toujours remplaçable par に devant un lieu. Retenez surtout ceci : en tant que particule, へ se prononce « e » et non « he ». Même piège que は particule, prononcée « wa ». Ce sont les deux seules irrégularités de lecture des kana.",
+            "へ et に ne sont pas strictement interchangeables, mais au niveau débutant へ est presque toujours remplaçable par に devant un lieu. Retiens surtout ceci : en tant que particule, へ se prononce « e » et non « he ». Même piège que は particule, prononcée « wa ». Ce sont les deux seules irrégularités de lecture des kana.",
         },
         {
           type: "tip",
@@ -177,7 +177,7 @@ export const unit13: CourseUnit = {
         {
           type: "tip",
           content:
-            "Test de contrôle avant de passer au chapitre suivant : reconstruisez une phrase française bloc par bloc. « Samedi, je vais voir un film à Shibuya avec un ami » → 土曜日に / ともだちと / しぶやで / えいがを / 見ます. Cinq blocs, cinq étiquettes, verbe en dernier. Tant que ce découpage demande un effort, parler reste laborieux ; dès qu'il est automatique, la phrase se construit toute seule.",
+            "Test de contrôle avant de passer au chapitre suivant : reconstruis une phrase française bloc par bloc. « Samedi, je vais voir un film à Shibuya avec un ami » → 土曜日に / ともだちと / しぶやで / えいがを / 見ます. Cinq blocs, cinq étiquettes, verbe en dernier. Tant que ce découpage demande un effort, parler reste laborieux ; dès qu'il est automatique, la phrase se construit toute seule.",
         },
       ],
     },

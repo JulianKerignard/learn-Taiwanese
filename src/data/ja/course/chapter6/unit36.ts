@@ -26,7 +26,7 @@ export const unit36: CourseUnit = {
           romanization: "watashi wa kono an ga ii to omoimasu.",
           translation: "Je pense que cette proposition est la bonne.",
           content:
-            "Le 私は n'est utile que si vous vous démarquez d'un avis exprimé juste avant ; sinon, supprimez-le. Le contraste est déjà porté par は, et l'ajouter systématiquement donne un ton insistant que le japonais réserve aux désaccords assumés.",
+            "Le 私は n'est utile que si tu te démarques d'un avis exprimé juste avant ; sinon, supprime-le. Le contraste est déjà porté par は, et l'ajouter systématiquement donne un ton insistant que le japonais réserve aux désaccords assumés.",
         },
         {
           type: "example",
@@ -34,22 +34,22 @@ export const unit36: CourseUnit = {
           romanization: "Tanaka-san wa hantai da to omotte imasu.",
           translation: "M. Tanaka, lui, y est opposé.",
           content:
-            "Point de grammaire strict : 思います ne décrit que votre propre pensée à l'instant où vous parlez. Pour la pensée d'un tiers, il faut la forme progressive 思っています, qui présente l'opinion comme un état durable observable de l'extérieur. 「田中さんは反対だと思います」 signifierait « je pense que Tanaka est contre » — ce qui n'est pas la même information.",
+            "Point de grammaire strict : 思います ne décrit que ta propre pensée à l'instant où tu parles. Pour la pensée d'un tiers, il faut la forme progressive 思っています, qui présente l'opinion comme un état durable observable de l'extérieur. 「田中さんは反対だと思います」 signifierait « je pense que Tanaka est contre » — ce qui n'est pas la même information.",
         },
         {
           type: "warning",
           content:
-            "La négation se porte sur le contenu, pas sur le verbe 思う. Dites いい考えではないと思います (« je pense que ce n'est pas une bonne idée ») et non 「いい考えだと思いません」, qui est formellement analysable mais que personne n'emploie. Le français fait l'inverse — « je ne pense pas que » — et le calque s'entend immédiatement.",
+            "La négation se porte sur le contenu, pas sur le verbe 思う. Dis いい考えではないと思います (« je pense que ce n'est pas une bonne idée ») et non 「いい考えだと思いません」, qui est formellement analysable mais que personne n'emploie. Le français fait l'inverse — « je ne pense pas que » — et le calque s'entend immédiatement.",
         },
         {
           type: "text",
           content:
-            "Trois variantes du même outil, à doser selon l'enjeu. 〜と思います est neutre. 〜と思うのですが laisse la phrase en suspens et invite l'autre à réagir. 〜と存じます appartient au registre humble et ne s'emploie qu'à l'écrit professionnel ou devant un client. Passer de l'un à l'autre ne change pas le contenu, seulement la place que vous vous donnez.",
+            "Trois variantes du même outil, à doser selon l'enjeu. 〜と思います est neutre. 〜と思うのですが laisse la phrase en suspens et invite l'autre à réagir. 〜と存じます appartient au registre humble et ne s'emploie qu'à l'écrit professionnel ou devant un client. Passer de l'un à l'autre ne change pas le contenu, seulement la place que tu te donnes.",
         },
         {
           type: "tip",
           content:
-            "Ne collez pas と思います à la fin de chaque phrase d'une intervention : répété quatre fois de suite, il donne l'impression que vous ne tenez à rien. Une opinion se pose une fois, puis on argumente avec des faits au style neutre.",
+            "Ne colle pas と思います à la fin de chaque phrase d'une intervention : répété quatre fois de suite, il donne l'impression que tu ne tiens à rien. Une opinion se pose une fois, puis on argumente avec des faits au style neutre.",
         },
       ],
     },
@@ -76,7 +76,7 @@ export const unit36: CourseUnit = {
           romanization: "sukoshi isogisugite iru you na ki ga shimasu.",
           translation: "J'ai l'impression qu'on va un peu trop vite.",
           content:
-            "〜気がします présente l'avis comme une sensation, donc comme quelque chose de non discutable et de non contraignant : personne n'est obligé de réfuter une impression. Devant un nom ou un adjectif en な, insérez ような : 問題のような気がします. Après un verbe ou un adjectif en い, l'attache est directe.",
+            "〜気がします présente l'avis comme une sensation, donc comme quelque chose de non discutable et de non contraignant : personne n'est obligé de réfuter une impression. Devant un nom ou un adjectif en な, insère ような : 問題のような気がします. Après un verbe ou un adjectif en い, l'attache est directe.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit36: CourseUnit = {
           romanization: "mou sukoshi jikan ga hitsuyou na no de wa nai deshou ka.",
           translation: "Ne faudrait-il pas un peu plus de temps ?",
           content:
-            "La forme reine de la réunion japonaise. Grammaticalement c'est une question, en pratique c'est une affirmation : vous dites qu'il faut plus de temps, mais vous laissez à votre interlocuteur l'espace de conclure lui-même. Un nom ou un adjectif en な prend な devant のではないでしょうか. La version orale allégée est 〜んじゃないですか.",
+            "La forme reine de la réunion japonaise. Grammaticalement c'est une question, en pratique c'est une affirmation : tu dis qu'il faut plus de temps, mais tu laisses à ton interlocuteur l'espace de conclure lui-même. Un nom ou un adjectif en な prend な devant のではないでしょうか. La version orale allégée est 〜んじゃないですか.",
         },
         {
           type: "example",
@@ -92,12 +92,12 @@ export const unit36: CourseUnit = {
           romanization: "kirai na wake de wa arimasen.",
           translation: "Ce n'est pas que je n'aime pas.",
           content:
-            "〜わけではない nie l'inférence, pas le fait. On l'emploie quand l'autre vient de tirer une conclusion excessive de ce que vous avez dit, et on enchaîne presque toujours sur la vraie raison : 嫌いなわけではありません。ただ、時間がないんです.",
+            "〜わけではない nie l'inférence, pas le fait. On l'emploie quand l'autre vient de tirer une conclusion excessive de ce que tu as dit, et on enchaîne presque toujours sur la vraie raison : 嫌いなわけではありません。ただ、時間がないんです.",
         },
         {
           type: "warning",
           content:
-            "Ne confondez pas 〜わけではない et 〜わけがない. Le premier atténue : « ce n'est pas exactement que… ». Le second affirme une impossibilité et coupe court : 「できるわけがない」 signifie « il n'y a aucune chance que ce soit faisable » — le contraire d'une nuance.",
+            "Ne confonds pas 〜わけではない et 〜わけがない. Le premier atténue : « ce n'est pas exactement que… ». Le second affirme une impossibilité et coupe court : 「できるわけがない」 signifie « il n'y a aucune chance que ce soit faisable » — le contraire d'une nuance.",
         },
       ],
     },
@@ -153,7 +153,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "いいえ existe, mais il ne sert presque jamais à refuser une proposition. Un refus direct met l'autre en position d'avoir eu tort de demander, ce que la conversation japonaise cherche à éviter. À la place circulent des formules dont le sens littéral est positif ou neutre et dont la fonction réelle est le refus. Le francophone doit apprendre à les entendre bien avant de savoir les produire : la faute coûteuse n'est pas de mal refuser, c'est de ne pas comprendre qu'on vient de vous refuser.",
+            "いいえ existe, mais il ne sert presque jamais à refuser une proposition. Un refus direct met l'autre en position d'avoir eu tort de demander, ce que la conversation japonaise cherche à éviter. À la place circulent des formules dont le sens littéral est positif ou neutre et dont la fonction réelle est le refus. Le francophone doit apprendre à les entendre bien avant de savoir les produire : la faute coûteuse n'est pas de mal refuser, c'est de ne pas comprendre qu'on vient de te refuser.",
         },
         {
           type: "example",
@@ -161,7 +161,7 @@ export const unit36: CourseUnit = {
           romanization: "chotto muzukashii desu ne.",
           translation: "Ce serait un peu difficile.",
           content:
-            "Traduit littéralement, cela ressemble à un obstacle négociable. En pratique, prononcé avec un ちょっと étiré et une intonation descendante, c'est un non. Le ね ne demande pas votre accord, il clôt le sujet. La même chose se dit avec 厳しいですね ou avec un simple それはちょっと… laissé en suspens.",
+            "Traduit littéralement, cela ressemble à un obstacle négociable. En pratique, prononcé avec un ちょっと étiré et une intonation descendante, c'est un non. Le ね ne demande pas ton accord, il clôt le sujet. La même chose se dit avec 厳しいですね ou avec un simple それはちょっと… laissé en suspens.",
         },
         {
           type: "example",
@@ -169,22 +169,22 @@ export const unit36: CourseUnit = {
           romanization: "maemuki ni kentou sasete itadakimasu.",
           translation: "Nous allons examiner cela de manière constructive.",
           content:
-            "Décomposez : 検討する à la forme causative 検討させて, plus いただきます, l'humble de もらう. La phrase demande donc la permission d'examiner — elle n'engage à rien et ne comporte aucune échéance. En contexte commercial, elle solde le plus souvent le dossier.",
+            "Décompose : 検討する à la forme causative 検討させて, plus いただきます, l'humble de もらう. La phrase demande donc la permission d'examiner — elle n'engage à rien et ne comporte aucune échéance. En contexte commercial, elle solde le plus souvent le dossier.",
         },
         {
           type: "text",
           content:
-            "前向きに考えます fonctionne exactement de la même façon. On y ajoute 社内で相談してみます, 検討の上ご連絡いたします, ou encore 考えておきます : toutes ces formules déplacent la décision vers un futur non daté et vers une entité collective. Un accord réel, lui, se reconnaît à sa précision — une date, un nom, une étape suivante. Sans élément concret, considérez que la réponse est non.",
+            "前向きに考えます fonctionne exactement de la même façon. On y ajoute 社内で相談してみます, 検討の上ご連絡いたします, ou encore 考えておきます : toutes ces formules déplacent la décision vers un futur non daté et vers une entité collective. Un accord réel, lui, se reconnaît à sa précision — une date, un nom, une étape suivante. Sans élément concret, considère que la réponse est non.",
         },
         {
           type: "warning",
           content:
-            "L'erreur classique du francophone est d'insister après un ちょっと難しいですね, en pensant que la porte est entrouverte. Insister oblige l'interlocuteur à formuler explicitement le refus qu'il a pris soin d'éviter, ce qui lui fait perdre la face et vous classe comme quelqu'un qui ne lit pas la situation. Une seule relance est tolérée, jamais deux.",
+            "L'erreur classique du francophone est d'insister après un ちょっと難しいですね, en pensant que la porte est entrouverte. Insister oblige l'interlocuteur à formuler explicitement le refus qu'il a pris soin d'éviter, ce qui lui fait perdre la face et te classe comme quelqu'un qui ne lit pas la situation. Une seule relance est tolérée, jamais deux.",
         },
         {
           type: "tip",
           content:
-            "Pour vérifier sans brusquer, demandez une chose concrète : いつごろお返事をいただけますでしょうか. Si la réponse reste vague, vous avez votre confirmation. Et pour refuser vous-même, la formule sûre est 申し訳ありませんが、今回は見送らせていただきます — un refus clair, dit avec toutes les précautions attendues.",
+            "Pour vérifier sans brusquer, demande une chose concrète : いつごろお返事をいただけますでしょうか. Si la réponse reste vague, tu as ta confirmation. Et pour refuser toi-même, la formule sûre est 申し訳ありませんが、今回は見送らせていただきます — un refus clair, dit avec toutes les précautions attendues.",
         },
       ],
     },

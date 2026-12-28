@@ -18,7 +18,7 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici les 10 structures grammaticales clés du HSK 2. Maîtrisez-les toutes et vous aurez une base solide pour la conversation quotidienne et la lecture de textes simples.",
+            "Voici les 10 structures grammaticales clés du HSK 2. Maîtrise-les toutes et tu auras une base solide pour la conversation quotidienne et la lecture de textes simples.",
         },
         {
           type: "text",
@@ -166,7 +166,7 @@ export const unit87: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Piège 9 — Utiliser 被 pour du positif. ATTENTION : 被 est majoritairement pour le négatif/subi. Dire 我被老闆誇了 (j'ai été complimenté par le patron) est possible mais rare. Préférez la voix active pour le positif.",
+            "Piège 9 — Utiliser 被 pour du positif. ATTENTION : 被 est majoritairement pour le négatif/subi. Dire 我被老闆誇了 (j'ai été complimenté par le patron) est possible mais rare. Préfère la voix active pour le positif.",
         },
         {
           type: "comparison",
@@ -187,7 +187,7 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces exercices mélangent TOUTES les structures grammaticales vues ci-dessus dans des phrases complexes. C'est le vrai test de votre maîtrise du HSK 2 : pouvoir combiner plusieurs structures dans une seule phrase.",
+            "Ces exercices mélangent TOUTES les structures grammaticales vues ci-dessus dans des phrases complexes. C'est le vrai test de ta maîtrise du HSK 2 : pouvoir combiner plusieurs structures dans une seule phrase.",
         },
         {
           type: "example",

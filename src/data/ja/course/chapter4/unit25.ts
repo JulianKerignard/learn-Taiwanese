@@ -18,7 +18,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "たい se greffe sur le radical en ます : on prend la forme polie, on retire ます, on colle たい. 行きます donne 行きたい, 食べます donne 食べたい, します donne したい, 来ます donne 来たい (きたい). Aucune exception. Le point qui compte ensuite : たい n'est pas un verbe mais un adjectif en い, et il se conjugue comme tel. Tout ce que vous savez faire avec 高い, vous le faites avec 行きたい.",
+            "たい se greffe sur le radical en ます : on prend la forme polie, on retire ます, on colle たい. 行きます donne 行きたい, 食べます donne 食べたい, します donne したい, 来ます donne 来たい (きたい). Aucune exception. Le point qui compte ensuite : たい n'est pas un verbe mais un adjectif en い, et il se conjugue comme tel. Tout ce que tu sais faire avec 高い, tu le fais avec 行きたい.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "「行きたいでした」 n'existe pas, au même titre que 「高いでした」. C'est たい qui porte le temps et la négation, です ne porte que la politesse. Si un い sort de votre bouche juste avant でした, la phrase est fausse.",
+            "「行きたいでした」 n'existe pas, au même titre que 「高いでした」. C'est たい qui porte le temps et la négation, です ne porte que la politesse. Si un い sort de ta bouche juste avant でした, la phrase est fausse.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "たい ne parle que de vous. 「田中さんは行きたいです」 énonce un état intérieur auquel vous n'avez pas accès : le japonais l'interdit. Pour un tiers on emploie たがっています — 田中さんは行きたがっています — où l'objet, lui, reprend を : 弟は新しい自転車を買いたがっています.",
+            "たい ne parle que de toi. 「田中さんは行きたいです」 énonce un état intérieur auquel tu n'as pas accès : le japonais l'interdit. Pour un tiers on emploie たがっています — 田中さんは行きたがっています — où l'objet, lui, reprend を : 弟は新しい自転車を買いたがっています.",
         },
         {
           type: "tip",
@@ -86,7 +86,7 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "Même règle que pour たい : ほしい ne décrit que votre propre désir. Pour un tiers, ほしがっています, et l'objet repasse à を — 妹は犬を欲しがっています. Retenez le couple : たい/たがる et ほしい/ほしがる basculent tous les deux de が vers を quand le sujet n'est plus vous.",
+            "Même règle que pour たい : ほしい ne décrit que ton propre désir. Pour un tiers, ほしがっています, et l'objet repasse à を — 妹は犬を欲しがっています. Retiens le couple : たい/たがる et ほしい/ほしがる basculent tous les deux de が vers を quand le sujet n'est plus toi.",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit25: CourseUnit = {
         {
           type: "tip",
           content:
-            "欲しい s'écrit couramment en kanji dans les textes, mais souvent en kana (ほしい) dans les messages et la publicité. Sachez lire les deux, écrivez celle que vous voulez.",
+            "欲しい s'écrit couramment en kanji dans les textes, mais souvent en kana (ほしい) dans les messages et la publicité. Sache lire les deux, écris celle que tu veux.",
         },
       ],
     },
@@ -136,7 +136,7 @@ export const unit25: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Deux négations, deux forces. 今年は車を買わないつもりです = « j'ai l'intention de ne pas acheter de voiture » (décision réfléchie). 車を買うつもりはありません = « je n'ai aucune intention d'acheter une voiture » (refus net, presque sec). La seconde ferme la discussion : réservez-la aux cas où c'est bien ce que vous voulez faire.",
+            "Deux négations, deux forces. 今年は車を買わないつもりです = « j'ai l'intention de ne pas acheter de voiture » (décision réfléchie). 車を買うつもりはありません = « je n'ai aucune intention d'acheter une voiture » (refus net, presque sec). La seconde ferme la discussion : réserve-la aux cas où c'est bien ce que tu veux faire.",
         },
         {
           type: "example",
@@ -144,12 +144,12 @@ export const unit25: CourseUnit = {
           romanization: "raishuu, Oosaka e shucchou suru yotei desu.",
           translation: "La semaine prochaine, je pars en déplacement à Osaka.",
           content:
-            "予定 est un nom : « le programme ». Il suit la forme neutre du verbe, ou un nom avec の — 会議は三時の予定です. On l'emploie pour ce qui est inscrit quelque part, décidé par l'entreprise, l'école, le billet d'avion. Il ne dit rien de votre envie, et c'est exactement ce qui le rend commode au travail.",
+            "予定 est un nom : « le programme ». Il suit la forme neutre du verbe, ou un nom avec の — 会議は三時の予定です. On l'emploie pour ce qui est inscrit quelque part, décidé par l'entreprise, l'école, le billet d'avion. Il ne dit rien de ton envie, et c'est exactement ce qui le rend commode au travail.",
         },
         {
           type: "tip",
           content:
-            "Test simple avant de choisir : si vous pouvez ajouter « c'est noté dans l'agenda », prenez 予定です. Si vous pouvez ajouter « j'y tiens », prenez つもりです. Si vous venez d'y penser en parlant, prenez ようと思います.",
+            "Test simple avant de choisir : si tu peux ajouter « c'est noté dans l'agenda », prends 予定です. Si tu peux ajouter « j'y tiens », prends つもりです. Si tu viens d'y penser en parlant, prends ようと思います.",
         },
       ],
     },
@@ -160,12 +160,12 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "何がしたいですか est une question grammaticalement irréprochable et socialement brutale dès qu'elle s'adresse vers le haut. Elle somme l'autre d'exposer son désir personnel, donc de se découvrir, et éventuellement de vous imposer sa préférence. Entre amis, aucun problème. À un chef, un client, un professeur, un beau-parent : on ne le fait pas. Le japonais dispose de deux échappatoires, et elles s'apprennent comme des blocs.",
+            "何がしたいですか est une question grammaticalement irréprochable et socialement brutale dès qu'elle s'adresse vers le haut. Elle somme l'autre d'exposer son désir personnel, donc de se découvrir, et éventuellement de t'imposer sa préférence. Entre amis, aucun problème. À un chef, un client, un professeur, un beau-parent : on ne le fait pas. Le japonais dispose de deux échappatoires, et elles s'apprennent comme des blocs.",
         },
         {
           type: "text",
           content:
-            "Première échappatoire : ne pas interroger le désir mais le fait extérieur. 週末はご予定がありますか (« avez-vous quelque chose de prévu ? ») et 土曜日、ご都合はいかがですか (« samedi vous conviendrait-il ? ») portent sur l'agenda, pas sur l'envie. Le ご honorifique devant 予定 et 都合 signale qu'il s'agit de ceux de l'interlocuteur, jamais des vôtres.",
+            "Première échappatoire : ne pas interroger le désir mais le fait extérieur. 週末はご予定がありますか (« avez-vous quelque chose de prévu ? ») et 土曜日、ご都合はいかがですか (« samedi vous conviendrait-il ? ») portent sur l'agenda, pas sur l'envie. Le ご honorifique devant 予定 et 都合 signale qu'il s'agit de ceux de l'interlocuteur, jamais des tiens.",
         },
         {
           type: "example",
@@ -186,12 +186,12 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne dites jamais 〜たいですか à un supérieur — ni 「コーヒーが飲みたいですか」, ni 「何が食べたいですか」. Même entre égaux, l'usage privilégie la proposition : à un collègue on dira お昼、食べに行きませんか plutôt que 何が食べたいですか.",
+            "Ne dis jamais 〜たいですか à un supérieur — ni 「コーヒーが飲みたいですか」, ni 「何が食べたいですか」. Même entre égaux, l'usage privilégie la proposition : à un collègue on dira お昼、食べに行きませんか plutôt que 何が食べたいですか.",
         },
         {
           type: "tip",
           content:
-            "Côté réponse, apprenez la paire : いいですね pour accepter, ちょっと… pour refuser. Cette phrase suspendue, dite avec une aspiration et sans compléter, est un refus complet et parfaitement poli. Insister après un ちょっと… est la faute, pas le refus lui-même.",
+            "Côté réponse, apprends la paire : いいですね pour accepter, ちょっと… pour refuser. Cette phrase suspendue, dite avec une aspiration et sans compléter, est un refus complet et parfaitement poli. Insister après un ちょっと… est la faute, pas le refus lui-même.",
         },
       ],
     },
@@ -256,7 +256,7 @@ export const unit25: CourseUnit = {
   keyPoints: [
     "たい se forme sur le radical en ます et se conjugue comme un adjectif en い : 行きたいです, 行きたくないです, 行きたかったです. 「行きたいでした」 n'existe pas.",
     "たい porte sur une action, ほしい sur un objet (Nom が ほしいです). Le français « je veux » recouvre les deux, le japonais jamais.",
-    "たい et ほしい ne parlent que de vous. Pour un tiers : たがっています et ほしがっています — et l'objet, qui prenait が, repasse à を.",
+    "たい et ほしい ne parlent que de toi. Pour un tiers : たがっています et ほしがっています — et l'objet, qui prenait が, repasse à を.",
     "Trois degrés d'intention : ようと思います (décidé à l'instant), つもりです (intention arrêtée, après la forme neutre), 予定です (programme fixé, souvent par d'autres).",
     "Vers le haut, on n'interroge pas le désir : ご予定がありますか, ご都合はいかがですか, ou une proposition en 〜ませんか. 〜たいですか est à proscrire avec un supérieur.",
   ],

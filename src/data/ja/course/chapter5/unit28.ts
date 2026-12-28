@@ -34,12 +34,12 @@ export const unit28: CourseUnit = {
           romanization: "haru ni naru to, sakura ga sakimasu.",
           translation: "Quand le printemps arrive, les cerisiers fleurissent.",
           content:
-            "Vérité générale, valable chaque année : と est le seul des quatre qui exprime cette régularité naturelle. Notez qu’avec と, la seconde partie est presque toujours une constatation, un fait — jamais un projet, jamais une décision.",
+            "Vérité générale, valable chaque année : と est le seul des quatre qui exprime cette régularité naturelle. Note qu’avec と, la seconde partie est presque toujours une constatation, un fait — jamais un projet, jamais une décision.",
         },
         {
           type: "warning",
           content:
-            "La contrainte à mémoriser en priorité : la seconde partie d’une phrase en と ne peut être ni un ordre, ni une demande, ni une invitation, ni une intention. 「駅に着くと、電話してください」 est faux. 「安いと、買いましょう」 est faux. Dès que vous voulez demander, proposer ou décider quelque chose, と est éliminé d’office — il vous reste ば, たら ou なら.",
+            "La contrainte à mémoriser en priorité : la seconde partie d’une phrase en と ne peut être ni un ordre, ni une demande, ni une invitation, ni une intention. 「駅に着くと、電話してください」 est faux. 「安いと、買いましょう」 est faux. Dès que tu veux demander, proposer ou décider quelque chose, と est éliminé d’office — il te reste ば, たら ou なら.",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit28: CourseUnit = {
           romanization: "kono michi o massugu iku to, migi ni eki ga arimasu.",
           translation: "Si vous suivez cette rue tout droit, la gare est sur votre droite.",
           content:
-            "Indiquer un chemin est l’usage le plus rentable de と au quotidien : l’itinéraire est invariable, donc と s’impose. Écoutez-le dans la bouche des Japonais dès que vous demandez votre route — 曲がると、渡ると、出ると reviennent en boucle.",
+            "Indiquer un chemin est l’usage le plus rentable de と au quotidien : l’itinéraire est invariable, donc と s’impose. Écoute-le dans la bouche des Japonais dès que tu demandes ta route — 曲がると、渡ると、出ると reviennent en boucle.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit28: CourseUnit = {
           romanization: "mado o akeru to, umi ga mieta.",
           translation: "En ouvrant la fenêtre, j’ai vu la mer.",
           content:
-            "Emploi au passé, très fréquent en récit : と marque alors la découverte. La première partie reste au non-passé même quand toute la phrase est au passé — 「開けたと」 n’existe pas. Retenez cette rigidité : devant と, le verbe ne se conjugue jamais au passé.",
+            "Emploi au passé, très fréquent en récit : と marque alors la découverte. La première partie reste au non-passé même quand toute la phrase est au passé — 「開けたと」 n’existe pas. Retiens cette rigidité : devant と, le verbe ne se conjugue jamais au passé.",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const unit28: CourseUnit = {
           romanization: "okane ga areba, nihon ni sumitai.",
           translation: "Si j’avais de l’argent, je voudrais vivre au Japon.",
           content:
-            "ば s’accommode très bien de l’irréel et du regret, là où と serait absurde. Notez que la seconde partie exprime ici un désir : c’est autorisé avec ば, alors que と l’interdit.",
+            "ば s’accommode très bien de l’irréel et du regret, là où と serait absurde. Note que la seconde partie exprime ici un désir : c’est autorisé avec ば, alors que と l’interdit.",
         },
         {
           type: "warning",
@@ -95,12 +95,12 @@ export const unit28: CourseUnit = {
           romanization: "eki ni ikanakereba, kippu wa kaemasen.",
           translation: "Si vous n’allez pas à la gare, vous ne pouvez pas acheter de billet.",
           content:
-            "La forme négative なければ est de loin la plus rentable des formes en ば, parce qu’elle sert à construire l’obligation : 〜なければなりません, « il faut ». Travaillez-la même si le reste du paradigme vous semble abstrait.",
+            "La forme négative なければ est de loin la plus rentable des formes en ば, parce qu’elle sert à construire l’obligation : 〜なければなりません, « il faut ». Travaille-la même si le reste du paradigme te semble abstrait.",
         },
         {
           type: "tip",
           content:
-            "Un mot de vocabulaire à connaître : よければ (« si ça vous va »). 「よければ、いっしょに行きませんか」 est la formule d’invitation polie la plus courante du japonais quotidien. Elle se glisse partout et vous fera gagner en naturel immédiatement.",
+            "Un mot de vocabulaire à connaître : よければ (« si ça vous va »). 「よければ、いっしょに行きませんか」 est la formule d’invitation polie la plus courante du japonais quotidien. Elle se glisse partout et te fera gagner en naturel immédiatement.",
         },
       ],
     },
@@ -111,7 +111,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "たら est la forme la plus facile à fabriquer : prenez le passé neutre et ajoutez ら. 行った devient 行ったら, 食べた devient 食べたら, 高かった devient 高かったら, 学生だった devient 学生だったら, ない devient なかったら. Si vous savez faire le passé neutre — l’unité précédente — vous savez déjà faire たら pour tous les mots du japonais, sans une seule exception.",
+            "たら est la forme la plus facile à fabriquer : prends le passé neutre et ajoute ら. 行った devient 行ったら, 食べた devient 食べたら, 高かった devient 高かったら, 学生だった devient 学生だったら, ない devient なかったら. Si tu sais faire le passé neutre — l’unité précédente — tu sais déjà faire たら pour tous les mots du japonais, sans une seule exception.",
         },
         {
           type: "text",
@@ -142,7 +142,7 @@ export const unit28: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous devez parler avant d’avoir tout digéré, choisissez たら. C’est le conditionnel le plus tolérant : il est presque toujours acceptable, éventuellement moins précis qu’un と ou un ば bien placé, mais rarement faux. と, à l’inverse, est le plus facile à employer à tort.",
+            "Si tu dois parler avant d’avoir tout digéré, choisis たら. C’est le conditionnel le plus tolérant : il est presque toujours acceptable, éventuellement moins précis qu’un と ou un ば bien placé, mais rarement faux. と, à l’inverse, est le plus facile à employer à tort.",
         },
       ],
     },
@@ -153,7 +153,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "なら se pose directement derrière un nom (京都なら), un adjectif en な (便利なら) ou une forme neutre (行くなら、高いなら). Sa formation est triviale ; c’est son emploi qui n’a pas d’équivalent en français. なら ne pose pas une condition : il reprend une information que votre interlocuteur vient de donner, et construit une réponse dessus. Traduisez-le mentalement par « si c’est de X que tu parles » ou « puisque tu dis que ».",
+            "なら se pose directement derrière un nom (京都なら), un adjectif en な (便利なら) ou une forme neutre (行くなら、高いなら). Sa formation est triviale ; c’est son emploi qui n’a pas d’équivalent en français. なら ne pose pas une condition : il reprend une information que ton interlocuteur vient de donner, et construit une réponse dessus. Traduis-le mentalement par « si c’est de X que tu parles » ou « puisque tu dis que ».",
         },
         {
           type: "example",
@@ -174,12 +174,12 @@ export const unit28: CourseUnit = {
           romanization: "yasui nara, kaimasu.",
           translation: "Si c’est bon marché, alors j’achète.",
           content:
-            "Sous-entendu : « puisque tu me dis que c’est bon marché ». Comparez avec 「安ければ、買います」, qui est une hypothèse pure, formulée sans que personne n’ait rien affirmé. La différence est mince à l’écrit, très nette dans une conversation.",
+            "Sous-entendu : « puisque tu me dis que c’est bon marché ». Compare avec 「安ければ、買います」, qui est une hypothèse pure, formulée sans que personne n’ait rien affirmé. La différence est mince à l’écrit, très nette dans une conversation.",
         },
         {
           type: "text",
           content:
-            "Récapitulons par le critère qui tranche, et non par une liste de règles. Le résultat est-il automatique et invariable ? と. Est-ce une hypothèse générale dont vous souhaitez le résultat, ou un conseil ? ば. Est-ce un événement ponctuel, ou voulez-vous demander quelque chose ensuite ? たら. Rebondissez-vous sur ce que l’autre vient de dire ? なら. Posez-vous ces quatre questions dans cet ordre : la bonne forme sort presque toujours du premier ou du deuxième filtre.",
+            "Récapitulons par le critère qui tranche, et non par une liste de règles. Le résultat est-il automatique et invariable ? と. Est-ce une hypothèse générale dont tu souhaites le résultat, ou un conseil ? ば. Est-ce un événement ponctuel, ou veux-tu demander quelque chose ensuite ? たら. Rebondis-tu sur ce que l’autre vient de dire ? なら. Pose-toi ces quatre questions dans cet ordre : la bonne forme sort presque toujours du premier ou du deuxième filtre.",
         },
         {
           type: "warning",
@@ -247,7 +247,7 @@ export const unit28: CourseUnit = {
 
   keyPoints: [
     "と = conséquence automatique et invariable (押すと開きます、春になると桜が咲く). Il se forme sur la forme neutre non-passée, qui ne se met jamais au passé devant と.",
-    "と interdit toute suite en ordre, demande, invitation ou intention : dès que vous voulez demander ou décider quelque chose, と est éliminé.",
+    "と interdit toute suite en ordre, demande, invitation ou intention : dès que tu veux demander ou décider quelque chose, と est éliminé.",
     "ば = hypothèse générale ou conseil, souvent avec un résultat souhaité (早く予約すれば安くなる). Sa forme négative なければ sert à construire l’obligation.",
     "たら = passé neutre + ら, sans aucune exception. Condition ponctuelle ou « une fois que », et le seul conditionnel qui accepte librement une demande ensuite (着いたら電話してください).",
     "なら reprend ce que l’interlocuteur vient de dire (「京都なら…」) et permet à la conséquence de précéder la condition dans le temps — 行くなら予約する (avant) contre 行ったら見る (après).",

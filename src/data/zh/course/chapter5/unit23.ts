@@ -71,7 +71,7 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Que vous soyez étudiant en école de langue ou en stage à Taïwan, voici le vocabulaire du quotidien professionnel et scolaire.",
+            "Que tu sois étudiant en école de langue ou en stage à Taïwan, voici le vocabulaire du quotidien professionnel et scolaire.",
         },
         {
           type: "example",
@@ -107,7 +107,7 @@ export const unit23: CourseUnit = {
         {
           type: "tip",
           content:
-            "Email professionnel basique en chinois : commencez par 你好 (ou 您好 si formel), le corps du message, puis 附件是... (ci-joint...) si besoin, et terminez par 謝謝 suivi de 祝好 (cordialement).",
+            "Email professionnel basique en chinois : commence par 你好 (ou 您好 si formel), le corps du message, puis 附件是... (ci-joint...) si besoin, et termine par 謝謝 suivi de 祝好 (cordialement).",
         },
         {
           type: "example",
@@ -162,36 +162,36 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "La culture du travail à Taïwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taïwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si vous avez fini votre travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taïwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observez ce que font vos collègues les premières semaines avant de prendre vos propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si votre boss dit « appelle-moi par mon prénom », les Taïwanais continueront à utiliser le titre. Suivez leur exemple.\n\nLes repas au bureau : la plupart des Taïwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne soyez pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
+            "La culture du travail à Taïwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taïwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si tu as fini ton travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taïwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observe ce que font tes collègues les premières semaines avant de prendre tes propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si ton boss dit « appelle-moi par mon prénom », les Taïwanais continueront à utiliser le titre. Suis leur exemple.\n\nLes repas au bureau : la plupart des Taïwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne sois pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
         },
         {
           type: "text",
           content:
-            "加油 (jiāyóu) : littéralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile — 加油！C'est l'équivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Vous l'entendrez crié dans les stades, murmuré entre collègues, écrit sur les messages LINE. C'est probablement l'expression la plus utilisée de la langue chinoise après 你好 et 謝謝.",
+            "加油 (jiāyóu) : littéralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile — 加油！C'est l'équivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Tu l'entendras crié dans les stades, murmuré entre collègues, écrit sur les messages LINE. C'est probablement l'expression la plus utilisée de la langue chinoise après 你好 et 謝謝.",
         },
         {
           type: "text",
           content:
-            "Autres aspects importants de la vie professionnelle taïwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échangez-les avec les deux mains, lisez la carte de l'autre personne avant de la ranger. Ne la mettez JAMAIS dans votre poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un vous sert du thé, tapotez doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On vous demandera si vous êtes marié, combien vous gagnez, votre âge — des questions considérées indiscrètes en France mais parfaitement normales à Taïwan. Ne soyez pas offensé, c'est de l'intérêt sincère.",
+            "Autres aspects importants de la vie professionnelle taïwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échange-les avec les deux mains, lis la carte de l'autre personne avant de la ranger. Ne la mets JAMAIS dans ta poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un te sert du thé, tapote doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On te demandera si tu es marié, combien tu gagnes, ton âge — des questions considérées indiscrètes en France mais parfaitement normales à Taïwan. Ne sois pas offensé, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
           native: "老闆，這是我的名片",
           romanization: "lǎobǎn, zhè shì wǒ de míngpiàn",
           translation: "Boss, voici ma carte de visite",
-          content: "Présentez votre carte avec les deux mains, texte face au destinataire.",
+          content: "Présente ta carte avec les deux mains, texte face au destinataire.",
         },
         {
           type: "example",
           native: "大家辛苦了，下班吧",
           romanization: "dàjiā xīnkǔ le, xiàbān ba",
           translation: "Tout le monde a bien travaillé, rentrez chez vous",
-          content: "辛苦了 est utilisé par le supérieur pour dire à l'équipe qu'elle peut partir. Attendez ce signal.",
+          content: "辛苦了 est utilisé par le supérieur pour dire à l'équipe qu'elle peut partir. Attends ce signal.",
         },
         {
           type: "text",
           content:
-            "Comment écrire un message LINE professionnel en chinois : commencez par le nom + titre (陳經理您好), allez droit au but, terminez par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taïwanais utilisent LINE pour TOUT le pro — même les choses importantes qui seraient par email en France.",
+            "Comment écrire un message LINE professionnel en chinois : commence par le nom + titre (陳經理您好), va droit au but, termine par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taïwanais utilisent LINE pour TOUT le pro — même les choses importantes qui seraient par email en France.",
         },
         {
           type: "tip",

@@ -178,7 +178,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "DEMANDER — Toute question à un inconnu doit commencer par 請問 (qǐngwèn). Ce n'est pas simplement « excusez-moi » — c'est une formule qui signifie littéralement « je demande poliment » et qui indique à votre interlocuteur que vous allez lui poser une question. Sans ce préambule, aborder quelqu'un directement peut sembler brusque. Utilisez-la systématiquement.",
+            "DEMANDER — Toute question à un inconnu doit commencer par 請問 (qǐngwèn). Ce n'est pas simplement « excusez-moi » — c'est une formule qui signifie littéralement « je demande poliment » et qui indique à ton interlocuteur que tu vas lui poser une question. Sans ce préambule, aborder quelqu'un directement peut sembler brusque. Utilise-la systématiquement.",
         },
         {
           type: "example",
@@ -197,7 +197,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "REMERCIER — 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dites 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un vous remercie, répondez 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
+            "REMERCIER — 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
         },
         {
           type: "example",
@@ -226,7 +226,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "SE DÉPLACER — 左邊 (zuǒbiān, gauche), 右邊 (yòubiān, droite), 直走 (zhí zǒu, tout droit). Pour demander : ...在哪裡？Pour un taxi : 我要去... (wǒ yào qù...) suivi de l'adresse. Montrez l'adresse sur votre téléphone en dernier recours.",
+            "SE DÉPLACER — 左邊 (zuǒbiān, gauche), 右邊 (yòubiān, droite), 直走 (zhí zǒu, tout droit). Pour demander : ...在哪裡？Pour un taxi : 我要去... (wǒ yào qù...) suivi de l'adresse. Montre l'adresse sur ton téléphone en dernier recours.",
         },
         {
           type: "example",
@@ -250,7 +250,7 @@ export const unit41: CourseUnit = {
         {
           type: "tip",
           content:
-            "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si vous ne deviez retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
+            "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si tu ne devais retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
         },
       ],
     },

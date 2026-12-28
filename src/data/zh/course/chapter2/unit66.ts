@@ -26,7 +26,7 @@ export const unit66: CourseUnit = {
           romanization: "qǐchuáng",
           translation: "Se lever (du lit)",
           content:
-            "起 signifie « se lever, monter » et 床 signifie « lit ». Littéralement : « lever-lit » = se lever du lit. C'est le premier verbe de la journée ! On dit 我每天七點起床 (je me lève à 7h tous les jours). Notez que l'heure se place AVANT le verbe en chinois.",
+            "起 signifie « se lever, monter » et 床 signifie « lit ». Littéralement : « lever-lit » = se lever du lit. C'est le premier verbe de la journée ! On dit 我每天七點起床 (je me lève à 7h tous les jours). Note que l'heure se place AVANT le verbe en chinois.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit66: CourseUnit = {
         {
           type: "text",
           content:
-            "Le rythme quotidien des Taïwanais est assez différent de celui des Français. Les journées commencent tôt, mais la vie nocturne est aussi très active. Comprendre ce rythme vous aidera à vous adapter si vous vivez à Taïwan, et à mieux comprendre les conversations sur la vie quotidienne.",
+            "Le rythme quotidien des Taïwanais est assez différent de celui des Français. Les journées commencent tôt, mais la vie nocturne est aussi très active. Comprendre ce rythme t'aidera à t'adapter si tu vis à Taïwan, et à mieux comprendre les conversations sur la vie quotidienne.",
         },
         {
           type: "example",
@@ -161,7 +161,7 @@ export const unit66: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si un ami taïwanais vous demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne soyez pas surpris — c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. La nourriture est au cœur de la vie sociale à Taïwan.",
+            "Si un ami taïwanais te demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne sois pas surpris — c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. La nourriture est au cœur de la vie sociale à Taïwan.",
         },
       ],
     },

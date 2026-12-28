@@ -9,12 +9,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La monnaie officielle de Taïwan est le Nouveau Dollar Taïwanais (新台幣 xīn táibì), abrégé NT$ ou TWD sur les marchés internationaux. Dans la vie courante, les Taïwanais utilisent le mot 塊 (kuài) à l'oral — c'est l'équivalent familier de « dollars » en français — et 元 (yuán) à l'écrit ou dans les contextes formels. Quand quelqu'un vous dit « 一百塊 » (yìbǎi kuài), c'est 100 NT$. Quand vous voyez « 100元 » sur une étiquette, c'est la même chose. Maîtriser ces deux termes est essentiel pour ne pas être perdu dès votre première transaction.",
+          "La monnaie officielle de Taïwan est le Nouveau Dollar Taïwanais (新台幣 xīn táibì), abrégé NT$ ou TWD sur les marchés internationaux. Dans la vie courante, les Taïwanais utilisent le mot 塊 (kuài) à l'oral — c'est l'équivalent familier de « dollars » en français — et 元 (yuán) à l'écrit ou dans les contextes formels. Quand quelqu'un te dit « 一百塊 » (yìbǎi kuài), c'est 100 NT$. Quand tu vois « 100元 » sur une étiquette, c'est la même chose. Maîtriser ces deux termes est essentiel pour ne pas être perdu dès ta première transaction.",
       },
       {
         type: "text",
         content:
-          "Pour vous donner des repères concrets en 2026 : un repas dans un stand de rue ou un petit restaurant coûte entre 60 et 120 NT$, un bubble tea entre 40 et 70 NT$, un trajet en MRT entre 20 et 65 NT$, un café chez Starbucks entre 120 et 180 NT$, un loyer pour un studio à Taipei entre 8,000 et 15,000 NT$ par mois selon le quartier, et le SMIC taïwanais est d'environ 27,470 NT$ par mois. Le coût de la vie à Taïwan est significativement inférieur à celui de la France, surtout pour la nourriture et les transports, mais les loyers à Taipei peuvent être élevés dans les quartiers centraux.",
+          "Pour te donner des repères concrets en 2026 : un repas dans un stand de rue ou un petit restaurant coûte entre 60 et 120 NT$, un bubble tea entre 40 et 70 NT$, un trajet en MRT entre 20 et 65 NT$, un café chez Starbucks entre 120 et 180 NT$, un loyer pour un studio à Taipei entre 8,000 et 15,000 NT$ par mois selon le quartier, et le SMIC taïwanais est d'environ 27,470 NT$ par mois. Le coût de la vie à Taïwan est significativement inférieur à celui de la France, surtout pour la nourriture et les transports, mais les loyers à Taipei peuvent être élevés dans les quartiers centraux.",
       },
       {
         type: "example",
@@ -26,7 +26,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les billets taïwanais se déclinent en 5 coupures : 100 NT$ (rouge, le plus courant), 200 NT$ (vert, assez rare en circulation), 500 NT$ (marron), 1,000 NT$ (bleu, celui que les distributeurs vous donneront le plus souvent), et 2,000 NT$ (violet, très rare — certains commerçants le refusent par peur des faux billets). Les pièces existent en 1, 5, 10 et 50 NT$. La pièce de 50 NT$ est dorée et légèrement plus grande — elle est très utile pour les machines à laver en laverie automatique et les distributeurs. Conseil pratique : quand vous retirez de l'argent au distributeur, vous recevrez généralement des billets de 1,000 NT$. Faites-les casser dans un convenience store en achetant quelque chose de petit — les petits commerçants et vendeurs de rue n'ont pas toujours la monnaie sur un billet de 1,000.",
+          "Les billets taïwanais se déclinent en 5 coupures : 100 NT$ (rouge, le plus courant), 200 NT$ (vert, assez rare en circulation), 500 NT$ (marron), 1,000 NT$ (bleu, celui que les distributeurs te donneront le plus souvent), et 2,000 NT$ (violet, très rare — certains commerçants le refusent par peur des faux billets). Les pièces existent en 1, 5, 10 et 50 NT$. La pièce de 50 NT$ est dorée et légèrement plus grande — elle est très utile pour les machines à laver en laverie automatique et les distributeurs. Conseil pratique : quand tu retires de l'argent au distributeur, tu recevras généralement des billets de 1,000 NT$. Fais-les casser dans un convenience store en achetant quelque chose de petit — les petits commerçants et vendeurs de rue n'ont pas toujours la monnaie sur un billet de 1,000.",
       },
       {
         type: "example",
@@ -38,7 +38,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Le paiement mobile est de plus en plus répandu à Taïwan. LINE Pay (intégré à l'app LINE que tout le monde utilise), Apple Pay, Google Pay et JKoPay sont acceptés dans beaucoup d'endroits. Cependant, les petits stands de rue, les marchés de nuit et certains petits restaurants n'acceptent que le cash. Gardez toujours au moins 500-1,000 NT$ en espèces sur vous.",
+          "Le paiement mobile est de plus en plus répandu à Taïwan. LINE Pay (intégré à l'app LINE que tout le monde utilise), Apple Pay, Google Pay et JKoPay sont acceptés dans beaucoup d'endroits. Cependant, les petits stands de rue, les marchés de nuit et certains petits restaurants n'acceptent que le cash. Garde toujours au moins 500-1,000 NT$ en espèces sur toi.",
       },
     ],
   },
@@ -49,12 +49,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Si vous ne devez retenir qu'une seule chose sur la vie quotidienne à Taïwan, c'est celle-ci : les convenience stores (便利商店 biànlì shāngdiàn) sont le centre névralgique de la société taïwanaise. Avec plus de 13,000 établissements à travers l'île — dont environ 6,900 7-Eleven (Taïwan a la plus haute densité de 7-Eleven au monde) et 4,000 FamilyMart — vous n'êtes jamais à plus de quelques minutes à pied d'un conbini. Ils sont ouverts 24h/24, 7j/7, 365 jours par an, et proposent une gamme de services qui ferait pâlir n'importe quel commerce occidental.",
+          "Si tu ne dois retenir qu'une seule chose sur la vie quotidienne à Taïwan, c'est celle-ci : les convenience stores (便利商店 biànlì shāngdiàn) sont le centre névralgique de la société taïwanaise. Avec plus de 13,000 établissements à travers l'île — dont environ 6,900 7-Eleven (Taïwan a la plus haute densité de 7-Eleven au monde) et 4,000 FamilyMart — tu n'es jamais à plus de quelques minutes à pied d'un conbini. Ils sont ouverts 24h/24, 7j/7, 365 jours par an, et proposent une gamme de services qui ferait pâlir n'importe quel commerce occidental.",
       },
       {
         type: "text",
         content:
-          "Ce que vous pouvez faire dans un convenience store taïwanais : manger (bentos 便當, onigiri, sandwichs, soupes — avec micro-ondes et eau chaude en libre-service), boire un bon café (City Café chez 7-Eleven, Let's Café chez FamilyMart — 45-65 NT$ pour un latte, qualité comparable à une chaîne de café classique), payer vos factures (électricité, eau, téléphone, Internet, amendes de circulation — il suffit de présenter le code-barres de la facture au comptoir), envoyer et recevoir des colis (超商取貨 chāoshāng qǔhuò — la livraison au convenience store est LE mode de livraison préféré des Taïwanais), imprimer et scanner des documents (les machines ibon chez 7-Eleven et FamiPort chez FamilyMart font tout), acheter des billets (concerts, matchs, trains, bus longue distance), recharger votre EasyCard, retirer de l'argent au distributeur intégré, et même collecter des points fidélité (集點 jídiǎn) pour obtenir des cadeaux gratuits.",
+          "Ce que tu peux faire dans un convenience store taïwanais : manger (bentos 便當, onigiri, sandwichs, soupes — avec micro-ondes et eau chaude en libre-service), boire un bon café (City Café chez 7-Eleven, Let's Café chez FamilyMart — 45-65 NT$ pour un latte, qualité comparable à une chaîne de café classique), payer tes factures (électricité, eau, téléphone, Internet, amendes de circulation — il suffit de présenter le code-barres de la facture au comptoir), envoyer et recevoir des colis (超商取貨 chāoshāng qǔhuò — la livraison au convenience store est LE mode de livraison préféré des Taïwanais), imprimer et scanner des documents (les machines ibon chez 7-Eleven et FamiPort chez FamilyMart font tout), acheter des billets (concerts, matchs, trains, bus longue distance), recharger ton EasyCard, retirer de l'argent au distributeur intégré, et même collecter des points fidélité (集點 jídiǎn) pour obtenir des cadeaux gratuits.",
       },
       {
         type: "example",
@@ -66,7 +66,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Au comptoir, les caissiers vous poseront systématiquement une série de questions rapides. Les connaître à l'avance vous évitera la panique du débutant. 要加熱嗎？(yào jiārè ma — vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma — vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma — vous voulez un sac ? — payant, 1-2 NT$), 要統編嗎？(yào tǒngbiān ma — vous avez un numéro fiscal d'entreprise ? — répondez 不用 bùyòng si vous êtes un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo — oui) soit 不用 (bùyòng — non merci). Avec ces deux mots, vous survivrez à n'importe quel passage en caisse.",
+          "Au comptoir, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera la panique du débutant. 要加熱嗎？(yào jiārè ma — vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma — vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma — vous voulez un sac ? — payant, 1-2 NT$), 要統編嗎？(yào tǒngbiān ma — vous avez un numéro fiscal d'entreprise ? — réponds 不用 bùyòng si tu es un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo — oui) soit 不用 (bùyòng — non merci). Avec ces deux mots, tu survivras à n'importe quel passage en caisse.",
       },
       {
         type: "example",
@@ -78,7 +78,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Les bentos (便當) des convenience stores taïwanais n'ont rien à voir avec ceux que vous connaissez peut-être en France. Ils sont préparés quotidiennement, variés (poulet, porc, poisson, végétarien), et coûtent entre 60 et 90 NT$. Le micro-ondes est en libre-service dans le magasin. C'est un repas complet, équilibré et bon marché — beaucoup de Taïwanais en mangent plusieurs fois par semaine.",
+          "Les bentos (便當) des convenience stores taïwanais n'ont rien à voir avec ceux que tu connais peut-être en France. Ils sont préparés quotidiennement, variés (poulet, porc, poisson, végétarien), et coûtent entre 60 et 90 NT$. Le micro-ondes est en libre-service dans le magasin. C'est un repas complet, équilibré et bon marché — beaucoup de Taïwanais en mangent plusieurs fois par semaine.",
       },
     ],
   },
@@ -89,7 +89,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le e-commerce est extrêmement développé à Taïwan, et les habitudes d'achat en ligne diffèrent sensiblement de celles en Europe. La plateforme dominante est 蝦皮 (xiāpí — Shopee), qui combine marketplace type Amazon et réseau social. On y trouve absolument tout : vêtements, électronique, produits de beauté, nourriture, articles ménagers. La spécificité taïwanaise : la livraison au convenience store (超商取貨 chāoshāng qǔhuò) est le mode de livraison favori. Vous commandez en ligne, choisissez le 7-Eleven ou FamilyMart le plus proche de chez vous, et allez récupérer votre colis quand ça vous arrange. Pas besoin d'être chez soi, pas de créneau de livraison raté, pas de problème de boîte aux lettres trop petite.",
+          "Le e-commerce est extrêmement développé à Taïwan, et les habitudes d'achat en ligne diffèrent sensiblement de celles en Europe. La plateforme dominante est 蝦皮 (xiāpí — Shopee), qui combine marketplace type Amazon et réseau social. On y trouve absolument tout : vêtements, électronique, produits de beauté, nourriture, articles ménagers. La spécificité taïwanaise : la livraison au convenience store (超商取貨 chāoshāng qǔhuò) est le mode de livraison favori. Tu commandes en ligne, choisis le 7-Eleven ou FamilyMart le plus proche de chez toi, et va récupérer ton colis quand ça t'arrange. Pas besoin d'être chez soi, pas de créneau de livraison raté, pas de problème de boîte aux lettres trop petite.",
       },
       {
         type: "text",
@@ -106,12 +106,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le vocabulaire essentiel du shopping en ligne : 下單 (xiàdān — passer commande), 付款 (fùkuǎn — payer), 運費 (yùnfèi — frais de livraison), 免運 (miǎn yùn — livraison gratuite, le graal de tout acheteur taïwanais), 超商取貨 (chāoshāng qǔhuò — retrait au convenience store), 貨到付款 (huò dào fùkuǎn — paiement à la livraison). Sur Shopee, guettez les événements promotionnels mensuels : le « double jour » (雙11, 雙12, etc.) offre des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant — 免運 est le mot magique à chercher.",
+          "Le vocabulaire essentiel du shopping en ligne : 下單 (xiàdān — passer commande), 付款 (fùkuǎn — payer), 運費 (yùnfèi — frais de livraison), 免運 (miǎn yùn — livraison gratuite, le graal de tout acheteur taïwanais), 超商取貨 (chāoshāng qǔhuò — retrait au convenience store), 貨到付款 (huò dào fùkuǎn — paiement à la livraison). Sur Shopee, guette les événements promotionnels mensuels : le « double jour » (雙11, 雙12, etc.) offre des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant — 免運 est le mot magique à chercher.",
       },
       {
         type: "tip",
         content:
-          "La livraison au conbini (超商取貨) est le mode de livraison préféré des Taïwanais, et pour cause : c'est souvent le moins cher (parfois gratuit), vous récupérez votre colis quand vous voulez (les conbini sont ouverts 24h/24), et vous n'avez pas besoin de donner votre adresse personnelle. Quand le colis arrive au conbini, vous recevez un SMS. Présentez-vous au comptoir avec votre pièce d'identité ou le code de retrait. Simple et efficace.",
+          "La livraison au conbini (超商取貨) est le mode de livraison préféré des Taïwanais, et pour cause : c'est souvent le moins cher (parfois gratuit), tu récupères ton colis quand tu veux (les conbini sont ouverts 24h/24), et tu n'as pas besoin de donner ton adresse personnelle. Quand le colis arrive au conbini, tu reçois un SMS. Présente-toi au comptoir avec ta pièce d'identité ou le code de retrait. Simple et efficace.",
       },
     ],
   },
@@ -134,12 +134,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La technique de négociation taïwanaise est plus douce qu'en Asie du Sud-Est. On ne crie pas, on ne s'offusque pas, on ne fait pas semblant de partir (enfin, rarement). Le processus classique : demandez le prix (多少錢？), réagissez avec un 太貴了 (trop cher), demandez une réduction (可以便宜一點嗎？), le vendeur propose un nouveau prix, vous pouvez contre-proposer une fois. Objectif réaliste : obtenir 10 à 20% de réduction. Si le vendeur dit fermement 不行 (bùxíng — non, impossible) ou 已經很便宜了 (yǐjīng hěn piányi le — c'est déjà très bon marché), arrêtez de négocier — insister serait impoli. Si vous achetez plusieurs articles, vous avez plus de marge : 買多一點可以算便宜嗎？(mǎi duō yìdiǎn kěyǐ suàn piányi ma — si j'en prends plus, c'est moins cher ?).",
+          "La technique de négociation taïwanaise est plus douce qu'en Asie du Sud-Est. On ne crie pas, on ne s'offusque pas, on ne fait pas semblant de partir (enfin, rarement). Le processus classique : demande le prix (多少錢？), réagis avec un 太貴了 (trop cher), demande une réduction (可以便宜一點嗎？), le vendeur propose un nouveau prix, tu peux contre-proposer une fois. Objectif réaliste : obtenir 10 à 20% de réduction. Si le vendeur dit fermement 不行 (bùxíng — non, impossible) ou 已經很便宜了 (yǐjīng hěn piányi le — c'est déjà très bon marché), arrête de négocier — insister serait impoli. Si tu achètes plusieurs articles, tu as plus de marge : 買多一點可以算便宜嗎？(mǎi duō yìdiǎn kěyǐ suàn piányi ma — si j'en prends plus, c'est moins cher ?).",
       },
       {
         type: "text",
         content:
-          "Les promotions à Taïwan ont leur propre logique qu'il faut comprendre pour ne pas se tromper. Le système de remise 打折 (dǎzhé) fonctionne à l'INVERSE du français : 打八折 (dǎ bā zhé) signifie que vous PAYEZ 80% du prix, soit une réduction de 20%. 打七折 = vous payez 70% = -30%. 打五折 = vous payez 50% = -50%. Plus le chiffre est bas, plus la réduction est importante. C'est le piège classique des francophones qui pensent que 打八折 signifie 80% de réduction. Les autres promotions courantes : 買一送一 (mǎi yī sòng yī — un acheté, un offert, extrêmement populaire pour les boissons dans les conbini), 加一元多一件 (jiā yī yuán duō yī jiàn — +1 NT$ pour un article supplémentaire), et le système de 集點 (jídiǎn — points fidélité) dans les convenience stores, où l'on accumule des points à chaque achat pour obtenir des peluches, des ustensiles, ou d'autres objets promotionnels en édition limitée.",
+          "Les promotions à Taïwan ont leur propre logique qu'il faut comprendre pour ne pas se tromper. Le système de remise 打折 (dǎzhé) fonctionne à l'INVERSE du français : 打八折 (dǎ bā zhé) signifie que tu PAIES 80% du prix, soit une réduction de 20%. 打七折 = tu paies 70% = -30%. 打五折 = tu paies 50% = -50%. Plus le chiffre est bas, plus la réduction est importante. C'est le piège classique des francophones qui pensent que 打八折 signifie 80% de réduction. Les autres promotions courantes : 買一送一 (mǎi yī sòng yī — un acheté, un offert, extrêmement populaire pour les boissons dans les conbini), 加一元多一件 (jiā yī yuán duō yī jiàn — +1 NT$ pour un article supplémentaire), et le système de 集點 (jídiǎn — points fidélité) dans les convenience stores, où l'on accumule des points à chaque achat pour obtenir des peluches, des ustensiles, ou d'autres objets promotionnels en édition limitée.",
       },
       {
         type: "example",
@@ -151,7 +151,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Le système de 打折 est un faux-ami dangereux. Retenez : 打X折 = vous payez X×10%. Donc 打八折 = vous payez 80% = réduction de 20%. C'est l'inverse de « 80% off » en anglais. Un truc mnémotechnique : le chiffre après 打 est ce que vous PAYEZ, pas ce que vous économisez.",
+          "Le système de 打折 est un faux-ami dangereux. Retiens : 打X折 = tu paies X×10%. Donc 打八折 = tu paies 80% = réduction de 20%. C'est l'inverse de « 80% off » en anglais. Un truc mnémotechnique : le chiffre après 打 est ce que tu PAIES, pas ce que tu économises.",
       },
     ],
   },
@@ -167,7 +167,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Comment ça marche concrètement : chaque reçu porte un numéro à 8 chiffres en haut. Lors du tirage, plusieurs numéros gagnants sont annoncés. Si les derniers chiffres de votre reçu correspondent, vous gagnez : 3 derniers chiffres = 200 NT$, les 8 chiffres complets pour les gros lots. L'app indispensable est 發票存摺 (fāpiào cúnzhé — « carnet de reçus »), qui scanne automatiquement vos reçus papier ou stocke vos reçus électroniques, et vérifie les numéros gagnants pour vous à chaque tirage. Plus besoin de comparer manuellement — l'app vous notifie si vous avez gagné. Vous pouvez aussi enregistrer votre EasyCard ou votre numéro de téléphone comme support de reçu électronique (電子發票 diànzǐ fāpiào), et les reçus sont automatiquement stockés dans l'app.",
+          "Comment ça marche concrètement : chaque reçu porte un numéro à 8 chiffres en haut. Lors du tirage, plusieurs numéros gagnants sont annoncés. Si les derniers chiffres de ton reçu correspondent, tu gagnes : 3 derniers chiffres = 200 NT$, les 8 chiffres complets pour les gros lots. L'app indispensable est 發票存摺 (fāpiào cúnzhé — « carnet de reçus »), qui scanne automatiquement tes reçus papier ou stocke tes reçus électroniques, et vérifie les numéros gagnants pour toi à chaque tirage. Plus besoin de comparer manuellement — l'app te notifie si tu as gagné. Tu peux aussi enregistrer ton EasyCard ou ton numéro de téléphone comme support de reçu électronique (電子發票 diànzǐ fāpiào), et les reçus sont automatiquement stockés dans l'app.",
       },
       {
         type: "example",
@@ -179,12 +179,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les Taïwanais prennent cette loterie très au sérieux. Les conversations du type « tu as vérifié tes reçus ce mois-ci ? » sont courantes. Et oui, des gens gagnent vraiment — les médias locaux rapportent régulièrement des histoires de chanceux qui ont gagné le gros lot avec un reçu de 7-Eleven pour un thé à 25 NT$. GARDEZ TOUS VOS REÇUS. Même ceux de petits achats insignifiants. Chaque numéro est une chance.",
+          "Les Taïwanais prennent cette loterie très au sérieux. Les conversations du type « tu as vérifié tes reçus ce mois-ci ? » sont courantes. Et oui, des gens gagnent vraiment — les médias locaux rapportent régulièrement des histoires de chanceux qui ont gagné le gros lot avec un reçu de 7-Eleven pour un thé à 25 NT$. GARDE TOUS TES REÇUS. Même ceux de petits achats insignifiants. Chaque numéro est une chance.",
       },
       {
         type: "tip",
         content:
-          "Si vous ne voulez pas accumuler des montagnes de reçus papier, deux options : 1) Téléchargez l'app 發票存摺 et configurez les reçus électroniques (plus écologique et les numéros sont vérifiés automatiquement), ou 2) Donnez vos reçus papier aux boîtes de collecte (發票捐贈箱) que vous trouverez dans tous les convenience stores — ils sont reversés à des associations caritatives qui les vérifient et collectent les gains. C'est un geste simple et courant à Taïwan.",
+          "Si tu ne veux pas accumuler des montagnes de reçus papier, deux options : 1) Télécharge l'app 發票存摺 et configure les reçus électroniques (plus écologique et les numéros sont vérifiés automatiquement), ou 2) Donne tes reçus papier aux boîtes de collecte (發票捐贈箱) que tu trouveras dans tous les convenience stores — ils sont reversés à des associations caritatives qui les vérifient et collectent les gains. C'est un geste simple et courant à Taïwan.",
       },
       {
         type: "example",
@@ -388,9 +388,9 @@ const shoppingLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "À Taïwan, les reçus (統一發票 tǒngyī fāpiào) servent aussi de billets de loterie ! Le gouvernement organise un tirage tous les deux mois. Gardez vos reçus, vous pourriez gagner jusqu'à 10 millions de NT$.",
+    "À Taïwan, les reçus (統一發票 tǒngyī fāpiào) servent aussi de billets de loterie ! Le gouvernement organise un tirage tous les deux mois. Garde tes reçus, tu pourrais gagner jusqu'à 10 millions de NT$.",
     "Le marchandage est courant dans les marchés de nuit et les boutiques de souvenirs, mais PAS dans les magasins avec des prix affichés (supermarchés, malls, convenience stores).",
-    "Les sacs plastiques sont payants à Taïwan (environ 1-2 NT$). Apportez votre propre sac réutilisable.",
+    "Les sacs plastiques sont payants à Taïwan (environ 1-2 NT$). Apporte ton propre sac réutilisable.",
     "Les convenience stores (7-Eleven, FamilyMart) sont partout à Taïwan (plus de 13 000 dans tout le pays). On peut y payer ses factures, recevoir des colis, imprimer, et bien sûr acheter de la nourriture 24h/24.",
   ],
   quiz: [

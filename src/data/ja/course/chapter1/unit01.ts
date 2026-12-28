@@ -26,7 +26,7 @@ export const unit01: CourseUnit = {
           romanization: "watashi wa Furansu kara kimashita.",
           translation: "Je viens de France.",
           content:
-            "Une seule phrase, les trois écritures : わたしは et から来ました en hiragana, フランス en katakana parce que c'est un nom étranger, 来 en kanji. Vous n'avez rien à comprendre ici — juste à voir que le mélange est la norme, pas l'exception.",
+            "Une seule phrase, les trois écritures : わたしは et から来ました en hiragana, フランス en katakana parce que c'est un nom étranger, 来 en kanji. Tu n'as rien à comprendre ici — juste à voir que le mélange est la norme, pas l'exception.",
         },
         {
           type: "text",
@@ -36,7 +36,7 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne cherchez pas à mémoriser les kanji maintenant. L'ordre efficace est : hiragana d'abord (ils permettent de tout lire), katakana ensuite, kanji progressivement. Un francophone lit couramment les hiragana en une à deux semaines.",
+            "Ne cherche pas à mémoriser les kanji maintenant. L'ordre efficace est : hiragana d'abord (ils permettent de tout lire), katakana ensuite, kanji progressivement. Un francophone lit couramment les hiragana en une à deux semaines.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit01: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le piège du う : les francophones l'arrondissent comme un « ou » français. En japonais les lèvres restent presque plates. Écoutez-le sur すし (sushi) : ce n'est pas « sou-chi ».",
+            "Le piège du う : les francophones l'arrondissent comme un « ou » français. En japonais les lèvres restent presque plates. Écoute-le sur すし (sushi) : ce n'est pas « sou-chi ».",
         },
         {
           type: "example",
@@ -68,7 +68,7 @@ export const unit01: CourseUnit = {
           romanization: "ao",
           translation: "Bleu",
           content:
-            "Deux voyelles côte à côte, deux mores : « a-o », en deux temps égaux. Le français aurait tendance à fondre les deux en une diphtongue « ao » rapide. Ne le faites pas : chaque more compte pour un temps.",
+            "Deux voyelles côte à côte, deux mores : « a-o », en deux temps égaux. Le français aurait tendance à fondre les deux en une diphtongue « ao » rapide. Ne le fais pas : chaque more compte pour un temps.",
         },
       ],
     },
@@ -87,7 +87,7 @@ export const unit01: CourseUnit = {
           romanization: "ka ki ku ke ko",
           translation: "ka — ki — kou — ké — ko",
           content:
-            "Le k japonais est plus léger qu'en français, sans souffle marqué. Notez la forme : か et こ partagent un même geste d'attaque, き et く sont les plus faciles à confondre au début — き a trois traits horizontaux, く n'en a aucun.",
+            "Le k japonais est plus léger qu'en français, sans souffle marqué. Note la forme : か et こ partagent un même geste d'attaque, き et く sont les plus faciles à confondre au début — き a trois traits horizontaux, く n'en a aucun.",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit01: CourseUnit = {
           romanization: "eki",
           translation: "La gare",
           content:
-            "Premier mot vraiment utile : えき. Vous le lirez sur tous les panneaux du Japon. Deux mores, « é-ki », l'accent tombe après la première (E-ki).",
+            "Premier mot vraiment utile : えき. Tu le liras sur tous les panneaux du Japon. Deux mores, « é-ki », l'accent tombe après la première (E-ki).",
         },
         {
           type: "example",
@@ -108,7 +108,7 @@ export const unit01: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparez いえ (la maison) et いいえ (non). Un seul い de différence, mais い-え fait deux mores et い-い-え en fait trois. Allonger ou non une voyelle change le mot : c'est la première vraie difficulté du japonais pour une oreille francophone.",
+            "Compare いえ (la maison) et いいえ (non). Un seul い de différence, mais い-え fait deux mores et い-い-え en fait trois. Allonger ou non une voyelle change le mot : c'est la première vraie difficulté du japonais pour une oreille francophone.",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Écrivez chaque kana dix fois en le prononçant à voix haute. La mémoire du geste est bien plus solide que la mémoire visuelle : c'est la méthode utilisée dans les écoles primaires japonaises, et elle reste la plus efficace pour un adulte.",
+            "Écris chaque kana dix fois en le prononçant à voix haute. La mémoire du geste est bien plus solide que la mémoire visuelle : c'est la méthode utilisée dans les écoles primaires japonaises, et elle reste la plus efficace pour un adulte.",
         },
         {
           type: "text",
@@ -139,7 +139,7 @@ export const unit01: CourseUnit = {
     context: "À la sortie du métro, tu cherches la gare. Tout ce qui est dit ici s'écrit avec les dix kana de l'unité.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "えき？",
         romanization: "eki?",
         french: "La gare ?",
@@ -152,7 +152,7 @@ export const unit01: CourseUnit = {
         french: "Ici.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ここ？",
         romanization: "koko?",
         french: "Ici ?",
@@ -162,7 +162,7 @@ export const unit01: CourseUnit = {
         native: "うえ。",
         romanization: "ue.",
         french: "En haut.",
-        note: "うえ = au-dessus. Les gares japonaises sont souvent surélevées : vous entendrez beaucoup うえ et した (en bas).",
+        note: "うえ = au-dessus. Les gares japonaises sont souvent surélevées : tu entendras beaucoup うえ et した (en bas).",
       },
     ],
   },

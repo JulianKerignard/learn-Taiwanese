@@ -18,7 +18,7 @@ export const unit86: CourseUnit = {
         {
           type: "text",
           content:
-            "Traduisez ces phrases du français vers le chinois. Niveau 1 : structures de base — sujet + verbe + objet, questions, négation. Utilisez les caractères traditionnels.",
+            "Traduis ces phrases du français vers le chinois. Niveau 1 : structures de base — sujet + verbe + objet, questions, négation. Utilise les caractères traditionnels.",
         },
         {
           type: "example",

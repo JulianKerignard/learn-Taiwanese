@@ -18,7 +18,7 @@ export const unit76: CourseUnit = {
         {
           type: "text",
           content:
-            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier votre discours. Elles fonctionnent toujours en paires — la première prépare, la seconde conclut.",
+            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier ton discours. Elles fonctionnent toujours en paires — la première prépare, la seconde conclut.",
         },
         {
           type: "example",

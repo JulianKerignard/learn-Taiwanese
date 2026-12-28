@@ -58,7 +58,7 @@ export const unit61: CourseUnit = {
           romanization: "táng, yán",
           translation: "Sucre, sel",
           content:
-            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements fondamentaux. Dans les stands de boissons à Taïwan, on vous demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Connaître ces termes est indispensable pour commander un bubble tea !",
+            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements fondamentaux. Dans les stands de boissons à Taïwan, on te demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Connaître ces termes est indispensable pour commander un bubble tea !",
         },
         {
           type: "tip",
@@ -114,7 +114,7 @@ export const unit61: CourseUnit = {
           romanization: "nǐ yào bú yào jiā dàn?",
           translation: "Tu veux ajouter un œuf ?",
           content:
-            "Dans les 早餐店, on vous demandera souvent si vous voulez ajouter un œuf (加蛋, jiā dàn). La structure 要不要 est la forme interrogative A-不-A de 要, très courante pour proposer quelque chose. Réponses possibles : 要！(Oui !) ou 不要 (Non).",
+            "Dans les 早餐店, on te demandera souvent si tu veux ajouter un œuf (加蛋, jiā dàn). La structure 要不要 est la forme interrogative A-不-A de 要, très courante pour proposer quelque chose. Réponses possibles : 要！(Oui !) ou 不要 (Non).",
         },
         {
           type: "comparison",
@@ -164,7 +164,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "Une différence culturelle majeure avec la France : à Taïwan, les repas sont souvent partagés. Au restaurant, on commande plusieurs plats pour la table et tout le monde se sert. Cette pratique renforce les liens sociaux. De plus, les Taïwanais expriment leur affection en offrant de la nourriture : si un collègue vous rapporte des 點心, c'est un geste d'amitié important qu'il faut apprécier.",
+            "Une différence culturelle majeure avec la France : à Taïwan, les repas sont souvent partagés. Au restaurant, on commande plusieurs plats pour la table et tout le monde se sert. Cette pratique renforce les liens sociaux. De plus, les Taïwanais expriment leur affection en offrant de la nourriture : si un collègue te rapporte des 點心, c'est un geste d'amitié important qu'il faut apprécier.",
         },
         {
           type: "tip",

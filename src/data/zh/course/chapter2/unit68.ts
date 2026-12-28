@@ -18,7 +18,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 1 : Vous êtes dans un petit restaurant local (小吃店 xiǎochīdiàn) à Taichung. Le menu est uniquement en chinois, pas de photos. Vous devez commander, signaler vos restrictions alimentaires et demander l'addition.",
+            "Scénario 1 : Tu es dans un petit restaurant local (小吃店 xiǎochīdiàn) à Taichung. Le menu est uniquement en chinois, pas de photos. Tu dois commander, signaler tes restrictions alimentaires et demander l'addition.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation A : Vous voulez commander un plat de riz sauté aux légumes et une soupe.",
+            "Situation A : Tu veux commander un plat de riz sauté aux légumes et une soupe.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous êtes végétarien et vous devez le signaler.",
+            "Situation B : Tu es végétarien et tu dois le signaler.",
         },
         {
           type: "example",
@@ -52,12 +52,12 @@ export const unit68: CourseUnit = {
           romanization: "wǒ chī sù, zhège yǒu ròu ma?",
           translation: "Je suis végétarien, est-ce que ça contient de la viande ?",
           content:
-            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taïwan est très accueillant pour les végétariens — cherchez le signe 素食 (sùshí).",
+            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taïwan est très accueillant pour les végétariens — cherche le signe 素食 (sùshí).",
         },
         {
           type: "text",
           content:
-            "Situation C : Vous avez terminé votre repas et vous voulez demander l'addition.",
+            "Situation C : Tu as terminé ton repas et tu veux demander l'addition.",
         },
         {
           type: "example",
@@ -76,12 +76,12 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 2 : Vous êtes perdu dans les rues de Tainan. Vous cherchez un temple célèbre, vous devez prendre un taxi, et vous voulez acheter des fruits à un stand de rue.",
+            "Scénario 2 : Tu es perdu dans les rues de Tainan. Tu cherches un temple célèbre, tu dois prendre un taxi, et tu veux acheter des fruits à un stand de rue.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous demandez votre chemin à un passant.",
+            "Situation A : Tu demandes ton chemin à un passant.",
         },
         {
           type: "example",
@@ -94,7 +94,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous décidez de prendre un taxi. Vous montez et indiquez votre destination.",
+            "Situation B : Tu décides de prendre un taxi. Tu montes et indique ta destination.",
         },
         {
           type: "example",
@@ -107,7 +107,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : Vous achetez des mangues à un stand de fruits.",
+            "Situation C : Tu achètes des mangues à un stand de fruits.",
         },
         {
           type: "example",
@@ -126,12 +126,12 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Vous devez passer des appels téléphoniques — réserver une table au restaurant, appeler un ami taïwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
+            "Scénario 3 : Tu dois passer des appels téléphoniques — réserver une table au restaurant, appeler un ami taïwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous appelez un restaurant pour réserver une table.",
+            "Situation A : Tu appelles un restaurant pour réserver une table.",
         },
         {
           type: "example",
@@ -144,7 +144,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Vous appelez votre ami taïwanais pour lui proposer de sortir.",
+            "Situation B : Tu appelles ton ami taïwanais pour lui proposer de sortir.",
         },
         {
           type: "example",
@@ -157,7 +157,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation C : La personne ne répond pas. Vous laissez un message.",
+            "Situation C : La personne ne répond pas. Tu laisses un message.",
         },
         {
           type: "example",
@@ -210,11 +210,11 @@ export const unit68: CourseUnit = {
       type: "comprehension",
       question:
         "Tu es dans un restaurant et le serveur dit : 「你要吃什麼？」 Que te demande-t-il ?",
-      correctAnswer: "Ce que vous voulez manger",
+      correctAnswer: "Ce que tu veux manger",
       options: [
-        "Ce que vous voulez manger",
-        "Si vous avez réservé",
-        "Si vous voulez du thé",
+        "Ce que tu veux manger",
+        "Si tu as réservé",
+        "Si tu veux du thé",
         "Combien vous êtes",
       ],
     },

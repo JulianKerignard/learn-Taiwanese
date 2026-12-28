@@ -116,7 +116,7 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "Les maisons et appartements taïwanais n'ont PAS de chauffage central. En hiver à Taipei (10-15°C), il peut faire plus froid à l'intérieur qu'à l'extérieur. Préparez des couvertures et un chauffage d'appoint. C'est le choc culturel numéro un des expatriés français.",
+            "Les maisons et appartements taïwanais n'ont PAS de chauffage central. En hiver à Taipei (10-15°C), il peut faire plus froid à l'intérieur qu'à l'extérieur. Prépare des couvertures et un chauffage d'appoint. C'est le choc culturel numéro un des expatriés français.",
         },
         {
           type: "text",
@@ -126,12 +126,12 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Le parapluie (雨傘 yǔsǎn) est l'accessoire OBLIGATOIRE à Taïwan, toute l'année. Il protège de la pluie (presque quotidienne au nord) ET du soleil (les Taïwanais détestent bronzer). Vous verrez des parapluies par grand soleil — c'est normal.",
+            "Le parapluie (雨傘 yǔsǎn) est l'accessoire OBLIGATOIRE à Taïwan, toute l'année. Il protège de la pluie (presque quotidienne au nord) ET du soleil (les Taïwanais détestent bronzer). Tu verras des parapluies par grand soleil — c'est normal.",
         },
         {
           type: "text",
           content:
-            "La climatisation (冷氣 lěngqì) est réglée à 26°C dans tous les espaces publics : MRT, bureaux, centres commerciaux. En été, le contraste entre l'extérieur (38°C) et l'intérieur (26°C) est brutal. Gardez toujours un gilet dans votre sac.",
+            "La climatisation (冷氣 lěngqì) est réglée à 26°C dans tous les espaces publics : MRT, bureaux, centres commerciaux. En été, le contraste entre l'extérieur (38°C) et l'intérieur (26°C) est brutal. Garde toujours un gilet dans ton sac.",
         },
         {
           type: "example",
@@ -145,12 +145,12 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est une île subtropicale à tropicale, et la météo est un sujet de conversation constant. Voici un guide complet du cycle annuel :\n\nPrintemps (3-5月, sānyuè dào wǔyuè) : 20-28°C, agréable mais humide. C'est la saison la plus imprévisible — un jour il fait 25°C sous le soleil, le lendemain il fait 15°C sous la pluie. Les cerisiers fleurissent à Alishan (阿里山). Conseil : gardez toujours une veste légère et un parapluie.\n\nÉté (6-9月, liùyuè dào jiǔyuè) : 30-38°C avec une humidité de 80-95%. Chaleur ÉCRASANTE. Le « ressenti » (體感溫度 tǐgǎn wēndù) peut dépasser 42°C. Orages violents l'après-midi (durée 30 minutes puis soleil). La climatisation est votre meilleure amie — et votre facture d'électricité votre pire ennemie. Conseil : buvez beaucoup d'eau, évitez les activités extérieures entre 11h et 15h, portez des vêtements légers et respirants. Les Taïwanais évitent le soleil direct — suivez leur exemple.\n\nSaison des pluies 梅雨季 (méiyǔ jì, mai-juin) : pluie continue pendant 2-3 semaines. TOUT est humide : les murs, les vêtements, les chaussures, les livres. La moisissure attaque tout ce qui n'est pas protégé. Achetez un déshumidificateur (除濕機 chúshī jī) DÈS votre arrivée — c'est l'appareil électrique le plus important après la climatisation. Un bon déshumidificateur coûte 5,000-8,000 NT$ et c'est un investissement indispensable.\n\nTyphons 颱風季 (táifēng jì, juillet-octobre) : Taïwan est frappée par 3-5 typhons majeurs par an. Quand un typhon est annoncé : le gouvernement peut déclarer un 停班停課 (tíngbān tíngkè, journée sans travail ni école). Surveillez le site du CWB (中央氣象署 zhōngyāng qìxiàng shǔ) ou l'app « 台灣颱風資訊 ». Stockez eau et nourriture la veille. Les rues sont désertes pendant le typhon. Le lendemain, tout reprend comme si de rien n'était — sauf les arbres arrachés et les rues inondées qu'on nettoie en un temps record.\n\nAutomne (10-11月, shíyuè dào shíyīyuè) : la MEILLEURE saison. 22-28°C, sec, ensoleillé. Le meilleur moment pour visiter. Les montagnes sont spectaculaires, la lumière est dorée, les températures sont parfaites. Si vous devez planifier un voyage à Taïwan, choisissez octobre-novembre.\n\nHiver (12-2月, shí'èryuè dào èryuè) : 10-18°C au nord (Taipei), 15-22°C au sud (Kaohsiung). PAS DE CHAUFFAGE dans les maisons taïwanaises — les bâtiments ne sont pas isolés pour la chaleur, ils sont conçus pour évacuer la chaleur en été, ce qui signifie qu'ils sont glacials en hiver. Investissez dans un chauffage d'appoint (電暖器 diàn nuǎnqì) et des couvertures épaisses. L'hiver taïwanais est court (2-3 mois) mais pénible pour les non-préparés.",
+            "Taïwan est une île subtropicale à tropicale, et la météo est un sujet de conversation constant. Voici un guide complet du cycle annuel :\n\nPrintemps (3-5月, sānyuè dào wǔyuè) : 20-28°C, agréable mais humide. C'est la saison la plus imprévisible — un jour il fait 25°C sous le soleil, le lendemain il fait 15°C sous la pluie. Les cerisiers fleurissent à Alishan (阿里山). Conseil : garde toujours une veste légère et un parapluie.\n\nÉté (6-9月, liùyuè dào jiǔyuè) : 30-38°C avec une humidité de 80-95%. Chaleur ÉCRASANTE. Le « ressenti » (體感溫度 tǐgǎn wēndù) peut dépasser 42°C. Orages violents l'après-midi (durée 30 minutes puis soleil). La climatisation est ta meilleure amie — et ta facture d'électricité ton pire ennemie. Conseil : bois beaucoup d'eau, évite les activités extérieures entre 11h et 15h, porte des vêtements légers et respirants. Les Taïwanais évitent le soleil direct — suis leur exemple.\n\nSaison des pluies 梅雨季 (méiyǔ jì, mai-juin) : pluie continue pendant 2-3 semaines. TOUT est humide : les murs, les vêtements, les chaussures, les livres. La moisissure attaque tout ce qui n'est pas protégé. Achète un déshumidificateur (除濕機 chúshī jī) DÈS ton arrivée — c'est l'appareil électrique le plus important après la climatisation. Un bon déshumidificateur coûte 5,000-8,000 NT$ et c'est un investissement indispensable.\n\nTyphons 颱風季 (táifēng jì, juillet-octobre) : Taïwan est frappée par 3-5 typhons majeurs par an. Quand un typhon est annoncé : le gouvernement peut déclarer un 停班停課 (tíngbān tíngkè, journée sans travail ni école). Surveille le site du CWB (中央氣象署 zhōngyāng qìxiàng shǔ) ou l'app « 台灣颱風資訊 ». Stocke eau et nourriture la veille. Les rues sont désertes pendant le typhon. Le lendemain, tout reprend comme si de rien n'était — sauf les arbres arrachés et les rues inondées qu'on nettoie en un temps record.\n\nAutomne (10-11月, shíyuè dào shíyīyuè) : la MEILLEURE saison. 22-28°C, sec, ensoleillé. Le meilleur moment pour visiter. Les montagnes sont spectaculaires, la lumière est dorée, les températures sont parfaites. Si tu dois planifier un voyage à Taïwan, choisis octobre-novembre.\n\nHiver (12-2月, shí'èryuè dào èryuè) : 10-18°C au nord (Taipei), 15-22°C au sud (Kaohsiung). PAS DE CHAUFFAGE dans les maisons taïwanaises — les bâtiments ne sont pas isolés pour la chaleur, ils sont conçus pour évacuer la chaleur en été, ce qui signifie qu'ils sont glacials en hiver. Investis dans un chauffage d'appoint (電暖器 diàn nuǎnqì) et des couvertures épaisses. L'hiver taïwanais est court (2-3 mois) mais pénible pour les non-préparés.",
         },
         {
           type: "text",
           content:
-            "Le choc thermique : la climatisation est PARTOUT en été, réglée à 24-26°C. Dehors il fait 35°C. Le passage intérieur/extérieur est brutal — un écart de 10°C en quelques secondes. Gardez toujours un gilet léger ou une veste fine dans votre sac. Les Taïwanais appellent ça 冷氣病 (lěngqì bìng, la « maladie de la clim ») quand quelqu'un attrape froid à cause de ces changements brutaux de température. Buvez des boissons chaudes même en été (c'est normal à Taïwan) et ne restez pas trop longtemps sous un souffle de clim direct.",
+            "Le choc thermique : la climatisation est PARTOUT en été, réglée à 24-26°C. Dehors il fait 35°C. Le passage intérieur/extérieur est brutal — un écart de 10°C en quelques secondes. Garde toujours un gilet léger ou une veste fine dans ton sac. Les Taïwanais appellent ça 冷氣病 (lěngqì bìng, la « maladie de la clim ») quand quelqu'un attrape froid à cause de ces changements brutaux de température. Bois des boissons chaudes même en été (c'est normal à Taïwan) et ne reste pas trop longtemps sous un souffle de clim direct.",
         },
         {
           type: "example",
@@ -169,12 +169,12 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche : 1) Le gouvernement annonce 停班停課 (suspension du travail et de l'école) — consultez le site officiel DGBAS la veille au soir. 2) Stockez eau et nourriture pour 2-3 jours. 3) Fermez les fenêtres et collez du ruban adhésif en X. 4) Ne sortez PAS pendant le typhon. 5) Après le typhon : les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
+            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche : 1) Le gouvernement annonce 停班停課 (suspension du travail et de l'école) — consulte le site officiel DGBAS la veille au soir. 2) Stocke eau et nourriture pour 2-3 jours. 3) Ferme les fenêtres et colle du ruban adhésif en X. 4) Ne sors PAS pendant le typhon. 5) Après le typhon : les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
         },
         {
           type: "tip",
           content:
-            "Votre kit de survie météo à Taïwan : 1) Un parapluie SOLIDE (pas un parapluie de poche — le vent les retourne) 2) Un imperméable (les Taïwanais en scooter portent un poncho) 3) Un gilet léger (pour la clim glaciale des intérieurs) 4) De la crème solaire (l'UV est INTENSE, surtout en été) 5) Un déshumidificateur pour l'appart (essentiel mars-juin)",
+            "Ton kit de survie météo à Taïwan : 1) Un parapluie SOLIDE (pas un parapluie de poche — le vent les retourne) 2) Un imperméable (les Taïwanais en scooter portent un poncho) 3) Un gilet léger (pour la clim glaciale des intérieurs) 4) De la crème solaire (l'UV est INTENSE, surtout en été) 5) Un déshumidificateur pour l'appart (essentiel mars-juin)",
         },
       ],
     },
@@ -232,7 +232,7 @@ export const unit24: CourseUnit = {
     "雖然...但是 (bien que...mais), 如果...就 (si...alors), 因為...所以 (parce que...donc) : la condition/cause vient TOUJOURS en premier en chinois.",
     "Vocabulaire météo essentiel : 天氣, 熱, 冷, 下雨, 颱風, 出太陽, 溫度, 度.",
     "Le parapluie est indispensable à Taïwan : contre la pluie ET le soleil. Toujours en avoir un dans son sac.",
-    "Pas de chauffage dans les maisons taïwanaises. En été, la clim est à 26°C partout : gardez un gilet pour le choc thermique intérieur/extérieur.",
+    "Pas de chauffage dans les maisons taïwanaises. En été, la clim est à 26°C partout : garde un gilet pour le choc thermique intérieur/extérieur.",
   ],
 
   vocabulary: [

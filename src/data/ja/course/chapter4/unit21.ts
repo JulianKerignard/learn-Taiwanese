@@ -18,7 +18,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Jusqu'ici vous avez produit des phrases courtes et closes : chacune se terminait par ます, ました ou です, et pour en relier deux il fallait un mot de liaison comme それから. C'est correct, mais c'est un japonais haché, celui d'un débutant qui parle en télégramme. La forme en て est l'outil qui soude les propositions à l'intérieur d'une seule phrase, exactement comme le « et » du français relie deux verbes sans les séparer par un point.",
+            "Jusqu'ici tu as produit des phrases courtes et closes : chacune se terminait par ます, ました ou です, et pour en relier deux il fallait un mot de liaison comme それから. C'est correct, mais c'est un japonais haché, celui d'un débutant qui parle en télégramme. La forme en て est l'outil qui soude les propositions à l'intérieur d'une seule phrase, exactement comme le « et » du français relie deux verbes sans les séparer par un point.",
         },
         {
           type: "example",
@@ -36,12 +36,12 @@ export const unit21: CourseUnit = {
         {
           type: "warning",
           content:
-            "Conséquence pratique : tant que la forme en て n'est pas automatique, la suite du cours restera laborieuse. Ce n'est pas une leçon parmi d'autres, c'est un verrou. Consacrez-lui plusieurs jours de conjugaison à voix haute plutôt que de passer trop vite à l'unité suivante.",
+            "Conséquence pratique : tant que la forme en て n'est pas automatique, la suite du cours restera laborieuse. Ce n'est pas une leçon parmi d'autres, c'est un verrou. Consacre-lui plusieurs jours de conjugaison à voix haute plutôt que de passer trop vite à l'unité suivante.",
         },
         {
           type: "tip",
           content:
-            "Le japonais courant utilise énormément de verbes en て. Un locuteur natif enchaîne facilement quatre ou cinq propositions avant de poser son ます. Vous n'avez pas à aller jusque-là : deux ou trois suffisent à sortir du japonais de manuel.",
+            "Le japonais courant utilise énormément de verbes en て. Un locuteur natif enchaîne facilement quatre ou cinq propositions avant de poser son ます. Tu n'as pas à aller jusque-là : deux ou trois suffisent à sortir du japonais de manuel.",
         },
       ],
     },
@@ -52,7 +52,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "La transformation part de la forme en ます, la seule que vous connaissiez pour l'instant. Première question à se poser, toujours la même : le verbe est-il du deuxième groupe (ichidan) ou du premier (godan) ? Sans cette identification, aucune règle ne s'applique correctement. Les verbes du deuxième groupe se terminent en -iru ou -eru au dictionnaire : 食べる、見る、起きる、出る. Tous les autres sont du premier groupe.",
+            "La transformation part de la forme en ます, la seule que tu connaisses pour l'instant. Première question à se poser, toujours la même : le verbe est-il du deuxième groupe (ichidan) ou du premier (godan) ? Sans cette identification, aucune règle ne s'applique correctement. Les verbes du deuxième groupe se terminent en -iru ou -eru au dictionnaire : 食べる、見る、起きる、出る. Tous les autres sont du premier groupe.",
         },
         {
           type: "example",
@@ -73,12 +73,12 @@ export const unit21: CourseUnit = {
           romanization: "isogimasu → isoide / hatarakimasu → hataraite",
           translation: "se dépêcher ; travailler",
           content:
-            "Notez la logique sonore : ぎ, sonore, entraîne un で sonore ; き, sourd, entraîne un て sourd. Même chose du côté de んで : み、び、に sont tous des sons nasals ou sonores, et ils imposent で. Cette cohérence n'est pas un hasard, elle vient d'une érosion phonétique ancienne — et elle vous évite d'apprendre les cinq cas comme une liste arbitraire.",
+            "Note la logique sonore : ぎ, sonore, entraîne un で sonore ; き, sourd, entraîne un て sourd. Même chose du côté de んで : み、び、に sont tous des sons nasals ou sonores, et ils imposent で. Cette cohérence n'est pas un hasard, elle vient d'une érosion phonétique ancienne — et elle t'évite d'apprendre les cinq cas comme une liste arbitraire.",
         },
         {
           type: "warning",
           content:
-            "Deux pièges, et il n'y en a pas d'autres. Le premier : 行きます ne suit pas la règle du き, on dit 行って et jamais 「行いて」 — seule irrégularité vraiment fréquente du système, et elle frappe l'un des verbes les plus utilisés de la langue. Le second, plus sournois : 帰る (rentrer), 走る (courir), 入る (entrer), 切る (couper) se terminent en -eru ou -iru mais appartiennent au premier groupe. On dit donc 帰って、走って、入って、切って, surtout pas 「帰て」. Retenez cette liste comme fermée : elle est courte.",
+            "Deux pièges, et il n'y en a pas d'autres. Le premier : 行きます ne suit pas la règle du き, on dit 行って et jamais 「行いて」 — seule irrégularité vraiment fréquente du système, et elle frappe l'un des verbes les plus utilisés de la langue. Le second, plus sournois : 帰る (rentrer), 走る (courir), 入る (entrer), 切る (couper) se terminent en -eru ou -iru mais appartiennent au premier groupe. On dit donc 帰って、走って、入って、切って, surtout pas 「帰て」. Retiens cette liste comme fermée : elle est courte.",
         },
         {
           type: "example",
@@ -91,7 +91,7 @@ export const unit21: CourseUnit = {
         {
           type: "tip",
           content:
-            "Beaucoup de Japonais apprennent ces règles en chantant la comptine de 「もみじ」. Version efficace pour un adulte : prenez dix verbes que vous utilisez vraiment, écrivez leur forme en て sur une carte, et récitez-les tous les matins. En une semaine le calcul disparaît et la forme sort seule.",
+            "Beaucoup de Japonais apprennent ces règles en chantant la comptine de 「もみじ」. Version efficace pour un adulte : prends dix verbes que tu utilises vraiment, écris leur forme en て sur une carte, et récite-les tous les matins. En une semaine le calcul disparaît et la forme sort seule.",
         },
       ],
     },
@@ -110,7 +110,7 @@ export const unit21: CourseUnit = {
           romanization: "kinou, tomodachi ni atte, eiga o mite, uchi ni kaerimashita.",
           translation: "Hier, j'ai retrouvé un ami, on a vu un film et je suis rentré.",
           content:
-            "会って et 見て ne sont pas au passé : c'est 帰りました qui met les trois actions au passé d'un seul coup. Comparez avec le français, où chaque verbe doit être conjugué séparément. Ici, un seul verbe travaille pour toute la phrase — c'est plus économique, et c'est ce qui donne au japonais son rythme.",
+            "会って et 見て ne sont pas au passé : c'est 帰りました qui met les trois actions au passé d'un seul coup. Compare avec le français, où chaque verbe doit être conjugué séparément. Ici, un seul verbe travaille pour toute la phrase — c'est plus économique, et c'est ce qui donne au japonais son rythme.",
         },
         {
           type: "text",
@@ -123,17 +123,17 @@ export const unit21: CourseUnit = {
           romanization: "chotto matte kudasai.",
           translation: "Attendez un instant, s'il vous plaît.",
           content:
-            "Deuxième usage : la demande. Forme en て + ください. C'est la phrase que vous entendrez et prononcerez le plus souvent au Japon. ちょっと adoucit considérablement : sans lui, 待ってください sonne comme un ordre poli, avec lui comme une demande ordinaire.",
+            "Deuxième usage : la demande. Forme en て + ください. C'est la phrase que tu entendras et prononceras le plus souvent au Japon. ちょっと adoucit considérablement : sans lui, 待ってください sonne comme un ordre poli, avec lui comme une demande ordinaire.",
         },
         {
           type: "warning",
           content:
-            "てください est poli mais reste une demande faite à quelqu'un, donc on ne l'adresse pas à un supérieur pour lui demander un service. Face à un patron ou à un client, on passe par 〜ていただけませんか, que vous verrez plus tard. Entre collègues, dans un magasin, avec un chauffeur de taxi, てください est parfaitement approprié.",
+            "てください est poli mais reste une demande faite à quelqu'un, donc on ne l'adresse pas à un supérieur pour lui demander un service. Face à un patron ou à un client, on passe par 〜ていただけませんか, que tu verras plus tard. Entre collègues, dans un magasin, avec un chauffeur de taxi, てください est parfaitement approprié.",
         },
         {
           type: "comparison",
           content:
-            "Ne confondez pas la demande et l'offre. すみません、手伝ってください = « aidez-moi, s'il vous plaît » : je demande. 手伝いましょうか = « voulez-vous que je vous aide ? » : je propose. Le francophone tend à utiliser てください dans les deux sens parce que « s'il vous plaît » couvre tout en français. En japonais, demander et offrir sont deux constructions différentes.",
+            "Ne confonds pas la demande et l'offre. すみません、手伝ってください = « aidez-moi, s'il vous plaît » : je demande. 手伝いましょうか = « voulez-vous que je vous aide ? » : je propose. Le francophone tend à utiliser てください dans les deux sens parce que « s'il vous plaît » couvre tout en français. En japonais, demander et offrir sont deux constructions différentes.",
         },
       ],
     },
@@ -152,7 +152,7 @@ export const unit21: CourseUnit = {
           romanization: "ima, nani o shite imasu ka. — meeru o kaite imasu.",
           translation: "Que faites-vous en ce moment ? — J'écris un mail.",
           content:
-            "La question passe-partout pour savoir ce que quelqu'un fait à l'instant. À l'oral, le い de います tombe très souvent : 何してますか、書いてます. Ce n'est pas du relâchement fautif, c'est la prononciation normale de la conversation. À l'écrit, gardez います.",
+            "La question passe-partout pour savoir ce que quelqu'un fait à l'instant. À l'oral, le い de います tombe très souvent : 何してますか、書いてます. Ce n'est pas du relâchement fautif, c'est la prononciation normale de la conversation. À l'écrit, garde います.",
         },
         {
           type: "text",
@@ -165,7 +165,7 @@ export const unit21: CourseUnit = {
           romanization: "Tanaka-san wa kekkon shite imasu. Toukyou ni sunde imasu.",
           translation: "M. Tanaka est marié. Il habite à Tokyo.",
           content:
-            "Deux verbes d'état, deux fois ています. 住む fonctionne pareil : 住んでいます = « il habite », alors que 住みます tout seul décrirait une installation à venir, pas le fait d'habiter quelque part. Retenez que 「東京に住みます」 en réponse à どこに住んでいますか est une faute nette, pas une nuance.",
+            "Deux verbes d'état, deux fois ています. 住む fonctionne pareil : 住んでいます = « il habite », alors que 住みます tout seul décrirait une installation à venir, pas le fait d'habiter quelque part. Retiens que 「東京に住みます」 en réponse à どこに住んでいますか est une faute nette, pas une nuance.",
         },
         {
           type: "comparison",

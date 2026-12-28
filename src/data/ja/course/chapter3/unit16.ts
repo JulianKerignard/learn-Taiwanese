@@ -18,7 +18,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Un restaurant japonais fonctionne avec deux répertoires de phrases qui ne se croisent presque jamais. Le personnel emploie le japonais commercial : des formules ultra-polies, longues, figées, que vous n'aurez jamais à produire. Le client, lui, s'en sort avec cinq ou six tournures courtes. Séparer clairement les deux listes est le vrai travail de cette unité : ce que vous devez comprendre à l'oreille, et ce que vous devez savoir dire.",
+            "Un restaurant japonais fonctionne avec deux répertoires de phrases qui ne se croisent presque jamais. Le personnel emploie le japonais commercial : des formules ultra-polies, longues, figées, que tu n'auras jamais à produire. Le client, lui, s'en sort avec cinq ou six tournures courtes. Séparer clairement les deux listes est le vrai travail de cette unité : ce que tu dois comprendre à l'oreille, et ce que tu dois savoir dire.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit16: CourseUnit = {
           romanization: "gochuumon wa okimari desu ka.",
           translation: "Avez-vous choisi ?",
           content:
-            "Littéralement « votre commande est-elle décidée ». Vous entendrez aussi la version tronquée ごちゅうもんは？ Deux réponses couvrent tous les cas : votre commande, ou まだです (pas encore) si vous avez besoin de temps.",
+            "Littéralement « votre commande est-elle décidée ». Tu entendras aussi la version tronquée ごちゅうもんは？ Deux réponses couvrent tous les cas : ta commande, ou まだです (pas encore) si tu as besoin de temps.",
         },
         {
           type: "example",
@@ -47,12 +47,12 @@ export const unit16: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne répondez pas いらっしゃいませ à un いらっしゃいませ. C'est une formule d'hôte, réservée à celui qui accueille. Un francophone qui la renvoie par politesse produit l'effet d'un client français répondant au serveur « bonjour, bienvenue chez nous ».",
+            "Ne réponds pas いらっしゃいませ à un いらっしゃいませ. C'est une formule d'hôte, réservée à celui qui accueille. Un francophone qui la renvoie par politesse produit l'effet d'un client français répondant au serveur « bonjour, bienvenue chez nous ».",
         },
         {
           type: "tip",
           content:
-            "Entraînez-vous à reconnaître ces trois formules sans les traduire. En salle elles sont débitées à toute vitesse et à moitié avalées : いらっしゃいませ s'entend souvent comme un simple « asshaimasé ». Le but n'est pas de les analyser, c'est de ne pas être surpris.",
+            "Entraîne-toi à reconnaître ces trois formules sans les traduire. En salle elles sont débitées à toute vitesse et à moitié avalées : いらっしゃいませ s'entend souvent comme un simple « asshaimasé ». Le but n'est pas de les analyser, c'est de ne pas être surpris.",
         },
       ],
     },
@@ -63,7 +63,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Commander tient dans un seul moule : [ce que je veux] + を + ください ou おねがいします. La particule を marque l'objet de la demande, comme elle marque l'objet d'un verbe. Aucun article, aucun genre, aucun pluriel à gérer : お茶をください suffit, sans avoir à dire « un thé ». Si vous voulez préciser une quantité, elle se glisse juste avant le verbe, mais ce n'est jamais obligatoire.",
+            "Commander tient dans un seul moule : [ce que je veux] + を + ください ou おねがいします. La particule を marque l'objet de la demande, comme elle marque l'objet d'un verbe. Aucun article, aucun genre, aucun pluriel à gérer : お茶をください suffit, sans avoir à dire « un thé ». Si tu veux préciser une quantité, elle se glisse juste avant le verbe, mais ce n'est jamais obligatoire.",
         },
         {
           type: "example",
@@ -92,7 +92,7 @@ export const unit16: CourseUnit = {
           romanization: "osusume wa nan desu ka.",
           translation: "Qu'est-ce que vous recommandez ?",
           content:
-            "La question qui change un repas, surtout dans un petit établissement où la carte n'a pas de photos. おすすめ vient du verbe « recommander ». Attendez-vous à une réponse rapide contenant un nom de plat que vous ne comprendrez pas : enchaînez avec じゃあ、それをおねがいします (alors, celui-là).",
+            "La question qui change un repas, surtout dans un petit établissement où la carte n'a pas de photos. おすすめ vient du verbe « recommander ». Attends-toi à une réponse rapide contenant un nom de plat que tu ne comprendras pas : enchaîne avec じゃあ、それをおねがいします (alors, celui-là).",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit16: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne traduisez pas « je voudrais » par ...がほしいです face au personnel. ほしい exprime un désir brut et sonne enfantin dans un échange commercial. Le japonais poli passe par ...をおねがいします ou ...をください, jamais par ほしい.",
+            "Ne traduis pas « je voudrais » par ...がほしいです face au personnel. ほしい exprime un désir brut et sonne enfantin dans un échange commercial. Le japonais poli passe par ...をおねがいします ou ...をください, jamais par ほしい.",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const unit16: CourseUnit = {
           romanization: "itadakimasu.",
           translation: "Je commence (litt. « je reçois »).",
           content:
-            "Prononcé juste avant la première bouchée, une seule fois par repas. Les mains jointes sont une variante fréquente, pas une obligation. La même formule sert quand on accepte quelque chose qu'on vous offre : un gâteau, un verre, un cadeau alimentaire.",
+            "Prononcé juste avant la première bouchée, une seule fois par repas. Les mains jointes sont une variante fréquente, pas une obligation. La même formule sert quand on accepte quelque chose qu'on t'offre : un gâteau, un verre, un cadeau alimentaire.",
         },
         {
           type: "example",
@@ -137,12 +137,12 @@ export const unit16: CourseUnit = {
         {
           type: "tip",
           content:
-            "Contrairement au « bon appétit » français, qui s'adresse aux autres, いただきます parle de vous : personne ne vous le souhaite, chacun le dit pour soi. C'est pourquoi on l'entend aussi prononcé à voix basse par quelqu'un qui mange seul.",
+            "Contrairement au « bon appétit » français, qui s'adresse aux autres, いただきます parle de toi : personne ne te le souhaite, chacun le dit pour soi. C'est pourquoi on l'entend aussi prononcé à voix basse par quelqu'un qui mange seul.",
         },
         {
           type: "warning",
           content:
-            "N'utilisez pas いただきます comme un « merci » général : hors du contexte de la nourriture ou d'une chose reçue, il ne veut rien dire. Et ce n'est jamais celui qui sert qui le prononce, toujours celui qui reçoit — si vous offrez un plat, vous ne dites pas いただきます.",
+            "N'utilise pas いただきます comme un « merci » général : hors du contexte de la nourriture ou d'une chose reçue, il ne veut rien dire. Et ce n'est jamais celui qui sert qui le prononce, toujours celui qui reçoit — si tu offres un plat, tu ne dis pas いただきます.",
         },
       ],
     },
@@ -153,32 +153,32 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Le pourboire n'existe pas, et ce n'est pas une simple habitude : laisser de l'argent sur la table met le personnel dans l'embarras, et on courra souvent après vous pour vous le rendre. Le service est inclus dans le prix affiché. La seule exception ressemblant à un supplément est l'おとおし des izakaya : une petite entrée non commandée, facturée quelques centaines de yens, qui tient lieu de couvert.",
+            "Le pourboire n'existe pas, et ce n'est pas une simple habitude : laisser de l'argent sur la table met le personnel dans l'embarras, et on courra souvent après toi pour te le rendre. Le service est inclus dans le prix affiché. La seule exception ressemblant à un supplément est l'おとおし des izakaya : une petite entrée non commandée, facturée quelques centaines de yens, qui tient lieu de couvert.",
         },
         {
           type: "text",
           content:
-            "Dès que vous êtes assis arrive l'おしぼり, une serviette roulée, chaude en hiver et glacée en été. Elle sert à se nettoyer les mains avant de manger. On la repose pliée à côté de son couvert et elle reste là tout le repas. S'essuyer le visage et la nuque avec est un geste de salaryman fatigué : toléré, mais pas élégant.",
+            "Dès que tu es assis arrive l'おしぼり, une serviette roulée, chaude en hiver et glacée en été. Elle sert à se nettoyer les mains avant de manger. On la repose pliée à côté de son couvert et elle reste là tout le repas. S'essuyer le visage et la nuque avec est un geste de salaryman fatigué : toléré, mais pas élégant.",
         },
         {
           type: "text",
           content:
-            "L'eau et le thé sont gratuits et resservis sans supplément. On ne commande pas de bouteille d'eau : elle arrive d'office, souvent glacée, parfois sous forme de thé d'orge en été. Si votre verre est vide, un すみません、お水おねがいします règle la question en trois secondes.",
+            "L'eau et le thé sont gratuits et resservis sans supplément. On ne commande pas de bouteille d'eau : elle arrive d'office, souvent glacée, parfois sous forme de thé d'orge en été. Si ton verre est vide, un すみません、お水おねがいします règle la question en trois secondes.",
         },
         {
           type: "text",
           content:
-            "Le règlement se fait presque toujours à la caisse, près de l'entrée, et non à table. Le serveur laisse une addition papier sur votre table, souvent retournée face contre nappe : c'est elle que vous emportez à la caisse en sortant. À la caisse, l'argent se pose sur le petit plateau prévu, on ne le tend pas dans la main.",
+            "Le règlement se fait presque toujours à la caisse, près de l'entrée, et non à table. Le serveur laisse une addition papier sur ta table, souvent retournée face contre nappe : c'est elle que tu emportes à la caisse en sortant. À la caisse, l'argent se pose sur le petit plateau prévu, on ne le tend pas dans la main.",
         },
         {
           type: "tip",
           content:
-            "Dans beaucoup de boutiques de ramen ou de gyūdon, on paie AVANT de manger, à un distributeur de tickets près de la porte (しょっけん, le ticket-repas). Vous choisissez sur les boutons, vous récupérez le ticket, vous le posez sur le comptoir. Aucun mot n'est nécessaire : c'est le mode d'emploi le plus simple du Japon.",
+            "Dans beaucoup de boutiques de ramen ou de gyūdon, on paie AVANT de manger, à un distributeur de tickets près de la porte (しょっけん, le ticket-repas). Tu choisis sur les boutons, tu récupères le ticket, tu le poses sur le comptoir. Aucun mot n'est nécessaire : c'est le mode d'emploi le plus simple du Japon.",
         },
         {
           type: "warning",
           content:
-            "N'attendez pas qu'on vienne encaisser à table : dans la grande majorité des restaurants, personne ne viendra. Un francophone peut rester assis dix minutes à guetter le serveur alors que tout le monde attend qu'il se lève. Levez-vous, prenez l'addition, allez à la caisse.",
+            "N'attends pas qu'on vienne encaisser à table : dans la grande majorité des restaurants, personne ne viendra. Un francophone peut rester assis dix minutes à guetter le serveur alors que tout le monde attend qu'il se lève. Lève-toi, prends l'addition, va à la caisse.",
         },
       ],
     },
@@ -196,7 +196,7 @@ export const unit16: CourseUnit = {
         note: "Aucune réponse verbale attendue : un hochement de tête, et tu suis.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、おすすめは何ですか。",
         romanization: "sumimasen, osusume wa nan desu ka.",
         french: "Excusez-moi, qu'est-ce que vous recommandez ?",
@@ -209,7 +209,7 @@ export const unit16: CourseUnit = {
         note: "Un 定食 comprend le plat, le riz, la soupe et des légumes marinés, pour un prix unique.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "じゃあ、それをおねがいします。お茶もおねがいします。",
         romanization: "jaa, sore o onegai shimasu. ocha mo onegai shimasu.",
         french: "Alors je prendrai celui-là. Et un thé aussi, s'il vous plaît.",
@@ -222,7 +222,7 @@ export const unit16: CourseUnit = {
         french: "Un instant, je vous prie.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "ごちそうさまでした。おかいけいおねがいします。",
         romanization: "gochisousama deshita. okaikei onegai shimasu.",
         french: "C'était un régal. L'addition, s'il vous plaît.",
@@ -474,12 +474,12 @@ export const unit16: CourseUnit = {
       id: "unit-16-ex8",
       type: "comprehension",
       question: "Tu as fini de manger dans un restaurant de quartier. Que fais-tu ?",
-      correctAnswer: "Vous emportez l'addition à la caisse près de l'entrée et vous réglez là, sans pourboire",
+      correctAnswer: "Tu emportes l'addition à la caisse près de l'entrée et tu règles là, sans pourboire",
       options: [
-        "Vous emportez l'addition à la caisse près de l'entrée et vous réglez là, sans pourboire",
-        "Vous appelez le serveur pour régler directement à table",
-        "Vous laissez un pourboire de 10 % sur la table",
-        "Vous laissez la monnaie du rendu comme pourboire",
+        "Tu emportes l'addition à la caisse près de l'entrée et tu règles là, sans pourboire",
+        "Tu appelles le serveur pour régler directement à table",
+        "Tu laisses un pourboire de 10 % sur la table",
+        "Tu laisses la monnaie du rendu comme pourboire",
       ],
       hint: "Personne ne viendra encaisser à table, et le service est déjà inclus.",
     },

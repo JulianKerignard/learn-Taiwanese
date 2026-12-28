@@ -26,7 +26,7 @@ export const unit07: CourseUnit = {
           romanization: "gakkou",
           translation: "l'école",
           content:
-            "Quatre mores : が・っ・こ・う. Le っ est une more silencieuse, un temps plein pendant lequel la bouche reste fermée sur le k. Un francophone dit spontanément « ga-KO » en deux temps : il perd la moitié du mot. Comptez quatre battements égaux, dont un vide.",
+            "Quatre mores : が・っ・こ・う. Le っ est une more silencieuse, un temps plein pendant lequel la bouche reste fermée sur le k. Un francophone dit spontanément « ga-KO » en deux temps : il perd la moitié du mot. Compte quatre battements égaux, dont un vide.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit07: CourseUnit = {
           romanization: "toukyou",
           translation: "Tokyo",
           content:
-            "Quatre mores : と・う・きょ・う. Le nom français « Tokyo » n'en garde que trois syllabes et supprime les deux allongements. Prononcez to-o-kyo-o, quatre temps rigoureusement égaux : c'est le mot où l'erreur francophone s'entend le plus vite.",
+            "Quatre mores : と・う・きょ・う. Le nom français « Tokyo » n'en garde que trois syllabes et supprime les deux allongements. Prononce to-o-kyo-o, quatre temps rigoureusement égaux : c'est le mot où l'erreur francophone s'entend le plus vite.",
         },
         {
           type: "text",
@@ -60,7 +60,7 @@ export const unit07: CourseUnit = {
         {
           type: "tip",
           content:
-            "Méthode concrète : tapez du doigt une fois par more en prononçant, à vitesse lente et régulière. がっこう donne quatre coups, きょう deux, しんぶん quatre, きって trois. Quelques minutes par jour suffisent pour installer le réflexe, et il conditionne tout le reste de votre prononciation.",
+            "Méthode concrète : tape du doigt une fois par more en prononçant, à vitesse lente et régulière. がっこう donne quatre coups, きょう deux, しんぶん quatre, きって trois. Quelques minutes par jour suffisent pour installer le réflexe, et il conditionne tout le reste de ta prononciation.",
         },
       ],
     },
@@ -108,12 +108,12 @@ export const unit07: CourseUnit = {
           romanization: "hana",
           translation: "la fleur",
           content:
-            "Odaka : ha bas, NA haut, et la chute tombe sur ce qui suit le mot. Isolé, はな (la fleur) sonne exactement comme un mot heiban ; ajoutez une particule et la différence apparaît : はなが descend sur が. C'est pour cela qu'un mot s'apprend avec sa particule collée.",
+            "Odaka : ha bas, NA haut, et la chute tombe sur ce qui suit le mot. Isolé, はな (la fleur) sonne exactement comme un mot heiban ; ajoute une particule et la différence apparaît : はなが descend sur が. C'est pour cela qu'un mot s'apprend avec sa particule collée.",
         },
         {
           type: "tip",
           content:
-            "N'essayez pas de chanter des intervalles : il n'y a que deux niveaux, haut et bas, et l'écart est faible. Le meilleur exercice consiste à écouter un mot, à le fredonner sur deux notes seulement, puis à replacer les consonnes et les voyelles par-dessus.",
+            "N'essaie pas de chanter des intervalles : il n'y a que deux niveaux, haut et bas, et l'écart est faible. Le meilleur exercice consiste à écouter un mot, à le fredonner sur deux notes seulement, puis à replacer les consonnes et les voyelles par-dessus.",
         },
       ],
     },
@@ -145,22 +145,22 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Ce qui précède décrit le japonais standard, celui de Tokyo, des dictionnaires et des médias nationaux. D'autres régions ont leurs propres schémas : dans la région d'Osaka et de Kyoto, beaucoup de mots portent une courbe différente, parfois inversée par rapport à Tokyo. Ce n'est pas un problème pour un apprenant : apprenez le standard, il est compris partout, et l'oreille s'adaptera d'elle-même sur place.",
+            "Ce qui précède décrit le japonais standard, celui de Tokyo, des dictionnaires et des médias nationaux. D'autres régions ont leurs propres schémas : dans la région d'Osaka et de Kyoto, beaucoup de mots portent une courbe différente, parfois inversée par rapport à Tokyo. Ce n'est pas un problème pour un apprenant : apprends le standard, il est compris partout, et l'oreille s'adaptera d'elle-même sur place.",
         },
         {
           type: "text",
           content:
-            "Pour l'entraînement à l'écoute, l'application dispose d'une page dédiée : /accent. Vous y écoutez des mots isolés et des paires minimales, et vous devez identifier où tombe la chute. Deux ou trois minutes par session valent mieux qu'une longue séance mensuelle — c'est une compétence perceptive, elle se construit par répétition courte et régulière.",
+            "Pour l'entraînement à l'écoute, l'application dispose d'une page dédiée : /accent. Tu y écoutes des mots isolés et des paires minimales, et tu dois identifier où tombe la chute. Deux ou trois minutes par session valent mieux qu'une longue séance mensuelle — c'est une compétence perceptive, elle se construit par répétition courte et régulière.",
         },
         {
           type: "warning",
           content:
-            "Ne laissez pas la hauteur vous paralyser. Une chute mal placée passe presque toujours inaperçue ou se corrige par le contexte ; une more escamotée, elle, rend le mot méconnaissable. Si vous devez choisir où porter votre effort, travaillez d'abord la longueur et le nombre de mores, la hauteur ensuite.",
+            "Ne laisse pas la hauteur te paralyser. Une chute mal placée passe presque toujours inaperçue ou se corrige par le contexte ; une more escamotée, elle, rend le mot méconnaissable. Si tu dois choisir où porter ton effort, travaille d'abord la longueur et le nombre de mores, la hauteur ensuite.",
         },
         {
           type: "tip",
           content:
-            "Enregistrez-vous en disant あめ dans les deux schémas, puis réécoutez-vous le lendemain sans regarder vos notes : si vous ne distinguez pas vos deux versions, c'est la production qui manque, pas l'oreille. C'est le test le plus honnête et le plus rapide.",
+            "Enregistre-toi en disant あめ dans les deux schémas, puis réécoute-toi le lendemain sans regarder tes notes : si tu ne distingues pas tes deux versions, c'est la production qui manque, pas l'oreille. C'est le test le plus honnête et le plus rapide.",
         },
       ],
     },
@@ -187,17 +187,17 @@ export const unit07: CourseUnit = {
           romanization: "sakana ga",
           translation: "le poisson (suivi de la particule が)",
           content:
-            "さかな est heiban : la voix monte après la première more et le が reste en haut, sans jamais retomber. Comparez directement avec いぬが : même particule, deux comportements opposés. C'est l'exercice qui fixe la différence odaka / heiban.",
+            "さかな est heiban : la voix monte après la première more et le が reste en haut, sans jamais retomber. Compare directement avec いぬが : même particule, deux comportements opposés. C'est l'exercice qui fixe la différence odaka / heiban.",
         },
         {
           type: "text",
           content:
-            "Conséquence pratique : apprenez des blocs, pas des mots nus. Un nom mémorisé avec sa particule, une expression apprise d'un seul tenant, portent avec eux leur rythme et leur courbe de hauteur. C'est aussi ainsi que les enfants japonais les acquièrent, et c'est ce qui donne à un apprenant l'impression soudaine de « sonner » juste.",
+            "Conséquence pratique : apprends des blocs, pas des mots nus. Un nom mémorisé avec sa particule, une expression apprise d'un seul tenant, portent avec eux leur rythme et leur courbe de hauteur. C'est aussi ainsi que les enfants japonais les acquièrent, et c'est ce qui donne à un apprenant l'impression soudaine de « sonner » juste.",
         },
         {
           type: "tip",
           content:
-            "Le shadowing est la méthode la plus efficace à ce stade : lancez un enregistrement court et répétez par-dessus avec un demi-mot de retard, sans regarder le texte. Vous copiez alors la durée des mores et la courbe de hauteur ensemble, au lieu de les analyser séparément.",
+            "Le shadowing est la méthode la plus efficace à ce stade : lance un enregistrement court et répète par-dessus avec un demi-mot de retard, sans regarder le texte. Tu copies alors la durée des mores et la courbe de hauteur ensemble, au lieu de les analyser séparément.",
         },
       ],
     },
@@ -208,7 +208,7 @@ export const unit07: CourseUnit = {
       "Au comptoir d'un petit restaurant, un jour de pluie. Deux mots de ce court échange ne se distinguent de leurs homophones que par la hauteur.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "きょうはあめですね。",
         romanization: "kyou wa ame desu ne.",
         french: "Il pleut, aujourd'hui.",
@@ -222,7 +222,7 @@ export const unit07: CourseUnit = {
         note: "Réponse de connivence passe-partout : elle valide ce que vient de dire l'autre sans rien ajouter.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "はし、おねがいします。",
         romanization: "hashi, onegai shimasu.",
         french: "Des baguettes, s'il vous plaît.",

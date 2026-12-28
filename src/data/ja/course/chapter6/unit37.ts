@@ -26,7 +26,7 @@ export const unit37: CourseUnit = {
           romanization: "nihon no jinkou wa genshou shite iru.",
           translation: "La population du Japon diminue.",
           content:
-            "Le verbe reste à la forme neutre : 減少している, et non 減少しています. Ce n'est pas de la familiarité — c'est la neutralité. Notez aussi que l'écrit n'abrège jamais ている en てる : 「減少してる」 appartient exclusivement à l'oral.",
+            "Le verbe reste à la forme neutre : 減少している, et non 減少しています. Ce n'est pas de la familiarité — c'est la neutralité. Note aussi que l'écrit n'abrège jamais ている en てる : 「減少してる」 appartient exclusivement à l'oral.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit37: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne mélangez jamais les deux styles dans un même texte. Un paragraphe en です・ます suivi d'un paragraphe en である est l'erreur la plus visible dans les devoirs d'étudiants étrangers, et elle est sanctionnée avant même le contenu. Décidez du style à la première phrase et tenez-le jusqu'au point final.",
+            "Ne mélange jamais les deux styles dans un même texte. Un paragraphe en です・ます suivi d'un paragraphe en である est l'erreur la plus visible dans les devoirs d'étudiants étrangers, et elle est sanctionnée avant même le contenu. Décide du style à la première phrase et tiens-le jusqu'au point final.",
         },
         {
           type: "comparison",
@@ -54,7 +54,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Test rapide avant de rendre un texte : lisez-le à voix haute. Si une phrase sonne comme quelque chose que vous diriez à un ami, elle est probablement trop orale. Si elle sonne comme un présentateur du journal télévisé, vous êtes dans le bon registre.",
+            "Test rapide avant de rendre un texte : lis-le à voix haute. Si une phrase sonne comme quelque chose que tu dirais à un ami, elle est probablement trop orale. Si elle sonne comme un présentateur du journal télévisé, tu es dans le bon registre.",
         },
       ],
     },
@@ -65,7 +65,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Un texte japonais formel articule ses idées avec un jeu de conjonctions fermé, six mots pour l'essentiel. Chacune a un double oral que vous connaissez déjà, et l'employer à l'écrit trahit immédiatement le niveau. Ces mots ouvrent la phrase et sont suivis d'une virgule 、 — jamais placés au milieu comme le « mais » français.",
+            "Un texte japonais formel articule ses idées avec un jeu de conjonctions fermé, six mots pour l'essentiel. Chacune a un double oral que tu connais déjà, et l'employer à l'écrit trahit immédiatement le niveau. Ces mots ouvrent la phrase et sont suivis d'une virgule 、 — jamais placés au milieu comme le « mais » français.",
         },
         {
           type: "example",
@@ -73,7 +73,7 @@ export const unit37: CourseUnit = {
           romanization: "chousa o okonatta. shikashi, gen'in wa wakaranakatta.",
           translation: "Une enquête a été menée. Cependant, la cause n'a pas été identifiée.",
           content:
-            "しかし est le でも de l'écrit. Il annonce presque toujours ce qui compte vraiment pour l'auteur : dans un texte long, la thèse se trouve neuf fois sur dix juste après un しかし. Repérez-les avant même de lire le reste.",
+            "しかし est le でも de l'écrit. Il annonce presque toujours ce qui compte vraiment pour l'auteur : dans un texte long, la thèse se trouve neuf fois sur dix juste après un しかし. Repère-les avant même de lire le reste.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit37: CourseUnit = {
           translation:
             "Le tarif est élevé. Par ailleurs, les démarches sont compliquées. Qui plus est, cela prend du temps.",
           content:
-            "また ajoute un élément de même rang, à plat, comme un deuxième point d'une liste : c'est le それに de l'oral. さらに ajoute en renchérissant — l'argument suivant pèse plus lourd que le précédent. Les confondre n'est pas une faute de grammaire, mais fait perdre la hiérarchie que vous vouliez donner.",
+            "また ajoute un élément de même rang, à plat, comme un deuxième point d'une liste : c'est le それに de l'oral. さらに ajoute en renchérissant — l'argument suivant pèse plus lourd que le précédent. Les confondre n'est pas une faute de grammaire, mais fait perdre la hiérarchie que tu voulais donner.",
         },
         {
           type: "example",
@@ -91,7 +91,7 @@ export const unit37: CourseUnit = {
           translation:
             "Le nombre de participants diminue. Par conséquent, une édition l'an prochain paraît difficile.",
           content:
-            "したがって est le だから de l'écrit, mais plus contraignant : il annonce une conséquence logique tirée de ce qui précède, pas une simple suite d'événements. Ne l'employez que si la phrase d'avant sert vraiment de prémisse.",
+            "したがって est le だから de l'écrit, mais plus contraignant : il annonce une conséquence logique tirée de ce qui précède, pas une simple suite d'événements. Ne l'emploie que si la phrase d'avant sert vraiment de prémisse.",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "なお sert à ajouter une remarque secondaire, en marge du propos principal, et se place le plus souvent à la fin d'un texte ou d'une section : 「なお、会場は変更になった」 (« à noter que le lieu a changé »). Vous le verrez en bas des annonces officielles et des courriels administratifs.",
+            "なお sert à ajouter une remarque secondaire, en marge du propos principal, et se place le plus souvent à la fin d'un texte ou d'une section : 「なお、会場は変更になった」 (« à noter que le lieu a changé »). Tu le verras en bas des annonces officielles et des courriels administratifs.",
         },
         {
           type: "comparison",
@@ -137,7 +137,7 @@ export const unit37: CourseUnit = {
           romanization: "densha wa kuji ni touchaku suru. / densha wa kuji ni tsuku.",
           translation: "Le train arrive à neuf heures. / Le train arrive à neuf heures.",
           content:
-            "Vous entendrez 到着 dans les annonces de gare et le lirez sur les panneaux, mais un ami vous dira 着く. Écouter les annonces des transports est d'ailleurs le meilleur entraînement gratuit à ce lexique : il y est concentré et répété.",
+            "Tu entendras 到着 dans les annonces de gare et le liras sur les panneaux, mais un ami te dira 着く. Écouter les annonces des transports est d'ailleurs le meilleur entraînement gratuit à ce lexique : il y est concentré et répété.",
         },
         {
           type: "text",
@@ -152,7 +152,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Apprenez ces mots par paires, jamais isolément, et notez pour chacun le contexte où vous l'avez rencontré. La fiche 「増加する（新聞）／増える（会話）」 vaut dix fois la fiche 「増加する = augmenter」, parce qu'elle enregistre l'information qui vous manquera au moment de choisir.",
+            "Apprends ces mots par paires, jamais isolément, et note pour chacun le contexte où tu l'as rencontré. La fiche 「増加する（新聞）／増える（会話）」 vaut dix fois la fiche 「増加する = augmenter」, parce qu'elle enregistre l'information qui te manquera au moment de choisir.",
         },
       ],
     },
@@ -163,7 +163,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Face à un texte informatif, le réflexe du débutant est de partir du premier mot et d'avancer en butant sur chaque inconnu. C'est la méthode la plus lente et la plus décourageante. Procédez en trois passes : d'abord repérer les connecteurs et les entourer, ensuite lire la première et la dernière phrase de chaque 段落, enfin seulement lire en continu. Après la première passe vous savez déjà si le texte oppose, énumère ou conclut.",
+            "Face à un texte informatif, le réflexe du débutant est de partir du premier mot et d'avancer en butant sur chaque inconnu. C'est la méthode la plus lente et la plus décourageante. Procède en trois passes : d'abord repérer les connecteurs et les entourer, ensuite lire la première et la dernière phrase de chaque 段落, enfin seulement lire en continu. Après la première passe tu sais déjà si le texte oppose, énumère ou conclut.",
         },
         {
           type: "example",
@@ -179,22 +179,22 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette lecture par la structure fonctionne parce que le japonais écrit place le verbe en fin de phrase et la conclusion en fin de paragraphe. La position d'un mot vous renseigne donc autant que le mot lui-même. と考えられる、と思われる、〜だろう en fin de phrase signalent une hypothèse de l'auteur ; une phrase sans ces marques est présentée comme un fait.",
+            "Cette lecture par la structure fonctionne parce que le japonais écrit place le verbe en fin de phrase et la conclusion en fin de paragraphe. La position d'un mot te renseigne donc autant que le mot lui-même. と考えられる、と思われる、〜だろう en fin de phrase signalent une hypothèse de l'auteur ; une phrase sans ces marques est présentée comme un fait.",
         },
         {
           type: "tip",
           content:
-            "Entraînement concret et gratuit : NHK NEWS WEB EASY publie des articles réécrits avec des kanji annotés, et le site principal de NHK publie les mêmes informations en japonais normal. Lisez la version facile d'abord, puis la version normale : vous verrez apparaître, article après article, les mêmes connecteurs et les mêmes verbes en 〜する.",
+            "Entraînement concret et gratuit : NHK NEWS WEB EASY publie des articles réécrits avec des kanji annotés, et le site principal de NHK publie les mêmes informations en japonais normal. Lis la version facile d'abord, puis la version normale : tu verras apparaître, article après article, les mêmes connecteurs et les mêmes verbes en 〜する.",
         },
         {
           type: "warning",
           content:
-            "Ne cherchez pas chaque mot inconnu dans le dictionnaire à la première lecture : vous perdez le fil et la mémorisation est mauvaise. Devinez d'abord par les kanji et par la position dans la phrase, terminez le paragraphe, puis vérifiez trois mots au maximum. Ce que vous avez tenté de deviner se retient bien mieux que ce qu'on vous a donné.",
+            "Ne cherche pas chaque mot inconnu dans le dictionnaire à la première lecture : tu perds le fil et la mémorisation est mauvaise. Devine d'abord par les kanji et par la position dans la phrase, termine le paragraphe, puis vérifie trois mots au maximum. Ce que tu as tenté de deviner se retient bien mieux que ce qu'on t'a donné.",
         },
         {
           type: "text",
           content:
-            "Exercice de production, à faire une fois par semaine : prenez un message que vous avez écrit à un ami japonais et réécrivez-le en style である. Vous devrez remplacer les contractions, changer でも en しかし, transformer les verbes courants en composés sino-japonais et supprimer les particules finales ね et よ. Le texte obtenu sera plus court que l'original — c'est le signe que vous avez réussi.",
+            "Exercice de production, à faire une fois par semaine : prends un message que tu as écrit à un ami japonais et réécris-le en style である. Tu devras remplacer les contractions, changer でも en しかし, transformer les verbes courants en composés sino-japonais et supprimer les particules finales ね et よ. Le texte obtenu sera plus court que l'original — c'est le signe que tu as réussi.",
         },
       ],
     },
@@ -261,7 +261,7 @@ export const unit37: CourseUnit = {
     "On ne mélange jamais les deux styles dans un même texte : le style se décide à la première phrase et se tient jusqu'au point final.",
     "Six connecteurs suffisent à l'écrit, chacun avec son double oral : しかし (でも), したがって (だから), また (それに), さらに qui renchérit, 一方 qui met deux éléments en balance, なお qui ajoute une remarque secondaire.",
     "À l'écrit, le composé sino-japonais en 〜する remplace le verbe courant : 増加する pour 増える, 到着する pour 着く, 購入する pour 買う. Employé à l'oral, il rend le propos raide et administratif.",
-    "Pour lire vite, repérez d'abord les connecteurs : ils donnent le squelette du texte — constat, contraste, conclusion — avant que vous ayez compris chaque mot.",
+    "Pour lire vite, repère d'abord les connecteurs : ils donnent le squelette du texte — constat, contraste, conclusion — avant que tu aies compris chaque mot.",
   ],
 
   vocabulary: [

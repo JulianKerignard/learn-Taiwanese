@@ -9,12 +9,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Si vous êtes francophone et que vous envisagez d'apprendre le chinois mandarin, vous avez probablement entendu toutes sortes de mises en garde : « C'est la langue la plus difficile du monde », « Il faut des années avant de pouvoir lire un journal », « Les tons sont impossibles à maîtriser ». Oubliez tout cela. Le chinois est différent du français, certes, mais « différent » ne veut pas dire « plus difficile ». En réalité, le mandarin possède une grammaire d'une simplicité déconcertante comparée au français, à l'allemand ou même à l'anglais. Pas de conjugaison. Pas de genre grammatical. Pas de pluriel à marquer. Pas de déclinaisons. Le verbe ne change jamais de forme, quel que soit le sujet, le temps ou le mode. Là où le français vous impose « je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent », le chinois vous offre un seul et unique mot : 吃 (chī). Hier, aujourd'hui, demain — c'est toujours 吃. Le contexte et quelques particules temporelles font le reste.",
+          "Si tu es francophone et que tu envisages d'apprendre le chinois mandarin, tu as probablement entendu toutes sortes de mises en garde : « C'est la langue la plus difficile du monde », « Il faut des années avant de pouvoir lire un journal », « Les tons sont impossibles à maîtriser ». Oublie tout cela. Le chinois est différent du français, certes, mais « différent » ne veut pas dire « plus difficile ». En réalité, le mandarin possède une grammaire d'une simplicité déconcertante comparée au français, à l'allemand ou même à l'anglais. Pas de conjugaison. Pas de genre grammatical. Pas de pluriel à marquer. Pas de déclinaisons. Le verbe ne change jamais de forme, quel que soit le sujet, le temps ou le mode. Là où le français t'impose « je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent », le chinois t'offre un seul et unique mot : 吃 (chī). Hier, aujourd'hui, demain — c'est toujours 吃. Le contexte et quelques particules temporelles font le reste.",
       },
       {
         type: "text",
         content:
-          "L'ordre des mots en chinois est fondamentalement le même qu'en français : Sujet - Verbe - Objet (SVO). « Je mange du riz » se dit 我吃飯 (wǒ chī fàn), littéralement « je mange riz ». Pas besoin de réapprendre une structure de phrase complètement étrangère. Si vous parlez français, vous avez déjà l'intuition de la syntaxe chinoise de base. C'est un avantage considérable que les francophones sous-estiment souvent.",
+          "L'ordre des mots en chinois est fondamentalement le même qu'en français : Sujet - Verbe - Objet (SVO). « Je mange du riz » se dit 我吃飯 (wǒ chī fàn), littéralement « je mange riz ». Pas besoin de réapprendre une structure de phrase complètement étrangère. Si tu parles français, tu as déjà l'intuition de la syntaxe chinoise de base. C'est un avantage considérable que les francophones sous-estiment souvent.",
       },
       {
         type: "example",
@@ -26,7 +26,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Cette logique compositionnelle est omniprésente : 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) — un « véhicule à feu ». Une fois que vous comprenez cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
+          "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Cette logique compositionnelle est omniprésente : 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) — un « véhicule à feu ». Une fois que tu comprends cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
       },
       {
         type: "example",
@@ -57,17 +57,17 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Deuxième bonne nouvelle : les caractères suivent une logique. Ce ne sont pas des dessins aléatoires. Les radicaux (composants récurrents) vous donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus vous en apprenez, plus les suivants deviennent faciles.",
+          "Deuxième bonne nouvelle : les caractères suivent une logique. Ce ne sont pas des dessins aléatoires. Les radicaux (composants récurrents) te donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus tu en apprends, plus les suivants deviennent faciles.",
       },
       {
         type: "text",
         content:
-          "Troisième bonne nouvelle — et elle est de taille si vous venez à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si votre prononciation est approximative, même si vos tons sont bancals, les gens feront l'effort de vous comprendre, vous encourageront, et se montreront souvent émus que vous fassiez l'effort d'apprendre leur langue. Ce n'est pas partout le cas dans le monde, et c'est un atout immense pour votre apprentissage. À Taïwan, vous n'avez pas peur de vous tromper — on vous félicite d'essayer.",
+          "Troisième bonne nouvelle — et elle est de taille si tu viens à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si ta prononciation est approximative, même si tes tons sont bancals, les gens feront l'effort de te comprendre, t'encourageront, et se montreront souvent émus que tu fasses l'effort d'apprendre leur langue. Ce n'est pas partout le cas dans le monde, et c'est un atout immense pour ton apprentissage. À Taïwan, tu n'as pas peur de te tromper — on te félicite d'essayer.",
       },
       {
         type: "warning",
         content:
-          "Ne vous laissez pas décourager par les personnes qui vous répondent en anglais quand vous essayez de parler chinois. Ce n'est pas parce que votre chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou vous faciliter la vie. Insistez poliment en chinois : c'est la meilleure façon de progresser.",
+          "Ne te laisse pas décourager par les personnes qui te répondent en anglais quand tu essaies de parler chinois. Ce n'est pas parce que ton chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou te faciliter la vie. Insiste poliment en chinois : c'est la meilleure façon de progresser.",
       },
     ],
   },
@@ -135,12 +135,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "L'étymologie visuelle des caractères est fascinante et aide énormément à la mémorisation. Le caractère 木 (mù) représente un arbre, avec le tronc et les branches. Mettez deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». Le caractère 口 (kǒu) dessine une bouche ouverte. Placez-le sous un toit 宀 et vous obtenez... non, pas « parler à la maison » mais quelque chose de plus subtil. La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité) — une femme à la maison symbolisait la stabilité dans la Chine ancienne. Deux femmes 女女 ensemble formaient jadis le caractère pour « dispute » (historiquement un stéréotype sexiste, certes, mais mémorable). Ces histoires, même quand elles sont simplifiées ou romancées, sont des outils mnémotechniques puissants.",
+          "L'étymologie visuelle des caractères est fascinante et aide énormément à la mémorisation. Le caractère 木 (mù) représente un arbre, avec le tronc et les branches. Mets deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». Le caractère 口 (kǒu) dessine une bouche ouverte. Place-le sous un toit 宀 et tu obtiens... non, pas « parler à la maison » mais quelque chose de plus subtil. La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité) — une femme à la maison symbolisait la stabilité dans la Chine ancienne. Deux femmes 女女 ensemble formaient jadis le caractère pour « dispute » (historiquement un stéréotype sexiste, certes, mais mémorable). Ces histoires, même quand elles sont simplifiées ou romancées, sont des outils mnémotechniques puissants.",
       },
       {
         type: "comparison",
         content:
-          "Évolution des pictogrammes : le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes, une crinière et une queue. Au fil des millénaires, il s'est stylisé jusqu'à sa forme actuelle. De même, 魚 (yú, poisson) montrait clairement un poisson avec sa tête, son corps et sa queue. Connaître ces origines transforme l'apprentissage des caractères : au lieu de mémoriser des traits abstraits, vous voyez des images.",
+          "Évolution des pictogrammes : le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes, une crinière et une queue. Au fil des millénaires, il s'est stylisé jusqu'à sa forme actuelle. De même, 魚 (yú, poisson) montrait clairement un poisson avec sa tête, son corps et sa queue. Connaître ces origines transforme l'apprentissage des caractères : au lieu de mémoriser des traits abstraits, tu vois des images.",
       },
     ],
   },
@@ -151,12 +151,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le mandarin est une langue tonale. Cela signifie que la hauteur et la direction de votre voix quand vous prononcez une syllabe changent le sens du mot. Le français utilise aussi l'intonation — vous montez la voix pour poser une question, par exemple — mais cette intonation n'est jamais distinctive : « table » reste « table » que vous le disiez sur un ton montant ou descendant. En mandarin, la même syllabe « ma » prononcée avec quatre hauteurs de voix différentes donne quatre mots complètement différents. Ce concept est déroutant au début, mais il est absolument fondamental. Ne faites pas l'erreur de négliger les tons en vous disant « on me comprendra quand même grâce au contexte ». Les Taïwanais sont patients, mais si vous dites mǎ (cheval) au lieu de mā (maman), la confusion peut être réelle — et parfois comique.",
+          "Le mandarin est une langue tonale. Cela signifie que la hauteur et la direction de ta voix quand tu prononces une syllabe changent le sens du mot. Le français utilise aussi l'intonation — tu montes la voix pour poser une question, par exemple — mais cette intonation n'est jamais distinctive : « table » reste « table » que tu le disais sur un ton montant ou descendant. En mandarin, la même syllabe « ma » prononcée avec quatre hauteurs de voix différentes donne quatre mots complètement différents. Ce concept est déroutant au début, mais il est absolument fondamental. Ne fais pas l'erreur de négliger les tons en te disant « on me comprendra quand même grâce au contexte ». Les Taïwanais sont patients, mais si tu dis mǎ (cheval) au lieu de mā (maman), la confusion peut être réelle — et parfois comique.",
       },
       {
         type: "text",
         content:
-          "Le premier ton (陰平, yīnpíng) est haut et plat. Imaginez que vous chantez une note et que vous la tenez, ni trop haute ni trop basse — juste soutenue et stable. En notation, il est marqué par un trait horizontal au-dessus de la voyelle : ā. Physiquement, votre voix reste à la même hauteur du début à la fin de la syllabe, comme si vous chantonniez « laaaa » sur une seule note. C'est le ton le plus « facile » à comprendre conceptuellement, mais les francophones ont tendance à le laisser descendre à la fin. Restez bien haut et stable.",
+          "Le premier ton (陰平, yīnpíng) est haut et plat. Imagine que tu chantes une note et que tu la tiens, ni trop haute ni trop basse — juste soutenue et stable. En notation, il est marqué par un trait horizontal au-dessus de la voyelle : ā. Physiquement, ta voix reste à la même hauteur du début à la fin de la syllabe, comme si tu chantonnais « laaaa » sur une seule note. C'est le ton le plus « facile » à comprendre conceptuellement, mais les francophones ont tendance à le laisser descendre à la fin. Reste bien haut et stable.",
       },
       {
         type: "example",
@@ -168,7 +168,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le deuxième ton (陽平, yángpíng) est montant. Votre voix part du milieu et monte vers le haut, comme quand vous dites « Hein ?! » avec surprise, ou « Quoi ?! » avec étonnement. En notation : á. C'est le ton de l'interrogation en français, sauf qu'ici il ne marque pas une question — il fait partie intégrante du mot. Si quelqu'un frappe à votre porte et que vous dites « Oui ? » avec cette intonation montante, vous avez le ton 2. Les francophones maîtrisent généralement ce ton assez vite car l'intonation interrogative leur est familière.",
+          "Le deuxième ton (陽平, yángpíng) est montant. Ta voix part du milieu et monte vers le haut, comme quand tu dis « Hein ?! » avec surprise, ou « Quoi ?! » avec étonnement. En notation : á. C'est le ton de l'interrogation en français, sauf qu'ici il ne marque pas une question — il fait partie intégrante du mot. Si quelqu'un frappe à ta porte et que tu dis « Oui ? » avec cette intonation montante, tu as le ton 2. Les francophones maîtrisent généralement ce ton assez vite car l'intonation interrogative leur est familière.",
       },
       {
         type: "example",
@@ -180,7 +180,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le troisième ton (上聲, shǎngshēng) est le plus complexe. Théoriquement, il descend puis remonte, formant une sorte de cuvette. En pratique, quand il est suivi d'un autre ton, il ne remonte souvent pas — il reste bas et creux. La meilleure description : c'est le son « mmmh... » que vous faites quand vous réfléchissez en baissant la voix, avec cette vibration légèrement grinçante dans la gorge. En notation : ǎ. Votre voix descend vers le grave et traîne un peu. C'est le ton le plus difficile pour les francophones car il nécessite d'aller chercher dans les graves et d'ajouter cette qualité « creaky voice » (voix craquée) qui n'existe pas naturellement en français.",
+          "Le troisième ton (上聲, shǎngshēng) est le plus complexe. Théoriquement, il descend puis remonte, formant une sorte de cuvette. En pratique, quand il est suivi d'un autre ton, il ne remonte souvent pas — il reste bas et creux. La meilleure description : c'est le son « mmmh... » que tu fais quand tu réfléchis en baissant la voix, avec cette vibration légèrement grinçante dans la gorge. En notation : ǎ. Ta voix descend vers le grave et traîne un peu. C'est le ton le plus difficile pour les francophones car il nécessite d'aller chercher dans les graves et d'ajouter cette qualité « creaky voice » (voix craquée) qui n'existe pas naturellement en français.",
       },
       {
         type: "example",
@@ -192,12 +192,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Quand deux tons 3 se suivent, le premier se transforme en ton 2. Ainsi 你好 (nǐ hǎo) se prononce en réalité « ní hǎo ». C'est une règle de sandhi tonal automatique. Vous n'avez pas besoin d'y penser consciemment — à force de pratique, cela deviendra naturel.",
+          "Quand deux tons 3 se suivent, le premier se transforme en ton 2. Ainsi 你好 (nǐ hǎo) se prononce en réalité « ní hǎo ». C'est une règle de sandhi tonal automatique. Tu n'as pas besoin d'y penser consciemment — à force de pratique, cela deviendra naturel.",
       },
       {
         type: "text",
         content:
-          "Le quatrième ton (去聲, qùshēng) est descendant et brusque. Votre voix part du haut et chute rapidement vers le bas, comme quand vous dites « NON ! » de manière catégorique, ou « Stop ! » avec autorité. En notation : à. C'est un ton court, net, décisif. Imaginez que vous grondez quelqu'un : « Ça suffit ! » — cette chute rapide de la voix, c'est le ton 4. Les francophones le maîtrisent bien car il correspond à l'intonation de l'affirmation catégorique ou de l'exclamation en français.",
+          "Le quatrième ton (去聲, qùshēng) est descendant et brusque. Ta voix part du haut et chute rapidement vers le bas, comme quand tu dis « NON ! » de manière catégorique, ou « Stop ! » avec autorité. En notation : à. C'est un ton court, net, décisif. Imagine que tu grondes quelqu'un : « Ça suffit ! » — cette chute rapide de la voix, c'est le ton 4. Les francophones le maîtrisent bien car il correspond à l'intonation de l'affirmation catégorique ou de l'exclamation en français.",
       },
       {
         type: "example",
@@ -234,22 +234,22 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Autres paires piégeuses pour les francophones : 買 mǎi (acheter) vs 賣 mài (vendre) — une lettre de ton change toute la transaction. 睡 shuì (dormir) vs 水 shuǐ (eau). 是 shì (être) vs 十 shí (dix). 四 sì (quatre) vs 死 sǐ (mourir) — attention en donnant votre étage dans un ascenseur !",
+          "Autres paires piégeuses pour les francophones : 買 mǎi (acheter) vs 賣 mài (vendre) — une lettre de ton change toute la transaction. 睡 shuì (dormir) vs 水 shuǐ (eau). 是 shì (être) vs 十 shí (dix). 四 sì (quatre) vs 死 sǐ (mourir) — attention en donnant ton étage dans un ascenseur !",
       },
       {
         type: "warning",
         content:
-          "Les erreurs typiques des francophones avec les tons : (1) transformer le ton 1 en ton 4 car en français l'intonation descend naturellement en fin de phrase ; (2) ne pas descendre assez bas pour le ton 3 — il faut vraiment aller chercher dans le grave ; (3) prononcer le ton 2 comme une simple question sans monter assez haut ; (4) négliger complètement les tons dans les phrases longues car on se concentre sur les mots. La solution : pratiquez les tons isolément d'abord, puis par paires, puis dans des phrases courtes. Enregistrez-vous et comparez avec des locuteurs natifs.",
+          "Les erreurs typiques des francophones avec les tons : (1) transformer le ton 1 en ton 4 car en français l'intonation descend naturellement en fin de phrase ; (2) ne pas descendre assez bas pour le ton 3 — il faut vraiment aller chercher dans le grave ; (3) prononcer le ton 2 comme une simple question sans monter assez haut ; (4) négliger complètement les tons dans les phrases longues car on se concentre sur les mots. La solution : pratique les tons isolément d'abord, puis par paires, puis dans des phrases courtes. Enregistre-toi et compare avec des locuteurs natifs.",
       },
       {
         type: "tip",
         content:
-          "Astuce mnémotechnique pour les 4 tons : Ton 1 = une ambulance au loin (sirène constante et haute). Ton 2 = un enfant surpris « Ah bon ?! ». Ton 3 = un ado blasé « mouais... ». Ton 4 = un père qui dit « Non ! » à son enfant. Associez chaque ton à cette image et la mémorisation sera instantanée.",
+          "Astuce mnémotechnique pour les 4 tons : Ton 1 = une ambulance au loin (sirène constante et haute). Ton 2 = un enfant surpris « Ah bon ?! ». Ton 3 = un ado blasé « mouais... ». Ton 4 = un père qui dit « Non ! » à son enfant. Associe chaque ton à cette image et la mémorisation sera instantanée.",
       },
       {
         type: "tip",
         content:
-          "Ne cherchez pas la perfection tonale dès le premier jour. Les Taïwanais comprennent le contexte et sont habitués aux accents étrangers. Mais ne renoncez jamais à travailler vos tons — plus ils seront précis, plus on vous comprendra sans effort, et plus vous comprendrez les autres. C'est un investissement qui rapporte de façon exponentielle.",
+          "Ne cherche pas la perfection tonale dès le premier jour. Les Taïwanais comprennent le contexte et sont habitués aux accents étrangers. Mais ne renonce jamais à travailler tes tons — plus ils seront précis, plus on te comprendra sans effort, et plus tu comprendras les autres. C'est un investissement qui rapporte de façon exponentielle.",
       },
     ],
   },
@@ -275,7 +275,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le Zhuyin (注音, zhùyīn), aussi appelé Bopomofo (ㄅㄆㄇㄈ, d'après les quatre premiers symboles), est le système phonétique utilisé à Taïwan. Créé en 1913 et officiellement adopté en 1918, il utilise 37 symboles (plus 4 marques tonales) pour représenter tous les sons du mandarin. Les enfants taïwanais apprennent le Zhuyin en première année d'école primaire, avant de lire les caractères. À Taïwan, les claviers de téléphone et d'ordinateur proposent le Zhuyin comme méthode de saisie principale. Vous le verrez partout : dans les livres pour enfants (annoté à côté des caractères), sur les claviers, dans les dictionnaires taïwanais.",
+          "Le Zhuyin (注音, zhùyīn), aussi appelé Bopomofo (ㄅㄆㄇㄈ, d'après les quatre premiers symboles), est le système phonétique utilisé à Taïwan. Créé en 1913 et officiellement adopté en 1918, il utilise 37 symboles (plus 4 marques tonales) pour représenter tous les sons du mandarin. Les enfants taïwanais apprennent le Zhuyin en première année d'école primaire, avant de lire les caractères. À Taïwan, les claviers de téléphone et d'ordinateur proposent le Zhuyin comme méthode de saisie principale. Tu le verras partout : dans les livres pour enfants (annoté à côté des caractères), sur les claviers, dans les dictionnaires taïwanais.",
       },
       {
         type: "comparison",
@@ -285,17 +285,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les sons les plus difficiles pour un francophone : (1) Les rétroflexes zh, ch, sh, r — en français, la langue est toujours plate dans la bouche. Pour ces sons, il faut recourber la pointe de la langue vers le palais. Commencez par dire « ch » français puis reculez la langue : vous vous approchez de « sh » en pinyin. (2) Le « ü » (comme dans 女 nǚ) — ce son existe en français (le « u » de « lune ») mais disparaît en pinyin après j, q, x où il s'écrit juste « u ». Donc 去 (qù, aller) se prononce « tchü » et non « tchou ». (3) Les finales « -eng » et « -ang » — les francophones confondent souvent ces deux nasales. « -ang » est un « an » ouvert, « -eng » est un « ong » fermé. (4) La distinction entre « -in » et « -ing » — les deux existent mais le « -ing » a un prolongement nasal postérieur que le « -in » n'a pas.",
+          "Les sons les plus difficiles pour un francophone : (1) Les rétroflexes zh, ch, sh, r — en français, la langue est toujours plate dans la bouche. Pour ces sons, il faut recourber la pointe de la langue vers le palais. Commence par dire « ch » français puis recule la langue : tu t'approches de « sh » en pinyin. (2) Le « ü » (comme dans 女 nǚ) — ce son existe en français (le « u » de « lune ») mais disparaît en pinyin après j, q, x où il s'écrit juste « u ». Donc 去 (qù, aller) se prononce « tchü » et non « tchou ». (3) Les finales « -eng » et « -ang » — les francophones confondent souvent ces deux nasales. « -ang » est un « an » ouvert, « -eng » est un « ong » fermé. (4) La distinction entre « -in » et « -ing » — les deux existent mais le « -ing » a un prolongement nasal postérieur que le « -in » n'a pas.",
       },
       {
         type: "tip",
         content:
-          "Conseil stratégique : commencez par le Pinyin, c'est plus rapide pour un francophone et vous pourrez chercher des mots, taper sur votre téléphone et lire les panneaux romanisés à Taïwan dès le premier jour. Mais apprenez le Zhuyin en parallèle, progressivement. Quand vous chercherez un mot dans un dictionnaire taïwanais, quand vous utiliserez des applications locales, ou quand un Taïwanais essaiera de vous montrer la prononciation d'un caractère, le Zhuyin sera omniprésent.",
+          "Conseil stratégique : commence par le Pinyin, c'est plus rapide pour un francophone et tu pourras chercher des mots, taper sur ton téléphone et lire les panneaux romanisés à Taïwan dès le premier jour. Mais apprends le Zhuyin en parallèle, progressivement. Quand tu chercheras un mot dans un dictionnaire taïwanais, quand tu utiliseras des applications locales, ou quand un Taïwanais essaiera de te montrer la prononciation d'un caractère, le Zhuyin sera omniprésent.",
       },
       {
         type: "tip",
         content:
-          "Un outil précieux : sur votre téléphone, activez le clavier Zhuyin en plus du Pinyin. Même si vous tapez en Pinyin au début, avoir le clavier Zhuyin vous exposera aux symboles et vous permettra de les apprendre passivement. Beaucoup d'expatriés à Taïwan finissent par passer au clavier Zhuyin après quelques mois car il est plus rapide une fois maîtrisé.",
+          "Un outil précieux : sur ton téléphone, active le clavier Zhuyin en plus du Pinyin. Même si tu tapes en Pinyin au début, avoir le clavier Zhuyin t'exposera aux symboles et te permettra de les apprendre passivement. Beaucoup d'expatriés à Taïwan finissent par passer au clavier Zhuyin après quelques mois car il est plus rapide une fois maîtrisé.",
       },
     ],
   },
@@ -306,12 +306,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Vous êtes à Taïwan depuis quelques heures. Vous êtes dans un café, au marché, ou dans une librairie. Quelqu'un vous regarde avec curiosité — vous êtes visiblement étranger. Comment engager une conversation de base ? Voici le script pas à pas de votre toute première interaction en mandarin, expliquée mot par mot. L'objectif n'est pas la perfection — c'est d'oser, de communiquer, et de poser les premières briques. Chaque phrase est décomposée pour que vous compreniez non seulement QUOI dire, mais POURQUOI on le dit ainsi.",
+          "Tu es à Taïwan depuis quelques heures. Tu es dans un café, au marché, ou dans une librairie. Quelqu'un te regarde avec curiosité — tu es visiblement étranger. Comment engager une conversation de base ? Voici le script pas à pas de ta toute première interaction en mandarin, expliquée mot par mot. L'objectif n'est pas la perfection — c'est d'oser, de communiquer, et de poser les premières briques. Chaque phrase est décomposée pour que tu comprennes non seulement QUOI dire, mais POURQUOI on le dit ainsi.",
       },
       {
         type: "text",
         content:
-          "Étape 1 — Saluer. La salutation la plus connue est 你好 (nǐ hǎo), littéralement « tu bien ». C'est un salut neutre, assez formel, qui fonctionne dans toutes les situations. Mais voici une information que la plupart des manuels ne vous donnent pas : les Taïwanais n'utilisent presque jamais 你好 entre eux dans la vie quotidienne. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à l'anglais « hi »), ou simplement un sourire et un hochement de tête. 你好 est réservé aux situations formelles (rencontrer le patron de son conjoint, parler au téléphone à un inconnu, etc.) ou aux premières rencontres. En tant qu'étranger débutant, utilisez-le — c'est toujours correct et poli. Mais sachez que quand vous progresserez, vous l'utiliserez de moins en moins.",
+          "Étape 1 — Saluer. La salutation la plus connue est 你好 (nǐ hǎo), littéralement « tu bien ». C'est un salut neutre, assez formel, qui fonctionne dans toutes les situations. Mais voici une information que la plupart des manuels ne te donnent pas : les Taïwanais n'utilisent presque jamais 你好 entre eux dans la vie quotidienne. Entre amis et collègues, on dit plutôt 嗨 (hāi, emprunté à l'anglais « hi »), ou simplement un sourire et un hochement de tête. 你好 est réservé aux situations formelles (rencontrer le patron de son conjoint, parler au téléphone à un inconnu, etc.) ou aux premières rencontres. En tant qu'étranger débutant, utilise-le — c'est toujours correct et poli. Mais sache que quand tu progresseras, tu l'utiliseras de moins en moins.",
       },
       {
         type: "example",
@@ -332,7 +332,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Étape 2 — Se présenter. Pour dire votre nom : 我叫 (wǒ jiào) + votre nom. 我 = je, 叫 = s'appeler. C'est aussi simple que « je m'appelle ». Si votre nom est Julian : 我叫朱利安 (Wǒ jiào Zhūlì'ān). Pour dire votre nationalité : 我是法國人 (Wǒ shì Fǎguó rén). 我 = je, 是 = être, 法國 = France, 人 = personne. Littéralement : « je suis France personne ». Cette structure PAYS + 人 fonctionne pour toutes les nationalités : 美國人 (Měiguó rén, Américain), 日本人 (Rìběn rén, Japonais), 台灣人 (Táiwān rén, Taïwanais).",
+          "Étape 2 — Se présenter. Pour dire ton nom : 我叫 (wǒ jiào) + ton nom. 我 = je, 叫 = s'appeler. C'est aussi simple que « je m'appelle ». Si ton nom est Julian : 我叫朱利安 (Wǒ jiào Zhūlì'ān). Pour dire ta nationalité : 我是法國人 (Wǒ shì Fǎguó rén). 我 = je, 是 = être, 法國 = France, 人 = personne. Littéralement : « je suis France personne ». Cette structure PAYS + 人 fonctionne pour toutes les nationalités : 美國人 (Měiguó rén, Américain), 日本人 (Rìběn rén, Japonais), 台灣人 (Táiwān rén, Taïwanais).",
       },
       {
         type: "example",
@@ -344,7 +344,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Étape 3 — Demander. Après vous être présenté, retournez la question avec 你呢？(nǐ ne?), qui signifie « et toi ? ». Le mot 呢 (ne) est une particule magique qui renvoie la question précédente à l'interlocuteur sans avoir à la reformuler. Si quelqu'un vous demande 你叫什麼名字？(Nǐ jiào shénme míngzì? — Comment t'appelles-tu ?) et que vous répondez puis ajoutez 你呢？, cela équivaut à « et toi, comment t'appelles-tu ? ». C'est un raccourci conversationnel extrêmement pratique que vous utiliserez constamment.",
+          "Étape 3 — Demander. Après t'être présenté, retourne la question avec 你呢？(nǐ ne?), qui signifie « et toi ? ». Le mot 呢 (ne) est une particule magique qui renvoie la question précédente à l'interlocuteur sans avoir à la reformuler. Si quelqu'un te demande 你叫什麼名字？(Nǐ jiào shénme míngzì? — Comment t'appelles-tu ?) et que tu réponds puis ajoutes 你呢？, cela équivaut à « et toi, comment t'appelles-tu ? ». C'est un raccourci conversationnel extrêmement pratique que tu utiliseras constamment.",
       },
       {
         type: "example",
@@ -362,7 +362,7 @@ const sections: CourseSection[] = [
       },
       {
         type: "example",
-        content: "La phrase complète — votre première conversation",
+        content: "La phrase complète — ta première conversation",
         native:
           "你好！我叫朱利安，我是法國人。我在學中文。你呢？",
         romanization:
@@ -373,17 +373,17 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Les Taïwanais ne se demandent pas « comment vas-tu ? » comme salutation automatique. Si quelqu'un vous dit 你好嗎？, c'est généralement parce qu'il sait que vous avez été malade ou que vous traversez une période difficile. En tant que salutation de base, préférez simplement 你好 ou même 嗨.",
+          "你好嗎？(Nǐ hǎo ma? — Comment vas-tu ?) est la phrase que TOUS les manuels de chinois enseignent en premier, mais elle n'est quasiment JAMAIS utilisée dans la conversation courante à Taïwan. Les Taïwanais ne se demandent pas « comment vas-tu ? » comme salutation automatique. Si quelqu'un te dit 你好嗎？, c'est généralement parce qu'il sait que tu as été malade ou que tu traverses une période difficile. En tant que salutation de base, préfère simplement 你好 ou même 嗨.",
       },
       {
         type: "tip",
         content:
-          "À Taïwan, la façon la plus courante de « saluer » quelqu'un de familier est de commenter ce qu'il fait : 你要去哪裡？(Nǐ yào qù nǎlǐ? — Tu vas où ?) ou 吃飽了嗎？(Chī bǎo le ma? — Tu as mangé ?). Ces questions ne demandent pas une réponse précise — ce sont des formules sociales, l'équivalent de « ça va ? » en français. Répondez vaguement et souriez.",
+          "À Taïwan, la façon la plus courante de « saluer » quelqu'un de familier est de commenter ce qu'il fait : 你要去哪裡？(Nǐ yào qù nǎlǐ? — Tu vas où ?) ou 吃飽了嗎？(Chī bǎo le ma? — Tu as mangé ?). Ces questions ne demandent pas une réponse précise — ce sont des formules sociales, l'équivalent de « ça va ? » en français. Réponds vaguement et souris.",
       },
       {
         type: "tip",
         content:
-          "N'ayez pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Vous affinerez avec le temps.",
+          "N'aie pas peur de mélanger chinois et anglais au début. Les Taïwanais le font eux-mêmes constamment. Dire 我要一個 coffee 是可以的 n'est pas une honte — c'est de la communication pragmatique. Tu affineras avec le temps.",
       },
     ],
   },
@@ -644,7 +644,7 @@ const basicsLesson: Lesson = {
   culturalNotes: [
     "Le mandarin a 4 tons plus un ton neutre. Confondre les tons peut changer complètement le sens d'un mot : mā (媽 maman), má (麻 chanvre), mǎ (馬 cheval), mà (罵 insulter).",
     "À Taïwan, on utilise le zhuyin (bopomofo ㄅㄆㄇㄈ) plutôt que le pinyin pour apprendre la prononciation. Le zhuyin est enseigné dès l'école primaire.",
-    "Les Taïwanais se saluent souvent par 吃飽了嗎？(Chī bǎo le ma? - Tu as mangé ?) plutôt que 你好嗎？. C'est une marque d'attention, pas une vraie question sur votre repas.",
+    "Les Taïwanais se saluent souvent par 吃飽了嗎？(Chī bǎo le ma? - Tu as mangé ?) plutôt que 你好嗎？. C'est une marque d'attention, pas une vraie question sur ton repas.",
     "À Taïwan, on utilise les caractères traditionnels (繁體字) et non les caractères simplifiés (簡體字) utilisés en Chine continentale.",
     "Le chiffre 4 (四 sì) est considéré comme malchanceux car il se prononce comme 死 (sǐ, mourir). Le chiffre 8 (八 bā) est considéré comme chanceux.",
   ],

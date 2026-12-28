@@ -59,7 +59,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Applications indispensables :\n\n- Pleco : dictionnaire + flashcards + OCR (scannez les menus !). Gratuit.\n- Anki : répétition espacée. Téléchargez un deck TOCFL.\n- HelloTalk : échange avec des Taïwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taïwanais : immersion culturelle passive.",
+            "Applications indispensables :\n\n- Pleco : dictionnaire + flashcards + OCR (scanne les menus !). Gratuit.\n- Anki : répétition espacée. Télécharge un deck TOCFL.\n- HelloTalk : échange avec des Taïwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taïwanais : immersion culturelle passive.",
         },
         {
           type: "text",

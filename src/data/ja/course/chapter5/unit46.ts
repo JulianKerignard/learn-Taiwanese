@@ -34,12 +34,12 @@ export const unit46: CourseUnit = {
           romanization: "oishii desu yo. tabete mite kudasai.",
           translation: "C'est bon, vous savez. Goûtez donc.",
           content:
-            "〜てみてください est une invitation douce : « essayez, vous verrez ». Plus léger que 食べてください, qui ressemble à une consigne. C'est la tournure qu'on entend quand un hôte vous tend un plat que vous ne connaissez pas.",
+            "〜てみてください est une invitation douce : « essayez, vous verrez ». Plus léger que 食べてください, qui ressemble à une consigne. C'est la tournure qu'on entend quand un hôte te tend un plat que tu ne connais pas.",
         },
         {
           type: "warning",
           content:
-            "〜てみる n'est pas « essayer de » au sens de « tenter sans être sûr d'y arriver ». 日本語で電話してみました veut dire « j'ai appelé en japonais, pour voir » : l'appel a bien eu lieu. Pour un effort qui peut échouer, le japonais emploie une autre construction, 〜ようとする, que vous verrez plus tard. Si l'action a été réellement faite, てみる convient.",
+            "〜てみる n'est pas « essayer de » au sens de « tenter sans être sûr d'y arriver ». 日本語で電話してみました veut dire « j'ai appelé en japonais, pour voir » : l'appel a bien eu lieu. Pour un effort qui peut échouer, le japonais emploie une autre construction, 〜ようとする, que tu verras plus tard. Si l'action a été réellement faite, てみる convient.",
         },
         {
           type: "tip",
@@ -63,7 +63,7 @@ export const unit46: CourseUnit = {
           romanization: "ashita no paatii ni, nomimono o motte ikimasu.",
           translation: "À la fête de demain, j'apporterai les boissons.",
           content:
-            "Le français dit « apporter », le japonais dit 持っていく : vous parlez depuis chez vous, et la fête est ailleurs. Si c'est l'hôte qui parle, il dira 飲み物を持ってきてください, car pour lui, les boissons viennent vers lui.",
+            "Le français dit « apporter », le japonais dit 持っていく : tu parles depuis chez toi, et la fête est ailleurs. Si c'est l'hôte qui parle, il dira 飲み物を持ってきてください, car pour lui, les boissons viennent vers lui.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit46: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Le français choisit son verbe d'après la destination (« apporter » vers l'endroit dont on parle, « emporter » en partant) ; le japonais le choisit d'après le locuteur. Posez-vous une seule question : l'action m'éloigne-t-elle de là où je suis en parlant (ていく), ou ramène-t-elle quelque chose vers moi (てくる) ?",
+            "Le français choisit son verbe d'après la destination (« apporter » vers l'endroit dont on parle, « emporter » en partant) ; le japonais le choisit d'après le locuteur. Pose-toi une seule question : l'action m'éloigne-t-elle de là où je suis en parlant (ていく), ou ramène-t-elle quelque chose vers moi (てくる) ?",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const unit46: CourseUnit = {
         {
           type: "text",
           content:
-            "Transposez maintenant l'axe dans le temps. Le locuteur se tient au présent : 〜てくる décrit un changement qui s'est développé jusqu'à maintenant, 〜ていく un changement qui va se poursuivre à partir de maintenant. On les emploie surtout avec des verbes d'évolution : なる、増える、減る、慣れる、変わる.",
+            "Transpose maintenant l'axe dans le temps. Le locuteur se tient au présent : 〜てくる décrit un changement qui s'est développé jusqu'à maintenant, 〜ていく un changement qui va se poursuivre à partir de maintenant. On les emploie surtout avec des verbes d'évolution : なる、増える、減る、慣れる、変わる.",
         },
         {
           type: "example",
@@ -118,12 +118,12 @@ export const unit46: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour parler de vos progrès, 〜てきました est idéal : 日本の生活に慣れてきました (« je m'habitue peu à peu à la vie au Japon »), 日本語が少し分かってきました (« je commence à comprendre un peu le japonais »). La phrase est modeste, parce qu'elle décrit une évolution et non un résultat acquis.",
+            "Pour parler de tes progrès, 〜てきました est idéal : 日本の生活に慣れてきました (« je m'habitue peu à peu à la vie au Japon »), 日本語が少し分かってきました (« je commence à comprendre un peu le japonais »). La phrase est modeste, parce qu'elle décrit une évolution et non un résultat acquis.",
         },
         {
           type: "warning",
           content:
-            "Ne remplacez pas 寒くなってきました par 「寒くなりました」 quand vous parlez d'une évolution : 寒くなりました constate que le froid est là, sans l'idée de progression. Les deux sont corrects, mais seule la forme en てくる dit « de plus en plus ».",
+            "Ne remplace pas 寒くなってきました par 「寒くなりました」 quand tu parles d'une évolution : 寒くなりました constate que le froid est là, sans l'idée de progression. Les deux sont corrects, mais seule la forme en てくる dit « de plus en plus ».",
         },
       ],
     },
@@ -147,12 +147,12 @@ export const unit46: CourseUnit = {
         {
           type: "text",
           content:
-            "Les mêmes formules existent au bureau. Un employé qui part voir un client dit 行ってきます ou, plus poli, 行ってまいります ; ses collègues répondent 行ってらっしゃい. À son retour, 戻りました ou ただいま戻りました, et on lui répond お疲れさまです. La phrase annonce votre absence et votre retour à toute l'équipe, ce qui fait partie du travail.",
+            "Les mêmes formules existent au bureau. Un employé qui part voir un client dit 行ってきます ou, plus poli, 行ってまいります ; ses collègues répondent 行ってらっしゃい. À son retour, 戻りました ou ただいま戻りました, et on lui répond お疲れさまです. La phrase annonce ton absence et ton retour à toute l'équipe, ce qui fait partie du travail.",
         },
         {
           type: "tip",
           content:
-            "Si vous vivez en famille d'accueil, prenez l'habitude dès le premier jour. Aucun mot ne vous fera paraître plus intégré que ces quatre formules dites spontanément, au bon moment.",
+            "Si tu vis en famille d'accueil, prends l'habitude dès le premier jour. Aucun mot ne te fera paraître plus intégré que ces quatre formules dis spontanément, au bon moment.",
         },
       ],
     },

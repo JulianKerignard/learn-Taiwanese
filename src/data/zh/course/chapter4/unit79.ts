@@ -108,7 +108,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Depuis 2018, Taïwan interdit les sacs plastiques gratuits dans les magasins. Apportez votre propre sac ! Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taïwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
+            "Depuis 2018, Taïwan interdit les sacs plastiques gratuits dans les magasins. Apporte ton propre sac ! Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taïwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
         },
       ],
     },
@@ -161,7 +161,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si vous aimez la nature, ne manquez pas les sources chaudes naturelles (溫泉, wēnquán) de Taïwan ! On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taïwanais.",
+            "Si tu aimes la nature, ne manque pas les sources chaudes naturelles (溫泉, wēnquán) de Taïwan ! On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taïwanais.",
         },
       ],
     },

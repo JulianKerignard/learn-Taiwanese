@@ -18,7 +18,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 1 — Inviter un ami taïwanais à dîner. Vous voulez inviter votre ami 阿明 à manger ensemble ce week-end. En chinois, on utilise souvent 請你吃飯 (je t'invite à manger) pour montrer que c'est vous qui payez.",
+            "Situation 1 — Inviter un ami taïwanais à dîner. Tu veux inviter ton ami 阿明 à manger ensemble ce week-end. En chinois, on utilise souvent 請你吃飯 (je t'invite à manger) pour montrer que c'est toi qui paies.",
         },
         {
           type: "example",
@@ -33,7 +33,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 2 — Refuser poliment une invitation. Quelqu'un vous invite mais vous ne pouvez pas y aller. En chinois, on ne refuse jamais directement. On donne toujours une raison et on propose une alternative.",
+            "Situation 2 — Refuser poliment une invitation. Quelqu'un t'invite mais tu ne peux pas y aller. En chinois, on ne refuse jamais directement. On donne toujours une raison et on propose une alternative.",
         },
         {
           type: "example",
@@ -48,7 +48,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 3 — Faire un compliment sur la cuisine. Vous êtes invité à manger chez un ami taïwanais. Il est très important de complimenter la cuisine, c'est une marque de politesse essentielle.",
+            "Situation 3 — Faire un compliment sur la cuisine. Tu es invité à manger chez un ami taïwanais. Il est très important de complimenter la cuisine, c'est une marque de politesse essentielle.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 7 — Se présenter au bureau le premier jour. La première impression est très importante dans la culture professionnelle taïwanaise. Soyez humble et enthousiaste.",
+            "Situation 7 — Se présenter au bureau le premier jour. La première impression est très importante dans la culture professionnelle taïwanaise. Sois humble et enthousiaste.",
         },
         {
           type: "example",

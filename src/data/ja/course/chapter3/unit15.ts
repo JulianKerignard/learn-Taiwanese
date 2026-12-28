@@ -26,7 +26,7 @@ export const unit15: CourseUnit = {
           romanization: "ima, sanji desu.",
           translation: "Il est trois heures.",
           content:
-            "今 (いま, maintenant) ouvre naturellement la phrase, et です la ferme. Retirez です et la phrase devient un fragment brut, du style d'une note écrite : à l'oral, avec un inconnu, です est obligatoire.",
+            "今 (いま, maintenant) ouvre naturellement la phrase, et です la ferme. Retire です et la phrase devient un fragment brut, du style d'une note écrite : à l'oral, avec un inconnu, です est obligatoire.",
         },
         {
           type: "text",
@@ -68,7 +68,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Chaque jour se forme sur le même moule : un kanji + 曜日 (ようび). 月曜日 lundi, 火曜日 mardi, 水曜日 mercredi, 木曜日 jeudi, 金曜日 vendredi, 土曜日 samedi, 日曜日 dimanche. Comme en France, la semaine commence le lundi sur les calendriers. Un seul mot à apprendre, 曜日, et sept kanji que vous connaissez déjà.",
+            "Chaque jour se forme sur le même moule : un kanji + 曜日 (ようび). 月曜日 lundi, 火曜日 mardi, 水曜日 mercredi, 木曜日 jeudi, 金曜日 vendredi, 土曜日 samedi, 日曜日 dimanche. Comme en France, la semaine commence le lundi sur les calendriers. Un seul mot à apprendre, 曜日, et sept kanji que tu connais déjà.",
         },
         {
           type: "text",
@@ -81,17 +81,17 @@ export const unit15: CourseUnit = {
           romanization: "kayoubi ni kimasu.",
           translation: "Je viens mardi.",
           content:
-            "Avec un jour de la semaine, に marque le moment de l'action. À l'oral rapide elle disparaît souvent (火曜日、来ます). Si vous dites 火曜日は来ます, vous faites du jour le thème de la phrase et vous sous-entendez un contraste : « mardi, oui, je viens » — sous-entendu, un autre jour non.",
+            "Avec un jour de la semaine, に marque le moment de l'action. À l'oral rapide elle disparaît souvent (火曜日、来ます). Si tu dis 火曜日は来ます, tu fais du jour le thème de la phrase et tu sous-entendes un contraste : « mardi, oui, je viens » — sous-entendu, un autre jour non.",
         },
         {
           type: "text",
           content:
-            "Pour demander le jour, on emploie 何曜日 (なんようび) : 今日は何曜日ですか。 — 水曜日です。 Notez que 何 se lit ici なん et non なに : devant une consonne dentale comme celle de 曜日 ou de 時, c'est toujours なん.",
+            "Pour demander le jour, on emploie 何曜日 (なんようび) : 今日は何曜日ですか。 — 水曜日です。 Note que 何 se lit ici なん et non なに : devant une consonne dentale comme celle de 曜日 ou de 時, c'est toujours なん.",
         },
         {
           type: "tip",
           content:
-            "Mémorisez la suite dans l'ordre 月火水木金土日 : c'est celle des calendriers, des horaires de bus et des panneaux d'affichage. Les horaires de train distinguent 平日 (du lundi au vendredi) et 土日 (samedi et dimanche), et les musées japonais ferment très souvent le mardi — l'affiche indique alors simplement 火曜.",
+            "Mémorise la suite dans l'ordre 月火水木金土日 : c'est celle des calendriers, des horaires de bus et des panneaux d'affichage. Les horaires de train distinguent 平日 (du lundi au vendredi) et 土日 (samedi et dimanche), et les musées japonais ferment très souvent le mardi — l'affiche indique alors simplement 火曜.",
         },
       ],
     },
@@ -102,12 +102,12 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Une date se dit dans l'ordre mois puis jour : nombre + 月 (がつ) + nombre + 日. Les mois sont réguliers, à trois exceptions près qui reprennent celles des heures : 四月 se lit しがつ, 七月 しちがつ, 九月 くがつ. Vous constatez que 4, 7 et 9 sont les chiffres instables du japonais — un réflexe à garder pour tous les compteurs à venir.",
+            "Une date se dit dans l'ordre mois puis jour : nombre + 月 (がつ) + nombre + 日. Les mois sont réguliers, à trois exceptions près qui reprennent celles des heures : 四月 se lit しがつ, 七月 しちがつ, 九月 くがつ. Tu constates que 4, 7 et 9 sont les chiffres instables du japonais — un réflexe à garder pour tous les compteurs à venir.",
         },
         {
           type: "text",
           content:
-            "Les jours du mois de 1 à 10 sont des survivances du japonais ancien, antérieures aux chiffres empruntés au chinois. Ils ne se déduisent d'aucune règle et s'apprennent en bloc : 一日 ついたち、二日 ふつか、三日 みっか、四日 よっか、五日 いつか、六日 むいか、七日 なのか、八日 ようか、九日 ここのか、十日 とおか. Dix formes, un quart d'heure de mémorisation, et vous lisez n'importe quel billet ou affiche.",
+            "Les jours du mois de 1 à 10 sont des survivances du japonais ancien, antérieures aux chiffres empruntés au chinois. Ils ne se déduisent d'aucune règle et s'apprennent en bloc : 一日 ついたち、二日 ふつか、三日 みっか、四日 よっか、五日 いつか、六日 むいか、七日 なのか、八日 ようか、九日 ここのか、十日 とおか. Dix formes, un quart d'heure de mémorisation, et tu lis n'importe quel billet ou affiche.",
         },
         {
           type: "example",
@@ -130,7 +130,7 @@ export const unit15: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Trois questions se ressemblent à l'oreille et n'attendent pas la même réponse : 何時ですか demande l'heure (七時です), 何曜日ですか demande le jour de la semaine (水曜日です), 何日ですか demande le quantième du mois (十日です). Écoutez la fin du mot interrogatif, c'est là que se joue la différence.",
+            "Trois questions se ressemblent à l'oreille et n'attendent pas la même réponse : 何時ですか demande l'heure (七時です), 何曜日ですか demande le jour de la semaine (水曜日です), 何日ですか demande le quantième du mois (十日です). Écoute la fin du mot interrogatif, c'est là que se joue la différence.",
         },
         {
           type: "tip",
@@ -169,7 +169,7 @@ export const unit15: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous fixez un rendez-vous, donnez l'heure au quart ou à la minute et confirmez-la à voix haute : 「じゃあ、七時半に。」 Répéter l'heure en fin de conversation est une habitude japonaise, et c'est aussi le meilleur moyen pour vous de vérifier que vous avez compris よじ et non しちじ.",
+            "Quand tu fixes un rendez-vous, donne l'heure au quart ou à la minute et confirme-la à voix haute : 「じゃあ、七時半に。」 Répéter l'heure en fin de conversation est une habitude japonaise, et c'est aussi le meilleur moyen pour toi de vérifier que tu as compris よじ et non しちじ.",
         },
       ],
     },

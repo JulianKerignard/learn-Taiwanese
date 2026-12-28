@@ -52,7 +52,7 @@ export const unit44: CourseUnit = {
         {
           type: "tip",
           content:
-            "Retenez le comportement grammatical en même temps que le sens, sinon vous saurez le mot sans pouvoir le placer. 十人十色 et 自業自得 s'emploient en attribut (〜だ／です). 一期一会 se relie par の. 臨機応変 prend に devant un verbe. 一石二鳥 clôt une phrase en constat : 〜ですね.",
+            "Retiens le comportement grammatical en même temps que le sens, sinon tu sauras le mot sans pouvoir le placer. 十人十色 et 自業自得 s'emploient en attribut (〜だ／です). 一期一会 se relie par の. 臨機応変 prend に devant un verbe. 一石二鳥 clôt une phrase en constat : 〜ですね.",
         },
       ],
     },
@@ -63,7 +63,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître l'origine d'une locution n'est pas un supplément culturel : c'est ce qui vous dit dans quelle bouche elle sonne juste. Trois de ces cinq formules viennent des textes chinois classiques ou du bouddhisme, une est un proverbe japonais, une dernière est un emprunt européen déguisé. Cette généalogie explique leur registre — solennel pour les premières, courant pour les dernières.",
+            "Connaître l'origine d'une locution n'est pas un supplément culturel : c'est ce qui te dit dans quelle bouche elle sonne juste. Trois de ces cinq formules viennent des textes chinois classiques ou du bouddhisme, une est un proverbe japonais, une dernière est un emprunt européen déguisé. Cette généalogie explique leur registre — solennel pour les premières, courant pour les dernières.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Les occasions où vous les entendrez sont prévisibles. Les 挨拶 de mariage, de départ à la retraite et de pot d'adieu en contiennent presque toujours une — 一期一会 y domine. Les éditoriaux et les commentaires politiques en usent pour ramasser une analyse en quatre signes. Les réunions les emploient de façon utilitaire : 臨機応変 pour cadrer une consigne souple, 一石二鳥 pour vendre une proposition.",
+            "Les occasions où tu les entendras sont prévisibles. Les 挨拶 de mariage, de départ à la retraite et de pot d'adieu en contiennent presque toujours une — 一期一会 y domine. Les éditoriaux et les commentaires politiques en usent pour ramasser une analyse en quatre signes. Les réunions les emploient de façon utilitaire : 臨機応変 pour cadrer une consigne souple, 一石二鳥 pour vendre une proposition.",
         },
         {
           type: "comparison",
@@ -94,12 +94,12 @@ export const unit44: CourseUnit = {
         {
           type: "warning",
           content:
-            "N'en fabriquez jamais. La liste est fermée : quatre kanji assemblés au hasard ne produisent pas une locution, seulement une suite incompréhensible. Et méfiez-vous des listes de mille 四字熟語 vendues comme du vocabulaire N2 — l'examen n'en teste qu'une poignée, celles qui vivent réellement dans la langue.",
+            "N'en fabrique jamais. La liste est fermée : quatre kanji assemblés au hasard ne produisent pas une locution, seulement une suite incompréhensible. Et méfie-toi des listes de mille 四字熟語 vendues comme du vocabulaire N2 — l'examen n'en teste qu'une poignée, celles qui vivent réellement dans la langue.",
         },
         {
           type: "tip",
           content:
-            "Une seule locution par prise de parole, placée à la fin. C'est le dosage des locuteurs natifs : la formule sert à conclure et à résumer, pas à décorer chaque phrase. Si vous en placez trois dans le même paragraphe, votre interlocuteur entendra un exercice de vocabulaire.",
+            "Une seule locution par prise de parole, placée à la fin. C'est le dosage des locuteurs natifs : la formule sert à conclure et à résumer, pas à décorer chaque phrase. Si tu en places trois dans le même paragraphe, ton interlocuteur entendra un exercice de vocabulaire.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit44: CourseUnit = {
           romanization: "senpai ni wa atama ga agarimasen.",
           translation: "Je suis redevable à mon aîné, je ne peux rien lui refuser.",
           content:
-            "Littéralement « ma tête ne se relève pas devant lui » : l'image est celle de la révérence qu'on ne peut pas interrompre. Elle décrit une dette morale — quelqu'un vous a aidé et vous restez en position basse. L'expression n'existe qu'au négatif : 頭が上がる ne se dit pas. La personne concernée prend に ou には.",
+            "Littéralement « ma tête ne se relève pas devant lui » : l'image est celle de la révérence qu'on ne peut pas interrompre. Elle décrit une dette morale — quelqu'un t'a aidé et tu restes en position basse. L'expression n'existe qu'au négatif : 頭が上がる ne se dit pas. La personne concernée prend に ou には.",
         },
         {
           type: "example",
@@ -126,7 +126,7 @@ export const unit44: CourseUnit = {
           romanization: "sumimasen, ima chotto te ga hanasemasen.",
           translation: "Désolé, je suis pris pour le moment.",
           content:
-            "« Mes mains ne peuvent pas se détacher » : vous êtes au milieu d'une tâche que vous ne pouvez pas interrompre. C'est le refus poli standard au téléphone et au bureau, préféré à 忙しいです qui sonne sec. Là aussi la forme est figée au négatif potentiel : 手が離せる n'existe pas.",
+            "« Mes mains ne peuvent pas se détacher » : tu es au milieu d'une tâche que tu ne peux pas interrompre. C'est le refus poli standard au téléphone et au bureau, préféré à 忙しいです qui sonne sec. Là aussi la forme est figée au négatif potentiel : 手が離せる n'existe pas.",
         },
         {
           type: "example",
@@ -142,7 +142,7 @@ export const unit44: CourseUnit = {
           romanization: "mimi ga itai desu. ossharu toori desu.",
           translation: "Vous touchez juste. Vous avez tout à fait raison.",
           content:
-            "« J'ai mal aux oreilles » : la remarque fait mal précisément parce qu'elle est fondée. On le dit de soi, en réponse à une critique qu'on reconnaît — c'est un aveu, pas une plainte. Ne le confondez pas avec 耳にたこができる, qui décrit l'agacement d'entendre toujours la même chose.",
+            "« J'ai mal aux oreilles » : la remarque fait mal précisément parce qu'elle est fondée. On le dit de soi, en réponse à une critique qu'on reconnaît — c'est un aveu, pas une plainte. Ne le confonds pas avec 耳にたこができる, qui décrit l'agacement d'entendre toujours la même chose.",
         },
         {
           type: "example",
@@ -166,7 +166,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Cette unité clôt les quarante-quatre du parcours. Faites le compte de ce que vous savez faire. Vous lisez les deux syllabaires et environ mille kanji. Vous vous présentez, vous commandez, vous vous déplacez, vous racontez au passé. Vous maniez la forme neutre, la forme en て, le potentiel, le passif, le causatif et le conditionnel. Vous ajustez votre registre entre le familier, le poli et le 敬語. Vous exprimez la cause, la concession, la condition et l'hypothèse. Et vous lisez un titre de presse et un avis administratif sans paniquer.",
+            "Cette unité clôt les quarante-quatre du parcours. Fais le compte de ce que tu sais faire. Tu lis les deux syllabaires et environ mille kanji. Tu te présentes, tu commandes, tu te déplaces, tu racontes au passé. Tu manies la forme neutre, la forme en て, le potentiel, le passif, le causatif et le conditionnel. Tu ajustes ton registre entre le familier, le poli et le 敬語. Tu exprimes la cause, la concession, la condition et l'hypothèse. Et tu lis un titre de presse et un avis administratif sans paniquer.",
         },
         {
           type: "text",
@@ -179,12 +179,12 @@ export const unit44: CourseUnit = {
           romanization: "kore kara mo ichigo ichie no kimochi de nihongo o tsuzuketai to omoimasu.",
           translation: "Je compte poursuivre le japonais dans cet esprit de rencontre unique.",
           content:
-            "Une phrase de clôture typique, et un bon test de tout ce que vous avez appris : le connecteur これからも, une locution en quatre kanji reliée par の, la particule instrumentale で au sens de « dans tel état d'esprit », le désidératif 〜たい et l'atténuateur 〜と思います qui évite d'affirmer trop fort.",
+            "Une phrase de clôture typique, et un bon test de tout ce que tu as appris : le connecteur これからも, une locution en quatre kanji reliée par の, la particule instrumentale で au sens de « dans tel état d'esprit », le désidératif 〜たい et l'atténuateur 〜と思います qui évite d'affirmer trop fort.",
         },
         {
           type: "tip",
           content:
-            "Trois habitudes tiennent la route sur la durée. Une : lire trois titres de presse par jour, chronomètre en main. Deux : regarder une série japonaise avec sous-titres japonais et non français — l'écart entre ce que vous entendez et ce que vous lisez est précisément votre marge de progression. Trois : parler chaque semaine avec un locuteur natif, même trente minutes. La production est ce qui décroche le plus vite quand on l'abandonne.",
+            "Trois habitudes tiennent la route sur la durée. Une : lire trois titres de presse par jour, chronomètre en main. Deux : regarder une série japonaise avec sous-titres japonais et non français — l'écart entre ce que tu entends et ce que tu lis est précisément ta marge de progression. Trois : parler chaque semaine avec un locuteur natif, même trente minutes. La production est ce qui décroche le plus vite quand on l'abandonne.",
         },
         {
           type: "text",
@@ -194,7 +194,7 @@ export const unit44: CourseUnit = {
         {
           type: "tip",
           content:
-            "Et gardez en tête ce que vaut réellement le N2 : c'est le niveau à partir duquel une entreprise japonaise vous considère comme opérationnel. Ce n'est pas la fin du chemin — le N1 et surtout l'usage professionnel quotidien restent devant. Mais c'est le palier où le japonais cesse d'être une matière à étudier pour devenir un outil dont on se sert.",
+            "Et garde en tête ce que vaut réellement le N2 : c'est le niveau à partir duquel une entreprise japonaise te considère comme opérationnel. Ce n'est pas la fin du chemin — le N1 et surtout l'usage professionnel quotidien restent devant. Mais c'est le palier où le japonais cesse d'être une matière à étudier pour devenir un outil dont on se sert.",
         },
       ],
     },
@@ -264,10 +264,10 @@ export const unit44: CourseUnit = {
   },
 
   keyPoints: [
-    "Un 四字熟語 est un nom : 十人十色です en attribut, 一期一会の〜 relié par の, 臨機応変に devant un verbe. Retenez le comportement grammatical en même temps que le sens.",
+    "Un 四字熟語 est un nom : 十人十色です en attribut, 一期一会の〜 relié par の, 臨機応変に devant un verbe. Retiens le comportement grammatical en même temps que le sens.",
     "十人十色 se lit じゅうにんといろ (le second 十 se lit と), et 自業自得 est toujours une condamnation : jamais en face de la personne concernée.",
     "Les expressions corporelles sont figées : la partie du corps prend が pour un état, を pour une action, et plusieurs n'existent qu'au négatif — 頭が上がらない, 手が離せない.",
-    "Bilan du parcours : du N5 au N2 vous êtes passé des kana à la lecture de la presse, de です aux formes neutre, potentielle, passive, causative et conditionnelle, et du poli standard au 敬語.",
+    "Bilan du parcours : du N5 au N2 tu es passé des kana à la lecture de la presse, de です aux formes neutre, potentielle, passive, causative et conditionnelle, et du poli standard au 敬語.",
     "Ce qui reste n'est plus de la grammaire mais du volume : trois titres de presse par jour, une série sous-titrée en japonais, une conversation par semaine — et des annales chronométrées pour l'examen lui-même.",
   ],
 
@@ -593,12 +593,12 @@ export const unit44: CourseUnit = {
       id: "unit-44-ex7",
       type: "comprehension",
       question: "Dans quelle situation dit-on 耳が痛い ?",
-      correctAnswer: "Quand une critique vous vise juste et que vous le reconnaissez",
+      correctAnswer: "Quand une critique te vise juste et que tu le reconnais",
       options: [
-        "Quand une critique vous vise juste et que vous le reconnaissez",
-        "Quand la musique est si forte qu'elle vous gêne",
-        "Quand on vous répète sans cesse la même chose et que cela vous lasse",
-        "Quand vous n'entendez pas bien ce que dit votre interlocuteur",
+        "Quand une critique te vise juste et que tu le reconnais",
+        "Quand la musique est si forte qu'elle te gêne",
+        "Quand on te répète sans cesse la même chose et que cela te lasse",
+        "Quand tu n'entends pas bien ce que dit ton interlocuteur",
       ],
       hint: "C'est un aveu, pas une plainte. L'agacement de la répétition se dit 耳にたこができる.",
     },

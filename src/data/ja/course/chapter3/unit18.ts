@@ -26,7 +26,7 @@ export const unit18: CourseUnit = {
           romanization: "chikatetsu no eki wa doko desu ka.",
           translation: "Où est la station de métro ?",
           content:
-            "の relie deux noms : « la station du métro ». Notez surtout que 駅 sert pour les deux, là où le français distingue « gare » et « station ». Un Japonais dira 駅 aussi bien pour une gare de banlieue que pour une bouche de métro, et la question reste la même.",
+            "の relie deux noms : « la station du métro ». Note surtout que 駅 sert pour les deux, là où le français distingue « gare » et « station ». Un Japonais dira 駅 aussi bien pour une gare de banlieue que pour une bouche de métro, et la question reste la même.",
         },
         {
           type: "text",
@@ -36,17 +36,17 @@ export const unit18: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le réflexe francophone est de raisonner comme à Paris : un ticket, un réseau, des correspondances gratuites. Au Japon, passer d'une ligne JR à une ligne de métro veut dire sortir par un 改札 (portillon), en franchir un autre, et payer un second trajet. Ce n'est pas une erreur de votre part : c'est le fonctionnement normal, et il faut le budgéter.",
+            "Le réflexe francophone est de raisonner comme à Paris : un ticket, un réseau, des correspondances gratuites. Au Japon, passer d'une ligne JR à une ligne de métro veut dire sortir par un 改札 (portillon), en franchir un autre, et payer un second trajet. Ce n'est pas une erreur de ta part : c'est le fonctionnement normal, et il faut le budgéter.",
         },
         {
           type: "tip",
           content:
-            "Prenez une ICカード dès l'aéroport (Suica, Pasmo à Tokyo, ICOCA à Osaka). Elles sont acceptées dans presque tout le pays, quel que soit l'opérateur, et servent aussi en supérette et aux distributeurs. On la recharge (チャージ) à une borne, on la pose sur le lecteur en entrant et en sortant : plus besoin de lire la grille tarifaire au-dessus des machines, ni de savoir combien coûte le trajet avant de partir.",
+            "Prends une ICカード dès l'aéroport (Suica, Pasmo à Tokyo, ICOCA à Osaka). Elles sont acceptées dans presque tout le pays, quel que soit l'opérateur, et servent aussi en supérette et aux distributeurs. On la recharge (チャージ) à une borne, on la pose sur le lecteur en entrant et en sortant : plus besoin de lire la grille tarifaire au-dessus des machines, ni de savoir combien coûte le trajet avant de partir.",
         },
         {
           type: "text",
           content:
-            "Le bus obéit à deux systèmes selon la ville. À Tokyo, tarif unique : on monte à l'avant, on paie tout de suite, on descend par le milieu. À Kyoto et dans la plupart des villes de province, tarif à la distance : on monte à l'arrière, on paie en descendant à l'avant. Regardez simplement par quelle porte la file s'engouffre, c'est l'indice le plus fiable.",
+            "Le bus obéit à deux systèmes selon la ville. À Tokyo, tarif unique : on monte à l'avant, on paie tout de suite, on descend par le milieu. À Kyoto et dans la plupart des villes de province, tarif à la distance : on monte à l'arrière, on paie en descendant à l'avant. Regarde simplement par quelle porte la file s'engouffre, c'est l'indice le plus fiable.",
         },
       ],
     },
@@ -78,7 +78,7 @@ export const unit18: CourseUnit = {
           romanization: "basu de eki e ikimasu.",
           translation: "Je vais à la gare en bus.",
           content:
-            "Deux particules, deux rôles bien séparés : で dit comment, へ dit où. Le français utilise « en » et « à », deux mots courts qu'on oublie facilement de distinguer une fois traduits. Retenez la règle négative, plus efficace : で ne marque jamais la destination.",
+            "Deux particules, deux rôles bien séparés : で dit comment, へ dit où. Le français utilise « en » et « à », deux mots courts qu'on oublie facilement de distinguer une fois traduits. Retiens la règle négative, plus efficace : で ne marque jamais la destination.",
         },
         {
           type: "warning",
@@ -88,12 +88,12 @@ export const unit18: CourseUnit = {
         {
           type: "comparison",
           content:
-            "へ ou に avec 行きます ? Les deux sont corrects. へ insiste sur l'orientation, le fait de se diriger vers ; に désigne le point d'arrivée. À l'oral, に domine largement. Un débutant a pourtant intérêt à commencer par へ : cette particule ne sert qu'à la direction, alors que に a une dizaine d'autres emplois où elle risque de vous piéger.",
+            "へ ou に avec 行きます ? Les deux sont corrects. へ insiste sur l'orientation, le fait de se diriger vers ; に désigne le point d'arrivée. À l'oral, に domine largement. Un débutant a pourtant intérêt à commencer par へ : cette particule ne sert qu'à la direction, alors que に a une dizaine d'autres emplois où elle risque de te piéger.",
         },
         {
           type: "tip",
           content:
-            "La phrase la plus rentable pour un voyageur perdu : [lieu] へ行きたいです — « je voudrais aller à… ». Elle vous dispense de comprendre la réponse mot à mot : l'employé enchaînera avec un nom de ligne, un numéro de quai et éventuellement un 乗り換え, et ces trois informations suffisent.",
+            "La phrase la plus rentable pour un voyageur perdu : [lieu] へ行きたいです — « je voudrais aller à… ». Elle te dispense de comprendre la réponse mot à mot : l'employé enchaînera avec un nom de ligne, un numéro de quai et éventuellement un 乗り換え, et ces trois informations suffisent.",
         },
       ],
     },
@@ -112,7 +112,7 @@ export const unit18: CourseUnit = {
           romanization: "sumimasen, kaisatsu wa doko desu ka.",
           translation: "Excusez-moi, où est le portillon ?",
           content:
-            "Le schéma [nom] は どこですか se recycle indéfiniment : remplacez 改札 par 出口 (la sortie), ホーム (le quai), トイレ, バス. は pose le nom comme sujet du repérage, どこ signifie « où » et ですか transforme le tout en question polie.",
+            "Le schéma [nom] は どこですか se recycle indéfiniment : remplace 改札 par 出口 (la sortie), ホーム (le quai), トイレ, バス. は pose le nom comme sujet du repérage, どこ signifie « où » et ですか transforme le tout en question polie.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit18: CourseUnit = {
           romanization: "Asakusa e ikitai desu.",
           translation: "Je voudrais aller à Asakusa.",
           content:
-            "Ici vous donnez votre objectif plutôt que de poser une question fermée. C'est plus efficace : l'employé décide lui-même de la meilleure route et vous donne la ligne, le quai et le point de correspondance. Montrez le nom écrit sur votre téléphone si la prononciation ne passe pas.",
+            "Ici tu donnes ton objectif plutôt que de poser une question fermée. C'est plus efficace : l'employé décide lui-même de la meilleure route et te donne la ligne, le quai et le point de correspondance. Montre le nom écrit sur ton téléphone si la prononciation ne passe pas.",
         },
         {
           type: "example",
@@ -128,7 +128,7 @@ export const unit18: CourseUnit = {
           romanization: "nanbansen desu ka.",
           translation: "C'est quelle voie ?",
           content:
-            "何 = combien/quel, 番 est le compteur des rangs, 線 la voie. La réponse sera 三番線です (voie 3) ou 五番線です (voie 5). Les quais sont numérotés et affichés partout en chiffres arabes : ce seul nombre suffit à vous orienter, même si le reste de la phrase vous échappe.",
+            "何 = combien/quel, 番 est le compteur des rangs, 線 la voie. La réponse sera 三番線です (voie 3) ou 五番線です (voie 5). Les quais sont numérotés et affichés partout en chiffres arabes : ce seul nombre suffit à t'orienter, même si le reste de la phrase t'échappe.",
         },
         {
           type: "example",
@@ -136,12 +136,12 @@ export const unit18: CourseUnit = {
           romanization: "Shinjuku de norikae desu.",
           translation: "Le changement se fait à Shinjuku.",
           content:
-            "乗り換え est un nom, formé sur le verbe 乗り換えます (changer de train). Notez le で : ce n'est plus le で du moyen, c'est celui du lieu où se déroule une action. Même particule, deux emplois — c'est le contexte, jamais la forme, qui tranche.",
+            "乗り換え est un nom, formé sur le verbe 乗り換えます (changer de train). Note le で : ce n'est plus le で du moyen, c'est celui du lieu où se déroule une action. Même particule, deux emplois — c'est le contexte, jamais la forme, qui tranche.",
         },
         {
           type: "tip",
           content:
-            "Vérifiez toujours le type de train affiché sur le panneau du quai : un 急行 (express) ou un 特急 (rapide) peut traverser votre station sans s'arrêter. Le train le plus lent, 各駅停車, dessert tout : en cas de doute, c'est le choix sûr. Une erreur de type de train coûte bien plus cher en temps qu'une erreur de direction.",
+            "Vérifie toujours le type de train affiché sur le panneau du quai : un 急行 (express) ou un 特急 (rapide) peut traverser ta station sans s'arrêter. Le train le plus lent, 各駅停車, dessert tout : en cas de doute, c'est le choix sûr. Une erreur de type de train coûte bien plus cher en temps qu'une erreur de direction.",
         },
       ],
     },
@@ -152,7 +152,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "La ponctualité n'est pas une légende : les horaires sont tenus à la minute, et un retard de cinq minutes donne lieu à la distribution d'un 遅延証明書, l'attestation qui justifie officiellement votre retard auprès de votre employeur. Conséquence pratique : l'horaire affiché est fiable, mais si vous arrivez à l'heure exacte, le train est déjà parti. On se présente sur le quai deux ou trois minutes avant.",
+            "La ponctualité n'est pas une légende : les horaires sont tenus à la minute, et un retard de cinq minutes donne lieu à la distribution d'un 遅延証明書, l'attestation qui justifie officiellement ton retard auprès de ton employeur. Conséquence pratique : l'horaire affiché est fiable, mais si tu arrives à l'heure exacte, le train est déjà parti. On se présente sur le quai deux ou trois minutes avant.",
         },
         {
           type: "text",
@@ -162,17 +162,17 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Aux heures de pointe, certaines rames comportent une voiture réservée aux femmes, 女性専用車. Elle est signalée en rose sur le quai, sur la porte et au sol, avec la plage horaire d'application — souvent le matin en semaine seulement. Un homme qui y monte par inadvertance se le fera signaler, poliment mais fermement. Lisez le marquage au sol avant de vous placer dans la file.",
+            "Aux heures de pointe, certaines rames comportent une voiture réservée aux femmes, 女性専用車. Elle est signalée en rose sur le quai, sur la porte et au sol, avec la plage horaire d'application — souvent le matin en semaine seulement. Un homme qui y monte par inadvertance se le fera signaler, poliment mais fermement. Lis le marquage au sol avant de te placer dans la file.",
         },
         {
           type: "warning",
           content:
-            "Dans les nœuds comme 新宿, 渋谷 ou 梅田, plusieurs opérateurs partagent le même nom de station. Suivre un panneau « sortie » sans regarder le logo de la compagnie mène régulièrement au mauvais 改札. Repérez d'abord le sigle de votre ligne — JR en vert, chaque compagnie privée et chaque ligne de métro ayant sa couleur et sa lettre — puis suivez cette couleur, pas le mot « sortie ».",
+            "Dans les nœuds comme 新宿, 渋谷 ou 梅田, plusieurs opérateurs partagent le même nom de station. Suivre un panneau « sortie » sans regarder le logo de la compagnie mène régulièrement au mauvais 改札. Repère d'abord le sigle de ta ligne — JR en vert, chaque compagnie privée et chaque ligne de métro ayant sa couleur et sa lettre — puis suis cette couleur, pas le mot « sortie ».",
         },
         {
           type: "tip",
           content:
-            "Le 終電, dernier train, tombe entre minuit et une heure du matin selon les lignes. Toute la vie sociale japonaise s'organise autour de lui : les soirées se terminent d'un coup, et une salle entière se lève en même temps. Le rater signifie un taxi hors de prix ou une nuit en カラオケ jusqu'au premier train. Notez l'heure du dernier train de votre ligne le jour où vous sortez.",
+            "Le 終電, dernier train, tombe entre minuit et une heure du matin selon les lignes. Toute la vie sociale japonaise s'organise autour de lui : les soirées se terminent d'un coup, et une salle entière se lève en même temps. Le rater signifie un taxi hors de prix ou une nuit en カラオケ jusqu'au premier train. Note l'heure du dernier train de ta ligne le jour où tu sors.",
         },
       ],
     },
@@ -183,7 +183,7 @@ export const unit18: CourseUnit = {
       "À la gare d'Ueno, à Tokyo. Tu veux rejoindre Asakusa et tu ne sais pas quelle ligne prendre. Tu t'adresses à un employé près du portillon.",
     lines: [
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "すみません、浅草へ行きたいです。",
         romanization: "sumimasen, Asakusa e ikitai desu.",
         french: "Excusez-moi, je voudrais aller à Asakusa.",
@@ -197,7 +197,7 @@ export const unit18: CourseUnit = {
         note: "ですね cherche ton accord : l'employé reformule ta demande avant d'y répondre, une habitude très courante.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "何番線ですか。",
         romanization: "nanbansen desu ka.",
         french: "C'est quelle voie ?",
@@ -210,7 +210,7 @@ export const unit18: CourseUnit = {
         note: "乗り換えはありません : littéralement « quant au changement, il n'y en a pas ». C'est la réponse que tu espères entendre.",
       },
       {
-        speaker: "Vous",
+        speaker: "Toi",
         native: "浅草は三つ目の駅ですか。",
         romanization: "Asakusa wa mittsu me no eki desu ka.",
         french: "Asakusa, c'est la troisième station ?",
@@ -423,9 +423,9 @@ export const unit18: CourseUnit = {
       type: "comprehension",
       question:
         "À Tokyo, tu passes d'une ligne JR à une ligne de métro. Que se passe-t-il concrètement ?",
-      correctAnswer: "Vous sortez par un 改札, en franchissez un autre, et payez un second trajet",
+      correctAnswer: "Tu sors par un 改札, en franchis un autre, et paies un second trajet",
       options: [
-        "Vous sortez par un 改札, en franchissez un autre, et payez un second trajet",
+        "Tu sors par un 改札, en franchis un autre, et paies un second trajet",
         "La correspondance est gratuite comme sur un réseau unique",
         "Il faut acheter un billet longue distance à un guichet",
         "Les cartes IC ne fonctionnent pas entre deux opérateurs différents",

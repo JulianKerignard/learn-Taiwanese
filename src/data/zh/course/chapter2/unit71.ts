@@ -18,12 +18,12 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "La compréhension orale est la compétence la plus importante pour communiquer à Taïwan. Dans cette section, vous allez vous entraîner à comprendre des conversations réalistes couvrant tous les thèmes du HSK 1 : présentations, achats, directions, rendez-vous, météo, vie quotidienne.",
+            "La compréhension orale est la compétence la plus importante pour communiquer à Taïwan. Dans cette section, tu vas t'entraîner à comprendre des conversations réalistes couvrant tous les thèmes du HSK 1 : présentations, achats, directions, rendez-vous, météo, vie quotidienne.",
         },
         {
           type: "text",
           content:
-            "STRATÉGIE D'ÉCOUTE — 1) Identifiez d'abord le SUJET (qui parle ? de quoi ?). 2) Repérez les MOTS-CLÉS (verbes, noms, chiffres). 3) Déduisez le CONTEXTE à partir des indices. Ne cherchez pas à tout comprendre : concentrez-vous sur l'essentiel.",
+            "STRATÉGIE D'ÉCOUTE — 1) Identifie d'abord le SUJET (qui parle ? de quoi ?). 2) Repère les MOTS-CLÉS (verbes, noms, chiffres). 3) Déduis le CONTEXTE à partir des indices. Ne cherche pas à tout comprendre : concentre-toi sur l'essentiel.",
         },
         {
           type: "example",
@@ -46,7 +46,7 @@ export const unit71: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînez-vous en écoutant les phrases d'exemple avec le bouton audio. Essayez d'abord de comprendre sans lire le pinyin, puis vérifiez.",
+            "Entraîne-toi en écoutant les phrases d'exemple avec le bouton audio. Essaie d'abord de comprendre sans lire le pinyin, puis vérifie.",
         },
       ],
     },
@@ -57,12 +57,12 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "Lire en chinois demande de reconnaître les caractères ET de comprendre la structure des phrases. Au niveau HSK 1, vous devez pouvoir lire de courts textes sur des sujets familiers : présentation personnelle, description d'un lieu, récit d'une journée, menu de restaurant.",
+            "Lire en chinois demande de reconnaître les caractères ET de comprendre la structure des phrases. Au niveau HSK 1, tu dois pouvoir lire de courts textes sur des sujets familiers : présentation personnelle, description d'un lieu, récit d'une journée, menu de restaurant.",
         },
         {
           type: "text",
           content:
-            "STRATÉGIE DE LECTURE — 1) Repérez les NOMS PROPRES et les CHIFFRES en premier. 2) Identifiez les VERBES principaux (是, 有, 在, 去, 吃, 喝, 買, 要). 3) Cherchez les CONNECTEURS temporels (先, 然後, 以後). 4) Déduisez le sens des mots inconnus par le contexte.",
+            "STRATÉGIE DE LECTURE — 1) Repère les NOMS PROPRES et les CHIFFRES en premier. 2) Identifie les VERBES principaux (是, 有, 在, 去, 吃, 喝, 買, 要). 3) Cherche les CONNECTEURS temporels (先, 然後, 以後). 4) Déduis le sens des mots inconnus par le contexte.",
         },
         {
           type: "example",
@@ -85,7 +85,7 @@ export const unit71: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand vous lisez un texte, essayez de le résumer en une phrase en français. Si vous pouvez le faire, vous avez compris l'essentiel. C'est exactement ce que testent les exercices de compréhension.",
+            "Quand tu lis un texte, essaie de le résumer en une phrase en français. Si tu peux le faire, tu as compris l'essentiel. C'est exactement ce que testent les exercices de compréhension.",
         },
       ],
     },
@@ -96,7 +96,7 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "La production est la compétence la plus exigeante : il ne suffit plus de reconnaître, il faut construire. Vous devez pouvoir remettre des mots dans l'ordre, traduire des phrases simples, et compléter des dialogues. Cela mobilise TOUTE votre grammaire et votre vocabulaire.",
+            "La production est la compétence la plus exigeante : il ne suffit plus de reconnaître, il faut construire. Tu dois pouvoir remettre des mots dans l'ordre, traduire des phrases simples, et compléter des dialogues. Cela mobilise TOUTE ta grammaire et ton vocabulaire.",
         },
         {
           type: "text",
@@ -115,7 +115,7 @@ export const unit71: CourseUnit = {
           translation:
             "A: Bonjour, je veux un bubble tea. B: D'accord, grand ou petit ? A: Grand, peu de sucre peu de glace. B: 60 dollars en tout.",
           content:
-            "Dialogue de commande complet. Maîtrisez 要 (vouloir), 還是 (ou bien), les options (少糖少冰), et 一共...塊 (le total).",
+            "Dialogue de commande complet. Maîtrise 要 (vouloir), 還是 (ou bien), les options (少糖少冰), et 一共...塊 (le total).",
         },
         {
           type: "example",
@@ -129,7 +129,7 @@ export const unit71: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour la production, entraînez-vous à décrire votre journée en chinois chaque soir. Commencez simple (3 phrases) et ajoutez une phrase chaque jour. C'est le meilleur exercice pour consolider votre niveau HSK 1.",
+            "Pour la production, entraîne-toi à décrire ta journée en chinois chaque soir. Commence simple (3 phrases) et ajoute une phrase chaque jour. C'est le meilleur exercice pour consolider ton niveau HSK 1.",
         },
       ],
     },

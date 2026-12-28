@@ -32,7 +32,7 @@ export const unit48: CourseUnit = {
           native: "她今天很難過。",
           romanization: "tā jīntiān hěn nánguò.",
           translation: "Elle est triste aujourd'hui.",
-          content: "難過 exprime la tristesse. Notez que 今天 (aujourd'hui) se place avant le prédicat.",
+          content: "難過 exprime la tristesse. Note que 今天 (aujourd'hui) se place avant le prédicat.",
         },
         {
           type: "example",
@@ -197,7 +197,7 @@ export const unit48: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si un ami taïwanais traverse un moment difficile, ne le pressez pas de parler. Proposez plutôt d'aller manger ensemble (一起吃飯吧, yìqǐ chīfàn ba) ou de se promener. La présence compte plus que les mots.",
+            "Si un ami taïwanais traverse un moment difficile, ne le presse pas de parler. Propose plutôt d'aller manger ensemble (一起吃飯吧, yìqǐ chīfàn ba) ou de se promener. La présence compte plus que les mots.",
         },
       ],
     },
