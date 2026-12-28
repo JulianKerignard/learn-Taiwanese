@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
+import { shortWeekday } from "@/lib/french";
 
 const PER_ROW = 5;
 /** Eight rows: a taller pile is a wall, not something to compare. */
@@ -19,6 +20,15 @@ export interface Pile {
   current?: boolean;
   /** Drawn on the line when there is nothing to pile up. */
   mark?: ReactNode;
+}
+
+/** "mar 29", from a localDayKey(). On two lines on a phone, where seven of them share the width. */
+export function DayLabel({ day, today }: { day: string; today: boolean }) {
+  return (
+    <>
+      <span className="max-md:block">{today ? "auj." : shortWeekday(day)}</span> {Number(day.slice(8))}
+    </>
+  );
 }
 
 /** What one square stands for, the same in every pile: say it when it is not 1. */

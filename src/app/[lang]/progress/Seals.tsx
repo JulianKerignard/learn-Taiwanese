@@ -20,7 +20,16 @@ const seals = ACHIEVEMENT_DEFS.map(({ id, name, condition }) => {
 });
 
 /** The level, then the seals to earn: one line per thing counted, from the first to the last. */
-export default function Seals({ lang, gamification }: { lang: LanguageSegment; gamification: GamificationData }) {
+export default function Seals({
+  lang,
+  gamification,
+  streak,
+}: {
+  lang: LanguageSegment;
+  gamification: GamificationData;
+  /** The one of the day: the copy kept with the points outlives a streak that is over. */
+  streak: number;
+}) {
   const { copy, contentLang } = LANGUAGES[lang];
   const { level, currentLevelXP, xpToNextLevel } = getLevelFromTotalXP(gamification.totalXP);
   const earnedOn = new Map(gamification.achievements.map(({ id, unlockedAt }) => [id, unlockedAt]));
@@ -28,7 +37,7 @@ export default function Seals({ lang, gamification }: { lang: LanguageSegment; g
   const kinds: { kind: Kind; title: string; now: number; one: string; many?: string }[] = [
     { kind: "characters", title: `${capitalize(copy.terms)} appris`, now: gamification.totalTermsLearned, one: copy.term },
     { kind: "reviews", title: "Cartes révisées", now: gamification.totalReviews, one: "carte" },
-    { kind: "streak", title: "Jours d’affilée", now: gamification.currentStreak, one: "jour" },
+    { kind: "streak", title: "Jours d’affilée", now: streak, one: "jour" },
     { kind: "level", title: "Niveaux", now: level, one: "niveau", many: "niveaux" },
     { kind: "perfect", title: "Révision sans faute", now: 0, one: "" },
   ];
@@ -52,11 +61,11 @@ export default function Seals({ lang, gamification }: { lang: LanguageSegment; g
           const next = line.find((seal) => !earnedOn.has(seal.id));
           return (
             <ReportLine key={kind} title={title} note={noteFor({ kind, now, next, one, many })}>
-              <ul className="-mx-3 flex flex-wrap gap-y-4 md:gap-x-6">
+              <ul className="grid grid-cols-3 gap-y-5 md:grid-cols-[repeat(5,8.5rem)]">
                 {line.map((seal, i) => {
                   const date = earnedOn.get(seal.id);
                   return (
-                    <li key={seal.id} className="w-22 text-center text-sm">
+                    <li key={seal.id} className="pr-2 text-sm">
                       <Seal char={seal.char} lang={contentLang} tilt={((i * 7) % 13) - 8} state={date ? "earned" : seal === next ? "next" : "ahead"} />
                       <p className={cn("mt-2 leading-tight", date ? "font-semibold" : "text-soft")}>
                         {!date && <span className="sr-only">À gagner : </span>}
@@ -65,8 +74,8 @@ export default function Seals({ lang, gamification }: { lang: LanguageSegment; g
                       <p className="text-xs text-soft">
                         {date ? (
                           <>
-                            <span className="sr-only">Gagné le </span>
-                            {new Date(date).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" })}
+                            <span className="sr-only">Gagné en </span>
+                            {new Date(date).toLocaleDateString("fr-FR", { month: "short", year: "numeric" })}
                           </>
                         ) : (
                           seal.goal > 0 && kind !== "level" && count(seal.goal, one, many)
@@ -99,7 +108,7 @@ function Seal({ char, lang, tilt, state }: { char: string; lang: string; tilt: n
       aria-hidden="true"
       lang={lang}
       className={cn(
-        "chinese mx-auto grid size-16 place-items-center rounded-full border-2 leading-none",
+        "chinese grid size-16 place-items-center rounded-full border-2 leading-none",
         { earned: "border-pen text-pen", next: "border-dashed border-spot text-spot", ahead: "border-dashed border-rule text-soft" }[state]
       )}
       style={state === "earned" ? { transform: `rotate(${tilt}deg)` } : undefined}

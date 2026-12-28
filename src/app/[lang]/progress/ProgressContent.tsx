@@ -88,8 +88,10 @@ export default function ProgressContent({
   const started = !!progress.lastStudyDate || !!days?.size || path.completedUnits.length > 0 || gamification.totalXP > 0;
   const wait = !ready && "until-ready";
 
-  const stamped = !!days?.has(localDayKey(new Date()));
-  const { readingCourse } = language;
+  // A stamp takes a minute of reading; the streak wants a card, a unit or a kana session.
+  const counted = progress.lastStudyDate >= localDayKey(new Date());
+  const { readingCourse, kanjiCourse, phonology } = language;
+  const subjects = [readingCourse, kanjiCourse, course.tonePairs > 0 ? phonology : null];
 
   return (
     <>
@@ -114,8 +116,8 @@ export default function ProgressContent({
               <p>Enregistrés dès que tu les changes, pour le {language.shortName.toLowerCase()} seulement.</p>
             ) : started ? (
               <>
-                <p>{record(progress, stamped)}</p>
-                {!stamped && toReview > 0 && (
+                <p>{encourage(progress, counted, toReview > 0 ? "carte révisée" : "unité réussie")}</p>
+                {!counted && toReview > 0 && (
                   <Link href={langHref(lang, "/revision/all")} className="btn-primary">
                     Réviser {count(toReview, "carte")}
                   </Link>
@@ -145,6 +147,7 @@ export default function ProgressContent({
             <Settings language={language} sample={sample} />
             <StartOver
               lang={lang}
+              subjects={subjects.flatMap((subject) => (subject ? [subject.label.toLowerCase()] : [])).join(", ")}
               atStake={{ cards: learner.cards.length, units: path.completedUnits.length, streak: progress.currentStreak }}
             />
           </>
@@ -169,7 +172,7 @@ export default function ProgressContent({
               <>
                 <Subjects lang={lang} course={course} studied={learner.studied} />
                 <Corrections lang={lang} mistakes={learner.mistakes} cards={learner.cards} path={path} />
-                <Seals lang={lang} gamification={gamification} />
+                <Seals lang={lang} gamification={gamification} streak={progress.currentStreak} />
               </>
             )}
           </div>
@@ -190,17 +193,22 @@ function rhythm(progress: UserProgress, days: Set<string> | null): string {
 
 function attendance(progress: UserProgress, days: Set<string>): string {
   const all = studyDays(progress, days);
-  const since = all === days.size ? ` depuis le ${fullDate([...days].sort()[0])}` : " en tout";
-  return `${count(all, "jour")} d’étude${since}.`;
+  const first = fullDate([...days].sort()[0]);
+  return `${count(all, "jour")} d’étude${all > days.size ? " en tout" : all > 1 ? ` depuis le ${first}` : `, le ${first}`}.`;
 }
 
-function record({ currentStreak, longestStreak }: UserProgress, stamped: boolean): string {
+/** The streak to beat, and what keeps the present one going. */
+function encourage({ currentStreak, longestStreak }: UserProgress, counted: boolean, enough: string): string {
   const best =
     currentStreak > 1 && currentStreak >= longestStreak
       ? "C’est ton record."
       : longestStreak > 1
         ? `Ton record est de ${count(longestStreak, "jour")} d’affilée.`
         : "";
-  const next = stamped ? "" : currentStreak > 0 ? `Étudie aujourd’hui pour passer à ${currentStreak + 1}.` : "Étudie aujourd’hui pour lancer une série.";
+  const next = !counted
+    ? `Une ${enough} aujourd’hui suffit pour ${currentStreak > 0 ? `passer à\u00a0${currentStreak + 1}` : "lancer une série"}.`
+    : currentStreak < 2
+      ? "Étudie aussi demain pour lancer une série."
+      : "";
   return [best, next].filter(Boolean).join(" ");
 }

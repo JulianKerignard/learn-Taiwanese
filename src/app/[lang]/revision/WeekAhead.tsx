@@ -1,7 +1,7 @@
-import Piles, { squareWorth, type Pile } from "@/components/Piles";
+import Piles, { DayLabel, squareWorth, type Pile } from "@/components/Piles";
 import IntentLink from "@/components/IntentLink";
 import { Stamp } from "@/components/RedPen";
-import { count, longDay, shortWeekday } from "@/lib/french";
+import { count, longDay } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import type { ComingDay } from "./schedule";
 
@@ -23,11 +23,7 @@ export default function WeekAhead({
     const today = i === 0;
     return {
       id: day,
-      label: (
-        <>
-          {today ? "auj." : shortWeekday(day)} {Number(day.slice(8))}
-        </>
-      ),
+      label: <DayLabel day={day} today={today} />,
       text: `${today ? "Aujourd’hui" : longDay(day)} : ${count(value, "carte")}${fresh > 0 ? `, dont ${count(fresh, "nouvelle")}` : ""}.`,
       value,
       open: fresh,

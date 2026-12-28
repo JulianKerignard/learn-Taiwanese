@@ -22,7 +22,8 @@ export default function Chapters({ lang, path }: { lang: LanguageSegment; path: 
         {chapters.map((chapter) => {
           const units = getChapterUnitMetas(code, chapter.number);
           const passed = units.filter(({ id }) => isDone(id)).length;
-          const here = units.some(({ id }) => id === path.currentUnit) && !isDone(path.currentUnit);
+          // Before the first unit is passed, nobody is anywhere yet.
+          const here = done > 0 && units.some(({ id }) => id === path.currentUnit) && !isDone(path.currentUnit);
           const level = getLevelForUnit(code, { chapter: chapter.number });
           return (
             <li key={chapter.number}>

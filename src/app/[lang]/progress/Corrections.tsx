@@ -7,14 +7,14 @@ import Mixed from "@/components/Mixed";
 import { useContentLang } from "@/components/ContentLanguage";
 import { unitPosition } from "@/data/meta";
 import { cn } from "@/lib/cn";
-import { count } from "@/lib/french";
+import { count, unbroken } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import type { SM2Card } from "@/types";
 import type { PathProgress } from "@/types/course";
 import type { AskedQuestion, QuestionIndex } from "./questions/route";
 
-const SHOWN_FIRST = 8;
+const SHOWN_FIRST = 6;
 
 /** The answers missed in the exercises, most often first, each in the question that expects it. */
 export default function Corrections({
@@ -150,7 +150,7 @@ function Corrected({ answer, asked, meaning }: { answer: string; asked?: AskedQu
       )}
       <p className="flex items-center gap-2 text-pen">
         <span lang={inHand ? contentLang : undefined} className={inHand ? "chinese text-2xl leading-relaxed" : "max-w-[62ch] font-medium"}>
-          {inHand ? answer : <Mixed>{answer}</Mixed>}
+          {inHand ? answer : <Mixed>{unbroken(answer)}</Mixed>}
         </span>
         {inHand && <AudioButton text={answer} size="sm" />}
       </p>

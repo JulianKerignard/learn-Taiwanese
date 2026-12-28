@@ -81,20 +81,22 @@ export default function Settings({ language, sample }: { language: LanguageConfi
         group
       >
         {modes.map(({ value, label }) => (
-          <label key={value} className="flex min-h-11 cursor-pointer items-center gap-3">
-            <input
-              type="radio"
-              name="annotation"
-              value={value}
-              checked={settings.displayMode === value}
-              disabled={!ready}
-              onChange={() => update({ displayMode: value })}
-              className={cn(box, "bg-clip-content p-1 checked:bg-spot")}
-            />
-            <span className="w-24 font-semibold">{label}</span>
+          <label key={value} className="cursor-pointer py-1">
+            <span className="flex items-center gap-2">
+              <input
+                type="radio"
+                name="annotation"
+                value={value}
+                checked={settings.displayMode === value}
+                disabled={!ready}
+                onChange={() => update({ displayMode: value })}
+                className={cn(box, "bg-clip-content p-1 checked:bg-spot")}
+              />
+              <span className="font-semibold whitespace-nowrap max-md:text-sm">{label}</span>
+            </span>
             {sample && (
-              <span className="flex items-baseline gap-3">
-                <span lang={language.contentLang} className="chinese text-xl">
+              <span aria-hidden="true" className="mt-3 block">
+                <span lang={language.contentLang} className="chinese block text-3xl leading-tight">
                   {sample.term}
                 </span>
                 <PinyinDisplay romanization={sample.romanization} reading={sample.reading} mode={value} />
@@ -155,19 +157,19 @@ function FormRow({ id, label, help, group, children }: { id: string; label: stri
   return group ? (
     <div role="radiogroup" aria-labelledby={`${id}-label`} aria-describedby={`${id}-help`} className={row}>
       <div>
-        <h3 id={`${id}-label`} className="text-lg">
+        <h2 id={`${id}-label`} className="text-lg">
           {label}
-        </h3>
+        </h2>
         {helpText}
       </div>
-      <div>{children}</div>
+      <div className="grid max-w-[34rem] grid-cols-3 gap-4">{children}</div>
     </div>
   ) : (
     <div className={row}>
       <div>
-        <h3 className="text-lg">
+        <h2 className="text-lg">
           <label htmlFor={id}>{label}</label>
-        </h3>
+        </h2>
         {helpText}
       </div>
       <div>{children}</div>

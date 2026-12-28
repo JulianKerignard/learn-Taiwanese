@@ -1,11 +1,13 @@
-import Piles, { squareWorth, type Pile } from "@/components/Piles";
-import { count, duration, longDay, shortWeekday } from "@/lib/french";
+import Piles, { DayLabel, squareWorth, type Pile } from "@/components/Piles";
+import { count, duration, longDay } from "@/lib/french";
 import type { LanguageConfig } from "@/lib/language";
 import { localDayKey, shiftedDayKey } from "@/lib/utils";
 import type { XPEvent } from "@/types";
 
 /** A passed unit is worth 50 points or more, before any bonus; a card 15 at most. */
 const isCard = (event: XPEvent) => event.base < 50;
+
+const sum = (values: (number | undefined)[]): number => Math.round(values.reduce<number>((total, value) => total + (value ?? 0), 0));
 
 function cardsByDay(history: XPEvent[]): Record<string, number> {
   const days: Record<string, number> = {};
@@ -34,18 +36,20 @@ export default function LastWeek({
   const now = new Date();
   const days = Array.from({ length: 7 }, (_, i) => shiftedDayKey(i - 6, now));
   const cards = cardsByDay(history);
-  // The week starts on Monday, in the reader's own days.
-  const monday = shiftedDayKey(-((now.getDay() + 6) % 7), now);
-  const minutes = (from: string) =>
-    Math.round(Object.entries(studyTime).reduce((sum, [day, spent]) => (day >= from ? sum + spent : sum), 0));
+  const allCards = sum(days.map((day) => cards[day]));
+  const minutes = sum(days.map((day) => studyTime[day]));
+  const allMinutes = sum(Object.values(studyTime));
 
   return (
     <>
       <h2 className="mb-4 text-xl md:text-2xl">Les sept derniers jours</h2>
       <div className="flex max-w-[28rem] flex-col gap-10">
-        <Chart title="Cartes révisées" unit="carte" days={days} values={cards} />
+        <Chart title="Cartes révisées" unit="carte" days={days} values={cards}>
+          {allCards > 0 && `${count(allCards, "carte")} en sept jours.`}
+        </Chart>
         <Chart title="Minutes d’étude" unit="minute" days={days} values={studyTime}>
-          {duration(minutes(monday))} depuis lundi, {duration(minutes(""))} en tout. Le temps est compté dans les unités
+          {minutes > 0 && `${duration(minutes)} en sept jours${allMinutes > minutes ? `, ${duration(allMinutes)} depuis le début` : ""}. `}
+          Le temps est compté dans les unités
           {language.readingCourse && ` et les séances de ${language.readingCourse.label.toLowerCase()}`}, pas pendant les révisions.
         </Chart>
       </div>
@@ -72,7 +76,7 @@ function Chart({
     const today = i === days.length - 1;
     return {
       id: day,
-      label: `${today ? "auj." : shortWeekday(day)} ${Number(day.slice(8))}`,
+      label: <DayLabel day={day} today={today} />,
       text: `${today ? "Aujourd’hui" : longDay(day)} : ${count(value, unit)}.`,
       value,
       current: today,

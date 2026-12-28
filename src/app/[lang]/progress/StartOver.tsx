@@ -13,9 +13,17 @@ export interface AtStake {
 }
 
 /** Where the progress is kept, and how to erase this edition's. */
-export default function StartOver({ lang, atStake }: { lang: LanguageSegment; atStake: AtStake }) {
-  const { shortName } = LANGUAGES[lang];
-  const language = shortName.toLowerCase();
+export default function StartOver({
+  lang,
+  subjects,
+  atStake,
+}: {
+  lang: LanguageSegment;
+  /** What only this edition teaches: "kana, kanji", "tons". */
+  subjects: string;
+  atStake: AtStake;
+}) {
+  const language = LANGUAGES[lang].shortName.toLowerCase();
   const others = LANGUAGE_SEGMENTS.filter((segment) => segment !== lang).map((segment) => LANGUAGES[segment].shortName.toLowerCase());
 
   // undefined until the server has answered.
@@ -67,8 +75,8 @@ export default function StartOver({ lang, atStake }: { lang: LanguageSegment; at
       <div>
         <h2 className="text-xl md:text-2xl">Repartir de zéro</h2>
         <p className="mt-2">
-          Efface tout ce que tu as fait en {language} : cartes et dates de révision, unités, kana, kanji, tests, lectures, favoris, série,
-          points, tampons et réglages.
+          Efface tout ce que tu as fait en {language} : cartes et dates de révision, unités, {subjects}, tests, lectures,
+          favoris, série, points, tampons et réglages.
         </p>
         <p className="mt-2 text-soft">
           Ta progression en {others.join(" et en ")} n’est pas touchée.{" "}
