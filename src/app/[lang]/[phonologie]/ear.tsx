@@ -11,12 +11,23 @@ import { Thumb } from "@/components/Question";
 import { ScoreMark, TopMark } from "@/components/RedPen";
 import { cn } from "@/lib/cn";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
-import { speak } from "@/lib/tts";
+import { initVoices, speak } from "@/lib/tts";
 
 export interface Answer<Q> {
   question: Q;
   picked: string;
   right: boolean;
+}
+
+/**
+ * The browser's own voices, the last resort of speak(), load late. Asked for as
+ * the page opens, they are known by the first word: with none for the language,
+ * speak() then says so instead of leaving a silence.
+ */
+export function useBrowserVoices() {
+  useEffect(() => {
+    initVoices();
+  }, []);
 }
 
 /** `draw` makes the questions, at random: mount what calls this in the browser only. */
