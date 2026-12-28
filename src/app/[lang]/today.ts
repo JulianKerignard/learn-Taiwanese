@@ -49,6 +49,8 @@ export interface Learner {
   path: PathProgress;
   kana: KanaProgress;
   kanaDaily: KanaDaily | null;
+  /** Nothing asked in the reading course for a week. */
+  kanaIdle: boolean;
   textsRead: string[];
 }
 
@@ -87,7 +89,7 @@ const masteredIn = (ids: string[], progress: KanaProgress) => ids.filter((id) =>
 /** The day's session of the reading course, while there is something left to read. */
 function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, today: string, onPath: boolean): Step | null {
   if (!language.readingCourse) return null;
-  const { kana, kanaDaily } = learner;
+  const { kana, kanaDaily, kanaIdle } = learner;
   const hiragana = masteredIn(course.hiragana, kana);
   const katakana = masteredIn(course.katakana, kana);
   const started = Object.keys(kana).length > 0;
@@ -101,6 +103,8 @@ function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, 
   const total = course[script].length;
   const minutes = `${kanaDaily?.minutes ?? 15} min`;
   const href = langHref(language.segment, `/${language.readingCourse.slug}`);
+  // Someone who has gone on with the path without it is reminded, not held up.
+  const optional = onPath && kanaIdle;
   const caption: Phrase = { term: line, reading: "", romanization: splitKana(line).map(kanaToRomaji).join(", "), french: "" };
   return {
     key: "kana",
@@ -108,8 +112,9 @@ function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, 
     href,
     title: "Séance de kana",
     note: `${hiragana + katakana} signes acquis sur ${course.hiragana.length + course.katakana.length}`,
-    aside: minutes,
+    aside: optional ? "en plus" : minutes,
     done: kanaDaily?.days?.[today]?.done,
+    optional,
     headline: started
       ? {
           above: `Séance de kana, ${minutes}`,
@@ -192,7 +197,7 @@ export function planToday(language: LanguageConfig, course: HomeCourse, learner:
   const kana = course.kana && kanaStep(language, course.kana, learner, today, onPath);
   const readFirst = kana !== null && !onPath;
   const text = course.texts.find(({ id }) => !learner.textsRead.includes(id));
-  return [
+  const steps: (Step | null | undefined)[] = [
     reviewStep(language, learner),
     kana,
     unitStep(language, course, learner, today, readFirst),
@@ -205,5 +210,6 @@ export function planToday(language: LanguageConfig, course: HomeCourse, learner:
       aside: "en plus",
       optional: true,
     },
-  ].filter((step) => !!step);
+  ];
+  return steps.filter((step) => !!step).sort((a, b) => Number(a.optional ?? false) - Number(b.optional ?? false));
 }

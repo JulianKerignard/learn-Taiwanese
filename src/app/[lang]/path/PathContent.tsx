@@ -27,6 +27,9 @@ import { EMPTY_PATH_PROGRESS, getLevelCompletedCount, getPathProgress, isUnitUnl
 import { useStoredState } from "@/lib/use-client-state";
 import type { Chapter, CourseUnitMeta, PathProgress, ProficiencyLevel } from "@/types/course";
 
+/** The row the bookmark is at. */
+const CURRENT = "-mx-(--gutter) bg-wash px-(--gutter) md:-mx-3 md:px-3";
+
 /**
  * Where the learner is, then the course as a table of contents, one level at a
  * time: the one asked for, or the learner's own.
@@ -51,6 +54,8 @@ export default function PathContent({ lang, slug }: { lang: LanguageSegment; slu
   const completed = getLevelCompletedCount(units.map((unit) => unit.id), progress);
   const closed = ready && units.length > 0 && units.every((unit) => !isUnitUnlocked(unit.id, unit, progress));
   const next = levels.find((l) => l.level === nextLevelNumber(language, level.level));
+  // The script comes before the first unit.
+  const readFirst = language.readingCourse !== null && progress.completedUnits.length === 0 && !readsScript;
   // The one row that says what a locked unit is waiting for.
   const firstLocked = ready ? units.find((unit) => !isUnitUnlocked(unit.id, unit, progress)) : undefined;
 
@@ -66,7 +71,7 @@ export default function PathContent({ lang, slug }: { lang: LanguageSegment; slu
           unit={currentUnit}
           total={allUnitMetas.length}
           progress={progress}
-          readFirst={language.readingCourse !== null && progress.completedUnits.length === 0 && !readsScript}
+          readFirst={readFirst}
           className={ready ? undefined : "until-ready"}
         />
 
@@ -88,7 +93,16 @@ export default function PathContent({ lang, slug }: { lang: LanguageSegment; slu
           const chapter = chapters.find((c) => c.number === number);
           return (
             chapter && (
-              <ChapterContents key={number} lang={lang} chapter={chapter} progress={progress} ready={ready} firstLocked={firstLocked} />
+              <ChapterContents
+                key={number}
+                lang={lang}
+                chapter={chapter}
+                progress={progress}
+                ready={ready}
+                firstLocked={firstLocked}
+                readsScript={readsScript}
+                readFirst={ready && readFirst}
+              />
             )
           );
         })}
@@ -124,7 +138,6 @@ function Bookmark({
   unit?: CourseUnitMeta;
   total: number;
   progress: PathProgress;
-  /** The script comes before the first unit. */
   readFirst: boolean;
   className?: string;
 }) {
@@ -228,12 +241,16 @@ function ChapterContents({
   progress,
   ready,
   firstLocked,
+  readsScript,
+  readFirst,
 }: {
   lang: LanguageSegment;
   chapter: Chapter;
   progress: PathProgress;
   ready: boolean;
   firstLocked?: CourseUnitMeta;
+  readsScript: boolean;
+  readFirst: boolean;
 }) {
   const language = LANGUAGES[lang];
   return (
@@ -249,18 +266,27 @@ function ChapterContents({
         {/* This chapter explains the kana; the reading course is where they are
             drilled until they read without thinking. */}
         {chapter.number === 1 && language.readingCourse && (
-          <li>
+          <li className={cn(readFirst && CURRENT)}>
             <ContentsRow
               href={langHref(lang, `/${language.readingCourse.slug}`)}
               glyph={language.signs.kana.text[0]}
               contentLang={language.contentLang}
-              title="Avant tout, apprends à lire"
-              note="Les kana, signe par signe : le parcours suppose que tu les connais."
+              title={`Apprendre à lire les ${language.readingCourse.label.toLowerCase()}`}
+              note={readsScript ? undefined : "À faire avant tout : le parcours suppose que tu les connais."}
+              tone={readsScript ? "done" : "open"}
             />
           </li>
         )}
         {getChapterUnitMetas(language.code, chapter.number).map((unit) => (
-          <UnitRow key={unit.id} lang={lang} unit={unit} progress={progress} ready={ready} firstLocked={unit === firstLocked} />
+          <UnitRow
+            key={unit.id}
+            lang={lang}
+            unit={unit}
+            progress={progress}
+            ready={ready}
+            current={ready && !readFirst && progress.currentUnit === unit.id}
+            firstLocked={unit === firstLocked}
+          />
         ))}
       </ol>
     </section>
@@ -272,22 +298,24 @@ function UnitRow({
   unit,
   progress,
   ready,
+  current: here,
   firstLocked,
 }: {
   lang: LanguageSegment;
   unit: CourseUnitMeta;
   progress: PathProgress;
   ready: boolean;
+  current: boolean;
   firstLocked: boolean;
 }) {
   const { code, contentLang } = LANGUAGES[lang];
   const done = ready && progress.completedUnits.includes(unit.id);
   const locked = ready && !isUnitUnlocked(unit.id, unit, progress);
-  const current = ready && !done && progress.currentUnit === unit.id;
+  const current = here && !done;
   const score = done ? progress.unitScores[unit.id] : undefined;
   const waitsFor = unit.prerequisites.find((id) => !progress.completedUnits.includes(id));
   return (
-    <li className={cn(current && "-mx-(--gutter) bg-wash px-(--gutter) md:-mx-3 md:px-3")}>
+    <li className={cn(current && CURRENT)}>
       <ContentsRow
         number={unitPosition(code, unit.id)}
         href={langHref(lang, `/path/${unit.id}`)}

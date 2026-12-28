@@ -30,6 +30,8 @@ export interface HomeTheme {
   words: number;
 }
 
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
 const FIRST_VISIT = {
   learner: {
     due: 0,
@@ -38,6 +40,7 @@ const FIRST_VISIT = {
     path: EMPTY_PATH_PROGRESS,
     kana: {},
     kanaDaily: null,
+    kanaIdle: false,
     textsRead: [],
   } as Learner,
   cards: [] as SM2Card[],
@@ -52,6 +55,8 @@ function readStore(): typeof FIRST_VISIT {
   const { dailyNewCards } = readSettings();
   const progress = getProgress();
   const { due, fresh } = getStats(cards, dailyNewCards);
+  const kana = storageGet<KanaProgress>(KEYS.kanaProgress, {});
+  const weekAgo = Date.now() - WEEK_MS;
   const fits = ({ front }: SM2Card) => [...front].length <= LINE;
   return {
     learner: {
@@ -60,8 +65,9 @@ function readStore(): typeof FIRST_VISIT {
       dueWord: (cards.find((card) => isDue(card) && fits(card)) ?? cards.find((card) => isNewCard(card) && fits(card)))?.front,
       reviewedToday: progress.todayReviewedCards,
       path: getPathProgress(),
-      kana: storageGet<KanaProgress>(KEYS.kanaProgress, {}),
+      kana,
       kanaDaily: storageGet<KanaDaily | null>(KEYS.kanaDaily, null),
+      kanaIdle: Object.values(kana).every(({ lastSeen }) => lastSeen < weekAgo),
       textsRead: storageGet<string[]>(KEYS.readingCompleted, []),
     },
     cards,
