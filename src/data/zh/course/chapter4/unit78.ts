@@ -190,7 +190,7 @@ export const unit78: CourseUnit = {
         native: "那你可以退貨或換貨啊，你看一下評價怎麼說。",
         romanization: "nà nǐ kěyǐ tuìhuò huò huànhuò a, nǐ kàn yíxià píngjià zěnme shuō.",
         french: "Tu peux retourner ou échanger, regarde ce que disent les avis.",
-        note: "退貨 = retourner, 換貨 = échanger. 看一下 = jeter un coup d'oeil.",
+        note: "退貨 = retourner, 換貨 = échanger. 看一下 = jeter un coup d'œil.",
       },
       {
         speaker: "你",

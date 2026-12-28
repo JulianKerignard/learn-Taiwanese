@@ -18,7 +18,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "過 (guò) placé après le verbe indique une EXPERIENCE : le fait d'avoir vécu quelque chose au moins une fois dans sa vie. Ce n'est pas un moment précis, c'est un vécu général. 過 répond à la question : « as-tu déjà fait ça ? »",
+            "過 (guò) placé après le verbe indique une EXPÉRIENCE : le fait d'avoir vécu quelque chose au moins une fois dans sa vie. Ce n'est pas un moment précis, c'est un vécu général. 過 répond à la question : « as-tu déjà fait ça ? »",
         },
         {
           type: "text",
@@ -52,7 +52,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "La différence cruciale entre 了 et 過 réside dans la perspective. 了 pointe vers un événement SPECIFIQUE et son résultat. 過 pointe vers une EXPERIENCE GENERALE, indépendante du moment précis.",
+            "La différence cruciale entre 了 et 過 réside dans la perspective. 了 pointe vers un événement SPÉCIFIQUE et son résultat. 過 pointe vers une EXPÉRIENCE GÉNÉRALE, indépendante du moment précis.",
         },
         {
           type: "example",
@@ -150,7 +150,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "USAGE 2 : CAPACITE ACQUISE. 會 indique qu'on a appris à faire quelque chose, qu'on possède une compétence. C'est l'équivalent de « savoir (faire) » en français.",
+            "USAGE 2 : CAPACITÉ ACQUISE. 會 indique qu'on a appris à faire quelque chose, qu'on possède une compétence. C'est l'équivalent de « savoir (faire) » en français.",
         },
         {
           type: "example",
@@ -177,7 +177,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "USAGE 3 : POSSIBILITE. 會 exprime qu'une chose est possible, plausible. Souvent dans les questions.",
+            "USAGE 3 : POSSIBILITÉ. 會 exprime qu'une chose est possible, plausible. Souvent dans les questions.",
         },
         {
           type: "example",

@@ -18,7 +18,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "La nourriture est au coeur de la culture taiwanaise. Au-delà des restaurants, les Taiwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, convenience stores) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taiwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
+            "La nourriture est au cœur de la culture taiwanaise. Au-delà des restaurants, les Taiwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, convenience stores) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taiwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
         },
         {
           type: "example",
@@ -32,9 +32,9 @@ export const unit61: CourseUnit = {
           type: "example",
           native: "雞蛋、牛奶",
           romanization: "jīdàn, niúnǎi",
-          translation: "Oeuf, lait",
+          translation: "Œuf, lait",
           content:
-            "雞蛋 (jīdàn, oeuf de poule) est un ingrédient central du petit-déjeuner taiwanais : on le retrouve dans les 蛋餅 (dànbǐng, crêpe aux oeufs) et les sandwichs. 牛奶 (niúnǎi, lait de vache) est courant, mais beaucoup de Taiwanais sont intolérants au lactose et préfèrent le lait de soja 豆漿 (dòujiāng).",
+            "雞蛋 (jīdàn, œuf de poule) est un ingrédient central du petit-déjeuner taiwanais : on le retrouve dans les 蛋餅 (dànbǐng, crêpe aux œufs) et les sandwichs. 牛奶 (niúnǎi, lait de vache) est courant, mais beaucoup de Taiwanais sont intolérants au lactose et préfèrent le lait de soja 豆漿 (dòujiāng).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit61: CourseUnit = {
           romanization: "shuǐguǒ, shūcài, ròu",
           translation: "Fruits, légumes, viande",
           content:
-            "Taiwan est le paradis des fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, omniprésents dans la cuisine taiwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (boeuf), 雞肉 (poulet).",
+            "Taiwan est le paradis des fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, omniprésents dans la cuisine taiwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (bœuf), 雞肉 (poulet).",
         },
         {
           type: "example",
@@ -88,7 +88,7 @@ export const unit61: CourseUnit = {
           type: "example",
           native: "我想要吃蛋餅。",
           romanization: "wǒ xiǎng yào chī dànbǐng.",
-          translation: "Je voudrais manger un dànbǐng (crêpe aux oeufs).",
+          translation: "Je voudrais manger un dànbǐng (crêpe aux œufs).",
           content:
             "想要 (xiǎng yào) est légèrement plus poli que 要 seul — il exprime un souhait plutôt qu'une demande directe. 想要 + verbe + objet : 我想要吃... (je voudrais manger...), 我想要喝... (je voudrais boire...). En pratique, les deux formes sont acceptables pour commander.",
         },
@@ -112,9 +112,9 @@ export const unit61: CourseUnit = {
           type: "example",
           native: "你要不要加蛋？",
           romanization: "nǐ yào bú yào jiā dàn?",
-          translation: "Tu veux ajouter un oeuf ?",
+          translation: "Tu veux ajouter un œuf ?",
           content:
-            "Dans les 早餐店, on vous demandera souvent si vous voulez ajouter un oeuf (加蛋, jiā dàn). La structure 要不要 est la forme interrogative A-不-A de 要, très courante pour proposer quelque chose. Réponses possibles : 要！(Oui !) ou 不要 (Non).",
+            "Dans les 早餐店, on vous demandera souvent si vous voulez ajouter un œuf (加蛋, jiā dàn). La structure 要不要 est la forme interrogative A-不-A de 要, très courante pour proposer quelque chose. Réponses possibles : 要！(Oui !) ou 不要 (Non).",
         },
         {
           type: "comparison",
@@ -143,7 +143,7 @@ export const unit61: CourseUnit = {
           romanization: "wǒ měitiān dōu qù zǎocāndiàn chī zǎocān.",
           translation: "Tous les jours je vais manger mon petit-déjeuner à la boutique de petit-déjeuner.",
           content:
-            "Les 早餐店 sont une institution taiwanaise unique. Ce sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux oeufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
+            "Les 早餐店 sont une institution taiwanaise unique. Ce sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux œufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit61: CourseUnit = {
           romanization: "biànlì shāngdiàn shénme dōu yǒu.",
           translation: "Le convenience store a de tout.",
           content:
-            "Taiwan possède la plus haute densité de convenience stores au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, oeufs au thé). Les convenience stores sont ouverts 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
+            "Taiwan possède la plus haute densité de convenience stores au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les convenience stores sont ouverts 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
         },
         {
           type: "example",
@@ -200,14 +200,14 @@ export const unit61: CourseUnit = {
           "wǒmen yǒu dànbǐng, sānmíngzhì, luóbogāo. nǐ yào bú yào hē dòujiāng?",
         french:
           "On a des dànbǐng, des sandwichs, du gâteau de navet. Tu veux du lait de soja ?",
-        note: "蛋餅 = crêpe aux oeufs, 蘿蔔糕 = gâteau de navet, 豆漿 = lait de soja.",
+        note: "蛋餅 = crêpe aux œufs, 蘿蔔糕 = gâteau de navet, 豆漿 = lait de soja.",
       },
       {
         speaker: "Sophie",
         native: "我想要吃蛋餅。可以加蛋嗎？",
         romanization: "wǒ xiǎng yào chī dànbǐng. kěyǐ jiā dàn ma?",
-        french: "Je voudrais un dànbǐng. On peut ajouter un oeuf ?",
-        note: "加蛋 (jiā dàn) = ajouter un oeuf — très courant dans les 早餐店.",
+        french: "Je voudrais un dànbǐng. On peut ajouter un œuf ?",
+        note: "加蛋 (jiā dàn) = ajouter un œuf — très courant dans les 早餐店.",
       },
       {
         speaker: "老闆娘",
@@ -243,7 +243,7 @@ export const unit61: CourseUnit = {
         romanization:
           "dànbǐng jiā dàn sānshíwǔ kuài, nǎichá èrshí kuài, yígòng wǔshíwǔ kuài.",
         french:
-          "Le dànbǐng avec oeuf, 35 dollars ; le thé au lait, 20 dollars ; 55 dollars en tout.",
+          "Le dànbǐng avec œuf, 35 dollars ; le thé au lait, 20 dollars ; 55 dollars en tout.",
         note: "塊 (kuài) = dollar (informel pour 元). 55 NT$ = environ 1,60 euro.",
       },
       {
@@ -258,7 +258,7 @@ export const unit61: CourseUnit = {
   },
 
   keyPoints: [
-    "Les aliments de base : 米飯 (riz), 麵包 (pain), 雞蛋 (oeuf), 肉 (viande), 水果 (fruits), 蔬菜 (légumes)",
+    "Les aliments de base : 米飯 (riz), 麵包 (pain), 雞蛋 (œuf), 肉 (viande), 水果 (fruits), 蔬菜 (légumes)",
     "Commander avec 要 (direct) ou 想要 (plus poli) : 我要一杯咖啡, 我想要吃蛋餅",
     "Exprimer la quantité : 一點 (un peu), 很多 (beaucoup), 多一點 (un peu plus), 少一點 (un peu moins)",
     "Les trois repas : 早餐 (petit-déjeuner), 午餐 (déjeuner), 晚餐 (dîner), plus 點心 (en-cas)",
@@ -294,12 +294,12 @@ export const unit61: CourseUnit = {
       term: "雞蛋",
       romanization: "jīdàn",
       reading: "ㄐㄧ ㄉㄢˋ",
-      french: "Oeuf (de poule)",
+      french: "Œuf (de poule)",
       english: "Egg (chicken)",
       example: {
         sentence: "早餐我吃了兩個雞蛋。",
         romanization: "zǎocān wǒ chī le liǎng ge jīdàn.",
-        translation: "Au petit-déjeuner, j'ai mangé deux oeufs.",
+        translation: "Au petit-déjeuner, j'ai mangé deux œufs.",
       },
     },
     {
@@ -463,12 +463,12 @@ export const unit61: CourseUnit = {
       id: "unit-61-ex2",
       type: "translate",
       question: "Que signifie 你要不要加蛋 ?",
-      correctAnswer: "Tu veux ajouter un oeuf ?",
+      correctAnswer: "Tu veux ajouter un œuf ?",
       options: [
-        "Tu veux ajouter un oeuf ?",
-        "Tu as mangé un oeuf ?",
-        "Tu aimes les oeufs ?",
-        "Tu veux enlever l'oeuf ?",
+        "Tu veux ajouter un œuf ?",
+        "Tu as mangé un œuf ?",
+        "Tu aimes les œufs ?",
+        "Tu veux enlever l'œuf ?",
       ],
     },
     {

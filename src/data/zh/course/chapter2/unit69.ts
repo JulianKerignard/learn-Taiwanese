@@ -142,9 +142,9 @@ export const unit69: CourseUnit = {
           type: "example",
           native: "我家有四個人：爸爸、媽媽、姊姊和我。",
           romanization: "wǒ jiā yǒu sì ge rén: bàba, māma, jiějie hé wǒ.",
-          translation: "Nous sommes quatre dans ma famille : mon père, ma mère, ma grande soeur et moi.",
+          translation: "Nous sommes quatre dans ma famille : mon père, ma mère, ma grande sœur et moi.",
           content:
-            "家 (jiā) = famille / maison. 爸爸 (bàba) = papa. 媽媽 (māma) = maman. 姊姊 (jiějie) = grande soeur.",
+            "家 (jiā) = famille / maison. 爸爸 (bàba) = papa. 媽媽 (māma) = maman. 姊姊 (jiějie) = grande sœur.",
         },
         {
           type: "text",
@@ -285,13 +285,13 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex8",
       type: "comprehension",
       question:
-        "Quelqu'un dit : 「我家有四個人：爸爸、媽媽、哥哥和我。」 Combien de frères et soeurs a cette personne ?",
+        "Quelqu'un dit : 「我家有四個人：爸爸、媽媽、哥哥和我。」 Combien de frères et sœurs a cette personne ?",
       correctAnswer: "Un grand frère",
       options: [
         "Un grand frère",
         "Deux frères",
         "Un petit frère",
-        "Aucun frère ni soeur",
+        "Aucun frère ni sœur",
       ],
     },
     {

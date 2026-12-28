@@ -18,7 +18,7 @@ export const unit60: CourseUnit = {
         {
           type: "text",
           content:
-            "Les adjectifs sont au coeur de la communication quotidienne. Ils permettent d'exprimer des opinions, de décrire des situations et de comparer des expériences. En chinois, les adjectifs fonctionnent comme des verbes d'état : ils n'ont pas besoin du verbe « être » (是) pour former une phrase. On dit 天氣很熱 (le temps est chaud) et non 天氣是熱. Cette particularité est essentielle à comprendre pour les francophones.",
+            "Les adjectifs sont au cœur de la communication quotidienne. Ils permettent d'exprimer des opinions, de décrire des situations et de comparer des expériences. En chinois, les adjectifs fonctionnent comme des verbes d'état : ils n'ont pas besoin du verbe « être » (是) pour former une phrase. On dit 天氣很熱 (le temps est chaud) et non 天氣是熱. Cette particularité est essentielle à comprendre pour les francophones.",
         },
         {
           type: "example",

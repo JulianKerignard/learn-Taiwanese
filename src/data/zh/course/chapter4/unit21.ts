@@ -381,7 +381,7 @@ export const unit21: CourseUnit = {
     "太 + adjectif + 了 = exclamation de degré. Positif : 太好了 (super). Négatif : 太貴了 (trop cher). C'est la structure exclamative la plus courante au quotidien.",
     "Double 了 (verbe + 了₁ + durée + 了₂) = depuis [durée] et ça continue. 我學了三個月了 = j'étudie depuis 3 mois. Sans le 了₂ final, l'action serait terminée.",
     "了₁ (après le verbe) = action accomplie. 了₂ (fin de phrase) = changement de situation. Quand le verbe est en fin de phrase, les deux sens se superposent naturellement.",
-    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. DIFFERENT de 我沒吃 = je n'ai pas mangé (négation du passé).",
+    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. DIFFÉRENT de 我沒吃 = je n'ai pas mangé (négation du passé).",
   ],
 
   vocabulary: [

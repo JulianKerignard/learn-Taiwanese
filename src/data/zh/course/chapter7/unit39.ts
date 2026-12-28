@@ -336,7 +336,7 @@ export const unit39: CourseUnit = {
       options: [
         "Parce qu'il faut attendre trop longtemps",
         "Parce que c'est trop cher",
-        "Parce que le boeuf n'est pas bon",
+        "Parce que le bœuf n'est pas bon",
         "Parce que c'est fermé",
       ],
     },

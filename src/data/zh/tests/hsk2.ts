@@ -312,9 +312,9 @@ const listeningSection = {
       id: "hsk2-l-26",
       type: "listen" as const,
       question: "這家餐廳的牛肉麵很好吃",
-      correctAnswer: "La soupe de nouilles au boeuf de ce restaurant est délicieuse",
+      correctAnswer: "La soupe de nouilles au bœuf de ce restaurant est délicieuse",
       options: [
-        "La soupe de nouilles au boeuf de ce restaurant est délicieuse",
+        "La soupe de nouilles au bœuf de ce restaurant est délicieuse",
         "Ce restaurant n'a pas de nouilles",
         "Ce restaurant est trop cher",
         "Ce restaurant est fermé aujourd'hui",

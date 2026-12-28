@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit73: CourseUnit = {
   id: "unit-73",
   number: 73,
-  title: "Les complements directionnels",
+  title: "Les compléments directionnels",
   titleNative: "趨向補語",
   chapter: 3,
   description:
-    "Apprenez les complements directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figures (想起來 = se souvenir). Le locuteur est toujours le point de reference.",
+    "Apprenez les compléments directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figurés (想起來 = se souvenir). Le locuteur est toujours le point de référence.",
   icon: "來",
 
   sections: [
@@ -18,21 +18,21 @@ export const unit73: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, le mouvement se decrit par rapport au locuteur. 來 indique un mouvement VERS le locuteur. 去 indique un mouvement LOIN du locuteur. On combine une direction (進 entrer, 出 sortir, 上 monter, 下 descendre, 回 revenir, 過 traverser) avec 來 ou 去.",
+            "En chinois, le mouvement se décrit par rapport au locuteur. 來 indique un mouvement VERS le locuteur. 去 indique un mouvement LOIN du locuteur. On combine une direction (進 entrer, 出 sortir, 上 monter, 下 descendre, 回 revenir, 過 traverser) avec 來 ou 去.",
         },
         {
           type: "example",
           native: "進來 vs 進去",
           romanization: "jìn lái vs jìn qù",
-          translation: "entrer (vers ici) vs entrer (vers la-bas)",
+          translation: "entrer (vers ici) vs entrer (vers là-bas)",
           content:
-            "進來 = entre ici (vers moi). 進去 = entre la-bas (loin de moi). La direction est la meme (entrer), mais la perspective change.",
+            "進來 = entre ici (vers moi). 進去 = entre là-bas (loin de moi). La direction est la même (entrer), mais la perspective change.",
         },
         {
           type: "example",
           native: "出來 vs 出去",
           romanization: "chū lái vs chū qù",
-          translation: "sortir (vers ici) vs sortir (vers la-bas)",
+          translation: "sortir (vers ici) vs sortir (vers là-bas)",
           content:
             "出來 = sors ici (vers moi). 出去 = sors (de chez moi, loin). « Sors de chez moi ! » = 出去！",
         },
@@ -40,9 +40,9 @@ export const unit73: CourseUnit = {
           type: "example",
           native: "上來 vs 上去",
           romanization: "shàng lái vs shàng qù",
-          translation: "monter (vers ici) vs monter (vers la-haut)",
+          translation: "monter (vers ici) vs monter (vers là-haut)",
           content:
-            "上來 = monte ici (je suis en haut). 上去 = monte la-haut (je suis en bas).",
+            "上來 = monte ici (je suis en haut). 上去 = monte là-haut (je suis en bas).",
         },
         {
           type: "example",
@@ -56,22 +56,22 @@ export const unit73: CourseUnit = {
           type: "example",
           native: "回來 vs 回去",
           romanization: "huí lái vs huí qù",
-          translation: "revenir (vers ici) vs retourner (vers la-bas)",
+          translation: "revenir (vers ici) vs retourner (vers là-bas)",
           content:
-            "回來 = revenir (vers le lieu ou je suis). 回去 = retourner (vers un autre lieu). 你什麼時候回來？ (Tu reviens quand ?)",
+            "回來 = revenir (vers le lieu où je suis). 回去 = retourner (vers un autre lieu). 你什麼時候回來？ (Tu reviens quand ?)",
         },
         {
           type: "example",
           native: "過來 vs 過去",
           romanization: "guò lái vs guò qù",
-          translation: "venir (vers ici) vs aller (vers la-bas)",
+          translation: "venir (vers ici) vs aller (vers là-bas)",
           content:
-            "過來 = viens ici (traverse vers moi). 過去 = va la-bas (traverse loin de moi). 你過來一下！ (Viens ici un instant !)",
+            "過來 = viens ici (traverse vers moi). 過去 = va là-bas (traverse loin de moi). 你過來一下！ (Viens ici un instant !)",
         },
         {
           type: "tip",
           content:
-            "Le locuteur est TOUJOURS le point de reference. Si je suis dans la maison et que tu es dehors : 進來 (entre vers moi). Si je suis dehors et que tu es dans la maison : 出來 (sors vers moi).",
+            "Le locuteur est TOUJOURS le point de référence. Si je suis dans la maison et que tu es dehors : 進來 (entre vers moi). Si je suis dehors et que tu es dans la maison : 出來 (sors vers moi).",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const unit73: CourseUnit = {
         {
           type: "text",
           content:
-            "On peut combiner un verbe d'action + une direction + 來/去 pour creer des descriptions de mouvement tres precises. Structure : Verbe + Direction + 來/去. Le verbe decrit comment on bouge, la direction indique ou, et 來/去 indique par rapport a qui.",
+            "On peut combiner un verbe d'action + une direction + 來/去 pour créer des descriptions de mouvement très précises. Structure : Verbe + Direction + 來/去. Le verbe décrit comment on bouge, la direction indique où, et 來/去 indique par rapport à qui.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit73: CourseUnit = {
           romanization: "zǒu jìn lái",
           translation: "marcher pour entrer ici",
           content:
-            "走 (marcher) + 進 (entrer) + 來 (vers moi). Quelqu'un marche et entre dans la piece ou je suis.",
+            "走 (marcher) + 進 (entrer) + 來 (vers moi). Quelqu'un marche et entre dans la pièce où je suis.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit73: CourseUnit = {
           romanization: "pǎo chū qù",
           translation: "courir pour sortir (loin de moi)",
           content:
-            "跑 (courir) + 出 (sortir) + 去 (loin de moi). Quelqu'un court et sort de l'endroit ou je suis.",
+            "跑 (courir) + 出 (sortir) + 去 (loin de moi). Quelqu'un court et sort de l'endroit où je suis.",
         },
         {
           type: "example",
@@ -106,7 +106,7 @@ export const unit73: CourseUnit = {
           romanization: "ná shàng lái",
           translation: "prendre et monter (vers moi)",
           content:
-            "拿 (prendre) + 上 (monter) + 來 (vers moi). Quelqu'un prend un objet et le monte jusqu'a moi (je suis en haut).",
+            "拿 (prendre) + 上 (monter) + 來 (vers moi). Quelqu'un prend un objet et le monte jusqu'à moi (je suis en haut).",
         },
         {
           type: "example",
@@ -114,31 +114,31 @@ export const unit73: CourseUnit = {
           romanization: "dài huí qù",
           translation: "emporter en repartant",
           content:
-            "帶 (apporter) + 回 (retourner) + 去 (loin de moi). Emporter quelque chose en retournant la-bas.",
+            "帶 (apporter) + 回 (retourner) + 去 (loin de moi). Emporter quelque chose en retournant là-bas.",
         },
         {
           type: "example",
           native: "搬進來",
           romanization: "bān jìn lái",
-          translation: "demenager pour entrer ici",
+          translation: "déménager pour entrer ici",
           content:
-            "搬 (demenager/porter) + 進 (entrer) + 來 (vers moi). Porter quelque chose de lourd pour l'amener a l'interieur.",
+            "搬 (déménager/porter) + 進 (entrer) + 來 (vers moi). Porter quelque chose de lourd pour l'amener à l'intérieur.",
         },
         {
           type: "warning",
           content:
-            "Quand il y a un lieu apres le verbe directionnel, il se place ENTRE la direction et 來/去 : 走進教室來 (marcher pour entrer dans la salle de classe vers ici). Le lieu s'insere dans la structure.",
+            "Quand il y a un lieu après le verbe directionnel, il se place ENTRE la direction et 來/去 : 走進教室來 (marcher pour entrer dans la salle de classe vers ici). Le lieu s'insère dans la structure.",
         },
       ],
     },
     {
-      title: "Usages figures",
+      title: "Usages figurés",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Beaucoup de complements directionnels ont des sens figures (abstraits) en plus de leur sens physique. Ces usages sont extremement courants dans la conversation quotidienne.",
+            "Beaucoup de compléments directionnels ont des sens figurés (abstraits) en plus de leur sens physique. Ces usages sont extrêmement courants dans la conversation quotidienne.",
         },
         {
           type: "example",
@@ -146,55 +146,55 @@ export const unit73: CourseUnit = {
           romanization: "xiǎng qǐ lái",
           translation: "se souvenir soudain",
           content:
-            "想 (penser) + 起來 (se lever). Image : un souvenir « se leve » dans l'esprit. 我想起來了！ (Ca y est, je me souviens !)",
+            "想 (penser) + 起來 (se lever). Image : un souvenir « se lève » dans l'esprit. 我想起來了！ (Ça y est, je me souviens !)",
         },
         {
           type: "example",
           native: "看出來",
           romanization: "kàn chū lái",
-          translation: "realiser en regardant, deviner",
+          translation: "réaliser en regardant, deviner",
           content:
-            "看 (regarder) + 出來 (sortir vers ici). Image : la verite « sort » de ce qu'on regarde. 我看出來他不開心。 (J'ai remarque qu'il n'est pas content.)",
+            "看 (regarder) + 出來 (sortir vers ici). Image : la vérité « sort » de ce qu'on regarde. 我看出來他不開心。 (J'ai remarqué qu'il n'est pas content.)",
         },
         {
           type: "example",
           native: "說下去",
           romanization: "shuō xià qù",
-          translation: "continuer a parler",
+          translation: "continuer à parler",
           content:
-            "說 (parler) + 下去 (descendre). Image : la parole « continue vers le bas », donc continue. 請你說下去。 (Continue, s'il te plait.)",
+            "說 (parler) + 下去 (descendre). Image : la parole « continue vers le bas », donc continue. 請你說下去。 (Continue, s'il te plaît.)",
         },
         {
           type: "example",
           native: "冷起來",
           romanization: "lěng qǐ lái",
-          translation: "commencer a faire froid",
+          translation: "commencer à faire froid",
           content:
-            "冷 (froid) + 起來 (se lever). 起來 avec un adjectif = commencer a devenir. 天氣冷起來了。 (Il commence a faire froid.)",
+            "冷 (froid) + 起來 (se lever). 起來 avec un adjectif = commencer à devenir. 天氣冷起來了。 (Il commence à faire froid.)",
         },
         {
           type: "tip",
           content:
-            "起來 figure = commencer a, se mettre a. 下去 figure = continuer a. Ce sont les deux usages figures les plus frequents. 笑起來 (se mettre a rire), 住下去 (continuer a habiter).",
+            "起來 figuré = commencer à, se mettre à. 下去 figuré = continuer à. Ce sont les deux usages figurés les plus fréquents. 笑起來 (se mettre à rire), 住下去 (continuer à habiter).",
         },
       ],
     },
   ],
 
   dialogue: {
-    context: "Julian demenage dans un nouvel appartement a Taipei. Son ami taiwanais l'aide.",
+    context: "Julian déménage dans un nouvel appartement à Taipei. Son ami taiwanais l'aide.",
     lines: [
       {
         speaker: "Ami",
         native: "這個箱子，搬上去還是搬下來？",
         romanization: "zhège xiāngzi, bān shàng qù háishì bān xià lái?",
-        french: "Cette boite, on la monte ou on la descend ?",
+        french: "Cette boîte, on la monte ou on la descend ?",
       },
       {
         speaker: "Julian",
         native: "搬上去，放在二樓的房間。",
         romanization: "bān shàng qù, fàng zài èr lóu de fángjiān.",
-        french: "Monte-la, pose-la dans la chambre au deuxieme etage.",
+        french: "Monte-la, pose-la dans la chambre au deuxième étage.",
       },
       {
         speaker: "Ami",
@@ -218,15 +218,15 @@ export const unit73: CourseUnit = {
         speaker: "Julian",
         native: "我想起來了，牠喜歡那邊的花園！",
         romanization: "wǒ xiǎng qǐ lái le, tā xǐhuān nàbiān de huāyuán!",
-        french: "Ah oui, je me souviens, il aime le jardin la-bas !",
+        french: "Ah oui, je me souviens, il aime le jardin là-bas !",
       },
     ],
   },
 
   keyPoints: [
-    "來 = mouvement vers le locuteur, 去 = mouvement loin du locuteur — le locuteur est toujours le point de reference",
-    "Structure combinee : Verbe + Direction + 來/去 (走進來 = marcher pour entrer vers ici)",
-    "起來 figure = commencer a / se souvenir (想起來), 下去 figure = continuer a (說下去)",
+    "來 = mouvement vers le locuteur, 去 = mouvement loin du locuteur — le locuteur est toujours le point de référence",
+    "Structure combinée : Verbe + Direction + 來/去 (走進來 = marcher pour entrer vers ici)",
+    "起來 figuré = commencer à / se souvenir (想起來), 下去 figuré = continuer à (說下去)",
     "Le lieu se place entre la direction et 來/去 : 走進教室來 (entrer dans la classe vers ici)",
   ],
 
@@ -240,7 +240,7 @@ export const unit73: CourseUnit = {
       example: {
         sentence: "請進來！",
         romanization: "qǐng jìn lái!",
-        translation: "Entrez, s'il vous plait !",
+        translation: "Entrez, s'il vous plaît !",
       },
     },
     {
@@ -276,7 +276,7 @@ export const unit73: CourseUnit = {
       example: {
         sentence: "請說下去。",
         romanization: "qǐng shuō xià qù.",
-        translation: "Continue, s'il te plait.",
+        translation: "Continue, s'il te plaît.",
       },
     },
     {
@@ -295,7 +295,7 @@ export const unit73: CourseUnit = {
       term: "過去",
       romanization: "guò qù",
       reading: "ㄍㄨㄛˋ ㄑㄩˋ",
-      french: "aller (vers la-bas) / le passe",
+      french: "aller (vers là-bas) / le passé",
       english: "to go over / the past",
       example: {
         sentence: "我過去看看。",
@@ -307,12 +307,12 @@ export const unit73: CourseUnit = {
       term: "起來",
       romanization: "qǐ lái",
       reading: "ㄑㄧˇ ㄌㄞˊ",
-      french: "se lever / commencer a",
+      french: "se lever / commencer à",
       english: "to get up / to start (doing)",
       example: {
         sentence: "他笑起來了。",
         romanization: "tā xiào qǐ lái le.",
-        translation: "Il s'est mis a rire.",
+        translation: "Il s'est mis à rire.",
       },
     },
     {
@@ -355,7 +355,7 @@ export const unit73: CourseUnit = {
       term: "出來",
       romanization: "chū lái",
       reading: "ㄔㄨ ㄌㄞˊ",
-      french: "sortir (vers ici) / apparaitre",
+      french: "sortir (vers ici) / apparaître",
       english: "to come out",
       example: {
         sentence: "太陽出來了！",
@@ -372,7 +372,7 @@ export const unit73: CourseUnit = {
       example: {
         sentence: "他走進去了。",
         romanization: "tā zǒu jìn qù le.",
-        translation: "Il est entre (a l'interieur).",
+        translation: "Il est entré (à l'intérieur).",
       },
     },
   ],
@@ -381,29 +381,29 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex1",
       type: "fill-blank",
-      question: "請___！(Entrez, s'il vous plait ! — je suis a l'interieur)",
+      question: "請___！(Entrez, s'il vous plaît ! — je suis à l'intérieur)",
       correctAnswer: "進來",
       options: ["進來", "進去", "出來", "出去"],
       optionsHint: ["jìn lái", "jìn qù", "chū lái", "chū qù"],
       optionsReading: ["ㄐㄧㄣˋ ㄌㄞˊ", "ㄐㄧㄣˋ ㄑㄩˋ", "ㄔㄨ ㄌㄞˊ", "ㄔㄨ ㄑㄩˋ"],
-      hint: "Le locuteur est a l'interieur, donc le mouvement va VERS lui.",
+      hint: "Le locuteur est à l'intérieur, donc le mouvement va VERS lui.",
     },
     {
       id: "unit-73-ex2",
       type: "comprehension",
-      question: "Si je suis en bas et que je dis a quelqu'un de monter, je dis :",
-      correctAnswer: "上去 — monter vers la-haut (je suis en bas)",
+      question: "Si je suis en bas et que je dis à quelqu'un de monter, je dis :",
+      correctAnswer: "上去 — monter vers là-haut (je suis en bas)",
       options: [
         "上來 — monter vers moi (je suis en haut)",
-        "上去 — monter vers la-haut (je suis en bas)",
+        "上去 — monter vers là-haut (je suis en bas)",
         "下來 — descendre vers moi",
-        "下去 — descendre vers la-bas",
+        "下去 — descendre vers là-bas",
       ],
       optionsHint: [
         "shàng lái — monter vers moi",
-        "shàng qù — monter vers la-haut",
+        "shàng qù — monter vers là-haut",
         "xià lái — descendre vers moi",
-        "xià qù — descendre vers la-bas",
+        "xià qù — descendre vers là-bas",
       ],
       optionsReading: [
         "ㄕㄤˋ ㄌㄞˊ — monter vers moi",
@@ -415,7 +415,7 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex3",
       type: "translate",
-      question: "Comment dit-on « Le chat a couru dehors » (je suis a l'interieur) ?",
+      question: "Comment dit-on « Le chat a couru dehors » (je suis à l'intérieur) ?",
       correctAnswer: "貓跑出去了。",
       options: ["貓跑出去了。", "貓跑出來了。", "貓跑進去了。", "貓出去跑了。"],
       optionsHint: [
@@ -434,12 +434,12 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex4",
       type: "fill-blank",
-      question: "我想___了，他叫王先生！(Ca y est, je me souviens !)",
+      question: "我想___了，他叫王先生！(Ça y est, je me souviens !)",
       correctAnswer: "起來",
       options: ["起來", "出來", "下去", "回來"],
       optionsHint: ["qǐ lái", "chū lái", "xià qù", "huí lái"],
       optionsReading: ["ㄑㄧˇ ㄌㄞˊ", "ㄔㄨ ㄌㄞˊ", "ㄒㄧㄚˋ ㄑㄩˋ", "ㄏㄨㄟˊ ㄌㄞˊ"],
-      hint: "想 + ? = se souvenir soudain (sens figure).",
+      hint: "想 + ? = se souvenir soudain (sens figuré).",
     },
     {
       id: "unit-73-ex5",
@@ -469,17 +469,17 @@ export const unit73: CourseUnit = {
       id: "unit-73-ex6",
       type: "comprehension",
       question: "Que signifie 說下去 ?",
-      correctAnswer: "Continuer a parler (sens figure de 下去)",
+      correctAnswer: "Continuer à parler (sens figuré de 下去)",
       options: [
-        "Continuer a parler (sens figure de 下去)",
+        "Continuer à parler (sens figuré de 下去)",
         "Parler en descendant",
-        "Arreter de parler",
+        "Arrêter de parler",
         "Parler plus bas",
       ],
       optionsHint: [
         "shuō xià qù — continuer",
         "shuō xià qù — descendre",
-        "shuō xià qù — arreter",
+        "shuō xià qù — arrêter",
         "shuō xià qù — plus bas",
       ],
       optionsReading: [
@@ -492,7 +492,7 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex7",
       type: "fill-blank",
-      question: "他走___教室___了。(Il est entre dans la salle de classe en marchant — je suis dans la classe.)",
+      question: "他走___教室___了。(Il est entré dans la salle de classe en marchant — je suis dans la classe.)",
       correctAnswer: "進...來",
       options: ["進...來", "進...去", "出...來", "出...去"],
       optionsHint: ["jìn...lái", "jìn...qù", "chū...lái", "chū...qù"],
@@ -502,7 +502,7 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex8",
       type: "translate",
-      question: "Comment dit-on « Il commence a faire froid » ?",
+      question: "Comment dit-on « Il commence à faire froid » ?",
       correctAnswer: "天氣冷起來了。",
       options: [
         "天氣冷起來了。",

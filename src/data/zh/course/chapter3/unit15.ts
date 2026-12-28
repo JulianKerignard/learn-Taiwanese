@@ -189,7 +189,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "AVEC LES VERBES D'ETAT ET D'OPINION : 喜歡 (aimer), 覺得 (trouver), 知道 (savoir), 認為 (penser) n'utilisent normalement pas 了 car ils décrivent des états, pas des actions ponctuelles. Exception : quand il y a un CHANGEMENT (ce sera le sujet de l'unité 21 sur 了₂).",
+            "AVEC LES VERBES D'ÉTAT ET D'OPINION : 喜歡 (aimer), 覺得 (trouver), 知道 (savoir), 認為 (penser) n'utilisent normalement pas 了 car ils décrivent des états, pas des actions ponctuelles. Exception : quand il y a un CHANGEMENT (ce sera le sujet de l'unité 21 sur 了₂).",
         },
         {
           type: "example",
@@ -202,7 +202,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "LA NEGATION AU PASSE : pour nier une action passée, on utilise 沒(有) + verbe, SANS 了. La négation avec 沒 exclut automatiquement 了.",
+            "LA NÉGATION AU PASSÉ : pour nier une action passée, on utilise 沒(有) + verbe, SANS 了. La négation avec 沒 exclut automatiquement 了.",
         },
         {
           type: "example",
@@ -222,7 +222,7 @@ export const unit15: CourseUnit = {
         {
           type: "warning",
           content:
-            "不...了 existe mais a un sens DIFFERENT : il signifie « ne plus... » (changement de situation, c'est un 了₂). Exemple : 我不吃了 = je ne mange plus (j'arrête). Ce n'est PAS la négation du passé. Pour nier le passé, c'est toujours 沒(有) + verbe.",
+            "不...了 existe mais a un sens DIFFÉRENT : il signifie « ne plus... » (changement de situation, c'est un 了₂). Exemple : 我不吃了 = je ne mange plus (j'arrête). Ce n'est PAS la négation du passé. Pour nier le passé, c'est toujours 沒(有) + verbe.",
         },
         {
           type: "tip",
@@ -608,7 +608,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex10",
       type: "translate",
-      question: "Comment dit-on « J'ai mange » ?",
+      question: "Comment dit-on « J'ai mangé » ?",
       correctAnswer: "我吃了",
       options: ["我吃了", "我吃過", "我在吃", "我吃"],
       optionsHint: ["wǒ chī le", "wǒ chī guò", "wǒ zài chī", "wǒ chī"],
@@ -626,7 +626,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex12",
       type: "translate",
-      question: "Comment dit-on « Nous avons achete deux billets » ?",
+      question: "Comment dit-on « Nous avons acheté deux billets » ?",
       correctAnswer: "我們買了兩張票",
       options: ["我們買了兩張票", "我們買兩張票了", "我們沒買了票", "我們在買兩張票"],
       optionsHint: ["wǒmen mǎi le liǎng zhāng piào", "wǒmen mǎi liǎng zhāng piào le", "wǒmen méi mǎi le piào", "wǒmen zài mǎi liǎng zhāng piào"],
@@ -648,9 +648,9 @@ export const unit15: CourseUnit = {
       id: "unit-15-ex14",
       type: "comprehension",
       question: "La phrase « 她喜歡了台灣 » est-elle correcte pour dire « elle aime Taiwan » ?",
-      correctAnswer: "Non — 喜歡 est un verbe d'etat, pas de 了 sauf changement de situation",
+      correctAnswer: "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
       options: [
-        "Non — 喜歡 est un verbe d'etat, pas de 了 sauf changement de situation",
+        "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
         "Oui, c'est parfaitement correct",
         "Non — il faut dire 她是喜歡台灣",
         "Non — il faut utiliser 過",
