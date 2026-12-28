@@ -52,8 +52,9 @@ export default async function LanguageLayout({
           Aller au contenu principal
         </a>
         <TopBar lang={language.segment} />
-        {/* Full width: a page opens with a PageHead, then sets its text in `.page`. */}
-        <main id="main-content" className="min-h-[70vh]">
+        {/* Full width: a page opens with a PageHead, then sets its text in `.page`.
+            Clipped: a stamp lands from above the page, wider than a phone at first. */}
+        <main id="main-content" className="min-h-[70vh] overflow-x-clip">
           {children}
         </main>
         <Contents lang={language.segment} />

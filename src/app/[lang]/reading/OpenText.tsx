@@ -151,8 +151,7 @@ export default function OpenText({
       </PageHead>
 
       <div
-        // The stamp lands from above the page: at its largest it is wider than a phone.
-        className="page overflow-x-clip"
+        className="page"
         // Whatever is touched while the voice reads on takes over from it, but
         // its own bar.
         onClickCapture={(event) => {
