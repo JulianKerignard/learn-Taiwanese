@@ -3,7 +3,7 @@
 import Drill from "@/components/signs/Drill";
 import type { LanguageSegment } from "@/lib/language";
 import type { KanjiProgress } from "@/types/kanji";
-import { drillQuestions, entryOf, lessonTitle, type DrillMode, type KanjiCourse } from "./kanji-ui";
+import { NOUN, drillQuestions, entryOf, type DrillMode, type KanjiCourse } from "./kanji-ui";
 
 const MODES: { id: DrillMode; label: string; note: string }[] = [
   { id: "meaning", label: "Le sens", note: "Un kanji, quatre sens" },
@@ -30,11 +30,11 @@ export default function KanjiDrill({
       lang={lang}
       head="kanji"
       modes={MODES}
-      lessons={course.lessons.map((lesson) => ({ id: lesson.unitId, title: lessonTitle(lesson), signs: lesson.kanji }))}
+      lessons={course.lessons.map(({ unitId, number, unitTitle, kanji }) => ({ id: unitId, number, title: unitTitle, signs: kanji }))}
       signs={course.kanji.map((card) => entryOf(card, course.words))}
       progress={progress}
       weakLimit={WEAK_LIMIT}
-      noun={["kanji", "kanji"]}
+      noun={NOUN}
       build={(ids, seen, mode, count) => drillQuestions({ ids, seen, mode, count }, course, progress, Math.random)}
       onAnswer={onAnswer}
     />

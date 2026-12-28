@@ -1,14 +1,24 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { resultsOf, type Quiz, type QuizItem } from "@/components/signs/quiz";
+import { useEffect, useEffectEvent, useMemo, useRef } from "react";
+import { newQuiz, resultsOf, type Quiz, type QuizResult } from "@/components/signs/quiz";
 import { checkAchievements } from "@/lib/gamification";
-import { dayKey, planDailySession, type DailyGoal, type DailyPlan } from "@/lib/kana";
-import { KEYS, addStudyTime, getGamification, saveGamification, storageGet, storageSet, updateStreak } from "@/lib/storage";
+import { SESSION_KEY, dayKey, pausedSession, planDailySession, type DailyGoal, type DailyPlan } from "@/lib/kana";
+import { KEYS, addStudyTime, getGamification, saveGamification, stampDay, storageGet, storageKey, storageSet } from "@/lib/storage";
 import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
 import type { KanaDaily, KanaDay, KanaLesson, KanaProgress, KanaWord } from "@/types/kana";
-import { buildLessonQuiz, drawTargets, questionsFor, seenIds, signsOf, wordsWith, type DrillMode, type KanaCourse } from "./kana-ui";
+import {
+  buildLessonQuiz,
+  drawTargets,
+  questionsFor,
+  redoQuestions,
+  seenIds,
+  signsOf,
+  wordsWith,
+  type DrillMode,
+  type KanaCourse,
+} from "./kana-ui";
 
 /** Asked once the day's session is done and the learner wants more. */
 export const BONUS_QUESTIONS = 30;
@@ -26,34 +36,65 @@ const readDaily = (): KanaDaily => {
 
 export type Step =
   | { kind: "review" | "practice"; quiz: Quiz }
+  /** Signs missed in a session, asked again after it. */
+  | { kind: "redo"; ids: string[]; quiz: Quiz }
+  /** `index`: the sign on screen. */
   | { kind: "discover"; lesson: KanaLesson; index: number }
   | { kind: "learn"; lesson: KanaLesson; quiz: Quiz }
-  | { kind: "read"; words: KanaWord[] };
+  /** `index`: the word on screen. */
+  | { kind: "read"; words: KanaWord[]; index: number };
 
+/** Plain data: it is stored as it stands. */
 export interface Session {
+  /** The local day it was last worked on. */
+  day: string;
   /** Frozen when the session starts. */
   plan: DailyPlan;
+  /** After the session of the day. */
   bonus: boolean;
   /** Each is filled in as it begins, from the progress as it is then. */
   steps: Step[];
   /** Past the last step, the session is over. */
   at: number;
+  /** With the session on screen. */
+  seconds: number;
+  /** Its end stamped the day. */
+  stamped: boolean;
 }
 
 export const isOver = (session: Session) => session.at >= session.steps.length;
 
 export const sessionResults = (session: Session) => session.steps.flatMap((step) => ("quiz" in step ? resultsOf(step.quiz) : []));
 
-const BLANK: Quiz = { items: [], marks: [] };
+const BLANK = newQuiz([]);
 
 /** Called from event handlers only; a module function keeps the render pure. */
 const clock = () => Date.now();
+
+const readSession = () => pausedSession(storageGet<Session | null>(SESSION_KEY, null), clock());
+
+/** Straight to localStorage, like the drafts of the mock tests: written at every answer, it never schedules a sync. */
+function storeSession(session: Session) {
+  try {
+    const key = storageKey(SESSION_KEY);
+    if (isOver(session)) localStorage.removeItem(key);
+    else localStorage.setItem(key, JSON.stringify(session));
+  } catch {
+    // localStorage full or unavailable: the session goes on, in memory only.
+  }
+}
+
+/** The step under way, changed. */
+const change = (session: Session, patch: { index: number } | { quiz: Quiz }): Session => ({
+  ...session,
+  steps: session.steps.map((step, i) => (i === session.at ? ({ ...step, ...patch } as Step) : step)),
+});
 
 /**
  * The daily session: 15 or 30 minutes that take the learner through the
  * syllabary one day at a time. Due reviews first, then the next lessons in
  * order, questions on every sign met until the goal is filled, and a few words
- * to read. It stays in memory while the learner looks at another tab of the page.
+ * to read. Left halfway, it is found again as it was until the end of the day.
  */
 export function useDailySession({
   course,
@@ -72,56 +113,57 @@ export function useDailySession({
   // As of hydration: the overview is a snapshot, taken again when a session
   // starts and when it ends.
   const [now, setNow] = useClientState(clock, 0);
-  const [session, setSession] = useState<Session | null>(null);
-  const [elapsed, setElapsed] = useState(0);
-  const savedSeconds = useRef(0);
+  const [session, setSession] = useClientState<Session | null>(readSession, null);
+  /** Seconds on screen that keep() has not counted yet. */
+  const uncounted = useRef(0);
   const running = onStage && session !== null && !isOver(session);
 
-  const save = useCallback(
-    (update: (stored: KanaDaily) => KanaDaily) => {
-      // From the store: another tab may have written since.
-      const next = update(readDaily());
-      storageSet(KEYS.kanaDaily, next);
-      setDaily(next);
-    },
-    [setDaily]
-  );
+  function saveDaily(next: KanaDaily) {
+    storageSet(KEYS.kanaDaily, next);
+    setDaily(next);
+  }
 
-  const updateToday = useCallback(
-    (update: (day: KanaDay) => KanaDay) => {
-      const today = dayKey(clock());
-      save((stored) => ({ ...stored, days: { ...stored.days, [today]: update(stored.days[today] ?? EMPTY_DAY) } }));
-    },
-    [save]
-  );
+  /** Every change of the session goes through here: on screen, on this device, and into the count of the day. */
+  function keep(next: Session, count = (day: KanaDay) => day): Session {
+    const today = dayKey(clock());
+    const seconds = uncounted.current;
+    uncounted.current = 0;
+    const kept = { ...next, day: today, seconds: next.seconds + seconds };
+    setSession(kept);
+    storeSession(kept);
+    // From the store: another tab may have written since.
+    const stored = readDaily();
+    const day = stored.days[today] ?? EMPTY_DAY;
+    saveDaily({ ...stored, days: { ...stored.days, [today]: count({ ...day, seconds: day.seconds + seconds }) } });
+    return kept;
+  }
 
-  // A page left open over lunch is not practice.
+  const tick = useEffectEvent(() => {
+    // A page left open over lunch is not practice.
+    if (document.visibilityState !== "visible") return;
+    uncounted.current += 1;
+    // Leaving in the middle of a long step still counts.
+    if (uncounted.current >= 30 && session) keep(session);
+  });
+
   useEffect(() => {
     if (!running) return;
-    const tick = setInterval(() => {
-      if (document.visibilityState === "visible") setElapsed((seconds) => seconds + 1);
-    }, 1000);
-    return () => clearInterval(tick);
+    const timer = setInterval(tick, 1000);
+    return () => clearInterval(timer);
   }, [running]);
-
-  // Every half minute, so that leaving halfway still counts.
-  useEffect(() => {
-    const more = elapsed - savedSeconds.current;
-    if (!running || more < 30) return;
-    savedSeconds.current = elapsed;
-    updateToday((day) => ({ ...day, seconds: day.seconds + more }));
-  }, [running, elapsed, updateToday]);
 
   const plan = useMemo(
     () => planDailySession(lessons, kana, progress, now, daily.minutes),
     [lessons, kana, progress, now, daily.minutes]
   );
 
-  function start(bonus: boolean) {
+  /** The session of the day, or once it is done, more questions: on every sign met, or only on `ids`. */
+  function start(bonus: boolean, ids?: string[]) {
     const at = clock();
     const frozen = planDailySession(lessons, kana, progress, at, daily.minutes);
-    const steps: Step[] = bonus
-      ? [{ kind: "practice", quiz: BLANK }]
+    const steps: Step[] =
+      ids ? [{ kind: "redo", ids, quiz: BLANK }]
+      : bonus ? [{ kind: "practice", quiz: BLANK }]
       : [
           { kind: "review", quiz: BLANK },
           ...frozen.newLessons.flatMap((lesson): Step[] => [
@@ -129,12 +171,11 @@ export function useDailySession({
             { kind: "learn", lesson, quiz: BLANK },
           ]),
           { kind: "practice", quiz: BLANK },
-          { kind: "read", words: [] },
+          { kind: "read", words: [], index: 0 },
         ];
     setNow(at);
-    setElapsed(0);
-    savedSeconds.current = 0;
-    enter({ plan: frozen, bonus, steps, at: 0 });
+    uncounted.current = 0;
+    enter({ day: dayKey(at), plan: frozen, bonus, steps, at: 0, seconds: 0, stamped: false });
   }
 
   /** Begins the step at `session.at`, or the next one with something in it. */
@@ -145,7 +186,7 @@ export function useDailySession({
     if (("quiz" in filled && filled.quiz.items.length === 0) || (filled.kind === "read" && filled.words.length === 0)) {
       return enter({ ...session, steps: session.steps.filter((other) => other !== step) });
     }
-    setSession({ ...session, steps: session.steps.map((other) => (other === step ? filled : other)) });
+    keep({ ...session, steps: session.steps.map((other) => (other === step ? filled : other)) });
   }
 
   function fill(step: Step, { plan, bonus }: Session): Step {
@@ -157,12 +198,14 @@ export function useDailySession({
       case "discover":
         return step;
       case "review":
-        return { ...step, quiz: { items: questionsFor(plan.review, REVIEW_MODES, course, met, Math.random), marks: [] } };
+        return { ...step, quiz: newQuiz(questionsFor(plan.review, REVIEW_MODES, course, met, Math.random)) };
       case "learn":
-        return { ...step, quiz: { items: buildLessonQuiz(step.lesson, course, progress, Math.random), marks: [] } };
+        return { ...step, quiz: newQuiz(buildLessonQuiz(step.lesson, course, progress, Math.random)) };
+      case "redo":
+        return { ...step, quiz: newQuiz(redoQuestions(step.ids, course, progress, Math.random)) };
       case "practice": {
         const targets = drawTargets(met.pool, progress, bonus ? BONUS_QUESTIONS : plan.practice, Math.random);
-        return { ...step, quiz: { items: questionsFor(targets, PRACTICE_MODES, course, met, Math.random), marks: [] } };
+        return { ...step, quiz: newQuiz(questionsFor(targets, PRACTICE_MODES, course, met, Math.random)) };
       }
       case "read": {
         // First the words the learner can read now and could not yesterday.
@@ -173,24 +216,16 @@ export function useDailySession({
   }
 
   function finish(session: Session) {
-    const more = Math.max(0, elapsed - savedSeconds.current);
-    savedSeconds.current = elapsed;
-    updateToday((day) => ({ ...day, seconds: day.seconds + more, done: day.done || !session.bonus }));
-    // Study like any other: it counts for the app's streak and study time.
+    const over = { ...session, at: session.steps.length, stamped: stampDay() };
+    const { seconds } = keep(over, (day) => ({ ...day, done: day.done || !session.bonus }));
+    // Study like any other: it counts for the app's badges and study time.
     if (!session.bonus) {
-      updateStreak();
       const game = getGamification();
       const earned = checkAchievements(game);
       if (earned.length > 0) saveGamification({ ...game, achievements: [...game.achievements, ...earned] });
     }
-    addStudyTime(Math.max(1, Math.round(elapsed / 60)));
-    setSession({ ...session, at: session.steps.length });
+    addStudyTime(Math.max(1, Math.round(seconds / 60)));
     setNow(clock());
-  }
-
-  /** The step under way, changed. */
-  function change(update: (step: Step) => Step) {
-    setSession((session) => session && { ...session, steps: session.steps.map((step, i) => (i === session.at ? update(step) : step)) });
   }
 
   return {
@@ -198,16 +233,18 @@ export function useDailySession({
     now,
     plan,
     session,
-    elapsed,
     start,
     next: () => session && enter({ ...session, at: session.at + 1 }),
-    showSign: (index: number) => change((step) => (step.kind === "discover" ? { ...step, index } : step)),
-    mark(item: QuizItem, correct: boolean) {
-      const isNew = !progress[item.id]?.seen;
-      onAnswer(item.id, correct);
-      updateToday((day) => ({ ...day, answers: day.answers + 1, learned: day.learned + (isNew ? 1 : 0) }));
-      change((step) => ("quiz" in step ? { ...step, quiz: { ...step.quiz, marks: [...step.quiz.marks, correct] } } : step));
+    /** The sign or the word on screen, in the step under way. */
+    show: (index: number) => session && keep(change(session, { index })),
+    answer(quiz: Quiz, answered?: QuizResult) {
+      if (!session) return;
+      const isNew = answered && !progress[answered.id]?.seen;
+      if (answered) onAnswer(answered.id, answered.correct);
+      keep(change(session, { quiz }), (day) =>
+        answered ? { ...day, answers: day.answers + 1, learned: day.learned + (isNew ? 1 : 0) } : day
+      );
     },
-    setGoal: (minutes: DailyGoal) => save((stored) => ({ ...stored, minutes })),
+    setGoal: (minutes: DailyGoal) => saveDaily({ ...readDaily(), minutes }),
   };
 }

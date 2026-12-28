@@ -1,6 +1,7 @@
 "use client";
 
 import Mixed from "@/components/Mixed";
+import InkCount from "@/components/signs/InkCount";
 import LessonRow from "@/components/signs/LessonRow";
 import NextLesson from "@/components/signs/NextLesson";
 import { cn } from "@/lib/cn";
@@ -8,7 +9,7 @@ import { isLessonMastered } from "@/lib/kana";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import { useHashView } from "@/lib/use-hash-view";
 import type { KanaLesson as Lesson, KanaProgress, KanaScript } from "@/types/kana";
-import { GROUP_TEXTS, lessonGroups, lessonsOf, signsOf, type KanaCourse } from "./kana-ui";
+import { GROUP_TEXTS, NOUN, lessonGroups, lessonsOf, signsOf, type KanaCourse } from "./kana-ui";
 import KanaLesson from "./KanaLesson";
 
 /** The lessons of one script, by kind of sign. An open one takes the page over. */
@@ -62,7 +63,7 @@ export default function LessonPath({
           above={`Leçon ${numberOf(next)}`}
           title={next.title}
           signs={entriesOf(next)}
-          noun={["signe", "signes"]}
+          noun={NOUN}
           about="à tracer, puis à reconnaître"
           progress={progress}
           onOpen={() => open(next.id)}
@@ -76,6 +77,13 @@ export default function LessonPath({
             <p className="mt-2">
               <Mixed>{GROUP_TEXTS[group].text}</Mixed>
             </p>
+            <InkCount
+              ids={groupLessons.flatMap((lesson) => lesson.kana)}
+              noun={NOUN}
+              progress={progress}
+              squares
+              className="mt-3"
+            />
           </div>
           <ol className="ruled">
             {groupLessons.map((lesson) => (

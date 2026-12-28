@@ -6,7 +6,7 @@ import Squares from "@/components/Squares";
 import { TRACED } from "./Ink";
 
 /**
- * A sign printed as large as the page allows. Gone over with a finger or a
+ * A sign printed as large as its column allows. Gone over with a finger or a
  * mouse, the model turns to the grey of a tracing sheet and the ink shows.
  */
 export default function ModelSquare({ text, className }: { text: string; className?: string }) {
@@ -24,8 +24,7 @@ export default function ModelSquare({ text, className }: { text: string; classNa
 
   return (
     <div className={className}>
-      {/* On a phone, small enough for the notes under it to show: a finger on the square draws, it does not scroll. */}
-      <div className="relative max-md:max-w-[36svh]" style={strokes.length > 0 ? { color: TRACED } : undefined}>
+      <div className="relative" style={strokes.length > 0 ? { color: TRACED } : undefined}>
         <Squares text={text} lang={contentLang} size="100rem" />
         <svg
           viewBox={`0 0 ${squares * 100} 100`}
@@ -52,8 +51,9 @@ export default function ModelSquare({ text, className }: { text: string; classNa
           ))}
         </svg>
       </div>
-      <p className="mt-2 flex min-h-6 justify-between gap-4 text-sm text-soft">
-        Repasse dessus au doigt ou à la souris.
+      {/* On a phone, where the square is half the width, under what stands beside it. */}
+      <p className="flex min-h-6 justify-between gap-4 text-sm text-soft max-md:order-1 max-md:col-span-2 max-md:-mt-2 md:mt-2">
+        Repasse dessus pour en retenir la forme.
         {strokes.length > 0 && (
           <button type="button" onClick={() => setStrokes([])} className="link tap-target">
             Effacer

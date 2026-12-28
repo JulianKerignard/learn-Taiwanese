@@ -1,10 +1,10 @@
 "use client";
 
-import type { ReactNode } from "react";
 import Mixed from "@/components/Mixed";
 import { Stamp } from "@/components/RedPen";
 import { EDGE_TO_EDGE, SignGrid, SignSquare } from "@/components/signs/Ink";
 import Pick from "@/components/signs/Pick";
+import { toRedo } from "@/components/signs/quiz";
 import SignCopy from "@/components/signs/SignCopy";
 import SignQuiz from "@/components/signs/SignQuiz";
 import WordReader from "@/components/signs/WordReader";
@@ -15,9 +15,9 @@ import { LANGUAGES, type LanguageConfig, type LanguageSegment } from "@/lib/lang
 import { useHashView } from "@/lib/use-hash-view";
 import { shiftedDayKey } from "@/lib/utils";
 import type { Kana, KanaDaily, KanaProgress } from "@/types/kana";
-import { entryOf, signsOf, type KanaCourse } from "./kana-ui";
+import { NOUN, entryOf, signsOf, type KanaCourse } from "./kana-ui";
 import KanaDiscover from "./KanaDiscover";
-import { BONUS_QUESTIONS, isOver, sessionResults, useDailySession, type Session, type Step } from "./useDailySession";
+import { BONUS_QUESTIONS, isOver, sessionResults, useDailySession, type Session } from "./useDailySession";
 
 /** The session's name in the URL: Back pauses it, and stays on the page. */
 export const SESSION_VIEW = "seance";
@@ -44,10 +44,10 @@ export default function DailySession({
   const [view, open] = useHashView();
   const onStage = active && view === SESSION_VIEW;
   const daily = useDailySession({ course, progress, onStage, onAnswer });
-  const { session, elapsed, now } = daily;
+  const { session, now } = daily;
 
-  function start(bonus: boolean) {
-    daily.start(bonus);
+  function start(bonus: boolean, ids?: string[]) {
+    daily.start(bonus, ids);
     open(SESSION_VIEW);
   }
 
@@ -69,45 +69,31 @@ export default function DailySession({
   if (isOver(session)) {
     const { kana } = course;
     const results = sessionResults(session);
-    const asked = new Set(results.map(({ id }) => id));
-    const streak = dailyStreak(daily.daily, now);
-    const { marks, contentLang } = LANGUAGES[lang];
+    const { bonus, plan, seconds, stamped } = session;
+    const fresh = bonus ? 0 : plan.newLessons.flatMap((lesson) => lesson.kana).length;
+    const time: [string, string] = ["Temps", duration(minutes(seconds))];
+    const leave = { label: "Terminer", onClick: exit };
+    const more = { label: `Encore ${BONUS_QUESTIONS} questions`, onClick: () => start(true) };
     return (
       <SignCopy
         lang={lang}
-        title={session.bonus ? `${BONUS_QUESTIONS} questions de plus` : "Séance du jour faite"}
+        title={bonus ? "Quiz terminé" : "Séance du jour terminée"}
         head="kana"
+        noun={NOUN}
         results={results}
-        signs={kana.filter(({ id }) => asked.has(id)).map(entryOf)}
+        signs={kana.map(entryOf)}
         progress={progress}
-        note={
-          <div className="flex items-center gap-5">
-            {!session.bonus && <Stamp char={marks.stamp} lang={contentLang} size="4.5rem" fresh className="shrink-0" />}
-            <p>
-              {!session.bonus && streak > 0 && (
-                <strong className="block text-lg">{count(streak, "jour")} d’affilée</strong>
-              )}
-              {afterwards(elapsed, kana, progress, now)}
-            </p>
-          </div>
-        }
-        actions={
-          <>
-            <button type="button" onClick={exit} className="btn-primary">
-              Terminer
-            </button>
-            <button type="button" onClick={() => start(true)} className="link tap-target">
-              Encore {BONUS_QUESTIONS} questions
-            </button>
-          </>
-        }
+        stamped={stamped}
+        note={tomorrow(kana, progress, now, toRedo(results, progress).size)}
+        figures={fresh > 0 ? [["Signes nouveaux", String(fresh)], time] : [time]}
+        actions={(passed) => (passed ? [leave, more] : [more, leave])}
+        onRedo={(ids) => start(true, ids)}
       />
     );
   }
 
   const step = session.steps[session.at];
-  const title = session.bonus ? `${BONUS_QUESTIONS} questions de plus` : "Séance du jour";
-  const above = !session.bonus && <Where session={session} elapsed={elapsed} goal={daily.daily.minutes} />;
+  const title = nameOf(session);
   const last = session.at + 1 === session.steps.length;
   switch (step.kind) {
     case "discover":
@@ -115,28 +101,35 @@ export default function DailySession({
         <KanaDiscover
           key={session.at}
           title={title}
-          above={above}
           lesson={step.lesson}
           kana={course.kana}
           index={step.index}
-          onIndex={daily.showSign}
+          onIndex={daily.show}
           onDone={daily.next}
           onExit={exit}
         />
       );
     case "read":
       return (
-        <WordReader key={session.at} title={title} above={above} words={step.words} last="Finir la séance" onDone={daily.next} onExit={exit} />
+        <WordReader
+          key={session.at}
+          title={title}
+          words={step.words}
+          index={step.index}
+          last="Finir la séance"
+          onIndex={daily.show}
+          onDone={daily.next}
+          onExit={exit}
+        />
       );
     default:
       return (
         <SignQuiz
           key={session.at}
           title={title}
-          above={above}
           quiz={step.quiz}
           last={last ? "Finir la séance" : "Passer à la suite"}
-          onMark={daily.mark}
+          onChange={daily.answer}
           onDone={daily.next}
           onExit={exit}
         />
@@ -144,48 +137,42 @@ export default function DailySession({
   }
 }
 
-const minutes = (seconds: number) => Math.max(1, Math.round(seconds / 60));
-
-/** What is said of a session once it is done. */
-function afterwards(seconds: number, kana: Kana[], progress: KanaProgress, now: number): string {
-  const due = dueKana(kana, progress, now + DAY_MS).length;
-  const tomorrow =
-    due > 0 ? `Demain, ${count(due, "signe")} à revoir.`
-    : kana.some(({ id }) => !progress[id]) ? "Demain, la suite des signes."
-    : "Rien à revoir demain.";
-  return `${duration(minutes(seconds))} de travail. ${tomorrow}`;
+/** What the step under way is about. */
+function nameOf({ steps, at }: Session): string {
+  const step = steps[at];
+  switch (step.kind) {
+    case "discover":
+    case "learn":
+      return step.lesson.title;
+    case "review":
+      return "Signes à revoir";
+    case "practice":
+      return "Tous tes signes";
+    case "redo":
+      return "Signes à reprendre";
+    case "read":
+      return "Mots à lire";
+  }
 }
 
-// ── During the session ────────────────────────────────────────────────
-
-const PARTS: Record<Step["kind"], string> = {
-  review: "à revoir",
-  discover: "signes nouveaux",
-  learn: "signes nouveaux",
-  practice: "tous tes signes",
-  read: "de vrais mots",
-};
-
-/** Where the learner stands: the part of the session, and the time spent. */
-function Where({ session, elapsed, goal }: { session: Session; elapsed: number; goal: number }) {
-  const parts = [...new Set(session.steps.map((step) => PARTS[step.kind]))];
+/** "La ligne か, question 3 sur 10". */
+function placeOf(session: Session): string {
   const step = session.steps[session.at];
-  const part = PARTS[step.kind];
-  return (
-    <p className="mb-6 flex justify-between gap-6 border-b border-rule pb-3 text-sm text-soft md:mb-9">
-      <span>
-        Partie {parts.indexOf(part) + 1} sur {parts.length} : <strong className="text-ink">{part}</strong>
-        {"lesson" in step && (
-          <>
-            , <Mixed>{step.lesson.title}</Mixed>
-          </>
-        )}
-      </span>
-      <span className="shrink-0 tabular-nums">
-        {Math.floor(elapsed / 60)} min sur {goal}
-      </span>
-    </p>
-  );
+  const place =
+    step.kind === "discover" ? `signe ${step.index + 1} sur ${step.lesson.kana.length}`
+    : step.kind === "read" ? `mot ${step.index + 1} sur ${step.words.length}`
+    : `question ${step.quiz.at + 1} sur ${step.quiz.items.length}`;
+  return `${nameOf(session)}, ${place}`;
+}
+
+const minutes = (seconds: number) => Math.max(1, Math.round(seconds / 60));
+
+/** What comes back, on the page of a session done and on its copy, `missed` being the signs to go over again. */
+function tomorrow(kana: Kana[], progress: KanaProgress, now: number, missed = 0): string {
+  const due = dueKana(kana, progress, now + DAY_MS).length;
+  if (due === 0) return kana.some(({ id }) => !progress[id]) ? "Demain, la suite des signes." : "Rien à revoir demain.";
+  const among = missed > 0 && missed < due && `, dont ${missed > 1 ? `les ${missed}` : "celui"} à reprendre`;
+  return `Demain, ${count(due, "signe")} à revoir${among || ""}.`;
 }
 
 // ── Before and after ──────────────────────────────────────────────────
@@ -208,22 +195,13 @@ function Overview({
   onResume: () => void;
 }) {
   const { kana } = course;
-  const paused = session !== null && !isOver(session);
+  const paused = session && !isOver(session) ? session : null;
   const today = now > 0 ? daily.days[dayKey(now)] : undefined;
-  const done = !paused && today?.done === true;
-  const plan = paused ? session.plan : planned;
+  const done = today?.done === true;
+  const plan = paused?.plan ?? planned;
   const fresh = signsOf(kana, plan.newLessons.flatMap((lesson) => lesson.kana));
   const streak = now > 0 ? dailyStreak(daily, now) : 0;
 
-  let title = programme(fresh.length, plan);
-  let text: ReactNode = <Programme plan={plan} answers={today?.answers ?? 0} first={Object.keys(progress).length === 0} />;
-  if (paused) {
-    title = "Séance en pause";
-    text = "Tes réponses sont gardées. La séance reprend où tu l’as laissée.";
-  } else if (done) {
-    title = "Séance du jour faite";
-    text = afterwards(today?.seconds ?? 0, kana, progress, now);
-  }
   const worked = kana.filter(({ id }) => progress[id] && dayKey(progress[id].lastSeen) === dayKey(now));
   const blocks = (done ? [{ label: "Travaillés aujourd’hui", signs: worked }] : [
     { label: "Nouveaux", signs: fresh },
@@ -236,14 +214,26 @@ function Overview({
       {/* Two halves of five squares each, under those of the head. */}
       <section className="grid items-start gap-y-9 md:grid-cols-2">
         <div className={cn(blocks.length > 0 && "md:order-last md:pl-14")}>
-          <h2 className="text-2xl md:text-4xl">{title}</h2>
-          <p className="mt-3 max-w-[48ch] text-pretty md:mt-5">{text}</p>
+          <h2 className="text-2xl md:text-4xl">
+            {done ? "Séance du jour terminée" : paused ? "Séance en pause" : programme(fresh.length, plan)}
+          </h2>
+          <p className="mt-3 max-w-[48ch] text-pretty md:mt-5">
+            {done ? (
+              `${duration(minutes(today.seconds))} de travail. ${tomorrow(kana, progress, now)}`
+            ) : paused ? (
+              <Mixed>{`Elle t’attend jusqu’à ce soir, là où tu l’as laissée : ${placeOf(paused)}.`}</Mixed>
+            ) : (
+              <Programme plan={plan} answers={today?.answers ?? 0} first={Object.keys(progress).length === 0} />
+            )}
+          </p>
           <button
             type="button"
             onClick={paused ? onResume : () => onStart(done)}
             className={cn("mt-6 max-md:w-full md:mt-8", done ? "btn-secondary" : "btn-primary")}
           >
-            {paused ? "Reprendre la séance" : done ? `Encore ${BONUS_QUESTIONS} questions` : "Commencer la séance"}
+            {paused ? (done ? "Reprendre où tu en étais" : "Reprendre ta séance")
+            : done ? `Encore ${BONUS_QUESTIONS} questions`
+            : "Commencer la séance"}
           </button>
         </div>
         {blocks.length > 0 && (

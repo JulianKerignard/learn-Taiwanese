@@ -2,34 +2,37 @@
 
 import type { ReactNode } from "react";
 import { useContentLang } from "@/components/ContentLanguage";
-import { Thumb } from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
+import { cn } from "@/lib/cn";
 import ModelSquare from "./ModelSquare";
 import Stage from "./Stage";
 
-/** New signs, met one at a time: the model on the left, what to know about it on the right. */
+/**
+ * New signs, met one at a time. On a phone the model and what it says share a
+ * line: what the quiz asks shows without scrolling, and the way on comes after it.
+ */
 export default function Discover({
   title,
-  above,
   signs,
   index,
   unit = "Signe",
+  heading,
   onIndex,
   onDone,
   onExit,
   children,
 }: {
   title: string;
-  /** A line over the sign: where the sitting stands. */
-  above?: ReactNode;
   signs: string[];
   index: number;
   /** What each is called: "Signe suivant". */
   unit?: string;
+  /** What signs[index] says: its reading, its meaning. */
+  heading: ReactNode;
   onIndex: (index: number) => void;
   onDone: () => void;
   onExit: () => void;
-  /** About signs[index]. */
+  /** What there is to know about it. */
   children: ReactNode;
 }) {
   const contentLang = useContentLang();
@@ -44,14 +47,18 @@ export default function Discover({
         unit={unit}
         lang={contentLang}
       />
-      <Stage at={index}>
-        {above}
-        <div className="grid gap-x-16 gap-y-6 md:grid-cols-[minmax(0,min(28rem,50svh,45%))_1fr]">
-          <ModelSquare key={index} text={signs[index]} className="md:sticky md:top-20 md:self-start" />
-          <div className="flex min-w-0 flex-col items-start gap-6">
+      <Stage at={index} className="md:pt-10">
+        <div
+          className={cn(
+            "grid gap-4 md:grid-cols-[minmax(0,min(28rem,50svh,45%))_1fr] md:grid-rows-[auto_1fr] md:gap-x-16 md:gap-y-6",
+            [...signs[index]].length > 1 ? "grid-cols-[3fr_2fr]" : "grid-cols-2"
+          )}
+        >
+          <ModelSquare key={index} text={signs[index]} className="max-md:contents md:sticky md:top-8 md:row-span-2 md:self-start" />
+          <div className="min-w-0 max-md:self-center">{heading}</div>
+          <div className="flex min-w-0 flex-col items-start gap-6 max-md:order-2 max-md:col-span-2">
             {children}
-            {/* Within reach on a wide screen too, however long the notes. */}
-            <Thumb className="flex items-center gap-3 md:sticky md:bottom-0 md:w-full md:gap-4 md:bg-white md:py-4">
+            <div className="flex w-full gap-3">
               {index > 0 && (
                 <button type="button" onClick={() => onIndex(index - 1)} className="btn-secondary">
                   Précédent
@@ -60,7 +67,7 @@ export default function Discover({
               <button type="button" data-next="" onClick={last ? onDone : () => onIndex(index + 1)} className="btn-primary max-md:flex-1">
                 {last ? "Passer au quiz" : `${unit} suivant`}
               </button>
-            </Thumb>
+            </div>
             {!last && (
               <button type="button" onClick={onDone} className="link tap-target text-sm">
                 Passer directement au quiz

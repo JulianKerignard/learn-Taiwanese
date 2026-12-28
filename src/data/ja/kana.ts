@@ -48,8 +48,8 @@ const hiraganaBasic = table("hiragana", "basic", {
   a: [
     sign(["あ", "a"], "Une croix plantée dans une grosse boucle ouverte à droite : un « a » manuscrit transpercé d'une épée. お lui ressemble, avec un petit trait isolé en haut à droite."),
     sign(["い", "i"], "Deux traits verticaux côte à côte, le gauche avec un petit crochet : deux « i » debout. Dans り, le trait de droite est bien plus long."),
-    sign(["う", "u"], "Un petit trait couché, et dessous une grande courbe qui s'enroule : une oreille qui tend l'écoute, « ou ? ». つ n'a pas le petit trait du haut."),
-    sign(["え", "e"], "Un petit trait en haut, puis un zigzag qui finit en vaguelette à droite : un danseur qui fait un pas de côté, « hé ! »."),
+    sign(["う", "u"], "Un petit trait couché, et dessous une grande courbe qui s'enroule : une oreille tendue, « ou ? ». Écrit « u » en lettres latines, il se dit « ou ». つ n'a pas le petit trait du haut."),
+    sign(["え", "e"], "Un petit trait en haut, puis un zigzag qui finit en vaguelette à droite : un danseur qui fait un pas de côté, « hé ! ». Écrit « e » en lettres latines, il se dit « é »."),
     sign(["お", "o"], "Une croix, une boucle, et un petit trait qui s'échappe en haut à droite : c'est le « oh ! » qui sort. Sans ce trait, on se rapproche de あ."),
   ],
   ka: [
@@ -83,7 +83,7 @@ const hiraganaBasic = table("hiragana", "basic", {
   ha: [
     sign(["は", "ha"], "Un trait vertical, et à droite une croix qui finit en boucle : quelqu'un qui se tient le ventre en riant « ha ha ». ほ porte une barre de plus en haut."),
     sign(["ひ", "hi"], "Une large courbe en U aux coins relevés, avec un petit pic à gauche : un grand sourire qui fait « hi hi »."),
-    sign(["ふ", "fu"], "Quatre traits séparés : un crochet au centre, un point au-dessus, un de chaque côté — quelqu'un qui souffle sur une bougie, « fou »."),
+    sign(["ふ", "fu"], "Quatre traits séparés, un crochet au centre, un point au-dessus, un de chaque côté : quelqu'un qui souffle sur une bougie, « fou »."),
     sign(["へ", "he"], "Un accent circonflexe aplati : une petite colline. Il est presque identique en katakana (ヘ)."),
     sign(["ほ", "ho"], "Comme は, avec une barre de plus en haut à droite : は a mis son chapeau pour sortir, « ho ! ». La partie droite ressemble à ま."),
   ],
@@ -358,7 +358,7 @@ export const kanaLessons: KanaLesson[] = [
     id: "h-01",
     script: "hiragana",
     title: "Les cinq voyelles",
-    intro: "Tout le japonais repose sur ces cinq sons : a, i, ou, é, o — toujours prononcés pareil, bien nets. う se dit « ou », え se dit « é ».",
+    intro: "Tout le japonais repose sur ces cinq sons, toujours prononcés pareil, bien nets : a, i, ou, é, o. う se dit « ou », え se dit « é ».",
     kana: ids("h", "a i u e o"),
   },
   {
@@ -372,7 +372,7 @@ export const kanaLessons: KanaLesson[] = [
     id: "h-03",
     script: "hiragana",
     title: "La ligne さ",
-    intro: "Un s devant chaque voyelle — sauf し, qui se lit « shi » et jamais « si ». す se dit presque « s' », le u à peine audible.",
+    intro: "Un s devant chaque voyelle, sauf し, qui se lit « shi » et jamais « si ». す se dit presque « s' », le u à peine audible.",
     kana: ids("h", "sa shi su se so"),
   },
   {

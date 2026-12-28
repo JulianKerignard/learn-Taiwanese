@@ -1,9 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { Speaker } from "@/components/AudioButton";
+import { useEffect, useRef, useState } from "react";
 import { Choice, Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
+import Listen from "@/components/Listen";
 import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
 import { Cross, Tick } from "@/components/RedPen";
@@ -11,68 +11,63 @@ import SittingHead from "@/components/SittingHead";
 import Squares from "@/components/Squares";
 import { cn } from "@/lib/cn";
 import { prefetchSpeech, speak } from "@/lib/tts";
-import type { Quiz, QuizItem, QuizOption, QuizSubject } from "./quiz";
+import { isRight, type Quiz, type QuizOption, type QuizResult, type QuizSubject } from "./quiz";
 import Stage from "./Stage";
 
 /**
- * A list of questions, each marked as it is answered. Every answer goes to
- * `onMark` at once, so mastery is saved even if the learner leaves halfway, and
- * the marks stay with the parent: a quiz left and resumed is where it was.
+ * A list of questions, each marked as it is answered. The quiz belongs to the
+ * parent, which hears of every answer at once: mastery is saved even if the
+ * learner leaves halfway, and a quiz resumed is where it was left.
  *
  * Keyboard: 1 to 4 pick an answer (Choices), Enter goes on (Stage).
  */
 export default function SignQuiz({
   title,
-  above,
-  quiz: { items, marks },
+  quiz,
   last,
-  onMark,
+  onChange,
   onDone,
   onExit,
 }: {
   title: string;
-  /** A line over the question: where the sitting stands. */
-  above?: ReactNode;
   quiz: Quiz;
   /** What follows the last question. */
   last: string;
-  onMark: (item: QuizItem, correct: boolean) => void;
+  /** `answered` when it is an answer that changes it. */
+  onChange: (quiz: Quiz, answered?: QuizResult) => void;
   onDone: () => void;
   onExit: () => void;
 }) {
   const contentLang = useContentLang();
+  const { items, answers, at } = quiz;
+  const item = items[at];
   /** The option picked, or the text typed. */
-  const [answer, setAnswer] = useState<string | null>(null);
+  const answer = at < answers.length ? answers[at] : null;
   const answered = answer !== null;
-  const index = marks.length - (answered ? 1 : 0);
-  const item = items[index];
-  const correct = answered && marks[index];
+  const correct = answered && isRight(item, answer);
   const nextButton = useRef<HTMLButtonElement>(null);
 
   // Heard after the answer, or as the next question appears: both are fetched
   // while the learner is still reading.
   useEffect(() => {
-    prefetchSpeech([items[index]?.speech, items[index + 1]?.speech].filter((text): text is string => !!text));
-  }, [items, index]);
+    prefetchSpeech([items[at]?.speech, items[at + 1]?.speech].filter((text): text is string => !!text));
+  }, [items, at]);
 
   useEffect(() => {
     if (answered) nextButton.current?.focus();
   }, [answered]);
 
-  function give(value: string, right: boolean) {
+  function give(value: string) {
     if (answered) return;
-    setAnswer(value);
-    onMark(item, right);
+    onChange({ ...quiz, answers: [...answers, value] }, { id: item.id, correct: isRight(item, value) });
     // Hearing the sign after answering ties the sound to the shape.
     if (item.show.kind !== "sound" && item.speech) speak(item.speech).catch(() => {});
   }
 
   function next() {
-    setAnswer(null);
-    if (index + 1 >= items.length) onDone();
+    if (at + 1 < items.length) onChange({ ...quiz, at: at + 1 });
+    else onDone();
   }
-
-  if (!item) return null;
 
   const mistake = answered && !correct && item.options?.find((option) => option.id === answer)?.fact;
 
@@ -81,45 +76,43 @@ export default function SignQuiz({
       <SittingHead
         title={title}
         exit={onExit}
-        written={items.slice(0, index).map(({ sign }) => [...sign][0])}
+        written={items.slice(0, at).map(({ sign }) => [...sign][0])}
         total={items.length}
         lang={contentLang}
       />
-      <Stage at={index}>
-        {above}
+      {/* Ends above the Thumb. */}
+      <Stage at={at} className="max-md:pb-44">
         {/* The verdict, for those who cannot see the colours. */}
         <p role="status" className="sr-only">
           {answered && `${correct ? "Bonne réponse." : "Mauvaise réponse."} ${item.fact} ${mistake || ""}`}
         </p>
         <Question
-          key={index}
+          key={at}
           title={item.title}
           answer={
             <>
               {item.options ? (
-                <Options options={item.options} right={item.right} picked={answer} onPick={(id) => give(id, id === item.right)} />
+                <Options options={item.options} right={item.right} picked={answer} onPick={give} />
               ) : (
-                <Typed
-                  correct={answered ? marks[index] : null}
-                  onGive={(typed) => give(typed, item.accepts?.(typed) ?? false)}
-                  onNext={next}
-                />
+                <Typed answer={answer} correct={correct} onGive={give} onNext={next} />
               )}
               {answered && (
                 <Thumb>
-                  <p className={cn("flex gap-2.5 font-semibold", correct ? "text-ok" : "text-pen")}>
+                  <p className={cn("flex gap-2.5", correct ? "text-ok" : "text-pen")}>
                     {correct ? <Tick /> : <Cross />}
-                    <span>
-                      <Mixed>{item.fact}</Mixed>
+                    <span className="text-ink">
+                      <strong>
+                        <Mixed>{item.fact}</Mixed>
+                      </strong>
                       {mistake && (
-                        <span className="block font-normal text-ink">
+                        <span className="block">
                           <Mixed>{mistake}</Mixed>
                         </span>
                       )}
                     </span>
                   </p>
                   <button ref={nextButton} type="button" data-next="" onClick={next} className="btn-primary mt-3 max-md:w-full md:mt-5">
-                    {index + 1 >= items.length ? last : "Question suivante"}
+                    {at + 1 < items.length ? "Question suivante" : last}
                   </button>
                 </Thumb>
               )}
@@ -139,7 +132,7 @@ function Subject({ show, speech, answered }: { show: QuizSubject; speech: string
   const contentLang = useContentLang();
   switch (show.kind) {
     case "sound":
-      return speech && <Sound text={speech} reading={show.reading} />;
+      return speech && <Listen text={speech} spelt={show.reading} />;
     case "reading":
       return <p className="text-[4.5rem] leading-none font-extrabold md:text-[7rem]">{show.text}</p>;
     case "squares": {
@@ -163,41 +156,6 @@ function Subject({ show, speech, answered }: { show: QuizSubject; speech: string
       );
     }
   }
-}
-
-/** Speaks as it appears. */
-function Sound({ text, reading }: { text: string; reading: string }) {
-  const [state, setState] = useState<"playing" | "played" | "silent">("playing");
-
-  const play = useCallback(() => {
-    speak(text)
-      .catch(() => false)
-      .then((heard) => setState(heard ? "played" : "silent"));
-  }, [text]);
-
-  useEffect(play, [play]);
-
-  return (
-    <>
-      <button
-        type="button"
-        onClick={() => {
-          setState("playing");
-          play();
-        }}
-        aria-label="Réécouter"
-        className="grid size-36 cursor-pointer place-items-center rounded-md bg-spot text-white transition-colors hover:bg-spot-ink"
-      >
-        <Speaker playing={state === "playing"} failed={state === "silent"} className="size-16" />
-      </button>
-      {/* Without sound the question has no answer: read what it would have said. */}
-      {state === "silent" && (
-        <p role="alert">
-          Son indisponible. Voici ce que tu aurais entendu : <strong>{reading}</strong>
-        </p>
-      )}
-    </>
-  );
 }
 
 // ── The answer ────────────────────────────────────────────────────────
@@ -242,9 +200,19 @@ function Options({
   );
 }
 
-function Typed({ correct, onGive, onNext }: { correct: boolean | null; onGive: (typed: string) => void; onNext: () => void }) {
+function Typed({
+  answer,
+  correct,
+  onGive,
+  onNext,
+}: {
+  answer: string | null;
+  correct: boolean;
+  onGive: (typed: string) => void;
+  onNext: () => void;
+}) {
   const [typed, setTyped] = useState("");
-  const answered = correct !== null;
+  const answered = answer !== null;
   return (
     <form
       onSubmit={(e) => {
@@ -258,7 +226,7 @@ function Typed({ correct, onGive, onNext }: { correct: boolean | null; onGive: (
       </label>
       <input
         id="typed"
-        value={typed}
+        value={answer ?? typed}
         onChange={(e) => setTyped(e.target.value)}
         readOnly={answered}
         autoComplete="off"
@@ -268,8 +236,7 @@ function Typed({ correct, onGive, onNext }: { correct: boolean | null; onGive: (
         autoFocus
         className={cn(
           "field min-h-16 text-2xl font-semibold",
-          correct === true && "border-ok bg-ok-wash text-ok",
-          correct === false && "border-pen bg-pen-wash text-pen"
+          answered && (correct ? "border-ok bg-ok-wash text-ok" : "border-pen bg-pen-wash text-pen line-through decoration-2")
         )}
       />
       {!answered && (

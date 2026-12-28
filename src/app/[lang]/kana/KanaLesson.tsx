@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { resultsOf, type Quiz } from "@/components/signs/quiz";
+import { resultsOf, type QuizItem } from "@/components/signs/quiz";
 import SignCopy from "@/components/signs/SignCopy";
 import SignQuiz from "@/components/signs/SignQuiz";
+import { useQuiz } from "@/components/signs/useQuiz";
 import WordReader from "@/components/signs/WordReader";
 import type { LanguageSegment } from "@/lib/language";
 import type { KanaLesson as Lesson, KanaProgress } from "@/types/kana";
-import { buildLessonQuiz, entryOf, knownThrough, signsOf, wordsWith, type KanaCourse } from "./kana-ui";
+import { NOUN, buildLessonQuiz, entryOf, knownThrough, redoQuestions, wordsWith, type KanaCourse } from "./kana-ui";
 import KanaDiscover from "./KanaDiscover";
 
 const WORDS = 6;
@@ -34,16 +35,20 @@ export default function KanaLesson({
 }) {
   const [step, setStep] = useState<"discover" | "quiz" | "read" | "done">("discover");
   const [sign, setSign] = useState(0);
-  const [quiz, setQuiz] = useState<Quiz>({ items: [], marks: [] });
   const [words] = useState(() =>
     wordsWith(course, knownThrough(course.lessons, lesson), new Set(lesson.kana)).fresh.slice(0, WORDS)
   );
+  const [word, setWord] = useState(0);
+  // Once, whatever is done again after it.
+  const toRead = word < words.length;
+  const { quiz, stamped, start, change } = useQuiz(onAnswer);
   const title = `Leçon ${number} : ${lesson.title}`;
 
-  function startQuiz() {
-    setQuiz({ items: buildLessonQuiz(lesson, course, progress, Math.random), marks: [] });
+  function ask(items: QuizItem[]) {
+    start(items);
     setStep("quiz");
   }
+  const askLesson = () => ask(buildLessonQuiz(lesson, course, progress, Math.random));
 
   switch (step) {
     case "discover":
@@ -54,7 +59,7 @@ export default function KanaLesson({
           kana={course.kana}
           index={sign}
           onIndex={setSign}
-          onDone={startQuiz}
+          onDone={askLesson}
           onExit={onClose}
         />
       );
@@ -63,43 +68,45 @@ export default function KanaLesson({
         <SignQuiz
           title={title}
           quiz={quiz}
-          last={words.length > 0 ? "Lire de nouveaux mots" : "Voir ma copie"}
-          onMark={(item, correct) => {
-            onAnswer(item.id, correct);
-            setQuiz({ ...quiz, marks: [...quiz.marks, correct] });
-          }}
-          onDone={() => setStep(words.length > 0 ? "read" : "done")}
+          last={toRead ? "Lire de nouveaux mots" : "Voir ma copie"}
+          onChange={change}
+          onDone={() => setStep(toRead ? "read" : "done")}
           onExit={onClose}
         />
       );
     case "read":
-      return <WordReader title={title} words={words} last="Voir ma copie" onDone={() => setStep("done")} onExit={onClose} />;
-    case "done":
+      return (
+        <WordReader
+          title={title}
+          words={words}
+          index={word}
+          last="Voir ma copie"
+          onIndex={setWord}
+          onDone={() => {
+            setWord(words.length);
+            setStep("done");
+          }}
+          onExit={onClose}
+        />
+      );
+    case "done": {
+      const again = { label: "Refaire le quiz", onClick: askLesson };
+      const next = onNext ? { label: "Leçon suivante", onClick: onNext } : { label: "Toutes les leçons", onClick: onClose };
       return (
         <SignCopy
           lang={lang}
           title={`Leçon ${number} terminée`}
           head="kana"
+          noun={NOUN}
           results={resultsOf(quiz)}
-          signs={signsOf(course.kana, lesson.kana).map(entryOf)}
+          signs={course.kana.map(entryOf)}
           progress={progress}
-          note={<p className="max-w-[44ch]">Chaque bonne réponse d’affilée met un signe un peu plus à l’encre. À trois, il est acquis.</p>}
-          actions={
-            <>
-              <button type="button" data-next="" onClick={onNext ?? onClose} className="btn-primary">
-                {onNext ? "Leçon suivante" : "Toutes les leçons"}
-              </button>
-              <button type="button" onClick={startQuiz} className="link tap-target">
-                Refaire le quiz
-              </button>
-              {onNext && (
-                <button type="button" onClick={onClose} className="link tap-target">
-                  Toutes les leçons
-                </button>
-              )}
-            </>
-          }
+          stamped={stamped}
+          actions={(passed) => (passed ? [next, again] : [again, next])}
+          onRedo={(ids) => ask(redoQuestions(ids, course, progress, Math.random))}
+          onLessons={onClose}
         />
       );
+    }
   }
 }

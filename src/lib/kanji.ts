@@ -78,33 +78,22 @@ export function deriveKanjiLessons(
 }
 
 /**
- * Course words that write `char`, shortest first — a two-character word shows
- * the kanji better than a set phrase — then earliest in the path, which is also
- * the most basic. A term taught twice counts once, at its first unit.
+ * Course words that write `char`, in the order the path teaches them: a learner
+ * meets 食べる long before 定食. Within a unit, the shortest first: a two-character
+ * word shows the kanji better than a set phrase. A term taught twice counts
+ * once, at its first unit.
  */
 export function examplesFor(char: string, units: KanjiSourceUnit[], limit: number): KanjiExample[] {
-  const found = new Map<string, { example: KanjiExample; order: number }>();
-  let order = 0;
+  const found = new Map<string, KanjiExample>();
   for (const unit of byNumber(units)) {
-    for (const item of unit.vocabulary) {
-      order++;
-      if (found.has(item.term) || !item.term.includes(char)) continue;
-      found.set(item.term, {
-        example: {
-          term: item.term,
-          reading: item.reading,
-          romanization: item.romanization,
-          french: item.french,
-          unitId: unit.id,
-        },
-        order,
-      });
+    const own = unit.vocabulary
+      .filter(({ term }) => term.includes(char))
+      .sort((a, b) => [...a.term].length - [...b.term].length);
+    for (const { term, reading, romanization, french } of own) {
+      if (!found.has(term)) found.set(term, { term, reading, romanization, french, unitId: unit.id });
     }
   }
-  return [...found.values()]
-    .sort((a, b) => [...a.example.term].length - [...b.example.term].length || a.order - b.order)
-    .slice(0, limit)
-    .map(({ example }) => example);
+  return [...found.values()].slice(0, limit);
 }
 
 // ── Mastery ───────────────────────────────────────────────────────────

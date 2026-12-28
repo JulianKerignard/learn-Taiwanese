@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type ReactNode } from "react";
+import { useEffect } from "react";
 import AudioButton from "@/components/AudioButton";
 import Mixed from "@/components/Mixed";
 import Discover from "@/components/signs/Discover";
@@ -13,7 +13,6 @@ import SignNotes from "./SignNotes";
 /** The signs of a lesson, one at a time; the first comes with what the lesson is about. */
 export default function KanaDiscover({
   title,
-  above,
   lesson,
   kana,
   index,
@@ -22,7 +21,6 @@ export default function KanaDiscover({
   onExit,
 }: {
   title: string;
-  above?: ReactNode;
   lesson: KanaLesson;
   kana: Kana[];
   index: number;
@@ -45,17 +43,18 @@ export default function KanaDiscover({
   return (
     <Discover
       title={title}
-      above={above}
       signs={signs.map((k) => k.char)}
       index={index}
+      heading={
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <h2 className={cn("font-extrabold", isSpecial(sign) ? "text-2xl" : "text-4xl md:text-[5.5rem]")}>{romajiLabel(sign)}</h2>
+          {!isSpecial(sign) && <AudioButton key={sign.id} text={sign.char} size="lg" />}
+        </div>
+      }
       onIndex={onIndex}
       onDone={onDone}
       onExit={onExit}
     >
-      <div className="flex items-center gap-4">
-        <h2 className={cn("font-extrabold", isSpecial(sign) ? "text-2xl" : "text-4xl md:text-[5.5rem]")}>{romajiLabel(sign)}</h2>
-        {!isSpecial(sign) && <AudioButton key={sign.id} text={sign.char} size="lg" />}
-      </div>
       <SignNotes sign={sign} kana={kana} />
       {index === 0 && (
         <div className="max-w-[54ch]">

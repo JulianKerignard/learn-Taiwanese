@@ -201,7 +201,7 @@ const VARIANTS_BY_ID: Record<string, string[]> = {
   who: ["who"],
 };
 
-export function acceptedRomaji(k: Kana): string[] {
+function acceptedRomaji(k: Kana): string[] {
   const suffix = k.id.slice(2);
   const byId = VARIANTS_BY_ID[suffix] ?? [];
   // ウォ must not inherit を's "o": its variants come from its id alone.
@@ -225,10 +225,8 @@ export function normalizeAnswer(input: string): string {
     .replace(/[\s'’-]/g, "");
 }
 
-export function isAcceptedAnswer(k: Kana, input: string): boolean {
-  const answer = normalizeAnswer(input);
-  return answer !== "" && acceptedRomaji(k).some((romaji) => normalizeAnswer(romaji) === answer);
-}
+/** What may be typed for this sign, as normalizeAnswer() leaves it. */
+export const acceptedAnswers = (k: Kana): string[] => acceptedRomaji(k).map(normalizeAnswer);
 
 // ── Rōmaji → kana, and typed sentence answers ─────────────────────────
 //
@@ -545,13 +543,12 @@ export function buildOptions(target: Kana, pool: Kana[], count: number, rand: ()
     others.filter((k) => !confusables.has(k.id) && k.script !== target.script),
   ];
 
-  const readings = (k: Kana) => acceptedRomaji(k).map(normalizeAnswer);
   const chosen: Kana[] = [target];
   const chars = new Set([target.char]);
-  const romaji = new Set(readings(target));
+  const romaji = new Set(acceptedAnswers(target));
   for (const k of tiers.flatMap((tier) => shuffle(tier, rand))) {
     if (chosen.length >= count) break;
-    const own = readings(k);
+    const own = acceptedAnswers(k);
     if (chars.has(k.char) || own.some((r) => romaji.has(r))) continue;
     chosen.push(k);
     chars.add(k.char);
@@ -721,3 +718,10 @@ export function dailyStreak(daily: KanaDaily, now: number): number {
   }
   return streak;
 }
+
+/** Where the session under way is kept, on this device only. */
+export const SESSION_KEY = "kana-session";
+
+/** The session left halfway today, if there is one. `kept`: what SESSION_KEY holds. */
+export const pausedSession = <T extends { day: string }>(kept: T | null, now: number): T | null =>
+  kept?.day === dayKey(now) ? kept : null;

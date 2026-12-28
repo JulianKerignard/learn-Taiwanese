@@ -1,16 +1,19 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useMemo, type ReactNode } from "react";
 import AudioButton from "@/components/AudioButton";
 import Mixed from "@/components/Mixed";
-import { EDGE_TO_EDGE, SignButton, SignGrid } from "@/components/signs/Ink";
+import { EDGE_TO_EDGE, InkKey, SignButton, SignGrid } from "@/components/signs/Ink";
+import InkCount from "@/components/signs/InkCount";
 import { scoreLine } from "@/components/signs/quiz";
 import SignSheet from "@/components/signs/SignSheet";
+import TickBox from "@/components/signs/TickBox";
+import { useSheetSign } from "@/components/signs/useSheetSign";
 import { cn } from "@/lib/cn";
 import { lessonOf } from "@/lib/kana";
 import { speak } from "@/lib/tts";
 import type { KanaGroup, KanaProgress, KanaScript } from "@/types/kana";
-import { GROUP_TEXTS, chartCells, isSpecial, romajiLabel, type KanaCourse } from "./kana-ui";
+import { GROUP_TEXTS, NOUN, chartCells, idsOf, isSpecial, romajiLabel, type KanaCourse } from "./kana-ui";
 import SignNotes from "./SignNotes";
 
 /**
@@ -30,30 +33,49 @@ const COLUMNS: Partial<Record<KanaGroup, string>> = {
   yoon: "md:grid-flow-col md:grid-rows-[repeat(3,var(--cell))]",
 };
 
-/** The syllabary as the poster on a classroom wall, filled in with ink as the signs are learned. */
-export default function KanaChart({
-  script,
-  course,
-  progress,
-}: {
+interface ChartProps {
   script: KanaScript;
   course: KanaCourse;
   progress: KanaProgress;
-}) {
+  /** Prints the rōmaji under the signs. */
+  spelt: boolean;
+}
+
+/** What goes over the chart, beside the choice of its script: how much of it is in ink, and what the ink says. */
+export function ChartKey({
+  script,
+  course: { kana },
+  progress,
+  spelt,
+  onSpelt,
+}: ChartProps & { onSpelt: (spelt: boolean) => void }) {
+  const basic = idsOf(kana, script, "basic");
+  return (
+    <>
+      <InkCount ids={basic} noun={NOUN} progress={progress} className="max-md:text-right" />
+      <InkKey text={kana.find(({ id }) => id === basic[0])?.char ?? ""} />
+      <label className="tap-target flex cursor-pointer items-center gap-2 justify-self-end text-sm font-semibold has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-spot md:ml-auto">
+        <TickBox checked={spelt} onChange={onSpelt} />
+        Rōmaji
+      </label>
+    </>
+  );
+}
+
+/** The syllabary as the poster on a classroom wall, filled in with ink as the signs are learned. */
+export default function KanaChart({ script, course, progress, spelt }: ChartProps) {
   const { kana, lessons } = course;
-  const [hideRomaji, setHideRomaji] = useState(false);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedId, show] = useSheetSign();
   const cells = useMemo(() => chartCells(kana, script), [kana, script]);
   const current = kana.find((k) => k.id === selectedId && k.script === script);
-  const close = useCallback(() => setSelectedId(null), []);
 
   const select = useCallback(
     (id: string) => {
-      setSelectedId(id);
+      show(id);
       const sign = kana.find((k) => k.id === id);
       if (sign && !isSpecial(sign)) speak(sign.char).catch(() => {});
     },
-    [kana]
+    [kana, show]
   );
 
   const squares = (group: KanaGroup) => (
@@ -66,7 +88,7 @@ export default function KanaChart({
             text={k.char}
             label={romajiLabel(k)}
             mastery={progress[k.id]}
-            caption={hideRomaji || isSpecial(k) ? undefined : k.romaji}
+            caption={spelt && !isSpecial(k) ? k.romaji : undefined}
             selected={k.id === selectedId}
             onSelect={select}
           />
@@ -77,22 +99,15 @@ export default function KanaChart({
     </SignGrid>
   );
 
+  const known = (group: KanaGroup) => <InkCount ids={idsOf(kana, script, group)} noun={NOUN} progress={progress} className="mt-2" />;
+
   return (
-    <div className="page pt-6 md:pt-6">
+    <div className="page pt-2 md:pt-5">
       <div className={cn(current && "pb-[60svh]")}>
-        <div className="grid items-baseline gap-x-10 gap-y-4 md:grid-cols-[1fr_auto] md:gap-y-5">
-          {/* A phone has room for the poster or for what explains it. */}
-          <p className="max-md:order-last">À l’encre : trois bonnes réponses d’affilée. Une croix rouge : à reprendre.</p>
-          <button type="button" onClick={() => setHideRomaji((hidden) => !hidden)} className="link tap-target justify-self-start">
-            {hideRomaji ? "Afficher le rōmaji" : "Masquer le rōmaji"}
-          </button>
-          <section aria-label="Les signes de base" className="md:col-span-2">
-            {squares("basic")}
-          </section>
-        </div>
+        <section aria-label={GROUP_TEXTS.basic.title}>{squares("basic")}</section>
 
         <div className="mt-14 grid gap-y-5 md:grid-cols-2 md:grid-rows-[auto_1fr]">
-          <Heading title={GROUP_TEXTS.dakuten.title} className="md:pr-10">
+          <Heading title={GROUP_TEXTS.dakuten.title} below={known("dakuten")} className="md:pr-10">
             {GROUP_TEXTS.dakuten.text}
           </Heading>
           <div className="md:row-span-2">{squares("dakuten")}</div>
@@ -107,20 +122,24 @@ export default function KanaChart({
         </div>
 
         <section className="mt-14 grid gap-y-5">
-          <Heading title={GROUP_TEXTS.yoon.title}>{GROUP_TEXTS.yoon.text}</Heading>
+          <Heading title={GROUP_TEXTS.yoon.title} below={known("yoon")}>
+            {GROUP_TEXTS.yoon.text}
+          </Heading>
           {squares("yoon")}
         </section>
 
         {cells.extended.length > 0 && (
           <section className="mt-14 grid gap-y-5">
-            <Heading title={GROUP_TEXTS.extended.title}>{GROUP_TEXTS.extended.text}</Heading>
+            <Heading title={GROUP_TEXTS.extended.title} below={known("extended")}>
+              {GROUP_TEXTS.extended.text}
+            </Heading>
             {squares("extended")}
           </section>
         )}
 
         <SignSheet
           sign={current?.char}
-          onClose={close}
+          onClose={() => show(null)}
           title={
             current && (
               <>
@@ -144,13 +163,14 @@ export default function KanaChart({
   );
 }
 
-function Heading({ title, className, children }: { title: string; className?: string; children: string }) {
+function Heading({ title, below, className, children }: { title: string; below?: ReactNode; className?: string; children: string }) {
   return (
     <div className={className}>
       <h2 className="text-xl md:text-2xl">{title}</h2>
       <p className="mt-2 max-w-[62ch]">
         <Mixed>{children}</Mixed>
       </p>
+      {below}
     </div>
   );
 }

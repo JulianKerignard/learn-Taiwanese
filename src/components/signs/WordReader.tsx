@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 import AudioButton from "@/components/AudioButton";
 import { useContentLang } from "@/components/ContentLanguage";
 import Mixed from "@/components/Mixed";
-import Question, { Thumb } from "@/components/Question";
+import Question from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
 import Squares from "@/components/Squares";
 import { prefetchSpeech } from "@/lib/tts";
@@ -19,23 +19,25 @@ interface WordToRead {
 /** Words to read aloud, one at a time: the answer comes when it is asked for, and is not marked. */
 export default function WordReader({
   title,
-  above,
   words,
+  index,
   last,
+  onIndex,
   onDone,
   onExit,
 }: {
   title: string;
-  above?: ReactNode;
   words: WordToRead[];
+  index: number;
   /** What follows the last word. */
   last: string;
+  onIndex: (index: number) => void;
   onDone: () => void;
   onExit: () => void;
 }) {
   const contentLang = useContentLang();
-  const [index, setIndex] = useState(0);
   const [read, setRead] = useState(false);
+  const readAt = useRef(0);
   const word = words[index];
 
   // Each has a speaker.
@@ -44,10 +46,16 @@ export default function WordReader({
   }, [words]);
 
   function next() {
-    if (!read) return setRead(true);
+    const now = performance.now();
+    if (!read) {
+      readAt.current = now;
+      return setRead(true);
+    }
+    // The second tap of a double one: the answer has only just appeared.
+    if (now - readAt.current < 400) return;
     if (index + 1 >= words.length) return onDone();
     setRead(false);
-    setIndex(index + 1);
+    onIndex(index + 1);
   }
 
   return (
@@ -61,28 +69,26 @@ export default function WordReader({
         lang={contentLang}
       />
       <Stage at={index}>
-        {above}
         <Question
           title="Lis ce mot à voix haute"
           answer={
             <>
-              <div aria-live="polite">
+              {/* Its place is kept: the button does not move under the thumb. */}
+              <div aria-live="polite" className="flex min-h-18 items-center gap-5">
                 {read && (
-                  <div className="flex items-center gap-5">
+                  <>
                     <AudioButton text={word.term} size="lg" />
                     <p>
                       <strong className="block text-2xl md:text-3xl">{word.romaji}</strong>
                       <Mixed>{word.french}</Mixed>
                     </p>
-                  </div>
+                  </>
                 )}
               </div>
-              <Thumb>
-                {/* One button throughout: the focus stays on it. */}
-                <button type="button" data-next="" onClick={next} className="btn-primary max-md:w-full">
-                  {!read ? "Voir la réponse" : index + 1 < words.length ? "Mot suivant" : last}
-                </button>
-              </Thumb>
+              {/* One button throughout: the focus stays on it. */}
+              <button type="button" data-next="" onClick={next} className="btn-primary md:self-start">
+                {!read ? "Voir la réponse" : index + 1 < words.length ? "Mot suivant" : last}
+              </button>
             </>
           }
         >

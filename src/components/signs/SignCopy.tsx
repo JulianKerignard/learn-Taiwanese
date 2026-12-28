@@ -1,91 +1,133 @@
 import type { CSSProperties, ReactNode } from "react";
+import AudioButton from "@/components/AudioButton";
+import MarkedCopy, { TO_REDO } from "@/components/MarkedCopy";
 import Mixed from "@/components/Mixed";
-import PageHead from "@/components/PageHead";
-import { ScoreMark, TopMark } from "@/components/RedPen";
+import Squares from "@/components/Squares";
 import { LANGUAGES, type LanguageSegment, type SignKey } from "@/lib/language";
 import { SignGrid, SignSquare } from "./Ink";
-import type { QuizResult, SignEntry, SignProgress } from "./quiz";
-import Stage from "./Stage";
+import { toRedo, type QuizResult, type SignEntry, type SignProgress } from "./quiz";
+
+interface Action {
+  label: string;
+  onClick: () => void;
+}
 
 /**
- * A sitting, handed back marked: the grade in red and the way on, then the
- * signs it was about in the ink they have earned. The missed ones come first,
- * their reading in red, and again below with what helps to remember them.
+ * A quiz, handed back marked: the signs to go over again, printed in black with
+ * what helps to remember them, then the others in the ink they have earned.
  */
 export default function SignCopy({
   lang,
   title,
   head,
+  noun,
   results,
   signs,
   progress,
-  note,
+  stamped,
+  note = "Chaque bonne réponse d’affilée met un signe un peu plus à l’encre. À trois, il est acquis.",
+  figures,
   actions,
+  onRedo,
+  onLessons,
 }: {
   lang: LanguageSegment;
   title: string;
   /** The page's own word. */
   head: SignKey;
+  /** What the signs are called: one, several. */
+  noun: [one: string, many: string];
   results: QuizResult[];
-  /** Everything there was to know. */
+  /** The ones asked are picked out. */
   signs: SignEntry[];
   progress: SignProgress;
-  /** Under the grade. */
-  note?: ReactNode;
-  actions: ReactNode;
+  stamped: boolean;
+  note?: string;
+  figures?: [label: string, value: string][];
+  /** Two, the main one first: after a poor grade, to do it again. */
+  actions: (passed: boolean) => Action[];
+  /** Starts a quiz on these signs and no other. */
+  onRedo: (ids: string[]) => void;
+  /** Back to the list, for the quiz of a lesson. */
+  onLessons?: () => void;
 }) {
-  const language = LANGUAGES[lang];
-  const right = results.filter((result) => result.correct).length;
-  const wrong = new Set(results.filter((result) => !result.correct).map((result) => result.id));
-  const missed = signs.filter(({ id }) => wrong.has(id));
-  const sorted = [...missed, ...signs.filter(({ id }) => !wrong.has(id))];
-  const reminders = missed.filter((sign) => sign.note);
+  const { contentLang } = LANGUAGES[lang];
+  const right = results.filter(({ correct }) => correct).length;
+  const asked = new Set(results.map(({ id }) => id));
+  const missed = toRedo(results, progress);
+  const again = signs.filter(({ id }) => missed.has(id));
+  const known = signs.filter(({ id }) => asked.has(id) && !missed.has(id));
   return (
-    <>
-      <PageHead lang={lang} title={title} sign={head} tabs={null} />
-      <Stage at="copy">
-        <div className="grid gap-x-16 gap-y-12 md:grid-cols-2">
-          <div className="flex flex-col items-start gap-8">
-            {right === results.length ? (
-              <TopMark language={language} />
-            ) : (
-              <ScoreMark value={right} total={results.length} lang={language.contentLang} />
-            )}
-            {note}
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-4 max-md:w-full max-md:flex-col max-md:items-stretch max-md:text-center">
-              {actions}
-            </div>
-          </div>
+    <div data-stage="">
+      <MarkedCopy
+        lang={lang}
+        title={title}
+        above={
+          onLessons && (
+            <button type="button" onClick={onLessons} className="tap-target cursor-pointer font-semibold hover:underline hover:underline-offset-4">
+              ← Toutes les leçons
+            </button>
+          )
+        }
+        sign={head}
+        right={right}
+        total={results.length}
+        stamped={stamped}
+        note={note}
+        figures={figures}
+        actions={actions(right >= results.length * TO_REDO).map(({ label, onClick }, i) => (
+          <button key={label} type="button" onClick={onClick} className={i === 0 ? "btn-primary" : "btn-secondary"}>
+            {label}
+          </button>
+        ))}
+      >
+        {again.length > 0 && (
           <section>
-            <h2 className="text-xl md:text-2xl">{missed.length > 0 ? "En rouge, à reprendre" : "Rien à reprendre"}</h2>
-            <SignGrid className="mt-4 [--size:6rem]" style={{ "--n": Math.min(sorted.length, 5) } as CSSProperties}>
-              {sorted.map(({ id, text, caption }) => (
-                <SignSquare key={id} text={text} mastery={progress[id]} caption={caption} corrected={wrong.has(id)} />
-              ))}
-            </SignGrid>
-          </section>
-        </div>
-        {reminders.length > 0 && (
-          <section className="mt-14">
-            <h2 className="text-xl md:text-2xl">{reminders.length > 1 ? "Pour les retenir" : "Pour le retenir"}</h2>
-            <ul className="ruled mt-4">
-              {reminders.map(({ id, text, label, note: reminder }) => (
-                <li key={id} className="grid grid-cols-[4rem_1fr] items-center gap-x-4 py-4 md:grid-cols-[4rem_10rem_1fr]">
-                  <span className="chinese text-3xl leading-none max-md:row-span-2 max-md:self-start" lang={language.contentLang}>
-                    {text}
-                  </span>
-                  <strong className="text-lg leading-snug">
-                    <Mixed>{label}</Mixed>
-                  </strong>
-                  <p>
-                    <Mixed>{reminder ?? ""}</Mixed>
-                  </p>
-                </li>
+            <div className="mb-3 flex items-baseline justify-between gap-6">
+              <h2 className="text-xl md:text-2xl">À reprendre</h2>
+              <button type="button" onClick={() => onRedo(again.map(({ id }) => id))} className="link tap-target text-right">
+                {again.length > 1 ? `Reprendre ces ${again.length} ${noun[1]}` : `Reprendre ce ${noun[0]}`}
+              </button>
+            </div>
+            <ul className="ruled">
+              {again.map((sign) => (
+                <Correction key={sign.id} sign={sign} lang={contentLang} />
               ))}
             </ul>
           </section>
         )}
-      </Stage>
-    </>
+        {known.length > 0 && (
+          <section>
+            <h2 className="mb-3 text-xl md:text-2xl">Sus</h2>
+            <SignGrid className="[--size:4rem]" style={{ "--n": Math.min(known.length, 7) } as CSSProperties}>
+              {known.map(({ id, text }) => (
+                <SignSquare key={id} text={text} mastery={progress[id]} />
+              ))}
+            </SignGrid>
+          </section>
+        )}
+      </MarkedCopy>
+    </div>
+  );
+}
+
+function Correction({ sign: { text, label, notes, speech }, lang }: { sign: SignEntry; lang: string }): ReactNode {
+  return (
+    <li className="flex items-start gap-4 py-4">
+      <div className="w-16 shrink-0">
+        <Squares text={text} lang={lang} size="4rem" />
+      </div>
+      <div className="min-w-0 flex-1">
+        <strong className="text-lg leading-snug">
+          <Mixed>{label}</Mixed>
+        </strong>
+        {notes.map((note) => (
+          <p key={note} className="mt-1">
+            <Mixed>{note}</Mixed>
+          </p>
+        ))}
+      </div>
+      {speech && <AudioButton text={speech} className="-mr-1.5" />}
+    </li>
   );
 }

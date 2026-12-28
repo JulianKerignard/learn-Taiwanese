@@ -1,19 +1,21 @@
 "use client";
 
-import { memo, useCallback, useMemo, useState } from "react";
+import { memo, useMemo, useState } from "react";
 import { useContentLang } from "@/components/ContentLanguage";
 import Mixed from "@/components/Mixed";
-import { EDGE_TO_EDGE, InkGlyph, SignButton, SignGrid } from "@/components/signs/Ink";
+import { EDGE_TO_EDGE, InkGlyph, InkKey, SignButton, SignGrid } from "@/components/signs/Ink";
+import InkCount from "@/components/signs/InkCount";
 import Pick from "@/components/signs/Pick";
 import { scoreLine } from "@/components/signs/quiz";
 import SignSheet from "@/components/signs/SignSheet";
+import { useSheetSign } from "@/components/signs/useSheetSign";
 import { cn } from "@/lib/cn";
-import { isMastered, kanjiReadings } from "@/lib/kanji";
+import { kanjiReadings } from "@/lib/kanji";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import type { KanaMastery } from "@/types/kana";
 import type { KanjiProgress } from "@/types/kanji";
-import { cardsOf, kanjiSearch, lessonGroups, lessonTitle, meaningLabel, type KanjiCard, type KanjiCourse } from "./kanji-ui";
+import { NOUN, cardsOf, kanjiSearch, lessonGroups, lessonTitle, meaningLabel, type KanjiCard, type KanjiCourse } from "./kanji-ui";
 import KanjiNotes, { Meaning } from "./KanjiNotes";
 
 type Order = "path" | "level";
@@ -30,8 +32,7 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
   const language = LANGUAGES[lang];
   const [order, setOrder] = useState<Order>("path");
   const [query, setQuery] = useState("");
-  const [selected, setSelected] = useState<string | null>(null);
-  const close = useCallback(() => setSelected(null), []);
+  const [selected, show] = useSheetSign();
 
   // The lessons already are in the order of the path.
   const inOrder = useMemo(() => cardsOf(kanji, lessons.flatMap((lesson) => lesson.kanji)), [kanji, lessons]);
@@ -59,6 +60,7 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
 
   const current = kanji.find((k) => k.char === selected);
   const lesson = current && lessons.find((other) => other.kanji.includes(current.char));
+  const count = (own: KanjiCard[]) => <InkCount ids={own.map((k) => k.char)} noun={NOUN} progress={progress} className="shrink-0" />;
 
   return (
     <div className="page pt-6 md:pt-10">
@@ -68,7 +70,7 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
             <label htmlFor="kanji-search" className="font-semibold">
               Chercher un kanji
             </label>
-            <Count of={kanji} progress={progress} />
+            {count(kanji)}
           </div>
           <input
             id="kanji-search"
@@ -99,21 +101,19 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
 
       <div className={cn(current && "pb-[60svh]")}>
         {found ? (
-          <Results query={query.trim()} kanji={found} progress={progress} selected={selected} onSelect={setSelected} />
+          <Results query={query.trim()} kanji={found} progress={progress} selected={selected} onSelect={show} />
         ) : (
           <>
-            <p className="mt-4 max-md:text-sm md:mt-5">
-              À l’encre : trois bonnes réponses d’affilée. <span className="max-md:hidden">Une croix rouge : à reprendre.</span>
-            </p>
+            <InkKey text={language.signs.kanji.text[0]} className="mt-4 md:mt-5" />
             {blocks.map((block) => (
               <section key={block.title} className="mt-8 md:mt-10">
                 <div className="flex items-baseline justify-between gap-6">
                   <h2 className="text-xl md:text-2xl">{block.title}</h2>
-                  <Count of={block.kanji} progress={progress} />
+                  {count(block.kanji)}
                 </div>
                 <div className="mt-3">
                   {chunksOf(block.kanji).map((chunk) => (
-                    <Squares key={chunk[0].char} kanji={chunk} progress={progress} selected={selected} onSelect={setSelected} />
+                    <Squares key={chunk[0].char} kanji={chunk} progress={progress} selected={selected} onSelect={show} />
                   ))}
                 </div>
               </section>
@@ -123,11 +123,11 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
 
         <SignSheet
           sign={current?.char}
-          onClose={close}
+          onClose={() => show(null)}
           title={
             current && (
               <>
-                <Meaning card={current} language={language} className="text-2xl md:text-3xl" />
+                <Meaning card={current} language={language} className="[--size:1.875rem] md:[--size:2.5rem]" />
                 <p className="mt-3 text-sm text-pretty text-white/85">
                   {lesson && <Mixed>{lessonTitle(lesson)}</Mixed>}
                   <br />
@@ -141,15 +141,6 @@ export default function KanjiWall({ lang, course, progress }: { lang: LanguageSe
         </SignSheet>
       </div>
     </div>
-  );
-}
-
-function Count({ of: kanji, progress }: { of: KanjiCard[]; progress: KanjiProgress }) {
-  const mastered = kanji.filter((k) => isMastered(progress[k.char])).length;
-  return (
-    <p className="shrink-0 text-sm text-soft tabular-nums">
-      {mastered > 0 ? `${mastered} / ${kanji.length} acquis` : `${kanji.length} kanji`}
-    </p>
   );
 }
 
@@ -207,7 +198,7 @@ function Results({
       <p role="status" className="mt-6">
         {kanji.length > 0
           ? `${kanji.length} kanji pour «\u00a0${query}\u00a0».`
-          : `Aucun kanji pour «\u00a0${query}\u00a0». Essaie un seul mot, sa lecture ou un autre sens.`}
+          : `Ce cours n’a pas de kanji pour «\u00a0${query}\u00a0».`}
       </p>
       <ul className="mt-4 md:grid md:grid-cols-2 md:gap-x-14">
         {kanji.map((k) => (

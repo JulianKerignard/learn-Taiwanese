@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import KanjiContent from "./KanjiContent";
-import { courseData, kanjiData, lessonsData, readingsData } from "@/data/server";
+import { courseData, kanaData, kanjiData, lessonsData, readingsData } from "@/data/server";
 import { hasKanji, toSegments } from "@/lib/japanese";
 import { deriveKanjiLessons, examplesFor, kanjiIndex, type KanjiSourceUnit } from "@/lib/kanji";
 import { LANGUAGE_SEGMENTS, LANGUAGES, getLanguage } from "@/lib/language";
@@ -40,10 +40,11 @@ export default async function KanjiPage({ params }: { params: Promise<{ lang: st
 
   const data = await kanjiData(language.code);
   if (!data) notFound();
-  const [course, { lessons: standalone }, { gradedTexts }] = await Promise.all([
+  const [course, { lessons: standalone }, { gradedTexts }, reading] = await Promise.all([
     courseData(language.code),
     lessonsData(language.code),
     readingsData(language.code),
+    kanaData(language.code),
   ]);
 
   const index = kanjiIndex(data.kanji);
@@ -91,7 +92,7 @@ export default async function KanjiPage({ params }: { params: Promise<{ lang: st
   const lessons: PageLesson[] = [
     ...pathLessons.map((lesson) => ({ ...lesson, path: true })),
     ...[...themed, ...readingLessons].map((lesson) => ({ ...lesson, unitNumber: 0, path: false })),
-  ];
+  ].map((lesson, i) => ({ ...lesson, number: i + 1 }));
 
   // The furigana placement lives on the vocabulary item, not on KanjiExample.
   const segmentsOf = new Map<string, Segment[]>();
@@ -127,6 +128,16 @@ export default async function KanjiPage({ params }: { params: Promise<{ lang: st
   });
 
   const unitNumbers = Object.fromEntries(course.allUnits.map((unit) => [unit.id, unit.number]));
+  const hiragana = (reading?.kana ?? [])
+    .filter(({ script, group }) => script === "hiragana" && group === "basic")
+    .map(({ id, char }) => ({ id, text: char }));
 
-  return <KanjiContent lang={language.segment} course={{ kanji: cards, words, lessons }} unitNumbers={unitNumbers} />;
+  return (
+    <KanjiContent
+      lang={language.segment}
+      course={{ kanji: cards, words, lessons }}
+      unitNumbers={unitNumbers}
+      hiragana={hiragana}
+    />
+  );
 }

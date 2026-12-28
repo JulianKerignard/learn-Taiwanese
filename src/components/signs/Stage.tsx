@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
+import { cn } from "@/lib/cn";
 
 /**
  * What a sitting shows under its head. Each step starts at its top, with the
@@ -9,7 +10,15 @@ import { useEffect, useRef, type ReactNode } from "react";
  *
  * The page around it hides its own head and tabs while a stage is up: WHILE_ON_STAGE.
  */
-export default function Stage({ at, children }: { at: string | number; children: ReactNode }) {
+export default function Stage({
+  at,
+  className,
+  children,
+}: {
+  at: string | number;
+  className?: string;
+  children: ReactNode;
+}) {
   const stage = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -29,7 +38,7 @@ export default function Stage({ at, children }: { at: string | number; children:
   }, []);
 
   return (
-    <div ref={stage} tabIndex={-1} data-stage="" className="page max-md:pt-6 max-md:pb-44 focus-visible:outline-none">
+    <div ref={stage} tabIndex={-1} data-stage="" className={cn("page focus-visible:outline-none max-md:pt-6", className)}>
       {children}
     </div>
   );

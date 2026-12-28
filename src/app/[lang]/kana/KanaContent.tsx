@@ -1,12 +1,13 @@
 "use client";
 
-import { useCallback } from "react";
+import { useCallback, useState } from "react";
 import ContentsRow from "@/components/ContentsRow";
 import PageHead from "@/components/PageHead";
 import { DRILL_VIEW } from "@/components/signs/Drill";
+import Pick from "@/components/signs/Pick";
 import { WHILE_ON_STAGE } from "@/components/signs/Stage";
+import { sheetSign } from "@/components/signs/useSheetSign";
 import Tabs from "@/components/Tabs";
-import Tally from "@/components/Tally";
 import { cn } from "@/lib/cn";
 import { isMastered, nextBox } from "@/lib/kana";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
@@ -15,7 +16,7 @@ import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { currentHashView, useHashView } from "@/lib/use-hash-view";
 import type { KanaProgress, KanaScript } from "@/types/kana";
 import DailySession, { SESSION_VIEW } from "./DailySession";
-import KanaChart from "./KanaChart";
+import KanaChart, { ChartKey } from "./KanaChart";
 import KanaDrill from "./KanaDrill";
 import LessonPath from "./LessonPath";
 import ReadingPractice from "./ReadingPractice";
@@ -27,8 +28,13 @@ const TABS: { id: Tab; label: string }[] = [
   { id: "today", label: "Aujourd’hui" },
   { id: "path", label: "Leçons" },
   { id: "chart", label: "Tableau" },
-  { id: "drill", label: "Entraînement" },
-  { id: "reading", label: "Lecture" },
+  { id: "drill", label: "Quiz" },
+  { id: "reading", label: "Lire" },
+];
+
+const SCRIPTS: { id: KanaScript; label: string }[] = [
+  { id: "hiragana", label: "Hiragana" },
+  { id: "katakana", label: "Katakana" },
 ];
 
 const EMPTY: KanaProgress = {};
@@ -51,11 +57,16 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
     id === SESSION_VIEW ? "today" : id === DRILL_VIEW ? "drill" : lessonAt(id) ? "path" : null;
   // The daily session is the front door: learning a syllabary is a habit of a
   // few minutes a day.
-  const [picked, setTab] = useClientState<Tab>(() => tabOf(currentHashView()) ?? "today", "today");
-  const [script, setScript] = useClientState<KanaScript>(() => lessonAt(currentHashView())?.script ?? "hiragana", "hiragana");
+  const [picked, setTab] = useClientState<Tab>(() => tabOf(currentHashView()) ?? (sheetSign() ? "chart" : "today"), "today");
+  const [script, setScript] = useClientState<KanaScript>(
+    () => (lessonAt(currentHashView()) ?? course.kana.find(({ id }) => id === sheetSign()))?.script ?? "hiragana",
+    "hiragana"
+  );
   // Back and Forward reach a sitting from whichever tab they find open.
   const tab = tabOf(view) ?? picked;
   const [progress, setProgress, ready] = useStoredState(readProgress, EMPTY);
+  /** Whether the chart prints what the signs say. */
+  const [spelt, setSpelt] = useState(true);
 
   const record = useCallback(
     (id: string, correct: boolean) => {
@@ -82,13 +93,19 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
         <PageHead lang={lang} title="Apprends à lire" sign="kana">
           D’abord les hiragana, puis les katakana : les mêmes sons.
         </PageHead>
-        <div className="page pt-6 pb-0 md:pt-8 md:pb-0">
-          <Tabs items={TABS} value={tab} onChange={pickTab} label="Kana" className="max-md:-mx-(--gutter) max-md:px-(--gutter)" />
+        <div className="page pt-1.5 pb-0 md:pt-8 md:pb-0">
+          <Tabs
+            items={TABS}
+            value={tab}
+            onChange={pickTab}
+            label="Kana"
+            className="max-md:-mx-(--gutter) max-md:justify-between max-md:gap-0 max-md:px-[calc(var(--gutter)-0.25rem)]"
+          />
           {/* The daily session follows the order of the lessons across both scripts, the words mix them. */}
           {(tab === "path" || tab === "chart" || tab === "drill") && (
-            <div className="mt-6 grid grid-cols-2 gap-2 md:mt-8 md:gap-6">
-              <ScriptButton script="hiragana" active={script === "hiragana"} course={course} progress={progress} onPick={setScript} />
-              <ScriptButton script="katakana" active={script === "katakana"} course={course} progress={progress} onPick={setScript} />
+            <div className="mt-3.5 grid grid-cols-[auto_1fr] items-center gap-3 md:mt-8 md:flex md:gap-x-6 lg:gap-x-10">
+              <Pick legend="Quels signes ?" hideLegend className="w-56 grid-cols-2" options={SCRIPTS} value={script} onChange={setScript} />
+              {tab === "chart" && <ChartKey script={script} course={course} progress={progress} spelt={spelt} onSpelt={setSpelt} />}
             </div>
           )}
         </div>
@@ -103,7 +120,7 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
       {tab !== "today" && (
         <div id={`panel-${tab}`} role="tabpanel" aria-labelledby={`tab-${tab}`}>
           {tab === "path" && <LessonPath {...shared} script={script} />}
-          {tab === "chart" && <KanaChart script={script} course={course} progress={progress} />}
+          {tab === "chart" && <KanaChart script={script} course={course} progress={progress} spelt={spelt} />}
           {/* A sitting or the lessons ticked belong to one script. */}
           {tab === "drill" && <KanaDrill key={script} {...shared} script={script} />}
           {tab === "reading" && (
@@ -118,40 +135,6 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
         </div>
       )}
     </div>
-  );
-}
-
-function ScriptButton({
-  script,
-  active,
-  course,
-  progress,
-  onPick,
-}: {
-  script: KanaScript;
-  active: boolean;
-  course: KanaCourse;
-  progress: KanaProgress;
-  onPick: (script: KanaScript) => void;
-}) {
-  const signs = course.kana.filter((k) => k.script === script);
-  const mastered = signs.filter((k) => isMastered(progress[k.id])).length;
-  return (
-    <button
-      type="button"
-      onClick={() => onPick(script)}
-      aria-current={active ? "true" : undefined}
-      className={cn("group cursor-pointer border-t-4 pt-2.5 text-left", active ? "border-spot" : "border-rule hover:border-spot")}
-    >
-      <span className={cn("block text-xl leading-none font-extrabold [font-stretch:88%] md:text-3xl", !active && "text-soft group-hover:text-ink")}>
-        {script === "hiragana" ? "Hiragana" : "Katakana"}
-      </span>
-      <span className="mt-1.5 block text-sm md:text-base">{script === "hiragana" ? "Les mots japonais" : "Les mots étrangers"}</span>
-      <Tally value={mastered} max={signs.length} className="mt-3" />
-      <span className="mt-2 block text-sm text-soft tabular-nums">
-        {mastered > 0 ? `${mastered} / ${signs.length} acquis` : `${signs.length} signes`}
-      </span>
-    </button>
   );
 }
 

@@ -27,7 +27,7 @@ export default function LessonRow({
 }: {
   /** The hash that names the lesson. */
   id: string;
-  number?: number;
+  number: number;
   title: string;
   note?: string;
   signs: { id: string; text: string }[];
@@ -54,7 +54,7 @@ export default function LessonRow({
         className="group grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-3 py-4 hover:bg-wash @3xl:grid-cols-[1fr_auto_2.75rem] @3xl:gap-x-6"
       >
         <div className="flex min-w-0 gap-3">
-          {number !== undefined && <span className="w-6 shrink-0 text-sm leading-7 text-soft tabular-nums">{number}</span>}
+          <span className="w-6 shrink-0 text-sm leading-7 text-soft tabular-nums">{number}</span>
           <div className="min-w-0">
             <p className="text-lg leading-tight font-bold text-balance group-hover:text-spot">
               <Mixed>{title}</Mixed>

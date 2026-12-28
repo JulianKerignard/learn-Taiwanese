@@ -1,4 +1,5 @@
 import { count } from "@/lib/french";
+import { normalizeAnswer } from "@/lib/kana";
 import type { KanaMastery } from "@/types/kana";
 import type { Segment } from "@/types";
 
@@ -12,16 +13,16 @@ export interface SignEntry {
   text: string;
   /** Its reading, or its meanings. */
   label: string;
-  /** The same, short enough to stand under the sign in its square. */
-  caption?: string;
-  /** What helps to remember it. */
-  note?: string | null;
+  /** What helps to remember it, a paragraph each. */
+  notes: string[];
+  /** What a speaker says of it: the sign, or a word it writes. */
+  speech: string | null;
 }
 
 export const scoreLine = (mastery: KanaMastery | undefined): string =>
   mastery?.seen ? `${count(mastery.correct, "bonne réponse", "bonnes réponses")} sur ${mastery.seen}` : "Pas encore travaillé";
 
-/** A question as SignQuiz asks it, whichever course it comes from. */
+/** A question as SignQuiz asks it, whichever course it comes from. Plain data: a session left halfway is stored whole. */
 export interface QuizItem {
   /** The sign the answer counts for. */
   id: string;
@@ -29,11 +30,12 @@ export interface QuizItem {
   sign: string;
   title: string;
   show: QuizSubject;
-  /** Null when the answer is typed: `accepts` then tells whether it is right. */
+  /** Null when the answer is typed. */
   options: QuizOption[] | null;
   /** The id of the right option. */
   right: string;
-  accepts?: (typed: string) => boolean;
+  /** What may be typed, as normalizeAnswer() leaves it. */
+  accepts?: string[];
   /** Heard after the answer, or as the question appears when the sound is the question. */
   speech: string | null;
   /** What to remember, whatever was answered: "か se lit « ka »." */
@@ -57,15 +59,31 @@ export interface QuizOption {
   fact?: string;
 }
 
-/** A list of questions under way, one mark per question answered. */
+/** A list of questions under way. */
 export interface Quiz {
   items: QuizItem[];
-  marks: boolean[];
+  /** One per question answered: the id of an option, or the text typed. */
+  answers: string[];
+  /** The question on screen: the last one answered, as long as its correction is. */
+  at: number;
 }
+
+export const newQuiz = (items: QuizItem[]): Quiz => ({ items, answers: [], at: 0 });
+
+export const isRight = ({ options, right, accepts }: QuizItem, answer: string): boolean =>
+  options ? answer === right : !!accepts?.includes(normalizeAnswer(answer));
 
 export interface QuizResult {
   id: string;
   correct: boolean;
 }
 
-export const resultsOf = ({ items, marks }: Quiz): QuizResult[] => marks.map((correct, i) => ({ id: items[i].id, correct }));
+export const resultsOf = ({ items, answers }: Quiz): QuizResult[] =>
+  answers.map((answer, i) => ({ id: items[i].id, correct: isRight(items[i], answer) }));
+
+/**
+ * The signs missed in a sitting, but for those answered right twice in a row
+ * since: these wait for days, all the others are due tomorrow.
+ */
+export const toRedo = (results: QuizResult[], progress: SignProgress): Set<string> =>
+  new Set(results.filter(({ id, correct }) => !correct && !(progress[id]?.box > 1)).map(({ id }) => id));

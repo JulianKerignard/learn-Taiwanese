@@ -27,6 +27,8 @@ export interface KanjiCard extends Kanji {
 
 /** A lesson as the page shows it: the course ones, then those from lessons and readings. */
 export interface PageLesson extends KanjiLesson {
+  /** Its place on this page, from 1. Not its unit's: some units bring no new kanji. */
+  number: number;
   /** False for the kanji the course path never writes (standalone lessons, graded readings). */
   path: boolean;
 }
@@ -56,18 +58,21 @@ export const meaningLabel = (k: Kanji, max = 2) => k.meanings.slice(0, max).join
 const meaningFact = (k: Kanji) => `${k.char} signifie ${quote(meaningLabel(k, 3))}.`;
 const wordFact = (w: KanjiWord) => `${w.term} se lit ${w.reading} (${w.romanization})\u00a0: ${w.french}.`;
 
-/** "Unité 12 : En ville", or the title of the theme or text it comes from. */
-export const lessonTitle = (lesson: PageLesson): string =>
-  lesson.path ? `Unité ${lesson.unitNumber}\u00a0: ${lesson.unitTitle}` : lesson.unitTitle;
+/** "Leçon 5 : En ville". */
+export const lessonTitle = ({ number, unitTitle }: PageLesson): string => `Leçon ${number}\u00a0: ${unitTitle}`;
 
-/** A kanji as the pieces shared with the kana show it. A word helps where there is no mnemonic. */
+/** What the signs are called: one, several. */
+export const NOUN: [string, string] = ["kanji", "kanji"];
+
+/** A kanji as the pieces shared with the kana show it. */
 export function entryOf(card: KanjiCard, words: KanjiWord[]): SignEntry {
   const [word] = wordsOf(card, words);
   return {
     id: card.char,
     text: card.char,
     label: meaningLabel(card),
-    note: card.mnemonic ?? (word && wordFact(word)),
+    notes: [card.mnemonic, word && wordFact(word)].filter((note) => note !== undefined),
+    speech: word?.term ?? null,
   };
 }
 
@@ -94,33 +99,40 @@ export function nextLesson(lessons: PageLesson[], progress: KanjiProgress, curre
 
 // ── Search ────────────────────────────────────────────────────────────
 
-const fold = (text: string) =>
-  text
+/** French to compare, each word between two spaces: "S'éveiller" → " eveiller ", "le cœur" → " coeur ". */
+const spaced = (text: string) =>
+  ` ${text} `
+    .toLowerCase()
     .normalize("NFD")
     .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .trim();
+    .replace(/œ/g, "oe")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/^ (?:l|les?|la|une?|des|du|se|s) (?=.)/, " ");
 
 /** Katakana sit 0x60 above hiragana: an on'yomi is found by a hiragana query. */
 const toHiragana = (text: string) =>
   text.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 /**
- * A query understood three ways: the kanji itself, a French meaning (accents
- * ignored), or a reading typed in kana or in rōmaji. Tells how far a kanji is
- * from it, 0 for the very thing typed, or null when it does not answer it.
+ * A query understood three ways: the kanji itself, a French meaning, or a
+ * reading typed in kana or in rōmaji. Tells how far a kanji is from it, null
+ * when it does not answer it: 0 for the very thing typed, 1 for a word of a
+ * meaning, 2 for the start of one or of a reading. Never inside a word: "eau"
+ * is not in "cadeau".
  */
 export function kanjiSearch(query: string): ((k: Kanji) => number | null) | null {
   const q = query.trim();
   if (!q) return null;
-  const meaning = fold(q);
-  const kana = [toHiragana(q), ...romajiKanaReadings(q)].filter(Boolean);
+  const word = spaced(q);
+  const isFrench = word.trim() !== "";
+  const kana = [toHiragana(q), ...romajiKanaReadings(q)];
   return (k) => {
-    const meanings = k.meanings.map(fold);
+    const meanings = isFrench ? k.meanings.map(spaced) : [];
     const readings = kanjiReadings(k);
-    if (q.includes(k.char) || meanings.includes(meaning) || kana.some((r) => readings.includes(r))) return 0;
-    if (meanings.some((m) => m.startsWith(meaning)) || kana.some((r) => readings.some((own) => own.startsWith(r)))) return 1;
-    return meanings.some((m) => m.includes(meaning)) ? 2 : null;
+    if (q.includes(k.char) || meanings.includes(word) || kana.some((r) => readings.includes(r))) return 0;
+    if (meanings.some((m) => m.includes(word))) return 1;
+    const start = word.trimEnd();
+    return meanings.some((m) => m.includes(start)) || kana.some((r) => readings.some((own) => own.startsWith(r))) ? 2 : null;
   };
 }
 
@@ -207,7 +219,7 @@ function buildQuestion(target: KanjiCard, mode: QuizMode, ctx: QuizContext, rand
   const examples = wordsOf(target, ctx.words);
   // A word question on a one-kanji word shows nothing but the blank and the reading.
   const wordExamples = examples.filter((w) => [...w.term].length > 1);
-  // The two first examples are the shortest, the clearest for a reading.
+  // The two first examples are the first the course teaches.
   const oneOf = (words: KanjiWord[]) => words[Math.floor(rand() * Math.min(2, words.length))];
 
   if (mode === "reading" && examples.length > 0) {
@@ -300,6 +312,12 @@ export function drillQuestions(
     buildQuestion(k, mode === "mixed" ? MODES[i % MODES.length] : mode, ctx, rand)
   );
 }
+
+/** Kanji to go over again: what each means, then how a word it writes is read. */
+export const redoQuestions = (ids: string[], course: KanjiCourse, progress: KanjiProgress, rand: () => number): QuizItem[] =>
+  (["meaning", "reading"] as const).flatMap((mode) =>
+    drillQuestions({ ids, seen: Object.keys(progress), mode, count: ids.length }, course, progress, rand)
+  );
 
 const LESSON_QUIZ_MAX = 20;
 

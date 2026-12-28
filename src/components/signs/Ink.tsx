@@ -22,7 +22,7 @@ const isMissed = (mastery: Mastery) => !!mastery && mastery.seen > 0 && !mastery
 function masteryLabel(mastery: Mastery): string {
   if (isMastered(mastery)) return "acquis";
   if (isMissed(mastery)) return "à reprendre";
-  return mastery?.seen ? "en cours" : "jamais vu";
+  return mastery?.seen ? "en cours" : "à voir";
 }
 
 function ink(mastery: Mastery): CSSProperties | undefined {
@@ -83,7 +83,7 @@ interface SquareProps {
  * A sign written as far as it is known: only traced until it has been read, a
  * third in ink per right answer in a row, black once mastered.
  */
-function Written({ text, mastery, caption, corrected }: SquareProps & { corrected?: boolean }) {
+function Written({ text, mastery, caption }: SquareProps) {
   const lang = useContentLang();
   // Two kana for one sound share a square.
   const pair = [...text].length > 1;
@@ -101,22 +101,15 @@ function Written({ text, mastery, caption, corrected }: SquareProps & { correcte
         {text}
       </span>
       {caption && (
-        <span
-          className={cn(
-            "absolute inset-x-0 bottom-[5%] text-center font-sans text-xs leading-none",
-            corrected ? "font-bold text-pen" : "font-normal text-soft"
-          )}
-        >
-          {caption}
-        </span>
+        <span className="absolute inset-x-0 bottom-[5%] text-center font-sans text-xs leading-none font-normal text-soft">{caption}</span>
       )}
-      {(corrected ? !caption : isMissed(mastery)) && <Cross className="absolute top-[5%] right-[5%] size-[0.24em] min-h-3 min-w-3 text-pen" />}
+      {isMissed(mastery) && <Cross className="absolute top-[5%] right-[5%] size-[0.24em] min-h-3 min-w-3 text-pen" />}
     </>
   );
 }
 
-/** One square of a grid, to look at. `corrected`: missed in the copy being handed back; its caption, if any, is the correction. */
-export function SignSquare(props: SquareProps & { corrected?: boolean }) {
+/** One square of a grid, to look at. */
+export function SignSquare(props: SquareProps) {
   return (
     <li className="relative grid size-(--cell) place-items-center">
       <Written {...props} />
@@ -132,6 +125,26 @@ export function InkGlyph({ size, ...square }: SquareProps & { size: string }) {
         <Written {...square} />
       </span>
     </span>
+  );
+}
+
+/** Half in ink, then crossed. */
+const KEY: KanaMastery[] = [
+  { box: 2, seen: 2, correct: 2, lastSeen: 0 },
+  { box: 0, seen: 1, correct: 0, lastSeen: 0 },
+];
+
+/** What the ink says, over a wall: on one of its signs. */
+export function InkKey({ text, className }: { text: string; className?: string }) {
+  return (
+    <ul className={cn("flex flex-wrap gap-x-3.5 gap-y-1.5 text-sm", className)}>
+      {KEY.map((mastery) => (
+        <li key={mastery.box} className="flex items-center gap-1.5">
+          <InkGlyph text={text} mastery={mastery} size="1.75rem" />
+          {masteryLabel(mastery)}
+        </li>
+      ))}
+    </ul>
   );
 }
 

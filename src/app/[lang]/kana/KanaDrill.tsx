@@ -3,7 +3,7 @@
 import Drill from "@/components/signs/Drill";
 import type { LanguageSegment } from "@/lib/language";
 import type { KanaProgress, KanaScript } from "@/types/kana";
-import { drillQuestions, entryOf, lessonsOf, type DrillMode, type KanaCourse } from "./kana-ui";
+import { NOUN, drillQuestions, entryOf, lessonsOf, type DrillMode, type KanaCourse } from "./kana-ui";
 
 const MODES: { id: DrillMode; label: string; note: string }[] = [
   { id: "kana-romaji", label: "Lire", note: "Un signe, quatre lectures" },
@@ -33,11 +33,11 @@ export default function KanaDrill({
       lang={lang}
       head="kana"
       modes={MODES}
-      lessons={lessonsOf(course.lessons, script).map(({ id, title, kana }) => ({ id, title, signs: kana }))}
+      lessons={lessonsOf(course.lessons, script).map(({ id, title, kana }, i) => ({ id, number: i + 1, title, signs: kana }))}
       signs={course.kana.filter((k) => k.script === script).map(entryOf)}
       progress={progress}
       weakLimit={WEAK_LIMIT}
-      noun={["signe", "signes"]}
+      noun={NOUN}
       build={(ids, seen, mode, count) => drillQuestions({ ids, seen, mode, count }, course, progress, Math.random)}
       onAnswer={onAnswer}
     />

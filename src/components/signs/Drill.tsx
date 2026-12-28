@@ -1,24 +1,26 @@
 "use client";
 
 import { useState } from "react";
-import { Tick } from "@/components/RedPen";
 import Mixed from "@/components/Mixed";
 import { useContentLang } from "@/components/ContentLanguage";
-import { Thumb } from "@/components/Question";
 import type { LanguageSegment, SignKey } from "@/lib/language";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { cn } from "@/lib/cn";
 import { count } from "@/lib/french";
 import { useHashView } from "@/lib/use-hash-view";
 import Pick from "./Pick";
-import { resultsOf, type Quiz, type QuizItem, type SignEntry, type SignProgress } from "./quiz";
+import { resultsOf, type QuizItem, type SignEntry, type SignProgress } from "./quiz";
 import SignCopy from "./SignCopy";
 import SignQuiz from "./SignQuiz";
+import TickBox from "./TickBox";
+import { useQuiz } from "./useQuiz";
 
 /** The drill's name in the URL: Back leaves the sitting, not the page. */
-export const DRILL_VIEW = "entrainement";
+export const DRILL_VIEW = "quiz";
 
 const QUESTIONS = 20;
+/** Lessons listed until they are all asked for: the latest ones, and the next. */
+const LISTED = 6;
 const NONE = "aucun pour l’instant";
 
 type Source = "lessons" | "seen" | "weak";
@@ -49,7 +51,7 @@ export default function Drill<Mode extends string>({
   /** The page's own word, on the copy. */
   head: SignKey;
   modes: { id: Mode; label: string; note: string }[];
-  lessons: { id: string; title: string; signs: string[] }[];
+  lessons: { id: string; number: number; title: string; signs: string[] }[];
   signs: SignEntry[];
   progress: SignProgress;
   weakLimit: number;
@@ -60,113 +62,95 @@ export default function Drill<Mode extends string>({
   onAnswer: (id: string, correct: boolean) => void;
 }) {
   const [view, open] = useHashView();
-  const [quiz, setQuiz] = useState<(Quiz & { done?: boolean }) | null>(null);
+  const { quiz, stamped, start, change } = useQuiz(onAnswer);
+  const [done, setDone] = useState(false);
   const [mode, setMode] = useState(modes[0].id);
-  const [source, setSource] = useState<Source>("lessons");
-  // null: nothing ticked by hand yet, so the lessons already started, or the first.
+  // null: nothing picked by hand yet.
+  const [source, setSource] = useState<Source | null>(null);
   const [picked, setPicked] = useState<string[] | null>(null);
+  /** Every lesson is listed. */
+  const [all, setAll] = useState(false);
 
   const named = (n: number) => count(n, ...noun);
   const textOf = new Map(signs.map(({ id, text }) => [id, text]));
   const isSeen = (id: string) => progress[id]?.seen > 0;
   const seen = signs.filter(({ id }) => isSeen(id));
   const weak = weakSigns(signs, progress, weakLimit);
-  const started = lessons.filter((lesson) => lesson.signs.some(isSeen));
-  const ticked = new Set(picked ?? (started.length > 0 ? started : lessons.slice(0, 1)).map(({ id }) => id));
+  const from = source ?? (seen.length > 0 ? "seen" : "lessons");
+  const latest = lessons.findLastIndex((lesson) => lesson.signs.some(isSeen));
+  const ticked = new Set(picked ?? [lessons[Math.max(latest, 0)].id]);
+  const recent = Math.max(0, latest + 2 - LISTED);
   const pool =
-    source === "seen" ? seen.map(({ id }) => id)
-    : source === "weak" ? weak.map(({ id }) => id)
+    from === "seen" ? seen.map(({ id }) => id)
+    : from === "weak" ? weak.map(({ id }) => id)
     : lessons.filter(({ id }) => ticked.has(id)).flatMap((lesson) => lesson.signs);
 
-  function start() {
-    setQuiz({ items: build(pool, seen.map(({ id }) => id), mode, QUESTIONS), marks: [] });
+  function launch(ids: string[], questions: number) {
+    start(build(ids, seen.map(({ id }) => id), mode, questions));
+    setDone(false);
     open(DRILL_VIEW);
   }
+  const launchAll = () => launch(pool, QUESTIONS);
 
   function toggle(id: string) {
     setPicked(ticked.has(id) ? [...ticked].filter((other) => other !== id) : [...ticked, id]);
   }
 
-  if (quiz && view === DRILL_VIEW) {
-    if (quiz.done) {
-      const asked = new Set(quiz.items.map(({ id }) => id));
+  if (quiz.items.length > 0 && view === DRILL_VIEW) {
+    if (done) {
       return (
         <SignCopy
           lang={lang}
-          title="Entraînement terminé"
+          title="Quiz terminé"
           head={head}
+          noun={noun}
           results={resultsOf(quiz)}
-          signs={signs.filter(({ id }) => asked.has(id))}
+          signs={signs}
           progress={progress}
-          actions={
-            <>
-              <button type="button" onClick={start} className="btn-primary">
-                Encore {QUESTIONS} questions
-              </button>
-              <button type="button" onClick={() => open(null)} className="link tap-target">
-                Changer les réglages
-              </button>
-            </>
-          }
+          stamped={stamped}
+          actions={() => [
+            { label: `Encore ${QUESTIONS} questions`, onClick: launchAll },
+            { label: "Changer les réglages", onClick: () => open(null) },
+          ]}
+          onRedo={(ids) => launch(ids, 2 * ids.length)}
         />
       );
     }
     return (
       <SignQuiz
-        title="Entraînement"
+        title="Quiz"
         quiz={quiz}
         last="Voir ma copie"
-        onMark={(item, correct) => {
-          onAnswer(item.id, correct);
-          setQuiz({ ...quiz, marks: [...quiz.marks, correct] });
-        }}
-        onDone={() => setQuiz({ ...quiz, done: true })}
+        onChange={change}
+        onDone={() => setDone(true)}
         onExit={() => open(null)}
       />
     );
   }
 
   return (
-    <div className="page grid grid-cols-1 gap-y-8 pt-10 max-md:pb-40 md:pt-12">
+    <div className="page grid grid-cols-1 gap-y-8 pt-8 md:pt-10">
       <Pick legend="Quel exercice ?" className="md:grid-cols-4" options={modes} value={mode} onChange={setMode} />
-      <div className="grid gap-2.5 md:grid-cols-4">
-        <div className="md:col-span-3">
-          <Pick
-            legend="Sur quels signes ?"
-            className="sm:grid-cols-3"
-            options={[
-              { id: "lessons", label: "Des leçons", note: count(ticked.size, "cochée") },
-              { id: "seen", label: "Tout ce que j’ai vu", note: seen.length > 0 ? named(seen.length) : NONE, disabled: seen.length === 0 },
-              { id: "weak", label: "Mes points faibles", note: weak.length > 0 ? named(weak.length) : NONE, disabled: weak.length === 0 },
-            ]}
-            value={source}
-            onChange={setSource}
-          />
-        </div>
-        <Thumb className="md:flex md:flex-col md:justify-end">
-          <button type="button" onClick={start} disabled={pool.length === 0} className="btn-primary w-full md:min-h-16">
-            {pool.length > 0 ? `Lancer ${QUESTIONS} questions` : "Coche une leçon"}
-          </button>
-        </Thumb>
-      </div>
       <div>
-        <div className="flex min-h-12 items-center justify-between gap-6 text-sm">
-          <p>
-            {pool.length > 0 && `${named(pool.length)} en jeu. Les plus fragiles reviennent plus souvent.`}
-          </p>
-          {source === "lessons" && ticked.size > 1 && (
-            <button type="button" onClick={() => setPicked([])} className="link tap-target shrink-0">
-              Tout décocher
-            </button>
-          )}
-        </div>
-        {source === "lessons" && (
-          <fieldset className="min-w-0">
+        <Pick
+          legend={`Sur quels ${noun[1]} ?`}
+          className="md:grid-cols-3"
+          options={[
+            { id: "seen", label: "Tout ce que j’ai vu", note: seen.length > 0 ? named(seen.length) : NONE, disabled: seen.length === 0 },
+            { id: "weak", label: "Mes points faibles", note: weak.length > 0 ? named(weak.length) : NONE, disabled: weak.length === 0 },
+            { id: "lessons", label: "Des leçons", note: count(ticked.size, "cochée") },
+          ]}
+          value={from}
+          onChange={setSource}
+        />
+        {from === "lessons" && (
+          <fieldset className="mt-5 min-w-0">
             <legend className="sr-only">Les leçons à travailler</legend>
             <div className="ruled">
-              {lessons.map((lesson) => (
+              {(all ? lessons : lessons.slice(recent, recent + LISTED)).map((lesson) => (
                 <LessonBox
                   key={lesson.id}
+                  number={lesson.number}
                   title={lesson.title}
                   signs={lesson.signs.map((id) => textOf.get(id)).join(" ")}
                   checked={ticked.has(lesson.id)}
@@ -174,7 +158,27 @@ export default function Drill<Mode extends string>({
                 />
               ))}
             </div>
+            <div className="mt-3 flex min-h-11 items-center justify-between gap-6 text-sm">
+              {lessons.length > LISTED && (
+                <button type="button" onClick={() => setAll((were) => !were)} className="link tap-target">
+                  {all ? "Réduire la liste" : `Afficher les ${lessons.length} leçons`}
+                </button>
+              )}
+              {ticked.size > 1 && (
+                <button type="button" onClick={() => setPicked([])} className="link tap-target">
+                  Tout décocher
+                </button>
+              )}
+            </div>
           </fieldset>
+        )}
+      </div>
+      <div className="items-center gap-6 md:flex">
+        <button type="button" onClick={launchAll} disabled={pool.length === 0} className="btn-primary max-md:w-full">
+          {pool.length > 0 ? `Lancer ${QUESTIONS} questions` : "Coche une leçon"}
+        </button>
+        {pool.length > 0 && (
+          <p className="text-sm max-md:mt-3">{named(pool.length)} en jeu. Les plus fragiles reviennent plus souvent.</p>
         )}
       </div>
     </div>
@@ -182,11 +186,13 @@ export default function Drill<Mode extends string>({
 }
 
 function LessonBox({
+  number,
   title,
   signs,
   checked,
   onToggle,
 }: {
+  number: number;
   title: string;
   signs: string;
   checked: boolean;
@@ -194,11 +200,9 @@ function LessonBox({
 }) {
   const contentLang = useContentLang();
   return (
-    <label className={cn(SKIP_OFFSCREEN, "flex min-h-12 cursor-pointer items-center gap-3 py-2 [--offscreen-size:5rem] md:[--offscreen-size:3rem] hover:bg-wash has-focus-visible:outline-3 has-focus-visible:-outline-offset-3 has-focus-visible:outline-spot")}>
-      <input type="checkbox" checked={checked} onChange={onToggle} className="peer sr-only" />
-      <span aria-hidden="true" className="grid size-6 shrink-0 place-items-center border-[1.5px] border-soft text-transparent peer-checked:border-spot peer-checked:bg-spot peer-checked:text-white">
-        <Tick className="size-4" />
-      </span>
+    <label className={cn(SKIP_OFFSCREEN, "relative flex min-h-12 cursor-pointer items-center gap-3 py-2 [--offscreen-size:5rem] md:[--offscreen-size:3rem] hover:bg-wash has-focus-visible:outline-3 has-focus-visible:-outline-offset-3 has-focus-visible:outline-spot")}>
+      <TickBox checked={checked} onChange={onToggle} />
+      <span className="w-6 shrink-0 text-sm text-soft tabular-nums">{number}</span>
       <span className="min-w-0 flex-1 md:grid md:grid-cols-2 md:items-baseline md:gap-4">
         <span className="block font-semibold">
           <Mixed>{title}</Mixed>

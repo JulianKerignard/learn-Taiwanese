@@ -4,8 +4,8 @@
 
 import type { QuizItem, QuizOption, SignEntry } from "@/components/signs/quiz";
 import {
+  acceptedAnswers,
   buildOptions,
-  isAcceptedAnswer,
   kanaIdsThrough,
   kanaIndex,
   kanaToRomaji,
@@ -27,6 +27,10 @@ export const signsOf = (kana: Kana[], ids: Iterable<string>): Kana[] => {
   const byId = new Map(kana.map((k) => [k.id, k]));
   return [...ids].map((id) => byId.get(id)).filter((k): k is Kana => !!k);
 };
+
+/** The signs of one kind, in one script. */
+export const idsOf = (kana: Kana[], script: KanaScript, group: KanaGroup): string[] =>
+  kana.filter((k) => k.script === script && k.group === group).map(({ id }) => id);
 
 /** How each kind of sign is introduced, in the chart and in the lessons. */
 export const GROUP_TEXTS: Record<Exclude<KanaGroup, "special">, { title: string; text: string }> = {
@@ -107,13 +111,16 @@ export function describeSign(k: Kana): string | null {
   return `C’est ${base} avec ${name} : ${quote(kanaToRomaji(base))} devient ${quote(k.romaji)}.`;
 }
 
+/** What the signs are called: one, several. */
+export const NOUN: [string, string] = ["signe", "signes"];
+
 /** A sign as the pieces shared with the kanji show it. */
 export const entryOf = (k: Kana): SignEntry => ({
   id: k.id,
   text: k.char,
   label: romajiLabel(k),
-  caption: isSpecial(k) ? undefined : k.romaji,
-  note: describeSign(k),
+  notes: [describeSign(k)].filter((note) => note !== null),
+  speech: isSpecial(k) ? null : k.char,
 });
 
 // ── Pools ─────────────────────────────────────────────────────────────
@@ -241,7 +248,7 @@ function buildQuestion(
       title: "Comment se lit ce signe ?",
       show: { kind: "squares", text: char },
       options: null,
-      accepts: (typed) => isAcceptedAnswer(target, typed),
+      accepts: acceptedAnswers(target),
     };
   }
   const options = buildOptions(target, optionPool(pool, course.kana, target.script), 4, rand);
@@ -296,6 +303,16 @@ export function questionsFor(
   return targets
     .map((k, i) => buildQuestion(k, modes[i % modes.length], course, met, rand))
     .filter((item): item is QuizItem => item !== null);
+}
+
+/** Signs to go over again: all of them to read, then all of them to recognise among those already met. */
+export function redoQuestions(ids: string[], course: KanaCourse, progress: KanaProgress, rand: () => number): QuizItem[] {
+  const signs = signsOf(course.kana, ids);
+  const known = seenIds(progress);
+  const met = { pool: signsOf(course.kana, known), known };
+  return (["kana-romaji", "romaji-kana"] as const).flatMap((mode) =>
+    questionsFor(shuffle(signs, rand), [mode], course, met, rand)
+  );
 }
 
 /** `count` questions of one exercise on the signs `ids`, the fragile ones more often. */

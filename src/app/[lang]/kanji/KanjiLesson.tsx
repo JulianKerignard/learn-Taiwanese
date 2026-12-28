@@ -2,12 +2,13 @@
 
 import { useState } from "react";
 import Discover from "@/components/signs/Discover";
-import { resultsOf, type Quiz } from "@/components/signs/quiz";
+import { resultsOf, type QuizItem } from "@/components/signs/quiz";
 import SignCopy from "@/components/signs/SignCopy";
 import SignQuiz from "@/components/signs/SignQuiz";
+import { useQuiz } from "@/components/signs/useQuiz";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import type { KanjiProgress } from "@/types/kanji";
-import { buildLessonQuiz, cardsOf, entryOf, lessonTitle, type KanjiCourse, type PageLesson } from "./kanji-ui";
+import { NOUN, buildLessonQuiz, cardsOf, entryOf, lessonTitle, redoQuestions, type KanjiCourse, type PageLesson } from "./kanji-ui";
 import KanjiNotes, { Meaning } from "./KanjiNotes";
 
 /** One lesson: its kanji one by one, a quiz, the copy. */
@@ -30,14 +31,15 @@ export default function KanjiLesson({
 }) {
   const [step, setStep] = useState<"discover" | "quiz" | "done">("discover");
   const [index, setIndex] = useState(0);
-  const [quiz, setQuiz] = useState<Quiz>({ items: [], marks: [] });
+  const { quiz, stamped, start, change } = useQuiz(onAnswer);
   const title = lessonTitle(lesson);
   const cards = cardsOf(course.kanji, lesson.kanji);
 
-  function startQuiz() {
-    setQuiz({ items: buildLessonQuiz(lesson, course, progress, Math.random), marks: [] });
+  function ask(items: QuizItem[]) {
+    start(items);
     setStep("quiz");
   }
+  const askLesson = () => ask(buildLessonQuiz(lesson, course, progress, Math.random));
 
   switch (step) {
     case "discover":
@@ -47,11 +49,11 @@ export default function KanjiLesson({
           signs={lesson.kanji}
           index={index}
           unit="Kanji"
+          heading={<Meaning card={cards[index]} language={LANGUAGES[lang]} className="[--size:2.5rem] md:[--size:4rem]" />}
           onIndex={setIndex}
-          onDone={startQuiz}
+          onDone={askLesson}
           onExit={onClose}
         >
-          <Meaning card={cards[index]} language={LANGUAGES[lang]} className="text-4xl md:text-[4rem]" />
           <KanjiNotes card={cards[index]} words={course.words} />
         </Discover>
       );
@@ -61,40 +63,27 @@ export default function KanjiLesson({
           title={title}
           quiz={quiz}
           last="Voir ma copie"
-          onMark={(item, correct) => {
-            onAnswer(item.id, correct);
-            setQuiz({ ...quiz, marks: [...quiz.marks, correct] });
-          }}
+          onChange={change}
           onDone={() => setStep("done")}
           onExit={onClose}
         />
       );
     case "done": {
-      const asked = new Set([...lesson.kanji, ...quiz.items.map(({ id }) => id)]);
+      const again = { label: "Refaire le quiz", onClick: askLesson };
+      const next = onNext ? { label: "Leçon suivante", onClick: onNext } : { label: "Toutes les leçons", onClick: onClose };
       return (
         <SignCopy
           lang={lang}
-          title="Leçon terminée"
+          title={`Leçon ${lesson.number} terminée`}
           head="kanji"
+          noun={NOUN}
           results={resultsOf(quiz)}
-          signs={cardsOf(course.kanji, asked).map((card) => entryOf(card, course.words))}
+          signs={course.kanji.map((card) => entryOf(card, course.words))}
           progress={progress}
-          note={<p className="max-w-[44ch]">Chaque bonne réponse d’affilée met un kanji un peu plus à l’encre. À trois, il est acquis.</p>}
-          actions={
-            <>
-              <button type="button" data-next="" onClick={onNext ?? onClose} className="btn-primary">
-                {onNext ? "Leçon suivante" : "Toutes les leçons"}
-              </button>
-              <button type="button" onClick={startQuiz} className="link tap-target">
-                Refaire le quiz
-              </button>
-              {onNext && (
-                <button type="button" onClick={onClose} className="link tap-target">
-                  Toutes les leçons
-                </button>
-              )}
-            </>
-          }
+          stamped={stamped}
+          actions={(passed) => (passed ? [next, again] : [again, next])}
+          onRedo={(ids) => ask(redoQuestions(ids, course, progress, Math.random))}
+          onLessons={onClose}
         />
       );
     }
