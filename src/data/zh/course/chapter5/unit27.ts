@@ -12,7 +12,7 @@ export const unit27: CourseUnit = {
 
   sections: [
     {
-      title: "Enchaîner les événements — 先...然後...最後",
+      title: "Enchaîner les événements : 先...然後...最後",
       type: "grammar",
       content: [
         {
@@ -59,7 +59,7 @@ export const unit27: CourseUnit = {
       ],
     },
     {
-      title: "正在 — En train de",
+      title: "正在 : en train de",
       type: "grammar",
       content: [
         {
@@ -101,84 +101,84 @@ export const unit27: CourseUnit = {
       ],
     },
     {
-      title: "你吃了嗎？ — La salutation secrète",
+      title: "La salutation secrète : 你吃了嗎？",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "你吃了嗎？ (nǐ chī le ma?) signifie littéralement « Tu as mangé ? ». Mais a Taiwan (et en Chine), ce n'est pas vraiment une question sur la nourriture. C'est une salutation, l'equivalent de « Ca va ? ». Ne soyez pas surpris si quelqu'un vous demande si vous avez mange : il ne vous invite pas a diner, il prend de vos nouvelles.",
+            "你吃了嗎？ (nǐ chī le ma?) signifie littéralement « Tu as mangé ? ». Mais à Taiwan (et en Chine), ce n'est pas vraiment une question sur la nourriture. C'est une salutation, l'équivalent de « Ça va ? ». Ne soyez pas surpris si quelqu'un vous demande si vous avez mangé : il ne vous invite pas à dîner, il prend de vos nouvelles.",
         },
         {
           type: "example",
           native: "嘿，你吃了嗎？",
           romanization: "hēi, nǐ chī le ma?",
-          translation: "Hey, tu as mange ? (= Ca va ?)",
+          translation: "Hey, tu as mangé ? (= Ça va ?)",
           content: "Salutation quotidienne, pas une vraie question sur le repas.",
         },
         {
           type: "text",
           content:
-            "Cette habitude vient de l'importance de la nourriture dans la culture chinoise. Historiquement, demander si quelqu'un a mange etait une facon de s'assurer de son bien-etre. Aujourd'hui, c'est devenu une formule de politesse automatique.",
+            "Cette habitude vient de l'importance de la nourriture dans la culture chinoise. Historiquement, demander si quelqu'un a mangé était une façon de s'assurer de son bien-être. Aujourd'hui, c'est devenu une formule de politesse automatique.",
         },
         {
           type: "text",
           content:
-            "Raconter sa journee est un geste social important a Taiwan. Les amis et collegues partagent volontiers les details de leur quotidien. Ne soyez pas surpris si on vous demande en detail ce que vous avez fait, mange, et ou vous etes alle.",
+            "Raconter sa journée est un geste social important à Taiwan. Les amis et collègues partagent volontiers les détails de leur quotidien. Ne soyez pas surpris si on vous demande en détail ce que vous avez fait, mangé, et où vous êtes allé.",
         },
         {
           type: "text",
           content:
-            "La journee typique d'un Taiwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-dejeuner, omnipresent a chaque coin de rue. On y achete un 蛋餅 (dàn bǐng, crepe aux oeufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le dejeuner, c'est souvent un 便當 (biàndāng, bento/boite repas) achete dans un des innombrables petits restaurants.",
+            "La journée typique d'un Taiwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-déjeuner, omniprésent à chaque coin de rue. On y achète un 蛋餅 (dàn bǐng, crêpe aux œufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le déjeuner, c'est souvent un 便當 (biàndāng, bento/boîte repas) acheté dans un des innombrables petits restaurants.",
         },
         {
           type: "example",
           native: "我早上去早餐店買了蛋餅，然後去上班。",
           romanization: "wǒ zǎoshang qù zǎocāndiàn mǎi le dàn bǐng, ránhòu qù shàngbān.",
-          translation: "Ce matin je suis alle au petit-dej acheter une crepe aux oeufs, puis je suis alle travailler.",
-          content: "Structure typique pour raconter sa matinee.",
+          translation: "Ce matin je suis allé au petit-dej acheter une crêpe aux œufs, puis je suis allé travailler.",
+          content: "Structure typique pour raconter sa matinée.",
         },
         {
           type: "tip",
           content:
-            "Quand on vous dit 你吃了嗎？, repondez simplement 吃了 (oui, j'ai mange) ou 還沒 (pas encore). Si vous repondez 還沒, il est possible que la personne vous propose d'aller manger ensemble.",
+            "Quand on vous dit 你吃了嗎？, répondez simplement 吃了 (oui, j'ai mangé) ou 還沒 (pas encore). Si vous répondez 還沒, il est possible que la personne vous propose d'aller manger ensemble.",
         },
         {
           type: "text",
           content:
-            "Pour raconter une histoire fluide en chinois, vous avez besoin de connecteurs qui structurent le temps. Voici les essentiels au-dela de 先...然後...最後 :\n\nSimultaneite : 一邊...一邊 (yìbiān...yìbiān, en meme temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la tele.)\nCette structure est tres utile pour decrire le multitache quotidien. 一邊走路一邊聽音樂 (marcher en ecoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du cafe). Les deux actions doivent etre simultanees et compatibles — on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDes que : 一...就 (yī...jiù, des que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, des que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une reaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est tres courant pour decrire les habitudes : 我一起床就喝咖啡 (des que je me leve, je bois du cafe).\n\nDuree continue : 了...了 (le...le, depuis... et ca continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois — et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite a Taiwan depuis 2 ans — et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (apres le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils creent le sens de « depuis... et ca continue encore ».\n\nFrequence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, a chaque fois qu'elle vient a Taiwan, elle va au marche de nuit.)\nLe 都 (dōu) renforce l'idee de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en general). Avec 都 : tous les jours SANS EXCEPTION.",
+            "Pour raconter une histoire fluide en chinois, vous avez besoin de connecteurs qui structurent le temps. Voici les essentiels au-delà de 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure est très utile pour décrire le multitache quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles — on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois — et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taiwan depuis 2 ans — et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taiwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours SANS EXCEPTION.",
         },
         {
           type: "example",
           native: "我一邊走路一邊聽音樂",
           romanization: "wǒ yìbiān zǒulù yìbiān tīng yīnyuè",
-          translation: "Je marche en ecoutant de la musique",
-          content: "一邊...一邊 pour deux actions simultanees. Tres courant dans la vie quotidienne.",
+          translation: "Je marche en écoutant de la musique",
+          content: "一邊...一邊 pour deux actions simultanées. Très courant dans la vie quotidienne.",
         },
         {
           type: "example",
           native: "我一到台灣就愛上了這裡的食物",
           romanization: "wǒ yī dào Táiwān jiù ài shàng le zhèlǐ de shíwù",
-          translation: "Des que je suis arrive a Taiwan, je suis tombe amoureux de la nourriture d'ici",
-          content: "一...就 exprime une reaction immediate. 愛上 = tomber amoureux de (complement resultatif).",
+          translation: "Dès que je suis arrivé à Taiwan, je suis tombé amoureux de la nourriture d'ici",
+          content: "一...就 exprime une réaction immédiate. 愛上 = tomber amoureux de (complément résultatif).",
         },
         {
           type: "example",
           native: "我在台北住了半年了",
           romanization: "wǒ zài Táiběi zhù le bàn nián le",
-          translation: "J'habite a Taipei depuis six mois (et j'y habite encore)",
-          content: "了...了 exprime une duree qui continue. 半年 = six mois.",
+          translation: "J'habite à Taipei depuis six mois (et j'y habite encore)",
+          content: "了...了 exprime une durée qui continue. 半年 = six mois.",
         },
         {
           type: "text",
           content:
-            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mange ?) est l'une des particularites les plus connues de la culture chinoise. Ce n'est PAS une vraie question sur la nourriture — c'est l'equivalent de « ca va ? ». Elle vient d'une epoque ou les famines etaient courantes et manger etait un privilege. Demander si quelqu'un avait mange, c'etait s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est reste comme salutation, surtout entre voisins, collegues et personnes agees. Les jeunes Taiwanais l'utilisent moins, mais vous l'entendrez quand meme regulierement. Si on vous le demande, la reponse standard est 吃了 (chī le, j'ai mange) meme si ce n'est pas vrai. Ne repondez pas par un expose detaille de votre menu — souriez et dites 吃了，你呢？(chī le, nǐ ne?, j'ai mange, et toi ?).\n\nCette salutation revele quelque chose de profond sur la culture taiwanaise : l'importance de la nourriture comme lien social. A Taiwan, manger ensemble est l'activite sociale par excellence. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collegue qui vous invite a dejeuner vous fait un honneur. Un ami qui partage son plat vous montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas ou ?) — ne detaillez pas votre itineraire, dites juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) — repondez simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ca va ces derniers temps ?) — repondez 還不錯 (hái búcuò, pas mal).",
+            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est PAS une vraie question sur la nourriture — c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taiwanais l'utilisent moins, mais vous l'entendrez quand même régulièrement. Si on vous le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne répondez pas par un exposé détaillé de votre menu — souriez et dites 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation révèle quelque chose de profond sur la culture taiwanaise : l'importance de la nourriture comme lien social. À Taiwan, manger ensemble est l'activité sociale par excellence. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui vous invite à déjeuner vous fait un honneur. Un ami qui partage son plat vous montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) — ne détaillez pas votre itinéraire, dites juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) — répondez simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) — répondez 還不錯 (hái búcuò, pas mal).",
         },
         {
           type: "example",
           native: "去哪裡？出去走走。",
           romanization: "qù nǎlǐ? chūqù zǒuzǒu.",
-          translation: "Tu vas ou ? Je sors faire un tour.",
+          translation: "Tu vas où ? Je sors faire un tour.",
           content: "Salutation quotidienne entre voisins. 走走 (redoublement du verbe) = se balader un peu.",
         },
       ],
@@ -187,31 +187,31 @@ export const unit27: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous racontez votre premiere semaine a Taiwan a votre ami 小華 (Xiǎo Hua) par message LINE.",
+      "Vous racontez votre première semaine à Taiwan à votre ami 小華 (Xiǎo Hua) par message LINE.",
     lines: [
       {
         speaker: "小華",
         native: "你來台灣一個星期了！怎麼樣？",
         romanization: "nǐ lái Táiwān yí ge xīngqī le! zěnmeyàng?",
-        french: "Ca fait une semaine que tu es a Taiwan ! C'est comment ?",
+        french: "Ça fait une semaine que tu es à Taiwan ! C'est comment ?",
       },
       {
         speaker: "你",
         native: "很好！我先去了台北101，然後去了夜市，最後還去了九份。",
         romanization: "hěn hǎo! wǒ xiān qù le Táiběi yī-líng-yī, ránhòu qù le yèshì, zuìhòu hái qù le Jiǔfèn.",
-        french: "Super ! D'abord je suis alle a Taipei 101, puis au marche de nuit, et enfin j'ai meme ete a Jiufen.",
+        french: "Super ! D'abord je suis allé à Taipei 101, puis au marché de nuit, et enfin j'ai même été à Jiufen.",
       },
       {
         speaker: "小華",
         native: "你吃過臭豆腐嗎？",
         romanization: "nǐ chī guò chòudòufu ma?",
-        french: "Tu as deja goute le tofu puant ?",
+        french: "Tu as déjà goûté le tofu puant ?",
       },
       {
         speaker: "你",
         native: "吃過了！因為很特別，所以我很喜歡。我正在學怎麼用筷子夾它。",
         romanization: "chī guò le! yīnwèi hěn tèbié, suǒyǐ wǒ hěn xǐhuān. wǒ zhèngzài xué zěnme yòng kuàizi jiā tā.",
-        french: "Oui ! Comme c'est tres special, j'aime beaucoup. Je suis en train d'apprendre a le prendre avec des baguettes.",
+        french: "Oui ! Comme c'est très spécial, j'aime beaucoup. Je suis en train d'apprendre à le prendre avec des baguettes.",
         note: "正在 exprime l'action en cours (aspect progressif).",
       },
       {
@@ -219,30 +219,30 @@ export const unit27: CourseUnit = {
         native: "太好了！你聽懂台灣人說的中文嗎？",
         romanization: "tài hǎo le! nǐ tīng dǒng Táiwānrén shuō de Zhōngwén ma?",
         french: "Super ! Tu comprends le chinois que parlent les Taiwanais ?",
-        note: "聽懂 est un complement resultatif : ecouter + comprendre.",
+        note: "聽懂 est un complément résultatif : écouter + comprendre.",
       },
       {
         speaker: "你",
         native: "有時候聽懂，有時候聽不懂。可是我每天都在學！",
         romanization: "yǒu shíhòu tīng dǒng, yǒu shíhòu tīng bù dǒng. kěshì wǒ měitiān dōu zài xué!",
         french: "Parfois je comprends, parfois non. Mais j'apprends tous les jours !",
-        note: "聽不懂 est la forme negative du complement resultatif. 在學 = en train d'apprendre.",
+        note: "聽不懂 est la forme négative du complément résultatif. 在學 = en train d'apprendre.",
       },
       {
         speaker: "小華",
         native: "這個週末我會帶你去吃早餐店，先吃蛋餅，然後喝豆漿。",
         romanization: "zhège zhōumò wǒ huì dài nǐ qù chī zǎocāndiàn, xiān chī dàn bǐng, ránhòu hē dòujiāng.",
-        french: "Ce week-end je t'emmenerai manger dans un petit-dej, d'abord des crepes aux oeufs, puis du lait de soja.",
+        french: "Ce week-end je t'emmènerai manger dans un petit-dej, d'abord des crêpes aux œufs, puis du lait de soja.",
       },
     ],
   },
 
   keyPoints: [
-    "先...然後...最後 pour structurer un recit chronologique. Les marqueurs temporels (早上, 中午, 下午, 晚上) rythment la journee.",
-    "正在 / 在 + verbe (+ 呢) = etre en train de. Aspect progressif pour une action en cours. Ne s'utilise pas avec les verbes d'etat.",
-    "Les connecteurs avances (一邊...一邊, 一...就, 了...了, 每天...都) enrichissent le recit et permettent d'exprimer simultaneite, reaction immediate, duree et frequence.",
-    "你吃了嗎？ (Tu as mange ?) est une salutation courante a Taiwan, pas une vraie question sur le repas. Repondez 吃了 ou 還沒.",
-    "Pour raconter sa journee, combinez les particules d'aspect deja apprises (了 pour l'accompli, 過 pour l'experience, 會 pour le futur) avec les connecteurs de sequence.",
+    "先...然後...最後 pour structurer un récit chronologique. Les marqueurs temporels (早上, 中午, 下午, 晚上) rythment la journée.",
+    "正在 / 在 + verbe (+ 呢) = être en train de. Aspect progressif pour une action en cours. Ne s'utilise pas avec les verbes d'état.",
+    "Les connecteurs avancés (一邊...一邊, 一...就, 了...了, 每天...都) enrichissent le récit et permettent d'exprimer simultanéité, réaction immédiate, durée et fréquence.",
+    "你吃了嗎？ (Tu as mangé ?) est une salutation courante à Taiwan, pas une vraie question sur le repas. Répondez 吃了 ou 還沒.",
+    "Pour raconter sa journée, combinez les particules d'aspect déjà apprises (了 pour l'accompli, 過 pour l'expérience, 會 pour le futur) avec les connecteurs de séquence.",
   ],
 
   vocabulary: [
@@ -262,7 +262,7 @@ export const unit27: CourseUnit = {
       term: "然後",
       romanization: "ránhòu",
       reading: "ㄖㄢˊ ㄏㄡˋ",
-      french: "Ensuite, apres",
+      french: "Ensuite, après",
       english: "Then, after that",
       example: {
         sentence: "先吃飯，然後去看電影。",
@@ -279,19 +279,19 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "最後我們回家了。",
         romanization: "zuìhòu wǒmen huíjiā le.",
-        translation: "Enfin, nous sommes rentres.",
+        translation: "Enfin, nous sommes rentrés.",
       },
     },
     {
       term: "所以",
       romanization: "suǒyǐ",
       reading: "ㄙㄨㄛˇ ㄧˇ",
-      french: "Donc, par consequent",
+      french: "Donc, par conséquent",
       english: "So, therefore",
       example: {
         sentence: "太晚了，所以我回家了。",
         romanization: "tài wǎn le, suǒyǐ wǒ huí jiā le.",
-        translation: "Il est trop tard, donc je suis rentre.",
+        translation: "Il est trop tard, donc je suis rentré.",
       },
     },
     {
@@ -303,7 +303,7 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "因為很累，所以我想休息。",
         romanization: "yīnwèi hěn lèi, suǒyǐ wǒ xiǎng xiūxi.",
-        translation: "Parce que je suis fatigue, je veux me reposer.",
+        translation: "Parce que je suis fatigué, je veux me reposer.",
       },
     },
     {
@@ -315,7 +315,7 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "好吃，可是太辣了。",
         romanization: "hǎochī, kěshì tài là le.",
-        translation: "C'est bon, mais trop epice.",
+        translation: "C'est bon, mais trop épicé.",
       },
     },
     {
@@ -327,19 +327,19 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "我早上七點起床。",
         romanization: "wǒ zǎoshang qī diǎn qǐchuáng.",
-        translation: "Je me leve a 7h le matin.",
+        translation: "Je me lève à 7h le matin.",
       },
     },
     {
       term: "下午",
       romanization: "xiàwǔ",
       reading: "ㄒㄧㄚˋ ㄨˇ",
-      french: "L'apres-midi",
+      french: "L'après-midi",
       english: "Afternoon",
       example: {
         sentence: "下午我去圖書館。",
         romanization: "xiàwǔ wǒ qù túshūguǎn.",
-        translation: "L'apres-midi je vais a la bibliotheque.",
+        translation: "L'après-midi je vais à la bibliothèque.",
       },
     },
     {
@@ -351,7 +351,7 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "晚上我們去夜市。",
         romanization: "wǎnshang wǒmen qù yèshì.",
-        translation: "Ce soir on va au marche de nuit.",
+        translation: "Ce soir on va au marché de nuit.",
       },
     },
     {
@@ -363,19 +363,19 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "你吃飯了嗎？",
         romanization: "nǐ chīfàn le ma?",
-        translation: "Tu as mange ?",
+        translation: "Tu as mangé ?",
       },
     },
     {
       term: "回家",
       romanization: "huíjiā",
       reading: "ㄏㄨㄟˊ ㄐㄧㄚ",
-      french: "Rentrer a la maison",
+      french: "Rentrer à la maison",
       english: "To go home",
       example: {
         sentence: "我五點回家。",
         romanization: "wǒ wǔ diǎn huíjiā.",
-        translation: "Je rentre a 5h.",
+        translation: "Je rentre à 5h.",
       },
     },
     {
@@ -387,7 +387,7 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "我十一點睡覺。",
         romanization: "wǒ shíyī diǎn shuìjiào.",
-        translation: "Je dors a 23h.",
+        translation: "Je dors à 23h.",
       },
     },
     {
@@ -399,7 +399,7 @@ export const unit27: CourseUnit = {
       example: {
         sentence: "我每天六點起床。",
         romanization: "wǒ měitiān liù diǎn qǐchuáng.",
-        translation: "Je me leve a 6h tous les jours.",
+        translation: "Je me lève à 6h tous les jours.",
       },
     },
     {
@@ -480,18 +480,18 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex1",
       type: "fill-blank",
-      question: "我吃___小籠包。(J'ai deja mange des xiaolongbao dans ma vie.)",
+      question: "我吃___小籠包。(J'ai déjà mangé des xiaolongbao dans ma vie.)",
       correctAnswer: "過",
       options: ["過", "了", "會", "很"],
       optionsHint: ["guò", "le", "huì", "hěn"],
       optionsReading: ["ㄍㄨㄛˋ", "ㄌㄜ˙", "ㄏㄨㄟˋ", "ㄏㄣˇ"],
-      hint: "Quelle particule indique une experience de vie ?",
+      hint: "Quelle particule indique une expérience de vie ?",
       hintReading: "Quelle particule indique une experience de vie ?",
     },
     {
       id: "unit-27-ex2",
       type: "translate",
-      question: "Comment dit-on « Demain j'irai au marche de nuit » ?",
+      question: "Comment dit-on « Demain j'irai au marché de nuit » ?",
       correctAnswer: "明天我會去夜市",
       options: ["明天我會去夜市", "明天我去了夜市", "明天我去過夜市", "明天我想了夜市"],
       optionsHint: ["míngtiān wǒ huì qù yèshì", "míngtiān wǒ qù le yèshì", "míngtiān wǒ qù guò yèshì", "míngtiān wǒ xiǎng le yèshì"],
@@ -505,19 +505,19 @@ export const unit27: CourseUnit = {
       options: ["因為...所以", "可是...然後", "然後...所以", "還是...可是"],
       optionsHint: ["yīnwèi...suǒyǐ", "kěshì...ránhòu", "ránhòu...suǒyǐ", "háishì...kěshì"],
       optionsReading: ["ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄎㄜˇ ㄕˋ...ㄖㄢˊ ㄏㄡˋ", "ㄖㄢˊ ㄏㄡˋ...ㄙㄨㄛˇ ㄧˇ", "ㄏㄞˊ ㄕˋ...ㄎㄜˇ ㄕˋ"],
-      hint: "Quelle paire de connecteurs exprime cause et consequence ?",
+      hint: "Quelle paire de connecteurs exprime cause et conséquence ?",
       hintReading: "Quelle paire de connecteurs exprime cause et consequence ?",
     },
     {
       id: "unit-27-ex4",
       type: "translate",
-      question: "Que signifie 你吃了嗎？ dans la vie quotidienne a Taiwan ?",
-      correctAnswer: "C'est une salutation (= Ca va ?), pas une vraie question sur le repas",
+      question: "Que signifie 你吃了嗎？ dans la vie quotidienne à Taiwan ?",
+      correctAnswer: "C'est une salutation (= Ça va ?), pas une vraie question sur le repas",
       options: [
-        "C'est une salutation (= Ca va ?), pas une vraie question sur le repas",
-        "C'est une invitation a diner ensemble",
-        "C'est une question medicale sur l'appetit",
-        "C'est une facon de demander l'heure du repas",
+        "C'est une salutation (= Ça va ?), pas une vraie question sur le repas",
+        "C'est une invitation à dîner ensemble",
+        "C'est une question médicale sur l'appétit",
+        "C'est une façon de demander l'heure du repas",
       ],
     },
     {
@@ -528,19 +528,19 @@ export const unit27: CourseUnit = {
       options: ["正在", "已經", "快要", "剛才"],
       optionsHint: ["zhèngzài", "yǐjīng", "kuàiyào", "gāngcái"],
       optionsReading: ["ㄓㄥˋ ㄗㄞˋ", "ㄧˇ ㄐㄧㄥ", "ㄎㄨㄞˋ ㄧㄠˋ", "ㄍㄤ ㄘㄞˊ"],
-      hint: "Quelle expression signifie « etre en train de » ?",
+      hint: "Quelle expression signifie « être en train de » ?",
       hintReading: "Quelle expression signifie « etre en train de » ?",
     },
     {
       id: "unit-27-ex6",
       type: "comprehension",
-      question: "Que signifie le complement resultatif 聽懂 ?",
-      correctAnswer: "Ecouter et comprendre (le resultat de l'ecoute est la comprehension)",
+      question: "Que signifie le complément résultatif 聽懂 ?",
+      correctAnswer: "Écouter et comprendre (le résultat de l'écoute est la compréhension)",
       options: [
-        "Ecouter et comprendre (le resultat de l'ecoute est la comprehension)",
-        "Ecouter attentivement",
+        "Écouter et comprendre (le résultat de l'écoute est la compréhension)",
+        "Écouter attentivement",
         "Entendre un bruit",
-        "Ecouter sans comprendre",
+        "Écouter sans comprendre",
       ],
     },
     {

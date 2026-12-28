@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit76: CourseUnit = {
   id: "unit-76",
   number: 76,
-  title: "Les conjonctions avancees",
+  title: "Les conjonctions avancées",
   titleNative: "進階連詞",
   chapter: 3,
   description:
-    "Maitrisez les conjonctions avancees du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et consequence (由於...所以, 既然...就, 越...越).",
+    "Maîtrisez les conjonctions avancées du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et conséquence (由於...所以, 既然...就, 越...越).",
   icon: "因",
 
   sections: [
@@ -18,36 +18,36 @@ export const unit76: CourseUnit = {
         {
           type: "text",
           content:
-            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier votre discours. Elles fonctionnent toujours en paires — la premiere prepare, la seconde conclut.",
+            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier votre discours. Elles fonctionnent toujours en paires — la première prépare, la seconde conclut.",
         },
         {
           type: "example",
           native: "他不但會說中文，而且說得很好。",
           romanization: "tā búdàn huì shuō zhōngwén, érqiě shuō de hěn hǎo.",
-          translation: "Non seulement il parle chinois, mais en plus il le parle tres bien.",
+          translation: "Non seulement il parle chinois, mais en plus il le parle très bien.",
           content:
-            "不但...而且 = non seulement...mais aussi. La deuxieme partie ajoute quelque chose d'encore plus fort que la premiere.",
+            "不但...而且 = non seulement...mais aussi. La deuxième partie ajoute quelque chose d'encore plus fort que la première.",
         },
         {
           type: "example",
           native: "雖然很累，可是我還是要去。",
           romanization: "suīrán hěn lèi, kěshì wǒ háishì yào qù.",
-          translation: "Bien que je sois fatigue, je vais quand meme y aller.",
+          translation: "Bien que je sois fatigué, je vais quand même y aller.",
           content:
-            "雖然...可是/但是 = bien que...mais. 雖然 introduit la concession, 可是/但是 introduit le contraste. 還是 = quand meme.",
+            "雖然...可是/但是 = bien que...mais. 雖然 introduit la concession, 可是/但是 introduit le contraste. 還是 = quand même.",
         },
         {
           type: "example",
           native: "即使下雨，我也要去。",
           romanization: "jíshǐ xiàyǔ, wǒ yě yào qù.",
-          translation: "Meme s'il pleut, j'irai quand meme.",
+          translation: "Même s'il pleut, j'irai quand même.",
           content:
-            "即使...也 = meme si...quand meme. Plus fort que 雖然 — ici la condition pourrait etre hypothetique ou reelle.",
+            "即使...也 = même si...quand même. Plus fort que 雖然 — ici la condition pourrait être hypothétique ou réelle.",
         },
         {
           type: "comparison",
           content:
-            "雖然 vs 即使 : 雖然 porte sur un FAIT reel (c'est vrai que je suis fatigue, MAIS...). 即使 porte sur une HYPOTHESE (meme si ca arrivait...). 雖然 = concession factuelle. 即使 = concession hypothetique.",
+            "雖然 vs 即使 : 雖然 porte sur un FAIT réel (c'est vrai que je suis fatigué, MAIS...). 即使 porte sur une HYPOTHÈSE (même si ça arrivait...). 雖然 = concession factuelle. 即使 = concession hypothétique.",
         },
       ],
     },
@@ -58,61 +58,61 @@ export const unit76: CourseUnit = {
         {
           type: "text",
           content:
-            "Les structures conditionnelles sont essentielles pour negocier, poser des regles, ou exprimer des nuances logiques. Trois paires fondamentales couvrent la plupart des cas.",
+            "Les structures conditionnelles sont essentielles pour négocier, poser des règles, ou exprimer des nuances logiques. Trois paires fondamentales couvrent la plupart des cas.",
         },
         {
           type: "example",
           native: "只要你努力，就會成功。",
           romanization: "zhǐyào nǐ nǔlì, jiù huì chénggōng.",
-          translation: "Tant que tu fais des efforts, tu reussiras.",
+          translation: "Tant que tu fais des efforts, tu réussiras.",
           content:
-            "只要...就 = tant que...alors. La condition est SUFFISANTE. Si la condition est remplie, le resultat suit automatiquement.",
+            "只要...就 = tant que...alors. La condition est SUFFISANTE. Si la condition est remplie, le résultat suit automatiquement.",
         },
         {
           type: "example",
           native: "除非你請假，否則一定要來。",
           romanization: "chúfēi nǐ qǐngjià, fǒuzé yídìng yào lái.",
-          translation: "A moins que tu prennes un conge, sinon tu dois absolument venir.",
+          translation: "À moins que tu prennes un congé, sinon tu dois absolument venir.",
           content:
-            "除非...否則 = a moins que...sinon. La seule exception possible est celle introduite par 除非.",
+            "除非...否則 = à moins que...sinon. La seule exception possible est celle introduite par 除非.",
         },
         {
           type: "example",
           native: "無論你去哪裡，我都跟你去。",
           romanization: "wúlùn nǐ qù nǎlǐ, wǒ dōu gēn nǐ qù.",
-          translation: "Peu importe ou tu vas, j'irai avec toi.",
+          translation: "Peu importe où tu vas, j'irai avec toi.",
           content:
-            "無論...都 = peu importe...toujours. 無論 se combine souvent avec un mot interrogatif (哪裡, 什麼, 誰, 怎麼). Le resultat est le meme dans TOUS les cas.",
+            "無論...都 = peu importe...toujours. 無論 se combine souvent avec un mot interrogatif (哪裡, 什麼, 誰, 怎麼). Le résultat est le même dans TOUS les cas.",
         },
         {
           type: "tip",
           content:
-            "不管 est le synonyme oral de 無論. A Taiwan, 不管 est beaucoup plus courant dans la conversation. 不管你說什麼，我都不去 (quoi que tu dises, je n'y vais pas).",
+            "不管 est le synonyme oral de 無論. À Taiwan, 不管 est beaucoup plus courant dans la conversation. 不管你說什麼，我都不去 (quoi que tu dises, je n'y vais pas).",
         },
       ],
     },
     {
-      title: "Exprimer la cause et la consequence",
+      title: "Exprimer la cause et la conséquence",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "En plus des basiques 因為...所以 (parce que...donc), le chinois a des structures plus nuancees pour exprimer differents types de relations logiques.",
+            "En plus des basiques 因為...所以 (parce que...donc), le chinois a des structures plus nuancées pour exprimer différents types de relations logiques.",
         },
         {
           type: "example",
           native: "由於天氣不好，所以活動取消了。",
           romanization: "yóuyú tiānqì bù hǎo, suǒyǐ huódòng qǔxiāo le.",
-          translation: "En raison du mauvais temps, l'activite a ete annulee.",
+          translation: "En raison du mauvais temps, l'activité a été annulée.",
           content:
-            "由於...所以 = en raison de...donc. Plus formel que 因為...所以. Utilise a l'ecrit ou dans des contextes officiels.",
+            "由於...所以 = en raison de...donc. Plus formel que 因為...所以. Utilisé à l'écrit ou dans des contextes officiels.",
         },
         {
           type: "example",
           native: "既然你來了，就吃飯再走吧。",
           romanization: "jìrán nǐ lái le, jiù chī fàn zài zǒu ba.",
-          translation: "Puisque tu es la, mange avant de partir.",
+          translation: "Puisque tu es là, mange avant de partir.",
           content:
             "既然...就 = puisque...alors. La cause est un FAIT CONNU des deux interlocuteurs. On en tire une conclusion logique.",
         },
@@ -122,7 +122,7 @@ export const unit76: CourseUnit = {
           romanization: "tiānqì yuè lái yuè rè.",
           translation: "Il fait de plus en plus chaud.",
           content:
-            "越來越 + adjectif = de plus en plus. Structure tres courante. 越來越好 (de mieux en mieux), 越來越貴 (de plus en plus cher).",
+            "越來越 + adjectif = de plus en plus. Structure très courante. 越來越好 (de mieux en mieux), 越來越貴 (de plus en plus cher).",
         },
         {
           type: "example",
@@ -130,7 +130,7 @@ export const unit76: CourseUnit = {
           romanization: "nǐ yuè shuō, wǒ yuè bù dǒng.",
           translation: "Plus tu parles, moins je comprends.",
           content:
-            "越A越B = plus A, plus B. Les deux evoluent en parallele. Structure utile pour exprimer une progression.",
+            "越A越B = plus A, plus B. Les deux évoluent en parallèle. Structure utile pour exprimer une progression.",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit76: CourseUnit = {
   ],
 
   dialogue: {
-    context: "Julian et son professeur de chinois discutent de ses progres et de ses projets.",
+    context: "Julian et son professeur de chinois discutent de ses progrès et de ses projets.",
     lines: [
       {
         speaker: "Professeur",
@@ -163,7 +163,7 @@ export const unit76: CourseUnit = {
         speaker: "Professeur",
         native: "只要每天練習，就一定會進步。",
         romanization: "zhǐyào měi tiān liànxí, jiù yídìng huì jìnbù.",
-        french: "Tant que tu pratiques chaque jour, tu progresseras forcement.",
+        french: "Tant que tu pratiques chaque jour, tu progresseras forcément.",
       },
       {
         speaker: "Julian",
@@ -175,22 +175,22 @@ export const unit76: CourseUnit = {
         speaker: "Professeur",
         native: "既然你想學台語，就去夜市多跟老闆聊天吧！",
         romanization: "jìrán nǐ xiǎng xué táiyǔ, jiù qù yèshì duō gēn lǎobǎn liáotiān ba!",
-        french: "Puisque tu veux apprendre le taiwanais, va au marche de nuit discuter avec les vendeurs !",
+        french: "Puisque tu veux apprendre le taiwanais, va au marché de nuit discuter avec les vendeurs !",
       },
       {
         speaker: "Julian",
         native: "無論去哪裡，我都帶著筆記本記新的詞。",
         romanization: "wúlùn qù nǎlǐ, wǒ dōu dài zhe bǐjìběn jì xīn de cí.",
-        french: "Peu importe ou je vais, j'ai toujours mon carnet pour noter les nouveaux mots.",
+        french: "Peu importe où je vais, j'ai toujours mon carnet pour noter les nouveaux mots.",
       },
     ],
   },
 
   keyPoints: [
-    "不但...而且 (non seulement...mais aussi), 雖然...可是 (bien que...mais), 即使...也 (meme si...quand meme)",
-    "只要...就 (tant que...alors), 除非...否則 (a moins que...sinon), 無論/不管...都 (peu importe...toujours)",
+    "不但...而且 (non seulement...mais aussi), 雖然...可是 (bien que...mais), 即使...也 (même si...quand même)",
+    "只要...就 (tant que...alors), 除非...否則 (à moins que...sinon), 無論/不管...都 (peu importe...toujours)",
     "由於...所以 (en raison de, formel), 既然...就 (puisque, fait connu), 越...越 (plus...plus)",
-    "Les conjonctions fonctionnent en PAIRES — ne jamais utiliser la premiere sans la seconde",
+    "Les conjonctions fonctionnent en PAIRES — ne jamais utiliser la première sans la seconde",
   ],
 
   vocabulary: [
@@ -215,7 +215,7 @@ export const unit76: CourseUnit = {
       example: {
         sentence: "很好吃，而且很便宜。",
         romanization: "hěn hǎochī, érqiě hěn piányí.",
-        translation: "C'est delicieux, et en plus pas cher.",
+        translation: "C'est délicieux, et en plus pas cher.",
       },
     },
     {
@@ -234,12 +234,12 @@ export const unit76: CourseUnit = {
       term: "除非",
       romanization: "chúfēi",
       reading: "ㄔㄨˊ ㄈㄟ",
-      french: "a moins que",
+      french: "à moins que",
       english: "unless",
       example: {
         sentence: "除非下雨，否則我騎車去。",
         romanization: "chúfēi xiàyǔ, fǒuzé wǒ qí chē qù.",
-        translation: "A moins qu'il pleuve, j'irai a velo.",
+        translation: "À moins qu'il pleuve, j'irai à vélo.",
       },
     },
     {
@@ -275,19 +275,19 @@ export const unit76: CourseUnit = {
       example: {
         sentence: "由於交通問題，我遲到了。",
         romanization: "yóuyú jiāotōng wèntí, wǒ chídào le.",
-        translation: "En raison de problemes de circulation, j'etais en retard.",
+        translation: "En raison de problèmes de circulation, j'étais en retard.",
       },
     },
     {
       term: "即使",
       romanization: "jíshǐ",
       reading: "ㄐㄧˊ ㄕˇ",
-      french: "meme si",
+      french: "même si",
       english: "even if",
       example: {
         sentence: "即使很難，我也要試試。",
         romanization: "jíshǐ hěn nán, wǒ yě yào shìshì.",
-        translation: "Meme si c'est difficile, je veux essayer.",
+        translation: "Même si c'est difficile, je veux essayer.",
       },
     },
     {
@@ -306,12 +306,12 @@ export const unit76: CourseUnit = {
       term: "甚至",
       romanization: "shènzhì",
       reading: "ㄕㄣˋ ㄓˋ",
-      french: "meme, voire",
+      french: "même, voire",
       english: "even, to the extent that",
       example: {
         sentence: "他很忙，甚至沒時間吃飯。",
         romanization: "tā hěn máng, shènzhì méi shíjiān chī fàn.",
-        translation: "Il est tres occupe, au point de ne pas avoir le temps de manger.",
+        translation: "Il est très occupé, au point de ne pas avoir le temps de manger.",
       },
     },
     {
@@ -323,7 +323,7 @@ export const unit76: CourseUnit = {
       example: {
         sentence: "快點，否則會遲到。",
         romanization: "kuài diǎn, fǒuzé huì chídào.",
-        translation: "Depeche-toi, sinon tu seras en retard.",
+        translation: "Dépêche-toi, sinon tu seras en retard.",
       },
     },
     {
@@ -344,17 +344,17 @@ export const unit76: CourseUnit = {
     {
       id: "unit-76-ex1",
       type: "fill-blank",
-      question: "___很累，___我還是要去。(Bien que fatigue, je vais quand meme y aller.)",
+      question: "___很累，___我還是要去。(Bien que fatigué, je vais quand même y aller.)",
       correctAnswer: "雖然...可是",
       options: ["雖然...可是", "不但...而且", "因為...所以", "即使...也"],
       optionsHint: ["suīrán...kěshì", "búdàn...érqiě", "yīnwèi...suǒyǐ", "jíshǐ...yě"],
       optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄎㄜˇ ㄕˋ", "ㄅㄨˊ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄐㄧˊ ㄕˇ...ㄧㄝˇ"],
-      hint: "Concession factuelle : c'est VRAI que je suis fatigue, MAIS...",
+      hint: "Concession factuelle : c'est VRAI que je suis fatigué, MAIS...",
     },
     {
       id: "unit-76-ex2",
       type: "translate",
-      question: "Comment dit-on « Tant que tu fais des efforts, tu reussiras » ?",
+      question: "Comment dit-on « Tant que tu fais des efforts, tu réussiras » ?",
       correctAnswer: "只要你努力，就會成功。",
       options: [
         "只要你努力，就會成功。",
@@ -378,19 +378,19 @@ export const unit76: CourseUnit = {
     {
       id: "unit-76-ex3",
       type: "comprehension",
-      question: "Quelle est la difference entre 雖然 et 即使 ?",
-      correctAnswer: "雖然 = concession sur un fait REEL, 即使 = concession sur une HYPOTHESE",
+      question: "Quelle est la différence entre 雖然 et 即使 ?",
+      correctAnswer: "雖然 = concession sur un fait RÉEL, 即使 = concession sur une HYPOTHÈSE",
       options: [
-        "雖然 = concession sur un fait REEL, 即使 = concession sur une HYPOTHESE",
-        "Aucune difference, les deux sont synonymes",
+        "雖然 = concession sur un fait RÉEL, 即使 = concession sur une HYPOTHÈSE",
+        "Aucune différence, les deux sont synonymes",
         "雖然 est formel, 即使 est familier",
-        "即使 = fait reel, 雖然 = hypothese",
+        "即使 = fait réel, 雖然 = hypothèse",
       ],
       optionsHint: [
-        "suīrán = reel, jíshǐ = hypothese",
+        "suīrán = réel, jíshǐ = hypothèse",
         "synonymes",
         "suīrán formel, jíshǐ familier",
-        "jíshǐ = reel, suīrán = hypothese",
+        "jíshǐ = réel, suīrán = hypothèse",
       ],
       optionsReading: [
         "ㄙㄨㄟ ㄖㄢˊ = reel, ㄐㄧˊ ㄕˇ = hypothese",
@@ -402,12 +402,12 @@ export const unit76: CourseUnit = {
     {
       id: "unit-76-ex4",
       type: "fill-blank",
-      question: "___你去哪裡，我___跟你去。(Peu importe ou tu vas, j'irai avec toi.)",
+      question: "___你去哪裡，我___跟你去。(Peu importe où tu vas, j'irai avec toi.)",
       correctAnswer: "無論...都",
       options: ["無論...都", "只要...就", "雖然...可是", "除非...否則"],
       optionsHint: ["wúlùn...dōu", "zhǐyào...jiù", "suīrán...kěshì", "chúfēi...fǒuzé"],
       optionsReading: ["ㄨˊ ㄌㄨㄣˋ...ㄉㄡ", "ㄓˇ ㄧㄠˋ...ㄐㄧㄡˋ", "ㄙㄨㄟ ㄖㄢˊ...ㄎㄜˇ ㄕˋ", "ㄔㄨˊ ㄈㄟ...ㄈㄡˇ ㄗㄜˊ"],
-      hint: "Le resultat est le meme dans TOUS les cas, peu importe la condition.",
+      hint: "Le résultat est le même dans TOUS les cas, peu importe la condition.",
     },
     {
       id: "unit-76-ex5",
@@ -436,12 +436,12 @@ export const unit76: CourseUnit = {
     {
       id: "unit-76-ex6",
       type: "fill-blank",
-      question: "___你來了，___吃飯再走吧。(Puisque tu es la, mange avant de partir.)",
+      question: "___你來了，___吃飯再走吧。(Puisque tu es là, mange avant de partir.)",
       correctAnswer: "既然...就",
       options: ["既然...就", "因為...所以", "由於...所以", "只要...就"],
       optionsHint: ["jìrán...jiù", "yīnwèi...suǒyǐ", "yóuyú...suǒyǐ", "zhǐyào...jiù"],
       optionsReading: ["ㄐㄧˋ ㄖㄢˊ...ㄐㄧㄡˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄧㄡˊ ㄩˊ...ㄙㄨㄛˇ ㄧˇ", "ㄓˇ ㄧㄠˋ...ㄐㄧㄡˋ"],
-      hint: "Le fait (tu es la) est deja connu — on en tire une conclusion logique.",
+      hint: "Le fait (tu es là) est déjà connu — on en tire une conclusion logique.",
     },
     {
       id: "unit-76-ex7",
@@ -452,7 +452,7 @@ export const unit76: CourseUnit = {
         "En plus du chinois, il parle aussi japonais (除了...以外 + 還 = addition)",
         "Sauf le chinois, il parle japonais (exclusion)",
         "Il ne parle que chinois et japonais",
-        "Il a remplace le chinois par le japonais",
+        "Il a remplacé le chinois par le japonais",
       ],
       optionsHint: [
         "addition : 除了 + 還",
@@ -470,7 +470,7 @@ export const unit76: CourseUnit = {
     {
       id: "unit-76-ex8",
       type: "translate",
-      question: "Comment dit-on « Non seulement c'est delicieux, mais en plus c'est pas cher » ?",
+      question: "Comment dit-on « Non seulement c'est délicieux, mais en plus c'est pas cher » ?",
       correctAnswer: "不但好吃，而且便宜。",
       options: [
         "不但好吃，而且便宜。",

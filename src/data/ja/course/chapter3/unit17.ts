@@ -96,7 +96,7 @@ export const unit17: CourseUnit = {
       ],
     },
     {
-      title: "Grand, petit, cher — et le の qui remplace le nom",
+      title: "Grand, petit, cher et le の qui remplace le nom",
       type: "grammar",
       content: [
         {

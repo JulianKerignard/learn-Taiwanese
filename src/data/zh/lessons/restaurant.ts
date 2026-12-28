@@ -68,7 +68,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "La cuisine taiwanaise — Un patrimoine national",
+    title: "La cuisine taiwanaise, un patrimoine national",
     type: "culture",
     content: [
       {
@@ -150,7 +150,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les marchés de nuit — Guide complet",
+    title: "Les marchés de nuit : guide complet",
     type: "culture",
     content: [
       {
@@ -341,7 +341,7 @@ const restaurantLesson: Lesson = {
       term: "牛肉",
       romanization: "niúròu",
       reading: "ㄋㄧㄡˊ ㄖㄡˋ",
-      french: "Boeuf",
+      french: "Bœuf",
       english: "Beef",
     },
     {
@@ -416,7 +416,7 @@ const restaurantLesson: Lesson = {
       native: "我要一碗牛肉麵。",
       romanization: "Wǒ yào yì wǎn niúròu miàn.",
       reading: "ㄨㄛˇ ㄧㄠˋ ㄧˋ ㄨㄢˇ ㄋㄧㄡˊ ㄖㄡˋ ㄇㄧㄢˋ",
-      french: "Je voudrais un bol de nouilles au boeuf.",
+      french: "Je voudrais un bol de nouilles au bœuf.",
       english: "I'd like a bowl of beef noodles.",
       context: "牛肉麵 (niúròu miàn) est LE plat emblématique de Taiwan.",
     },

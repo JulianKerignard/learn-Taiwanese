@@ -68,7 +68,7 @@ export const unit65: CourseUnit = {
       ],
     },
     {
-      title: "在+lieu, 從...到... et 離...很近/很遠 — Localisation et distance",
+      title: "在+lieu, 從...到... et 離...很近/很遠 : localisation et distance",
       type: "grammar",
       content: [
         {
@@ -121,7 +121,7 @@ export const unit65: CourseUnit = {
       ],
     },
     {
-      title: "Le système d'adresses à Taiwan — 路、街、巷、弄",
+      title: "Le système d'adresses à Taiwan : 路、街、巷、弄",
       type: "culture",
       content: [
         {

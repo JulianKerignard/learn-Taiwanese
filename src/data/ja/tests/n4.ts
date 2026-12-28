@@ -911,7 +911,7 @@ const listeningSection: TestSection = {
 
 export const n4Test: MockTest = {
   id: "jlpt-n4",
-  title: "JLPT N4 — Examen blanc",
+  title: "JLPT N4 : examen blanc",
   titleNative: "日本語能力試験 N4 模擬試験",
   level: 4,
   description:

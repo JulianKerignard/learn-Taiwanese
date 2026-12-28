@@ -12,7 +12,7 @@ export const unit53: CourseUnit = {
 
   sections: [
     {
-      title: "Les activités quotidiennes et les loisirs — 日常活動與興趣",
+      title: "Les activités quotidiennes et les loisirs : 日常活動與興趣",
       type: "theory",
       content: [
         {

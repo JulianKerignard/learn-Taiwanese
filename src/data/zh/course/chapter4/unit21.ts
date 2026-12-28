@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit21: CourseUnit = {
   id: "unit-21",
   number: 21,
-  title: "La particule 了 — Partie 2 : Changement d'état",
+  title: "La particule 了, partie 2 : changement d'état",
   titleNative: "了的用法（二）：狀態改變",
   chapter: 4,
   description:
@@ -99,7 +99,7 @@ export const unit21: CourseUnit = {
       ],
     },
     {
-      title: "太...了 — Le pattern le plus courant",
+      title: "太...了, la tournure la plus courante",
       type: "grammar",
       content: [
         {
@@ -269,7 +269,7 @@ export const unit21: CourseUnit = {
       ],
     },
     {
-      title: "了₁ vs 了₂ — Comment les distinguer",
+      title: "了₁ vs 了₂ : comment les distinguer",
       type: "practice",
       content: [
         {
@@ -381,7 +381,7 @@ export const unit21: CourseUnit = {
     "太 + adjectif + 了 = exclamation de degré. Positif : 太好了 (super). Négatif : 太貴了 (trop cher). C'est la structure exclamative la plus courante au quotidien.",
     "Double 了 (verbe + 了₁ + durée + 了₂) = depuis [durée] et ça continue. 我學了三個月了 = j'étudie depuis 3 mois. Sans le 了₂ final, l'action serait terminée.",
     "了₁ (après le verbe) = action accomplie. 了₂ (fin de phrase) = changement de situation. Quand le verbe est en fin de phrase, les deux sens se superposent naturellement.",
-    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. DIFFERENT de 我沒吃 = je n'ai pas mangé (négation du passé).",
+    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. DIFFÉRENT de 我沒吃 = je n'ai pas mangé (négation du passé).",
   ],
 
   vocabulary: [

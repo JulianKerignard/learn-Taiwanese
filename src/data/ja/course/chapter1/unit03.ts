@@ -12,7 +12,7 @@ export const unit03: CourseUnit = {
 
   sections: [
     {
-      title: "La ligne は — et le souffle de ふ",
+      title: "La ligne は et le souffle de ふ",
       type: "theory",
       content: [
         {
@@ -91,7 +91,7 @@ export const unit03: CourseUnit = {
       ],
     },
     {
-      title: "らりるれろ — le battement japonais",
+      title: "らりるれろ : le battement japonais",
       type: "theory",
       content: [
         {
@@ -141,7 +141,7 @@ export const unit03: CourseUnit = {
       ],
     },
     {
-      title: "わ, を, ん — le syllabaire est complet",
+      title: "わ, を, ん : le syllabaire est complet",
       type: "theory",
       content: [
         {

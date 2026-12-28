@@ -60,7 +60,7 @@ export const unit45: CourseUnit = {
       ],
     },
     {
-      title: "有/沒有 et 幾個 — Possession et quantité",
+      title: "有/沒有 et 幾個 : possession et quantité",
       type: "grammar",
       content: [
         {
@@ -113,7 +113,7 @@ export const unit45: CourseUnit = {
       ],
     },
     {
-      title: "La famille à Taiwan — Une valeur centrale",
+      title: "La famille à Taiwan, une valeur centrale",
       type: "culture",
       content: [
         {

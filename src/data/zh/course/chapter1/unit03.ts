@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit03: CourseUnit = {
   id: "unit-03",
   number: 3,
-  title: "Les tons — Sandhi et tone pairs",
+  title: "Les tons : sandhi et paires de tons",
   titleNative: "聲調——變調與聲調組合",
   chapter: 1,
   description:
@@ -118,7 +118,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "學校 / 牛肉 / 足夠",
           romanization: "xuéxiào / niúròu / zúgòu",
-          translation: "école / boeuf / suffisant",
+          translation: "école / bœuf / suffisant",
           content: "Ton 2+4 : montée puis chute.",
         },
         {

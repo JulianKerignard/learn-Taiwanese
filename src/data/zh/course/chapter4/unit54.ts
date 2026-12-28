@@ -170,7 +170,7 @@ export const unit54: CourseUnit = {
           native: "花蓮的太魯閣很漂亮，一定要去看看。",
           romanization: "Huālián de Tàilǔgé hěn piàoliang, yídìng yào qù kànkan.",
           translation: "Les gorges de Taroko à Hualien sont magnifiques, il faut absolument aller voir.",
-          content: "一定要 = il faut absolument. 看看 = aller jeter un coup d'oeil (redoublement atténuant).",
+          content: "一定要 = il faut absolument. 看看 = aller jeter un coup d'œil (redoublement atténuant).",
         },
         {
           type: "example",

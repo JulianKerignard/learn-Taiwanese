@@ -7,7 +7,7 @@ export const unit83: CourseUnit = {
   titleNative: "科技",
   chapter: 4,
   description:
-    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taiwan est le coeur de l'industrie mondiale des semi-conducteurs avec TSMC.",
+    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taiwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
   icon: "電",
 
   sections: [
@@ -130,7 +130,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "Taiwan est le coeur battant de l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC — Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taiwan « le bouclier de silicium » (矽盾, xīdùn).",
+            "Taiwan est le cœur battant de l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC — Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taiwan « le bouclier de silicium » (矽盾, xīdùn).",
         },
         {
           type: "example",
@@ -211,7 +211,7 @@ export const unit83: CourseUnit = {
         speaker: "小陳",
         native: "ASUS的，台灣品牌！很好用，而且不貴。你要不要去光華商場看看？",
         romanization: "ASUS de, Táiwān pǐnpái! hěn hǎo yòng, érqiě bú guì. nǐ yào búyào qù Guānghuá shāngchǎng kànkan?",
-        french: "ASUS, une marque taiwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un oeil au marché Guanghua ?",
+        french: "ASUS, une marque taiwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un œil au marché Guanghua ?",
         note: "好用 = pratique/facile à utiliser. 光華商場 = le paradis tech de Taipei.",
       },
     ],
@@ -523,7 +523,7 @@ export const unit83: CourseUnit = {
       options: ["存", "下載", "寄", "充電"],
       optionsHint: ["cún", "xiàzài", "jì", "chōngdiàn"],
       optionsReading: ["ㄘㄨㄣˊ", "ㄒㄧㄚˋ ㄗㄞˋ", "ㄐㄧˋ", "ㄔㄨㄥ ㄉㄧㄢˋ"],
-      hint: "L'action de garder des données en memoire.",
+      hint: "L'action de garder des données en mémoire.",
       hintReading: "L'action de garder des données en memoire.",
     },
   ],

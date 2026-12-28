@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit33: CourseUnit = {
   id: "unit-33",
   number: 33,
-  title: "Pratique 1 — Mises en situation Taiwan",
+  title: "Pratique 1 : mises en situation à Taiwan",
   titleNative: "練習一——台灣情境模擬",
   chapter: 2,
   description:
@@ -68,20 +68,20 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Vous êtes au marché de nuit (夜市 yèshì). Les stands de street food sont partout, l'odeur de tofu puant flotte dans l'air. Vous vous arrêtez devant un stand de nouilles au boeuf.",
+            "Scénario 3 : Vous êtes au marché de nuit (夜市 yèshì). Les stands de street food sont partout, l'odeur de tofu puant flotte dans l'air. Vous vous arrêtez devant un stand de nouilles au bœuf.",
         },
         {
           type: "text",
           content:
-            "Situation A : Vous commandez un bol de nouilles au boeuf, et vous précisez que vous ne voulez pas épicé.",
+            "Situation A : Vous commandez un bol de nouilles au bœuf, et vous précisez que vous ne voulez pas épicé.",
         },
         {
           type: "example",
           native: "我要一碗牛肉麵，不辣。",
           romanization: "wǒ yào yì wǎn niúròu miàn, bú là.",
-          translation: "Je voudrais un bol de nouilles au boeuf, pas épicé.",
+          translation: "Je voudrais un bol de nouilles au bœuf, pas épicé.",
           content:
-            "一碗 (yì wǎn) = un bol. 牛肉麵 (niúròu miàn) = nouilles au boeuf. 不辣 (bú là) = pas épicé.",
+            "一碗 (yì wǎn) = un bol. 牛肉麵 (niúròu miàn) = nouilles au bœuf. 不辣 (bú là) = pas épicé.",
         },
         {
           type: "text",
@@ -245,7 +245,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex4",
       type: "translate",
-      question: "Traduisez : « Je voudrais un bol de nouilles au boeuf, pas épicé. »",
+      question: "Traduisez : « Je voudrais un bol de nouilles au bœuf, pas épicé. »",
       correctAnswer: "我要一碗牛肉麵，不辣。",
       options: [
         "我要一碗牛肉麵，不辣。",

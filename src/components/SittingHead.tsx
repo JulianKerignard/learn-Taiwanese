@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type CSSProperties } from "react";
+import { useEffect, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/cn";
 
@@ -18,18 +18,24 @@ const LEGIBLE_ON_PHONE = 22;
 export default function SittingHead({
   title,
   exit,
-  written,
-  total,
+  written = [],
+  total = 0,
   lang,
+  aside,
+  children,
 }: {
   title: string;
   /** Where "Quitter" leads, or what it does. */
   exit: string | (() => void);
   /** What each finished question leaves in its square: a character of its answer. */
-  written: string[];
-  total: number;
+  written?: string[];
+  total?: number;
   /** The contentLang of the characters. */
   lang: string;
+  /** In place of the count: a clock, a score. */
+  aside?: ReactNode;
+  /** In place of the line of squares, or `null` for nothing. */
+  children?: ReactNode;
 }) {
   useEffect(() => {
     const root = document.documentElement;
@@ -62,42 +68,47 @@ export default function SittingHead({
             </button>
           )}
           <h1 className="min-w-0 flex-1 truncate text-base font-bold [font-stretch:100%]">{title}</h1>
-          {total > 0 && (
-            <p className="shrink-0 tabular-nums">
-              <span className="sr-only">Question </span>
-              {Math.min(written.length + 1, total)}
-              <span aria-hidden="true"> / </span>
-              <span className="sr-only"> sur </span>
-              {total}
-            </p>
-          )}
+          {aside ??
+            (total > 0 && (
+              <p className="shrink-0 tabular-nums">
+                <span className="sr-only">Question </span>
+                {Math.min(written.length + 1, total)}
+                <span aria-hidden="true"> / </span>
+                <span className="sr-only"> sur </span>
+                {total}
+              </p>
+            ))}
         </div>
-        <div className="mt-3 h-(--line) [container-type:inline-size]" style={{ "--line": total > COUNTABLE ? "0.75rem" : `min(3rem, (100vw - 2 * var(--gutter)) / ${total || 1})` } as CSSProperties} aria-hidden="true">
-          {total > COUNTABLE ? (
-            <div className="h-full border border-white/50">
-              <div className="h-full bg-white" style={{ width: `${(written.length / total) * 100}%` }} />
-            </div>
-          ) : (
-            <div
-              lang={lang}
-              className="chinese flex border-l border-white/45 leading-none"
-              style={{ "--cell": `min(3rem, 100cqw / ${total || 1})`, fontSize: "calc(var(--cell) * 0.74)" } as CSSProperties}
-            >
-              {Array.from({ length: total }, (_, i) => (
-                <span
-                  key={i}
-                  className={cn(
-                    "grid size-(--cell) shrink-0 place-items-center overflow-hidden border border-l-0 border-white/45",
-                    i === written.length && "bg-white/25",
-                    i < written.length && total > LEGIBLE_ON_PHONE && "max-md:bg-white max-md:text-transparent"
-                  )}
-                >
-                  {written[i]}
-                </span>
-              ))}
-            </div>
-          )}
-        </div>
+        {children !== undefined ? (
+          children
+        ) : (
+          <div className="mt-3 h-(--line) [container-type:inline-size]" style={{ "--line": total > COUNTABLE ? "0.75rem" : `min(3rem, (100vw - 2 * var(--gutter)) / ${total || 1})` } as CSSProperties} aria-hidden="true">
+            {total > COUNTABLE ? (
+              <div className="h-full border border-white/50">
+                <div className="h-full bg-white" style={{ width: `${(written.length / total) * 100}%` }} />
+              </div>
+            ) : (
+              <div
+                lang={lang}
+                className="chinese flex border-l border-white/45 leading-none"
+                style={{ "--cell": `min(3rem, 100cqw / ${total || 1})`, fontSize: "calc(var(--cell) * 0.74)" } as CSSProperties}
+              >
+                {Array.from({ length: total }, (_, i) => (
+                  <span
+                    key={i}
+                    className={cn(
+                      "grid size-(--cell) shrink-0 place-items-center overflow-hidden border border-l-0 border-white/45",
+                      i === written.length && "bg-white/25",
+                      i < written.length && total > LEGIBLE_ON_PHONE && "max-md:bg-white max-md:text-transparent"
+                    )}
+                  >
+                    {written[i]}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
       </div>
     </header>
   );

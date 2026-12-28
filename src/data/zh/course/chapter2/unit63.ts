@@ -60,7 +60,7 @@ export const unit63: CourseUnit = {
       ],
     },
     {
-      title: "用+corps+verbe et 我的+corps+adjectif — Décrire actions et sensations",
+      title: "用+corps+verbe et 我的+corps+adjectif : décrire actions et sensations",
       type: "grammar",
       content: [
         {

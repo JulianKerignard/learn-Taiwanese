@@ -68,7 +68,7 @@ export const unit64: CourseUnit = {
       ],
     },
     {
-      title: "請+verbe et 可以嗎 — Requêtes polies et permission",
+      title: "請+verbe et 可以嗎 : requêtes polies et permission",
       type: "grammar",
       content: [
         {

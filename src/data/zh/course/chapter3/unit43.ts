@@ -3,16 +3,16 @@ import type { CourseUnit } from "@/types/course";
 export const unit43: CourseUnit = {
   id: "unit-43",
   number: 43,
-  title: "Revision 1 — Consolidation chapitres 1-2",
+  title: "Révision 1 : chapitres 1 et 2",
   titleNative: "複習一——第一、二章總複習",
   chapter: 3,
   description:
-    "Unite de revision pure. Aucun nouveau contenu : on revise les tons, la structure SVO, les classificateurs, les questions et le vocabulaire de survie des chapitres 1 et 2.",
+    "Unité de révision pure. Aucun nouveau contenu : on révise les tons, la structure SVO, les classificateurs, les questions et le vocabulaire de survie des chapitres 1 et 2.",
   icon: "複",
 
   sections: [
     {
-      title: "Rappel des 5 points cles",
+      title: "Rappel des 5 points clés",
       type: "practice",
       content: [
         {
@@ -24,19 +24,19 @@ export const unit43: CourseUnit = {
           type: "example",
           native: "湯 tāng / 糖 táng / 躺 tǎng / 燙 tàng",
           romanization: "tāng / táng / tǎng / tàng",
-          translation: "soupe / sucre / s'allonger / brulant",
-          content: "Les 4 tons sur le meme son — preuve que les tons sont du vocabulaire.",
+          translation: "soupe / sucre / s'allonger / brûlant",
+          content: "Les 4 tons sur le même son — preuve que les tons sont du vocabulaire.",
         },
         {
           type: "text",
           content:
-            "POINT 2 — Structure SVO. Le chinois suit un ordre rigide : Sujet + Verbe + Objet. 我吃飯 (je mange). Les marqueurs de temps se placent AVANT le verbe : 我昨天吃了飯 (j'ai mange hier).",
+            "POINT 2 — Structure SVO. Le chinois suit un ordre rigide : Sujet + Verbe + Objet. 我吃飯 (je mange). Les marqueurs de temps se placent AVANT le verbe : 我昨天吃了飯 (j'ai mangé hier).",
         },
         {
           type: "example",
           native: "我昨天去了夜市。",
           romanization: "wǒ zuótiān qù le yèshì.",
-          translation: "Je suis alle au marche de nuit hier.",
+          translation: "Je suis allé au marché de nuit hier.",
           content: "Structure : Sujet + Temps + Verbe + 了 + Lieu.",
         },
         {
@@ -54,75 +54,75 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 4 — Les questions. Trois methodes : ajouter 嗎 en fin de phrase, utiliser A不A (去不去？), ou utiliser un mot interrogatif (什麼, 哪裡, 多少, 幾). Le chinois n'a pas d'inversion sujet-verbe pour les questions.",
+            "POINT 4 — Les questions. Trois méthodes : ajouter 嗎 en fin de phrase, utiliser A不A (去不去？), ou utiliser un mot interrogatif (什麼, 哪裡, 多少, 幾). Le chinois n'a pas d'inversion sujet-verbe pour les questions.",
         },
         {
           type: "example",
           native: "這個多少錢？",
           romanization: "zhège duōshǎo qián?",
-          translation: "Combien ca coute ?",
-          content: "La question la plus utile a Taiwan.",
+          translation: "Combien ça coûte ?",
+          content: "La question la plus utile à Taiwan.",
         },
         {
           type: "text",
           content:
-            "POINT 5 — Survie : directions et restaurant. 我要... (je veux), 內用/外帶 (sur place/a emporter), 左/右/直走 (gauche/droite/tout droit), 好吃 (delicieux), 不好意思 (excusez-moi).",
+            "POINT 5 — Survie : directions et restaurant. 我要... (je veux), 內用/外帶 (sur place/à emporter), 左/右/直走 (gauche/droite/tout droit), 好吃 (délicieux), 不好意思 (excusez-moi).",
         },
       ],
     },
     {
-      title: "Exercices croises",
+      title: "Exercices croisés",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Les exercices suivants MELANGENT les concepts de plusieurs unites. Chaque phrase necessite de combiner classificateurs + questions + vocabulaire restaurant + structure SVO. C'est la que la revision prend tout son sens.",
+            "Les exercices suivants MÉLANGENT les concepts de plusieurs unités. Chaque phrase nécessite de combiner classificateurs + questions + vocabulaire restaurant + structure SVO. C'est là que la révision prend tout son sens.",
         },
         {
           type: "example",
           native: "這兩杯珍珠奶茶多少錢？",
           romanization: "zhè liǎng bēi zhēnzhū nǎichá duōshǎo qián?",
-          translation: "Combien coutent ces deux bubble teas ?",
-          content: "Combine : demonstratif 這 + classificateur 杯 + vocabulaire restaurant + question 多少錢.",
+          translation: "Combien coûtent ces deux bubble teas ?",
+          content: "Combine : démonstratif 這 + classificateur 杯 + vocabulaire restaurant + question 多少錢.",
         },
         {
           type: "example",
           native: "請問，你們有沒有素食的？",
           romanization: "qǐngwèn, nǐmen yǒu méiyǒu sùshí de?",
-          translation: "Excusez-moi, vous avez du vegetarien ?",
+          translation: "Excusez-moi, vous avez du végétarien ?",
           content: "Combine : politesse 請問 + question A不A (有沒有) + vocabulaire restaurant.",
         },
       ],
     },
     {
-      title: "Auto-evaluation",
+      title: "Auto-évaluation",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Traduisez ces 5 phrases du francais au chinois sans aide. Ce sont des phrases de la vie reelle a Taiwan qui combinent tous les points cles des chapitres 1 et 2. Verifiez vos reponses avec les corrections ci-dessous.",
+            "Traduisez ces 5 phrases du français au chinois sans aide. Ce sont des phrases de la vie réelle à Taiwan qui combinent tous les points clés des chapitres 1 et 2. Vérifiez vos réponses avec les corrections ci-dessous.",
         },
         {
           type: "example",
           native: "我要一碗滷肉飯，外帶。",
           romanization: "wǒ yào yì wǎn lǔròufàn, wàidài.",
-          translation: "Je voudrais un bol de lu rou fan, a emporter.",
+          translation: "Je voudrais un bol de lu rou fan, à emporter.",
           content: "Phrase 1 : testez 我要 + classificateur 碗 + vocabulaire + 外帶.",
         },
         {
           type: "example",
           native: "左轉，然後直走三分鐘。",
           romanization: "zuǒ zhuǎn, ránhòu zhí zǒu sān fēnzhōng.",
-          translation: "Tournez a gauche, puis allez tout droit pendant 3 minutes.",
-          content: "Phrase 2 : testez directions + connecteur 然後 + duree.",
+          translation: "Tournez à gauche, puis allez tout droit pendant 3 minutes.",
+          content: "Phrase 2 : testez directions + connecteur 然後 + durée.",
         },
         {
           type: "example",
           native: "這隻狗是你的嗎？",
           romanization: "zhè zhī gǒu shì nǐ de ma?",
-          translation: "Ce chien est a toi ?",
+          translation: "Ce chien est à toi ?",
           content: "Phrase 3 : testez classificateur 隻 + 是...的 + question 嗎.",
         },
         {
@@ -137,15 +137,15 @@ export const unit43: CourseUnit = {
           native: "不好意思，可以說慢一點嗎？",
           romanization: "bù hǎo yìsi, kěyǐ shuō màn yìdiǎn ma?",
           translation: "Excusez-moi, pouvez-vous parler plus lentement ?",
-          content: "Phrase 5 : testez politesse + survie debutant.",
+          content: "Phrase 5 : testez politesse + survie débutant.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "Si tu reussis 70%+, tu es pret pour le chapitre 3",
-    "Les classificateurs sont les plus oublies — revise-les",
+    "Si tu réussis 70%+, tu es prêt pour le chapitre 3",
+    "Les classificateurs sont les plus oubliés — révise-les",
     "Les tons se travaillent TOUS LES JOURS",
   ],
 
@@ -155,7 +155,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex1",
       type: "translate",
-      question: "Comment dit-on « Combien coutent ces deux verres de bubble tea ? »",
+      question: "Comment dit-on « Combien coûtent ces deux verres de bubble tea ? »",
       correctAnswer: "這兩杯珍珠奶茶多少錢？",
       options: [
         "這兩杯珍珠奶茶多少錢？",
@@ -184,7 +184,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex3",
       type: "comprehension",
-      question: "Quelle phrase est correcte ? (Combien ca coute ?)",
+      question: "Quelle phrase est correcte ? (Combien ça coûte ?)",
       correctAnswer: "這個多少錢？",
       options: ["這個多少錢？", "多少這個錢？", "錢多少這個？", "這個錢多少？"],
       optionsHint: ["zhège duōshǎo qián?", "duōshǎo zhège qián?", "qián duōshǎo zhège?", "zhège qián duōshǎo?"],
@@ -194,9 +194,9 @@ export const unit43: CourseUnit = {
       id: "unit-43-ex4",
       type: "comprehension",
       question: "Quel classificateur utilise-t-on pour commander un taxi ?",
-      correctAnswer: "輛 — les vehicules utilisent 輛",
+      correctAnswer: "輛 — les véhicules utilisent 輛",
       options: [
-        "輛 — les vehicules utilisent 輛",
+        "輛 — les véhicules utilisent 輛",
         "台 — les machines utilisent 台",
         "個 — le classificateur universel",
         "隻 — pour les animaux",
@@ -205,7 +205,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex5",
       type: "translate",
-      question: "Comment dit-on « Tournez a droite, puis allez tout droit » ?",
+      question: "Comment dit-on « Tournez à droite, puis allez tout droit » ?",
       correctAnswer: "右轉，然後直走",
       options: [
         "右轉，然後直走",
@@ -224,7 +224,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex6",
       type: "fill-blank",
-      question: "請問，你們有___有素食的？(Excusez-moi, avez-vous du vegetarien ?)",
+      question: "請問，你們有___有素食的？(Excusez-moi, avez-vous du végétarien ?)",
       correctAnswer: "沒",
       options: ["沒", "不", "嗎", "了"],
       optionsHint: ["méi", "bù", "ma", "le"],
@@ -235,19 +235,19 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex7",
       type: "comprehension",
-      question: "Comment se prononce 你好 a cause du sandhi tonal ?",
+      question: "Comment se prononce 你好 à cause du sandhi tonal ?",
       correctAnswer: "ni hao — le premier ton 3 passe en ton 2",
       options: [
         "ni hao — le premier ton 3 passe en ton 2",
         "ni hao — les deux restent ton 3",
-        "ni hao — le deuxieme passe en ton 2",
+        "ni hao — le deuxième passe en ton 2",
         "ni hao — les deux passent en ton 1",
       ],
     },
     {
       id: "unit-43-ex8",
       type: "comprehension",
-      question: "Quelle phrase est correcte ? (Je voudrais un lu rou fan a emporter.)",
+      question: "Quelle phrase est correcte ? (Je voudrais un lu rou fan à emporter.)",
       correctAnswer: "我要一碗滷肉飯，外帶。",
       options: [
         "我要一碗滷肉飯，外帶。",
@@ -296,9 +296,9 @@ export const unit43: CourseUnit = {
       id: "unit-43-ex11",
       type: "comprehension",
       question: "Que signifie 內用還是外帶 ?",
-      correctAnswer: "Sur place ou a emporter ?",
+      correctAnswer: "Sur place ou à emporter ?",
       options: [
-        "Sur place ou a emporter ?",
+        "Sur place ou à emporter ?",
         "Grand ou petit ?",
         "Piquant ou pas piquant ?",
         "Chaud ou froid ?",
@@ -307,7 +307,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex12",
       type: "translate",
-      question: "Comment dit-on « Ce chien est a toi ? » avec le bon classificateur ?",
+      question: "Comment dit-on « Ce chien est à toi ? » avec le bon classificateur ?",
       correctAnswer: "這隻狗是你的嗎？",
       options: [
         "這隻狗是你的嗎？",

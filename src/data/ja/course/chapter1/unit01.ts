@@ -41,7 +41,7 @@ export const unit01: CourseUnit = {
       ],
     },
     {
-      title: "Les cinq voyelles — あ い う え お",
+      title: "Les cinq voyelles : あ い う え お",
       type: "theory",
       content: [
         {
@@ -73,7 +73,7 @@ export const unit01: CourseUnit = {
       ],
     },
     {
-      title: "La ligne か — consonne + voyelle",
+      title: "La ligne か : consonne + voyelle",
       type: "theory",
       content: [
         {

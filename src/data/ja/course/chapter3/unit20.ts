@@ -146,7 +146,7 @@ export const unit20: CourseUnit = {
       ],
     },
     {
-      title: "Raconter sa journée — et bilan du N5",
+      title: "Raconter sa journée et bilan du N5",
       type: "practice",
       content: [
         {
