@@ -3,11 +3,13 @@
 /* What the listening exercises of both editions share: the run of questions,
    the word that is heard, and the marked copy. */
 
-import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type ComponentProps, type KeyboardEvent, type ReactNode } from "react";
 import { Speaker } from "@/components/AudioButton";
+import { Choice } from "@/components/Choices";
 import PageHead from "@/components/PageHead";
 import { Thumb } from "@/components/Question";
 import { ScoreMark, TopMark } from "@/components/RedPen";
+import { cn } from "@/lib/cn";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import { speak } from "@/lib/tts";
 
@@ -105,6 +107,21 @@ export function Listen({ text, rate, spelt }: { text: string; rate?: number; spe
         </p>
       )}
     </>
+  );
+}
+
+/**
+ * An answer that is a drawing. The mark of the verdict has its place from the
+ * start: a drawing would shrink to make room for it.
+ */
+export function DrawnChoice({ state, children, ...choice }: ComponentProps<typeof Choice>) {
+  const marked = state === "right" || state === "wrong";
+  return (
+    <Choice state={state} {...choice}>
+      <span className={cn("block", !marked && "mr-9")}>
+        <span className="block [container-type:inline-size]">{children}</span>
+      </span>
+    </Choice>
   );
 }
 

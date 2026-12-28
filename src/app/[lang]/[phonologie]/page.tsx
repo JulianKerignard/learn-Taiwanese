@@ -50,6 +50,6 @@ export default async function PhonologyPage({
   return data.kind === "tones" ? (
     <ToneContent lang={language.segment} tonePairs={data.tonePairs} sandhiRules={data.sandhiRules} />
   ) : (
-    <PitchAccentContent accentGroups={data.accentGroups} minimalPairs={data.minimalPairs} />
+    <PitchAccentContent lang={language.segment} accentGroups={data.accentGroups} minimalPairs={data.minimalPairs} />
   );
 }

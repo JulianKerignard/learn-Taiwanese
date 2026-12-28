@@ -10,7 +10,7 @@ import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
-import { Listen, MarkedCopy, Next, Stage, useSitting, type Answer } from "./ear";
+import { DrawnChoice, Listen, MarkedCopy, Next, Stage, useSitting, type Answer } from "./ear";
 import SungWord from "./SungWord";
 import ToneStaff from "./ToneStaff";
 import { isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion } from "./tones";
@@ -133,26 +133,20 @@ function Ask({
               `${answer.right ? "Bonne réponse" : "Mauvaise réponse"} : ${word.native}, ${word.romanization}, ${pairName(pair)}`}
           </p>
           <Choices className="grid-cols-2">
-            {options.map((option, i) => (
-              <Choice
-                key={option.pair.id}
-                digit={i + 1}
-                lang={byEar ? undefined : contentLang}
-                disabled={!!answer}
-                state={stateOf(option.pair.id)}
-                onClick={() => onPick(option.pair.id)}
-                aside={!byEar && <AudioButton text={option.word.native} className="mr-2" />}
-              >
-                {byEar ? (
-                  <>
-                    <ToneStaff tones={pairTones(option.pair)} across={3.5} weight={4} className="max-w-32" />
-                    <span className="sr-only">{pairName(option.pair)}</span>
-                  </>
-                ) : (
-                  option.word.native
-                )}
-              </Choice>
-            ))}
+            {options.map((option, i) => {
+              const { id } = option.pair;
+              const choice = { digit: i + 1, disabled: !!answer, state: stateOf(id), onClick: () => onPick(id) };
+              return byEar ? (
+                <DrawnChoice key={id} {...choice}>
+                  <ToneStaff tones={pairTones(option.pair)} across={3.5} weight={4} className="max-w-32" />
+                  <span className="sr-only">{pairName(option.pair)}</span>
+                </DrawnChoice>
+              ) : (
+                <Choice key={id} {...choice} lang={contentLang} aside={<AudioButton text={option.word.native} className="mr-2" />}>
+                  {option.word.native}
+                </Choice>
+              );
+            })}
           </Choices>
           {answer && <Next last={last} onClick={onNext} />}
         </>
