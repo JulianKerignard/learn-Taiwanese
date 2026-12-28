@@ -156,7 +156,7 @@ export const unit76: CourseUnit = {
       {
         speaker: "Julian",
         native: "謝謝老師。雖然還有很多不懂的，可是我不會放棄。",
-        romanization: "xièxie lǎoshī. suīrán hái yǒu hěn duō bù dǒng de, kěshì wǒ bú huì fàngqì.",
+        romanization: "xièxiè lǎoshī. suīrán hái yǒu hěn duō bù dǒng de, kěshì wǒ bú huì fàngqì.",
         french: "Merci professeur. Bien qu'il y ait encore beaucoup que je ne comprends pas, je n'abandonnerai pas.",
       },
       {
@@ -395,7 +395,7 @@ export const unit76: CourseUnit = {
       optionsReading: [
         "ㄙㄨㄟ ㄖㄢˊ = reel, ㄐㄧˊ ㄕˇ = hypothese",
         "synonymes",
-        "ㄙㄨㄟ ㄖㄢˊ formel, ㄐㄧˊ ㄕˇ familier",
+        "ㄙㄨㄟ ㄖㄢˊ formel， ㄐㄧˊ ㄕˇ familier",
         "ㄐㄧˊ ㄕˇ = reel, ㄙㄨㄟ ㄖㄢˊ = hypothese",
       ],
     },

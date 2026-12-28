@@ -71,7 +71,7 @@ export const unit45: CourseUnit = {
         {
           type: "example",
           native: "我有兩個哥哥。",
-          romanization: "wǒ yǒu liǎng gè gēge.",
+          romanization: "wǒ yǒu liǎng ge gēge.",
           translation: "J'ai deux grands frères.",
           content:
             "La structure est : sujet + 有 + nombre + classificateur + nom. Le classificateur 個 (gè) est le plus courant et s'utilise pour les personnes. Deux = 兩 (liǎng) devant un classificateur, et non 二 (èr). C'est une règle importante : on dit 兩個, jamais 二個.",
@@ -95,7 +95,7 @@ export const unit45: CourseUnit = {
         {
           type: "example",
           native: "你有幾個兄弟姐妹？",
-          romanization: "nǐ yǒu jǐ gè xiōngdì jiěmèi?",
+          romanization: "nǐ yǒu jǐ ge xiōngdì jiěmèi?",
           translation: "Tu as combien de frères et sœurs ?",
           content:
             "幾 (jǐ) signifie « combien » pour des petites quantités (généralement moins de 10). La structure est : 幾 + classificateur + nom. 幾個人 = combien de personnes, 幾個小孩 = combien d'enfants. Pour de grandes quantités, on utilise 多少 (duōshǎo).",
@@ -158,7 +158,7 @@ export const unit45: CourseUnit = {
       {
         speaker: "Paul",
         native: "你家有幾個人？",
-        romanization: "nǐ jiā yǒu jǐ gè rén?",
+        romanization: "nǐ jiā yǒu jǐ ge rén?",
         french: "Il y a combien de personnes dans ta famille ?",
         note: "幾個人 pour demander le nombre de personnes.",
       },
@@ -166,7 +166,7 @@ export const unit45: CourseUnit = {
         speaker: "小明",
         native: "我家有五個人。爸爸、媽媽、哥哥、妹妹，還有我。",
         romanization:
-          "wǒ jiā yǒu wǔ gè rén. bàba, māma, gēge, mèimei, háiyǒu wǒ.",
+          "wǒ jiā yǒu wǔ ge rén. bàba, māma, gēge, mèimei, háiyǒu wǒ.",
         french:
           "Nous sommes cinq. Papa, maman, mon grand frère, ma petite sœur, et moi.",
         note: "還有 (háiyǒu) = et aussi, en plus.",
@@ -189,13 +189,13 @@ export const unit45: CourseUnit = {
       {
         speaker: "Paul",
         native: "我有一個姐姐。她是學生。",
-        romanization: "wǒ yǒu yí gè jiějie. tā shì xuéshēng.",
+        romanization: "wǒ yǒu yí ge jiějie. tā shì xuéshēng.",
         french: "J'ai une grande sœur. Elle est étudiante.",
       },
       {
         speaker: "小明",
         native: "你的爸爸媽媽住在法國嗎？",
-        romanization: "nǐ de bàba māma zhù zài fàguó ma?",
+        romanization: "nǐ de bàba māma zhù zài fǎguó ma?",
         french: "Tes parents habitent en France ?",
       },
       {
@@ -228,7 +228,7 @@ export const unit45: CourseUnit = {
     {
       term: "爸爸",
       romanization: "bàba",
-      reading: "ㄅㄚˋ ㄅㄚ˙",
+      reading: "ㄅㄚˋ ˙ㄅㄚ",
       french: "Papa",
       english: "Dad",
       example: {
@@ -252,7 +252,7 @@ export const unit45: CourseUnit = {
     {
       term: "哥哥",
       romanization: "gēge",
-      reading: "ㄍㄜ ㄍㄜ˙",
+      reading: "ㄍㄜ ˙ㄍㄜ",
       french: "Grand frère",
       english: "Older brother",
       example: {
@@ -264,7 +264,7 @@ export const unit45: CourseUnit = {
     {
       term: "姐姐",
       romanization: "jiějie",
-      reading: "ㄐㄧㄝˇ ㄐㄧㄝ˙",
+      reading: "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
       french: "Grande sœur",
       english: "Older sister",
       example: {
@@ -276,7 +276,7 @@ export const unit45: CourseUnit = {
     {
       term: "弟弟",
       romanization: "dìdi",
-      reading: "ㄉㄧˋ ㄉㄧ˙",
+      reading: "ㄉㄧˋ ˙ㄉㄧ",
       french: "Petit frère",
       english: "Younger brother",
       example: {
@@ -288,7 +288,7 @@ export const unit45: CourseUnit = {
     {
       term: "妹妹",
       romanization: "mèimei",
-      reading: "ㄇㄟˋ ㄇㄟ˙",
+      reading: "ㄇㄟˋ ˙ㄇㄟ",
       french: "Petite sœur",
       english: "Younger sister",
       example: {
@@ -300,7 +300,7 @@ export const unit45: CourseUnit = {
     {
       term: "兒子",
       romanization: "érzi",
-      reading: "ㄦˊ ㄗ˙",
+      reading: "ㄦˊ ˙ㄗ",
       french: "Fils",
       english: "Son",
       example: {
@@ -329,14 +329,14 @@ export const unit45: CourseUnit = {
       english: "Husband / Mr.",
       example: {
         sentence: "我先生是法國人。",
-        romanization: "wǒ xiānshēng shì fàguó rén.",
+        romanization: "wǒ xiānshēng shì fǎguó rén.",
         translation: "Mon mari est français.",
       },
     },
     {
       term: "太太",
       romanization: "tàitai",
-      reading: "ㄊㄞˋ ㄊㄞ˙",
+      reading: "ㄊㄞˋ ˙ㄊㄞ",
       french: "Épouse, madame",
       english: "Wife / Mrs.",
       example: {

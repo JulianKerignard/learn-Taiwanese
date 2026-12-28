@@ -161,7 +161,7 @@ export const unit37: CourseUnit = {
       english: "Noodle dishes (category)",
       example: {
         sentence: "麵類最便宜的是陽春麵。",
-        romanization: "miàn lèi zuì piányi de shì yángchūnmiàn.",
+        romanization: "miàn lèi zuì piányí de shì yángchūnmiàn.",
         translation:
           "Le moins cher dans les nouilles, ce sont les nouilles simples.",
       },

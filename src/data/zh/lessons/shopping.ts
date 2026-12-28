@@ -66,13 +66,13 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Au comptoir, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer. 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, vous avez un numéro fiscal d'entreprise ? Réponds 不用 bùyòng si tu es un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo, oui) soit 不用 (bùyòng, non merci). Ces deux mots suffisent à la caisse.",
+          "Au comptoir, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer. 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, vous avez un numéro fiscal d'entreprise ? Réponds 不用 búyòng si tu es un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo, oui) soit 不用 (búyòng, non merci). Ces deux mots suffisent à la caisse.",
       },
       {
         type: "example",
         content: "Répondre aux questions au comptoir",
         native: "好，幫我加熱。不用袋子，謝謝。",
-        romanization: "Hǎo, bāng wǒ jiārè. Bùyòng dàizi, xièxiè.",
+        romanization: "Hǎo, bāng wǒ jiārè. Búyòng dàizi, xièxiè.",
         translation: "Oui, réchauffez-le. Pas besoin de sac, merci.",
       },
       {
@@ -128,13 +128,13 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Négocier poliment",
         native: "太貴了！可以便宜一點嗎？",
-        romanization: "Tài guì le! Kěyǐ piányi yìdiǎn ma?",
+        romanization: "Tài guì le! Kěyǐ piányí yìdiǎn ma?",
         translation: "C'est trop cher ! Pouvez-vous baisser un peu le prix ?",
       },
       {
         type: "text",
         content:
-          "La technique de négociation taïwanaise est plus douce qu'en Asie du Sud-Est. On ne crie pas, on ne s'offusque pas, on ne fait pas semblant de partir (enfin, rarement). Le processus classique : demande le prix (多少錢？), réagis avec un 太貴了 (trop cher), demande une réduction (可以便宜一點嗎？), le vendeur propose un nouveau prix, tu peux contre-proposer une fois. Objectif réaliste : obtenir 10 à 20% de réduction. Si le vendeur dit fermement 不行 (bùxíng, non, impossible) ou 已經很便宜了 (yǐjīng hěn piányi le, c'est déjà très bon marché), arrête de négocier. Insister serait impoli. Si tu achètes plusieurs articles, tu as plus de marge : 買多一點可以算便宜嗎？(mǎi duō yìdiǎn kěyǐ suàn piányi ma, si j'en prends plus, c'est moins cher ?).",
+          "La technique de négociation taïwanaise est plus douce qu'en Asie du Sud-Est. On ne crie pas, on ne s'offusque pas, on ne fait pas semblant de partir (enfin, rarement). Le processus classique : demande le prix (多少錢？), réagis avec un 太貴了 (trop cher), demande une réduction (可以便宜一點嗎？), le vendeur propose un nouveau prix, tu peux contre-proposer une fois. Objectif réaliste : obtenir 10 à 20% de réduction. Si le vendeur dit fermement 不行 (bùxíng, non, impossible) ou 已經很便宜了 (yǐjīng hěn piányí le, c'est déjà très bon marché), arrête de négocier. Insister serait impoli. Si tu achètes plusieurs articles, tu as plus de marge : 買多一點可以算便宜嗎？(mǎi duō yìdiǎn kěyǐ suàn piányí ma, si j'en prends plus, c'est moins cher ?).",
       },
       {
         type: "text",
@@ -224,19 +224,19 @@ const shoppingLesson: Lesson = {
     {
       term: "太貴了",
       romanization: "tài guì le",
-      reading: "ㄊㄞˋ ㄍㄨㄟˋ ㄌㄜ˙",
+      reading: "ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ",
       french: "Trop cher",
       english: "Too expensive",
     },
     {
       term: "便宜",
-      romanization: "piányi",
-      reading: "ㄆㄧㄢˊ ㄧˋ",
+      romanization: "piányí",
+      reading: "ㄆㄧㄢˊ ㄧˊ",
       french: "Pas cher, bon marché",
       english: "Cheap / Inexpensive",
       example: {
         sentence: "可以便宜一點嗎？",
-        romanization: "Kěyǐ piányi yìdiǎn ma?",
+        romanization: "Kěyǐ piányí yìdiǎn ma?",
         translation: "Pouvez-vous faire un peu moins cher ?",
       },
     },
@@ -250,7 +250,7 @@ const shoppingLesson: Lesson = {
     {
       term: "袋子",
       romanization: "dàizi",
-      reading: "ㄉㄞˋ ㄗ˙",
+      reading: "ㄉㄞˋ ˙ㄗ",
       french: "Sac",
       english: "Bag",
     },
@@ -327,15 +327,15 @@ const shoppingLesson: Lesson = {
     {
       native: "這個多少錢？",
       romanization: "Zhè ge duōshǎo qián?",
-      reading: "ㄓㄜˋ ㄍㄜˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
+      reading: "ㄓㄜˋ ˙ㄍㄜ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
       french: "Combien coûte celui-ci ?",
       english: "How much is this?",
     },
     {
       native: "太貴了，可以便宜一點嗎？",
-      romanization: "Tài guì le, kěyǐ piányi yìdiǎn ma?",
+      romanization: "Tài guì le, kěyǐ piányí yìdiǎn ma?",
       reading:
-        "ㄊㄞˋ ㄍㄨㄟˋ ㄌㄜ˙ ㄎㄜˇ ㄧˇ ㄆㄧㄢˊ ㄧˋ ㄧˋ ㄉㄧㄢˇ ㄇㄚ˙",
+        "ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ ㄎㄜˇ ㄧˇ ㄆㄧㄢˊ ㄧˊ ㄧˋ ㄉㄧㄢˇ ˙ㄇㄚ",
       french: "C'est trop cher, pouvez-vous faire un prix ?",
       english: "It's too expensive, can you give a discount?",
       context:
@@ -344,21 +344,21 @@ const shoppingLesson: Lesson = {
     {
       native: "有沒有別的顏色？",
       romanization: "Yǒu méiyǒu bié de yánsè?",
-      reading: "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄅㄧㄝˊ ㄉㄜ˙ ㄧㄢˊ ㄙㄜˋ",
+      reading: "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄅㄧㄝˊ ˙ㄉㄜ ㄧㄢˊ ㄙㄜˋ",
       french: "Avez-vous d'autres couleurs ?",
       english: "Do you have other colors?",
     },
     {
       native: "可以試穿嗎？",
       romanization: "Kěyǐ shìchuān ma?",
-      reading: "ㄎㄜˇ ㄧˇ ㄕˋ ㄔㄨㄢ ㄇㄚ˙",
+      reading: "ㄎㄜˇ ㄧˇ ㄕˋ ㄔㄨㄢ ˙ㄇㄚ",
       french: "Puis-je l'essayer ?",
       english: "Can I try it on?",
     },
     {
       native: "我只是看看。",
       romanization: "Wǒ zhǐ shì kànkan.",
-      reading: "ㄨㄛˇ ㄓˇ ㄕˋ ㄎㄢˋ ㄎㄢˋ",
+      reading: "ㄨㄛˇ ㄓˇ ㄕˋ ㄎㄢˋ ˙ㄎㄢ",
       french: "Je regarde juste.",
       english: "I'm just looking.",
       context:
@@ -375,14 +375,14 @@ const shoppingLesson: Lesson = {
     {
       native: "有沒有大一點的？",
       romanization: "Yǒu méiyǒu dà yìdiǎn de?",
-      reading: "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄉㄚˋ ㄧˋ ㄉㄧㄢˇ ㄉㄜ˙",
+      reading: "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄉㄚˋ ㄧˋ ㄉㄧㄢˇ ˙ㄉㄜ",
       french: "Avez-vous une taille plus grande ?",
       english: "Do you have a bigger one?",
     },
     {
       native: "我要買這個，謝謝。",
       romanization: "Wǒ yào mǎi zhè ge, xiè xiè.",
-      reading: "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄓㄜˋ ㄍㄜˋ ㄒㄧㄝˋ ㄒㄧㄝˋ",
+      reading: "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄓㄜˋ ˙ㄍㄜ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Je vais acheter celui-ci, merci.",
       english: "I'll buy this one, thank you.",
     },
@@ -411,7 +411,7 @@ const shoppingLesson: Lesson = {
     {
       id: "shopping-q3",
       type: "reading-to-term",
-      question: "piányi",
+      question: "piányí",
       correctAnswer: "便宜",
       options: ["方便", "便宜", "隨便", "便利"],
     },

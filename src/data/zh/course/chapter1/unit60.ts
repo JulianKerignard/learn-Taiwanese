@@ -34,7 +34,7 @@ export const unit60: CourseUnit = {
           romanization: "kuài, màn",
           translation: "Rapide, lent",
           content:
-            "快 (kuài) et 慢 (màn) s'entendent partout à Taïwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn man lái, prenez votre temps / doucement). 慢慢來 est une expression très taïwanaise qui reflète une attitude détendue.",
+            "快 (kuài) et 慢 (màn) s'entendent partout à Taïwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn màn lái, prenez votre temps / doucement). 慢慢來 est une expression très taïwanaise qui reflète une attitude détendue.",
         },
         {
           type: "example",
@@ -55,10 +55,10 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "貴、便宜",
-          romanization: "guì, piányi",
+          romanization: "guì, piányí",
           translation: "Cher, bon marché",
           content:
-            "Ces deux adjectifs servent dès que tu fais des achats. Au marché de nuit, tu peux demander 太貴了！(tài guì le, c'est trop cher !) pour négocier. 便宜 (piányi) est un mot de deux syllabes : attention à la prononciation, le deuxième caractère se lit « yi » au ton neutre. 便宜一點 (un peu moins cher) est la phrase pour négocier.",
+            "Ces deux adjectifs servent dès que tu fais des achats. Au marché de nuit, tu peux demander 太貴了！(tài guì le, c'est trop cher !) pour négocier. 便宜 (piányí) se dit avec deux tons montants à Taïwan ; tu entendras aussi piányi, avec un ton neutre, dans la bouche des Pékinois. 便宜一點 (un peu moins cher) est la phrase pour négocier.",
         },
         {
           type: "example",
@@ -111,7 +111,7 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "台北的東西比台南貴。",
-          romanization: "táiběi de dōngxi bǐ táinán guì.",
+          romanization: "táiběi de dōngxī bǐ táinán guì.",
           translation: "Les choses à Taipei sont plus chères qu'à Tainan.",
           content:
             "Voici un autre exemple de comparaison avec 比. Les Taïwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation.",
@@ -119,7 +119,7 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "這個比那個便宜多了。",
-          romanization: "zhège bǐ nàge piányi duō le.",
+          romanization: "zhège bǐ nàge piányí duō le.",
           translation: "Celui-ci est beaucoup moins cher que celui-là.",
           content:
             "Pour accentuer la différence dans une comparaison, on ajoute 多了 (duō le, beaucoup plus) ou 一點 (yìdiǎn, un peu) après l'adjectif : A 比 B 貴多了 (A est bien plus cher que B), A 比 B 貴一點 (A est un peu plus cher que B).",
@@ -206,14 +206,14 @@ export const unit60: CourseUnit = {
       {
         speaker: "小明",
         native: "那法國的東西貴不貴？",
-        romanization: "nà fǎguó de dōngxi guì bú guì?",
+        romanization: "nà fǎguó de dōngxī guì bú guì?",
         french: "Et les choses en France, c'est cher ?",
         note: "貴不貴 est la forme A-不-A pour poser une question.",
       },
       {
         speaker: "Sophie",
         native: "比台灣貴多了！台灣的吃的很便宜，而且很好吃。",
-        romanization: "bǐ táiwān guì duō le! táiwān de chī de hěn piányi, érqiě hěn hǎochī.",
+        romanization: "bǐ táiwān guì duō le! táiwān de chī de hěn piányí, érqiě hěn hǎochī.",
         french:
           "C'est bien plus cher qu'à Taïwan ! La nourriture à Taïwan est bon marché, et en plus c'est délicieux.",
         note: "而且 (érqiě) = de plus, et en plus.",
@@ -378,7 +378,7 @@ export const unit60: CourseUnit = {
       english: "Cheap / Inexpensive",
       example: {
         sentence: "夜市的東西很便宜。",
-        romanization: "yèshì de dōngxi hěn piányi.",
+        romanization: "yèshì de dōngxī hěn piányí.",
         translation: "Les choses au marché de nuit sont bon marché.",
       },
     },

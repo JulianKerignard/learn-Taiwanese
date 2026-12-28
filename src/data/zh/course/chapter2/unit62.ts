@@ -194,7 +194,7 @@ export const unit62: CourseUnit = {
       {
         speaker: "小美",
         native: "對啊，而且這個星期可能有颱風。",
-        romanization: "duì a, érqiě zhège xīngqī kěnéng yǒu táifēng.",
+        romanization: "duì a, érqiě zhège xīngqí kěnéng yǒu táifēng.",
         french: "Oui, et en plus cette semaine il y a peut-être un typhon.",
         note: "可能 (kěnéng) = peut-être, probablement.",
       },
@@ -427,7 +427,7 @@ export const unit62: CourseUnit = {
       correctAnswer: "會",
       options: ["會", "在", "很", "了"],
       optionsHint: ["huì", "zài", "hěn", "le"],
-      optionsReading: ["ㄏㄨㄟˋ", "ㄗㄞˋ", "ㄏㄣˇ", "ㄌㄜ˙"],
+      optionsReading: ["ㄏㄨㄟˋ", "ㄗㄞˋ", "ㄏㄣˇ", "˙ㄌㄜ"],
       hint: "Quel mot exprime une prédiction future ?",
     },
     {

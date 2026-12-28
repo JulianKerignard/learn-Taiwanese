@@ -31,10 +31,10 @@ export const unit63: CourseUnit = {
         {
           type: "example",
           native: "鼻子、嘴巴、耳朵",
-          romanization: "bízi, zuǐba, ěrduǒ",
+          romanization: "bízi, zuǐba, ěrduo",
           translation: "Nez, bouche, oreilles",
           content:
-            "Ces trois mots désignent les organes sensoriels du visage. 鼻子 (bízi, nez), 嘴巴 (zuǐba, bouche) et 耳朵 (ěrduǒ, oreilles). Remarque que ces mots prennent tous un suffixe léger (子, 巴, 朵) qui est caractéristique du chinois parlé. Sans ces suffixes, les caractères seuls (鼻, 嘴, 耳) sont plus littéraires.",
+            "Ces trois mots désignent les organes sensoriels du visage. 鼻子 (bízi, nez), 嘴巴 (zuǐba, bouche) et 耳朵 (ěrduo, oreilles). Remarque que ces mots prennent tous un suffixe léger (子, 巴, 朵) qui est caractéristique du chinois parlé. Sans ces suffixes, les caractères seuls (鼻, 嘴, 耳) sont plus littéraires.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Chez le médecin à Taïwan, tu entendras souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Réponds simplement : 我的 + partie du corps + 痛/不舒服.",
+            "Chez le médecin à Taïwan, tu entendras souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfu? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Réponds simplement : 我的 + partie du corps + 痛/不舒服.",
         },
       ],
     },
@@ -167,14 +167,14 @@ export const unit63: CourseUnit = {
       {
         speaker: "醫生",
         native: "你好，你哪裡不舒服？",
-        romanization: "nǐ hǎo, nǐ nǎlǐ bù shūfú?",
+        romanization: "nǐ hǎo, nǐ nǎlǐ bù shūfu?",
         french: "Bonjour, qu'est-ce qui ne va pas ?",
         note: "哪裡不舒服 est la question standard du médecin.",
       },
       {
         speaker: "Sophie",
         native: "醫生你好。我的頭很痛，肚子也不舒服。",
-        romanization: "yīshēng nǐ hǎo. wǒ de tóu hěn tòng, dùzi yě bù shūfú.",
+        romanization: "yīshēng nǐ hǎo. wǒ de tóu hěn tòng, dùzi yě bù shūfu.",
         french:
           "Bonjour docteur. J'ai très mal à la tête, et mon ventre ne va pas bien non plus.",
         note: "也 (yě) = aussi, non plus.",
@@ -196,7 +196,7 @@ export const unit63: CourseUnit = {
       {
         speaker: "醫生",
         native: "我看看。張開嘴巴，我看一下喉嚨。",
-        romanization: "wǒ kànkàn. zhāngkāi zuǐba, wǒ kàn yíxià hóulóng.",
+        romanization: "wǒ kànkan. zhāngkāi zuǐba, wǒ kàn yíxià hóulóng.",
         french:
           "Voyons voir. Ouvrez la bouche, je vais regarder votre gorge.",
         note: "張開 (zhāngkāi) = ouvrir (la bouche).",
@@ -273,7 +273,7 @@ export const unit63: CourseUnit = {
     {
       term: "鼻子",
       romanization: "bízi",
-      reading: "ㄅㄧˊ ㄗ˙",
+      reading: "ㄅㄧˊ ˙ㄗ",
       french: "Nez",
       english: "Nose",
       example: {
@@ -285,7 +285,7 @@ export const unit63: CourseUnit = {
     {
       term: "嘴巴",
       romanization: "zuǐba",
-      reading: "ㄗㄨㄟˇ ㄅㄚ˙",
+      reading: "ㄗㄨㄟˇ ˙ㄅㄚ",
       french: "Bouche",
       english: "Mouth",
       example: {
@@ -296,13 +296,13 @@ export const unit63: CourseUnit = {
     },
     {
       term: "耳朵",
-      romanization: "ěrduǒ",
-      reading: "ㄦˇ ㄉㄨㄛˇ",
+      romanization: "ěrduo",
+      reading: "ㄦˇ ˙ㄉㄨㄛ",
       french: "Oreilles",
       english: "Ears",
       example: {
         sentence: "用耳朵聽。",
-        romanization: "yòng ěrduǒ tīng.",
+        romanization: "yòng ěrduo tīng.",
         translation: "Écouter avec les oreilles.",
       },
     },
@@ -333,7 +333,7 @@ export const unit63: CourseUnit = {
     {
       term: "肚子",
       romanization: "dùzi",
-      reading: "ㄉㄨˋ ㄗ˙",
+      reading: "ㄉㄨˋ ˙ㄗ",
       french: "Ventre",
       english: "Belly / Stomach",
       example: {
@@ -393,7 +393,7 @@ export const unit63: CourseUnit = {
     {
       term: "脖子",
       romanization: "bózi",
-      reading: "ㄅㄛˊ ㄗ˙",
+      reading: "ㄅㄛˊ ˙ㄗ",
       french: "Cou",
       english: "Neck",
       example: {

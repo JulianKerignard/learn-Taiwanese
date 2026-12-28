@@ -497,7 +497,7 @@ export const unit01: CourseUnit = {
     {
       term: "的",
       romanization: "de",
-      reading: "ㄉㄜ˙",
+      reading: "˙ㄉㄜ",
       french: "De (particule possessive)",
       english: "Possessive particle",
       example: {
@@ -621,7 +621,7 @@ export const unit01: CourseUnit = {
       correctAnswer: "不",
       options: ["不", "是", "嗎", "好"],
       optionsHint: ["bù", "shì", "ma", "hǎo"],
-      optionsReading: ["ㄅㄨˋ", "ㄕˋ", "ㄇㄚ", "ㄏㄠˇ"],
+      optionsReading: ["ㄅㄨˋ", "ㄕˋ", "˙ㄇㄚ", "ㄏㄠˇ"],
       hint: "Quel mot exprime la négation ?",
     },
     {
@@ -653,7 +653,7 @@ export const unit01: CourseUnit = {
         "nǐ shì Fǎguó rén bù?",
         "shì nǐ Fǎguó rén ma?",
       ],
-      optionsReading: ["ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ㄇㄚ?", "ㄇㄚ ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ?", "ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ㄅㄨˋ?", "ㄕˋ ㄋㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ㄇㄚ?"],
+      optionsReading: ["ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ˙ㄇㄚ?", "˙ㄇㄚ ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ?", "ㄋㄧˇ ㄕˋ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ㄅㄨˋ?", "ㄕˋ ㄋㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄖㄣˊ ˙ㄇㄚ?"],
       hint: "nǐ shì Fǎguó rén",
     },
   ],

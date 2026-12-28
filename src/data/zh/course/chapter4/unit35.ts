@@ -79,7 +79,7 @@ export const unit35: CourseUnit = {
           native:
             "今天和朋友一起去了淡水！天氣很好，我們先吃了阿給，然後去了漁人碼頭看夕陽。超漂亮的！🌅 #淡水 #台灣生活 #好開心",
           romanization:
-            "jīntiān hé péngyǒu yìqǐ qù le Dànshuǐ! tiānqì hěn hǎo, wǒmen xiān chī le āgěi, ránhòu qù le Yúrén Mǎtóu kàn xīyáng. chāo piàoliang de! #Dànshuǐ #Táiwān shēnghuó #hǎo kāixīn",
+            "jīntiān hé péngyǒu yìqǐ qù le Dànshuǐ! tiānqì hěn hǎo, wǒmen xiān chī le āgěi, ránhòu qù le Yúrén Mǎtóu kàn xìyáng. chāo piàoliang de! #Dànshuǐ #Táiwān shēnghuó #hǎo kāixīn",
           translation:
             "Aujourd'hui je suis allé à Tamsui avec des amis ! Il faisait beau, on a d'abord mangé de l'agei, puis on est allés au Fisherman's Wharf voir le coucher de soleil. Trop beau ! 🌅 #Tamsui #VieATaiwan #TropContent",
           content:
@@ -106,7 +106,7 @@ export const unit35: CourseUnit = {
           native:
             "王經理您好，\n我今天身體不舒服，可能感冒了。我想請一天假，明天應該可以上班。今天的報告我已經寫完了，放在您的桌上。\n謝謝，\n小林",
           romanization:
-            "Wáng jīnglǐ nín hǎo,\nwǒ jīntiān shēntǐ bù shūfu, kěnéng gǎnmào le. wǒ xiǎng qǐng yì tiān jià, míngtiān yīnggāi kěyǐ shàngbān. jīntiān de bàogào wǒ yǐjīng xiě wán le, fàng zài nín de zhuō shàng.\nxièxie,\nXiǎo Lín",
+            "Wáng jīnglǐ nín hǎo,\nwǒ jīntiān shēntǐ bù shūfu, kěnéng gǎnmào le. wǒ xiǎng qǐng yì tiān jià, míngtiān yīnggāi kěyǐ shàngbān. jīntiān de bàogào wǒ yǐjīng xiě wán le, fàng zài nín de zhuō shàng.\nxièxiè,\nXiǎo Lín",
           translation:
             "Bonjour Manager Wang,\nJe ne me sens pas bien aujourd'hui, j'ai probablement un rhume. Je voudrais prendre un jour de congé, demain je devrais pouvoir venir travailler. Le rapport d'aujourd'hui est déjà terminé, il est sur votre bureau.\nMerci,\nXiao Lin",
           content:
@@ -166,13 +166,13 @@ export const unit35: CourseUnit = {
     },
     {
       term: "夕陽",
-      romanization: "xīyáng",
-      reading: "ㄒㄧ ㄧㄤˊ",
+      romanization: "xìyáng",
+      reading: "ㄒㄧˋ ㄧㄤˊ",
       french: "Coucher de soleil",
       english: "Sunset",
       example: {
         sentence: "淡水的夕陽很漂亮。",
-        romanization: "Dànshuǐ de xīyáng hěn piàoliang.",
+        romanization: "Dànshuǐ de xìyáng hěn piàoliang.",
         translation: "Le coucher de soleil à Tamsui est très beau.",
       },
     },

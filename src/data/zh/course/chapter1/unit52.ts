@@ -178,7 +178,7 @@ export const unit52: CourseUnit = {
       {
         speaker: "Sophie",
         native: "我想買一件衣服。有沒有紅色的？",
-        romanization: "wǒ xiǎng mǎi yì jiàn yīfú. yǒu méiyǒu hóngsè de?",
+        romanization: "wǒ xiǎng mǎi yí jiàn yīfú. yǒu méiyǒu hóngsè de?",
         french: "Je voudrais acheter un vêtement. Avez-vous du rouge ?",
         note: "件 est le classificateur pour les vêtements.",
       },

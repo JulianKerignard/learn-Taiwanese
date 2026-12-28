@@ -191,7 +191,7 @@ export const unit72: CourseUnit = {
       {
         speaker: "Julian",
         native: "看到了！謝謝。他們的菜單我看不懂。",
-        romanization: "kàn dào le! xièxie. tāmen de càidān wǒ kàn bù dǒng.",
+        romanization: "kàn dào le! xièxiè. tāmen de càidān wǒ kàn bù dǒng.",
         french: "Je la vois ! Merci. Leur menu, je ne le comprends pas.",
       },
       {
@@ -434,9 +434,9 @@ export const unit72: CourseUnit = {
         "synonymes",
       ],
       optionsReading: [
-        "ㄓㄠˇ = chercher, ㄓㄠˇ ㄉㄠˋ = trouver",
-        "ㄓㄠˇ = trouver, ㄓㄠˇ ㄉㄠˋ = chercher longtemps",
-        "ㄓㄠˇ poli, ㄓㄠˇ ㄉㄠˋ familier",
+        "ㄓㄠˇ = chercher， ㄓㄠˇ ㄉㄠˋ = trouver",
+        "ㄓㄠˇ = trouver， ㄓㄠˇ ㄉㄠˋ = chercher longtemps",
+        "ㄓㄠˇ poli， ㄓㄠˇ ㄉㄠˋ familier",
         "synonymes",
       ],
     },
@@ -511,8 +511,8 @@ export const unit72: CourseUnit = {
         "pas de différence",
       ],
       optionsReading: [
-        "ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ = sens, ㄊㄧㄥ ㄅㄨˊ ㄉㄠˋ = son",
-        "ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ poli, ㄊㄧㄥ ㄅㄨˊ ㄉㄠˋ familier",
+        "ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ = sens， ㄊㄧㄥ ㄅㄨˊ ㄉㄠˋ = son",
+        "ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ poli， ㄊㄧㄥ ㄅㄨˊ ㄉㄠˋ familier",
         "ㄊㄧㄥ ㄅㄨˊ ㄉㄠˋ = sens, ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ = son",
         "pas de difference",
       ],
@@ -545,10 +545,10 @@ export const unit72: CourseUnit = {
         "yǎnchànghuì de piào mǎi dào bù.",
       ],
       optionsReading: [
-        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ㄉㄜ ㄆㄧㄠˋ ㄇㄞˇ ㄅㄨˊ ㄉㄠˋ。",
-        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ㄉㄜ ㄆㄧㄠˋ ㄅㄨˋ ㄇㄞˇ ㄉㄠˋ。",
-        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ㄉㄜ ㄆㄧㄠˋ ㄇㄟˊ ㄇㄞˇ ㄉㄠˋ。",
-        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ㄉㄜ ㄆㄧㄠˋ ㄇㄞˇ ㄉㄠˋ ㄅㄨˋ。",
+        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ˙ㄉㄜ ㄆㄧㄠˋ ㄇㄞˇ ㄅㄨˊ ㄉㄠˋ。",
+        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ˙ㄉㄜ ㄆㄧㄠˋ ㄅㄨˋ ㄇㄞˇ ㄉㄠˋ。",
+        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ˙ㄉㄜ ㄆㄧㄠˋ ㄇㄟˊ ㄇㄞˇ ㄉㄠˋ。",
+        "ㄧㄢˇ ㄔㄤˋ ㄏㄨㄟˋ ˙ㄉㄜ ㄆㄧㄠˋ ㄇㄞˇ ㄉㄠˋ ㄅㄨˋ。",
       ],
     },
   ],

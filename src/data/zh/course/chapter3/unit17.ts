@@ -200,7 +200,7 @@ export const unit17: CourseUnit = {
         {
           type: "example",
           native: "電費怎麼算？一度多少錢？",
-          romanization: "diànfèi zěnme suàn? yì dù duōshǎo qián?",
+          romanization: "diànfèi zěnme suàn? yí dù duōshǎo qián?",
           translation: "Comment est calculée l'électricité ? Combien le kilowatt-heure ?",
           content: "À demander si l'électricité n'est pas incluse. 度 = kWh en chinois.",
         },
@@ -304,7 +304,7 @@ export const unit17: CourseUnit = {
       english: "Balcony",
       example: {
         sentence: "陽台可以晾衣服。",
-        romanization: "yángtái kěyǐ liàng yīfu.",
+        romanization: "yángtái kěyǐ liàng yīfú.",
         translation: "On peut faire sécher le linge au balcon.",
       },
     },
@@ -395,7 +395,7 @@ export const unit17: CourseUnit = {
     {
       term: "鑰匙",
       romanization: "yàoshi",
-      reading: "ㄧㄠˋ ㄕ˙",
+      reading: "ㄧㄠˋ ˙ㄕ",
       french: "Clé",
       english: "Key",
       example: {
@@ -460,7 +460,7 @@ export const unit17: CourseUnit = {
       correctAnswer: "可以看房嗎？",
       options: ["可以看房嗎？", "有看房嗎？", "要看房嗎？", "想看房嗎？"],
       optionsHint: ["kěyǐ kàn fáng ma?", "yǒu kàn fáng ma?", "yào kàn fáng ma?", "xiǎng kàn fáng ma?"],
-      optionsReading: ["ㄎㄜˇ ㄧˇ ㄎㄢˋ ㄈㄤˊ ㄇㄚ?", "ㄧㄡˇ ㄎㄢˋ ㄈㄤˊ ㄇㄚ?", "ㄧㄠˋ ㄎㄢˋ ㄈㄤˊ ㄇㄚ?", "ㄒㄧㄤˇ ㄎㄢˋ ㄈㄤˊ ㄇㄚ?"],
+      optionsReading: ["ㄎㄜˇ ㄧˇ ㄎㄢˋ ㄈㄤˊ ˙ㄇㄚ?", "ㄧㄡˇ ㄎㄢˋ ㄈㄤˊ ˙ㄇㄚ?", "ㄧㄠˋ ㄎㄢˋ ㄈㄤˊ ˙ㄇㄚ?", "ㄒㄧㄤˇ ㄎㄢˋ ㄈㄤˊ ˙ㄇㄚ?"],
     },
     {
       id: "unit-17-ex3",

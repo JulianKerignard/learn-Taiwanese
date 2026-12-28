@@ -176,14 +176,14 @@ export const unit57: CourseUnit = {
       {
         speaker: "Wei",
         native: "下課了！你下一節課是什麼？",
-        romanization: "xiàkè le! nǐ xià yí jié kè shì shénme?",
+        romanization: "xiàkè le! nǐ xià yì jié kè shì shénme?",
         french: "C'est la pause ! Tu as quoi comme prochain cours ?",
         note: "節 (jié) est le classificateur pour les cours et les périodes. 下一節 = le prochain.",
       },
       {
         speaker: "Emma",
         native: "我下一節在教室上中文課。你呢？",
-        romanization: "wǒ xià yí jié zài jiàoshì shàng zhōngwén kè. nǐ ne?",
+        romanization: "wǒ xià yì jié zài jiàoshì shàng zhōngwén kè. nǐ ne?",
         french: "Mon prochain cours est le cours de chinois, en salle de classe. Et toi ?",
         note: "中文課 (zhōngwén kè) = cours de chinois.",
       },
@@ -303,7 +303,7 @@ export const unit57: CourseUnit = {
     {
       term: "桌子",
       romanization: "zhuōzi",
-      reading: "ㄓㄨㄛ ㄗˇ",
+      reading: "ㄓㄨㄛ ˙ㄗ",
       french: "Table, bureau",
       english: "Table / Desk",
       example: {
@@ -315,7 +315,7 @@ export const unit57: CourseUnit = {
     {
       term: "椅子",
       romanization: "yǐzi",
-      reading: "ㄧˇ ㄗˇ",
+      reading: "ㄧˇ ˙ㄗ",
       french: "Chaise",
       english: "Chair",
       example: {

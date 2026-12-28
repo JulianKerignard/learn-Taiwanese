@@ -195,7 +195,7 @@ export const unit75: CourseUnit = {
       {
         speaker: "Julian",
         native: "謝謝！今天被這些事搞得很累。",
-        romanization: "xièxie! jīntiān bèi zhèxiē shì gǎo de hěn lèi.",
+        romanization: "xièxiè! jīntiān bèi zhèxiē shì gǎo de hěn lèi.",
         french: "Merci ! Aujourd'hui, ces problèmes m'ont épuisé.",
       },
     ],
@@ -384,10 +384,10 @@ export const unit75: CourseUnit = {
         "māma bǎ wǒ chū qù.",
       ],
       optionsReading: [
-        "ㄇㄚ ㄇㄚ ㄅㄨˊ ㄖㄤˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
-        "ㄇㄚ ㄇㄚ ㄅㄨˊ ㄐㄧㄠˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
-        "ㄇㄚ ㄇㄚ ㄅㄟˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
-        "ㄇㄚ ㄇㄚ ㄅㄚˇ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
+        "ㄇㄚ ˙ㄇㄚ ㄅㄨˊ ㄖㄤˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
+        "ㄇㄚ ˙ㄇㄚ ㄅㄨˊ ㄐㄧㄠˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
+        "ㄇㄚ ˙ㄇㄚ ㄅㄟˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
+        "ㄇㄚ ˙ㄇㄚ ㄅㄚˇ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
       ],
     },
     {
@@ -466,10 +466,10 @@ export const unit75: CourseUnit = {
         "jiào = permettre, ràng = ordonner",
       ],
       optionsReading: [
-        "ㄖㄤˋ = doux, ㄐㄧㄠˋ = directif",
+        "ㄖㄤˋ = doux， ㄐㄧㄠˋ = directif",
         "synonymes",
-        "ㄖㄤˋ formel, ㄐㄧㄠˋ familier",
-        "ㄐㄧㄠˋ = permettre, ㄖㄤˋ = ordonner",
+        "ㄖㄤˋ formel， ㄐㄧㄠˋ familier",
+        "ㄐㄧㄠˋ = permettre， ㄖㄤˋ = ordonner",
       ],
     },
     {
@@ -500,10 +500,10 @@ export const unit75: CourseUnit = {
         "dàngāo bèi chī dìdi diào le.",
       ],
       optionsReading: [
-        "ㄉㄢˋ ㄍㄠ ㄅㄟˋ ㄉㄧˋ ㄉㄧ ㄔ ㄉㄧㄠˋ ㄌㄜ。",
-        "ㄉㄧˋ ㄉㄧ ㄅㄟˋ ㄉㄢˋ ㄍㄠ ㄔ ㄉㄧㄠˋ ㄌㄜ。",
-        "ㄉㄢˋ ㄍㄠ ㄅㄚˇ ㄉㄧˋ ㄉㄧ ㄔ ㄉㄧㄠˋ ㄌㄜ。",
-        "ㄉㄢˋ ㄍㄠ ㄅㄟˋ ㄔ ㄉㄧˋ ㄉㄧ ㄉㄧㄠˋ ㄌㄜ。",
+        "ㄉㄢˋ ㄍㄠ ㄅㄟˋ ㄉㄧˋ ˙ㄉㄧ ㄔ ㄉㄧㄠˋ ˙ㄌㄜ。",
+        "ㄉㄧˋ ˙ㄉㄧ ㄅㄟˋ ㄉㄢˋ ㄍㄠ ㄔ ㄉㄧㄠˋ ˙ㄌㄜ。",
+        "ㄉㄢˋ ㄍㄠ ㄅㄚˇ ㄉㄧˋ ˙ㄉㄧ ㄔ ㄉㄧㄠˋ ˙ㄌㄜ。",
+        "ㄉㄢˋ ㄍㄠ ㄅㄟˋ ㄔ ㄉㄧˋ ˙ㄉㄧ ㄉㄧㄠˋ ˙ㄌㄜ。",
       ],
     },
   ],

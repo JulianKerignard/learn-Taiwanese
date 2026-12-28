@@ -30,7 +30,7 @@ export const gradedTexts: GradedText[] = [
     sentences: [
       { native: "你好！", romanization: "Nǐ hǎo!", french: "Bonjour !" },
       { native: "我叫小明。", romanization: "Wǒ jiào Xiǎo Míng.", french: "Je m'appelle Xiao Ming." },
-      { native: "我是法國人。", romanization: "Wǒ shì Fàguó rén.", french: "Je suis français." },
+      { native: "我是法國人。", romanization: "Wǒ shì Fǎguó rén.", french: "Je suis français." },
       { native: "我住在台北。", romanization: "Wǒ zhù zài Táiběi.", french: "J'habite à Taipei." },
       { native: "我喜歡台灣。", romanization: "Wǒ xǐhuān Táiwān.", french: "J'aime Taïwan." },
       { native: "台灣很好！", romanization: "Táiwān hěn hǎo!", french: "Taïwan c'est très bien !" },
@@ -41,7 +41,7 @@ export const gradedTexts: GradedText[] = [
       { term: "我", romanization: "wǒ", reading: "ㄨㄛˇ", french: "je, moi", isNew: false },
       { term: "叫", romanization: "jiào", reading: "ㄐㄧㄠˋ", french: "s'appeler", isNew: true },
       { term: "是", romanization: "shì", reading: "ㄕˋ", french: "être", isNew: false },
-      { term: "法國", romanization: "Fàguó", reading: "ㄈㄚˇ ㄍㄨㄛˊ", french: "France", isNew: true },
+      { term: "法國", romanization: "Fǎguó", reading: "ㄈㄚˇ ㄍㄨㄛˊ", french: "France", isNew: true },
       { term: "人", romanization: "rén", reading: "ㄖㄣˊ", french: "personne", isNew: false },
       { term: "住", romanization: "zhù", reading: "ㄓㄨˋ", french: "habiter", isNew: true },
       { term: "在", romanization: "zài", reading: "ㄗㄞˋ", french: "à, dans", isNew: false },
@@ -78,7 +78,7 @@ export const gradedTexts: GradedText[] = [
       { term: "車", romanization: "chē", reading: "ㄔㄜ", french: "voiture, véhicule", isNew: true },
       { term: "也", romanization: "yě", reading: "ㄧㄝˇ", french: "aussi", isNew: true },
       { term: "捷運", romanization: "jiéyùn", reading: "ㄐㄧㄝˊ ㄩㄣˋ", french: "MRT (métro)", isNew: true },
-      { term: "漂亮", romanization: "piàoliang", reading: "ㄆㄧㄠˋ ㄌㄧㄤˋ", french: "beau, joli", isNew: true },
+      { term: "漂亮", romanization: "piàoliang", reading: "ㄆㄧㄠˋ ˙ㄌㄧㄤ", french: "beau, joli", isNew: true },
       { term: "這裡", romanization: "zhèlǐ", reading: "ㄓㄜˋ ㄌㄧˇ", french: "ici", isNew: true },
     ],
     culturalNote:
@@ -105,12 +105,12 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "我吃了臭豆腐和珍珠奶茶。",
-        romanization: "Wǒ chī le chòu dòufǔ hé zhēnzhū nǎichá.",
+        romanization: "Wǒ chī le chòu dòufu hé zhēnzhū nǎichá.",
         french: "J'ai mangé du tofu puant et du bubble tea.",
       },
       {
         native: "臭豆腐很好吃！",
-        romanization: "Chòu dòufǔ hěn hǎochī!",
+        romanization: "Chòu dòufu hěn hǎochī!",
         french: "Le tofu puant est délicieux !",
       },
       {
@@ -136,7 +136,7 @@ export const gradedTexts: GradedText[] = [
       { term: "夜市", romanization: "yèshì", reading: "ㄧㄝˋ ㄕˋ", french: "marché de nuit", isNew: true },
       { term: "好吃", romanization: "hǎochī", reading: "ㄏㄠˇ ㄔ", french: "délicieux", isNew: true },
       { term: "東西", romanization: "dōngxī", reading: "ㄉㄨㄥ ㄒㄧ", french: "chose", isNew: false },
-      { term: "臭豆腐", romanization: "chòu dòufǔ", reading: "ㄔㄡˋ ㄉㄡˋ ㄈㄨˇ", french: "tofu puant", isNew: true },
+      { term: "臭豆腐", romanization: "chòu dòufu", reading: "ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ", french: "tofu puant", isNew: true },
       { term: "珍珠奶茶", romanization: "zhēnzhū nǎichá", reading: "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ", french: "bubble tea", isNew: true },
       { term: "甜", romanization: "tián", reading: "ㄊㄧㄢˊ", french: "sucré", isNew: true },
       { term: "熱鬧", romanization: "rènào", reading: "ㄖㄜˋ ㄋㄠˋ", french: "animé, bruyant", isNew: true },
@@ -215,7 +215,7 @@ export const gradedTexts: GradedText[] = [
     sentences: [
       {
         native: "台灣是一個小島，但天氣變化很大。",
-        romanization: "Táiwān shì yí gè xiǎo dǎo, dàn tiānqì biànhuà hěn dà.",
+        romanization: "Táiwān shì yí ge xiǎo dǎo, dàn tiānqì biànhuà hěn dà.",
         french: "Taïwan est une petite île, mais la météo change beaucoup.",
       },
       {
@@ -240,7 +240,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "春天和秋天是最舒服的季節，不冷也不熱，很適合出去玩。",
-        romanization: "Chūntiān hé qiūtiān shì zuì shūfú de jìjié, bù lěng yě bù rè, hěn shìhé chūqù wán.",
+        romanization: "Chūntiān hé qiūtiān shì zuì shūfu de jìjié, bù lěng yě bú rè, hěn shìhé chūqù wán.",
         french: "Le printemps et l'automne sont les saisons les plus agréables, ni froid ni chaud, idéales pour sortir.",
       },
     ],
@@ -263,7 +263,7 @@ export const gradedTexts: GradedText[] = [
       { term: "出門", romanization: "chūmén", reading: "ㄔㄨ ㄇㄣˊ", french: "sortir de chez soi", isNew: true },
       { term: "春天", romanization: "chūntiān", reading: "ㄔㄨㄣ ㄊㄧㄢ", french: "printemps", isNew: false },
       { term: "秋天", romanization: "qiūtiān", reading: "ㄑㄧㄡ ㄊㄧㄢ", french: "automne", isNew: false },
-      { term: "舒服", romanization: "shūfú", reading: "ㄕㄨ ㄈㄨˊ", french: "confortable, agréable", isNew: true },
+      { term: "舒服", romanization: "shūfu", reading: "ㄕㄨ ˙ㄈㄨ", french: "confortable, agréable", isNew: true },
       { term: "季節", romanization: "jìjié", reading: "ㄐㄧˋ ㄐㄧㄝˊ", french: "saison", isNew: true },
       { term: "適合", romanization: "shìhé", reading: "ㄕˋ ㄏㄜˊ", french: "convenir, être adapté", isNew: true },
     ],
@@ -279,12 +279,12 @@ export const gradedTexts: GradedText[] = [
     sentences: [
       {
         native: "我有一個台灣朋友，他叫阿凱。",
-        romanization: "Wǒ yǒu yí gè Táiwān péngyǒu, tā jiào Ā Kǎi.",
+        romanization: "Wǒ yǒu yí ge Táiwān péngyǒu, tā jiào Ā Kǎi.",
         french: "J'ai un ami taïwanais, il s'appelle A-Kai.",
       },
       {
         native: "我們是在語言交換的時候認識的。",
-        romanization: "Wǒmen shì zài yǔyán jiāohuàn de shíhòu rènshí de.",
+        romanization: "Wǒmen shì zài yǔyán jiāohuàn de shíhòu rènshì de.",
         french: "Nous nous sommes rencontrés lors d'un échange linguistique.",
       },
       {
@@ -294,7 +294,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "每個星期我們會一起吃飯。",
-        romanization: "Měi gè xīngqī wǒmen huì yìqǐ chīfàn.",
+        romanization: "Měi ge xīngqí wǒmen huì yìqǐ chīfàn.",
         french: "Chaque semaine nous mangeons ensemble.",
       },
       {
@@ -304,7 +304,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "上個月他帶我去九份玩，那裡很漂亮。",
-        romanization: "Shàng gè yuè tā dài wǒ qù Jiǔfèn wán, nàlǐ hěn piàoliang.",
+        romanization: "Shàng ge yuè tā dài wǒ qù Jiǔfèn wán, nàlǐ hěn piàoliang.",
         french: "Le mois dernier il m'a emmené visiter Jiufen, c'est très joli là-bas.",
       },
       {
@@ -314,28 +314,28 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "我覺得他說得對，台灣人真的很友善。",
-        romanization: "Wǒ juédé tā shuō de duì, Táiwān rén zhēn de hěn yǒushàn.",
+        romanization: "Wǒ juéde tā shuō de duì, Táiwān rén zhēn de hěn yǒushàn.",
         french: "Je pense qu'il a raison, les Taïwanais sont vraiment amicaux.",
       },
     ],
     vocabulary: [
       { term: "語言", romanization: "yǔyán", reading: "ㄩˇ ㄧㄢˊ", french: "langue, langage", isNew: true },
       { term: "交換", romanization: "jiāohuàn", reading: "ㄐㄧㄠ ㄏㄨㄢˋ", french: "échanger", isNew: true },
-      { term: "認識", romanization: "rènshí", reading: "ㄖㄣˋ ㄕˋ", french: "connaître, rencontrer", isNew: true },
+      { term: "認識", romanization: "rènshì", reading: "ㄖㄣˋ ㄕˋ", french: "connaître, rencontrer", isNew: true },
       { term: "教", romanization: "jiāo", reading: "ㄐㄧㄠ", french: "enseigner", isNew: true },
       { term: "中文", romanization: "Zhōngwén", reading: "ㄓㄨㄥ ㄨㄣˊ", french: "chinois (langue)", isNew: false },
       { term: "法文", romanization: "Fǎwén", reading: "ㄈㄚˇ ㄨㄣˊ", french: "français (langue)", isNew: true },
-      { term: "星期", romanization: "xīngqī", reading: "ㄒㄧㄥ ㄑㄧ", french: "semaine", isNew: false },
+      { term: "星期", romanization: "xīngqí", reading: "ㄒㄧㄥ ㄑㄧˊ", french: "semaine", isNew: false },
       { term: "吃飯", romanization: "chīfàn", reading: "ㄔ ㄈㄢˋ", french: "manger (un repas)", isNew: false },
       { term: "帶", romanization: "dài", reading: "ㄉㄞˋ", french: "emmener, amener", isNew: true },
       { term: "小吃", romanization: "xiǎochī", reading: "ㄒㄧㄠˇ ㄔ", french: "snack, en-cas", isNew: true },
-      { term: "上個月", romanization: "shàng gè yuè", reading: "ㄕㄤˋ ㄍㄜˋ ㄩㄝˋ", french: "le mois dernier", isNew: true },
+      { term: "上個月", romanization: "shàng ge yuè", reading: "ㄕㄤˋ ˙ㄍㄜ ㄩㄝˋ", french: "le mois dernier", isNew: true },
       { term: "九份", romanization: "Jiǔfèn", reading: "ㄐㄧㄡˇ ㄈㄣˋ", french: "Jiufen (village)", isNew: true },
       { term: "玩", romanization: "wán", reading: "ㄨㄢˊ", french: "s'amuser, visiter", isNew: false },
       { term: "熱情", romanization: "rèqíng", reading: "ㄖㄜˋ ㄑㄧㄥˊ", french: "chaleureux", isNew: true },
       { term: "交朋友", romanization: "jiāo péngyǒu", reading: "ㄐㄧㄠ ㄆㄥˊ ㄧㄡˇ", french: "se faire des amis", isNew: true },
-      { term: "覺得", romanization: "juédé", reading: "ㄐㄩㄝˊ ㄉㄜˊ", french: "penser, trouver que", isNew: true },
-      { term: "真的", romanization: "zhēn de", reading: "ㄓㄣ ㄉㄜ˙", french: "vraiment", isNew: true },
+      { term: "覺得", romanization: "juéde", reading: "ㄐㄩㄝˊ ˙ㄉㄜ", french: "penser, trouver que", isNew: true },
+      { term: "真的", romanization: "zhēn de", reading: "ㄓㄣ ˙ㄉㄜ", french: "vraiment", isNew: true },
       { term: "友善", romanization: "yǒushàn", reading: "ㄧㄡˇ ㄕㄢˋ", french: "amical, bienveillant", isNew: true },
     ],
     culturalNote:
@@ -359,7 +359,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "我想買一個飯糰和一杯咖啡。",
-        romanization: "Wǒ xiǎng mǎi yí gè fàntuán hé yì bēi kāfēi.",
+        romanization: "Wǒ xiǎng mǎi yí ge fàntuán hé yì bēi kāfēi.",
         french: "Je voudrais acheter un onigiri et un café.",
       },
       {
@@ -386,7 +386,7 @@ export const gradedTexts: GradedText[] = [
       { term: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "café", isNew: true },
       { term: "塊", romanization: "kuài", reading: "ㄎㄨㄞˋ", french: "dollar (Taïwan)", isNew: true },
       { term: "付錢", romanization: "fù qián", reading: "ㄈㄨˋ ㄑㄧㄢˊ", french: "payer", isNew: true },
-      { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ㄇㄜ˙", french: "quoi, que", isNew: true },
+      { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ˙ㄇㄜ", french: "quoi, que", isNew: true },
     ],
     culturalNote:
       "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), une densité parmi les plus fortes au monde. Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
@@ -407,7 +407,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "星期六早上我們想去爬山，我們要去陽明山。",
-        romanization: "Xīngqīliù zǎoshàng wǒmen xiǎng qù páshān, wǒmen yào qù Yángmíngshān.",
+        romanization: "Xīngqíliù zǎoshàng wǒmen xiǎng qù páshān, wǒmen yào qù Yángmíngshān.",
         french: "Samedi matin nous voulons aller faire de la randonnée, nous irons à Yangmingshan.",
       },
       {
@@ -422,7 +422,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "星期天比較輕鬆，我們可能在家休息，或者去咖啡廳聊天。",
-        romanization: "Xīngqītiān bǐjiào qīngsōng, wǒmen kěnéng zài jiā xiūxí, huòzhě qù kāfēitīng liáotiān.",
+        romanization: "Xīngqítiān bǐjiào qīngsōng, wǒmen kěnéng zài jiā xiūxí, huòzhě qù kāfēitīng liáotiān.",
         french: "Dimanche sera plus détendu, nous resterons peut-être à la maison, ou irons discuter dans un café.",
       },
       {
@@ -462,17 +462,17 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "公寓不大，但是很舒服。",
-        romanization: "Gōngyù bú dà, dànshì hěn shūfú.",
+        romanization: "Gōngyù bú dà, dànshì hěn shūfu.",
         french: "L'appartement n'est pas grand, mais il est confortable.",
       },
       {
         native: "有一個客廳、一間臥室、一個廚房和一間浴室。",
-        romanization: "Yǒu yí gè kètīng, yì jiān wòshì, yí gè chúfáng hé yì jiān yùshì.",
+        romanization: "Yǒu yí ge kètīng, yì jiān wòshì, yí ge chúfáng hé yì jiān yùshì.",
         french: "Il y a un salon, une chambre, une cuisine et une salle de bain.",
       },
       {
         native: "房租每個月一萬五千塊。",
-        romanization: "Fángzū měi gè yuè yí wàn wǔqiān kuài.",
+        romanization: "Fángzū měi ge yuè yí wàn wǔqiān kuài.",
         french: "Le loyer est de 15 000 dollars par mois.",
       },
       {
@@ -517,7 +517,7 @@ export const gradedTexts: GradedText[] = [
     sentences: [
       {
         native: "台灣有很多傳統節日，每個節日都有特別的習俗。",
-        romanization: "Táiwān yǒu hěn duō chuántǒng jiérì, měi gè jiérì dōu yǒu tèbié de xísú.",
+        romanization: "Táiwān yǒu hěn duō chuántǒng jiérì, měi ge jiérì dōu yǒu tèbié de xísú.",
         french: "Taïwan a beaucoup de fêtes traditionnelles, chaque fête a ses coutumes particulières.",
       },
       {
@@ -565,7 +565,7 @@ export const gradedTexts: GradedText[] = [
       { term: "團圓", romanization: "tuányuán", reading: "ㄊㄨㄢˊ ㄩㄢˊ", french: "réunion de famille", isNew: true },
       { term: "紅包", romanization: "hóngbāo", reading: "ㄏㄨㄥˊ ㄅㄠ", french: "enveloppe rouge", isNew: true },
       { term: "端午節", romanization: "Duānwǔjié", reading: "ㄉㄨㄢ ㄨˇ ㄐㄧㄝˊ", french: "fête des bateaux-dragons", isNew: true },
-      { term: "粽子", romanization: "zòngzi", reading: "ㄗㄨㄥˋ ㄗ˙", french: "zongzi (boulette de riz)", isNew: true },
+      { term: "粽子", romanization: "zòngzi", reading: "ㄗㄨㄥˋ ˙ㄗ", french: "zongzi (boulette de riz)", isNew: true },
       { term: "中秋節", romanization: "Zhōngqiūjié", reading: "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ", french: "fête de la mi-automne", isNew: true },
       { term: "月餅", romanization: "yuèbǐng", reading: "ㄩㄝˋ ㄅㄧㄥˇ", french: "gâteau de lune", isNew: true },
       { term: "烤肉", romanization: "kǎoròu", reading: "ㄎㄠˇ ㄖㄡˋ", french: "barbecue, viande grillée", isNew: true },

@@ -194,14 +194,14 @@ export const unit24: CourseUnit = {
         speaker: "小美",
         native: "我看一下天氣預報...雖然星期六下雨，但是星期天會出太陽。",
         romanization:
-          "wǒ kàn yíxià tiānqì yùbào... suīrán xīngqīliù xià yǔ, dànshì xīngqītiān huì chū tàiyáng.",
+          "wǒ kàn yíxià tiānqì yùbào... suīrán xīngqíliù xià yǔ, dànshì xīngqítiān huì chū tàiyáng.",
         french:
           "Je regarde la météo... Bien qu'il pleuve samedi, il fera soleil dimanche.",
       },
       {
         speaker: "Paul",
         native: "那我們星期天去吧。如果下雨，就改天。",
-        romanization: "nà wǒmen xīngqītiān qù ba. rúguǒ xià yǔ, jiù gǎitiān.",
+        romanization: "nà wǒmen xīngqítiān qù ba. rúguǒ xià yǔ, jiù gǎitiān.",
         french: "Alors allons-y dimanche. S'il pleut, on repousse.",
         note: "改天 = un autre jour, repousser.",
       },
@@ -352,7 +352,7 @@ export const unit24: CourseUnit = {
       english: "Cool (temperature)",
       example: {
         sentence: "山上比較涼快。",
-        romanization: "shānshàng bǐjiào liángkuai.",
+        romanization: "shānshàng bǐjiào liángkuài.",
         translation: "C'est plus frais en montagne.",
       },
     },
@@ -426,7 +426,7 @@ export const unit24: CourseUnit = {
       correctAnswer: "雖然...但是",
       options: ["雖然...但是", "因為...所以", "如果...就", "不但...而且"],
       optionsHint: ["suīrán...dànshì", "yīnwèi...suǒyǐ", "rúguǒ...jiù", "búdàn...érqiě"],
-      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˋ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
+      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˊ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
       hint: "Quelle structure exprime la concession ?",
       hintReading: "Quelle structure exprime la concession ?",
     },
@@ -490,7 +490,7 @@ export const unit24: CourseUnit = {
         "今天出太陽嗎？",
       ],
       optionsHint: ["jīntiān tiānqì zěnmeyàng?", "jīntiān jǐ dù?", "jīntiān huì xià yǔ ma?", "jīntiān chū tàiyáng ma?"],
-      optionsReading: ["ㄐㄧㄣ ㄊㄧㄢ ㄊㄧㄢ ㄑㄧˋ ㄗㄣˇ ㄇㄜ˙ ㄧㄤˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄐㄧˇ ㄉㄨˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄏㄨㄟˋ ㄒㄧㄚˋ ㄩˇ ㄇㄚ˙？", "ㄐㄧㄣ ㄊㄧㄢ ㄔㄨ ㄊㄞˋ ㄧㄤˊ ㄇㄚ˙？"],
+      optionsReading: ["ㄐㄧㄣ ㄊㄧㄢ ㄊㄧㄢ ㄑㄧˋ ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄐㄧˇ ㄉㄨˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄏㄨㄟˋ ㄒㄧㄚˋ ㄩˇ ˙ㄇㄚ？", "ㄐㄧㄣ ㄊㄧㄢ ㄔㄨ ㄊㄞˋ ㄧㄤˊ ˙ㄇㄚ？"],
     },
   ],
 

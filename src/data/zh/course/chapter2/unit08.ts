@@ -112,13 +112,13 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (interdiction de fumer), 禁止拍照 (interdiction de photographier), 禁止飲食 (interdiction de manger et boire, dans le MRT). 小心 (xiǎoxīn, attention) : 小心地滑 (attention sol glissant), 小心階梯 (attention marches). 危險 (wēixiǎn, danger) est le panneau le plus sérieux. Quand tu le vois, ne passe pas.",
+            "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (interdiction de fumer), 禁止拍照 (interdiction de photographier), 禁止飲食 (interdiction de manger et boire, dans le MRT). 小心 (xiǎoxīn, attention) : 小心地滑 (attention sol glissant), 小心階梯 (attention marches). 危險 (wéixiǎn, danger) est le panneau le plus sérieux. Quand tu le vois, ne passe pas.",
         },
         {
           type: "example",
           content: "Panneaux de sécurité",
           native: "禁止 / 小心 / 危險 / 請勿",
-          romanization: "jìnzhǐ / xiǎoxīn / wēixiǎn / qǐng wù",
+          romanization: "jìnzhǐ / xiǎoxīn / wéixiǎn / qǐng wù",
           translation:
             "interdit, attention, danger, veuillez ne pas (formule polie d'interdiction)",
         },
@@ -140,7 +140,7 @@ export const unit08: CourseUnit = {
           type: "example",
           content: "Panneaux du MRT",
           native: "月台 / 轉乘 / 悠遊卡 / 儲值 / 售票機",
-          romanization: "yuètái / zhuǎnchéng / yōuyóu kǎ / chǔzhí / shòupiào jī",
+          romanization: "yuètái / zhuǎnchéng / yōuyóu kǎ / chúzhí / shòupiào jī",
           translation:
             "quai, correspondance, carte EasyCard, recharger, distributeur de billets",
         },
@@ -167,7 +167,7 @@ export const unit08: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention aux homonymes directionnels. 左 (zuǒ, gauche) et 走 (zǒu, marcher) ont des prononciations proches pour un francophone : la différence est dans l'initiale (z vs zh) et le ton (3e ton pour les deux, mais le son est différent). 往左走 (wǎng zuǒ zǒu) contient les deux. Entraîne-toi à bien les distinguer en les répétant lentement. Autre piège : 東 (dōng, est) et 動 (dòng, bouger). Quand quelqu'un dit 往東走 (wǎng dōng zǒu), il dit « allez vers l'est », pas « bougez ». Les quatre points cardinaux sont aussi utilisés à Taïwan, surtout pour les noms de rues : 東 (dōng, est), 西 (xī, ouest), 南 (nán, sud), 北 (běi, nord). Beaucoup de rues à Taipei portent ces noms : 忠孝東路 (Zhōngxiào dōnglù, la route Zhongxiao Est), 忠孝西路 (Zhōngxiào xīlù, la route Zhongxiao Ouest). Comprendre 東西南北 t'aidera à lire les panneaux de rues. Le mot 東西 (dōngxi) signifie aussi « chose, truc » : c'est un des mots les plus utilisés de la langue, sans rapport avec les points cardinaux. Quand quelqu'un dit 買東西 (mǎi dōngxi), il dit « acheter des choses », pas « acheter l'est et l'ouest ».",
+            "Attention aux homonymes directionnels. 左 (zuǒ, gauche) et 走 (zǒu, marcher) ont des prononciations proches pour un francophone : la différence est dans l'initiale (z vs zh) et le ton (3e ton pour les deux, mais le son est différent). 往左走 (wǎng zuǒ zǒu) contient les deux. Entraîne-toi à bien les distinguer en les répétant lentement. Autre piège : 東 (dōng, est) et 動 (dòng, bouger). Quand quelqu'un dit 往東走 (wǎng dōng zǒu), il dit « allez vers l'est », pas « bougez ». Les quatre points cardinaux sont aussi utilisés à Taïwan, surtout pour les noms de rues : 東 (dōng, est), 西 (xī, ouest), 南 (nán, sud), 北 (běi, nord). Beaucoup de rues à Taipei portent ces noms : 忠孝東路 (Zhōngxiào dōnglù, la route Zhongxiao Est), 忠孝西路 (Zhōngxiào xīlù, la route Zhongxiao Ouest). Comprendre 東西南北 t'aidera à lire les panneaux de rues. Le mot 東西 (dōngxī) signifie aussi « chose, truc » : c'est un des mots les plus utilisés de la langue, sans rapport avec les points cardinaux. Quand quelqu'un dit 買東西 (mǎi dōngxī), il dit « acheter des choses », pas « acheter l'est et l'ouest ».",
         },
         {
           type: "tip",
@@ -330,7 +330,7 @@ export const unit08: CourseUnit = {
       {
         speaker: "B",
         native: "對，在車站的下面。你從出口一進去。",
-        romanization: "duì, zài chēzhàn de xiàmiàn. nǐ cóng chūkǒu yī jìnqù.",
+        romanization: "duì, zài chēzhàn de xiàmiàn. nǐ cóng chūkǒu yí jìnqù.",
         french: "Oui, en dessous de la gare. Tu entres par la sortie 1.",
       },
       {

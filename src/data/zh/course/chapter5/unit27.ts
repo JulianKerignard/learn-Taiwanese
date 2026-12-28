@@ -35,19 +35,19 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Les marqueurs de temps de la journée structurent le récit par moments : 早上 (zǎoshang, le matin), 中午 (zhōngwǔ, midi), 下午 (xiàwǔ, l'après-midi), 晚上 (wǎnshang, le soir). En chinois, ces marqueurs se placent **avant** le verbe, souvent en tête de phrase ou juste après le sujet.",
+            "Les marqueurs de temps de la journée structurent le récit par moments : 早上 (zǎoshàng, le matin), 中午 (zhōngwǔ, midi), 下午 (xiàwǔ, l'après-midi), 晚上 (wǎnshàng, le soir). En chinois, ces marqueurs se placent **avant** le verbe, souvent en tête de phrase ou juste après le sujet.",
         },
         {
           type: "example",
           native: "早上我去了學校，中午跟同學吃了飯，下午上了三堂課，晚上回家休息。",
-          romanization: "zǎoshang wǒ qù le xuéxiào, zhōngwǔ gēn tóngxué chī le fàn, xiàwǔ shàng le sān táng kè, wǎnshang huíjiā xiūxi.",
+          romanization: "zǎoshàng wǒ qù le xuéxiào, zhōngwǔ gēn tóngxué chī le fàn, xiàwǔ shàng le sān táng kè, wǎnshàng huíjiā xiūxí.",
           translation: "Le matin je suis allé à l'école, à midi j'ai mangé avec des camarades, l'après-midi j'ai eu trois cours, le soir je me suis reposé à la maison.",
           content: "Les marqueurs temporels (早上, 中午, 下午, 晚上) rythment le récit de la journée.",
         },
         {
           type: "example",
           native: "我昨天先去了銀行，然後買了東西，最後去朋友家吃晚餐。",
-          romanization: "wǒ zuótiān xiān qù le yínháng, ránhòu mǎi le dōngxi, zuìhòu qù péngyǒu jiā chī wǎncān.",
+          romanization: "wǒ zuótiān xiān qù le yínháng, ránhòu mǎi le dōngxī, zuìhòu qù péngyǒu jiā chī wǎncān.",
           translation: "Hier, d'abord je suis allé à la banque, ensuite j'ai fait des courses, enfin je suis allé dîner chez un ami.",
           content: "Combinaison de 昨天 (marqueur de jour) avec 先...然後...最後 (séquence).",
         },
@@ -134,7 +134,7 @@ export const unit27: CourseUnit = {
         {
           type: "example",
           native: "我早上去早餐店買了蛋餅，然後去上班。",
-          romanization: "wǒ zǎoshang qù zǎocāndiàn mǎi le dàn bǐng, ránhòu qù shàngbān.",
+          romanization: "wǒ zǎoshàng qù zǎocāndiàn mǎi le dàn bǐng, ránhòu qù shàngbān.",
           translation: "Ce matin je suis allé acheter une crêpe aux œufs à la boutique de petit-déjeuner, puis je suis allé travailler.",
           content: "Structure typique pour raconter sa matinée.",
         },
@@ -158,7 +158,7 @@ export const unit27: CourseUnit = {
         {
           type: "example",
           native: "我一到台灣就愛上了這裡的食物",
-          romanization: "wǒ yī dào Táiwān jiù ài shàng le zhèlǐ de shíwù",
+          romanization: "wǒ yí dào Táiwān jiù ài shàng le zhèlǐ de shíwù",
           translation: "Dès que je suis arrivé à Taïwan, je suis tombé amoureux de la nourriture d'ici",
           content: "一...就 exprime une réaction immédiate. 愛上 = tomber amoureux de (complément résultatif).",
         },
@@ -172,12 +172,12 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est pas une vraie question sur la nourriture : c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taïwanais l'utilisent moins, mais tu l'entendras quand même régulièrement. Si on te le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne réponds pas par un exposé détaillé de ton menu : souris et dis 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation montre l'importance de la nourriture comme lien social. À Taïwan, on se voit surtout pour manger. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui t'invite à déjeuner te fait un honneur. Un ami qui partage son plat te montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) : ne détaille pas ton itinéraire, dis juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) : réponds simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) : réponds 還不錯 (hái búcuò, pas mal).",
+            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est pas une vraie question sur la nourriture : c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taïwanais l'utilisent moins, mais tu l'entendras quand même régulièrement. Si on te le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne réponds pas par un exposé détaillé de ton menu : souris et dis 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation montre l'importance de la nourriture comme lien social. À Taïwan, on se voit surtout pour manger. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui t'invite à déjeuner te fait un honneur. Un ami qui partage son plat te montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) : ne détaille pas ton itinéraire, dis juste 出去走走 (chūqù zǒuzou, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) : réponds simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) : réponds 還不錯 (hái búcuò, pas mal).",
         },
         {
           type: "example",
           native: "去哪裡？出去走走。",
-          romanization: "qù nǎlǐ? chūqù zǒuzǒu.",
+          romanization: "qù nǎlǐ? chūqù zǒuzou.",
           translation: "Tu vas où ? Je sors faire un tour.",
           content: "Salutation quotidienne entre voisins. 走走 (redoublement du verbe) = se balader un peu.",
         },
@@ -192,7 +192,7 @@ export const unit27: CourseUnit = {
       {
         speaker: "小華",
         native: "你來台灣一個星期了！怎麼樣？",
-        romanization: "nǐ lái Táiwān yí ge xīngqī le! zěnmeyàng?",
+        romanization: "nǐ lái Táiwān yí ge xīngqí le! zěnmeyàng?",
         french: "Ça fait une semaine que tu es à Taïwan ! C'est comment ?",
       },
       {
@@ -302,7 +302,7 @@ export const unit27: CourseUnit = {
       english: "Because",
       example: {
         sentence: "因為很累，所以我想休息。",
-        romanization: "yīnwèi hěn lèi, suǒyǐ wǒ xiǎng xiūxi.",
+        romanization: "yīnwèi hěn lèi, suǒyǐ wǒ xiǎng xiūxí.",
         translation: "Parce que je suis fatigué, je veux me reposer.",
       },
     },
@@ -320,13 +320,13 @@ export const unit27: CourseUnit = {
     },
     {
       term: "早上",
-      romanization: "zǎoshang",
+      romanization: "zǎoshàng",
       reading: "ㄗㄠˇ ㄕㄤˋ",
       french: "Le matin",
       english: "Morning",
       example: {
         sentence: "我早上七點起床。",
-        romanization: "wǒ zǎoshang qī diǎn qǐchuáng.",
+        romanization: "wǒ zǎoshàng qī diǎn qǐchuáng.",
         translation: "Je me lève à 7h le matin.",
       },
     },
@@ -344,13 +344,13 @@ export const unit27: CourseUnit = {
     },
     {
       term: "晚上",
-      romanization: "wǎnshang",
+      romanization: "wǎnshàng",
       reading: "ㄨㄢˇ ㄕㄤˋ",
       french: "Le soir",
       english: "Evening, night",
       example: {
         sentence: "晚上我們去夜市。",
-        romanization: "wǎnshang wǒmen qù yèshì.",
+        romanization: "wǎnshàng wǒmen qù yèshì.",
         translation: "Ce soir on va au marché de nuit.",
       },
     },
@@ -422,7 +422,7 @@ export const unit27: CourseUnit = {
       english: "In the process of, currently doing",
       example: {
         sentence: "我正在吃飯，等一下。",
-        romanization: "wǒ zhèngzài chīfàn, děng yīxià.",
+        romanization: "wǒ zhèngzài chīfàn, děng yíxià.",
         translation: "Je suis en train de manger, attends un peu.",
       },
     },
@@ -458,7 +458,7 @@ export const unit27: CourseUnit = {
       english: "To change, exchange",
       example: {
         sentence: "我要換衣服。",
-        romanization: "wǒ yào huàn yīfu.",
+        romanization: "wǒ yào huàn yīfú.",
         translation: "Je vais me changer.",
       },
     },
@@ -484,7 +484,7 @@ export const unit27: CourseUnit = {
       correctAnswer: "過",
       options: ["過", "了", "會", "很"],
       optionsHint: ["guò", "le", "huì", "hěn"],
-      optionsReading: ["ㄍㄨㄛˋ", "ㄌㄜ˙", "ㄏㄨㄟˋ", "ㄏㄣˇ"],
+      optionsReading: ["ㄍㄨㄛˋ", "˙ㄌㄜ", "ㄏㄨㄟˋ", "ㄏㄣˇ"],
       hint: "Quelle particule indique une expérience de vie ?",
       hintReading: "Quelle particule indique une experience de vie ?",
     },
@@ -495,7 +495,7 @@ export const unit27: CourseUnit = {
       correctAnswer: "明天我會去夜市",
       options: ["明天我會去夜市", "明天我去了夜市", "明天我去過夜市", "明天我想了夜市"],
       optionsHint: ["míngtiān wǒ huì qù yèshì", "míngtiān wǒ qù le yèshì", "míngtiān wǒ qù guò yèshì", "míngtiān wǒ xiǎng le yèshì"],
-      optionsReading: ["ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄏㄨㄟˋ ㄑㄩˋ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄑㄩˋ ㄌㄜ˙ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄑㄩˋ ㄍㄨㄛˋ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄒㄧㄤˇ ㄌㄜ˙ ㄧㄝˋ ㄕˋ"],
+      optionsReading: ["ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄏㄨㄟˋ ㄑㄩˋ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄑㄩˋ ˙ㄌㄜ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄑㄩˋ ㄍㄨㄛˋ ㄧㄝˋ ㄕˋ", "ㄇㄧㄥˊ ㄊㄧㄢ ㄨㄛˇ ㄒㄧㄤˇ ˙ㄌㄜ ㄧㄝˋ ㄕˋ"],
     },
     {
       id: "unit-27-ex3",
@@ -561,9 +561,9 @@ export const unit27: CourseUnit = {
       correctAnswer: "我正在看書呢",
       options: ["我", "正在", "看書", "呢"],
       optionsHint: ["wǒ", "zhèngzài", "kànshū", "ne"],
-      optionsReading: ["ㄨㄛˇ", "ㄓㄥˋ ㄗㄞˋ", "ㄎㄢˋ ㄕㄨ", "ㄋㄜ˙"],
+      optionsReading: ["ㄨㄛˇ", "ㄓㄥˋ ㄗㄞˋ", "ㄎㄢˋ ㄕㄨ", "˙ㄋㄜ"],
       hint: "Structure : Sujet + 正在 + Verbe + 呢",
-      hintReading: "Structure : Sujet + ㄓㄥˋ ㄗㄞˋ + Verbe + ㄋㄜ˙",
+      hintReading: "Structure : Sujet + ㄓㄥˋ ㄗㄞˋ + Verbe + ˙ㄋㄜ",
     },
   ],
 

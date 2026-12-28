@@ -9,7 +9,10 @@ export function SideReading({ reading, className }: { reading: string; className
   const { symbols, tone } = isZhuyin(reading) ? splitZhuyin(reading) : { symbols: reading, tone: "" };
   return (
     <span className={cn("zhuyin", className)}>
-      <span>{symbols}</span>
+      <span>
+        {symbols.startsWith("˙") && <i>˙</i>}
+        {symbols.replace("˙", "")}
+      </span>
       {tone && <span>{tone}</span>}
     </span>
   );

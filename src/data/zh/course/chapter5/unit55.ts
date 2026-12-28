@@ -37,7 +37,7 @@ export const unit55: CourseUnit = {
         {
           type: "example",
           native: "他肚子痛，不想吃東西。",
-          romanization: "tā dùzi tòng, bù xiǎng chī dōngxi.",
+          romanization: "tā dùzi tòng, bù xiǎng chī dōngxī.",
           translation: "Il a mal au ventre, il ne veut pas manger.",
           content: "肚子 (dùzi) = ventre. 痛 peut se placer directement après la partie du corps.",
         },
@@ -100,7 +100,7 @@ export const unit55: CourseUnit = {
         {
           type: "example",
           native: "大概一個星期了。",
-          romanization: "dàgài yí gè xīngqí le.",
+          romanization: "dàgài yí ge xīngqí le.",
           translation: "Environ une semaine.",
           content: "大概 = environ. 一個星期了 = ça fait une semaine. 了 marque la durée écoulée.",
         },
@@ -112,7 +112,7 @@ export const unit55: CourseUnit = {
         {
           type: "example",
           native: "你應該多休息。",
-          romanization: "nǐ yīnggāi duō xiūxi.",
+          romanization: "nǐ yīnggāi duō xiūxí.",
           translation: "Tu devrais te reposer davantage.",
           content: "應該 + verbe = devoir/il faudrait. 多 = davantage. 休息 = se reposer.",
         },
@@ -233,14 +233,14 @@ export const unit55: CourseUnit = {
       {
         speaker: "你",
         native: "好的，謝謝醫生。我應該注意什麼？",
-        romanization: "hǎo de, xièxie yīshēng. wǒ yīnggāi zhùyì shénme?",
+        romanization: "hǎo de, xièxiè yīshēng. wǒ yīnggāi zhùyì shénme?",
         french: "D'accord, merci docteur. À quoi dois-je faire attention ?",
         note: "應該 + verbe pour demander des recommandations.",
       },
       {
         speaker: "醫生",
         native: "你應該多休息，多喝水，這幾天不要吃太油的東西。吃完藥如果還沒好，再來看。",
-        romanization: "nǐ yīnggāi duō xiūxi, duō hē shuǐ, zhè jǐ tiān búyào chī tài yóu de dōngxi. chī wán yào rúguǒ hái méi hǎo, zài lái kàn.",
+        romanization: "nǐ yīnggāi duō xiūxí, duō hē shuǐ, zhè jǐ tiān búyào chī tài yóu de dōngxī. chī wán yào rúguǒ hái méi hǎo, zài lái kàn.",
         french: "Vous devriez vous reposer davantage, boire beaucoup d'eau, et ne pas manger trop gras ces jours-ci. Si après les médicaments ça ne va pas mieux, revenez.",
         note: "應該 + conseils multiples. 如果...再... = si... alors...",
       },
@@ -282,8 +282,8 @@ export const unit55: CourseUnit = {
     },
     {
       term: "耳朵",
-      romanization: "ěrduǒ",
-      reading: "ㄦˇ ㄉㄨㄛˇ",
+      romanization: "ěrduo",
+      reading: "ㄦˇ ˙ㄉㄨㄛ",
       french: "Oreilles",
       english: "Ears",
       example: {
@@ -295,7 +295,7 @@ export const unit55: CourseUnit = {
     {
       term: "嘴巴",
       romanization: "zuǐba",
-      reading: "ㄗㄨㄟˇ ㄅㄚ˙",
+      reading: "ㄗㄨㄟˇ ˙ㄅㄚ",
       french: "Bouche",
       english: "Mouth",
       example: {
@@ -331,7 +331,7 @@ export const unit55: CourseUnit = {
     {
       term: "肚子",
       romanization: "dùzi",
-      reading: "ㄉㄨˋ ㄗ˙",
+      reading: "ㄉㄨˋ ˙ㄗ",
       french: "Ventre",
       english: "Stomach, belly",
       example: {
@@ -432,7 +432,7 @@ export const unit55: CourseUnit = {
       english: "To get an injection",
       example: {
         sentence: "小朋友最怕打針了。",
-        romanization: "xiǎopéngyou zuì pà dǎ zhēn le.",
+        romanization: "xiǎopéngyǒu zuì pà dǎ zhēn le.",
         translation: "Les enfants ont le plus peur des piqûres.",
       },
     },
@@ -502,7 +502,7 @@ export const unit55: CourseUnit = {
       correctAnswer: "了",
       options: ["了", "的", "過", "在"],
       optionsHint: ["le", "de", "guò", "zài"],
-      optionsReading: ["ㄌㄜ˙", "ㄉㄜ˙", "ㄍㄨㄛˋ", "ㄗㄞˋ"],
+      optionsReading: ["˙ㄌㄜ", "˙ㄉㄜ", "ㄍㄨㄛˋ", "ㄗㄞˋ"],
       hint: "Quelle particule marque une durée écoulée jusqu'au présent ?",
       hintReading: "Quelle particule marque une durée écoulée jusqu'au présent ?",
     },

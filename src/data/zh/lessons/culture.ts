@@ -14,7 +14,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le réveillon du Nouvel An (除夕, chúxī) est centré sur le 年夜飯 (nián yè fàn, dîner du réveillon). Toute la famille élargie se réunit autour d'une table ronde couverte de plats symboliques : du poisson entier (年年有餘, nián nián yǒu yú, « abondance chaque année » : 魚 yú sonne comme 餘 yú, surplus), des raviolis (餃子, jiǎozi), des gâteaux de riz glutineux (年糕, niángāo, « croissance/progrès chaque année » car 糕 gāo sonne comme 高 gāo, haut). Après le repas, les aînés distribuent les 紅包 (hóngbāo, enveloppes rouges) aux enfants et aux jeunes célibataires. Elles contiennent de l'argent (toujours un nombre pair, jamais un montant avec 4). Rester éveillé toute la nuit (守歲, shǒusuì) est une tradition pour souhaiter longue vie aux parents.",
+          "Le réveillon du Nouvel An (除夕, chúxì) est centré sur le 年夜飯 (nián yè fàn, dîner du réveillon). Toute la famille élargie se réunit autour d'une table ronde couverte de plats symboliques : du poisson entier (年年有餘, nián nián yǒu yú, « abondance chaque année » : 魚 yú sonne comme 餘 yú, surplus), des raviolis (餃子, jiǎozi), des gâteaux de riz glutineux (年糕, niángāo, « croissance/progrès chaque année » car 糕 gāo sonne comme 高 gāo, haut). Après le repas, les aînés distribuent les 紅包 (hóngbāo, enveloppes rouges) aux enfants et aux jeunes célibataires. Elles contiennent de l'argent (toujours un nombre pair, jamais un montant avec 4). Rester éveillé toute la nuit (守歲, shǒusuì) est une tradition pour souhaiter longue vie aux parents.",
       },
       {
         type: "example",
@@ -352,14 +352,14 @@ const cultureLesson: Lesson = {
     {
       native: "我們去廟裡拜拜吧。",
       romanization: "Wǒmen qù miào lǐ bàibài ba.",
-      reading: "ㄨㄛˇ ㄇㄣ˙ ㄑㄩˋ ㄇㄧㄠˋ ㄌㄧˇ ㄅㄞˋ ㄅㄞˋ ㄅㄚ˙",
+      reading: "ㄨㄛˇ ˙ㄇㄣ ㄑㄩˋ ㄇㄧㄠˋ ㄌㄧˇ ㄅㄞˋ ㄅㄞˋ ˙ㄅㄚ",
       french: "Allons prier au temple.",
       english: "Let's go pray at the temple.",
     },
     {
       native: "你們過年怎麼過？",
       romanization: "Nǐmen guònián zěnme guò?",
-      reading: "ㄋㄧˇ ㄇㄣ˙ ㄍㄨㄛˋ ㄋㄧㄢˊ ㄗㄣˇ ㄇㄜ˙ ㄍㄨㄛˋ",
+      reading: "ㄋㄧˇ ˙ㄇㄣ ㄍㄨㄛˋ ㄋㄧㄢˊ ㄗㄣˇ ˙ㄇㄜ ㄍㄨㄛˋ",
       french: "Comment fêtez-vous le Nouvel An ?",
       english: "How do you celebrate New Year?",
       context: "Bonne question pour apprendre les traditions locales.",
@@ -367,7 +367,7 @@ const cultureLesson: Lesson = {
     {
       native: "台灣的文化很有意思。",
       romanization: "Táiwān de wénhuà hěn yǒu yìsi.",
-      reading: "ㄊㄞˊ ㄨㄢ ㄉㄜ˙ ㄨㄣˊ ㄏㄨㄚˋ ㄏㄣˇ ㄧㄡˇ ㄧˋ ㄙ˙",
+      reading: "ㄊㄞˊ ㄨㄢ ˙ㄉㄜ ㄨㄣˊ ㄏㄨㄚˋ ㄏㄣˇ ㄧㄡˇ ㄧˋ ˙ㄙ",
       french: "La culture taïwanaise est très intéressante.",
       english: "Taiwanese culture is very interesting.",
     },

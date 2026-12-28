@@ -161,7 +161,7 @@ export const unit36: CourseUnit = {
       question: "Traduis en chinois : « Je suis à Taïwan depuis trois mois. »",
       correctAnswer: "我來台灣三個月了",
       hint: "來 + lieu + durée + 了",
-      hintReading: "來 + lieu + durée + ㄌㄜ˙",
+      hintReading: "來 + lieu + durée + ˙ㄌㄜ",
     },
     {
       id: "unit-36-ex6",
@@ -179,7 +179,7 @@ export const unit36: CourseUnit = {
         "Traduis en chinois : « Tu parles vraiment bien français ! »",
       correctAnswer: "你法文說得很好！",
       hint: "Sujet + langue + 說得 + adverbe",
-      hintReading: "Sujet + langue + ㄕㄨㄛ ㄉㄜ˙ + adverbe",
+      hintReading: "Sujet + langue + ㄕㄨㄛ ˙ㄉㄜ + adverbe",
     },
     {
       id: "unit-36-ex8",
@@ -197,7 +197,7 @@ export const unit36: CourseUnit = {
         "Traduis en chinois : « C'est un peu trop cher, on peut faire moins ? »",
       correctAnswer: "有點貴，可以便宜一點嗎？",
       hint: "有點 + adj / 可以 + adj + 一點 + 嗎",
-      hintReading: "ㄧㄡˇ ㄉㄧㄢˇ + adj / ㄎㄜˇ ㄧˇ + adj + ㄧˋ ㄉㄧㄢˇ + ㄇㄚ˙",
+      hintReading: "ㄧㄡˇ ㄉㄧㄢˇ + adj / ㄎㄜˇ ㄧˇ + adj + ㄧˋ ㄉㄧㄢˇ + ˙ㄇㄚ",
     },
     {
       id: "unit-36-ex10",
@@ -205,7 +205,7 @@ export const unit36: CourseUnit = {
       question: "Traduis en chinois : « Il y a la climatisation ? »",
       correctAnswer: "有冷氣嗎？",
       hint: "有 + objet + 嗎",
-      hintReading: "ㄧㄡˇ + objet + ㄇㄚ˙",
+      hintReading: "ㄧㄡˇ + objet + ˙ㄇㄚ",
     },
     {
       id: "unit-36-ex11",
@@ -222,7 +222,7 @@ export const unit36: CourseUnit = {
       question: "Traduis en chinois : « Depuis quand as-tu mal au ventre ? »",
       correctAnswer: "你從什麼時候開始肚子痛？",
       hint: "從什麼時候開始 = depuis quand",
-      hintReading: "ㄘㄨㄥˊ ㄕㄣˊ ㄇㄜ˙ ㄕˊ ㄏㄡˋ ㄎㄞ ㄕˇ = depuis quand",
+      hintReading: "ㄘㄨㄥˊ ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄎㄞ ㄕˇ = depuis quand",
     },
     {
       id: "unit-36-ex13",
@@ -231,7 +231,7 @@ export const unit36: CourseUnit = {
         "Traduis en chinois : « J'apprends le chinois depuis un an. »",
       correctAnswer: "我學中文學了一年了",
       hint: "Verbe + durée + 了 (action qui dure)",
-      hintReading: "Verbe + durée + ㄌㄜ˙ (action qui dure)",
+      hintReading: "Verbe + durée + ˙ㄌㄜ (action qui dure)",
     },
     {
       id: "unit-36-ex14",
@@ -239,7 +239,7 @@ export const unit36: CourseUnit = {
       question: "Traduis en chinois : « On peut visiter la chambre ? »",
       correctAnswer: "可以看房間嗎？",
       hint: "可以 + verbe + 嗎",
-      hintReading: "ㄎㄜˇ ㄧˇ + verbe + ㄇㄚ˙",
+      hintReading: "ㄎㄜˇ ㄧˇ + verbe + ˙ㄇㄚ",
     },
     {
       id: "unit-36-ex15",

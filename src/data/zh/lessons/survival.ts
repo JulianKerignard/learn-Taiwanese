@@ -72,13 +72,13 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Excuse formelle : contexte professionnel",
         native: "很抱歉給您添麻煩了。",
-        romanization: "Hěn bàoqiàn gěi nín tiān máfan le.",
+        romanization: "Hěn bàoqiàn gěi nín tiān máfán le.",
         translation: "Je suis sincèrement désolé de vous avoir causé des ennuis.",
       },
       {
         type: "text",
         content:
-          "**Acheter.** Au marché ou dans une supérette, les échanges sont rapides et toujours les mêmes. Pour dire « je veux ceci » en pointant du doigt : 我要這個 (wǒ yào zhè ge). Pour demander le prix : 多少錢？(duōshǎo qián?). Pour demander un sac : 有袋子嗎？(yǒu dàizi ma?). Pour dire « c'est trop cher » (utile au marché, jamais dans un magasin avec prix fixes) : 太貴了 (tài guì le). Pour négocier gentiment : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? « peut-on avoir un petit rabais ? »). Et pour conclure : 好，我要 (hǎo, wǒ yào : ok, je le prends).",
+          "**Acheter.** Au marché ou dans une supérette, les échanges sont rapides et toujours les mêmes. Pour dire « je veux ceci » en pointant du doigt : 我要這個 (wǒ yào zhè ge). Pour demander le prix : 多少錢？(duōshǎo qián?). Pour demander un sac : 有袋子嗎？(yǒu dàizi ma?). Pour dire « c'est trop cher » (utile au marché, jamais dans un magasin avec prix fixes) : 太貴了 (tài guì le). Pour négocier gentiment : 可以便宜一點嗎？(kěyǐ piányí yìdiǎn ma? « peut-on avoir un petit rabais ? »). Et pour conclure : 好，我要 (hǎo, wǒ yào : ok, je le prends).",
       },
       {
         type: "example",
@@ -150,26 +150,26 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (jìnzhǐ xīyān, interdiction de fumer), 禁止拍照 (jìnzhǐ pāizhào, interdiction de photographier), 禁止飲食 (jìnzhǐ yǐnshí, interdiction de manger et boire, dans le MRT). 小心 (xiǎoxīn, attention/prudence) : 小心地滑 (xiǎoxīn dì huá, attention sol glissant), 小心階梯 (xiǎoxīn jiētī, attention marches). 危險 (wēixiǎn, danger) est le panneau le plus sérieux. Quand tu le vois, ne passe pas.",
+          "Les panneaux de sécurité et d'interdiction : 禁止 (jìnzhǐ, interdit) apparaît partout : 禁止吸煙 (jìnzhǐ xīyān, interdiction de fumer), 禁止拍照 (jìnzhǐ pāizhào, interdiction de photographier), 禁止飲食 (jìnzhǐ yǐnshí, interdiction de manger et boire, dans le MRT). 小心 (xiǎoxīn, attention/prudence) : 小心地滑 (xiǎoxīn dì huá, attention sol glissant), 小心階梯 (xiǎoxīn jiētī, attention marches). 危險 (wéixiǎn, danger) est le panneau le plus sérieux. Quand tu le vois, ne passe pas.",
       },
       {
         type: "example",
         content: "Panneaux de sécurité",
         native: "禁止 / 小心 / 危險 / 請勿",
-        romanization: "jìnzhǐ / xiǎoxīn / wēixiǎn / qǐng wù",
+        romanization: "jìnzhǐ / xiǎoxīn / wéixiǎn / qǐng wù",
         translation:
           "interdit, attention, danger, veuillez ne pas (formule polie d'interdiction)",
       },
       {
         type: "text",
         content:
-          "Les panneaux du MRT de Taipei t'apprennent beaucoup de mots. 月台 (yuètái, quai) : littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) : quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) : la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les supérettes, et même certains taxis. 儲值 (chǔzhí, recharger) : tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT est propre, ponctuel, climatisé et bon marché. Avec ces mots, tu circules partout en ville.",
+          "Les panneaux du MRT de Taipei t'apprennent beaucoup de mots. 月台 (yuètái, quai) : littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) : quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) : la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les supérettes, et même certains taxis. 儲值 (chúzhí, recharger) : tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT est propre, ponctuel, climatisé et bon marché. Avec ces mots, tu circules partout en ville.",
       },
       {
         type: "example",
         content: "Panneaux du MRT",
         native: "月台 / 轉乘 / 悠遊卡 / 儲值 / 售票機",
-        romanization: "yuètái / zhuǎnchéng / yōuyóu kǎ / chǔzhí / shòupiào jī",
+        romanization: "yuètái / zhuǎnchéng / yōuyóu kǎ / chúzhí / shòupiào jī",
         translation:
           "quai, correspondance, carte EasyCard, recharger, distributeur de billets",
       },
@@ -363,13 +363,13 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "慢慢來 (màn man lái) : « Prends ton temps / Pas de presse ». C'est peut-être l'expression qui résume le mieux l'ambiance taïwanaise. Quand tu t'excuses de ne pas comprendre assez vite : 慢慢來. Quand un ami t'attend mais que tu n'es pas prêt : 慢慢來. Quand tu apprends le chinois et que tu te sens nul : 慢慢來, « prends ton temps, ça viendra ». C'est une expression de patience et de bienveillance, que les Taïwanais utilisent constamment et sincèrement. Si tu ne dois retenir qu'une seule expression de cette leçon, retiens celle-ci : 慢慢來.",
+          "慢慢來 (màn màn lái) : « Prends ton temps / Pas de presse ». C'est peut-être l'expression qui résume le mieux l'ambiance taïwanaise. Quand tu t'excuses de ne pas comprendre assez vite : 慢慢來. Quand un ami t'attend mais que tu n'es pas prêt : 慢慢來. Quand tu apprends le chinois et que tu te sens nul : 慢慢來, « prends ton temps, ça viendra ». C'est une expression de patience et de bienveillance, que les Taïwanais utilisent constamment et sincèrement. Si tu ne dois retenir qu'une seule expression de cette leçon, retiens celle-ci : 慢慢來.",
       },
       {
         type: "example",
         content: "慢慢來 : prends ton temps",
         native: "不用急，慢慢來。",
-        romanization: "Bú yòng jí, màn man lái.",
+        romanization: "Bú yòng jí, màn màn lái.",
         translation: "Pas besoin de se presser, prends ton temps.",
       },
       {
@@ -521,7 +521,7 @@ const survivalLesson: Lesson = {
     {
       term: "不好意思",
       romanization: "bù hǎo yìsi",
-      reading: "ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙",
+      reading: "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ",
       french: "Excusez-moi (poli)",
       english: "Excuse me (polite)",
     },
@@ -562,14 +562,14 @@ const survivalLesson: Lesson = {
     {
       native: "我迷路了。",
       romanization: "Wǒ mílù le.",
-      reading: "ㄨㄛˇ ㄇㄧˊ ㄌㄨˋ ㄌㄜ˙",
+      reading: "ㄨㄛˇ ㄇㄧˊ ㄌㄨˋ ˙ㄌㄜ",
       french: "Je suis perdu(e).",
       english: "I'm lost.",
     },
     {
       native: "你會說英文嗎？",
       romanization: "Nǐ huì shuō yīngwén ma?",
-      reading: "ㄋㄧˇ ㄏㄨㄟˋ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ㄇㄚ˙",
+      reading: "ㄋㄧˇ ㄏㄨㄟˋ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ˙ㄇㄚ",
       french: "Parlez-vous anglais ?",
       english: "Do you speak English?",
       context:
@@ -592,7 +592,7 @@ const survivalLesson: Lesson = {
     {
       native: "可以幫我拍照嗎？",
       romanization: "Kěyǐ bāng wǒ pāizhào ma?",
-      reading: "ㄎㄜˇ ㄧˇ ㄅㄤ ㄨㄛˇ ㄆㄞ ㄓㄠˋ ㄇㄚ˙",
+      reading: "ㄎㄜˇ ㄧˇ ㄅㄤ ㄨㄛˇ ㄆㄞ ㄓㄠˋ ˙ㄇㄚ",
       french: "Pouvez-vous me prendre en photo ?",
       english: "Can you take a photo for me?",
       context: "Phrase très utile dans les lieux touristiques.",

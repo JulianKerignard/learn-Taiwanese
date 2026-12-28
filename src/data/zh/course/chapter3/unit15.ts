@@ -253,7 +253,7 @@ export const unit15: CourseUnit = {
           type: "example",
           native: "她買了兩件衣服 ✓ / *她沒買了衣服 ✗ → 她沒買衣服 ✓",
           romanization:
-            "tā mǎi le liǎng jiàn yīfu / tā méi mǎi yīfu",
+            "tā mǎi le liǎng jiàn yīfú / tā méi mǎi yīfú",
           translation:
             "Elle a acheté deux vêtements. Elle n'a pas acheté de vêtements.",
           content:
@@ -307,7 +307,7 @@ export const unit15: CourseUnit = {
       {
         speaker: "小美",
         native: "我早上去了市場，買了很多水果。",
-        romanization: "wǒ zǎoshang qù le shìchǎng, mǎi le hěn duō shuǐguǒ.",
+        romanization: "wǒ zǎoshàng qù le shìchǎng, mǎi le hěn duō shuǐguǒ.",
         french: "Le matin, je suis allée au marché et j'ai acheté beaucoup de fruits.",
         note: "Deux actions accomplies en séquence, chacune avec 了.",
       },
@@ -333,7 +333,7 @@ export const unit15: CourseUnit = {
       {
         speaker: "小美",
         native: "沒有，我回家寫了功課，然後休息了。",
-        romanization: "méiyǒu, wǒ huíjiā xiě le gōngkè, ránhòu xiūxi le.",
+        romanization: "méiyǒu, wǒ huíjiā xiě le gōngkè, ránhòu xiūxí le.",
         french:
           "Non, je suis rentrée faire mes devoirs, puis je me suis reposée.",
         note: "沒有 pour nier (pas de 了), puis 了 pour les actions accomplies.",
@@ -353,7 +353,7 @@ export const unit15: CourseUnit = {
     {
       term: "了",
       romanization: "le",
-      reading: "ㄌㄜ˙",
+      reading: "˙ㄌㄜ",
       french: "Particule d'accomplissement",
       english: "Aspect particle (completion)",
       example: {
@@ -365,7 +365,7 @@ export const unit15: CourseUnit = {
     {
       term: "吃了",
       romanization: "chī le",
-      reading: "ㄔ ㄌㄜ˙",
+      reading: "ㄔ ˙ㄌㄜ",
       french: "Avoir mangé (action terminée)",
       english: "Ate (completed action)",
       example: {
@@ -377,7 +377,7 @@ export const unit15: CourseUnit = {
     {
       term: "去了",
       romanization: "qù le",
-      reading: "ㄑㄩˋ ㄌㄜ˙",
+      reading: "ㄑㄩˋ ˙ㄌㄜ",
       french: "Être allé (action terminée)",
       english: "Went (completed action)",
       example: {
@@ -389,19 +389,19 @@ export const unit15: CourseUnit = {
     {
       term: "買了",
       romanization: "mǎi le",
-      reading: "ㄇㄞˇ ㄌㄜ˙",
+      reading: "ㄇㄞˇ ˙ㄌㄜ",
       french: "Avoir acheté",
       english: "Bought (completed action)",
       example: {
         sentence: "她買了一件衣服。",
-        romanization: "tā mǎi le yí jiàn yīfu.",
+        romanization: "tā mǎi le yí jiàn yīfú.",
         translation: "Elle a acheté un vêtement.",
       },
     },
     {
       term: "看了",
       romanization: "kàn le",
-      reading: "ㄎㄢˋ ㄌㄜ˙",
+      reading: "ㄎㄢˋ ˙ㄌㄜ",
       french: "Avoir regardé, avoir vu",
       english: "Watched/saw (completed action)",
       example: {
@@ -413,7 +413,7 @@ export const unit15: CourseUnit = {
     {
       term: "寫了",
       romanization: "xiě le",
-      reading: "ㄒㄧㄝˇ ㄌㄜ˙",
+      reading: "ㄒㄧㄝˇ ˙ㄌㄜ",
       french: "Avoir écrit",
       english: "Wrote (completed action)",
       example: {
@@ -425,7 +425,7 @@ export const unit15: CourseUnit = {
     {
       term: "學了",
       romanization: "xué le",
-      reading: "ㄒㄩㄝˊ ㄌㄜ˙",
+      reading: "ㄒㄩㄝˊ ˙ㄌㄜ",
       french: "Avoir étudié, avoir appris",
       english: "Studied/learned (completed action)",
       example: {
@@ -437,7 +437,7 @@ export const unit15: CourseUnit = {
     {
       term: "做了",
       romanization: "zuò le",
-      reading: "ㄗㄨㄛˋ ㄌㄜ˙",
+      reading: "ㄗㄨㄛˋ ˙ㄌㄜ",
       french: "Avoir fait",
       english: "Did (completed action)",
       example: {
@@ -505,7 +505,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "了",
       options: ["了", "過", "的", "在"],
       optionsHint: ["le", "guò", "de", "zài"],
-      optionsReading: ["ㄌㄜ", "ㄍㄨㄛˋ", "ㄉㄜ", "ㄗㄞˋ"],
+      optionsReading: ["˙ㄌㄜ", "ㄍㄨㄛˋ", "˙ㄉㄜ", "ㄗㄞˋ"],
       hint: "Quelle particule marque l'accomplissement d'une action ?",
     },
     {
@@ -529,7 +529,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "吃",
       options: ["吃", "吃了", "了吃", "吃過"],
       optionsHint: ["chī", "chī le", "le chī", "chī guò"],
-      optionsReading: ["ㄔ", "ㄔ ㄌㄜ", "ㄌㄜ ㄔ", "ㄔ ㄍㄨㄛˋ"],
+      optionsReading: ["ㄔ", "ㄔ ˙ㄌㄜ", "˙ㄌㄜ ㄔ", "ㄔ ㄍㄨㄛˋ"],
       hint: "Est-ce une habitude ou un événement ponctuel ?",
     },
     {
@@ -539,7 +539,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "我沒吃",
       options: ["我沒吃", "我不吃了", "我沒吃了", "我不了吃"],
       optionsHint: ["wǒ méi chī", "wǒ bù chī le", "wǒ méi chī le", "wǒ bù le chī"],
-      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ", "ㄨㄛˇ ㄅㄨˋ ㄔ ㄌㄜ", "ㄨㄛˇ ㄇㄟˊ ㄔ ㄌㄜ", "ㄨㄛˇ ㄅㄨˋ ㄌㄜ ㄔ"],
+      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ", "ㄨㄛˇ ㄅㄨˋ ㄔ ˙ㄌㄜ", "ㄨㄛˇ ㄇㄟˊ ㄔ ˙ㄌㄜ", "ㄨㄛˇ ㄅㄨˋ ˙ㄌㄜ ㄔ"],
     },
     {
       id: "unit-15-ex5",
@@ -558,7 +558,7 @@ export const unit15: CourseUnit = {
         "wǒ méi qù xuéxiào",
         "wǒ yǐjīng qù le xuéxiào",
       ],
-      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄑㄩˋ ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄧˇ ㄐㄧㄥ ㄑㄩˋ ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ"],
+      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ˙ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄑㄩˋ ˙ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄒㄩㄝˊ ㄒㄧㄠˋ", "ㄨㄛˇ ㄧˇ ㄐㄧㄥ ㄑㄩˋ ˙ㄌㄜ ㄒㄩㄝˊ ㄒㄧㄠˋ"],
       hint: "沒 et 了 peuvent-ils coexister dans une négation du passé ?",
       hintReading: "沒 et 了 peuvent-ils coexister dans une négation du passé ?",
     },
@@ -569,7 +569,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "了",
       options: ["了", "過", "是", "在"],
       optionsHint: ["le", "guò", "shì", "zài"],
-      optionsReading: ["ㄌㄜ", "ㄍㄨㄛˋ", "ㄕˋ", "ㄗㄞˋ"],
+      optionsReading: ["˙ㄌㄜ", "ㄍㄨㄛˋ", "ㄕˋ", "ㄗㄞˋ"],
       hint: "Événement spécifique accompli → quelle particule ?",
     },
     {
@@ -612,7 +612,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "我吃了",
       options: ["我吃了", "我吃過", "我在吃", "我吃"],
       optionsHint: ["wǒ chī le", "wǒ chī guò", "wǒ zài chī", "wǒ chī"],
-      optionsReading: ["ㄨㄛˇ ㄔ ㄌㄜ", "ㄨㄛˇ ㄔ ㄍㄨㄛˋ", "ㄨㄛˇ ㄗㄞˋ ㄔ", "ㄨㄛˇ ㄔ"],
+      optionsReading: ["ㄨㄛˇ ㄔ ˙ㄌㄜ", "ㄨㄛˇ ㄔ ㄍㄨㄛˋ", "ㄨㄛˇ ㄗㄞˋ ㄔ", "ㄨㄛˇ ㄔ"],
     },
     {
       id: "unit-15-ex11",
@@ -621,7 +621,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "他走了",
       options: ["他走了", "他走過", "他在走", "他沒走了"],
       optionsHint: ["tā zǒu le", "tā zǒu guò", "tā zài zǒu", "tā méi zǒu le"],
-      optionsReading: ["ㄊㄚ ㄗㄡˇ ㄌㄜ", "ㄊㄚ ㄗㄡˇ ㄍㄨㄛˋ", "ㄊㄚ ㄗㄞˋ ㄗㄡˇ", "ㄊㄚ ㄇㄟˊ ㄗㄡˇ ㄌㄜ"],
+      optionsReading: ["ㄊㄚ ㄗㄡˇ ˙ㄌㄜ", "ㄊㄚ ㄗㄡˇ ㄍㄨㄛˋ", "ㄊㄚ ㄗㄞˋ ㄗㄡˇ", "ㄊㄚ ㄇㄟˊ ㄗㄡˇ ˙ㄌㄜ"],
     },
     {
       id: "unit-15-ex12",
@@ -630,7 +630,7 @@ export const unit15: CourseUnit = {
       correctAnswer: "我們買了兩張票",
       options: ["我們買了兩張票", "我們買兩張票了", "我們沒買了票", "我們在買兩張票"],
       optionsHint: ["wǒmen mǎi le liǎng zhāng piào", "wǒmen mǎi liǎng zhāng piào le", "wǒmen méi mǎi le piào", "wǒmen zài mǎi liǎng zhāng piào"],
-      optionsReading: ["ㄨㄛˇ ㄇㄣ ㄇㄞˇ ㄌㄜ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ", "ㄨㄛˇ ㄇㄣ ㄇㄞˇ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ ㄌㄜ", "ㄨㄛˇ ㄇㄣ ㄇㄟˊ ㄇㄞˇ ㄌㄜ ㄆㄧㄠˋ", "ㄨㄛˇ ㄇㄣ ㄗㄞˋ ㄇㄞˇ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ"],
+      optionsReading: ["ㄨㄛˇ ˙ㄇㄣ ㄇㄞˇ ˙ㄌㄜ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ", "ㄨㄛˇ ˙ㄇㄣ ㄇㄞˇ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ ˙ㄌㄜ", "ㄨㄛˇ ˙ㄇㄣ ㄇㄟˊ ㄇㄞˇ ˙ㄌㄜ ㄆㄧㄠˋ", "ㄨㄛˇ ˙ㄇㄣ ㄗㄞˋ ㄇㄞˇ ㄌㄧㄤˇ ㄓㄤ ㄆㄧㄠˋ"],
     },
     {
       id: "unit-15-ex13",

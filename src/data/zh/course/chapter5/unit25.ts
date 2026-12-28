@@ -47,7 +47,7 @@ export const unit25: CourseUnit = {
         {
           type: "example",
           native: "過年的時候，我們全家會一起吃飯。",
-          romanization: "guònián de shíhou, wǒmen quánjiā huì yìqǐ chīfàn.",
+          romanization: "guònián de shíhòu, wǒmen quánjiā huì yìqǐ chīfàn.",
           translation:
             "Au moment du Nouvel An, toute la famille mange ensemble.",
           content:
@@ -96,7 +96,7 @@ export const unit25: CourseUnit = {
         {
           type: "example",
           native: "元宵節的時候，去平溪放天燈。",
-          romanization: "yuánxiāo jié de shíhou, qù Píngxī fàng tiāndēng.",
+          romanization: "yuánxiāo jié de shíhòu, qù Píngxī fàng tiāndēng.",
           translation:
             "Pendant la Fête des lanternes, on va lâcher des lanternes à Pingxi.",
           content:
@@ -110,7 +110,7 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Les fêtes taïwanaises rythment l'année. Voici les trois principales :\n\n過年 / 春節, le Nouvel An chinois (janvier-février) :\nC'est la fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant pair (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets neufs (va à la banque avant les fêtes pour les échanger), ne pas ouvrir l'enveloppe devant le donneur (c'est impoli, attends d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1 600 à 6 000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). Tout est fermé : restaurants, magasins, même les 7-Eleven ont des horaires réduits. Fais tes courses avant. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節, la fête de la Lune (septembre) :\nLa fête du barbecue. Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire qui associait la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) : des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête. Offrir des pomelos est une tradition.\n\n端午節, le festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans : les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur. C'est comme le débat pain au chocolat vs chocolatine en France.",
+            "Les fêtes taïwanaises rythment l'année. Voici les trois principales :\n\n過年 / 春節, le Nouvel An chinois (janvier-février) :\nC'est la fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxì, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant pair (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets neufs (va à la banque avant les fêtes pour les échanger), ne pas ouvrir l'enveloppe devant le donneur (c'est impoli, attends d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1 600 à 6 000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). Tout est fermé : restaurants, magasins, même les 7-Eleven ont des horaires réduits. Fais tes courses avant. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節, la fête de la Lune (septembre) :\nLa fête du barbecue. Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire qui associait la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) : des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête. Offrir des pomelos est une tradition.\n\n端午節, le festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans : les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur. C'est comme le débat pain au chocolat vs chocolatine en France.",
         },
         {
           type: "example",
@@ -122,7 +122,7 @@ export const unit25: CourseUnit = {
         {
           type: "example",
           native: "除夕那天，我們全家人都會回老家吃年夜飯",
-          romanization: "chúxī nà tiān, wǒmen quánjiā rén dōu huì huí lǎojiā chī niányè fàn",
+          romanization: "chúxì nà tiān, wǒmen quánjiā rén dōu huì huí lǎojiā chī niányè fàn",
           translation: "Le soir du réveillon, toute la famille rentre au pays pour le dîner du Nouvel An",
           content: "回老家 (rentrer dans sa ville natale) est le grand mouvement de population du Nouvel An. Comme Noël en France, mais à l'échelle d'un continent.",
         },
@@ -189,13 +189,13 @@ export const unit25: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul est invité chez la famille de son amie 小美 pour le réveillon du Nouvel An chinois (除夕 chúxī).",
+      "Paul est invité chez la famille de son amie 小美 pour le réveillon du Nouvel An chinois (除夕 chúxì).",
     lines: [
       {
         speaker: "小美",
         native: "過年的時候，我們全家都會一起吃年夜飯，你要參加嗎？",
         romanization:
-          "guònián de shíhou, wǒmen quánjiā dōu huì yìqǐ chī niányè fàn, nǐ yào cānjiā ma?",
+          "guònián de shíhòu, wǒmen quánjiā dōu huì yìqǐ chī niányè fàn, nǐ yào cānjiā ma?",
         french:
           "Au moment du Nouvel An, toute ma famille mange ensemble le dîner du réveillon, tu veux venir ?",
       },
@@ -216,7 +216,7 @@ export const unit25: CourseUnit = {
       {
         speaker: "Paul",
         native: "哇，太客氣了！我每年都想體驗台灣的過年。",
-        romanization: "wa, tài kèqi le! wǒ měinián dōu xiǎng tǐyàn Táiwān de guònián.",
+        romanization: "wa, tài kèqì le! wǒ měinián dōu xiǎng tǐyàn Táiwān de guònián.",
         french:
           "Waouh, c'est trop gentil ! Chaque année, je veux vivre le Nouvel An taïwanais.",
       },
@@ -368,13 +368,13 @@ export const unit25: CourseUnit = {
     },
     {
       term: "的時候",
-      romanization: "de shíhou",
-      reading: "ㄉㄜ˙ ㄕˊ ㄏㄡˋ",
+      romanization: "de shíhòu",
+      reading: "˙ㄉㄜ ㄕˊ ㄏㄡˋ",
       french: "Quand, au moment de",
       english: "When / at the time of",
       example: {
         sentence: "吃飯的時候不要看手機。",
-        romanization: "chīfàn de shíhou bú yào kàn shǒujī.",
+        romanization: "chīfàn de shíhòu bú yào kàn shǒujī.",
         translation: "Ne regarde pas ton téléphone en mangeant.",
       },
     },
@@ -422,7 +422,7 @@ export const unit25: CourseUnit = {
       english: "To have a holiday / day off",
       example: {
         sentence: "過年放假一個星期。",
-        romanization: "guònián fàngjià yí ge xīngqī.",
+        romanization: "guònián fàngjià yí ge xīngqí.",
         translation: "On a une semaine de congé pour le Nouvel An.",
       },
     },
@@ -484,7 +484,7 @@ export const unit25: CourseUnit = {
       correctAnswer: "的時候",
       options: ["的時候", "以後", "以前", "的話"],
       optionsHint: ["de shíhòu", "yǐhòu", "yǐqián", "de huà"],
-      optionsReading: ["ㄉㄜ˙ ㄕˊ ㄏㄡˋ", "ㄧˇ ㄏㄡˋ", "ㄧˇ ㄑㄧㄢˊ", "ㄉㄜ˙ ㄏㄨㄚˋ"],
+      optionsReading: ["˙ㄉㄜ ㄕˊ ㄏㄡˋ", "ㄧˇ ㄏㄡˋ", "ㄧˇ ㄑㄧㄢˊ", "˙ㄉㄜ ㄏㄨㄚˋ"],
       hint: "Quelle expression signifie « au moment de » ?",
       hintReading: "Quelle expression signifie « au moment de » ?",
     },

@@ -39,7 +39,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taïwanais utilisent aussi ces termes pour des non-parents. 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
+            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taïwanais utilisent aussi ces termes pour des non-parents. 叔叔 (shúshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit82: CourseUnit = {
         {
           type: "example",
           native: "我有一個弟弟和一個妹妹。",
-          romanization: "wǒ yǒu yí gè dìdi hé yí gè mèimei.",
+          romanization: "wǒ yǒu yí ge dìdi hé yí ge mèimei.",
           translation: "J'ai un petit frère et une petite sœur.",
           content:
             "弟弟 = petit frère, 妹妹 = petite sœur. 和 = et.",
@@ -76,7 +76,7 @@ export const unit82: CourseUnit = {
         {
           type: "example",
           native: "他們下個月要結婚了。",
-          romanization: "tāmen xià gè yuè yào jiéhūn le.",
+          romanization: "tāmen xià ge yuè yào jiéhūn le.",
           translation: "Ils vont se marier le mois prochain.",
           content:
             "結婚 (jiéhūn) = se marier (結 = nouer, 婚 = mariage). 要...了 = va bientôt...",
@@ -121,7 +121,7 @@ export const unit82: CourseUnit = {
         {
           type: "example",
           native: "你有幾個兄弟姐妹？",
-          romanization: "nǐ yǒu jǐ gè xiōngdì jiěmèi?",
+          romanization: "nǐ yǒu jǐ ge xiōngdì jiěmèi?",
           translation: "Tu as combien de frères et sœurs ?",
           content:
             "兄弟姐妹 (xiōngdì jiěmèi) = frères et sœurs. 幾個 = combien (nombre limité).",
@@ -161,7 +161,7 @@ export const unit82: CourseUnit = {
         {
           type: "comparison",
           content:
-            "親戚 vs 家人 : 家人 (jiārén) = famille proche (parents, frères/sœurs, conjoint, enfants). 親戚 (qīnqi) = famille élargie (oncles, tantes, cousins, etc.). On dit 我的家人 (ma famille) pour les proches et 我的親戚 (mes parents/famille élargie) pour le reste.",
+            "親戚 vs 家人 : 家人 (jiārén) = famille proche (parents, frères/sœurs, conjoint, enfants). 親戚 (qīnqī) = famille élargie (oncles, tantes, cousins, etc.). On dit 我的家人 (ma famille) pour les proches et 我的親戚 (mes parents/famille élargie) pour le reste.",
         },
       ],
     },
@@ -180,7 +180,7 @@ export const unit82: CourseUnit = {
       {
         speaker: "你",
         native: "有，我有一個姐姐和一個弟弟。",
-        romanization: "yǒu, wǒ yǒu yí gè jiějie hé yí gè dìdi.",
+        romanization: "yǒu, wǒ yǒu yí ge jiějie hé yí ge dìdi.",
         french: "Oui, j'ai une grande sœur et un petit frère.",
         note: "姐姐 = grande sœur (plus âgée), 弟弟 = petit frère (plus jeune).",
       },
@@ -206,7 +206,7 @@ export const unit82: CourseUnit = {
       {
         speaker: "你",
         native: "還沒。你呢？聽說你下個月要結婚了，恭喜！紅包要包多少？",
-        romanization: "hái méi. nǐ ne? tīngshuō nǐ xià gè yuè yào jiéhūn le, gōngxǐ! hóngbāo yào bāo duōshǎo?",
+        romanization: "hái méi. nǐ ne? tīngshuō nǐ xià ge yuè yào jiéhūn le, gōngxǐ! hóngbāo yào bāo duōshǎo?",
         french: "Pas encore. Et toi ? J'ai entendu dire que tu te maries le mois prochain, félicitations ! Il faut mettre combien dans l'enveloppe rouge ?",
         note: "恭喜 = félicitations. 聽說 = j'ai entendu dire. La question du 紅包 est tout à fait normale.",
       },
@@ -225,7 +225,7 @@ export const unit82: CourseUnit = {
     {
       term: "爸爸",
       romanization: "bàba",
-      reading: "ㄅㄚˋ ㄅㄚ˙",
+      reading: "ㄅㄚˋ ˙ㄅㄚ",
       french: "Papa",
       english: "Dad",
       example: {
@@ -237,7 +237,7 @@ export const unit82: CourseUnit = {
     {
       term: "媽媽",
       romanization: "māma",
-      reading: "ㄇㄚ ㄇㄚ˙",
+      reading: "ㄇㄚ ˙ㄇㄚ",
       french: "Maman",
       english: "Mom",
       example: {
@@ -249,7 +249,7 @@ export const unit82: CourseUnit = {
     {
       term: "哥哥",
       romanization: "gēge",
-      reading: "ㄍㄜ ㄍㄜ˙",
+      reading: "ㄍㄜ ˙ㄍㄜ",
       french: "Grand frère",
       english: "Older brother",
       example: {
@@ -261,7 +261,7 @@ export const unit82: CourseUnit = {
     {
       term: "姐姐",
       romanization: "jiějie",
-      reading: "ㄐㄧㄝˇ ㄐㄧㄝ˙",
+      reading: "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
       french: "Grande sœur",
       english: "Older sister",
       example: {
@@ -273,7 +273,7 @@ export const unit82: CourseUnit = {
     {
       term: "弟弟",
       romanization: "dìdi",
-      reading: "ㄉㄧˋ ㄉㄧ˙",
+      reading: "ㄉㄧˋ ˙ㄉㄧ",
       french: "Petit frère",
       english: "Younger brother",
       example: {
@@ -285,31 +285,31 @@ export const unit82: CourseUnit = {
     {
       term: "妹妹",
       romanization: "mèimei",
-      reading: "ㄇㄟˋ ㄇㄟ˙",
+      reading: "ㄇㄟˋ ˙ㄇㄟ",
       french: "Petite sœur",
       english: "Younger sister",
       example: {
         sentence: "妹妹很喜歡畫畫。",
-        romanization: "mèimei hěn xǐhuan huàhuà.",
+        romanization: "mèimei hěn xǐhuān huàhuà.",
         translation: "Ma petite sœur aime beaucoup dessiner.",
       },
     },
     {
       term: "爺爺",
       romanization: "yéye",
-      reading: "ㄧㄝˊ ㄧㄝ˙",
+      reading: "ㄧㄝˊ ˙ㄧㄝ",
       french: "Grand-père (paternel)",
       english: "Paternal grandfather",
       example: {
         sentence: "爺爺每天早上去公園。",
-        romanization: "yéye měitiān zǎoshang qù gōngyuán.",
+        romanization: "yéye měitiān zǎoshàng qù gōngyuán.",
         translation: "Grand-père va au parc tous les matins.",
       },
     },
     {
       term: "奶奶",
       romanization: "nǎinai",
-      reading: "ㄋㄞˇ ㄋㄞ˙",
+      reading: "ㄋㄞˇ ˙ㄋㄞ",
       french: "Grand-mère (paternelle)",
       english: "Paternal grandmother",
       example: {
@@ -321,7 +321,7 @@ export const unit82: CourseUnit = {
     {
       term: "兒子",
       romanization: "érzi",
-      reading: "ㄦˊ ㄗ˙",
+      reading: "ㄦˊ ˙ㄗ",
       french: "Fils",
       english: "Son",
       example: {
@@ -345,7 +345,7 @@ export const unit82: CourseUnit = {
     {
       term: "丈夫",
       romanization: "zhàngfu",
-      reading: "ㄓㄤˋ ㄈㄨ˙",
+      reading: "ㄓㄤˋ ˙ㄈㄨ",
       french: "Mari, époux",
       english: "Husband",
       example: {
@@ -357,7 +357,7 @@ export const unit82: CourseUnit = {
     {
       term: "太太",
       romanization: "tàitai",
-      reading: "ㄊㄞˋ ㄊㄞ˙",
+      reading: "ㄊㄞˋ ˙ㄊㄞ",
       french: "Femme, épouse",
       english: "Wife",
       example: {
@@ -392,13 +392,13 @@ export const unit82: CourseUnit = {
     },
     {
       term: "親戚",
-      romanization: "qīnqi",
-      reading: "ㄑㄧㄣ ㄑㄧˋ",
+      romanization: "qīnqī",
+      reading: "ㄑㄧㄣ ㄑㄧ",
       french: "Parents, famille élargie",
       english: "Relatives",
       example: {
         sentence: "過年的時候要去看親戚。",
-        romanization: "guònián de shíhòu yào qù kàn qīnqi.",
+        romanization: "guònián de shíhòu yào qù kàn qīnqī.",
         translation: "Pendant le Nouvel An, on va rendre visite à la famille.",
       },
     },
@@ -424,7 +424,7 @@ export const unit82: CourseUnit = {
       correctAnswer: "哥哥",
       options: ["哥哥", "弟弟", "姐姐", "爸爸"],
       optionsHint: ["gēge", "dìdi", "jiějie", "bàba"],
-      optionsReading: ["ㄍㄜ ㄍㄜ˙", "ㄉㄧˋ ㄉㄧ˙", "ㄐㄧㄝˇ ㄐㄧㄝ˙", "ㄅㄚˋ ㄅㄚ˙"],
+      optionsReading: ["ㄍㄜ ˙ㄍㄜ", "ㄉㄧˋ ˙ㄉㄧ", "ㄐㄧㄝˇ ˙ㄐㄧㄝ", "ㄅㄚˋ ˙ㄅㄚ"],
       hint: "Un frère plus âgé que soi.",
       hintReading: "Un frère plus âgé que soi.",
     },
@@ -446,10 +446,10 @@ export const unit82: CourseUnit = {
         "jiéhūn nǐ le ma?",
       ],
       optionsReading: [
-        "ㄋㄧˇ ㄐㄧㄝˊ ㄏㄨㄣ ㄌㄜ˙ ㄇㄚ˙",
-        "ㄋㄧˇ ㄧㄠˋ ㄐㄧㄝˊ ㄏㄨㄣ ㄇㄚ˙",
-        "ㄋㄧˇ ㄐㄧㄝˊ ㄏㄨㄣ ㄏㄠˇ ㄇㄚ˙",
-        "ㄐㄧㄝˊ ㄏㄨㄣ ㄋㄧˇ ㄌㄜ˙ ㄇㄚ˙",
+        "ㄋㄧˇ ㄐㄧㄝˊ ㄏㄨㄣ ˙ㄌㄜ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄧㄠˋ ㄐㄧㄝˊ ㄏㄨㄣ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄐㄧㄝˊ ㄏㄨㄣ ㄏㄠˇ ˙ㄇㄚ",
+        "ㄐㄧㄝˊ ㄏㄨㄣ ㄋㄧˇ ˙ㄌㄜ ˙ㄇㄚ",
       ],
     },
     {
@@ -470,8 +470,8 @@ export const unit82: CourseUnit = {
       question: "我的___都住在法國。(Toute ma famille habite en France.)",
       correctAnswer: "家人",
       options: ["家人", "親戚", "朋友", "同事"],
-      optionsHint: ["jiārén", "qīnqi", "péngyou", "tóngshì"],
-      optionsReading: ["ㄐㄧㄚ ㄖㄣˊ", "ㄑㄧㄣ ㄑㄧˋ", "ㄆㄥˊ ㄧㄡˇ", "ㄊㄨㄥˊ ㄕˋ"],
+      optionsHint: ["jiārén", "qīnqī", "péngyǒu", "tóngshì"],
+      optionsReading: ["ㄐㄧㄚ ㄖㄣˊ", "ㄑㄧㄣ ㄑㄧ", "ㄆㄥˊ ㄧㄡˇ", "ㄊㄨㄥˊ ㄕˋ"],
       hint: "Les membres de la famille proche.",
       hintReading: "Les membres de la famille proche.",
     },
@@ -489,14 +489,14 @@ export const unit82: CourseUnit = {
       optionsHint: [
         "wǒ de érzi jīnnián wǔ suì",
         "wǒ de nǚ'ér jīnnián wǔ suì",
-        "jīnnián wǒ érzi wǔ gè",
+        "jīnnián wǒ érzi wǔ ge",
         "wǔ suì jīnnián wǒ de érzi",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄉㄜ˙ ㄦˊ ㄗ˙ ㄐㄧㄣ ㄋㄧㄢˊ ㄨˇ ㄙㄨㄟˋ",
-        "ㄨㄛˇ ㄉㄜ˙ ㄋㄩˇ ㄦˊ ㄐㄧㄣ ㄋㄧㄢˊ ㄨˇ ㄙㄨㄟˋ",
-        "ㄐㄧㄣ ㄋㄧㄢˊ ㄨㄛˇ ㄦˊ ㄗ˙ ㄨˇ ㄍㄜˋ",
-        "ㄨˇ ㄙㄨㄟˋ ㄐㄧㄣ ㄋㄧㄢˊ ㄨㄛˇ ㄉㄜ˙ ㄦˊ ㄗ˙",
+        "ㄨㄛˇ ˙ㄉㄜ ㄦˊ ˙ㄗ ㄐㄧㄣ ㄋㄧㄢˊ ㄨˇ ㄙㄨㄟˋ",
+        "ㄨㄛˇ ˙ㄉㄜ ㄋㄩˇ ㄦˊ ㄐㄧㄣ ㄋㄧㄢˊ ㄨˇ ㄙㄨㄟˋ",
+        "ㄐㄧㄣ ㄋㄧㄢˊ ㄨㄛˇ ㄦˊ ˙ㄗ ㄨˇ ˙ㄍㄜ",
+        "ㄨˇ ㄙㄨㄟˋ ㄐㄧㄣ ㄋㄧㄢˊ ㄨㄛˇ ˙ㄉㄜ ㄦˊ ˙ㄗ",
       ],
     },
     {
@@ -517,8 +517,8 @@ export const unit82: CourseUnit = {
       question: "過年的時候要去看___。(Pendant le Nouvel An, on va rendre visite à la famille élargie.)",
       correctAnswer: "親戚",
       options: ["親戚", "家人", "朋友", "同學"],
-      optionsHint: ["qīnqi", "jiārén", "péngyou", "tóngxué"],
-      optionsReading: ["ㄑㄧㄣ ㄑㄧˋ", "ㄐㄧㄚ ㄖㄣˊ", "ㄆㄥˊ ㄧㄡˇ", "ㄊㄨㄥˊ ㄒㄩㄝˊ"],
+      optionsHint: ["qīnqī", "jiārén", "péngyǒu", "tóngxué"],
+      optionsReading: ["ㄑㄧㄣ ㄑㄧ", "ㄐㄧㄚ ㄖㄣˊ", "ㄆㄥˊ ㄧㄡˇ", "ㄊㄨㄥˊ ㄒㄩㄝˊ"],
       hint: "La famille au sens large : oncles, tantes, cousins...",
       hintReading: "La famille au sens large : oncles, tantes, cousins...",
     },

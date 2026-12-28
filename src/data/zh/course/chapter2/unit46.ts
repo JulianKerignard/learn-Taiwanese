@@ -31,10 +31,10 @@ export const unit46: CourseUnit = {
         {
           type: "example",
           native: "今天星期四。",
-          romanization: "jīntiān xīngqīsì.",
+          romanization: "jīntiān xīngqísì.",
           translation: "Aujourd'hui c'est jeudi.",
           content:
-            "Les jours de la semaine sont aussi numérotés : 星期一 (lundi = jour 1), 星期二 (mardi = jour 2)... jusqu'à 星期六 (samedi = jour 6). L'exception : dimanche = 星期天 (xīngqītiān) ou 星期日 (xīngqīrì). À Taïwan, on entend aussi 禮拜 (lǐbài) à la place de 星期 : 禮拜一, 禮拜二, etc.",
+            "Les jours de la semaine sont aussi numérotés : 星期一 (lundi = jour 1), 星期二 (mardi = jour 2)... jusqu'à 星期六 (samedi = jour 6). L'exception : dimanche = 星期天 (xīngqítiān) ou 星期日 (xīngqírì). À Taïwan, on entend aussi 禮拜 (lǐbài) à la place de 星期 : 禮拜一, 禮拜二, etc.",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit46: CourseUnit = {
         {
           type: "example",
           native: "今天星期幾？",
-          romanization: "jīntiān xīngqī jǐ?",
+          romanization: "jīntiān xīngqí jǐ?",
           translation: "On est quel jour aujourd'hui ? (quel jour de la semaine ?)",
           content:
             "星期幾 = quel jour de la semaine. Réponse : 今天星期三 (aujourd'hui c'est mercredi). Attention : pour le dimanche, on ne dit pas 星期七 mais 星期天 ou 星期日.",
@@ -79,7 +79,7 @@ export const unit46: CourseUnit = {
         {
           type: "example",
           native: "你明天早上有沒有空？",
-          romanization: "nǐ míngtiān zǎoshang yǒu méiyǒu kòng?",
+          romanization: "nǐ míngtiān zǎoshàng yǒu méiyǒu kòng?",
           translation: "Tu es libre demain matin ?",
           content:
             "有空 (yǒu kòng) = avoir du temps libre, être disponible. 有沒有空 = est-ce que tu es libre. C'est la question pour proposer un rendez-vous à Taïwan. On peut aussi dire 你有時間嗎？ (tu as le temps ?) mais 有沒有空 est plus naturel.",
@@ -87,7 +87,7 @@ export const unit46: CourseUnit = {
         {
           type: "example",
           native: "我們約星期六，好不好？",
-          romanization: "wǒmen yuē xīngqīliù, hǎo bù hǎo?",
+          romanization: "wǒmen yuē xīngqíliù, hǎo bù hǎo?",
           translation: "On se donne rendez-vous samedi, d'accord ?",
           content:
             "約 (yuē) = prendre rendez-vous, fixer un moment. 好不好 (hǎo bù hǎo) = d'accord ou pas ? C'est une façon courante de demander confirmation à Taïwan. La structure verbe + 不 + verbe est une alternative à 嗎 pour les questions oui/non.",
@@ -158,7 +158,7 @@ export const unit46: CourseUnit = {
       {
         speaker: "小華",
         native: "小芳，你這個星期六有沒有空？",
-        romanization: "xiǎo fāng, nǐ zhège xīngqīliù yǒu méiyǒu kòng?",
+        romanization: "xiǎo fāng, nǐ zhège xīngqíliù yǒu méiyǒu kòng?",
         french: "Xiao Fang, tu es libre ce samedi ?",
         note: "有沒有空 pour demander la disponibilité.",
       },
@@ -166,7 +166,7 @@ export const unit46: CourseUnit = {
         speaker: "小芳",
         native: "星期六早上我有課，下午就有空了。怎麼了？",
         romanization:
-          "xīngqīliù zǎoshang wǒ yǒu kè, xiàwǔ jiù yǒu kòng le. zěnme le?",
+          "xīngqíliù zǎoshàng wǒ yǒu kè, xiàwǔ jiù yǒu kòng le. zěnme le?",
         french:
           "Samedi matin j'ai cours, mais l'après-midi je suis libre. Pourquoi ?",
         note: "就 (jiù) = alors, dans ce cas. 怎麼了 = qu'est-ce qu'il y a ?",
@@ -215,7 +215,7 @@ export const unit46: CourseUnit = {
         speaker: "小芳",
         native: "那星期六我們一起慶祝，等一下我再傳訊息給你！",
         romanization:
-          "nà xīngqīliù wǒmen yìqǐ qìngzhù, děng yíxià wǒ zài chuán xùnxī gěi nǐ!",
+          "nà xīngqíliù wǒmen yìqǐ qìngzhù, děng yíxià wǒ zài chuán xùnxí gěi nǐ!",
         french:
           "Alors samedi on fête ça ensemble, je t'envoie un message tout à l'heure !",
         note: "慶祝 (qìngzhù) = célébrer. 傳訊息 = envoyer un message.",
@@ -269,13 +269,13 @@ export const unit46: CourseUnit = {
     },
     {
       term: "星期",
-      romanization: "xīngqī",
-      reading: "ㄒㄧㄥ ㄑㄧ",
+      romanization: "xīngqí",
+      reading: "ㄒㄧㄥ ㄑㄧˊ",
       french: "Semaine, jour de la semaine",
       english: "Week / Day of the week",
       example: {
         sentence: "這個星期你忙嗎？",
-        romanization: "zhège xīngqī nǐ máng ma?",
+        romanization: "zhège xīngqí nǐ máng ma?",
         translation: "Tu es occupé(e) cette semaine ?",
       },
     },
@@ -341,13 +341,13 @@ export const unit46: CourseUnit = {
     },
     {
       term: "早上",
-      romanization: "zǎoshang",
+      romanization: "zǎoshàng",
       reading: "ㄗㄠˇ ㄕㄤˋ",
       french: "Matin",
       english: "Morning",
       example: {
         sentence: "我早上七點起床。",
-        romanization: "wǒ zǎoshang qī diǎn qǐchuáng.",
+        romanization: "wǒ zǎoshàng qī diǎn qǐchuáng.",
         translation: "Je me lève à 7h du matin.",
       },
     },
@@ -432,8 +432,8 @@ export const unit46: CourseUnit = {
       question: "今天___三。(Aujourd'hui c'est mercredi.)",
       correctAnswer: "星期",
       options: ["星期", "禮拜", "月", "號"],
-      optionsHint: ["xīngqī", "lǐbài", "yuè", "hào"],
-      optionsReading: ["ㄒㄧㄥ ㄑㄧ", "ㄌㄧˇ ㄅㄞˋ", "ㄩㄝˋ", "ㄏㄠˋ"],
+      optionsHint: ["xīngqí", "lǐbài", "yuè", "hào"],
+      optionsReading: ["ㄒㄧㄥ ㄑㄧˊ", "ㄌㄧˇ ㄅㄞˋ", "ㄩㄝˋ", "ㄏㄠˋ"],
       hint: "Quel mot précède le numéro du jour de la semaine ?",
     },
     {

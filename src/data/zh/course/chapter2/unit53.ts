@@ -156,7 +156,7 @@ export const unit53: CourseUnit = {
         {
           type: "example",
           native: "他每個週末都去廟裡拜拜。",
-          romanization: "tā měi gè zhōumò dōu qù miào lǐ bàibài.",
+          romanization: "tā měi ge zhōumò dōu qù miào lǐ bàibài.",
           translation: "Il va prier au temple chaque week-end.",
           content:
             "Les visites aux temples (廟, miào) font partie intégrante de la vie taïwanaise. 拜拜 (bàibài) signifie prier/faire ses dévotions. Ce n'est pas uniquement religieux : beaucoup de Taïwanais y vont par tradition familiale ou pour demander la bonne fortune. Les temples sont aussi des centres communautaires animés.",

@@ -23,7 +23,7 @@ export const unit78: CourseUnit = {
         {
           type: "example",
           native: "我在蝦皮下單了一個東西。",
-          romanization: "wǒ zài xiāpí xiàdān le yí gè dōngxi.",
+          romanization: "wǒ zài xiāpí xiàdān le yí ge dōngxī.",
           translation: "J'ai passé une commande sur Shopee.",
           content:
             "下單 (xiàdān) = passer commande. 在 + plateforme + 下單 = commander sur...",
@@ -79,7 +79,7 @@ export const unit78: CourseUnit = {
         {
           type: "example",
           native: "這個東西的評價很好，我想買。",
-          romanization: "zhège dōngxi de píngjià hěn hǎo, wǒ xiǎng mǎi.",
+          romanization: "zhège dōngxī de píngjià hěn hǎo, wǒ xiǎng mǎi.",
           translation: "Cet article a de très bons avis, je veux l'acheter.",
           content:
             "評價 (píngjià) = avis/évaluation. 評價很好 = les avis sont bons.",
@@ -108,7 +108,7 @@ export const unit78: CourseUnit = {
         {
           type: "example",
           native: "雙十一的時候東西都很便宜。",
-          romanization: "shuāng shíyī de shíhòu dōngxi dōu hěn piányi.",
+          romanization: "shuāng shíyī de shíhòu dōngxī dōu hěn piányí.",
           translation: "Pendant le 11.11, tout est très bon marché.",
           content:
             "雙十一 = Double 11 (11 novembre). 都 = tout/tous. 便宜 = bon marché.",
@@ -132,7 +132,7 @@ export const unit78: CourseUnit = {
         {
           type: "example",
           native: "這個東西壞了，我要退貨。",
-          romanization: "zhège dōngxi huài le, wǒ yào tuìhuò.",
+          romanization: "zhège dōngxī huài le, wǒ yào tuìhuò.",
           translation: "Cet article est défectueux, je veux le retourner.",
           content:
             "退貨 (tuìhuò) = retourner un article. 壞了 = cassé/défectueux.",
@@ -182,7 +182,7 @@ export const unit78: CourseUnit = {
       {
         speaker: "你",
         native: "小美，我在蝦皮買了一件衣服，可是尺寸不對。",
-        romanization: "Xiǎo Měi, wǒ zài xiāpí mǎi le yí jiàn yīfu, kěshì chǐcùn búduì.",
+        romanization: "Xiǎo Měi, wǒ zài xiāpí mǎi le yí jiàn yīfú, kěshì chǐcùn búduì.",
         french: "Xiao Mei, j'ai acheté un vêtement sur Shopee, mais la taille n'est pas bonne.",
       },
       {
@@ -371,7 +371,7 @@ export const unit78: CourseUnit = {
       english: "Size, dimensions",
       example: {
         sentence: "這件衣服的尺寸是M號。",
-        romanization: "zhè jiàn yīfu de chǐcùn shì M hào.",
+        romanization: "zhè jiàn yīfú de chǐcùn shì M hào.",
         translation: "La taille de ce vêtement est M.",
       },
     },
@@ -395,7 +395,7 @@ export const unit78: CourseUnit = {
       english: "To receive goods",
       example: {
         sentence: "我已經收貨了，謝謝。",
-        romanization: "wǒ yǐjīng shōuhuò le, xièxie.",
+        romanization: "wǒ yǐjīng shōuhuò le, xièxiè.",
         translation: "J'ai bien reçu la livraison, merci.",
       },
     },
@@ -443,12 +443,12 @@ export const unit78: CourseUnit = {
       question: "Comment dit-on « Les frais de livraison sont gratuits » ?",
       correctAnswer: "運費免費",
       options: ["運費免費", "免運付款", "運費很貴", "不用寄"],
-      optionsHint: ["yùnfèi miǎnfèi", "miǎnyùn fùkuǎn", "yùnfèi hěn guì", "bùyòng jì"],
+      optionsHint: ["yùnfèi miǎnfèi", "miǎnyùn fùkuǎn", "yùnfèi hěn guì", "búyòng jì"],
       optionsReading: [
         "ㄩㄣˋ ㄈㄟˋ ㄇㄧㄢˇ ㄈㄟˋ",
         "ㄇㄧㄢˇ ㄩㄣˋ ㄈㄨˋ ㄎㄨㄢˇ",
         "ㄩㄣˋ ㄈㄟˋ ㄏㄣˇ ㄍㄨㄟˋ",
-        "ㄅㄨˋ ㄩㄥˋ ㄐㄧˋ",
+        "ㄅㄨˊ ㄩㄥˋ ㄐㄧˋ",
       ],
     },
     {

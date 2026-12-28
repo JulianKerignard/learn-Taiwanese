@@ -463,7 +463,7 @@ const transportLesson: Lesson = {
       native: "請問，到台北車站怎麼走？",
       romanization: "Qǐngwèn, dào Táiběi chēzhàn zěnme zǒu?",
       reading:
-        "ㄑㄧㄥˇ ㄨㄣˋ ㄉㄠˋ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ㄇㄜ˙ ㄗㄡˇ",
+        "ㄑㄧㄥˇ ㄨㄣˋ ㄉㄠˋ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ˙ㄇㄜ ㄗㄡˇ",
       french: "Comment aller à la gare de Taipei ?",
       english: "How do I get to Taipei Main Station?",
       context: "台北車站 est le principal nœud de transport de Taipei.",
@@ -481,14 +481,14 @@ const transportLesson: Lesson = {
       native: "請問這班車到九份嗎？",
       romanization: "Qǐngwèn zhè bān chē dào Jiǔfèn ma?",
       reading:
-        "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ㄅㄢ ㄔㄜ ㄉㄠˋ ㄐㄧㄡˇ ㄈㄣˋ ㄇㄚ˙",
+        "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ㄅㄢ ㄔㄜ ㄉㄠˋ ㄐㄧㄡˇ ㄈㄣˋ ˙ㄇㄚ",
       french: "Ce bus va-t-il à Jiufen ?",
       english: "Does this bus go to Jiufen?",
     },
     {
       native: "我要到這個地址。",
       romanization: "Wǒ yào dào zhè ge dìzhǐ.",
-      reading: "ㄨㄛˇ ㄧㄠˋ ㄉㄠˋ ㄓㄜˋ ㄍㄜˋ ㄉㄧˋ ㄓˇ",
+      reading: "ㄨㄛˇ ㄧㄠˋ ㄉㄠˋ ㄓㄜˋ ˙ㄍㄜ ㄉㄧˋ ㄓˇ",
       french: "Je veux aller à cette adresse.",
       english: "I want to go to this address.",
       context:
@@ -511,7 +511,7 @@ const transportLesson: Lesson = {
     {
       native: "悠遊卡可以加值嗎？",
       romanization: "Yōuyóu kǎ kěyǐ jiāzhí ma?",
-      reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄎㄜˇ ㄧˇ ㄐㄧㄚ ㄓˊ ㄇㄚ˙",
+      reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄎㄜˇ ㄧˇ ㄐㄧㄚ ㄓˊ ˙ㄇㄚ",
       french: "Puis-je recharger la EasyCard ?",
       english: "Can I top up the EasyCard?",
       context:

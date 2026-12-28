@@ -23,7 +23,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Le ton neutre (輕聲 qīngshēng) : certaines syllabes perdent leur ton et deviennent « légères ». Cela arrive dans :\n- Les suffixes grammaticaux : 嗎, 的, 了, 吧, 呢, 吧\n- La 2e syllabe des mots redoublés : 媽媽 (māma, pas māmā), 爸爸 (bàba), 謝謝 (xièxie)\n- Certains suffixes de mots : 桌子 (zhuōzi), 朋友 (péngyǒu → péngyou)",
+            "Le ton neutre (輕聲 qīngshēng) : certaines syllabes perdent leur ton et deviennent « légères ». Cela arrive dans :\n- Les suffixes grammaticaux : 嗎, 的, 了, 吧, 呢\n- La 2e syllabe des noms de famille redoublés : 媽媽 (māma, pas māmā), 爸爸 (bàba)\n- Le suffixe 子 : 桌子 (zhuōzi), 椅子 (yǐzi)\n- Quelques mots courants : 漂亮 (piàoliang), 覺得 (juéde)\n\nÀ Taïwan, le ton neutre est plus rare qu'à Pékin : 朋友 se dit péngyǒu et 謝謝 xièxiè, avec leurs deux tons.",
         },
         {
           type: "example",
@@ -36,10 +36,10 @@ export const unit26: CourseUnit = {
         {
           type: "example",
           native: "我覺得這個東西很好吃。",
-          romanization: "wǒ juéde zhège dōngxi hěn hǎochī.",
+          romanization: "wǒ juéde zhège dōngxī hěn hǎochī.",
           translation: "Je trouve que ce truc est délicieux.",
           content:
-            "東西 : le 西 se prononce en ton neutre (dōngxi, pas dōngxī). 覺得 : le 得 est aussi neutre (juéde).",
+            "東西 : le 西 garde son ton 1 à Taïwan (dōngxī) ; un Pékinois le dit en ton neutre (dōngxi). 覺得 : le 得 est neutre partout (juéde).",
         },
         {
           type: "text",
@@ -106,12 +106,12 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Cherche le ton de chaque mot avant de le prononcer :\n\n1+1 : 今天 (jīntiān), 星期 (xīngqī), 咖啡 (kāfēi), 飛機 (fēijī), 開心 (kāixīn)\n1+2 : 中文 (zhōngwén), 生活 (shēnghuó), 中國 (zhōngguó)\n1+4 : 工作 (gōngzuò), 天氣 (tiānqì)\n2+1 : 台灣 (Táiwān)",
+            "Cherche le ton de chaque mot avant de le prononcer :\n\n1+1 : 今天 (jīntiān), 咖啡 (kāfēi), 飛機 (fēijī), 開心 (kāixīn)\n1+2 : 中文 (zhōngwén), 星期 (xīngqí), 生活 (shēnghuó), 中國 (zhōngguó)\n1+4 : 工作 (gōngzuò), 天氣 (tiānqì)\n2+1 : 台灣 (Táiwān)",
         },
         {
           type: "text",
           content:
-            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 星期 xīngqī, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 中國 zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學校 xuéxiào, 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn\n4+neutre : 認識 rènshi",
+            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 星期 xīngqí, 中國 zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學校 xuéxiào, 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn, 認識 rènshì\n4+neutre : 漂亮 piàoliang",
         },
         {
           type: "tip",
@@ -181,7 +181,7 @@ export const unit26: CourseUnit = {
       {
         speaker: "店員",
         native: "沒關係，多練習就好了。你的綠茶來了！",
-        romanization: "méi guānxi, duō liànxí jiù hǎo le. nǐ de lǜchá lái le!",
+        romanization: "méi guānxì, duō liànxí jiù hǎo le. nǐ de lǜchá lái le!",
         french: "Pas grave, il suffit de pratiquer. Voilà ton thé vert !",
       },
     ],
@@ -209,13 +209,13 @@ export const unit26: CourseUnit = {
     },
     {
       term: "研究",
-      romanization: "yánjiū",
-      reading: "ㄧㄢˊ ㄐㄧㄡ",
+      romanization: "yánjiù",
+      reading: "ㄧㄢˊ ㄐㄧㄡˋ",
       french: "Recherche, étudier en profondeur",
       english: "Research / to study",
       example: {
         sentence: "他在研究台灣的歷史。",
-        romanization: "tā zài yánjiū Táiwān de lìshǐ.",
+        romanization: "tā zài yánjiù Táiwān de lìshǐ.",
         translation: "Il étudie l'histoire de Taïwan.",
       },
     },

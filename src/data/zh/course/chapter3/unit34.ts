@@ -31,7 +31,7 @@ export const unit34: CourseUnit = {
         {
           type: "example",
           native: "我早上吃了飯。",
-          romanization: "wǒ zǎoshang chī le fàn.",
+          romanization: "wǒ zǎoshàng chī le fàn.",
           translation: "J'ai mangé ce matin.",
           content:
             "了 = action accomplie à un moment précis. « Ce matin » = moment datable → 了.",
@@ -285,7 +285,7 @@ export const unit34: CourseUnit = {
         "wǒ huì qù Táiběi.",
         "wǒ yào qù Táiběi.",
       ],
-      optionsReading: ["ㄨㄛˇ ㄑㄩˋ ㄍㄨㄛˋ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄑㄩˋ ㄌㄜ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄏㄨㄟˋ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄧㄠˋ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ."],
+      optionsReading: ["ㄨㄛˇ ㄑㄩˋ ㄍㄨㄛˋ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄑㄩˋ ˙ㄌㄜ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄏㄨㄟˋ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ.", "ㄨㄛˇ ㄧㄠˋ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ."],
     },
     {
       id: "unit-34-ex2",
@@ -299,12 +299,12 @@ export const unit34: CourseUnit = {
         "我吃了早上的飯。",
       ],
       optionsHint: [
-        "wǒ zǎoshang chī le fàn.",
-        "wǒ zǎoshang chī guò fàn.",
-        "wǒ zǎoshang huì chī fàn.",
-        "wǒ chī le zǎoshang de fàn.",
+        "wǒ zǎoshàng chī le fàn.",
+        "wǒ zǎoshàng chī guò fàn.",
+        "wǒ zǎoshàng huì chī fàn.",
+        "wǒ chī le zǎoshàng de fàn.",
       ],
-      optionsReading: ["ㄨㄛˇ ㄗㄠˇ ㄕㄤ ㄔ ㄌㄜ ㄈㄢˋ.", "ㄨㄛˇ ㄗㄠˇ ㄕㄤ ㄔ ㄍㄨㄛˋ ㄈㄢˋ.", "ㄨㄛˇ ㄗㄠˇ ㄕㄤ ㄏㄨㄟˋ ㄔ ㄈㄢˋ.", "ㄨㄛˇ ㄔ ㄌㄜ ㄗㄠˇ ㄕㄤ ㄉㄜ ㄈㄢˋ."],
+      optionsReading: ["ㄨㄛˇ ㄗㄠˇ ㄕㄤˋ ㄔ ˙ㄌㄜ ㄈㄢˋ.", "ㄨㄛˇ ㄗㄠˇ ㄕㄤˋ ㄔ ㄍㄨㄛˋ ㄈㄢˋ.", "ㄨㄛˇ ㄗㄠˇ ㄕㄤˋ ㄏㄨㄟˋ ㄔ ㄈㄢˋ.", "ㄨㄛˇ ㄔ ˙ㄌㄜ ㄗㄠˇ ㄕㄤˋ ˙ㄉㄜ ㄈㄢˋ."],
     },
     {
       id: "unit-34-ex3",
@@ -323,7 +323,7 @@ export const unit34: CourseUnit = {
         "míngtiān xià guò yǔ.",
         "míngtiān yào xiàyǔ le.",
       ],
-      optionsReading: ["ㄇㄧㄥˊ ㄊㄧㄢ ㄏㄨㄟˋ ㄒㄧㄚˋ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄌㄜ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄛˋ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄧㄠˋ ㄒㄧㄚˋ ㄩˇ ㄌㄜ."],
+      optionsReading: ["ㄇㄧㄥˊ ㄊㄧㄢ ㄏㄨㄟˋ ㄒㄧㄚˋ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄒㄧㄚˋ ˙ㄌㄜ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄒㄧㄚˋ ㄍㄨㄛˋ ㄩˇ.", "ㄇㄧㄥˊ ㄊㄧㄢ ㄧㄠˋ ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ."],
     },
     {
       id: "unit-34-ex4",
@@ -342,7 +342,7 @@ export const unit34: CourseUnit = {
         "wǒ bù chī chòudòufu.",
         "wǒ bú huì chī chòudòufu.",
       ],
-      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ ㄍㄨㄛˋ ㄔㄡˋ ㄉㄡˋ ㄈㄨ.", "ㄨㄛˇ ㄇㄟˊ ㄔ ㄌㄜ ㄔㄡˋ ㄉㄡˋ ㄈㄨ.", "ㄨㄛˇ ㄅㄨˋ ㄔ ㄔㄡˋ ㄉㄡˋ ㄈㄨ.", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄔ ㄔㄡˋ ㄉㄡˋ ㄈㄨ."],
+      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ ㄍㄨㄛˋ ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ.", "ㄨㄛˇ ㄇㄟˊ ㄔ ˙ㄌㄜ ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ.", "ㄨㄛˇ ㄅㄨˋ ㄔ ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ.", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄔ ㄔㄡˋ ㄉㄡˋ ˙ㄈㄨ."],
     },
     {
       id: "unit-34-ex5",
@@ -359,9 +359,9 @@ export const unit34: CourseUnit = {
         "wǒ juéde Táiwān bǐ Fǎguó piàoliang.",
         "Táiwān bǐ Fǎguó gèng piàoliang.",
         "wǒ juéde Táiwān zuì piàoliang.",
-        "Táiwān hé Fǎguó yīyàng piàoliang.",
+        "Táiwān hé Fǎguó yíyàng piàoliang.",
       ],
-      optionsReading: ["ㄨㄛˇ ㄐㄩㄝˊ ㄉㄜ ㄊㄞˊ ㄨㄢ ㄅㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄆㄧㄠˋ ㄌㄧㄤ.", "ㄊㄞˊ ㄨㄢ ㄅㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄍㄥˋ ㄆㄧㄠˋ ㄌㄧㄤ.", "ㄨㄛˇ ㄐㄩㄝˊ ㄉㄜ ㄊㄞˊ ㄨㄢ ㄗㄨㄟˋ ㄆㄧㄠˋ ㄌㄧㄤ.", "ㄊㄞˊ ㄨㄢ ㄏㄜˊ ㄈㄚˇ ㄍㄨㄛˊ ㄧ ㄧㄤˋ ㄆㄧㄠˋ ㄌㄧㄤ."],
+      optionsReading: ["ㄨㄛˇ ㄐㄩㄝˊ ˙ㄉㄜ ㄊㄞˊ ㄨㄢ ㄅㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄆㄧㄠˋ ˙ㄌㄧㄤ.", "ㄊㄞˊ ㄨㄢ ㄅㄧˇ ㄈㄚˇ ㄍㄨㄛˊ ㄍㄥˋ ㄆㄧㄠˋ ˙ㄌㄧㄤ.", "ㄨㄛˇ ㄐㄩㄝˊ ˙ㄉㄜ ㄊㄞˊ ㄨㄢ ㄗㄨㄟˋ ㄆㄧㄠˋ ˙ㄌㄧㄤ.", "ㄊㄞˊ ㄨㄢ ㄏㄜˊ ㄈㄚˇ ㄍㄨㄛˊ ㄧˊ ㄧㄤˋ ㄆㄧㄠˋ ˙ㄌㄧㄤ."],
     },
     {
       id: "unit-34-ex6",
@@ -394,12 +394,12 @@ export const unit34: CourseUnit = {
         "這家餐廳很便宜。",
       ],
       optionsHint: [
-        "zhè jiā cāntīng gèng piányi.",
-        "zhè jiā cāntīng zuì piányi.",
-        "zhè jiā cāntīng bǐjiào piányi.",
-        "zhè jiā cāntīng hěn piányi.",
+        "zhè jiā cāntīng gèng piányí.",
+        "zhè jiā cāntīng zuì piányí.",
+        "zhè jiā cāntīng bǐjiào piányí.",
+        "zhè jiā cāntīng hěn piányí.",
       ],
-      optionsReading: ["ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄍㄥˋ ㄆㄧㄢˊ ㄧ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄗㄨㄟˋ ㄆㄧㄢˊ ㄧ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄅㄧˇ ㄐㄧㄠˋ ㄆㄧㄢˊ ㄧ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄏㄣˇ ㄆㄧㄢˊ ㄧ."],
+      optionsReading: ["ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄍㄥˋ ㄆㄧㄢˊ ㄧˊ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄗㄨㄟˋ ㄆㄧㄢˊ ㄧˊ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄅㄧˇ ㄐㄧㄠˋ ㄆㄧㄢˊ ㄧˊ.", "ㄓㄜˋ ㄐㄧㄚ ㄘㄢ ㄊㄧㄥ ㄏㄣˇ ㄆㄧㄢˊ ㄧˊ."],
     },
     {
       id: "unit-34-ex8",
@@ -418,7 +418,7 @@ export const unit34: CourseUnit = {
         "yīnwèi xiàyǔ wǒ bù chūmén.",
         "suǒyǐ xiàyǔ, yīnwèi bù chūmén.",
       ],
-      optionsReading: ["ㄧㄣ ㄨㄟˋ ㄒㄧㄚˋ ㄩˇ, ㄙㄨㄛˇ ㄧˇ ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄒㄧㄚˋ ㄩˇ ㄌㄜ, ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄧㄣ ㄨㄟˋ ㄒㄧㄚˋ ㄩˇ ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄙㄨㄛˇ ㄧˇ ㄒㄧㄚˋ ㄩˇ, ㄧㄣ ㄨㄟˋ ㄅㄨˋ ㄔㄨ ㄇㄣˊ."],
+      optionsReading: ["ㄧㄣ ㄨㄟˋ ㄒㄧㄚˋ ㄩˇ, ㄙㄨㄛˇ ㄧˇ ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ, ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄧㄣ ㄨㄟˋ ㄒㄧㄚˋ ㄩˇ ㄨㄛˇ ㄅㄨˋ ㄔㄨ ㄇㄣˊ.", "ㄙㄨㄛˇ ㄧˇ ㄒㄧㄚˋ ㄩˇ, ㄧㄣ ㄨㄟˋ ㄅㄨˋ ㄔㄨ ㄇㄣˊ."],
     },
     {
       id: "unit-34-ex9",

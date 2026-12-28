@@ -67,7 +67,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Une réunion (開會, kāihuì) commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taïwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kàn kàn, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
+          "Une réunion (開會, kāihuì) commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taïwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kànkan, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
       },
       {
         type: "example",
@@ -344,7 +344,7 @@ const workLesson: Lesson = {
     {
       native: "辛苦了！",
       romanization: "Xīnkǔ le!",
-      reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
+      reading: "ㄒㄧㄣ ㄎㄨˇ ˙ㄌㄜ",
       french: "Bon travail !",
       english: "Good job! / You've worked hard!",
       context:
@@ -353,14 +353,14 @@ const workLesson: Lesson = {
     {
       native: "下班了！走吧！",
       romanization: "Xiàbān le! Zǒu ba!",
-      reading: "ㄒㄧㄚˋ ㄅㄢ ㄌㄜ˙ ㄗㄡˇ ㄅㄚ˙",
+      reading: "ㄒㄧㄚˋ ㄅㄢ ˙ㄌㄜ ㄗㄡˇ ˙ㄅㄚ",
       french: "C'est la fin de la journée ! On y va !",
       english: "Work's over! Let's go!",
     },
     {
       native: "這個報告什麼時候要？",
       romanization: "Zhè ge bàogào shénme shíhòu yào?",
-      reading: "ㄓㄜˋ ㄍㄜˋ ㄅㄠˋ ㄍㄠˋ ㄕㄣˊ ㄇㄜ˙ ㄕˊ ㄏㄡˋ ㄧㄠˋ",
+      reading: "ㄓㄜˋ ˙ㄍㄜ ㄅㄠˋ ㄍㄠˋ ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄧㄠˋ",
       french: "Ce rapport est pour quand ?",
       english: "When is this report due?",
     },
@@ -374,7 +374,7 @@ const workLesson: Lesson = {
     {
       native: "加油！你一定可以的！",
       romanization: "Jiāyóu! Nǐ yídìng kěyǐ de!",
-      reading: "ㄐㄧㄚ ㄧㄡˊ ㄋㄧˇ ㄧˊ ㄉㄧㄥˋ ㄎㄜˇ ㄧˇ ㄉㄜ˙",
+      reading: "ㄐㄧㄚ ㄧㄡˊ ㄋㄧˇ ㄧˊ ㄉㄧㄥˋ ㄎㄜˇ ㄧˇ ˙ㄉㄜ",
       french: "Courage ! Tu peux y arriver !",
       english: "Go for it! You can definitely do it!",
     },

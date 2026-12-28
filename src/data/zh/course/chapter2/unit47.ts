@@ -270,7 +270,7 @@ export const unit47: CourseUnit = {
       correctAnswer: "的",
       options: ["的", "了", "嗎", "在"],
       optionsHint: ["de", "le", "ma", "zài"],
-      optionsReading: ["ㄉㄜ˙", "ㄌㄜ˙", "ㄇㄚ", "ㄗㄞˋ"],
+      optionsReading: ["˙ㄉㄜ", "˙ㄌㄜ", "˙ㄇㄚ", "ㄗㄞˋ"],
       hint: "Particule de possession ou de description, qui relie Taïwan aux en-cas.",
     },
 
@@ -290,7 +290,7 @@ export const unit47: CourseUnit = {
         "qǐngwèn, zhège duōshǎo qián?",
         "duìbùqǐ, nǐ yào shénme?",
         "qǐngwèn, nǐ qù nǎlǐ?",
-        "xièxie, tài guì le!",
+        "xièxiè, tài guì le!",
       ],
     },
     {
@@ -324,10 +324,10 @@ export const unit47: CourseUnit = {
         "我們明天晚上七點吃飯嗎？",
       ],
       optionsHint: [
-        "wǒmen míngtiān wǎnshang qī diǎn jiànmiàn, hǎo bù hǎo?",
+        "wǒmen míngtiān wǎnshàng qī diǎn jiànmiàn, hǎo bù hǎo?",
         "wǒmen jīntiān xiàwǔ qī diǎn jiànmiàn, hǎo ma?",
-        "nǐmen míngtiān zǎoshang qī diǎn qù nǎlǐ?",
-        "wǒmen míngtiān wǎnshang qī diǎn chīfàn ma?",
+        "nǐmen míngtiān zǎoshàng qī diǎn qù nǎlǐ?",
+        "wǒmen míngtiān wǎnshàng qī diǎn chīfàn ma?",
       ],
     },
 

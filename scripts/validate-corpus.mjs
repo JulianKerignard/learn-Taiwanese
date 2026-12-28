@@ -976,9 +976,8 @@ if (kanjiCourse && kanjiLib) {
 async function checkZhuyin() {
   const { toZhuyin, zhuyinSyllables, isZhuyin } = await import("../src/lib/zhuyin.ts");
 
-  // The neutral tone's dot is written on either side of its syllable in the corpus.
-  const comparable = (zhuyin) =>
-    zhuyin.replace(/[，。！？]/g, "").trim().split(/\s+/).map((syllable) => syllable.replace(/^([^˙]+)˙$/, "˙$1")).join(" ");
+  // The neutral tone's dot comes before its syllable, as unit 31 teaches.
+  const comparable = (zhuyin) => zhuyin.replace(/[，。！？]/g, "").trim().replace(/\s+/g, " ");
   const words = [
     ...allUnits.flatMap((unit) => unit.vocabulary.map((item) => [unit.id, item])),
     ...lessons.flatMap((lesson) => lesson.vocabulary.map((item) => [lesson.slug, item])),
@@ -988,7 +987,7 @@ async function checkZhuyin() {
   for (const [source, { term, romanization, reading }] of words) {
     const zhuyin = toZhuyin(romanization);
     if (comparable(zhuyin) !== comparable(reading)) {
-      warn("zhuyin", `${term} (${source}) : ${romanization} se lit ${zhuyin}, le corpus écrit ${reading}`);
+      err("zhuyin", `${term} (${source}) : ${romanization} se lit ${zhuyin}, le corpus écrit ${reading}`);
     }
   }
 

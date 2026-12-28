@@ -115,7 +115,7 @@ export const unit49: CourseUnit = {
         {
           type: "example",
           native: "如果失敗了也沒關係，重要的是不要放棄。",
-          romanization: "rúguǒ shībài le yě méi guānxi, zhòngyào de shì bú yào fàngqì.",
+          romanization: "rúguǒ shībài le yě méi guānxì, zhòngyào de shì bú yào fàngqì.",
           translation: "Même si tu échoues ce n'est pas grave, l'important c'est de ne pas abandonner.",
           content: "如果...也... pour « même si ». 放棄 = abandonner.",
         },
@@ -219,13 +219,13 @@ export const unit49: CourseUnit = {
       {
         speaker: "你",
         native: "謝謝！你呢？你有什麼計劃？",
-        romanization: "xièxie! nǐ ne? nǐ yǒu shénme jìhuà?",
+        romanization: "xièxiè! nǐ ne? nǐ yǒu shénme jìhuà?",
         french: "Merci ! Et toi ? Quels sont tes projets ?",
       },
       {
         speaker: "阿明",
         native: "我準備明年去日本念研究所。雖然有點緊張，但是我已經決定了。",
-        romanization: "wǒ zhǔnbèi míngnián qù Rìběn niàn yánjiūsuǒ. suīrán yǒudiǎn jǐnzhāng, dànshì wǒ yǐjīng juédìng le.",
+        romanization: "wǒ zhǔnbèi míngnián qù Rìběn niàn yánjiùsuǒ. suīrán yǒudiǎn jǐnzhāng, dànshì wǒ yǐjīng juédìng le.",
         french: "Je me prépare à aller au Japon l'année prochaine pour faire un master. Même si je suis un peu nerveux, j'ai déjà pris ma décision.",
         note: "準備 = se préparer à. 雖然...但是... = bien que...mais...",
       },
@@ -512,7 +512,7 @@ export const unit49: CourseUnit = {
       correctAnswer: "你以後打算做什麼",
       options: ["你", "以後", "打算", "做", "什麼"],
       optionsHint: ["nǐ", "yǐhòu", "dǎsuàn", "zuò", "shénme"],
-      optionsReading: ["ㄋㄧˇ", "ㄧˇ ㄏㄡˋ", "ㄉㄚˇ ㄙㄨㄢˋ", "ㄗㄨㄛˋ", "ㄕㄣˊ ㄇㄜ˙"],
+      optionsReading: ["ㄋㄧˇ", "ㄧˇ ㄏㄡˋ", "ㄉㄚˇ ㄙㄨㄢˋ", "ㄗㄨㄛˋ", "ㄕㄣˊ ˙ㄇㄜ"],
       hint: "Structure : sujet + temps + 打算 + verbe + quoi",
       hintReading: "Structure : sujet + temps + ㄉㄚˇ ㄙㄨㄢˋ + verbe + quoi",
     },

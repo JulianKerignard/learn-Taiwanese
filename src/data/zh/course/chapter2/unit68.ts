@@ -62,7 +62,7 @@ export const unit68: CourseUnit = {
         {
           type: "example",
           native: "買單，謝謝。",
-          romanization: "mǎidān, xièxie.",
+          romanization: "mǎidān, xièxiè.",
           translation: "L'addition, merci.",
           content:
             "買單 (mǎidān) = demander l'addition / payer. Variante courante à Taïwan : 結帳 (jiézhàng). Dans les petits restaurants, on paie souvent directement au comptoir.",
@@ -162,7 +162,7 @@ export const unit68: CourseUnit = {
         {
           type: "example",
           native: "嗨，是我。你方便的時候回我電話，謝謝。",
-          romanization: "hāi, shì wǒ. nǐ fāngbiàn de shíhòu huí wǒ diànhuà, xièxie.",
+          romanization: "hāi, shì wǒ. nǐ fāngbiàn de shíhòu huí wǒ diànhuà, xièxiè.",
           translation: "Salut, c'est moi. Rappelle-moi quand tu es disponible, merci.",
           content:
             "方便的時候 (fāngbiàn de shíhòu) = quand c'est pratique / quand tu es disponible. 回電話 (huí diànhuà) = rappeler.",
@@ -199,9 +199,9 @@ export const unit68: CourseUnit = {
         "gěi wǒ chǎofàn hé tāng.",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄧㄠˋ ㄧˊ ㄍㄜ ㄔㄠˇ ㄈㄢˋ ㄏㄜˊ ㄧˋ ㄨㄢˇ ㄊㄤ.",
+        "ㄨㄛˇ ㄧㄠˋ ㄧˊ ˙ㄍㄜ ㄔㄠˇ ㄈㄢˋ ㄏㄜˊ ㄧˋ ㄨㄢˇ ㄊㄤ.",
         "ㄨㄛˇ ㄒㄧㄤˇ ㄔ ㄔㄠˇ ㄈㄢˋ, ㄏㄞˊ ㄧㄡˇ ㄊㄤ.",
-        "ㄧˊ ㄍㄜ ㄔㄠˇ ㄈㄢˋ ㄍㄣ ㄧˋ ㄨㄢˇ ㄊㄤ, ㄏㄠˇ ㄇㄚ?",
+        "ㄧˊ ˙ㄍㄜ ㄔㄠˇ ㄈㄢˋ ㄍㄣ ㄧˋ ㄨㄢˇ ㄊㄤ, ㄏㄠˇ ˙ㄇㄚ?",
         "ㄍㄟˇ ㄨㄛˇ ㄔㄠˇ ㄈㄢˋ ㄏㄜˊ ㄊㄤ.",
       ],
     },
@@ -271,7 +271,7 @@ export const unit68: CourseUnit = {
       optionsReading: [
         "ㄙ ㄐㄧ ㄒㄧㄢ ㄕㄥ, ㄨㄛˇ ㄧㄠˋ ㄑㄩˋ ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ.",
         "ㄒㄧㄢ ㄕㄥ, ㄑㄧㄥˇ ㄉㄞˋ ㄨㄛˇ ㄑㄩˋ ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ.",
-        "ㄙ ㄐㄧ, ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ㄇㄜ ㄗㄡˇ?",
+        "ㄙ ㄐㄧ, ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ˙ㄇㄜ ㄗㄡˇ?",
         "ㄨㄛˇ ㄧㄠˋ ㄗㄨㄛˋ ㄔㄜ ㄉㄠˋ ㄏㄨㄛˇ ㄔㄜ ㄓㄢˋ.",
       ],
     },
@@ -319,10 +319,10 @@ export const unit68: CourseUnit = {
         "wéi, wǒmen qù hē kāfēi, hǎo ma?",
       ],
       optionsReading: [
-        "ㄨㄟˊ, ㄋㄧˇ ㄗㄞˋ ㄇㄤˊ ㄇㄚ? ㄨㄛˇ ㄇㄣ ㄐㄧㄣ ㄊㄧㄢ ㄒㄧㄚˋ ㄨˇ ㄑㄩˋ ㄏㄜ ㄎㄚ ㄈㄟ ㄏㄠˇ ㄅㄨˋ ㄏㄠˇ?",
+        "ㄨㄟˊ, ㄋㄧˇ ㄗㄞˋ ㄇㄤˊ ˙ㄇㄚ? ㄨㄛˇ ˙ㄇㄣ ㄐㄧㄣ ㄊㄧㄢ ㄒㄧㄚˋ ㄨˇ ㄑㄩˋ ㄏㄜ ㄎㄚ ㄈㄟ ㄏㄠˇ ㄅㄨˋ ㄏㄠˇ?",
         "ㄨㄟˊ, ㄋㄧˇ ㄇㄤˊ ㄅㄨˋ ㄇㄤˊ? ㄒㄧㄚˋ ㄨˇ ㄧㄠˋ ㄅㄨˊ ㄧㄠˋ ㄏㄜ ㄎㄚ ㄈㄟ?",
-        "ㄋㄧˇ ㄏㄠˇ, ㄐㄧㄣ ㄊㄧㄢ ㄒㄧㄚˋ ㄨˇ ㄧㄡˇ ㄎㄨㄥˋ ㄇㄚ? ㄧˋ ㄑㄧˇ ㄏㄜ ㄎㄚ ㄈㄟ ㄅㄚ.",
-        "ㄨㄟˊ, ㄨㄛˇ ㄇㄣ ㄑㄩˋ ㄏㄜ ㄎㄚ ㄈㄟ, ㄏㄠˇ ㄇㄚ?",
+        "ㄋㄧˇ ㄏㄠˇ, ㄐㄧㄣ ㄊㄧㄢ ㄒㄧㄚˋ ㄨˇ ㄧㄡˇ ㄎㄨㄥˋ ˙ㄇㄚ? ㄧˋ ㄑㄧˇ ㄏㄜ ㄎㄚ ㄈㄟ ˙ㄅㄚ.",
+        "ㄨㄟˊ, ㄨㄛˇ ˙ㄇㄣ ㄑㄩˋ ㄏㄜ ㄎㄚ ㄈㄟ, ㄏㄠˇ ˙ㄇㄚ?",
       ],
     },
     {

@@ -110,7 +110,7 @@ export const unit05: CourseUnit = {
           type: "example",
           native: "星期一 星期二 星期三 星期四 星期五 星期六 星期天",
           romanization:
-            "xīngqīyī xīngqīèr xīngqīsān xīngqīsì xīngqīwǔ xīngqīliù xīngqītiān",
+            "xīngqíyī xīngqí'èr xīngqísān xīngqísì xīngqíwǔ xīngqíliù xīngqítiān",
           translation: "Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche",
           content:
             "星期 + numéro du jour. C'est tout. Pas de noms latins à mémoriser.",
@@ -131,7 +131,7 @@ export const unit05: CourseUnit = {
         {
           type: "example",
           native: "明天星期五，下午兩點見。",
-          romanization: "míngtiān xīngqīwǔ, xiàwǔ liǎng diǎn jiàn.",
+          romanization: "míngtiān xīngqíwǔ, xiàwǔ liǎng diǎn jiàn.",
           translation: "Demain c'est vendredi, on se voit à 14h.",
           content:
             "L'ordre du temps en chinois : du plus grand au plus petit (jour → moment → heure).",
@@ -159,7 +159,7 @@ export const unit05: CourseUnit = {
       {
         speaker: "Toi",
         native: "明天可以嗎？星期六。",
-        romanization: "míngtiān kěyǐ ma? xīngqīliù.",
+        romanization: "míngtiān kěyǐ ma? xīngqíliù.",
         french: "Demain, c'est possible ? Samedi.",
       },
       {
@@ -284,7 +284,7 @@ export const unit05: CourseUnit = {
       english: "Today",
       example: {
         sentence: "今天星期幾？",
-        romanization: "jīntiān xīngqī jǐ?",
+        romanization: "jīntiān xīngqí jǐ?",
         translation: "On est quel jour aujourd'hui ?",
       },
     },
@@ -314,13 +314,13 @@ export const unit05: CourseUnit = {
     },
     {
       term: "星期",
-      romanization: "xīngqī",
-      reading: "ㄒㄧㄥ ㄑㄧ",
+      romanization: "xīngqí",
+      reading: "ㄒㄧㄥ ㄑㄧˊ",
       french: "Semaine, jour de la semaine",
       english: "Week / day of the week",
       example: {
         sentence: "今天星期三。",
-        romanization: "jīntiān xīngqīsān.",
+        romanization: "jīntiān xīngqísān.",
         translation: "Aujourd'hui c'est mercredi.",
       },
     },
@@ -466,7 +466,7 @@ export const unit05: CourseUnit = {
         "Le troisième jour du mois",
         "Samedi",
       ],
-      hint: "xīngqīsān",
+      hint: "xīngqísān",
     },
     {
       id: "unit-05-ex4",
@@ -488,7 +488,7 @@ export const unit05: CourseUnit = {
       correctAnswer: "杯",
       options: ["杯", "個", "碗", "瓶"],
       optionsHint: ["bēi", "ge", "wǎn", "píng"],
-      optionsReading: ["ㄅㄟ", "ㄍㄜ", "ㄨㄢˇ", "ㄆㄧㄥˊ"],
+      optionsReading: ["ㄅㄟ", "˙ㄍㄜ", "ㄨㄢˇ", "ㄆㄧㄥˊ"],
       hint: "Quel classificateur pour les boissons en tasse ?",
     },
     {

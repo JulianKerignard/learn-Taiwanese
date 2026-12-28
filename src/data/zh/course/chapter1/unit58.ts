@@ -197,9 +197,9 @@ export const unit58: CourseUnit = {
       {
         speaker: "Marie",
         native: "你家很舒服！我很喜歡。樓梯在外面嗎？",
-        romanization: "nǐ jiā hěn shūfú! wǒ hěn xǐhuān. lóutī zài wàimiàn ma?",
+        romanization: "nǐ jiā hěn shūfu! wǒ hěn xǐhuān. lóutī zài wàimiàn ma?",
         french: "Ton appartement est très confortable ! J'aime beaucoup. L'escalier est à l'extérieur ?",
-        note: "舒服 (shūfú) = confortable.",
+        note: "舒服 (shūfu) = confortable.",
       },
     ],
   },
@@ -256,7 +256,7 @@ export const unit58: CourseUnit = {
       english: "Kitchen",
       example: {
         sentence: "媽媽在廚房做飯。",
-        romanization: "māmā zài chúfáng zuòfàn.",
+        romanization: "māma zài chúfáng zuòfàn.",
         translation: "Maman fait la cuisine dans la cuisine.",
       },
     },
@@ -316,7 +316,7 @@ export const unit58: CourseUnit = {
       english: "Bed",
       example: {
         sentence: "我的床很舒服。",
-        romanization: "wǒ de chuáng hěn shūfú.",
+        romanization: "wǒ de chuáng hěn shūfu.",
         translation: "Mon lit est très confortable.",
       },
     },
@@ -359,7 +359,7 @@ export const unit58: CourseUnit = {
     {
       term: "桌子",
       romanization: "zhuōzi",
-      reading: "ㄓㄨㄛ ㄗˇ",
+      reading: "ㄓㄨㄛ ˙ㄗ",
       french: "Table",
       english: "Table / Desk",
       example: {

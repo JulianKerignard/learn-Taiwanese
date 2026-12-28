@@ -398,7 +398,7 @@ export const unit04: CourseUnit = {
     {
       term: "什麼",
       romanization: "shénme",
-      reading: "ㄕㄣˊ ㄇㄜ˙",
+      reading: "ㄕㄣˊ ˙ㄇㄜ",
       french: "Quoi, quel",
       english: "What",
       example: {
@@ -410,7 +410,7 @@ export const unit04: CourseUnit = {
     {
       term: "我們",
       romanization: "wǒmen",
-      reading: "ㄨㄛˇ ㄇㄣ˙",
+      reading: "ㄨㄛˇ ˙ㄇㄣ",
       french: "Nous",
       english: "We / us",
       example: {
@@ -422,7 +422,7 @@ export const unit04: CourseUnit = {
     {
       term: "你們",
       romanization: "nǐmen",
-      reading: "ㄋㄧˇ ㄇㄣ˙",
+      reading: "ㄋㄧˇ ˙ㄇㄣ",
       french: "Vous (pluriel)",
       english: "You (plural)",
       example: {
@@ -434,7 +434,7 @@ export const unit04: CourseUnit = {
     {
       term: "他們",
       romanization: "tāmen",
-      reading: "ㄊㄚ ㄇㄣ˙",
+      reading: "ㄊㄚ ˙ㄇㄣ",
       french: "Ils, elles",
       english: "They / them",
       example: {
@@ -513,7 +513,7 @@ export const unit04: CourseUnit = {
       correctAnswer: "我叫 Marie",
       options: ["我叫 Marie", "我是 Marie", "Marie 叫我", "我的 Marie"],
       optionsHint: ["wǒ jiào Marie", "wǒ shì Marie", "Marie jiào wǒ", "wǒ de Marie"],
-      optionsReading: ["ㄨㄛˇ ㄐㄧㄠˋ ㄇㄚ ㄖ ㄜ", "ㄨㄛˇ ㄕˋ ㄇㄚ ㄖ ㄜ", "ㄇㄚ ㄖ ㄜ ㄐㄧㄠˋ ㄨㄛˇ", "ㄨㄛˇ ㄉㄜ ㄇㄚ ㄖ ㄜ"],
+      optionsReading: ["ㄨㄛˇ ㄐㄧㄠˋ Marie", "ㄨㄛˇ ㄕˋ Marie", "Marie ㄐㄧㄠˋ ㄨㄛˇ", "ㄨㄛˇ ˙ㄉㄜ Marie"],
     },
     {
       id: "unit-04-ex2",
@@ -559,7 +559,7 @@ export const unit04: CourseUnit = {
       correctAnswer: "呢",
       options: ["呢", "嗎", "吧", "啊"],
       optionsHint: ["ne", "ma", "ba", "a"],
-      optionsReading: ["ㄋㄜ", "ㄇㄚ", "ㄅㄚ", "ㄚ"],
+      optionsReading: ["˙ㄋㄜ", "˙ㄇㄚ", "˙ㄅㄚ", "˙ㄚ"],
       hint: "Quelle particule retourne la question ?",
     },
     {

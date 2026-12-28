@@ -191,14 +191,14 @@ export const unit59: CourseUnit = {
       {
         speaker: "店員",
         native: "鞋子在那邊。你要不要也看看帽子和眼鏡？今天有打折！",
-        romanization: "xiézi zài nàbiān. nǐ yào bú yào yě kànkàn màozi hé yǎnjìng? jīntiān yǒu dǎzhé!",
+        romanization: "xiézi zài nàbiān. nǐ yào bú yào yě kànkan màozi hé yǎnjìng? jīntiān yǒu dǎzhé!",
         french: "Les chaussures sont là-bas. Voulez-vous aussi regarder les chapeaux et les lunettes ? Aujourd'hui il y a des soldes !",
         note: "打折 (dǎzhé) = soldes, remise.",
       },
       {
         speaker: "Lucas",
         native: "好啊！我看看。這頂帽子多少錢？",
-        romanization: "hǎo a! wǒ kànkàn. zhè dǐng màozi duōshǎo qián?",
+        romanization: "hǎo a! wǒ kànkan. zhè dǐng màozi duōshǎo qián?",
         french: "D'accord ! Je vais regarder. Combien coûte ce chapeau ?",
         note: "頂 (dǐng) est le classificateur pour les chapeaux.",
       },
@@ -300,7 +300,7 @@ export const unit59: CourseUnit = {
     {
       term: "襪子",
       romanization: "wàzi",
-      reading: "ㄨㄚˋ ㄗˇ",
+      reading: "ㄨㄚˋ ˙ㄗ",
       french: "Chaussettes",
       english: "Socks",
       example: {
@@ -451,7 +451,7 @@ export const unit59: CourseUnit = {
       correctAnswer: "條",
       options: ["條", "件", "雙", "個"],
       optionsHint: ["tiáo", "jiàn", "shuāng", "ge"],
-      optionsReading: ["ㄊㄧㄠˊ", "ㄐㄧㄢˋ", "ㄕㄨㄤ", "ㄍㄜ˙"],
+      optionsReading: ["ㄊㄧㄠˊ", "ㄐㄧㄢˋ", "ㄕㄨㄤ", "˙ㄍㄜ"],
       hint: "Quel classificateur utilise-t-on pour les pantalons (vêtements longs) ?",
     },
     {

@@ -103,10 +103,10 @@ export const unit66: CourseUnit = {
         {
           type: "example",
           native: "我每個星期運動三次。",
-          romanization: "wǒ měi gè xīngqī yùndòng sān cì.",
+          romanization: "wǒ měi ge xīngqí yùndòng sān cì.",
           translation: "Je fais du sport trois fois par semaine.",
           content:
-            "每個星期 (měi gè xīngqī) = chaque semaine. 三次 (sān cì) = trois fois. Le nombre de fois se place **après** le verbe : 運動三次. Autres expressions utiles : 每個月 (chaque mois), 每年 (chaque année). Le classificateur 個 est nécessaire avec 星期 et 月, mais pas avec 天 et 年.",
+            "每個星期 (měi gè xīngqí) = chaque semaine. 三次 (sān cì) = trois fois. Le nombre de fois se place **après** le verbe : 運動三次. Autres expressions utiles : 每個月 (chaque mois), 每年 (chaque année). Le classificateur 個 est nécessaire avec 星期 et 月, mais pas avec 天 et 年.",
         },
         {
           type: "comparison",
@@ -190,7 +190,7 @@ export const unit66: CourseUnit = {
       {
         speaker: "Marc",
         native: "你去外面吃早餐嗎？在法國，我們都在家裡吃。",
-        romanization: "nǐ qù wàimiàn chī zǎocān ma? zài fàguó, wǒmen dōu zài jiālǐ chī.",
+        romanization: "nǐ qù wàimiàn chī zǎocān ma? zài fǎguó, wǒmen dōu zài jiālǐ chī.",
         french:
           "Tu vas manger le petit-déjeuner dehors ? En France, on mange tous à la maison.",
       },
@@ -198,7 +198,7 @@ export const unit66: CourseUnit = {
         speaker: "小美",
         native: "對啊，台灣人很多都去早餐店。又快又便宜！你幾點上班？",
         romanization:
-          "duì a, táiwān rén hěn duō dōu qù zǎocān diàn. yòu kuài yòu piányi! nǐ jǐ diǎn shàngbān?",
+          "duì a, táiwān rén hěn duō dōu qù zǎocān diàn. yòu kuài yòu piányí! nǐ jǐ diǎn shàngbān?",
         french:
           "Oui, beaucoup de Taïwanais vont au restaurant de petit-déjeuner. C'est rapide et pas cher ! À quelle heure tu vas au travail ?",
         note: "又...又... = à la fois... et...",
@@ -230,7 +230,7 @@ export const unit66: CourseUnit = {
       {
         speaker: "小美",
         native: "很好！台灣的生活很舒服吧。你幾點睡覺？",
-        romanization: "hěn hǎo! táiwān de shēnghuó hěn shūfú ba. nǐ jǐ diǎn shuìjiào?",
+        romanization: "hěn hǎo! táiwān de shēnghuó hěn shūfu ba. nǐ jǐ diǎn shuìjiào?",
         french:
           "Très bien ! La vie à Taïwan est agréable, non ? À quelle heure tu te couches ?",
         note: "吧 (ba) pour demander confirmation.",
@@ -398,7 +398,7 @@ export const unit66: CourseUnit = {
       english: "To be late",
       example: {
         sentence: "不要遲到！",
-        romanization: "bùyào chídào!",
+        romanization: "búyào chídào!",
         translation: "Ne sois pas en retard !",
       },
     },
@@ -448,8 +448,8 @@ export const unit66: CourseUnit = {
       question: "我___七點起床。(Je me lève à 7h tous les jours.)",
       correctAnswer: "每天",
       options: ["每天", "每個", "常常", "都是"],
-      optionsHint: ["měitiān", "měi gè", "chángcháng", "dōu shì"],
-      optionsReading: ["ㄇㄟˇ ㄊㄧㄢ", "ㄇㄟˇ ㄍㄜˋ", "ㄔㄤˊ ㄔㄤˊ", "ㄉㄡ ㄕˋ"],
+      optionsHint: ["měitiān", "měi ge", "chángcháng", "dōu shì"],
+      optionsReading: ["ㄇㄟˇ ㄊㄧㄢ", "ㄇㄟˇ ˙ㄍㄜ", "ㄔㄤˊ ㄔㄤˊ", "ㄉㄡ ㄕˋ"],
       hint: "Quel mot signifie « tous les jours » ?",
     },
     {

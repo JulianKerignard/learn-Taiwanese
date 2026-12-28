@@ -303,7 +303,7 @@ export const unit87: CourseUnit = {
         "ㄨㄛˇ ㄗㄨㄛˊ ㄊㄧㄢ ㄇㄟˊ ㄑㄩˋ ㄔㄠ ㄕˋ",
         "ㄨㄛˇ ㄗㄨㄛˊ ㄊㄧㄢ ㄅㄨˊ ㄑㄩˋ ㄔㄠ ㄕˋ",
         "ㄨㄛˇ ㄅㄨˋ ㄗㄨㄛˊ ㄊㄧㄢ ㄑㄩˋ ㄔㄠ ㄕˋ",
-        "ㄗㄨㄛˊ ㄊㄧㄢ ㄨㄛˇ ㄅㄨˊ ㄑㄩˋ ㄌㄜ˙ ㄔㄠ ㄕˋ",
+        "ㄗㄨㄛˊ ㄊㄧㄢ ㄨㄛˇ ㄅㄨˊ ㄑㄩˋ ˙ㄌㄜ ㄔㄠ ㄕˋ",
       ],
     },
     {
@@ -333,7 +333,7 @@ export const unit87: CourseUnit = {
         "ㄉㄢˋ ㄕˋ",
         "ㄨㄛˇ ㄧˇ ㄐㄧㄥ",
         "ㄔ ㄍㄨㄛˋ ㄏㄣˇ ㄉㄨㄛ ㄘㄞˋ",
-        "ㄌㄜ˙",
+        "˙ㄌㄜ",
       ],
     },
     {
@@ -343,7 +343,7 @@ export const unit87: CourseUnit = {
       correctAnswer: "不",
       options: ["不", "得", "沒", "了"],
       optionsHint: ["bù", "de", "méi", "le"],
-      optionsReading: ["ㄅㄨˋ", "ㄉㄜˊ", "ㄇㄟˊ", "ㄌㄜ˙"],
+      optionsReading: ["ㄅㄨˋ", "˙ㄉㄜ", "ㄇㄟˊ", "˙ㄌㄜ"],
       hint: "Quel mot insère-t-on entre le verbe et le résultatif pour exprimer l'impossibilité ?",
       hintReading: "Quel mot insère-t-on entre le verbe et le résultatif pour exprimer l'impossibilité ?",
     },
@@ -410,7 +410,7 @@ export const unit87: CourseUnit = {
         "ㄗㄨㄛˋ ㄨㄢˊ ㄍㄨㄥ ㄗㄨㄛˋ",
         "ㄎㄨㄞˋ ㄧㄠˋ",
         "ㄏㄨㄟˊ ㄐㄧㄚ",
-        "ㄌㄜ˙",
+        "˙ㄌㄜ",
       ],
     },
     {

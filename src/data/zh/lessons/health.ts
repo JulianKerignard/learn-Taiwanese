@@ -47,7 +47,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Pour décrire tes symptômes, la structure est simple : 我 + partie du corps + 痛/不舒服 (wǒ + body part + tòng/bù shūfú). 痛 (tòng) signifie « avoir mal » et 不舒服 (bù shūfú) signifie « ne pas se sentir bien / inconfortable ». Exemples : 我頭痛 (wǒ tóu tòng, j'ai mal à la tête), 我肚子痛 (wǒ dùzi tòng, j'ai mal au ventre), 我喉嚨痛 (wǒ hóulóng tòng, j'ai mal à la gorge). Pour être plus précis, ajoute un adverbe : 很痛 (hěn tòng, très mal), 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 越來越痛 (yuè lái yuè tòng, de plus en plus mal).",
+          "Pour décrire tes symptômes, la structure est simple : 我 + partie du corps + 痛/不舒服 (wǒ + body part + tòng/bù shūfu). 痛 (tòng) signifie « avoir mal » et 不舒服 (bù shūfu) signifie « ne pas se sentir bien / inconfortable ». Exemples : 我頭痛 (wǒ tóu tòng, j'ai mal à la tête), 我肚子痛 (wǒ dùzi tòng, j'ai mal au ventre), 我喉嚨痛 (wǒ hóulóng tòng, j'ai mal à la gorge). Pour être plus précis, ajoute un adverbe : 很痛 (hěn tòng, très mal), 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 越來越痛 (yuè lái yuè tòng, de plus en plus mal).",
       },
       {
         type: "example",
@@ -67,7 +67,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le médecin te posera des questions standard. Les plus courantes : 哪裡不舒服？(Nǎlǐ bù shūfú? « Où est-ce que ça ne va pas ? »), 痛多久了？(Tòng duō jiǔ le? « Ça fait mal depuis combien de temps ? »), 有沒有過敏？(Yǒu méiyǒu guòmǐn? « Avez-vous des allergies ? »), 有沒有吃藥？(Yǒu méiyǒu chī yào? « Prenez-vous des médicaments ? »). Après l'examen, il t'expliquera le diagnostic et la prescription. Les médicaments sont généralement conditionnés en sachets individuels (一包, yī bāo) avec les instructions de dosage écrites dessus : 一天三次 (yì tiān sān cì, trois fois par jour), 飯後吃 (fàn hòu chī, à prendre après le repas), 飯前吃 (fàn qián chī, à prendre avant le repas).",
+          "Le médecin te posera des questions standard. Les plus courantes : 哪裡不舒服？(Nǎlǐ bù shūfu? « Où est-ce que ça ne va pas ? »), 痛多久了？(Tòng duō jiǔ le? « Ça fait mal depuis combien de temps ? »), 有沒有過敏？(Yǒu méiyǒu guòmǐn? « Avez-vous des allergies ? »), 有沒有吃藥？(Yǒu méiyǒu chī yào? « Prenez-vous des médicaments ? »). Après l'examen, il t'expliquera le diagnostic et la prescription. Les médicaments sont généralement conditionnés en sachets individuels (一包, yī bāo) avec les instructions de dosage écrites dessus : 一天三次 (yì tiān sān cì, trois fois par jour), 飯後吃 (fàn hòu chī, à prendre après le repas), 飯前吃 (fàn qián chī, à prendre avant le repas).",
       },
       {
         type: "example",
@@ -286,13 +286,13 @@ const healthLesson: Lesson = {
     },
     {
       term: "不舒服",
-      romanization: "bù shūfú",
-      reading: "ㄅㄨˋ ㄕㄨ ㄈㄨˊ",
+      romanization: "bù shūfu",
+      reading: "ㄅㄨˋ ㄕㄨ ˙ㄈㄨ",
       french: "Ne pas se sentir bien",
       english: "To feel unwell",
       example: {
         sentence: "我今天不舒服，想請假。",
-        romanization: "Wǒ jīntiān bù shūfú, xiǎng qǐngjià.",
+        romanization: "Wǒ jīntiān bù shūfu, xiǎng qǐngjià.",
         translation: "Je ne me sens pas bien aujourd'hui, je voudrais prendre congé.",
       },
     },
@@ -348,8 +348,8 @@ const healthLesson: Lesson = {
   phrases: [
     {
       native: "我不舒服。",
-      romanization: "Wǒ bù shūfú.",
-      reading: "ㄨㄛˇ ㄅㄨˋ ㄕㄨ ㄈㄨˊ",
+      romanization: "Wǒ bù shūfu.",
+      reading: "ㄨㄛˇ ㄅㄨˋ ㄕㄨ ˙ㄈㄨ",
       french: "Je ne me sens pas bien.",
       english: "I don't feel well.",
       context: "La phrase de base pour dire que ça ne va pas.",
@@ -372,7 +372,7 @@ const healthLesson: Lesson = {
     {
       native: "最近的醫院在哪裡？",
       romanization: "Zuìjìn de yīyuàn zài nǎlǐ?",
-      reading: "ㄗㄨㄟˋ ㄐㄧㄣˋ ㄉㄜ˙ ㄧ ㄩㄢˋ ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ",
+      reading: "ㄗㄨㄟˋ ㄐㄧㄣˋ ˙ㄉㄜ ㄧ ㄩㄢˋ ㄗㄞˋ ㄋㄚˇ ㄌㄧˇ",
       french: "Où est l'hôpital le plus proche ?",
       english: "Where is the nearest hospital?",
     },
@@ -395,7 +395,7 @@ const healthLesson: Lesson = {
     {
       native: "這個藥一天吃幾次？",
       romanization: "Zhè ge yào yì tiān chī jǐ cì?",
-      reading: "ㄓㄜˋ ㄍㄜˋ ㄧㄠˋ ㄧˋ ㄊㄧㄢ ㄔ ㄐㄧˇ ㄘˋ",
+      reading: "ㄓㄜˋ ˙ㄍㄜ ㄧㄠˋ ㄧˋ ㄊㄧㄢ ㄔ ㄐㄧˇ ㄘˋ",
       french: "Ce médicament, combien de fois par jour ?",
       english: "How many times a day should I take this medicine?",
     },

@@ -80,7 +80,7 @@ export const unit44: CourseUnit = {
         {
           type: "example",
           native: "不好意思，這個比那個便宜嗎？",
-          romanization: "bù hǎo yìsi, zhège bǐ nàge piányi ma?",
+          romanization: "bù hǎo yìsi, zhège bǐ nàge piányí ma?",
           translation: "Excusez-moi, celui-ci est moins cher que celui-là ?",
           content: "Combine : politesse 不好意思 + comparaison 比 + question 嗎.",
         },
@@ -242,7 +242,7 @@ export const unit44: CourseUnit = {
         "我不會去日本",
       ],
       optionsHint: ["wǒ méi qù guò Rìběn", "wǒ bú qù guò Rìběn", "wǒ méi qù le Rìběn", "wǒ bú huì qù Rìběn"],
-      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄍㄨㄛˋ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄅㄨˊ ㄑㄩˋ ㄍㄨㄛˋ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄌㄜ˙ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄑㄩˋ ㄖˋ ㄅㄣˇ"],
+      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ㄍㄨㄛˋ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄅㄨˊ ㄑㄩˋ ㄍㄨㄛˋ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄇㄟˊ ㄑㄩˋ ˙ㄌㄜ ㄖˋ ㄅㄣˇ", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄑㄩˋ ㄖˋ ㄅㄣˇ"],
     },
     {
       id: "unit-44-ex9",
@@ -268,7 +268,7 @@ export const unit44: CourseUnit = {
         "你英文會說嗎？",
       ],
       optionsHint: ["nǐ huì shuō Yīngwén ma?", "nǐ shuō huì Yīngwén ma?", "huì nǐ shuō Yīngwén ma?", "nǐ Yīngwén huì shuō ma?"],
-      optionsReading: ["ㄋㄧˇ ㄏㄨㄟˋ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ㄇㄚ˙？", "ㄋㄧˇ ㄕㄨㄛ ㄏㄨㄟˋ ㄧㄥ ㄨㄣˊ ㄇㄚ˙？", "ㄏㄨㄟˋ ㄋㄧˇ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ㄇㄚ˙？", "ㄋㄧˇ ㄧㄥ ㄨㄣˊ ㄏㄨㄟˋ ㄕㄨㄛ ㄇㄚ˙？"],
+      optionsReading: ["ㄋㄧˇ ㄏㄨㄟˋ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ˙ㄇㄚ？", "ㄋㄧˇ ㄕㄨㄛ ㄏㄨㄟˋ ㄧㄥ ㄨㄣˊ ˙ㄇㄚ？", "ㄏㄨㄟˋ ㄋㄧˇ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ˙ㄇㄚ？", "ㄋㄧˇ ㄧㄥ ㄨㄣˊ ㄏㄨㄟˋ ㄕㄨㄛ ˙ㄇㄚ？"],
     },
     {
       id: "unit-44-ex11",
@@ -277,7 +277,7 @@ export const unit44: CourseUnit = {
       correctAnswer: "不好意思",
       options: ["不好意思", "對不起", "抱歉", "算了"],
       optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "suàn le"],
-      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄙㄨㄢˋ ㄌㄜ˙"],
+      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄙㄨㄢˋ ˙ㄌㄜ"],
       hint: "La formule la plus courante pour déranger poliment.",
       hintReading: "La formule la plus courante pour deranger poliment.",
     },
@@ -293,7 +293,7 @@ export const unit44: CourseUnit = {
         "我會住台灣喜歡珍珠奶茶",
       ],
       optionsHint: ["wǒ zhù zài Táiwān yǐhòu, jiù xǐhuān zhēnzhū nǎichá le", "wǒ zhù Táiwān le, xǐhuān le zhēnzhū nǎichá", "Táiwān zhù yǐhòu, zhēnzhū nǎichá xǐhuān le", "wǒ huì zhù Táiwān xǐhuān zhēnzhū nǎichá"],
-      optionsReading: ["ㄨㄛˇ ㄓㄨˋ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄧˇ ㄏㄡˋ，ㄐㄧㄡˋ ㄒㄧˇ ㄏㄨㄢ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄌㄜ˙", "ㄨㄛˇ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ㄌㄜ˙，ㄒㄧˇ ㄏㄨㄢ ㄌㄜ˙ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ", "ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄧˇ ㄏㄡˋ，ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄒㄧˇ ㄏㄨㄢ ㄌㄜ˙", "ㄨㄛˇ ㄏㄨㄟˋ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ㄒㄧˇ ㄏㄨㄢ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ"],
+      optionsReading: ["ㄨㄛˇ ㄓㄨˋ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄧˇ ㄏㄡˋ，ㄐㄧㄡˋ ㄒㄧˇ ㄏㄨㄢ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ˙ㄌㄜ", "ㄨㄛˇ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ˙ㄌㄜ，ㄒㄧˇ ㄏㄨㄢ ˙ㄌㄜ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ", "ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄧˇ ㄏㄡˋ，ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄒㄧˇ ㄏㄨㄢ ˙ㄌㄜ", "ㄨㄛˇ ㄏㄨㄟˋ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ㄒㄧˇ ㄏㄨㄢ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ"],
     },
   ],
 

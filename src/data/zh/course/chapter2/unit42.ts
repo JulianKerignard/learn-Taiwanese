@@ -211,7 +211,7 @@ export const unit42: CourseUnit = {
       {
         speaker: "小美",
         native: "欸，下課了耶！要不要去吃東西啊？",
-        romanization: "èi, xiàkè le yē! yào bú yào qù chī dōngxi a?",
+        romanization: "èi, xiàkè le yē! yào bú yào qù chī dōngxī a?",
         french: "Hé, les cours sont finis ! Tu veux aller manger un truc ?",
         note: "欸 pour attirer l'attention, 耶 pour l'excitation, 啊 pour l'enthousiasme.",
       },
@@ -239,7 +239,7 @@ export const unit42: CourseUnit = {
       {
         speaker: "小美",
         native: "等一下啦，我要先換衣服。慢慢來嘛！",
-        romanization: "děng yíxià la, wǒ yào xiān huàn yīfu. mànmàn lái ma!",
+        romanization: "děng yíxià la, wǒ yào xiān huàn yīfú. mànmàn lái ma!",
         french: "Attends un peu, je vais d'abord me changer. Prends ton temps !",
         note: "啦 (adoucit la demande), 嘛 (c'est évident qu'il faut patienter).",
       },
@@ -264,7 +264,7 @@ export const unit42: CourseUnit = {
     {
       term: "吧",
       romanization: "ba",
-      reading: "ㄅㄚ˙",
+      reading: "˙ㄅㄚ",
       french: "Particule de suggestion",
       english: "Particle: suggestion / supposition",
       example: {
@@ -276,7 +276,7 @@ export const unit42: CourseUnit = {
     {
       term: "啊",
       romanization: "a",
-      reading: "ㄚ˙",
+      reading: "˙ㄚ",
       french: "Particule d'exclamation, d'émotion",
       english: "Particle: exclamation / emotion",
       example: {
@@ -288,7 +288,7 @@ export const unit42: CourseUnit = {
     {
       term: "嘛",
       romanization: "ma",
-      reading: "ㄇㄚ˙",
+      reading: "˙ㄇㄚ",
       french: "Particule d'évidence",
       english: "Particle: obviously / of course",
       example: {
@@ -360,7 +360,7 @@ export const unit42: CourseUnit = {
     {
       term: "啦",
       romanization: "la",
-      reading: "ㄌㄚ˙",
+      reading: "˙ㄌㄚ",
       french: "Particule taïwanaise (adoucit, familiarise)",
       english: "Taiwanese particle (softens, makes familiar)",
       example: {
@@ -372,7 +372,7 @@ export const unit42: CourseUnit = {
     {
       term: "好的",
       romanization: "hǎo de",
-      reading: "ㄏㄠˇ ㄉㄜ˙",
+      reading: "ㄏㄠˇ ˙ㄉㄜ",
       french: "D'accord (neutre)",
       english: "Alright (neutral)",
       example: {
@@ -384,7 +384,7 @@ export const unit42: CourseUnit = {
     {
       term: "對啊",
       romanization: "duì a",
-      reading: "ㄉㄨㄟˋ ㄚ",
+      reading: "ㄉㄨㄟˋ ˙ㄚ",
       french: "Exactement !",
       english: "Exactly!",
       example: {
@@ -396,7 +396,7 @@ export const unit42: CourseUnit = {
     {
       term: "算了",
       romanization: "suàn le",
-      reading: "ㄙㄨㄢˋ ㄌㄜ˙",
+      reading: "ㄙㄨㄢˋ ˙ㄌㄜ",
       french: "Laisse tomber",
       english: "Forget it",
       example: {
@@ -432,7 +432,7 @@ export const unit42: CourseUnit = {
     {
       term: "好啦",
       romanization: "hǎo la",
-      reading: "ㄏㄠˇ ㄌㄚ˙",
+      reading: "ㄏㄠˇ ˙ㄌㄚ",
       french: "OK OK (résignation affectueuse)",
       english: "Okay okay (affectionate resignation)",
       example: {
@@ -515,7 +515,7 @@ export const unit42: CourseUnit = {
       correctAnswer: "嘛",
       options: ["嘛", "嗎", "吧", "啦"],
       optionsHint: ["ma", "ma", "ba", "la"],
-      optionsReading: ["ㄇㄚ", "ㄇㄚ", "ㄅㄚ", "ㄌㄚ"],
+      optionsReading: ["˙ㄇㄚ", "˙ㄇㄚ", "˙ㄅㄚ", "˙ㄌㄚ"],
       hint: "Quelle particule exprime l'évidence ?",
     },
     {
@@ -549,7 +549,7 @@ export const unit42: CourseUnit = {
       correctAnswer: "吧",
       options: ["吧", "啊", "嘛", "啦"],
       optionsHint: ["ba", "a", "ma", "la"],
-      optionsReading: ["ㄅㄚ", "ㄚ", "ㄇㄚ", "ㄌㄚ"],
+      optionsReading: ["˙ㄅㄚ", "˙ㄚ", "˙ㄇㄚ", "˙ㄌㄚ"],
       hint: "Quelle particule exprime une suggestion douce ?",
     },
     {
@@ -559,7 +559,7 @@ export const unit42: CourseUnit = {
       correctAnswer: "啊",
       options: ["啊", "吧", "嘛", "喔"],
       optionsHint: ["a", "ba", "ma", "ō"],
-      optionsReading: ["ㄚ", "ㄅㄚ", "ㄇㄚ", "ㄛ"],
+      optionsReading: ["˙ㄚ", "˙ㄅㄚ", "˙ㄇㄚ", "ㄛ"],
       hint: "Quelle particule ajoute de l'enthousiasme ?",
     },
     {

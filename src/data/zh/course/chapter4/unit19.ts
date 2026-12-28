@@ -418,7 +418,7 @@ export const unit19: CourseUnit = {
       correctAnswer: "我要辦一張SIM卡",
       options: ["我要辦一張SIM卡", "我要買一個手機", "我想打電話", "我需要網路"],
       optionsHint: ["wǒ yào bàn yì zhāng SIM kǎ", "wǒ yào mǎi yí ge shǒujī", "wǒ xiǎng dǎ diànhuà", "wǒ xūyào wǎnglù"],
-      optionsReading: ["ㄨㄛˇ ㄧㄠˋ ㄅㄢˋ ㄧˋ ㄓㄤ SIM ㄎㄚˇ", "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄧˊ ㄍㄜ˙ ㄕㄡˇ ㄐㄧ", "ㄨㄛˇ ㄒㄧㄤˇ ㄉㄚˇ ㄉㄧㄢˋ ㄏㄨㄚˋ", "ㄨㄛˇ ㄒㄩ ㄧㄠˋ ㄨㄤˇ ㄌㄨˋ"],
+      optionsReading: ["ㄨㄛˇ ㄧㄠˋ ㄅㄢˋ ㄧˋ ㄓㄤ SIM ㄎㄚˇ", "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄧˊ ˙ㄍㄜ ㄕㄡˇ ㄐㄧ", "ㄨㄛˇ ㄒㄧㄤˇ ㄉㄚˇ ㄉㄧㄢˋ ㄏㄨㄚˋ", "ㄨㄛˇ ㄒㄩ ㄧㄠˋ ㄨㄤˇ ㄌㄨˋ"],
     },
     {
       id: "unit-19-ex3",

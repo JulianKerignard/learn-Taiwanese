@@ -71,7 +71,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est un champion du recyclage en Asie. Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lājī fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven. Tout le monde sort avec ses sacs.",
+            "Taïwan est un champion du recyclage en Asie. Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lèsè fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven. Tout le monde sort avec ses sacs.",
         },
         {
           type: "example",
@@ -84,10 +84,10 @@ export const unit79: CourseUnit = {
         {
           type: "example",
           native: "垃圾要分類，不能亂丟。",
-          romanization: "lājī yào fēnlèi, bù néng luàn diū.",
+          romanization: "lèsè yào fēnlèi, bù néng luàn diū.",
           translation: "Il faut trier les déchets, on ne peut pas les jeter n'importe comment.",
           content:
-            "垃圾 (lājī) = déchets/ordures. 分類 = trier/classifier. 亂丟 = jeter n'importe où.",
+            "垃圾 (lèsè) = déchets/ordures. 分類 = trier/classifier. 亂丟 = jeter n'importe où.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit79: CourseUnit = {
         {
           type: "example",
           native: "壽山有很多猴子，小心你的東西！",
-          romanization: "Shòushān yǒu hěn duō hóuzi, xiǎoxīn nǐ de dōngxi!",
+          romanization: "Shòushān yǒu hěn duō hóuzi, xiǎoxīn nǐ de dōngxī!",
           translation: "Il y a beaucoup de singes à Shoushan, fais attention à tes affaires !",
           content:
             "猴子 (hóuzi) = singe. 壽山 = montagne à Kaohsiung, célèbre pour ses macaques.",
@@ -186,7 +186,7 @@ export const unit79: CourseUnit = {
       {
         speaker: "你",
         native: "好美！對了，台灣的垃圾分類很嚴格吧？",
-        romanization: "hǎo měi! duìle, Táiwān de lājī fēnlèi hěn yángé ba?",
+        romanization: "hǎo měi! duìle, Táiwān de lèsè fēnlèi hěn yángé ba?",
         french: "Trop beau ! Au fait, le tri des déchets est très strict à Taïwan, non ?",
         note: "嚴格 = strict. 吧 en fin de phrase = demande de confirmation.",
       },
@@ -206,7 +206,7 @@ export const unit79: CourseUnit = {
       {
         speaker: "小華",
         native: "台灣現在不能安樂死動物了。你喜歡動物嗎？下次我帶你去看台灣黑熊！",
-        romanization: "Táiwān xiànzài bù néng ānlèsǐ dòngwù le. nǐ xǐhuan dòngwù ma? xiàcì wǒ dài nǐ qù kàn Táiwān hēixióng!",
+        romanization: "Táiwān xiànzài bù néng ānlèsǐ dòngwù le. nǐ xǐhuān dòngwù ma? xiàcì wǒ dài nǐ qù kàn Táiwān hēixióng!",
         french: "Taïwan a interdit l'euthanasie des animaux maintenant. Tu aimes les animaux ? La prochaine fois je t'emmène voir l'ours noir de Taïwan !",
         note: "安樂死 = euthanasie. 動物 = animaux. 帶你去 = t'emmener.",
       },
@@ -230,7 +230,7 @@ export const unit79: CourseUnit = {
       english: "Mountain",
       example: {
         sentence: "我喜歡爬山。",
-        romanization: "wǒ xǐhuan páshān.",
+        romanization: "wǒ xǐhuān páshān.",
         translation: "J'aime faire de la randonnée en montagne.",
       },
     },
@@ -290,7 +290,7 @@ export const unit79: CourseUnit = {
       english: "Animal",
       example: {
         sentence: "你最喜歡什麼動物？",
-        romanization: "nǐ zuì xǐhuan shénme dòngwù?",
+        romanization: "nǐ zuì xǐhuān shénme dòngwù?",
         translation: "Quel est ton animal préféré ?",
       },
     },
@@ -320,13 +320,13 @@ export const unit79: CourseUnit = {
     },
     {
       term: "垃圾",
-      romanization: "lājī",
+      romanization: "lèsè",
       reading: "ㄌㄜˋ ㄙㄜˋ",
       french: "Déchets, ordures",
       english: "Garbage, trash",
       example: {
         sentence: "垃圾車來了！",
-        romanization: "lājī chē lái le!",
+        romanization: "lèsè chē lái le!",
         translation: "Le camion poubelle arrive !",
       },
     },
@@ -369,7 +369,7 @@ export const unit79: CourseUnit = {
     {
       term: "石頭",
       romanization: "shítou",
-      reading: "ㄕˊ ㄊㄡˊ",
+      reading: "ㄕˊ ˙ㄊㄡ",
       french: "Pierre, caillou",
       english: "Stone, rock",
       example: {
@@ -423,7 +423,7 @@ export const unit79: CourseUnit = {
       question: "台灣的___做得很好。(Le recyclage à Taïwan est très bien fait.)",
       correctAnswer: "回收",
       options: ["回收", "垃圾", "環保", "空氣"],
-      optionsHint: ["huíshōu", "lājī", "huánbǎo", "kōngqì"],
+      optionsHint: ["huíshōu", "lèsè", "huánbǎo", "kōngqì"],
       optionsReading: ["ㄏㄨㄟˊ ㄕㄡ", "ㄌㄜˋ ㄙㄜˋ", "ㄏㄨㄢˊ ㄅㄠˇ", "ㄎㄨㄥ ㄑㄧˋ"],
       hint: "Le processus de réutilisation des matériaux.",
       hintReading: "Le processus de réutilisation des matériaux.",
@@ -434,7 +434,7 @@ export const unit79: CourseUnit = {
       question: "Comment dit-on « Il faut trier les déchets » ?",
       correctAnswer: "垃圾要分類",
       options: ["垃圾要分類", "分類要垃圾", "回收要空氣", "環保要動物"],
-      optionsHint: ["lājī yào fēnlèi", "fēnlèi yào lājī", "huíshōu yào kōngqì", "huánbǎo yào dòngwù"],
+      optionsHint: ["lèsè yào fēnlèi", "fēnlèi yào lèsè", "huíshōu yào kōngqì", "huánbǎo yào dòngwù"],
       optionsReading: [
         "ㄌㄜˋ ㄙㄜˋ ㄧㄠˋ ㄈㄣ ㄌㄟˋ",
         "ㄈㄣ ㄌㄟˋ ㄧㄠˋ ㄌㄜˋ ㄙㄜˋ",
@@ -483,10 +483,10 @@ export const unit79: CourseUnit = {
         "Yángmíngshān hěn piàoliang huā",
       ],
       optionsReading: [
-        "ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ ㄉㄜ˙ ㄏㄨㄚ ㄏㄣˇ ㄆㄧㄠˋ ㄌㄧㄤˋ",
-        "ㄏㄨㄚ ㄏㄣˇ ㄆㄧㄠˋ ㄌㄧㄤˋ ㄉㄜ˙ ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ",
-        "ㄆㄧㄠˋ ㄌㄧㄤˋ ㄉㄜ˙ ㄏㄨㄚ ㄗㄞˋ ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ",
-        "ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ ㄏㄣˇ ㄆㄧㄠˋ ㄌㄧㄤˋ ㄏㄨㄚ",
+        "ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ ˙ㄉㄜ ㄏㄨㄚ ㄏㄣˇ ㄆㄧㄠˋ ˙ㄌㄧㄤ",
+        "ㄏㄨㄚ ㄏㄣˇ ㄆㄧㄠˋ ˙ㄌㄧㄤ ˙ㄉㄜ ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ",
+        "ㄆㄧㄠˋ ˙ㄌㄧㄤ ˙ㄉㄜ ㄏㄨㄚ ㄗㄞˋ ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ",
+        "ㄧㄤˊ ㄇㄧㄥˊ ㄕㄢ ㄏㄣˇ ㄆㄧㄠˋ ˙ㄌㄧㄤ ㄏㄨㄚ",
       ],
     },
     {
@@ -507,7 +507,7 @@ export const unit79: CourseUnit = {
       question: "台灣黑熊是台灣的___。(L'ours noir est un trésor national de Taïwan.)",
       correctAnswer: "國寶",
       options: ["國寶", "動物", "環保", "垃圾"],
-      optionsHint: ["guóbǎo", "dòngwù", "huánbǎo", "lājī"],
+      optionsHint: ["guóbǎo", "dòngwù", "huánbǎo", "lèsè"],
       optionsReading: ["ㄍㄨㄛˊ ㄅㄠˇ", "ㄉㄨㄥˋ ㄨˋ", "ㄏㄨㄢˊ ㄅㄠˇ", "ㄌㄜˋ ㄙㄜˋ"],
       hint: "Un objet ou être vivant considéré comme un trésor pour le pays.",
       hintReading: "Un objet ou être vivant considéré comme un trésor pour le pays.",

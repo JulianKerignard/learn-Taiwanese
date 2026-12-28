@@ -31,7 +31,7 @@ export const unit20: CourseUnit = {
         {
           type: "example",
           native: "對不起，我遲到了。",
-          romanization: "duìbuqǐ, wǒ chídào le.",
+          romanization: "duìbùqǐ, wǒ chídào le.",
           translation: "Pardon, je suis en retard.",
           content:
             "對不起 est une vraie excuse. On reconnaît une faute. Plus formel que 不好意思. Utilisé quand on a réellement fait quelque chose de mal.",
@@ -47,7 +47,7 @@ export const unit20: CourseUnit = {
         {
           type: "example",
           native: "麻煩你幫我拿一下。",
-          romanization: "máfan nǐ bāng wǒ ná yíxià.",
+          romanization: "máfán nǐ bāng wǒ ná yíxià.",
           translation: "Désolé de te déranger, peux-tu me passer ça ?",
           content:
             "麻煩你 (litt. « te déranger ») s'utilise avant une demande. C'est une formule de politesse qui adoucit la requête.",
@@ -92,7 +92,7 @@ export const unit20: CourseUnit = {
         {
           type: "example",
           native: "沒關係，不客氣。",
-          romanization: "méi guānxi, bú kèqi.",
+          romanization: "méi guānxì, bú kèqì.",
           translation: "Ce n'est rien, de rien.",
           content:
             "沒關係 (ce n'est rien) répond à 對不起 ou 不好意思. 不客氣 (de rien, litt. « ne sois pas cérémonieux ») répond à 謝謝.",
@@ -221,7 +221,7 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "Au-delà de 面子, il existe un autre concept clé : 客氣 (kèqi, la cérémonie/politesse). 不要客氣 (bú yào kèqi, ne fais pas de cérémonies) est une phrase que tu entendras constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'être poli ». Paradoxalement, un Taïwanais qui te dit 不要客氣 s'attend à ce que tu restes un minimum poli. C'est une invitation à se détendre, pas à abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laisse-le payer et dis 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on t'offre quelque chose : refuse une fois, la personne insiste, tu acceptes. Si tu acceptes immédiatement, ça peut paraître gourmand. Si tu refuses trop, la personne se sentira rejetée.\n- Quand on te complimente : minimise toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
+            "Au-delà de 面子, il existe un autre concept clé : 客氣 (kèqì, la cérémonie/politesse). 不要客氣 (bú yào kèqì, ne fais pas de cérémonies) est une phrase que tu entendras constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'être poli ». Paradoxalement, un Taïwanais qui te dit 不要客氣 s'attend à ce que tu restes un minimum poli. C'est une invitation à se détendre, pas à abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laisse-le payer et dis 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on t'offre quelque chose : refuse une fois, la personne insiste, tu acceptes. Si tu acceptes immédiatement, ça peut paraître gourmand. Si tu refuses trop, la personne se sentira rejetée.\n- Quand on te complimente : minimise toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
         },
         {
           type: "example",
@@ -262,7 +262,7 @@ export const unit20: CourseUnit = {
       {
         speaker: "Paul (formel)",
         native: "謝謝您，麻煩了。",
-        romanization: "xièxie nín, máfan le.",
+        romanization: "xièxiè nín, máfán le.",
         french: "Merci, désolé pour le dérangement.",
         note: "麻煩了 = merci de s'être donné la peine.",
       },
@@ -283,7 +283,7 @@ export const unit20: CourseUnit = {
       {
         speaker: "Paul",
         native: "好，沒關係，下次吧！",
-        romanization: "hǎo, méi guānxi, xià cì ba!",
+        romanization: "hǎo, méi guānxì, xià cì ba!",
         french: "OK, pas de souci, une prochaine fois !",
         note: "Paul a compris le code : il n'insiste pas.",
       },
@@ -301,7 +301,7 @@ export const unit20: CourseUnit = {
     {
       term: "不好意思",
       romanization: "bù hǎo yìsi",
-      reading: "ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙",
+      reading: "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ",
       french: "Excusez-moi, désolé (léger)",
       english: "Excuse me / sorry (mild)",
       example: {
@@ -312,13 +312,13 @@ export const unit20: CourseUnit = {
     },
     {
       term: "對不起",
-      romanization: "duìbuqǐ",
+      romanization: "duìbùqǐ",
       reading: "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ",
       french: "Pardon, désolé (sincère)",
       english: "Sorry (sincere apology)",
       example: {
         sentence: "對不起，是我的錯。",
-        romanization: "duìbuqǐ, shì wǒ de cuò.",
+        romanization: "duìbùqǐ, shì wǒ de cuò.",
         translation: "Pardon, c'est ma faute.",
       },
     },
@@ -336,13 +336,13 @@ export const unit20: CourseUnit = {
     },
     {
       term: "麻煩",
-      romanization: "máfan",
+      romanization: "máfán",
       reading: "ㄇㄚˊ ㄈㄢˊ",
       french: "Déranger, ennuyeux",
       english: "To trouble / troublesome",
       example: {
         sentence: "麻煩你了，謝謝。",
-        romanization: "máfan nǐ le, xièxie.",
+        romanization: "máfán nǐ le, xièxiè.",
         translation: "Désolé de t'avoir dérangé, merci.",
       },
     },
@@ -360,56 +360,56 @@ export const unit20: CourseUnit = {
     },
     {
       term: "沒關係",
-      romanization: "méi guānxi",
+      romanization: "méi guānxì",
       reading: "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ",
       french: "Ce n'est rien, pas grave",
       english: "It's okay / no problem",
       example: {
         sentence: "沒關係，別擔心。",
-        romanization: "méi guānxi, bié dānxīn.",
+        romanization: "méi guānxì, bié dānxīn.",
         translation: "Ce n'est rien, ne t'inquiète pas.",
       },
     },
     {
       term: "不客氣",
-      romanization: "bú kèqi",
+      romanization: "bú kèqì",
       reading: "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
       french: "De rien, je t'en prie",
       english: "You're welcome",
       example: {
         sentence: "不客氣，這是應該的。",
-        romanization: "bú kèqi, zhè shì yīnggāi de.",
+        romanization: "bú kèqì, zhè shì yīnggāi de.",
         translation: "De rien, c'est normal.",
       },
     },
     {
       term: "辛苦了",
       romanization: "xīnkǔ le",
-      reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
+      reading: "ㄒㄧㄣ ㄎㄨˇ ˙ㄌㄜ",
       french: "Bon travail, merci pour l'effort",
       english: "Good job / thanks for the hard work",
       example: {
         sentence: "今天辛苦了，回家休息吧。",
-        romanization: "jīntiān xīnkǔ le, huíjiā xiūxi ba.",
+        romanization: "jīntiān xīnkǔ le, huíjiā xiūxí ba.",
         translation: "Bon travail aujourd'hui, rentre te reposer.",
       },
     },
     {
       term: "客氣",
-      romanization: "kèqi",
+      romanization: "kèqì",
       reading: "ㄎㄜˋ ㄑㄧˋ",
       french: "Poli, cérémonieux",
       english: "Polite / courteous",
       example: {
         sentence: "你太客氣了。",
-        romanization: "nǐ tài kèqi le.",
+        romanization: "nǐ tài kèqì le.",
         translation: "Tu es trop poli(e).",
       },
     },
     {
       term: "面子",
       romanization: "miànzi",
-      reading: "ㄇㄧㄢˋ ㄗ˙",
+      reading: "ㄇㄧㄢˋ ˙ㄗ",
       french: "La face, la réputation",
       english: "Face / reputation",
       example: {
@@ -450,7 +450,7 @@ export const unit20: CourseUnit = {
       english: "Modest / humble",
       example: {
         sentence: "他很謙虛，從不炫耀。",
-        romanization: "tā hěn qiānxū, cóng bù xuànyào.",
+        romanization: "tā hěn qiānxū, cóng bú xuànyào.",
         translation: "Il est très modeste, il ne se vante jamais.",
       },
     },
@@ -524,8 +524,8 @@ export const unit20: CourseUnit = {
         "Quelle expression utiliserais-tu pour demander ton chemin à un inconnu ?",
       correctAnswer: "不好意思",
       options: ["不好意思", "對不起", "抱歉", "幹嘛"],
-      optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "gànma"],
-      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄍㄢˋ ㄇㄚˊ"],
+      optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "gànmá"],
+      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄍㄢˋ ㄇㄚˊ"],
     },
     {
       id: "unit-20-ex2",
@@ -545,8 +545,8 @@ export const unit20: CourseUnit = {
       question: "___，請問洗手間在哪裡？(Excusez-moi, où sont les toilettes ?)",
       correctAnswer: "不好意思",
       options: ["不好意思", "對不起", "抱歉", "謝謝"],
-      optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "xièxie"],
-      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄒㄧㄝˋ ㄒㄧㄝˋ"],
+      optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "xièxiè"],
+      optionsReading: ["ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄅㄠˋ ㄑㄧㄢˋ", "ㄒㄧㄝˋ ㄒㄧㄝˋ"],
       hint: "Quelle expression pour déranger poliment quelqu'un ?",
       hintReading: "Quelle expression pour déranger poliment quelqu'un ?",
     },
@@ -569,8 +569,8 @@ export const unit20: CourseUnit = {
       question: "Comment répondre poliment à un compliment sur ton chinois ?",
       correctAnswer: "哪裡哪裡",
       options: ["哪裡哪裡", "謝謝", "對啊", "我知道"],
-      optionsHint: ["nǎlǐ nǎlǐ", "xièxie", "duì a", "wǒ zhīdào"],
-      optionsReading: ["ㄋㄚˇ ㄌㄧˇ ㄋㄚˇ ㄌㄧˇ", "ㄒㄧㄝˋ ㄒㄧㄝˋ", "ㄉㄨㄟˋ ㄚ˙", "ㄨㄛˇ ㄓ ㄉㄠˋ"],
+      optionsHint: ["nǎlǐ nǎlǐ", "xièxiè", "duì a", "wǒ zhīdào"],
+      optionsReading: ["ㄋㄚˇ ㄌㄧˇ ㄋㄚˇ ㄌㄧˇ", "ㄒㄧㄝˋ ㄒㄧㄝˋ", "ㄉㄨㄟˋ ˙ㄚ", "ㄨㄛˇ ㄓ ㄉㄠˋ"],
     },
     {
       id: "unit-20-ex6",

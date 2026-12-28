@@ -91,10 +91,10 @@ export const unit69: CourseUnit = {
         {
           type: "example",
           native: "這家比較便宜，可是那家比較好吃。",
-          romanization: "zhè jiā bǐjiào piányi, kěshì nà jiā bǐjiào hǎochī.",
+          romanization: "zhè jiā bǐjiào piányí, kěshì nà jiā bǐjiào hǎochī.",
           translation: "Celui-ci est moins cher, mais celui-là est meilleur.",
           content:
-            "比較 (bǐjiào) = plutôt, comparativement. 便宜 (piányi) = bon marché. 好吃 (hǎochī) = délicieux. 家 (jiā) sert de classificateur pour les restaurants et magasins.",
+            "比較 (bǐjiào) = plutôt, comparativement. 便宜 (piányí) = bon marché. 好吃 (hǎochī) = délicieux. 家 (jiā) sert de classificateur pour les restaurants et magasins.",
         },
         {
           type: "text",
@@ -104,10 +104,10 @@ export const unit69: CourseUnit = {
         {
           type: "example",
           native: "他穿紅色的衣服，很高。",
-          romanization: "tā chuān hóngsè de yīfu, hěn gāo.",
+          romanization: "tā chuān hóngsè de yīfú, hěn gāo.",
           translation: "Il porte des vêtements rouges, il est grand.",
           content:
-            "穿 (chuān) = porter (un vêtement). 紅色 (hóngsè) = rouge. 衣服 (yīfu) = vêtements. 高 (gāo) = grand (taille).",
+            "穿 (chuān) = porter (un vêtement). 紅色 (hóngsè) = rouge. 衣服 (yīfú) = vêtements. 高 (gāo) = grand (taille).",
         },
       ],
     },
@@ -128,10 +128,10 @@ export const unit69: CourseUnit = {
         {
           type: "example",
           native: "叔叔阿姨好，我是小明的朋友，我叫Pierre。",
-          romanization: "shūshu āyí hǎo, wǒ shì Xiǎo Míng de péngyǒu, wǒ jiào Pierre.",
+          romanization: "shúshu āyí hǎo, wǒ shì Xiǎo Míng de péngyǒu, wǒ jiào Pierre.",
           translation: "Bonjour monsieur, madame, je suis l'ami de Xiao Ming, je m'appelle Pierre.",
           content:
-            "叔叔 (shūshu) = oncle / monsieur (poli, pour un homme de la génération des parents). 阿姨 (āyí) = tante / madame. On utilise ces termes pour s'adresser poliment aux parents d'un ami.",
+            "叔叔 (shúshu) = oncle / monsieur (poli, pour un homme de la génération des parents). 阿姨 (āyí) = tante / madame. On utilise ces termes pour s'adresser poliment aux parents d'un ami.",
         },
         {
           type: "text",
@@ -154,7 +154,7 @@ export const unit69: CourseUnit = {
         {
           type: "example",
           native: "謝謝你們的招待，我先走了，下次再見！",
-          romanization: "xièxie nǐmen de zhāodài, wǒ xiān zǒu le, xià cì zàijiàn!",
+          romanization: "xièxiè nǐmen de zhāodài, wǒ xiān zǒu le, xià cì zàijiàn!",
           translation: "Merci pour votre accueil, je vais y aller, à la prochaine !",
           content:
             "招待 (zhāodài) = recevoir / accueil. 先走了 (xiān zǒu le) = je pars d'abord (formule polie pour prendre congé). 下次 (xià cì) = la prochaine fois.",
@@ -199,14 +199,14 @@ export const unit69: CourseUnit = {
       optionsHint: [
         "wǒ chī tài duō le, tóu hěn tòng.",
         "wǒ chī hěn duō, tóu tòng le.",
-        "chī tài duō dōngxi, wǒ de tóu tòng.",
+        "chī tài duō dōngxī, wǒ de tóu tòng.",
         "wǒ chī de tài bǎo, tóu yǒudiǎn tòng.",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄔ ㄊㄞˋ ㄉㄨㄛ ㄌㄜ, ㄊㄡˊ ㄏㄣˇ ㄊㄨㄥˋ.",
-        "ㄨㄛˇ ㄔ ㄏㄣˇ ㄉㄨㄛ, ㄊㄡˊ ㄊㄨㄥˋ ㄌㄜ.",
-        "ㄔ ㄊㄞˋ ㄉㄨㄛ ㄉㄨㄥ ㄒㄧ, ㄨㄛˇ ㄉㄜ ㄊㄡˊ ㄊㄨㄥˋ.",
-        "ㄨㄛˇ ㄔ ㄉㄜ ㄊㄞˋ ㄅㄠˇ, ㄊㄡˊ ㄧㄡˇ ㄉㄧㄢˇ ㄊㄨㄥˋ.",
+        "ㄨㄛˇ ㄔ ㄊㄞˋ ㄉㄨㄛ ˙ㄌㄜ, ㄊㄡˊ ㄏㄣˇ ㄊㄨㄥˋ.",
+        "ㄨㄛˇ ㄔ ㄏㄣˇ ㄉㄨㄛ, ㄊㄡˊ ㄊㄨㄥˋ ˙ㄌㄜ.",
+        "ㄔ ㄊㄞˋ ㄉㄨㄛ ㄉㄨㄥ ㄒㄧ, ㄨㄛˇ ˙ㄉㄜ ㄊㄡˊ ㄊㄨㄥˋ.",
+        "ㄨㄛˇ ㄔ ˙ㄉㄜ ㄊㄞˋ ㄅㄠˇ, ㄊㄡˊ ㄧㄡˇ ㄉㄧㄢˇ ㄊㄨㄥˋ.",
       ],
     },
     {
@@ -269,16 +269,16 @@ export const unit69: CourseUnit = {
         "叔叔阿姨，小明是我的好朋友。",
       ],
       optionsHint: [
-        "shūshu āyí hǎo, wǒ shì Xiǎo Míng de péngyǒu.",
+        "shúshu āyí hǎo, wǒ shì Xiǎo Míng de péngyǒu.",
         "nǐ hǎo, wǒ gēn Xiǎo Míng shì péngyǒu.",
-        "xiānshēng tàitai hǎo, wǒ rènshi Xiǎo Míng.",
-        "shūshu āyí, Xiǎo Míng shì wǒ de hǎo péngyǒu.",
+        "xiānshēng tàitai hǎo, wǒ rènshì Xiǎo Míng.",
+        "shúshu āyí, Xiǎo Míng shì wǒ de hǎo péngyǒu.",
       ],
       optionsReading: [
-        "ㄕㄨ ㄕㄨ ㄚ ㄧˊ ㄏㄠˇ, ㄨㄛˇ ㄕˋ ㄒㄧㄠˇ ㄇㄧㄥˊ ㄉㄜ ㄆㄥˊ ㄧㄡˇ.",
+        "ㄕㄨˊ ˙ㄕㄨ ㄚ ㄧˊ ㄏㄠˇ, ㄨㄛˇ ㄕˋ ㄒㄧㄠˇ ㄇㄧㄥˊ ˙ㄉㄜ ㄆㄥˊ ㄧㄡˇ.",
         "ㄋㄧˇ ㄏㄠˇ, ㄨㄛˇ ㄍㄣ ㄒㄧㄠˇ ㄇㄧㄥˊ ㄕˋ ㄆㄥˊ ㄧㄡˇ.",
-        "ㄒㄧㄢ ㄕㄥ ㄊㄞˋ ㄊㄞˋ ㄏㄠˇ, ㄨㄛˇ ㄖㄣˋ ㄕˋ ㄒㄧㄠˇ ㄇㄧㄥˊ.",
-        "ㄕㄨ ㄕㄨ ㄚ ㄧˊ, ㄒㄧㄠˇ ㄇㄧㄥˊ ㄕˋ ㄨㄛˇ ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ.",
+        "ㄒㄧㄢ ㄕㄥ ㄊㄞˋ ˙ㄊㄞ ㄏㄠˇ, ㄨㄛˇ ㄖㄣˋ ㄕˋ ㄒㄧㄠˇ ㄇㄧㄥˊ.",
+        "ㄕㄨˊ ˙ㄕㄨ ㄚ ㄧˊ, ㄒㄧㄠˇ ㄇㄧㄥˊ ㄕˋ ㄨㄛˇ ˙ㄉㄜ ㄏㄠˇ ㄆㄥˊ ㄧㄡˇ.",
       ],
     },
     {
@@ -341,16 +341,16 @@ export const unit69: CourseUnit = {
         "感謝招待，我走了，拜拜！",
       ],
       optionsHint: [
-        "xièxie nǐmen de zhāodài, wǒ xiān zǒu le, xià cì zàijiàn!",
-        "xièxie nǐmen, wǒ yào zǒu le, zàijiàn!",
+        "xièxiè nǐmen de zhāodài, wǒ xiān zǒu le, xià cì zàijiàn!",
+        "xièxiè nǐmen, wǒ yào zǒu le, zàijiàn!",
         "hěn gāoxìng lái nǐmen jiā, wǒ xiān huíqù le.",
         "gǎnxiè zhāodài, wǒ zǒu le, bàibài!",
       ],
       optionsReading: [
-        "ㄒㄧㄝˋ ㄒㄧㄝˋ ㄋㄧˇ ㄇㄣ ㄉㄜ ㄓㄠ ㄉㄞˋ, ㄨㄛˇ ㄒㄧㄢ ㄗㄡˇ ㄌㄜ, ㄒㄧㄚˋ ㄘˋ ㄗㄞˋ ㄐㄧㄢˋ!",
-        "ㄒㄧㄝˋ ㄒㄧㄝˋ ㄋㄧˇ ㄇㄣ, ㄨㄛˇ ㄧㄠˋ ㄗㄡˇ ㄌㄜ, ㄗㄞˋ ㄐㄧㄢˋ!",
-        "ㄏㄣˇ ㄍㄠ ㄒㄧㄥˋ ㄌㄞˊ ㄋㄧˇ ㄇㄣ ㄐㄧㄚ, ㄨㄛˇ ㄒㄧㄢ ㄏㄨㄟˊ ㄑㄩˋ ㄌㄜ.",
-        "ㄍㄢˇ ㄒㄧㄝˋ ㄓㄠ ㄉㄞˋ, ㄨㄛˇ ㄗㄡˇ ㄌㄜ, ㄅㄞˋ ㄅㄞˋ!",
+        "ㄒㄧㄝˋ ㄒㄧㄝˋ ㄋㄧˇ ˙ㄇㄣ ˙ㄉㄜ ㄓㄠ ㄉㄞˋ, ㄨㄛˇ ㄒㄧㄢ ㄗㄡˇ ˙ㄌㄜ, ㄒㄧㄚˋ ㄘˋ ㄗㄞˋ ㄐㄧㄢˋ!",
+        "ㄒㄧㄝˋ ㄒㄧㄝˋ ㄋㄧˇ ˙ㄇㄣ, ㄨㄛˇ ㄧㄠˋ ㄗㄡˇ ˙ㄌㄜ, ㄗㄞˋ ㄐㄧㄢˋ!",
+        "ㄏㄣˇ ㄍㄠ ㄒㄧㄥˋ ㄌㄞˊ ㄋㄧˇ ˙ㄇㄣ ㄐㄧㄚ, ㄨㄛˇ ㄒㄧㄢ ㄏㄨㄟˊ ㄑㄩˋ ˙ㄌㄜ.",
+        "ㄍㄢˇ ㄒㄧㄝˋ ㄓㄠ ㄉㄞˋ, ㄨㄛˇ ㄗㄡˇ ˙ㄌㄜ, ㄅㄞˋ ㄅㄞˋ!",
       ],
     },
   ],

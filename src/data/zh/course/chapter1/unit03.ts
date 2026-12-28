@@ -32,9 +32,9 @@ export const unit03: CourseUnit = {
         },
         {
           type: "example",
-          native: "今天 / 飛機 / 星期",
-          romanization: "jīntiān / fēijī / xīngqī",
-          translation: "aujourd'hui, avion, semaine",
+          native: "今天 / 飛機 / 咖啡",
+          romanization: "jīntiān / fēijī / kāfēi",
+          translation: "aujourd'hui, avion, café",
           content: "Ton 1+1 : deux notes hautes et plates enchaînées.",
         },
         {
@@ -44,9 +44,9 @@ export const unit03: CourseUnit = {
         },
         {
           type: "example",
-          native: "中國 / 咖啡 / 生活",
-          romanization: "zhōngguó / kāfēi / shēnghuó",
-          translation: "Chine, café, vie",
+          native: "中國 / 星期 / 生活",
+          romanization: "zhōngguó / xīngqí / shēnghuó",
+          translation: "Chine, semaine, vie",
           content: "Ton 1+2 : haut plat puis montée.",
         },
         {

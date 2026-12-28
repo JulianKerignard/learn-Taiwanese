@@ -46,12 +46,12 @@ export const tonePairs: TonePair[] = [
   makePair(1, 1, [
     { native: "今天", romanization: "jīntiān", reading: "ㄐㄧㄣ ㄊㄧㄢ", french: "Aujourd'hui", english: "Today" },
     { native: "飛機", romanization: "fēijī", reading: "ㄈㄟ ㄐㄧ", french: "Avion", english: "Airplane" },
-    { native: "星期", romanization: "xīngqī", reading: "ㄒㄧㄥ ㄑㄧ", french: "Semaine", english: "Week" },
     { native: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "Café", english: "Coffee" },
     { native: "中間", romanization: "zhōngjiān", reading: "ㄓㄨㄥ ㄐㄧㄢ", french: "Milieu", english: "Middle" },
   ]),
   makePair(1, 2, [
     { native: "中國", romanization: "Zhōngguó", reading: "ㄓㄨㄥ ㄍㄨㄛˊ", french: "Chine", english: "China" },
+    { native: "星期", romanization: "xīngqí", reading: "ㄒㄧㄥ ㄑㄧˊ", french: "Semaine", english: "Week" },
     { native: "公園", romanization: "gōngyuán", reading: "ㄍㄨㄥ ㄩㄢˊ", french: "Parc", english: "Park" },
     { native: "開學", romanization: "kāixué", reading: "ㄎㄞ ㄒㄩㄝˊ", french: "Rentrée scolaire", english: "School starts" },
     { native: "天然", romanization: "tiānrán", reading: "ㄊㄧㄢ ㄖㄢˊ", french: "Naturel", english: "Natural" },

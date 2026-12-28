@@ -97,7 +97,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "La bataille de l'addition",
         native: "今天我請客！不用客氣！",
-        romanization: "Jīntiān wǒ qǐngkè! Bùyòng kèqì!",
+        romanization: "Jīntiān wǒ qǐngkè! Búyòng kèqì!",
         translation: "Aujourd'hui c'est moi qui invite ! Pas de politesses !",
       },
       {
@@ -121,7 +121,7 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Le « non » direct est rare à Taïwan. Les Taïwanais préfèrent des formules indirectes : 再看看 (zài kàn kàn, « on verra »), 我考慮一下 (wǒ kǎolǜ yíxià, « j'y réfléchis »), 最近比較忙 (zuìjìn bǐjiào máng, « je suis assez occupé ces temps-ci »). Apprends à lire entre les lignes. Ces expressions signifient souvent « non, mais je ne veux pas te blesser en le disant directement ».",
+          "Le « non » direct est rare à Taïwan. Les Taïwanais préfèrent des formules indirectes : 再看看 (zài kànkan, « on verra »), 我考慮一下 (wǒ kǎolǜ yíxià, « j'y réfléchis »), 最近比較忙 (zuìjìn bǐjiào máng, « je suis assez occupé ces temps-ci »). Apprends à lire entre les lignes. Ces expressions signifient souvent « non, mais je ne veux pas te blesser en le disant directement ».",
       },
       {
         type: "tip",
@@ -260,7 +260,7 @@ const socialLesson: Lesson = {
       english: "Happy",
       example: {
         sentence: "認識你我很開心。",
-        romanization: "Rènshi nǐ wǒ hěn kāixīn.",
+        romanization: "Rènshì nǐ wǒ hěn kāixīn.",
         translation: "Je suis content de te connaître.",
       },
     },
@@ -329,7 +329,7 @@ const socialLesson: Lesson = {
     {
       native: "你有空嗎？",
       romanization: "Nǐ yǒu kòng ma?",
-      reading: "ㄋㄧˇ ㄧㄡˇ ㄎㄨㄥˋ ㄇㄚ˙",
+      reading: "ㄋㄧˇ ㄧㄡˇ ㄎㄨㄥˋ ˙ㄇㄚ",
       french: "Tu es libre ?",
       english: "Are you free?",
       context: "Question de base pour proposer une sortie.",
@@ -337,7 +337,7 @@ const socialLesson: Lesson = {
     {
       native: "我們一起去吃飯吧！",
       romanization: "Wǒmen yìqǐ qù chī fàn ba!",
-      reading: "ㄨㄛˇ ㄇㄣ˙ ㄧˋ ㄑㄧˇ ㄑㄩˋ ㄔ ㄈㄢˋ ㄅㄚ˙",
+      reading: "ㄨㄛˇ ˙ㄇㄣ ㄧˋ ㄑㄧˇ ㄑㄩˋ ㄔ ㄈㄢˋ ˙ㄅㄚ",
       french: "Allons manger ensemble !",
       english: "Let's go eat together!",
     },
@@ -352,15 +352,15 @@ const socialLesson: Lesson = {
     {
       native: "可以加你的LINE嗎？",
       romanization: "Kěyǐ jiā nǐ de LINE ma?",
-      reading: "ㄎㄜˇ ㄧˇ ㄐㄧㄚ ㄋㄧˇ ㄉㄜ˙ LINE ㄇㄚ˙",
+      reading: "ㄎㄜˇ ㄧˇ ㄐㄧㄚ ㄋㄧˇ ˙ㄉㄜ LINE ˙ㄇㄚ？",
       french: "Est-ce que je peux t'ajouter sur LINE ?",
       english: "Can I add you on LINE?",
       context: "L'équivalent taïwanais de « on échange nos numéros ? »",
     },
     {
       native: "認識你很高興！",
-      romanization: "Rènshi nǐ hěn gāoxìng!",
-      reading: "ㄖㄣˋ ㄕ˙ ㄋㄧˇ ㄏㄣˇ ㄍㄠ ㄒㄧㄥˋ",
+      romanization: "Rènshì nǐ hěn gāoxìng!",
+      reading: "ㄖㄣˋ ㄕˋ ㄋㄧˇ ㄏㄣˇ ㄍㄠ ㄒㄧㄥˋ",
       french: "Enchanté(e) de te connaître !",
       english: "Nice to meet you!",
     },

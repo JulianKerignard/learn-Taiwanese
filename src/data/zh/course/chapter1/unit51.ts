@@ -167,7 +167,7 @@ export const unit51: CourseUnit = {
         "N'aime pas les marchés de nuit",
         "Travaille dans un restaurant",
       ],
-      hint: "wǒ shì fàguó rén, wǒ zài táiběi xué zhōngwén.",
+      hint: "wǒ shì fǎguó rén, wǒ zài táiběi xué zhōngwén.",
     },
     {
       id: "unit-51-ex5",
@@ -212,7 +212,7 @@ export const unit51: CourseUnit = {
       question: "Je voudrais un bol de nouilles, s'il vous plaît.",
       correctAnswer: "我要一碗麵，謝謝。",
       options: ["我要一碗麵，謝謝。", "我不要麵。", "一杯茶，謝謝。", "麵很好吃。"],
-      hint: "wǒ yào yì wǎn miàn, xièxie.",
+      hint: "wǒ yào yì wǎn miàn, xièxiè.",
     },
     {
       id: "unit-51-ex10",
@@ -228,7 +228,7 @@ export const unit51: CourseUnit = {
       question: "Je suis français, enchanté.",
       correctAnswer: "我是法國人，你好。",
       options: ["我是法國人，你好。", "法國很好。", "你是法國人嗎？", "我不是法國人。"],
-      hint: "wǒ shì fàguó rén, nǐ hǎo.",
+      hint: "wǒ shì fǎguó rén, nǐ hǎo.",
     },
     {
       id: "unit-51-ex12",
@@ -257,7 +257,7 @@ export const unit51: CourseUnit = {
       question: "今天星期六，明天是我的生日。我想去夜市吃好吃的東西。\n\nQuand est l'anniversaire de cette personne ?",
       correctAnswer: "Dimanche",
       options: ["Dimanche", "Samedi", "Lundi", "Aujourd'hui"],
-      hint: "jīntiān xīngqīliù, míngtiān shì wǒ de shēngrì.",
+      hint: "jīntiān xīngqíliù, míngtiān shì wǒ de shēngrì.",
     },
     {
       id: "unit-51-ex15",

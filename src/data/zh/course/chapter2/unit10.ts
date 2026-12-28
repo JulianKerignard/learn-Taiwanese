@@ -138,9 +138,9 @@ export const unit10: CourseUnit = {
         {
           type: "example",
           native: "不用袋子，謝謝",
-          romanization: "bùyòng dàizi, xièxiè",
+          romanization: "búyòng dàizi, xièxiè",
           translation: "Pas besoin de sac, merci",
-          content: "不用 (bùyòng) = pas besoin. Plus poli que 不要 (bú yào) dans ce contexte.",
+          content: "不用 (búyòng) = pas besoin. Plus poli que 不要 (bú yào) dans ce contexte.",
         },
       ],
     },
@@ -185,12 +185,12 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer : 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, un numéro fiscal d'entreprise ? Réponds 不用 bùyòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo, oui) ou 不用 (bùyòng, non merci). Ces deux mots suffisent à la caisse.",
+            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer : 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, un numéro fiscal d'entreprise ? Réponds 不用 búyòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo, oui) ou 不用 (búyòng, non merci). Ces deux mots suffisent à la caisse.",
         },
         {
           type: "example",
           native: "好，幫我加熱。不用袋子，謝謝。",
-          romanization: "Hǎo, bāng wǒ jiārè. Bùyòng dàizi, xièxiè.",
+          romanization: "Hǎo, bāng wǒ jiārè. Búyòng dàizi, xièxiè.",
           translation: "Oui, réchauffez-le. Pas besoin de sac, merci.",
           content: "好 ou 不用 : deux réponses suffisent au comptoir.",
         },
@@ -214,7 +214,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Les services des supérettes en détail.\n\n**Le café.** City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont partout. Achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.\n\n**Les colis.** Le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi envoyer des colis (寄件 jìjiàn) depuis une supérette, pratique pour envoyer des souvenirs en France.\n\n**La borne multifonction.** La borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes.\n\n**Les points.** Quand le caissier te demande 要集點嗎？(yào jídiǎn ma? « voulez-vous accumuler les points ? »), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (bùyòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
+            "Les services des supérettes en détail.\n\n**Le café.** City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont partout. Achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.\n\n**Les colis.** Le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi envoyer des colis (寄件 jìjiàn) depuis une supérette, pratique pour envoyer des souvenirs en France.\n\n**La borne multifonction.** La borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes.\n\n**Les points.** Quand le caissier te demande 要集點嗎？(yào jídiǎn ma? « voulez-vous accumuler les points ? »), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (búyòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
         },
         {
           type: "warning",
@@ -350,7 +350,7 @@ export const unit10: CourseUnit = {
     {
       term: "太貴了",
       romanization: "tài guì le",
-      reading: "ㄊㄞˋ ㄍㄨㄟˋ ㄌㄜ˙",
+      reading: "ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ",
       french: "Trop cher",
       english: "Too expensive",
       example: {
@@ -367,7 +367,7 @@ export const unit10: CourseUnit = {
       english: "Cheap / inexpensive",
       example: {
         sentence: "夜市的東西很便宜。",
-        romanization: "yèshì de dōngxi hěn piányí.",
+        romanization: "yèshì de dōngxī hěn piányí.",
         translation: "Les choses au marché de nuit sont pas chères.",
       },
     },
@@ -410,7 +410,7 @@ export const unit10: CourseUnit = {
     {
       term: "袋子",
       romanization: "dàizi",
-      reading: "ㄉㄞˋ ㄗ˙",
+      reading: "ㄉㄞˋ ˙ㄗ",
       french: "Sac",
       english: "Bag",
       example: {
@@ -513,7 +513,7 @@ export const unit10: CourseUnit = {
       correctAnswer: "多少錢？",
       options: ["多少錢？", "怎麼賣？", "太貴了？", "幾塊錢？"],
       optionsHint: ["duōshǎo qián?", "zěnme mài?", "tài guì le?", "jǐ kuài qián?"],
-      optionsReading: ["ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄗㄣˇ ㄇㄜ ㄇㄞˋ?", "ㄊㄞˋ ㄍㄨㄟˋ ㄌㄜ?", "ㄐㄧˇ ㄎㄨㄞˋ ㄑㄧㄢˊ?"],
+      optionsReading: ["ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄗㄣˇ ˙ㄇㄜ ㄇㄞˋ?", "ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ?", "ㄐㄧˇ ㄎㄨㄞˋ ㄑㄧㄢˊ?"],
     },
     {
       id: "unit-10-ex2",
@@ -534,8 +534,8 @@ export const unit10: CourseUnit = {
       question: "太___了！(Trop cher !)",
       correctAnswer: "貴",
       options: ["貴", "便宜", "大", "好"],
-      optionsHint: ["guì", "piányi", "dà", "hǎo"],
-      optionsReading: ["ㄍㄨㄟˋ", "ㄆㄧㄢˊ ㄧ", "ㄉㄚˋ", "ㄏㄠˇ"],
+      optionsHint: ["guì", "piányí", "dà", "hǎo"],
+      optionsReading: ["ㄍㄨㄟˋ", "ㄆㄧㄢˊ ㄧˊ", "ㄉㄚˋ", "ㄏㄠˇ"],
       hint: "Quel caractère signifie « cher » ?",
     },
     {
@@ -569,8 +569,8 @@ export const unit10: CourseUnit = {
       question: "可以___一點嗎？(Vous pouvez faire un peu moins cher ?)",
       correctAnswer: "便宜",
       options: ["便宜", "貴", "大", "好"],
-      optionsHint: ["piányi", "guì", "dà", "hǎo"],
-      optionsReading: ["ㄆㄧㄢˊ ㄧ", "ㄍㄨㄟˋ", "ㄉㄚˋ", "ㄏㄠˇ"],
+      optionsHint: ["piányí", "guì", "dà", "hǎo"],
+      optionsReading: ["ㄆㄧㄢˊ ㄧˊ", "ㄍㄨㄟˋ", "ㄉㄚˋ", "ㄏㄠˇ"],
       hint: "Quel mot signifie « pas cher » ?",
     },
     {

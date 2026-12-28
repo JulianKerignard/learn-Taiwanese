@@ -252,7 +252,7 @@ export const unit12: CourseUnit = {
       {
         speaker: "Pharmacien",
         native: "一百五十塊。多喝水，好好休息！",
-        romanization: "yì bǎi wǔshí kuài. duō hē shuǐ, hǎohǎo xiūxi!",
+        romanization: "yì bǎi wǔshí kuài. duō hē shuǐ, hǎohǎo xiūxí!",
         french: "150 dollars. Buvez beaucoup d'eau et reposez-vous bien !",
         note: "多喝水 (duō hē shuǐ) = boire beaucoup d'eau. Le conseil universel des Taïwanais.",
       },
@@ -306,12 +306,12 @@ export const unit12: CourseUnit = {
     {
       term: "不舒服",
       romanization: "bù shūfu",
-      reading: "ㄅㄨˋ ㄕㄨ ㄈㄨ˙",
+      reading: "ㄅㄨˋ ㄕㄨ ˙ㄈㄨ",
       french: "Ne pas se sentir bien, malade",
       english: "Unwell / uncomfortable",
       example: {
         sentence: "我不舒服，想休息。",
-        romanization: "wǒ bù shūfu, xiǎng xiūxi.",
+        romanization: "wǒ bù shūfu, xiǎng xiūxí.",
         translation: "Je ne me sens pas bien, je veux me reposer.",
       },
     },
@@ -330,7 +330,7 @@ export const unit12: CourseUnit = {
     {
       term: "肚子痛",
       romanization: "dùzi tòng",
-      reading: "ㄉㄨˋ ㄗ˙ ㄊㄨㄥˋ",
+      reading: "ㄉㄨˋ ˙ㄗ ㄊㄨㄥˋ",
       french: "Mal au ventre",
       english: "Stomachache",
       example: {
@@ -464,7 +464,7 @@ export const unit12: CourseUnit = {
       correctAnswer: "我頭痛",
       options: ["我頭痛", "我肚子痛", "我不舒服", "我感冒了"],
       optionsHint: ["wǒ tóu tòng", "wǒ dùzi tòng", "wǒ bù shūfu", "wǒ gǎnmào le"],
-      optionsReading: ["ㄨㄛˇ ㄊㄡˊ ㄊㄨㄥˋ", "ㄨㄛˇ ㄉㄨˋ ㄗ ㄊㄨㄥˋ", "ㄨㄛˇ ㄅㄨˋ ㄕㄨ ㄈㄨ", "ㄨㄛˇ ㄍㄢˇ ㄇㄠˋ ㄌㄜ"],
+      optionsReading: ["ㄨㄛˇ ㄊㄡˊ ㄊㄨㄥˋ", "ㄨㄛˇ ㄉㄨˋ ˙ㄗ ㄊㄨㄥˋ", "ㄨㄛˇ ㄅㄨˋ ㄕㄨ ˙ㄈㄨ", "ㄨㄛˇ ㄍㄢˇ ㄇㄠˋ ˙ㄌㄜ"],
     },
     {
       id: "unit-12-ex3",
@@ -473,7 +473,7 @@ export const unit12: CourseUnit = {
       correctAnswer: "感冒",
       options: ["感冒", "發燒", "頭痛", "不舒服"],
       optionsHint: ["gǎnmào", "fāshāo", "tóu tòng", "bù shūfu"],
-      optionsReading: ["ㄍㄢˇ ㄇㄠˋ", "ㄈㄚ ㄕㄠ", "ㄊㄡˊ ㄊㄨㄥˋ", "ㄅㄨˋ ㄕㄨ ㄈㄨ"],
+      optionsReading: ["ㄍㄢˇ ㄇㄠˋ", "ㄈㄚ ㄕㄠ", "ㄊㄡˊ ㄊㄨㄥˋ", "ㄅㄨˋ ㄕㄨ ˙ㄈㄨ"],
       hint: "Quel mot signifie « rhume » ?",
     },
     {
@@ -506,8 +506,8 @@ export const unit12: CourseUnit = {
       question: "我要看___。(Je veux voir un médecin.)",
       correctAnswer: "醫生",
       options: ["醫生", "藥局", "醫院", "護士"],
-      optionsHint: ["yīshēng", "yàojú", "yīyuàn", "hùshi"],
-      optionsReading: ["ㄧ ㄕㄥ", "ㄧㄠˋ ㄐㄩˊ", "ㄧ ㄩㄢˋ", "ㄏㄨˋ ㄕ"],
+      optionsHint: ["yīshēng", "yàojú", "yīyuàn", "hùshì"],
+      optionsReading: ["ㄧ ㄕㄥ", "ㄧㄠˋ ㄐㄩˊ", "ㄧ ㄩㄢˋ", "ㄏㄨˋ ㄕˋ"],
       hint: "Quel mot signifie « médecin » ?",
     },
     {

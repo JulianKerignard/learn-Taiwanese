@@ -249,7 +249,7 @@ export const unit61: CourseUnit = {
       {
         speaker: "Sophie",
         native: "好便宜！在法國，早餐比這裡貴很多。",
-        romanization: "hǎo piányi! zài fǎguó, zǎocān bǐ zhèlǐ guì hěn duō.",
+        romanization: "hǎo piányí! zài fǎguó, zǎocān bǐ zhèlǐ guì hěn duō.",
         french:
           "C'est si bon marché ! En France, le petit-déjeuner est bien plus cher qu'ici.",
         note: "好 + adjectif = tellement [adj] (exclamatif).",
@@ -346,7 +346,7 @@ export const unit61: CourseUnit = {
       english: "Fruit",
       example: {
         sentence: "台灣的水果又甜又便宜。",
-        romanization: "táiwān de shuǐguǒ yòu tián yòu piányi.",
+        romanization: "táiwān de shuǐguǒ yòu tián yòu piányí.",
         translation: "Les fruits de Taïwan sont sucrés et bon marché.",
       },
     },
@@ -547,7 +547,7 @@ export const unit61: CourseUnit = {
       question: "台灣的水果又甜又___。(Les fruits de Taïwan sont sucrés et bon marché.)",
       correctAnswer: "便宜",
       options: ["便宜", "好吃", "好看", "乾淨"],
-      optionsHint: ["piányi", "hǎochī", "hǎokàn", "gānjìng"],
+      optionsHint: ["piányí", "hǎochī", "hǎokàn", "gānjìng"],
       optionsReading: ["ㄆㄧㄢˊ ㄧˊ", "ㄏㄠˇ ㄔ", "ㄏㄠˇ ㄎㄢˋ", "ㄍㄢ ㄐㄧㄥˋ"],
       hint: "Quel adjectif signifie « bon marché » ?",
     },

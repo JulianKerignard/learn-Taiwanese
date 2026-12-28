@@ -42,7 +42,7 @@ export const unit67: CourseUnit = {
           romanization: "jiārè, wéibōlú",
           translation: "Réchauffer, micro-ondes",
           content:
-            "加熱 : 加 (ajouter) + 熱 (chaleur) = réchauffer. 微波爐 : 微波 (micro-ondes) + 爐 (four). Quand tu achètes un bento ou un plat préparé, le caissier te demandera 要加熱嗎？(yào jiārè ma?, vous voulez qu'on le réchauffe ?). Réponds 好，麻煩你 (hǎo, máfan nǐ, oui s'il vous plaît).",
+            "加熱 : 加 (ajouter) + 熱 (chaleur) = réchauffer. 微波爐 : 微波 (micro-ondes) + 爐 (four). Quand tu achètes un bento ou un plat préparé, le caissier te demandera 要加熱嗎？(yào jiārè ma?, vous voulez qu'on le réchauffe ?). Réponds 好，麻煩你 (hǎo, máfán nǐ, oui s'il vous plaît).",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "En entrant dans une supérette à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre : un simple sourire ou un hochement de tête suffit.",
+            "En entrant dans une supérette à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxiè guānglín, merci de votre visite). Pas besoin de répondre : un simple sourire ou un hochement de tête suffit.",
         },
       ],
     },
@@ -79,18 +79,18 @@ export const unit67: CourseUnit = {
         {
           type: "example",
           native: "要不要加熱？",
-          romanization: "yào bùyào jiārè?",
+          romanization: "yào búyào jiārè?",
           translation: "Voulez-vous qu'on le réchauffe ?",
           content:
-            "要不要 (yào bùyào) = veux-tu ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (bùyòng, pas besoin).",
+            "要不要 (yào búyào) = veux-tu ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (búyòng, pas besoin).",
         },
         {
           type: "example",
           native: "要不要集點？",
-          romanization: "yào bùyào jí diǎn?",
+          romanization: "yào búyào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Toutes les supérettes taïwanaises ont leur programme de fidélité. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Toutes les supérettes taïwanaises ont leur programme de fidélité. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (búyòng, xièxiè, non merci).",
         },
         {
           type: "example",
@@ -111,7 +111,7 @@ export const unit67: CourseUnit = {
         {
           type: "example",
           native: "你要幾個茶葉蛋？",
-          romanization: "nǐ yào jǐ gè cháyè dàn?",
+          romanization: "nǐ yào jǐ ge cháyè dàn?",
           translation: "Tu veux combien d'œufs au thé ?",
           content:
             "幾 + classificateur pour demander « combien » (petite quantité). 幾個 = combien de (avec le classificateur général 個). Pour les boissons : 幾杯 (jǐ bēi, combien de tasses/verres). Pour les bouteilles : 幾瓶 (jǐ píng, combien de bouteilles). Le classificateur change selon l'objet.",
@@ -156,10 +156,10 @@ export const unit67: CourseUnit = {
         {
           type: "example",
           native: "我要用超商的影印機印東西。",
-          romanization: "wǒ yào yòng chāoshāng de yǐnyìn jī yìn dōngxī.",
+          romanization: "wǒ yào yòng chāoshāng de yǐngyìn jī yìn dōngxī.",
           translation: "Je vais utiliser la photocopieuse de la supérette pour imprimer des choses.",
           content:
-            "影印 (yǐnyìn) = photocopier / imprimer. Chaque supérette a une machine multifonction (ibon chez 7-Eleven, FamiPort chez FamilyMart) qui permet d'imprimer des documents, des photos, de scanner, d'acheter des billets de concert ou de train, et même de faire des démarches administratives.",
+            "影印 (yǐngyìn) = photocopier / imprimer. Chaque supérette a une machine multifonction (ibon chez 7-Eleven, FamiPort chez FamilyMart) qui permet d'imprimer des documents, des photos, de scanner, d'acheter des billets de concert ou de train, et même de faire des démarches administratives.",
         },
         {
           type: "text",
@@ -189,21 +189,21 @@ export const unit67: CourseUnit = {
       {
         speaker: "Sophie",
         native: "你好，我要這個便當，還有一個茶葉蛋。",
-        romanization: "nǐhǎo, wǒ yào zhège biàndāng, háiyǒu yí gè cháyè dàn.",
+        romanization: "nǐhǎo, wǒ yào zhège biàndāng, háiyǒu yí ge cháyè dàn.",
         french: "Bonjour, je veux ce bento et un œuf au thé.",
         note: "還有 (háiyǒu) = et aussi, en plus.",
       },
       {
         speaker: "店員",
         native: "好的。便當要不要加熱？",
-        romanization: "hǎo de. biàndāng yào bùyào jiārè?",
+        romanization: "hǎo de. biàndāng yào búyào jiārè?",
         french: "D'accord. Vous voulez qu'on réchauffe le bento ?",
         note: "要不要 pour proposer un service.",
       },
       {
         speaker: "Sophie",
         native: "要，麻煩你。還有，請幫我取一個包裹。",
-        romanization: "yào, máfan nǐ. háiyǒu, qǐng bāng wǒ qǔ yí gè bāoguǒ.",
+        romanization: "yào, máfán nǐ. háiyǒu, qǐng bāng wǒ qǔ yí ge bāoguǒ.",
         french: "Oui, s'il vous plaît. Et aussi, pouvez-vous me donner un colis ?",
         note: "請幫我 pour demander poliment un service.",
       },
@@ -224,7 +224,7 @@ export const unit67: CourseUnit = {
         speaker: "店員",
         native: "便當加茶葉蛋，一共八十五元。要不要集點？",
         romanization:
-          "biàndāng jiā cháyè dàn, yígòng bāshíwǔ yuán. yào bùyào jí diǎn?",
+          "biàndāng jiā cháyè dàn, yígòng bāshíwǔ yuán. yào búyào jí diǎn?",
         french:
           "Le bento plus l'œuf au thé, 85 dollars au total. Vous voulez accumuler des points ?",
         note: "元 (yuán) = dollar taïwanais (NT$).",
@@ -232,7 +232,7 @@ export const unit67: CourseUnit = {
       {
         speaker: "Sophie",
         native: "要，謝謝！發票給我就好。",
-        romanization: "yào, xièxie! fāpiào gěi wǒ jiù hǎo.",
+        romanization: "yào, xièxiè! fāpiào gěi wǒ jiù hǎo.",
         french: "Oui, merci ! Donnez-moi juste le reçu.",
         note: "就好 (jiù hǎo) = ça suffit, c'est tout ce qu'il me faut.",
       },
@@ -279,7 +279,7 @@ export const unit67: CourseUnit = {
       english: "Receipt / invoice",
       example: {
         sentence: "發票要不要？",
-        romanization: "fāpiào yào bùyào?",
+        romanization: "fāpiào yào búyào?",
         translation: "Vous voulez le reçu ?",
       },
     },
@@ -327,7 +327,7 @@ export const unit67: CourseUnit = {
       english: "Tea egg",
       example: {
         sentence: "我要兩個茶葉蛋。",
-        romanization: "wǒ yào liǎng gè cháyè dàn.",
+        romanization: "wǒ yào liǎng ge cháyè dàn.",
         translation: "Je veux deux œufs au thé.",
       },
     },
@@ -351,7 +351,7 @@ export const unit67: CourseUnit = {
       english: "Snacks",
       example: {
         sentence: "不要吃太多零食。",
-        romanization: "bùyào chī tài duō língshí.",
+        romanization: "búyào chī tài duō língshí.",
         translation: "Ne mange pas trop de snacks.",
       },
     },
@@ -381,13 +381,13 @@ export const unit67: CourseUnit = {
     },
     {
       term: "影印",
-      romanization: "yǐnyìn",
+      romanization: "yǐngyìn",
       reading: "ㄧㄥˇ ㄧㄣˋ",
       french: "Photocopier, imprimer",
       english: "To photocopy / print",
       example: {
         sentence: "我要在超商影印文件。",
-        romanization: "wǒ yào zài chāoshāng yǐnyìn wénjiàn.",
+        romanization: "wǒ yào zài chāoshāng yǐngyìn wénjiàn.",
         translation: "Je veux photocopier des documents à la supérette.",
       },
     },
@@ -423,7 +423,7 @@ export const unit67: CourseUnit = {
       english: "To collect loyalty points",
       example: {
         sentence: "要不要集點？",
-        romanization: "yào bùyào jí diǎn?",
+        romanization: "yào búyào jí diǎn?",
         translation: "Voulez-vous accumuler des points ?",
       },
     },
@@ -498,7 +498,7 @@ export const unit67: CourseUnit = {
       correctAnswer: "幾",
       options: ["幾", "多少", "什麼", "哪"],
       optionsHint: ["jǐ", "duōshǎo", "shénme", "nǎ"],
-      optionsReading: ["ㄐㄧˇ", "ㄉㄨㄛ ㄕㄠˇ", "ㄕㄣˊ ㄇㄜ˙", "ㄋㄚˇ"],
+      optionsReading: ["ㄐㄧˇ", "ㄉㄨㄛ ㄕㄠˇ", "ㄕㄣˊ ˙ㄇㄜ", "ㄋㄚˇ"],
       hint: "Quel mot interrogatif s'utilise avec un classificateur pour les petites quantités ?",
     },
     {

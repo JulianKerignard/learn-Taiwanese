@@ -23,7 +23,7 @@ export const unit80: CourseUnit = {
         {
           type: "example",
           native: "你喜歡看什麼電影？",
-          romanization: "nǐ xǐhuan kàn shénme diànyǐng?",
+          romanization: "nǐ xǐhuān kàn shénme diànyǐng?",
           translation: "Quel genre de films tu aimes regarder ?",
           content:
             "電影 (diànyǐng) = film (電 = électricité, 影 = ombre). 看電影 = regarder un film.",
@@ -204,14 +204,14 @@ export const unit80: CourseUnit = {
       {
         speaker: "小志",
         native: "我喜歡聽五月天的歌，很好聽！你呢？",
-        romanization: "wǒ xǐhuan tīng Wǔyuètiān de gē, hěn hǎotīng! nǐ ne?",
+        romanization: "wǒ xǐhuān tīng Wǔyuètiān de gē, hěn hǎotīng! nǐ ne?",
         french: "J'aime écouter les chansons de Mayday, c'est super ! Et toi ?",
         note: "好聽 = agréable à écouter. 五月天 = Mayday, groupe de rock taïwanais très connu.",
       },
       {
         speaker: "你",
         native: "我比較喜歡看YouTube上的影片，很多網紅很有趣。",
-        romanization: "wǒ bǐjiào xǐhuan kàn YouTube shàng de yǐngpiàn, hěn duō wǎnghóng hěn yǒuqù.",
+        romanization: "wǒ bǐjiào xǐhuān kàn YouTube shàng de yǐngpiàn, hěn duō wǎnghóng hěn yǒuqù.",
         french: "Je préfère regarder des vidéos sur YouTube, beaucoup d'influenceurs sont très intéressants.",
       },
       {
@@ -253,7 +253,7 @@ export const unit80: CourseUnit = {
       english: "Music",
       example: {
         sentence: "你喜歡什麼音樂？",
-        romanization: "nǐ xǐhuan shénme yīnyuè?",
+        romanization: "nǐ xǐhuān shénme yīnyuè?",
         translation: "Tu aimes quel genre de musique ?",
       },
     },
@@ -337,7 +337,7 @@ export const unit80: CourseUnit = {
       english: "Video",
       example: {
         sentence: "我在看一個影片。",
-        romanization: "wǒ zài kàn yí gè yǐngpiàn.",
+        romanization: "wǒ zài kàn yí ge yǐngpiàn.",
         translation: "Je suis en train de regarder une vidéo.",
       },
     },
@@ -349,7 +349,7 @@ export const unit80: CourseUnit = {
       english: "Channel",
       example: {
         sentence: "你訂閱了幾個頻道？",
-        romanization: "nǐ dìngyuè le jǐ gè píndào?",
+        romanization: "nǐ dìngyuè le jǐ ge píndào?",
         translation: "Tu es abonné à combien de chaînes ?",
       },
     },
@@ -457,10 +457,10 @@ export const unit80: CourseUnit = {
         "nǐ zài kàn zhè bù diànyǐng ma?",
       ],
       optionsReading: [
-        "ㄋㄧˇ ㄎㄢˋ ㄍㄨㄛˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ㄇㄚ˙",
-        "ㄋㄧˇ ㄎㄢˋ ㄌㄜ˙ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ㄇㄚ˙",
-        "ㄋㄧˇ ㄏㄨㄟˋ ㄎㄢˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ㄇㄚ˙",
-        "ㄋㄧˇ ㄗㄞˋ ㄎㄢˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ㄇㄚ˙",
+        "ㄋㄧˇ ㄎㄢˋ ㄍㄨㄛˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄎㄢˋ ˙ㄌㄜ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄏㄨㄟˋ ㄎㄢˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄗㄞˋ ㄎㄢˋ ㄓㄜˋ ㄅㄨˋ ㄉㄧㄢˋ ㄧㄥˇ ˙ㄇㄚ",
       ],
     },
     {
@@ -504,10 +504,10 @@ export const unit80: CourseUnit = {
         "wǒ kàn nǐ tuījiàn zhège jiémù",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄋㄧˇ ㄎㄢˋ ㄓㄜˋ ㄍㄜˋ ㄐㄧㄝˊ ㄇㄨˋ",
-        "ㄋㄧˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄨㄛˇ ㄎㄢˋ ㄓㄜˋ ㄍㄜˋ ㄐㄧㄝˊ ㄇㄨˋ",
-        "ㄓㄜˋ ㄍㄜˋ ㄐㄧㄝˊ ㄇㄨˋ ㄊㄨㄟ ㄐㄧㄢˋ ㄋㄧˇ ㄎㄢˋ ㄨㄛˇ",
-        "ㄨㄛˇ ㄎㄢˋ ㄋㄧˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄓㄜˋ ㄍㄜˋ ㄐㄧㄝˊ ㄇㄨˋ",
+        "ㄨㄛˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄋㄧˇ ㄎㄢˋ ㄓㄜˋ ˙ㄍㄜ ㄐㄧㄝˊ ㄇㄨˋ",
+        "ㄋㄧˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄨㄛˇ ㄎㄢˋ ㄓㄜˋ ˙ㄍㄜ ㄐㄧㄝˊ ㄇㄨˋ",
+        "ㄓㄜˋ ˙ㄍㄜ ㄐㄧㄝˊ ㄇㄨˋ ㄊㄨㄟ ㄐㄧㄢˋ ㄋㄧˇ ㄎㄢˋ ㄨㄛˇ",
+        "ㄨㄛˇ ㄎㄢˋ ㄋㄧˇ ㄊㄨㄟ ㄐㄧㄢˋ ㄓㄜˋ ˙ㄍㄜ ㄐㄧㄝˊ ㄇㄨˋ",
       ],
     },
     {

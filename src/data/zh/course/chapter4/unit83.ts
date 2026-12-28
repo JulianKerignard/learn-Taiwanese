@@ -103,10 +103,10 @@ export const unit83: CourseUnit = {
         {
           type: "example",
           native: "你可以幫我下載這個APP嗎？",
-          romanization: "nǐ kěyǐ bāng wǒ xiàzǎi zhège APP ma?",
+          romanization: "nǐ kěyǐ bāng wǒ xiàzài zhège APP ma?",
           translation: "Tu peux m'aider à télécharger cette application ?",
           content:
-            "下載 (xiàzǎi) = télécharger. 幫 = aider. APP se prononce souvent « A-P-P » lettre par lettre à Taïwan.",
+            "下載 (xiàzài) = télécharger. 幫 = aider. APP se prononce souvent « A-P-P » lettre par lettre à Taïwan.",
         },
         {
           type: "example",
@@ -156,7 +156,7 @@ export const unit83: CourseUnit = {
         {
           type: "example",
           native: "台灣年輕人很喜歡打電動。",
-          romanization: "Táiwān niánqīng rén hěn xǐhuan dǎ diàndòng.",
+          romanization: "Táiwān niánqīng rén hěn xǐhuān dǎ diàndòng.",
           translation: "Les jeunes Taïwanais adorent jouer aux jeux vidéo.",
           content:
             "打電動 (dǎ diàndòng) = jouer aux jeux vidéo (terme taïwanais). En Chine, on dit 打遊戲.",
@@ -306,7 +306,7 @@ export const unit83: CourseUnit = {
       english: "To download",
       example: {
         sentence: "你可以下載這個APP。",
-        romanization: "nǐ kěyǐ xiàzǎi zhège APP.",
+        romanization: "nǐ kěyǐ xiàzài zhège APP.",
         translation: "Tu peux télécharger cette application.",
       },
     },
@@ -450,10 +450,10 @@ export const unit83: CourseUnit = {
         "huài le wǒ de shǒujī",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄉㄜ˙ ㄕㄡˇ ㄐㄧ ㄏㄨㄞˋ ㄌㄜ˙",
-        "ㄨㄛˇ ㄉㄜ˙ ㄉㄧㄢˋ ㄋㄠˇ ㄏㄨㄞˋ ㄌㄜ˙",
+        "ㄨㄛˇ ˙ㄉㄜ ㄕㄡˇ ㄐㄧ ㄏㄨㄞˋ ˙ㄌㄜ",
+        "ㄨㄛˇ ˙ㄉㄜ ㄉㄧㄢˋ ㄋㄠˇ ㄏㄨㄞˋ ˙ㄌㄜ",
         "ㄕㄡˇ ㄐㄧ ㄏㄣˇ ㄏㄠˇ",
-        "ㄏㄨㄞˋ ㄌㄜ˙ ㄨㄛˇ ㄉㄜ˙ ㄕㄡˇ ㄐㄧ",
+        "ㄏㄨㄞˋ ˙ㄌㄜ ㄨㄛˇ ˙ㄉㄜ ㄕㄡˇ ㄐㄧ",
       ],
     },
     {
@@ -497,10 +497,10 @@ export const unit83: CourseUnit = {
         "dāngjī yòu diànnǎo le",
       ],
       optionsReading: [
-        "ㄉㄧㄢˋ ㄋㄠˇ ㄧㄡˋ ㄉㄤ ㄐㄧ ㄌㄜ˙",
-        "ㄉㄧㄢˋ ㄋㄠˇ ㄧㄡˋ ㄍㄥ ㄒㄧㄣ ㄌㄜ˙",
-        "ㄕㄡˇ ㄐㄧ ㄧㄡˋ ㄏㄨㄞˋ ㄌㄜ˙",
-        "ㄉㄤ ㄐㄧ ㄧㄡˋ ㄉㄧㄢˋ ㄋㄠˇ ㄌㄜ˙",
+        "ㄉㄧㄢˋ ㄋㄠˇ ㄧㄡˋ ㄉㄤ ㄐㄧ ˙ㄌㄜ",
+        "ㄉㄧㄢˋ ㄋㄠˇ ㄧㄡˋ ㄍㄥ ㄒㄧㄣ ˙ㄌㄜ",
+        "ㄕㄡˇ ㄐㄧ ㄧㄡˋ ㄏㄨㄞˋ ˙ㄌㄜ",
+        "ㄉㄤ ㄐㄧ ㄧㄡˋ ㄉㄧㄢˋ ㄋㄠˇ ˙ㄌㄜ",
       ],
     },
     {

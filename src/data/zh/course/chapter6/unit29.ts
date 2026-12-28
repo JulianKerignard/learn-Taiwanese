@@ -183,7 +183,7 @@ export const unit29: CourseUnit = {
         speaker: "Paul",
         native: "謝謝！我很感謝台灣，這裡讓我成長很多。衝啊，繼續學！",
         romanization:
-          "xièxie! wǒ hěn gǎnxiè Táiwān, zhèlǐ ràng wǒ chéngzhǎng hěn duō. chōng a, jìxù xué!",
+          "xièxiè! wǒ hěn gǎnxiè Táiwān, zhèlǐ ràng wǒ chéngzhǎng hěn duō. chōng a, jìxù xué!",
         french:
           "Merci ! Je suis très reconnaissant envers Taïwan, ici m'a fait beaucoup grandir. Allez, on continue !",
         note: "衝啊 = expression taïwanaise d'enthousiasme.",
@@ -390,7 +390,7 @@ export const unit29: CourseUnit = {
       correctAnswer: "雖然...但是",
       options: ["雖然...但是", "因為...所以", "如果...就", "不但...而且"],
       optionsHint: ["suīrán...dànshì", "yīnwèi...suǒyǐ", "rúguǒ...jiù", "búdàn...érqiě"],
-      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˋ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
+      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˊ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
     },
     {
       id: "unit-29-ex2",
@@ -411,7 +411,7 @@ export const unit29: CourseUnit = {
       correctAnswer: "雖然...但是",
       options: ["雖然...但是", "因為...所以", "如果...就", "不但...而且"],
       optionsHint: ["suīrán...dànshì", "yīnwèi...suǒyǐ", "rúguǒ...jiù", "búdàn...érqiě"],
-      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˋ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
+      optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄉㄢˋ ㄕˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄖㄨˊ ㄍㄨㄛˇ...ㄐㄧㄡˋ", "ㄅㄨˊ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ"],
       hint: "Concession : bien que... mais...",
       hintReading: "Concession : bien que... mais...",
     },

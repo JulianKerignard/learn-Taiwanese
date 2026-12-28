@@ -357,7 +357,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Remercier et conclure",
         native: "謝謝！很高興認識你。",
-        romanization: "Xiè xiè! Hěn gāoxìng rènshi nǐ.",
+        romanization: "Xiè xiè! Hěn gāoxìng rènshì nǐ.",
         translation: "Merci ! Enchanté(e) de te connaître.",
       },
       {
@@ -480,7 +480,7 @@ const basicsLesson: Lesson = {
     {
       term: "這個",
       romanization: "zhè ge",
-      reading: "ㄓㄜˋ ㄍㄜˋ",
+      reading: "ㄓㄜˋ ˙ㄍㄜ",
       french: "Celui-ci, ceci",
       english: "This one",
       example: {
@@ -492,7 +492,7 @@ const basicsLesson: Lesson = {
     {
       term: "那個",
       romanization: "nà ge",
-      reading: "ㄋㄚˋ ㄍㄜˋ",
+      reading: "ㄋㄚˋ ˙ㄍㄜ",
       french: "Celui-là, cela",
       english: "That one",
       example: {
@@ -583,7 +583,7 @@ const basicsLesson: Lesson = {
     {
       native: "你好嗎？",
       romanization: "Nǐ hǎo ma?",
-      reading: "ㄋㄧˇ ㄏㄠˇ ㄇㄚ˙",
+      reading: "ㄋㄧˇ ㄏㄠˇ ˙ㄇㄚ",
       french: "Comment vas-tu ?",
       english: "How are you?",
       context:
@@ -613,7 +613,7 @@ const basicsLesson: Lesson = {
     {
       native: "請問，這個多少錢？",
       romanization: "Qǐngwèn, zhè ge duōshǎo qián?",
-      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ㄍㄜˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
+      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ˙ㄍㄜ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
       french: "Excusez-moi, combien coûte ceci ?",
       english: "Excuse me, how much is this?",
       context: "請問 est une formule de politesse pour poser une question.",

@@ -343,8 +343,8 @@ export const unit13: CourseUnit = {
       question: "Traduis : « C'est trop cher ! »",
       correctAnswer: "太貴了！",
       options: ["太貴了！", "很貴了！", "不貴了！", "是貴了！"],
-      optionsHint: ["tài guì le!", "hěn guì le!", "bù guì le!", "shì guì le!"],
-      optionsReading: ["ㄊㄞˋ ㄍㄨㄟˋ ㄌㄜ!", "ㄏㄣˇ ㄍㄨㄟˋ ㄌㄜ!", "ㄅㄨˋ ㄍㄨㄟˋ ㄌㄜ!", "ㄕˋ ㄍㄨㄟˋ ㄌㄜ!"],
+      optionsHint: ["tài guì le!", "hěn guì le!", "bú guì le!", "shì guì le!"],
+      optionsReading: ["ㄊㄞˋ ㄍㄨㄟˋ ˙ㄌㄜ!", "ㄏㄣˇ ㄍㄨㄟˋ ˙ㄌㄜ!", "ㄅㄨˊ ㄍㄨㄟˋ ˙ㄌㄜ!", "ㄕˋ ㄍㄨㄟˋ ˙ㄌㄜ!"],
     },
     {
       id: "unit-13-ex10",
@@ -363,7 +363,7 @@ export const unit13: CourseUnit = {
         "nǐ bù hē chá ma?",
         "nǐ hē bù hē chá le?",
       ],
-      optionsReading: ["ㄋㄧˇ ㄧㄠˋ ㄅㄨˊ ㄧㄠˋ ㄏㄜ ㄔㄚˊ?", "ㄋㄧˇ ㄏㄜ ㄔㄚˊ ㄇㄚ?", "ㄋㄧˇ ㄅㄨˋ ㄏㄜ ㄔㄚˊ ㄇㄚ?", "ㄋㄧˇ ㄏㄜ ㄅㄨˋ ㄏㄜ ㄔㄚˊ ㄌㄜ?"],
+      optionsReading: ["ㄋㄧˇ ㄧㄠˋ ㄅㄨˊ ㄧㄠˋ ㄏㄜ ㄔㄚˊ?", "ㄋㄧˇ ㄏㄜ ㄔㄚˊ ˙ㄇㄚ?", "ㄋㄧˇ ㄅㄨˋ ㄏㄜ ㄔㄚˊ ˙ㄇㄚ?", "ㄋㄧˇ ㄏㄜ ㄅㄨˋ ㄏㄜ ㄔㄚˊ ˙ㄌㄜ?"],
     },
     {
       id: "unit-13-ex11",

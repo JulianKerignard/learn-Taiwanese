@@ -74,7 +74,7 @@ export const unit06: CourseUnit = {
         {
           type: "example",
           native: "一個朋友 / 一個人",
-          romanization: "yí gè péngyǒu / yí gè rén",
+          romanization: "yí ge péngyǒu / yí gè rén",
           translation: "un ami, une personne",
           content: "個 (gè) : classificateur informel et universel pour les personnes.",
         },
@@ -355,7 +355,7 @@ export const unit06: CourseUnit = {
         speaker: "Employé",
         native: "一共兩百五十塊。需要塑膠袋嗎？一個兩塊。",
         romanization:
-          "yígòng liǎng bǎi wǔshí kuài. xūyào sùjiāodài ma? yí gè liǎng kuài.",
+          "yígòng liǎng bǎi wǔshí kuài. xūyào sùjiāodài ma? yí ge liǎng kuài.",
         french:
           "250 dollars en tout. Vous avez besoin d'un sac plastique ? C'est 2 dollars pièce.",
         note: "À Taïwan, les sacs plastiques sont payants dans les magasins.",
@@ -562,7 +562,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "本",
       options: ["本", "張", "條", "個"],
       optionsHint: ["běn", "zhāng", "tiáo", "ge"],
-      optionsReading: ["ㄅㄣˇ", "ㄓㄤ", "ㄊㄧㄠˊ", "ㄍㄜ"],
+      optionsReading: ["ㄅㄣˇ", "ㄓㄤ", "ㄊㄧㄠˊ", "˙ㄍㄜ"],
       hint: "Un livre est relié, il a des pages.",
     },
     {
@@ -572,7 +572,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "隻",
       options: ["隻", "個", "條", "件"],
       optionsHint: ["zhī", "ge", "tiáo", "jiàn"],
-      optionsReading: ["ㄓ", "ㄍㄜ", "ㄊㄧㄠˊ", "ㄐㄧㄢˋ"],
+      optionsReading: ["ㄓ", "˙ㄍㄜ", "ㄊㄧㄠˊ", "ㄐㄧㄢˋ"],
       hint: "Le chat est un animal.",
     },
     {
@@ -583,7 +583,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "輛",
       options: ["輛", "台", "個", "隻"],
       optionsHint: ["liàng", "tái", "ge", "zhī"],
-      optionsReading: ["ㄌㄧㄤˋ", "ㄊㄞˊ", "ㄍㄜ", "ㄓ"],
+      optionsReading: ["ㄌㄧㄤˋ", "ㄊㄞˊ", "˙ㄍㄜ", "ㄓ"],
       hint: "Un taxi est un véhicule avec des roues.",
     },
     {
@@ -593,7 +593,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "瓶",
       options: ["瓶", "杯", "碗", "個"],
       optionsHint: ["píng", "bēi", "wǎn", "ge"],
-      optionsReading: ["ㄆㄧㄥˊ", "ㄅㄟ", "ㄨㄢˇ", "ㄍㄜ"],
+      optionsReading: ["ㄆㄧㄥˊ", "ㄅㄟ", "ㄨㄢˇ", "˙ㄍㄜ"],
       hint: "L'eau est dans une bouteille.",
     },
     {
@@ -631,7 +631,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "件",
       options: ["件", "條", "張", "個"],
       optionsHint: ["jiàn", "tiáo", "zhāng", "ge"],
-      optionsReading: ["ㄐㄧㄢˋ", "ㄊㄧㄠˊ", "ㄓㄤ", "ㄍㄜ"],
+      optionsReading: ["ㄐㄧㄢˋ", "ㄊㄧㄠˊ", "ㄓㄤ", "˙ㄍㄜ"],
       hint: "Les vêtements du haut utilisent ce classificateur.",
     },
     {
@@ -652,7 +652,7 @@ export const unit06: CourseUnit = {
         "wǒ dì yī běn lái Táiwān.",
         "wǒ yí cì lái Táiwān le.",
       ],
-      optionsReading: ["ㄓㄜˋ ㄕˋ ㄨㄛˇ ㄉㄧˋ ㄧ ㄘˋ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄓㄜˋ ㄕˋ ㄨㄛˇ ㄧˊ ㄍㄜ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄨㄛˇ ㄉㄧˋ ㄧ ㄅㄣˇ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄨㄛˇ ㄧˊ ㄘˋ ㄌㄞˊ ㄊㄞˊ ㄨㄢ ㄌㄜ."],
+      optionsReading: ["ㄓㄜˋ ㄕˋ ㄨㄛˇ ㄉㄧˋ ㄧ ㄘˋ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄓㄜˋ ㄕˋ ㄨㄛˇ ㄧˊ ˙ㄍㄜ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄨㄛˇ ㄉㄧˋ ㄧ ㄅㄣˇ ㄌㄞˊ ㄊㄞˊ ㄨㄢ.", "ㄨㄛˇ ㄧˊ ㄘˋ ㄌㄞˊ ㄊㄞˊ ㄨㄢ ˙ㄌㄜ."],
     },
     {
       id: "unit-06-ex9",
@@ -661,7 +661,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "隻",
       options: ["隻", "條", "個", "輛"],
       optionsHint: ["zhī", "tiáo", "ge", "liàng"],
-      optionsReading: ["ㄓ", "ㄊㄧㄠˊ", "ㄍㄜ", "ㄌㄧㄤˋ"],
+      optionsReading: ["ㄓ", "ㄊㄧㄠˊ", "˙ㄍㄜ", "ㄌㄧㄤˋ"],
       hint: "Le chien est un animal.",
     },
     {
@@ -671,7 +671,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "條",
       options: ["條", "件", "張", "個"],
       optionsHint: ["tiáo", "jiàn", "zhāng", "ge"],
-      optionsReading: ["ㄊㄧㄠˊ", "ㄐㄧㄢˋ", "ㄓㄤ", "ㄍㄜ"],
+      optionsReading: ["ㄊㄧㄠˊ", "ㄐㄧㄢˋ", "ㄓㄤ", "˙ㄍㄜ"],
       hint: "Le pantalon a une forme allongée (jambes).",
     },
     {
@@ -681,7 +681,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "張",
       options: ["張", "本", "片", "個"],
       optionsHint: ["zhāng", "běn", "piàn", "ge"],
-      optionsReading: ["ㄓㄤ", "ㄅㄣˇ", "ㄆㄧㄢˋ", "ㄍㄜ"],
+      optionsReading: ["ㄓㄤ", "ㄅㄣˇ", "ㄆㄧㄢˋ", "˙ㄍㄜ"],
       hint: "Une photo est plate et a une surface.",
     },
     {
@@ -691,7 +691,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "兩杯水",
       options: ["兩杯水", "兩瓶水", "二個水", "兩碗水"],
       optionsHint: ["liǎng bēi shuǐ", "liǎng píng shuǐ", "èr ge shuǐ", "liǎng wǎn shuǐ"],
-      optionsReading: ["ㄌㄧㄤˇ ㄅㄟ ㄕㄨㄟˇ", "ㄌㄧㄤˇ ㄆㄧㄥˊ ㄕㄨㄟˇ", "ㄦˋ ㄍㄜ ㄕㄨㄟˇ", "ㄌㄧㄤˇ ㄨㄢˇ ㄕㄨㄟˇ"],
+      optionsReading: ["ㄌㄧㄤˇ ㄅㄟ ㄕㄨㄟˇ", "ㄌㄧㄤˇ ㄆㄧㄥˊ ㄕㄨㄟˇ", "ㄦˋ ˙ㄍㄜ ㄕㄨㄟˇ", "ㄌㄧㄤˇ ㄨㄢˇ ㄕㄨㄟˇ"],
     },
     {
       id: "unit-06-ex13",
@@ -700,7 +700,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "一碗麵",
       options: ["一碗麵", "一杯麵", "一盤麵", "一個麵"],
       optionsHint: ["yì wǎn miàn", "yì bēi miàn", "yì pán miàn", "yí ge miàn"],
-      optionsReading: ["ㄧˋ ㄨㄢˇ ㄇㄧㄢˋ", "ㄧˋ ㄅㄟ ㄇㄧㄢˋ", "ㄧˋ ㄆㄢˊ ㄇㄧㄢˋ", "ㄧˊ ㄍㄜ ㄇㄧㄢˋ"],
+      optionsReading: ["ㄧˋ ㄨㄢˇ ㄇㄧㄢˋ", "ㄧˋ ㄅㄟ ㄇㄧㄢˋ", "ㄧˋ ㄆㄢˊ ㄇㄧㄢˋ", "ㄧˊ ˙ㄍㄜ ㄇㄧㄢˋ"],
     },
     {
       id: "unit-06-ex14",
@@ -709,7 +709,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "三瓶啤酒",
       options: ["三瓶啤酒", "三杯啤酒", "三碗啤酒", "三個啤酒"],
       optionsHint: ["sān píng píjiǔ", "sān bēi píjiǔ", "sān wǎn píjiǔ", "sān ge píjiǔ"],
-      optionsReading: ["ㄙㄢ ㄆㄧㄥˊ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ㄅㄟ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ㄨㄢˇ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ㄍㄜ ㄆㄧˊ ㄐㄧㄡˇ"],
+      optionsReading: ["ㄙㄢ ㄆㄧㄥˊ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ㄅㄟ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ㄨㄢˇ ㄆㄧˊ ㄐㄧㄡˇ", "ㄙㄢ ˙ㄍㄜ ㄆㄧˊ ㄐㄧㄡˇ"],
     },
   ],
 

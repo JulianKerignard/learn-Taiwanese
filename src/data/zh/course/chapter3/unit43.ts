@@ -169,7 +169,7 @@ export const unit43: CourseUnit = {
         "zhège zhēnzhū nǎichá liǎng bēi qián?",
         "zhēnzhū nǎichá liǎng bēi zhè duōshǎo qián?",
       ],
-      optionsReading: ["ㄓㄜˋ ㄌㄧㄤˇ ㄅㄟ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄌㄧㄤˇ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄉㄨㄛ ㄕㄠˇ?", "ㄓㄜˋ ㄍㄜ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄌㄧㄤˇ ㄅㄟ ㄑㄧㄢˊ?", "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄌㄧㄤˇ ㄅㄟ ㄓㄜˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?"],
+      optionsReading: ["ㄓㄜˋ ㄌㄧㄤˇ ㄅㄟ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄌㄧㄤˇ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄉㄨㄛ ㄕㄠˇ?", "ㄓㄜˋ ˙ㄍㄜ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄌㄧㄤˇ ㄅㄟ ㄑㄧㄢˊ?", "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄌㄧㄤˇ ㄅㄟ ㄓㄜˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?"],
     },
     {
       id: "unit-43-ex2",
@@ -188,7 +188,7 @@ export const unit43: CourseUnit = {
       correctAnswer: "這個多少錢？",
       options: ["這個多少錢？", "多少這個錢？", "錢多少這個？", "這個錢多少？"],
       optionsHint: ["zhège duōshǎo qián?", "duōshǎo zhège qián?", "qián duōshǎo zhège?", "zhège qián duōshǎo?"],
-      optionsReading: ["ㄓㄜˋ ㄍㄜ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄉㄨㄛ ㄕㄠˇ ㄓㄜˋ ㄍㄜ ㄑㄧㄢˊ?", "ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ ㄓㄜˋ ㄍㄜ?", "ㄓㄜˋ ㄍㄜ ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ?"],
+      optionsReading: ["ㄓㄜˋ ˙ㄍㄜ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄉㄨㄛ ㄕㄠˇ ㄓㄜˋ ˙ㄍㄜ ㄑㄧㄢˊ?", "ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ ㄓㄜˋ ˙ㄍㄜ?", "ㄓㄜˋ ˙ㄍㄜ ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ?"],
     },
     {
       id: "unit-43-ex4",
@@ -228,7 +228,7 @@ export const unit43: CourseUnit = {
       correctAnswer: "沒",
       options: ["沒", "不", "嗎", "了"],
       optionsHint: ["méi", "bù", "ma", "le"],
-      optionsReading: ["ㄇㄟˊ", "ㄅㄨˋ", "ㄇㄚ", "ㄌㄜ"],
+      optionsReading: ["ㄇㄟˊ", "ㄅㄨˋ", "˙ㄇㄚ", "˙ㄌㄜ"],
       hint: "Question A不A avec le verbe 有.",
       hintReading: "Question A不A avec le verbe 有.",
     },
@@ -280,7 +280,7 @@ export const unit43: CourseUnit = {
         "bù zhīdào, zěnme bàn?",
         "wǒ bú huì, mànmàn lái",
       ],
-      optionsReading: ["ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ, ㄎㄜˇ ㄧˇ ㄕㄨㄛ ㄇㄢˋ ㄧˋ ㄉㄧㄢˇ ㄇㄚ?", "ㄎㄢˋ ㄅㄨˋ ㄉㄨㄥˇ, ㄗㄞˋ ㄕㄨㄛ ㄧˊ ㄘˋ", "ㄅㄨˋ ㄓ ㄉㄠˋ, ㄗㄣˇ ㄇㄜ ㄅㄢˋ?", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ, ㄇㄢˋ ㄇㄢˋ ㄌㄞˊ"],
+      optionsReading: ["ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ, ㄎㄜˇ ㄧˇ ㄕㄨㄛ ㄇㄢˋ ㄧˋ ㄉㄧㄢˇ ˙ㄇㄚ?", "ㄎㄢˋ ㄅㄨˋ ㄉㄨㄥˇ, ㄗㄞˋ ㄕㄨㄛ ㄧˊ ㄘˋ", "ㄅㄨˋ ㄓ ㄉㄠˋ, ㄗㄣˇ ˙ㄇㄜ ㄅㄢˋ?", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ, ㄇㄢˋ ㄇㄢˋ ㄌㄞˊ"],
     },
     {
       id: "unit-43-ex10",
@@ -289,7 +289,7 @@ export const unit43: CourseUnit = {
       correctAnswer: "隻",
       options: ["隻", "條", "張", "個"],
       optionsHint: ["zhī", "tiáo", "zhāng", "ge"],
-      optionsReading: ["ㄓ", "ㄊㄧㄠˊ", "ㄓㄤ", "ㄍㄜ"],
+      optionsReading: ["ㄓ", "ㄊㄧㄠˊ", "ㄓㄤ", "˙ㄍㄜ"],
       hint: "Le classificateur pour les animaux.",
     },
     {
@@ -321,7 +321,7 @@ export const unit43: CourseUnit = {
         "zhè tiáo gǒu shì nǐ de ma?",
         "zhè tái gǒu shì nǐ de ma?",
       ],
-      optionsReading: ["ㄓㄜˋ ㄓ ㄍㄡˇ ㄕˋ ㄋㄧˇ ㄉㄜ ㄇㄚ?", "ㄓㄜˋ ㄍㄜ ㄍㄡˇ ㄕˋ ㄋㄧˇ ㄉㄜ ㄇㄚ?", "ㄓㄜˋ ㄊㄧㄠˊ ㄍㄡˇ ㄕˋ ㄋㄧˇ ㄉㄜ ㄇㄚ?", "ㄓㄜˋ ㄊㄞˊ ㄍㄡˇ ㄕˋ ㄋㄧˇ ㄉㄜ ㄇㄚ?"],
+      optionsReading: ["ㄓㄜˋ ㄓ ㄍㄡˇ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ˙ㄇㄚ?", "ㄓㄜˋ ˙ㄍㄜ ㄍㄡˇ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ˙ㄇㄚ?", "ㄓㄜˋ ㄊㄧㄠˊ ㄍㄡˇ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ˙ㄇㄚ?", "ㄓㄜˋ ㄊㄞˊ ㄍㄡˇ ㄕˋ ㄋㄧˇ ˙ㄉㄜ ˙ㄇㄚ?"],
     },
   ],
 

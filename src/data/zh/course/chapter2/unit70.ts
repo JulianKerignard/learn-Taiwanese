@@ -83,7 +83,7 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "**Vêtements.** 衣服 (yīfu, vêtements), 褲子 (kùzi, pantalon), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau), 外套 (wàitào, veste). Classificateur : 件 (jiàn) pour les vêtements du haut, 條 (tiáo) pour les pantalons.",
+            "**Vêtements.** 衣服 (yīfú, vêtements), 褲子 (kùzi, pantalon), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau), 外套 (wàitào, veste). Classificateur : 件 (jiàn) pour les vêtements du haut, 條 (tiáo) pour les pantalons.",
         },
         {
           type: "text",
@@ -138,7 +138,7 @@ export const unit70: CourseUnit = {
         {
           type: "example",
           native: "我每天早上七點起床，先吃早餐，然後坐捷運去上班。",
-          romanization: "wǒ měitiān zǎoshang qī diǎn qǐchuáng, xiān chī zǎocān, ránhòu zuò jiéyùn qù shàngbān.",
+          romanization: "wǒ měitiān zǎoshàng qī diǎn qǐchuáng, xiān chī zǎocān, ránhòu zuò jiéyùn qù shàngbān.",
           translation:
             "Chaque matin je me lève à 7 heures, je prends d'abord le petit-déjeuner, puis je prends le métro pour aller au travail.",
           content:
@@ -288,7 +288,7 @@ export const unit70: CourseUnit = {
       correctAnswer: "呢",
       options: ["呢", "嗎", "吧", "了"],
       optionsHint: ["ne", "ma", "ba", "le"],
-      optionsReading: ["ㄋㄜ˙", "ㄇㄚ˙", "ㄅㄚ˙", "ㄌㄜ˙"],
+      optionsReading: ["˙ㄋㄜ", "˙ㄇㄚ", "˙ㄅㄚ", "˙ㄌㄜ"],
       hint: "Pour retourner la question à l'interlocuteur (et toi ?), on utilise cette particule.",
     },
 
@@ -305,10 +305,10 @@ export const unit70: CourseUnit = {
         "我家在三個房間和一個廚房。",
       ],
       optionsHint: [
-        "wǒ jiā yǒu sān gè fángjiān hé yí gè chúfáng.",
-        "wǒ jiā shì sān gè fángjiān hé yí gè chúfáng.",
-        "wǒ zài jiā yǒu sān gè fángjiān hé yí gè chúfáng.",
-        "wǒ jiā zài sān gè fángjiān hé yí gè chúfáng.",
+        "wǒ jiā yǒu sān ge fángjiān hé yí ge chúfáng.",
+        "wǒ jiā shì sān ge fángjiān hé yí ge chúfáng.",
+        "wǒ zài jiā yǒu sān ge fángjiān hé yí ge chúfáng.",
+        "wǒ jiā zài sān ge fángjiān hé yí ge chúfáng.",
       ],
     },
     {
@@ -358,7 +358,7 @@ export const unit70: CourseUnit = {
         "ㄧㄣˊ ㄏㄤˊ",
         "ㄗㄞˋ",
         "ㄔㄠ ㄕㄤ",
-        "ㄉㄜ˙",
+        "˙ㄉㄜ",
         "ㄆㄤˊ ㄅㄧㄢ",
       ],
       hint: "Structure : A + 在 + B + 的 + position.",

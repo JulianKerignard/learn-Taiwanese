@@ -24,7 +24,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "阿明，這個週末你有空嗎？我想請你吃飯，上次你幫了我很多忙，我想謝謝你。你想吃什麼？日本料理還是火鍋？",
           romanization:
-            "āmíng, zhè ge zhōumò nǐ yǒu kòng ma? wǒ xiǎng qǐng nǐ chī fàn, shàng cì nǐ bāng le wǒ hěn duō máng, wǒ xiǎng xièxie nǐ. nǐ xiǎng chī shénme? rìběn liàolǐ háishì huǒguō?",
+            "āmíng, zhè ge zhōumò nǐ yǒu kòng ma? wǒ xiǎng qǐng nǐ chī fàn, shàng cì nǐ bāng le wǒ hěn duō máng, wǒ xiǎng xièxiè nǐ. nǐ xiǎng chī shénme? rìběn liàolǐ háishì huǒguō?",
           translation:
             "Aming, tu es libre ce week-end ? Je voudrais t'inviter à manger, la dernière fois tu m'as beaucoup aidé, je veux te remercier. Tu veux manger quoi ? Japonais ou hot pot ?",
           content:
@@ -39,7 +39,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "真的很謝謝你的邀請！不過這個週末我已經有事了，我朋友從法國來，我要帶他去九份玩。下個禮拜可以嗎？我請你！",
           romanization:
-            "zhēn de hěn xièxie nǐ de yāoqǐng! búguò zhè ge zhōumò wǒ yǐjīng yǒu shì le, wǒ péngyou cóng Fǎguó lái, wǒ yào dài tā qù Jiǔfèn wán. xià ge lǐbài kěyǐ ma? wǒ qǐng nǐ!",
+            "zhēn de hěn xièxiè nǐ de yāoqǐng! búguò zhè ge zhōumò wǒ yǐjīng yǒu shì le, wǒ péngyǒu cóng Fǎguó lái, wǒ yào dài tā qù Jiǔfèn wán. xià ge lǐbài kěyǐ ma? wǒ qǐng nǐ!",
           translation:
             "Merci beaucoup pour l'invitation ! Mais ce week-end j'ai déjà quelque chose, un ami vient de France, je dois l'emmener visiter Jiufen. La semaine prochaine, ça marche ? C'est moi qui invite !",
           content:
@@ -75,7 +75,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "房東你好，不好意思打擾你。我房間的冷氣壞了，開了以後不會冷，而且有奇怪的聲音。已經兩天了。你可以找人來修嗎？因為現在天氣很熱，晚上都睡不著。謝謝你！",
           romanization:
-            "fángdōng nǐ hǎo, bù hǎoyìsi dǎrǎo nǐ. wǒ fángjiān de lěngqì huài le, kāi le yǐhòu bú huì lěng, érqiě yǒu qíguài de shēngyīn. yǐjīng liǎng tiān le. nǐ kěyǐ zhǎo rén lái xiū ma? yīnwèi xiànzài tiānqì hěn rè, wǎnshàng dōu shuì bù zháo. xièxie nǐ!",
+            "fángdōng nǐ hǎo, bù hǎoyìsi dǎrǎo nǐ. wǒ fángjiān de lěngqì huài le, kāi le yǐhòu bú huì lěng, érqiě yǒu qíguài de shēngyīn. yǐjīng liǎng tiān le. nǐ kěyǐ zhǎo rén lái xiū ma? yīnwèi xiànzài tiānqì hěn rè, wǎnshàng dōu shuì bù zháo. xièxiè nǐ!",
           translation:
             "Bonjour propriétaire, désolé de vous déranger. La clim de ma chambre est cassée, quand on l'allume elle ne refroidit pas, et en plus il y a un bruit bizarre. Ça fait déjà deux jours. Vous pouvez envoyer quelqu'un pour la réparer ? Parce qu'il fait très chaud en ce moment, je n'arrive pas à dormir la nuit. Merci !",
           content:
@@ -90,7 +90,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "老闆，這件T恤多少錢？三百九？有點貴耶。如果我買兩件，可不可以算便宜一點？三百九兩件，好不好？拜託拜託！",
           romanization:
-            "lǎobǎn, zhè jiàn T xù duōshǎo qián? sānbǎi jiǔ? yǒudiǎn guì yē. rúguǒ wǒ mǎi liǎng jiàn, kě bù kěyǐ suàn piányi yìdiǎn? sānbǎi jiǔ liǎng jiàn, hǎo bù hǎo? bàituō bàituō!",
+            "lǎobǎn, zhè jiàn T xù duōshǎo qián? sānbǎi jiǔ? yǒudiǎn guì yē. rúguǒ wǒ mǎi liǎng jiàn, kě bù kěyǐ suàn piányí yìdiǎn? sānbǎi jiǔ liǎng jiàn, hǎo bù hǎo? bàituō bàituō!",
           translation:
             "Patron, combien coûte ce T-shirt ? 390 ? C'est un peu cher. Si j'en prends deux, vous pouvez faire un prix ? 390 pour deux, d'accord ? S'il vous plaît !",
           content:
@@ -105,7 +105,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "我要一杯大杯的珍珠奶茶，半糖少冰。請問可以加椰果嗎？要多少錢？好的，用悠遊卡可以嗎？謝謝！",
           romanization:
-            "wǒ yào yì bēi dà bēi de zhēnzhū nǎichá, bàn táng shǎo bīng. qǐngwèn kěyǐ jiā yēguǒ ma? yào duōshǎo qián? hǎo de, yòng yōuyóu kǎ kěyǐ ma? xièxie!",
+            "wǒ yào yì bēi dà bēi de zhēnzhū nǎichá, bàn táng shǎo bīng. qǐngwèn kěyǐ jiā yéguǒ ma? yào duōshǎo qián? hǎo de, yòng yōuyóu kǎ kěyǐ ma? xièxiè!",
           translation:
             "Je voudrais un grand bubble tea, mi-sucré avec peu de glace. Est-ce qu'on peut ajouter du nata de coco ? Combien ça fait ? D'accord, je peux payer avec la carte EasyCard ? Merci !",
           content:
@@ -141,7 +141,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "主管你好，我想跟你請假。下個禮拜三我需要請一天假，因為我要去辦居留證。我會把手上的工作先做完，也會跟小陳交接。不好意思麻煩你了，謝謝主管。",
           romanization:
-            "zhǔguǎn nǐ hǎo, wǒ xiǎng gēn nǐ qǐngjià. xià ge lǐbài sān wǒ xūyào qǐng yì tiān jià, yīnwèi wǒ yào qù bàn jūliú zhèng. wǒ huì bǎ shǒu shàng de gōngzuò xiān zuò wán, yě huì gēn xiǎo chén jiāojiē. bù hǎoyìsi máfan nǐ le, xièxie zhǔguǎn.",
+            "zhǔguǎn nǐ hǎo, wǒ xiǎng gēn nǐ qǐngjià. xià ge lǐbài sān wǒ xūyào qǐng yì tiān jià, yīnwèi wǒ yào qù bàn jūliú zhèng. wǒ huì bǎ shǒu shàng de gōngzuò xiān zuò wán, yě huì gēn xiǎo chén jiāojiē. bù hǎoyìsi máfán nǐ le, xièxiè zhǔguǎn.",
           translation:
             "Bonjour chef, je voudrais vous demander un congé. Mercredi prochain j'ai besoin d'un jour de congé parce que je dois aller m'occuper de mon titre de séjour. Je finirai d'abord le travail en cours, et je ferai la passation avec Xiao Chen. Désolé de vous déranger, merci chef.",
           content:
@@ -180,9 +180,9 @@ export const unit85: CourseUnit = {
         "zhōumò wǒ chī fàn qǐng nǐ xiǎng",
       ],
       optionsReading: [
-        "ㄓㄜˋ ㄍㄜ˙ ㄓㄡ ㄇㄛˋ ㄨㄛˇ ㄒㄧㄤˇ ㄑㄧㄥˇ ㄋㄧˇ ㄔ ㄈㄢˋ",
+        "ㄓㄜˋ ˙ㄍㄜ ㄓㄡ ㄇㄛˋ ㄨㄛˇ ㄒㄧㄤˇ ㄑㄧㄥˇ ㄋㄧˇ ㄔ ㄈㄢˋ",
         "ㄨㄛˇ ㄓㄡ ㄇㄛˋ ㄧㄠˋ ㄋㄧˇ ㄑㄧㄥˇ ㄔ ㄈㄢˋ",
-        "ㄓㄜˋ ㄍㄜ˙ ㄓㄡ ㄇㄛˋ ㄑㄧㄥˇ ㄔ ㄈㄢˋ ㄋㄧˇ ㄨㄛˇ",
+        "ㄓㄜˋ ˙ㄍㄜ ㄓㄡ ㄇㄛˋ ㄑㄧㄥˇ ㄔ ㄈㄢˋ ㄋㄧˇ ㄨㄛˇ",
         "ㄓㄡ ㄇㄛˋ ㄨㄛˇ ㄔ ㄈㄢˋ ㄑㄧㄥˇ ㄋㄧˇ ㄒㄧㄤˇ",
       ],
     },
@@ -208,12 +208,12 @@ export const unit85: CourseUnit = {
         "le",
       ],
       optionsReading: [
-        "ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙",
-        "ㄓㄜˋ ㄍㄜ˙ ㄓㄡ ㄇㄛˋ",
+        "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ",
+        "ㄓㄜˋ ˙ㄍㄜ ㄓㄡ ㄇㄛˋ",
         "ㄨㄛˇ",
         "ㄧˇ ㄐㄧㄥ",
         "ㄧㄡˇ ㄕˋ",
-        "ㄌㄜ˙",
+        "˙ㄌㄜ",
       ],
     },
     {
@@ -234,10 +234,10 @@ export const unit85: CourseUnit = {
         "mài de wàimiàn bǐ hǎochī hái",
       ],
       optionsReading: [
-        "ㄅㄧˇ ㄨㄞˋ ㄇㄧㄢˋ ㄇㄞˋ ㄉㄜ˙ ㄏㄞˊ ㄏㄠˇ ㄔ",
-        "ㄨㄞˋ ㄇㄧㄢˋ ㄏㄠˇ ㄔ ㄅㄧˇ ㄇㄞˋ ㄉㄜ˙ ㄏㄞˊ",
-        "ㄏㄞˊ ㄏㄠˇ ㄔ ㄅㄧˇ ㄨㄞˋ ㄇㄧㄢˋ ㄉㄜ˙ ㄇㄞˋ",
-        "ㄇㄞˋ ㄉㄜ˙ ㄨㄞˋ ㄇㄧㄢˋ ㄅㄧˇ ㄏㄠˇ ㄔ ㄏㄞˊ",
+        "ㄅㄧˇ ㄨㄞˋ ㄇㄧㄢˋ ㄇㄞˋ ˙ㄉㄜ ㄏㄞˊ ㄏㄠˇ ㄔ",
+        "ㄨㄞˋ ㄇㄧㄢˋ ㄏㄠˇ ㄔ ㄅㄧˇ ㄇㄞˋ ˙ㄉㄜ ㄏㄞˊ",
+        "ㄏㄞˊ ㄏㄠˇ ㄔ ㄅㄧˇ ㄨㄞˋ ㄇㄧㄢˋ ˙ㄉㄜ ㄇㄞˋ",
+        "ㄇㄞˋ ˙ㄉㄜ ㄨㄞˋ ㄇㄧㄢˋ ㄅㄧˇ ㄏㄠˇ ㄔ ㄏㄞˊ",
       ],
     },
     {
@@ -258,10 +258,10 @@ export const unit85: CourseUnit = {
         "fángjiān lěngqì wǒ huài le de",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄈㄤˊ ㄐㄧㄢ ㄉㄜ˙ ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ㄌㄜ˙",
-        "ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ㄌㄜ˙ ㄨㄛˇ ㄉㄜ˙ ㄈㄤˊ ㄐㄧㄢ",
-        "ㄨㄛˇ ㄉㄜ˙ ㄏㄨㄞˋ ㄌㄜ˙ ㄌㄥˇ ㄑㄧˋ ㄈㄤˊ ㄐㄧㄢ",
-        "ㄈㄤˊ ㄐㄧㄢ ㄌㄥˇ ㄑㄧˋ ㄨㄛˇ ㄏㄨㄞˋ ㄌㄜ˙ ㄉㄜ˙",
+        "ㄨㄛˇ ㄈㄤˊ ㄐㄧㄢ ˙ㄉㄜ ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ˙ㄌㄜ",
+        "ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ˙ㄌㄜ ㄨㄛˇ ˙ㄉㄜ ㄈㄤˊ ㄐㄧㄢ",
+        "ㄨㄛˇ ˙ㄉㄜ ㄏㄨㄞˋ ˙ㄌㄜ ㄌㄥˇ ㄑㄧˋ ㄈㄤˊ ㄐㄧㄢ",
+        "ㄈㄤˊ ㄐㄧㄢ ㄌㄥˇ ㄑㄧˋ ㄨㄛˇ ㄏㄨㄞˋ ˙ㄌㄜ ˙ㄉㄜ",
       ],
     },
     {
@@ -279,7 +279,7 @@ export const unit85: CourseUnit = {
         "rúguǒ",
         "wǒ mǎi liǎng jiàn",
         "kě bù kěyǐ",
-        "suàn piányi yìdiǎn",
+        "suàn piányí yìdiǎn",
       ],
       optionsReading: [
         "ㄖㄨˊ ㄍㄨㄛˇ",
@@ -306,7 +306,7 @@ export const unit85: CourseUnit = {
         "bàn táng shǎo bīng dà bēi zhēnzhū yì bēi nǎichá",
       ],
       optionsReading: [
-        "ㄧˋ ㄅㄟ ㄉㄚˋ ㄅㄟ ㄉㄜ˙ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄅㄢˋ ㄊㄤˊ ㄕㄠˇ ㄅㄧㄥ",
+        "ㄧˋ ㄅㄟ ㄉㄚˋ ㄅㄟ ˙ㄉㄜ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄅㄢˋ ㄊㄤˊ ㄕㄠˇ ㄅㄧㄥ",
         "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ ㄉㄚˋ ㄅㄟ ㄅㄢˋ ㄅㄧㄥ ㄕㄠˇ ㄊㄤˊ ㄧˋ ㄅㄟ",
         "ㄉㄚˋ ㄅㄟ ㄧˋ ㄅㄟ ㄕㄠˇ ㄊㄤˊ ㄅㄢˋ ㄅㄧㄥ ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ",
         "ㄅㄢˋ ㄊㄤˊ ㄕㄠˇ ㄅㄧㄥ ㄉㄚˋ ㄅㄟ ㄓㄣ ㄓㄨ ㄧˋ ㄅㄟ ㄋㄞˇ ㄔㄚˊ",
@@ -378,10 +378,10 @@ export const unit85: CourseUnit = {
         "nǐ xiū rén zhǎo lái kěyǐ ma",
       ],
       optionsReading: [
-        "ㄋㄧˇ ㄎㄜˇ ㄧˇ ㄓㄠˇ ㄖㄣˊ ㄌㄞˊ ㄒㄧㄡ ㄇㄚ˙",
-        "ㄓㄠˇ ㄖㄣˊ ㄒㄧㄡ ㄋㄧˇ ㄎㄜˇ ㄧˇ ㄌㄞˊ ㄇㄚ˙",
-        "ㄎㄜˇ ㄧˇ ㄋㄧˇ ㄌㄞˊ ㄒㄧㄡ ㄓㄠˇ ㄖㄣˊ ㄇㄚ˙",
-        "ㄋㄧˇ ㄒㄧㄡ ㄖㄣˊ ㄓㄠˇ ㄌㄞˊ ㄎㄜˇ ㄧˇ ㄇㄚ˙",
+        "ㄋㄧˇ ㄎㄜˇ ㄧˇ ㄓㄠˇ ㄖㄣˊ ㄌㄞˊ ㄒㄧㄡ ˙ㄇㄚ",
+        "ㄓㄠˇ ㄖㄣˊ ㄒㄧㄡ ㄋㄧˇ ㄎㄜˇ ㄧˇ ㄌㄞˊ ˙ㄇㄚ",
+        "ㄎㄜˇ ㄧˇ ㄋㄧˇ ㄌㄞˊ ㄒㄧㄡ ㄓㄠˇ ㄖㄣˊ ˙ㄇㄚ",
+        "ㄋㄧˇ ㄒㄧㄡ ㄖㄣˊ ㄓㄠˇ ㄌㄞˊ ㄎㄜˇ ㄧˇ ˙ㄇㄚ",
       ],
     },
     {
@@ -406,7 +406,7 @@ export const unit85: CourseUnit = {
       optionsReading: [
         "ㄨㄛˇ ㄏㄨㄟˋ",
         "ㄅㄚˇ",
-        "ㄕㄡˇ ㄕㄤˋ ㄉㄜ˙ ㄍㄨㄥ ㄗㄨㄛˋ",
+        "ㄕㄡˇ ㄕㄤˋ ˙ㄉㄜ ㄍㄨㄥ ㄗㄨㄛˋ",
         "ㄒㄧㄢ",
         "ㄗㄨㄛˋ ㄨㄢˊ",
       ],
@@ -429,10 +429,10 @@ export const unit85: CourseUnit = {
         "bāng le shàng cì nǐ wǒ hěn duō máng",
       ],
       optionsReading: [
-        "ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄅㄤ ㄌㄜ˙ ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ",
-        "ㄋㄧˇ ㄕㄤˋ ㄘˋ ㄇㄤˊ ㄏㄣˇ ㄉㄨㄛ ㄅㄤ ㄨㄛˇ ㄌㄜ˙",
-        "ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄅㄤ ㄌㄜ˙",
-        "ㄅㄤ ㄌㄜ˙ ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ",
+        "ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄅㄤ ˙ㄌㄜ ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ",
+        "ㄋㄧˇ ㄕㄤˋ ㄘˋ ㄇㄤˊ ㄏㄣˇ ㄉㄨㄛ ㄅㄤ ㄨㄛˇ ˙ㄌㄜ",
+        "ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄅㄤ ˙ㄌㄜ",
+        "ㄅㄤ ˙ㄌㄜ ㄕㄤˋ ㄘˋ ㄋㄧˇ ㄨㄛˇ ㄏㄣˇ ㄉㄨㄛ ㄇㄤˊ",
       ],
     },
     {
@@ -456,7 +456,7 @@ export const unit85: CourseUnit = {
       ],
       optionsReading: [
         "ㄖㄨˊ ㄍㄨㄛˇ",
-        "ㄨㄛˇ ㄕㄨㄛ ㄘㄨㄛˋ ㄌㄜ˙",
+        "ㄨㄛˇ ㄕㄨㄛ ㄘㄨㄛˋ ˙ㄌㄜ",
         "ㄑㄧㄥˇ",
         "ㄉㄚˋ ㄐㄧㄚ",
         "ㄉㄨㄛ ㄉㄨㄛ ㄓˇ ㄐㄧㄠˋ",

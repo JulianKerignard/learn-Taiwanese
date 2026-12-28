@@ -143,7 +143,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ yào qù nǎlǐ?",
           translation: "Tu vas où ?",
           content:
-            "Autre salutation courante entre voisins et connaissances. Comme avec 吃飽了沒, on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzǒu, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne sois pas surpris ou offensé : c'est de la politesse.",
+            "Autre salutation courante entre voisins et connaissances. Comme avec 吃飽了沒, on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzou, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne sois pas surpris ou offensé : c'est de la politesse.",
         },
         {
           type: "text",
@@ -369,7 +369,7 @@ export const unit64: CourseUnit = {
     {
       term: "辛苦了",
       romanization: "xīnkǔ le",
-      reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
+      reading: "ㄒㄧㄣ ㄎㄨˇ ˙ㄌㄜ",
       french: "Merci pour tes efforts",
       english: "Thank you for your hard work",
       example: {
@@ -449,7 +449,7 @@ export const unit64: CourseUnit = {
       correctAnswer: "請問",
       options: ["請問", "對不起", "你好", "不好意思"],
       optionsHint: ["qǐngwèn", "duìbùqǐ", "nǐ hǎo", "bù hǎoyìsi"],
-      optionsReading: ["ㄑㄧㄥˇ ㄨㄣˋ", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄋㄧˇ ㄏㄠˇ", "ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ"],
+      optionsReading: ["ㄑㄧㄥˇ ㄨㄣˋ", "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ", "ㄋㄧˇ ㄏㄠˇ", "ㄅㄨˋ ㄏㄠˇ ㄧˋ ˙ㄙ"],
       hint: "Quelle formule utilise-t-on pour introduire poliment une question ?",
     },
     {

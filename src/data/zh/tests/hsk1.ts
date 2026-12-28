@@ -41,7 +41,7 @@ const listeningExercises: Exercise[] = [
     question: "謝謝你！",
     correctAnswer: "Merci !",
     options: ["Merci !", "Excusez-moi !", "Au revoir !", "S'il te plaît !"],
-    hint: "xièxie nǐ!",
+    hint: "xièxiè nǐ!",
   },
   {
     id: "hsk1-l-04",
@@ -249,7 +249,7 @@ const listeningExercises: Exercise[] = [
       "Désolé, j'ai oublié.",
       "Désolé, je ne comprends pas.",
     ],
-    hint: "duìbuqǐ, wǒ chídào le.",
+    hint: "duìbùqǐ, wǒ chídào le.",
   },
   {
     id: "hsk1-l-20",
@@ -300,7 +300,7 @@ const readingExercises: Exercise[] = [
       "「今天是星期六，明天我不上班。」\n— Quel jour sommes-nous ?",
     correctAnswer: "Samedi.",
     options: ["Samedi.", "Dimanche.", "Vendredi.", "Lundi."],
-    hint: "jīntiān shì xīngqī liù, míngtiān wǒ bù shàngbān.",
+    hint: "jīntiān shì xīngqí liù, míngtiān wǒ bú shàngbān.",
   },
   {
     id: "hsk1-r-04",
@@ -309,7 +309,7 @@ const readingExercises: Exercise[] = [
       "「我家有五個人：爸爸、媽媽、哥哥、姐姐和我。」\n— Combien de personnes y a-t-il dans cette famille ?",
     correctAnswer: "Cinq.",
     options: ["Cinq.", "Quatre.", "Six.", "Trois."],
-    hint: "wǒ jiā yǒu wǔ gè rén.",
+    hint: "wǒ jiā yǒu wǔ ge rén.",
   },
   {
     id: "hsk1-r-05",
@@ -485,7 +485,7 @@ const readingExercises: Exercise[] = [
       "你家有幾個人？",
       "你有兄弟姐妹嗎？",
     ],
-    hint: "nǐ yǒu jǐ gè xiōngdì jiěmèi?",
+    hint: "nǐ yǒu jǐ ge xiōngdì jiěmèi?",
   },
 ];
 

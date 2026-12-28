@@ -109,7 +109,7 @@ export const unit50: CourseUnit = {
         {
           type: "example",
           native: "台灣的夜市比法國的市場熱鬧多了。",
-          romanization: "Táiwān de yèshì bǐ Fǎguó de shìchǎng rènao duō le.",
+          romanization: "Táiwān de yèshì bǐ Fǎguó de shìchǎng rènào duō le.",
           translation:
             "Les marchés de nuit de Taïwan sont bien plus animés que les marchés français.",
           content:
@@ -168,7 +168,7 @@ export const unit50: CourseUnit = {
           type: "example",
           native: "我在台灣住了六個月了，從三月到現在。",
           romanization:
-            "wǒ zài Táiwān zhù le liù gè yuè le, cóng sān yuè dào xiànzài.",
+            "wǒ zài Táiwān zhù le liù ge yuè le, cóng sān yuè dào xiànzài.",
           translation:
             "J'habite à Taïwan depuis six mois, depuis mars jusqu'à maintenant.",
           content:
@@ -303,9 +303,9 @@ export const unit50: CourseUnit = {
       optionsHint: ["guò / guò", "le / le", "guò / le", "le / guò"],
       optionsReading: [
         "ㄍㄨㄛˋ / ㄍㄨㄛˋ",
-        "ㄌㄜ˙ / ㄌㄜ˙",
-        "ㄍㄨㄛˋ / ㄌㄜ˙",
-        "ㄌㄜ˙ / ㄍㄨㄛˋ",
+        "˙ㄌㄜ / ˙ㄌㄜ",
+        "ㄍㄨㄛˋ / ˙ㄌㄜ",
+        "˙ㄌㄜ / ㄍㄨㄛˋ",
       ],
       hint: "Pour parler d'une expérience (être déjà allé), on utilise cette particule.",
     },
@@ -375,10 +375,10 @@ export const unit50: CourseUnit = {
         "我要學三個月中文。",
       ],
       optionsHint: [
-        "wǒ xué le sān gè yuè de Zhōngwén le.",
-        "wǒ sān gè yuè xué Zhōngwén.",
-        "wǒ xué guò sān gè yuè Zhōngwén.",
-        "wǒ yào xué sān gè yuè Zhōngwén.",
+        "wǒ xué le sān ge yuè de Zhōngwén le.",
+        "wǒ sān ge yuè xué Zhōngwén.",
+        "wǒ xué guò sān ge yuè Zhōngwén.",
+        "wǒ yào xué sān ge yuè Zhōngwén.",
       ],
     },
     {
@@ -427,7 +427,7 @@ export const unit50: CourseUnit = {
       options: ["我覺得", "中文", "比", "法文", "難"],
       optionsHint: ["wǒ juéde", "Zhōngwén", "bǐ", "Fǎwén", "nán"],
       optionsReading: [
-        "ㄨㄛˇ ㄐㄩㄝˊ ㄉㄜ˙",
+        "ㄨㄛˇ ㄐㄩㄝˊ ˙ㄉㄜ",
         "ㄓㄨㄥ ㄨㄣˊ",
         "ㄅㄧˇ",
         "ㄈㄚˇ ㄨㄣˊ",
@@ -446,7 +446,7 @@ export const unit50: CourseUnit = {
       optionsReading: [
         "ㄖㄨˊ ㄍㄨㄛˇ",
         "ㄋㄧˇ ㄧㄡˇ ㄎㄨㄥˋ",
-        "ㄨㄛˇ ㄇㄣ˙",
+        "ㄨㄛˇ ˙ㄇㄣ",
         "ㄐㄧㄡˋ",
         "ㄧˋ ㄑㄧˇ ㄑㄩˋ",
       ],

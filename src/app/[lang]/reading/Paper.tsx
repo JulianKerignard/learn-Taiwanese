@@ -173,8 +173,7 @@ function Squares({ text, zhuyin, mark }: { text: string; /** Of its only charact
       {char}
       {zhuyin && (
         <span className={cn(styles.reading, styles.side, "text-soft")}>
-          {/* The dot of 亮 (˙ㄌㄧㄤ) is one mark more than its square is high. */}
-          <SideReading reading={zhuyin} className={cn(/^˙.{3}/.test(zhuyin) && "mb-[0.3em] tracking-[-0.15em]")} />
+          <SideReading reading={zhuyin} />
         </span>
       )}
     </span>

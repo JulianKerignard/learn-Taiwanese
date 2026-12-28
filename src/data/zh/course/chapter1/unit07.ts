@@ -241,7 +241,7 @@ export const unit07: CourseUnit = {
     {
       term: "什麼",
       romanization: "shénme",
-      reading: "ㄕㄣˊ ㄇㄜ˙",
+      reading: "ㄕㄣˊ ˙ㄇㄜ",
       french: "Quoi, quel",
       english: "What",
       example: {
@@ -277,7 +277,7 @@ export const unit07: CourseUnit = {
     {
       term: "怎麼",
       romanization: "zěnme",
-      reading: "ㄗㄣˇ ㄇㄜ˙",
+      reading: "ㄗㄣˇ ˙ㄇㄜ",
       french: "Comment",
       english: "How",
       example: {
@@ -289,7 +289,7 @@ export const unit07: CourseUnit = {
     {
       term: "為什麼",
       romanization: "wèishénme",
-      reading: "ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙",
+      reading: "ㄨㄟˋ ㄕㄣˊ ˙ㄇㄜ",
       french: "Pourquoi",
       english: "Why",
       example: {
@@ -464,7 +464,7 @@ export const unit07: CourseUnit = {
       correctAnswer: "多少錢？",
       options: ["多少錢？", "幾個錢？", "什麼錢？", "錢多少？"],
       optionsHint: ["duōshǎo qián?", "jǐ ge qián?", "shénme qián?", "qián duōshǎo?"],
-      optionsReading: ["ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄐㄧˇ ㄍㄜ ㄑㄧㄢˊ?", "ㄕㄣˊ ㄇㄜ ㄑㄧㄢˊ?", "ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ?"],
+      optionsReading: ["ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ?", "ㄐㄧˇ ˙ㄍㄜ ㄑㄧㄢˊ?", "ㄕㄣˊ ˙ㄇㄜ ㄑㄧㄢˊ?", "ㄑㄧㄢˊ ㄉㄨㄛ ㄕㄠˇ?"],
     },
     {
       id: "unit-07-ex2",
@@ -473,7 +473,7 @@ export const unit07: CourseUnit = {
       correctAnswer: "哪裡",
       options: ["哪裡", "什麼", "怎麼", "誰"],
       optionsHint: ["nǎlǐ", "shénme", "zěnme", "shéi"],
-      optionsReading: ["ㄋㄚˇ ㄌㄧˇ", "ㄕㄣˊ ㄇㄜ", "ㄗㄣˇ ㄇㄜ", "ㄕㄟˊ"],
+      optionsReading: ["ㄋㄚˇ ㄌㄧˇ", "ㄕㄣˊ ˙ㄇㄜ", "ㄗㄣˇ ˙ㄇㄜ", "ㄕㄟˊ"],
       hint: "Quel mot interrogatif signifie « où » ?",
     },
     {
@@ -535,7 +535,7 @@ export const unit07: CourseUnit = {
         "qù zěnme Táiběi chēzhàn?",
         "zěnme Táiběi chēzhàn qù?",
       ],
-      optionsReading: ["ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ㄇㄜ ㄑㄩˋ?", "ㄗㄣˇ ㄇㄜ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ?", "ㄑㄩˋ ㄗㄣˇ ㄇㄜ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ?", "ㄗㄣˇ ㄇㄜ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄑㄩˋ?"],
+      optionsReading: ["ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ˙ㄇㄜ ㄑㄩˋ?", "ㄗㄣˇ ˙ㄇㄜ ㄑㄩˋ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ?", "ㄑㄩˋ ㄗㄣˇ ˙ㄇㄜ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ?", "ㄗㄣˇ ˙ㄇㄜ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄑㄩˋ?"],
     },
   ],
 

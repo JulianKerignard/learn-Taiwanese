@@ -47,7 +47,7 @@ export const unit38: CourseUnit = {
         {
           type: "example",
           native: "把衣服洗好",
-          romanization: "bǎ yīfu xǐhǎo",
+          romanization: "bǎ yīfú xǐhǎo",
           translation: "Lave bien les vêtements (lave-les correctement)",
           content:
             "洗好 = laver + bien fait. Le résultatif 好 indique que l'action est menée à bien.",
@@ -275,7 +275,7 @@ export const unit38: CourseUnit = {
       {
         speaker: "小美",
         native: "看得到。你做得很快！再把衣服拿上來。",
-        romanization: "kàn de dào. nǐ zuò de hěn kuài! zài bǎ yīfu ná shànglái.",
+        romanization: "kàn de dào. nǐ zuò de hěn kuài! zài bǎ yīfú ná shànglái.",
         french:
           "Oui je les vois. Tu travailles vite ! Monte aussi les vêtements.",
         note: "Complément de degré 做得很快, directionnel 上來.",
@@ -283,7 +283,7 @@ export const unit38: CourseUnit = {
       {
         speaker: "Paul",
         native: "衣服太多了，我搬不完。你可以下來幫我嗎？",
-        romanization: "yīfu tài duō le, wǒ bān bù wán. nǐ kěyǐ xiàlái bāng wǒ ma?",
+        romanization: "yīfú tài duō le, wǒ bān bù wán. nǐ kěyǐ xiàlái bāng wǒ ma?",
         french:
           "Il y a trop de vêtements, je n'arriverai pas à tout porter. Tu peux descendre m'aider ?",
         note: "Résultatif négatif 搬不完 (impossibilité), directionnel 下來.",
@@ -334,7 +334,7 @@ export const unit38: CourseUnit = {
       english: "To put / to place",
       example: {
         sentence: "把東西放在這裡。",
-        romanization: "bǎ dōngxi fàng zài zhèlǐ.",
+        romanization: "bǎ dōngxī fàng zài zhèlǐ.",
         translation: "Pose les choses ici.",
       },
     },
@@ -382,7 +382,7 @@ export const unit38: CourseUnit = {
       english: "To go out",
       example: {
         sentence: "我想出去走走。",
-        romanization: "wǒ xiǎng chūqù zǒuzǒu.",
+        romanization: "wǒ xiǎng chūqù zǒuzou.",
         translation: "Je veux sortir me promener.",
       },
     },
@@ -437,7 +437,7 @@ export const unit38: CourseUnit = {
     {
       term: "得",
       romanization: "de",
-      reading: "ㄉㄜ˙",
+      reading: "˙ㄉㄜ",
       french: "Particule de complément de degré",
       english: "Degree complement particle",
       example: {
@@ -509,7 +509,7 @@ export const unit38: CourseUnit = {
         "門口有你的鞋子。",
       ],
       optionsHint: ["bǎ nǐ de xiézi fàng zài ménkǒu.", "nǐ de xiézi zài ménkǒu.", "bǎ xiézi chuānshàng.", "ménkǒu yǒu nǐ de xiézi."],
-      optionsReading: ["ㄅㄚˇ ㄋㄧˇ ㄉㄜ˙ ㄒㄧㄝˊ ㄗ˙ ㄈㄤˋ ㄗㄞˋ ㄇㄣˊ ㄎㄡˇ。", "ㄋㄧˇ ㄉㄜ˙ ㄒㄧㄝˊ ㄗ˙ ㄗㄞˋ ㄇㄣˊ ㄎㄡˇ。", "ㄅㄚˇ ㄒㄧㄝˊ ㄗ˙ ㄔㄨㄢ ㄕㄤˋ。", "ㄇㄣˊ ㄎㄡˇ ㄧㄡˇ ㄋㄧˇ ㄉㄜ˙ ㄒㄧㄝˊ ㄗ˙。"],
+      optionsReading: ["ㄅㄚˇ ㄋㄧˇ ˙ㄉㄜ ㄒㄧㄝˊ ˙ㄗ ㄈㄤˋ ㄗㄞˋ ㄇㄣˊ ㄎㄡˇ。", "ㄋㄧˇ ˙ㄉㄜ ㄒㄧㄝˊ ˙ㄗ ㄗㄞˋ ㄇㄣˊ ㄎㄡˇ。", "ㄅㄚˇ ㄒㄧㄝˊ ˙ㄗ ㄔㄨㄢ ㄕㄤˋ。", "ㄇㄣˊ ㄎㄡˇ ㄧㄡˇ ㄋㄧˇ ˙ㄉㄜ ㄒㄧㄝˊ ˙ㄗ。"],
     },
     {
       id: "unit-38-ex2",
@@ -524,7 +524,7 @@ export const unit38: CourseUnit = {
         "把杯子請你放在桌子上",
       ],
       optionsHint: ["qǐng nǐ bǎ bēizi fàng zài zhuōzi shàng", "qǐng bǎ nǐ zhuōzi shàng bēizi fàng zài", "nǐ qǐng bǎ fàng zài zhuōzi shàng bēizi", "bǎ bēizi qǐng nǐ fàng zài zhuōzi shàng"],
-      optionsReading: ["ㄑㄧㄥˇ ㄋㄧˇ ㄅㄚˇ ㄅㄟ ㄗ˙ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ㄗ˙ ㄕㄤˋ", "ㄑㄧㄥˇ ㄅㄚˇ ㄋㄧˇ ㄓㄨㄛ ㄗ˙ ㄕㄤˋ ㄅㄟ ㄗ˙ ㄈㄤˋ ㄗㄞˋ", "ㄋㄧˇ ㄑㄧㄥˇ ㄅㄚˇ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ㄗ˙ ㄕㄤˋ ㄅㄟ ㄗ˙", "ㄅㄚˇ ㄅㄟ ㄗ˙ ㄑㄧㄥˇ ㄋㄧˇ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ㄗ˙ ㄕㄤˋ"],
+      optionsReading: ["ㄑㄧㄥˇ ㄋㄧˇ ㄅㄚˇ ㄅㄟ ˙ㄗ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ˙ㄗ ㄕㄤˋ", "ㄑㄧㄥˇ ㄅㄚˇ ㄋㄧˇ ㄓㄨㄛ ˙ㄗ ㄕㄤˋ ㄅㄟ ˙ㄗ ㄈㄤˋ ㄗㄞˋ", "ㄋㄧˇ ㄑㄧㄥˇ ㄅㄚˇ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ˙ㄗ ㄕㄤˋ ㄅㄟ ˙ㄗ", "ㄅㄚˇ ㄅㄟ ˙ㄗ ㄑㄧㄥˇ ㄋㄧˇ ㄈㄤˋ ㄗㄞˋ ㄓㄨㄛ ˙ㄗ ㄕㄤˋ"],
     },
     {
       id: "unit-38-ex3",
@@ -534,9 +534,9 @@ export const unit38: CourseUnit = {
       correctAnswer: "得",
       options: ["得", "的", "地", "了"],
       optionsHint: ["de", "de", "de", "le"],
-      optionsReading: ["ㄉㄜ˙", "ㄉㄜ˙", "ㄉㄜ˙", "ㄌㄜ˙"],
+      optionsReading: ["˙ㄉㄜ", "˙ㄉㄜ", "˙ㄉㄜ", "˙ㄌㄜ"],
       hint: "Complément de degré : verbe + __ + adjectif.",
-      hintReading: "Complément ㄉㄜ˙ degré : verbe + __ + adjectif.",
+      hintReading: "Complément ˙ㄉㄜ degré : verbe + __ + adjectif.",
     },
     {
       id: "unit-38-ex4",
@@ -575,7 +575,7 @@ export const unit38: CourseUnit = {
         "他飯把吃完了",
       ],
       optionsHint: ["tā bǎ fàn chī wán le", "tā chī wán bǎ fàn le", "bǎ tā fàn chī wán le", "tā fàn bǎ chī wán le"],
-      optionsReading: ["ㄊㄚ ㄅㄚˇ ㄈㄢˋ ㄔ ㄨㄢˊ ㄌㄜ˙", "ㄊㄚ ㄔ ㄨㄢˊ ㄅㄚˇ ㄈㄢˋ ㄌㄜ˙", "ㄅㄚˇ ㄊㄚ ㄈㄢˋ ㄔ ㄨㄢˊ ㄌㄜ˙", "ㄊㄚ ㄈㄢˋ ㄅㄚˇ ㄔ ㄨㄢˊ ㄌㄜ˙"],
+      optionsReading: ["ㄊㄚ ㄅㄚˇ ㄈㄢˋ ㄔ ㄨㄢˊ ˙ㄌㄜ", "ㄊㄚ ㄔ ㄨㄢˊ ㄅㄚˇ ㄈㄢˋ ˙ㄌㄜ", "ㄅㄚˇ ㄊㄚ ㄈㄢˋ ㄔ ㄨㄢˊ ˙ㄌㄜ", "ㄊㄚ ㄈㄢˋ ㄅㄚˇ ㄔ ㄨㄢˊ ˙ㄌㄜ"],
     },
     {
       id: "unit-38-ex7",
@@ -585,9 +585,9 @@ export const unit38: CourseUnit = {
       correctAnswer: "得懂",
       options: ["得懂", "不懂", "得到", "不到"],
       optionsHint: ["de dǒng", "bù dǒng", "de dào", "bú dào"],
-      optionsReading: ["ㄉㄜ˙ ㄉㄨㄥˇ", "ㄅㄨˋ ㄉㄨㄥˇ", "ㄉㄜ˙ ㄉㄠˋ", "ㄅㄨˊ ㄉㄠˋ"],
+      optionsReading: ["˙ㄉㄜ ㄉㄨㄥˇ", "ㄅㄨˋ ㄉㄨㄥˇ", "˙ㄉㄜ ㄉㄠˋ", "ㄅㄨˊ ㄉㄠˋ"],
       hint: "Forme potentielle positive : verbe + 得 + résultatif.",
-      hintReading: "Forme potentielle positive : verbe + ㄉㄜ˙ + résultatif.",
+      hintReading: "Forme potentielle positive : verbe + ˙ㄉㄜ + résultatif.",
     },
     {
       id: "unit-38-ex8",

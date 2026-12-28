@@ -179,7 +179,7 @@ export const unit74: CourseUnit = {
       {
         speaker: "Julian",
         native: "謝謝！到了台南以後往哪裡走？",
-        romanization: "xièxie! dào le Táinán yǐhòu wǎng nǎlǐ zǒu?",
+        romanization: "xièxiè! dào le Táinán yǐhòu wǎng nǎlǐ zǒu?",
         french: "Merci ! Une fois à Tainan, je vais dans quelle direction ?",
       },
       {
@@ -469,7 +469,7 @@ export const unit74: CourseUnit = {
         "avant le verbe",
         "apres le verbe",
         "debut de phrase",
-        "fin de phrase",
+        "˙ㄈㄧㄣ ˙ㄉㄜ phrase",
       ],
     },
     {

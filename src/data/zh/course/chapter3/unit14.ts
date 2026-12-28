@@ -125,7 +125,7 @@ export const unit14: CourseUnit = {
         {
           type: "example",
           native: "那家更便宜",
-          romanization: "nà jiā gèng piányi",
+          romanization: "nà jiā gèng piányí",
           translation: "Celui-là est encore moins cher",
           content: "更 apporte l'idée de « encore plus » par rapport à ce qui précède.",
         },
@@ -137,7 +137,7 @@ export const unit14: CourseUnit = {
         {
           type: "example",
           native: "這個跟那個一樣好",
-          romanization: "zhège gēn nàge yīyàng hǎo",
+          romanization: "zhège gēn nàge yíyàng hǎo",
           translation: "Celui-ci est aussi bon que celui-là",
           content: "A 跟 B 一樣 + adj = « aussi... que ».",
         },
@@ -159,7 +159,7 @@ export const unit14: CourseUnit = {
         {
           type: "example",
           native: "這家比那家便宜一點",
-          romanization: "zhè jiā bǐ nà jiā piányi yìdiǎn",
+          romanization: "zhè jiā bǐ nà jiā piányí yìdiǎn",
           translation: "Celui-ci est un peu moins cher que celui-là",
           content: "比 + adjectif + 一點 = un peu plus [adjectif] que.",
         },
@@ -291,7 +291,7 @@ export const unit14: CourseUnit = {
       {
         speaker: "小明",
         native: "還好啦。我覺得夜市的更便宜，也不錯。",
-        romanization: "háihǎo la. wǒ juéde yèshì de gèng piányi, yě búcuò.",
+        romanization: "háihǎo la. wǒ juéde yèshì de gèng piányí, yě búcuò.",
         french: "Bof, ça va. Je trouve que ceux du marché de nuit sont moins chers, et pas mal aussi.",
         note: "還好啦 avec 啦 adoucit encore plus. Typiquement taïwanais.",
       },
@@ -327,7 +327,7 @@ export const unit14: CourseUnit = {
     {
       term: "覺得",
       romanization: "juéde",
-      reading: "ㄐㄩㄝˊ ㄉㄜ˙",
+      reading: "ㄐㄩㄝˊ ˙ㄉㄜ",
       french: "Penser, trouver que",
       english: "To think, to feel",
       example: {
@@ -375,7 +375,7 @@ export const unit14: CourseUnit = {
     {
       term: "有意思",
       romanization: "yǒu yìsi",
-      reading: "ㄧㄡˇ ㄧˋ ㄙ",
+      reading: "ㄧㄡˇ ㄧˋ ˙ㄙ",
       french: "Intéressant",
       english: "Interesting",
       example: {
@@ -416,7 +416,7 @@ export const unit14: CourseUnit = {
       english: "Even more",
       example: {
         sentence: "這家更便宜。",
-        romanization: "zhè jiā gèng piányi.",
+        romanization: "zhè jiā gèng piányí.",
         translation: "Celui-ci est encore moins cher.",
       },
     },
@@ -470,13 +470,13 @@ export const unit14: CourseUnit = {
     },
     {
       term: "一樣",
-      romanization: "yīyàng",
-      reading: "ㄧ ㄧㄤˋ",
+      romanization: "yíyàng",
+      reading: "ㄧˊ ㄧㄤˋ",
       french: "Pareil, identique",
       english: "Same, identical",
       example: {
         sentence: "我們的想法一樣。",
-        romanization: "wǒmen de xiǎngfǎ yīyàng.",
+        romanization: "wǒmen de xiǎngfǎ yíyàng.",
         translation: "Nos idées sont les mêmes.",
       },
     },
@@ -550,7 +550,7 @@ export const unit14: CourseUnit = {
       correctAnswer: "覺得",
       options: ["覺得", "喜歡", "想", "比"],
       optionsHint: ["juéde", "xǐhuān", "xiǎng", "bǐ"],
-      optionsReading: ["ㄐㄩㄝˊ ㄉㄜ", "ㄒㄧˇ ㄏㄨㄢ", "ㄒㄧㄤˇ", "ㄅㄧˇ"],
+      optionsReading: ["ㄐㄩㄝˊ ˙ㄉㄜ", "ㄒㄧˇ ㄏㄨㄢ", "ㄒㄧㄤˇ", "ㄅㄧˇ"],
       hint: "Quel mot signifie « trouver que, penser que » ?",
     },
     {

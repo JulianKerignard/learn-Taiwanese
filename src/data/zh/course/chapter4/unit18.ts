@@ -272,7 +272,7 @@ export const unit18: CourseUnit = {
     {
       term: "為什麼",
       romanization: "wèishénme",
-      reading: "ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙",
+      reading: "ㄨㄟˋ ㄕㄣˊ ˙ㄇㄜ",
       french: "Pourquoi",
       english: "Why",
       example: {
@@ -284,7 +284,7 @@ export const unit18: CourseUnit = {
     {
       term: "怎麼樣",
       romanization: "zěnmeyàng",
-      reading: "ㄗㄣˇ ㄇㄜ˙ ㄧㄤˋ",
+      reading: "ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ",
       french: "Comment c'est, que penses-tu",
       english: "How is it, what do you think",
       example: {
@@ -447,7 +447,7 @@ export const unit18: CourseUnit = {
       correctAnswer: "多久",
       options: ["多久", "多少", "怎麼", "什麼"],
       optionsHint: ["duōjiǔ", "duōshǎo", "zěnme", "shénme"],
-      optionsReading: ["ㄉㄨㄛ ㄐㄧㄡˇ", "ㄉㄨㄛ ㄕㄠˇ", "ㄗㄣˇ ㄇㄜ˙", "ㄕㄣˊ ㄇㄜ˙"],
+      optionsReading: ["ㄉㄨㄛ ㄐㄧㄡˇ", "ㄉㄨㄛ ㄕㄠˇ", "ㄗㄣˇ ˙ㄇㄜ", "ㄕㄣˊ ˙ㄇㄜ"],
       hint: "Quel mot signifie « combien de temps » ?",
       hintReading: "Quel mot signifie « combien de temps » ?",
     },
@@ -479,7 +479,7 @@ export const unit18: CourseUnit = {
       correctAnswer: "為什麼",
       options: ["為什麼", "怎麼樣", "什麼時候", "多久"],
       optionsHint: ["wèishénme", "zěnmeyàng", "shénme shíhòu", "duōjiǔ"],
-      optionsReading: ["ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙", "ㄗㄣˇ ㄇㄜ˙ ㄧㄤˋ", "ㄕㄣˊ ㄇㄜ˙ ㄕˊ ㄏㄡˋ", "ㄉㄨㄛ ㄐㄧㄡˇ"],
+      optionsReading: ["ㄨㄟˋ ㄕㄣˊ ˙ㄇㄜ", "ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ", "ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ", "ㄉㄨㄛ ㄐㄧㄡˇ"],
       hint: "Quel mot interrogatif signifie « pourquoi » ?",
       hintReading: "Quel mot interrogatif signifie « pourquoi » ?",
     },

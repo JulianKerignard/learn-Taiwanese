@@ -25,7 +25,7 @@ export const unit84: CourseUnit = {
           native:
             "小美：欸，今天晚上垃圾車幾點來啊？我忘了。而且冰箱裡的牛奶快沒了，你等一下要不要一起去全聯買？順便買一些衛生紙，我們也用完了。記得帶環保袋喔！",
           romanization:
-            "xiǎoměi: èi, jīntiān wǎnshàng lājī chē jǐ diǎn lái a? wǒ wàng le. érqiě bīngxiāng lǐ de niúnǎi kuài méi le, nǐ děng yíxià yào bú yào yìqǐ qù quánlián mǎi? shùnbiàn mǎi yìxiē wèishēngzhǐ, wǒmen yě yòng wán le. jìde dài huánbǎo dài o!",
+            "xiǎoměi: èi, jīntiān wǎnshàng lèsè chē jǐ diǎn lái a? wǒ wàng le. érqiě bīngxiāng lǐ de niúnǎi kuài méi le, nǐ děng yíxià yào bú yào yìqǐ qù quánlián mǎi? shùnbiàn mǎi yìxiē wèishēngzhǐ, wǒmen yě yòng wán le. jìde dài huánbǎo dài o!",
           translation:
             "Xiaoméi : Eh, le camion poubelle passe à quelle heure ce soir ? J'ai oublié. Et il n'y a presque plus de lait dans le frigo, tu veux aller ensemble à PX Mart tout à l'heure ? On en profitera pour acheter du papier toilette aussi, on n'en a plus. N'oublie pas le sac réutilisable !",
           content:
@@ -52,7 +52,7 @@ export const unit84: CourseUnit = {
           native:
             "【套房出租】大安區忠孝復興站走路五分鐘，四樓，約八坪。月租一萬兩千元，包水包電包網路。有冷氣、洗衣機、冰箱。不可以養寵物，不可以開伙。押金兩個月。有興趣請加LINE聯絡。",
           romanization:
-            "【tàofáng chūzū】dà'ān qū zhōngxiào fùxīng zhàn zǒulù wǔ fēnzhōng, sì lóu, yuē bā píng. yuèzū yí wàn liǎng qiān yuán, bāo shuǐ bāo diàn bāo wǎnglù. yǒu lěngqì, xǐyījī, bīngxiāng. bù kěyǐ yǎng chǒngwù, bù kěyǐ kāihuǒ. yājīn liǎng gè yuè. yǒu xìngqù qǐng jiā LINE liánluò.",
+            "【tàofáng chūzū】dà'ān qū zhōngxiào fùxīng zhàn zǒulù wǔ fēnzhōng, sì lóu, yuē bā píng. yuèzū yí wàn liǎng qiān yuán, bāo shuǐ bāo diàn bāo wǎnglù. yǒu lěngqì, xǐyījī, bīngxiāng. bù kěyǐ yǎng chǒngwù, bù kěyǐ kāihuǒ. yājīn liǎng ge yuè. yǒu xìngqù qǐng jiā LINE liánluò.",
           translation:
             "【Studio à louer】Quartier Da'an, 5 min à pied de la station Zhongxiao Fuxing, 4e étage, environ 8 ping (~26 m²). Loyer mensuel 12 000 NT$, eau, électricité et internet inclus. Climatisation, machine à laver, réfrigérateur. Pas d'animaux, pas de cuisine. Caution 2 mois. Intéressé ? Ajoutez-moi sur LINE.",
           content:
@@ -79,7 +79,7 @@ export const unit84: CourseUnit = {
           native:
             "這家牛肉麵真的超好吃！牛肉很大塊，湯頭很濃，麵條也很Q彈。一碗大的才一百八十元，很便宜。老闆很親切，服務態度很好。唯一的缺點是位子不多，中午要排隊等大概二十分鐘。但是值得！下次還會再來。推薦！",
           romanization:
-            "zhè jiā niúròu miàn zhēn de chāo hǎochī! niúròu hěn dà kuài, tāngtóu hěn nóng, miàntiáo yě hěn Q tán. yì wǎn dà de cái yìbǎi bāshí yuán, hěn piányi. lǎobǎn hěn qīnqiè, fúwù tàidù hěn hǎo. wéiyī de quēdiǎn shì wèizi bù duō, zhōngwǔ yào páiduì děng dàgài èrshí fēnzhōng. dànshì zhíde! xià cì hái huì zài lái. tuījiàn!",
+            "zhè jiā niúròu miàn zhēn de chāo hǎochī! niúròu hěn dà kuài, tāngtóu hěn nóng, miàntiáo yě hěn Q tán. yì wǎn dà de cái yìbǎi bāshí yuán, hěn piányí. lǎobǎn hěn qīnqiè, fúwù tàidù hěn hǎo. wéiyī de quēdiǎn shì wèizi bù duō, zhōngwǔ yào páiduì děng dàgài èrshí fēnzhōng. dànshì zhíde! xià cì hái huì zài lái. tuījiàn!",
           translation:
             "La soupe de bœuf de ce resto est vraiment super bonne ! Les morceaux de bœuf sont gros, le bouillon est riche, et les nouilles sont bien élastiques. Un grand bol ne coûte que 180 NT$, c'est pas cher. Le patron est très gentil, le service est bien. Le seul défaut c'est qu'il n'y a pas beaucoup de places, le midi il faut faire la queue environ 20 minutes. Mais ça vaut le coup ! Je reviendrai. Recommandé !",
           content:
@@ -105,13 +105,13 @@ export const unit84: CourseUnit = {
   vocabulary: [
     {
       term: "垃圾車",
-      romanization: "lājī chē",
+      romanization: "lèsè chē",
       reading: "ㄌㄜˋ ㄙㄜˋ ㄔㄜ",
       french: "Camion poubelle",
       english: "Garbage truck",
       example: {
         sentence: "垃圾車快來了，快下去！",
-        romanization: "lājī chē kuài lái le, kuài xià qù!",
+        romanization: "lèsè chē kuài lái le, kuài xià qù!",
         translation: "Le camion poubelle arrive bientôt, descends vite !",
       },
     },
@@ -159,7 +159,7 @@ export const unit84: CourseUnit = {
       english: "Deposit",
       example: {
         sentence: "押金要付兩個月。",
-        romanization: "yājīn yào fù liǎng gè yuè.",
+        romanization: "yājīn yào fù liǎng ge yuè.",
         translation: "Il faut payer deux mois de caution.",
       },
     },
@@ -189,13 +189,13 @@ export const unit84: CourseUnit = {
     },
     {
       term: "便宜",
-      romanization: "piányi",
+      romanization: "piányí",
       reading: "ㄆㄧㄢˊ ㄧˊ",
       french: "Pas cher, bon marché",
       english: "Cheap, inexpensive",
       example: {
         sentence: "夜市的東西很便宜。",
-        romanization: "yèshì de dōngxi hěn piányi.",
+        romanization: "yèshì de dōngxī hěn piányí.",
         translation: "Les choses au marché de nuit sont pas chères.",
       },
     },
@@ -214,7 +214,7 @@ export const unit84: CourseUnit = {
     {
       term: "值得",
       romanization: "zhíde",
-      reading: "ㄓˊ ㄉㄜˊ",
+      reading: "ㄓˊ ˙ㄉㄜ",
       french: "Valoir le coup, mériter",
       english: "To be worth it",
       example: {

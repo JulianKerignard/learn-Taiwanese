@@ -372,6 +372,13 @@
     line-height: 1;
   }
 
+  /* The neutral tone's dot is a mark, not a symbol: it takes a third of the height of one. */
+  .zhuyin i {
+    display: inline-block;
+    height: 0.34em;
+    font-style: normal;
+  }
+
   /* The mark sits beside the last symbols, not under them. */
   .zhuyin > span + span {
     align-self: center;

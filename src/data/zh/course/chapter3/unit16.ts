@@ -508,7 +508,7 @@ export const unit16: CourseUnit = {
       english: "So, therefore",
       example: {
         sentence: "我很累，所以想休息。",
-        romanization: "wǒ hěn lèi, suǒyǐ xiǎng xiūxi.",
+        romanization: "wǒ hěn lèi, suǒyǐ xiǎng xiūxí.",
         translation: "Je suis fatigué, donc je veux me reposer.",
       },
     },
@@ -544,7 +544,7 @@ export const unit16: CourseUnit = {
       english: "Then (after first action)",
       example: {
         sentence: "先休息，再工作。",
-        romanization: "xiān xiūxi, zài gōngzuò.",
+        romanization: "xiān xiūxí, zài gōngzuò.",
         translation: "Repose-toi d'abord, puis travaille.",
       },
     },
@@ -595,7 +595,7 @@ export const unit16: CourseUnit = {
       correctAnswer: "過",
       options: ["過", "了", "會", "在"],
       optionsHint: ["guò", "le", "huì", "zài"],
-      optionsReading: ["ㄍㄨㄛˋ", "ㄌㄜ", "ㄏㄨㄟˋ", "ㄗㄞˋ"],
+      optionsReading: ["ㄍㄨㄛˋ", "˙ㄌㄜ", "ㄏㄨㄟˋ", "ㄗㄞˋ"],
       hint: "On demande une expérience de vie, pas un événement spécifique.",
     },
     {
@@ -620,7 +620,7 @@ export const unit16: CourseUnit = {
       correctAnswer: "會",
       options: ["會", "了", "過", "可以"],
       optionsHint: ["huì", "le", "guò", "kěyǐ"],
-      optionsReading: ["ㄏㄨㄟˋ", "ㄌㄜ", "ㄍㄨㄛˋ", "ㄎㄜˇ ㄧˇ"],
+      optionsReading: ["ㄏㄨㄟˋ", "˙ㄌㄜ", "ㄍㄨㄛˋ", "ㄎㄜˇ ㄧˇ"],
       hint: "Quel mot exprime une capacité acquise ?",
     },
     {
@@ -640,7 +640,7 @@ export const unit16: CourseUnit = {
         "wǒ bù chī guò xiǎolóngbāo",
         "wǒ bú huì chī xiǎolóngbāo",
       ],
-      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ ㄍㄨㄛˋ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄇㄟˊ ㄔ ㄌㄜ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄅㄨˋ ㄔ ㄍㄨㄛˋ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄔ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ"],
+      optionsReading: ["ㄨㄛˇ ㄇㄟˊ ㄔ ㄍㄨㄛˋ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄇㄟˊ ㄔ ˙ㄌㄜ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄅㄨˋ ㄔ ㄍㄨㄛˋ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ", "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄔ ㄒㄧㄠˇ ㄌㄨㄥˊ ㄅㄠ"],
     },
     {
       id: "unit-16-ex5",
@@ -650,7 +650,7 @@ export const unit16: CourseUnit = {
       correctAnswer: "會",
       options: ["會", "了", "過", "要"],
       optionsHint: ["huì", "le", "guò", "yào"],
-      optionsReading: ["ㄏㄨㄟˋ", "ㄌㄜ", "ㄍㄨㄛˋ", "ㄧㄠˋ"],
+      optionsReading: ["ㄏㄨㄟˋ", "˙ㄌㄜ", "ㄍㄨㄛˋ", "ㄧㄠˋ"],
       hint: "Quel mot exprime le futur probable ?",
     },
     {

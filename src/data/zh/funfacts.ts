@@ -54,7 +54,7 @@ export const funFacts: FunFact[] = [
     title: "Ximending, le Shibuya de Taipei",
     text: "Le quartier de Ximending est le centre de la mode et de la culture jeune à Taipei. Fondé durant l'occupation japonaise, c'est le premier quartier piéton de Taïwan.",
     native: "西門町",
-    romanization: "Xīméntīng",
+    romanization: "Xīméndīng",
     category: "taipei",
   },
   {

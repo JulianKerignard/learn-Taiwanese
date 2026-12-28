@@ -61,7 +61,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan a l'un des meilleurs réseaux de transport public d'Asie :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Trois règles :\n1. Le paiement varie : certains bus, on paie en montant (上車付費), d'autres en descendant (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demande au chauffeur 上車刷嗎？(je bipe en montant ?). Le plus simple : bipe ton EasyCard en montant et en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuie sur le bouton rouge 下車鈴 (sonnette de descente) avant ton arrêt. Les arrêts sont annoncés en mandarin, taïwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut lever la main quand tu le vois arriver. Ce n'est pas comme en France. Si tu ne fais pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1,25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais : montre l'adresse en caractères sur ton téléphone. Uber existe aussi (叫Uber). LINE Taxi est très populaire (intégré à l'app LINE). Appelle le chauffeur 師傅 (shīfu, « maître ») : c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taïwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1 490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réserve sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert toute l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prends le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
+            "Taïwan a l'un des meilleurs réseaux de transport public d'Asie :\n\n**捷運 MRT** (Métro) :\nDisponible à Taipei, Kaohsiung et Taoyuan (aéroport). Taipei est de loin le réseau le plus étendu avec 131 stations sur 6 lignes. Le MRT est climatisé à 26°C (parfait quand il fait 35°C dehors), propre (nettoyé plusieurs fois par jour), sûr (caméras partout), et ponctuel (trains toutes les 2-5 minutes en heure de pointe). Horaires : ~6h00 à minuit.\n\n**公車 Bus** :\nLe réseau de bus de Taipei est dense mais déroutant pour un étranger. Trois règles :\n1. Le paiement varie : certains bus, on paie en montant (上車付費), d'autres en descendant (下車付費). Un panneau lumineux dans le bus indique quand payer. En cas de doute, demande au chauffeur 上車刷嗎？(je bipe en montant ?). Le plus simple : bipe ton EasyCard en montant et en descendant, le système calculera automatiquement le bon montant.\n2. Pour demander l'arrêt : appuie sur le bouton rouge 下車鈴 (sonnette de descente) avant ton arrêt. Les arrêts sont annoncés en mandarin, taïwanais, hakka et anglais.\n3. Pour arrêter un bus : il faut lever la main quand tu le vois arriver. Ce n'est pas comme en France. Si tu ne fais pas signe, le chauffeur passe sans s'arrêter.\n\n**計程車 Taxi** :\nLes taxis sont jaunes et partout. Le compteur démarre à 70 NT$ (pour les 1,25 premiers km), puis 5 NT$ par 200m. Supplément de nuit (23h-6h) : +20 NT$. Pas de pourboire. Les chauffeurs ne parlent généralement pas anglais : montre l'adresse en caractères sur ton téléphone. Uber existe aussi (叫Uber). LINE Taxi est très populaire (intégré à l'app LINE). Appelle le chauffeur 師傅 (shīfù, « maître ») : c'est le terme respectueux standard.\n\n**高鐵 HSR (TGV taïwanais)** :\nLe High Speed Rail connecte Taipei à Kaohsiung (345 km) en 1h30 à 300 km/h. Technologie japonaise Shinkansen. Arrêts (12 gares) : Nangang → Taipei → Banqiao → Taoyuan → Hsinchu → Miaoli → Taichung → Changhua → Yunlin → Chiayi → Tainan → Zuoying (Kaohsiung). Billet Taipei-Kaohsiung : ~1 490 NT$ (standard), réductions early bird (早鳥票 zǎoniǎo piào) de 10% à 35% si réservé 5 à 28 jours à l'avance. Réserve sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi aux distributeurs automatiques dans les gares.\n\n**台鐵 Train régional** :\nPlus lent que le 高鐵 mais dessert toute l'île, y compris la côte est (Hualien, Taitung) que le HSR ne couvre pas. Trois types de trains : le 自強號 (Tze-Chiang Express, le plus rapide), le 莒光號 (Chu-Kuang Express, intermédiaire), et le 區間車 (train local, tous les arrêts). Pour les gorges de Taroko : prends le 自強號 vers Hualien (~2h30 de Taipei). Idéal aussi pour Jiufen, Pingxi, ou faire le tour de l'île.",
         },
         {
           type: "tip",
@@ -200,7 +200,7 @@ export const unit11: CourseUnit = {
       {
         speaker: "Toi",
         native: "請問，去台北一零一要坐哪一線？",
-        romanization: "qǐngwèn, qù Táiběi yī líng yī yào zuò nǎ yī xiàn?",
+        romanization: "qǐngwèn, qù Táiběi yī líng yī yào zuò nǎ yí xiàn?",
         french: "Excusez-moi, pour aller à Taipei 101, quelle ligne je prends ?",
       },
       {
@@ -218,16 +218,16 @@ export const unit11: CourseUnit = {
       {
         speaker: "Passant",
         native: "不用，直接到。三站就到了。",
-        romanization: "bùyòng, zhíjiē dào. sān zhàn jiù dào le.",
+        romanization: "búyòng, zhíjiē dào. sān zhàn jiù dào le.",
         french: "Non, c'est direct. Trois stations et tu y es.",
-        note: "不用 (bùyòng) = pas besoin. 直接 (zhíjiē) = directement.",
+        note: "不用 (búyòng) = pas besoin. 直接 (zhíjiē) = directement.",
       },
       {
         speaker: "Toi",
         native: "謝謝！（後來坐計程車）師傅，我要去西門町。",
-        romanization: "xièxiè! (hòulái zuò jìchéngchē) shīfu, wǒ yào qù Xīméndīng.",
+        romanization: "xièxiè! (hòulái zuò jìchéngchē) shīfù, wǒ yào qù Xīméndīng.",
         french: "Merci ! (plus tard, dans un taxi) Monsieur, je veux aller à Ximending.",
-        note: "師傅 (shīfu) est le terme respectueux pour s'adresser à un chauffeur de taxi.",
+        note: "師傅 (shīfù) est le terme respectueux pour s'adresser à un chauffeur de taxi.",
       },
       {
         speaker: "Chauffeur",

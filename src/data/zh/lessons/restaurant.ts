@@ -423,7 +423,7 @@ const restaurantLesson: Lesson = {
     {
       native: "請問，有素食的嗎？",
       romanization: "Qǐngwèn, yǒu sùshí de ma?",
-      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄧㄡˇ ㄙㄨˋ ㄕˊ ㄉㄜ˙ ㄇㄚ˙",
+      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄧㄡˇ ㄙㄨˋ ㄕˊ ˙ㄉㄜ ˙ㄇㄚ",
       french: "Avez-vous des plats végétariens ?",
       english: "Do you have vegetarian options?",
       context:
@@ -468,7 +468,7 @@ const restaurantLesson: Lesson = {
     {
       native: "可以用信用卡嗎？",
       romanization: "Kěyǐ yòng xìnyòngkǎ ma?",
-      reading: "ㄎㄜˇ ㄧˇ ㄩㄥˋ ㄒㄧㄣˋ ㄩㄥˋ ㄎㄚˇ ㄇㄚ˙",
+      reading: "ㄎㄜˇ ㄧˇ ㄩㄥˋ ㄒㄧㄣˋ ㄩㄥˋ ㄎㄚˇ ˙ㄇㄚ",
       french: "Puis-je payer par carte de crédit ?",
       english: "Can I pay by credit card?",
       context:

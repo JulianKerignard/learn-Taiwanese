@@ -44,9 +44,9 @@ export const unit54: CourseUnit = {
         {
           type: "example",
           native: "行李太多了，怎麼辦？",
-          romanization: "xíngli tài duō le, zěnme bàn?",
+          romanization: "xínglǐ tài duō le, zěnme bàn?",
           translation: "Il y a trop de bagages, comment faire ?",
-          content: "行李 (xíngli) = bagages. 太...了 = trop. 怎麼辦 = que faire ?",
+          content: "行李 (xínglǐ) = bagages. 太...了 = trop. 怎麼辦 = que faire ?",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit54: CourseUnit = {
         {
           type: "example",
           native: "我要訂房，兩個晚上。",
-          romanization: "wǒ yào dìngfáng, liǎng gè wǎnshàng.",
+          romanization: "wǒ yào dìngfáng, liǎng ge wǎnshàng.",
           translation: "Je voudrais réserver une chambre, pour deux nuits.",
           content: "訂房 (dìngfáng) = réserver une chambre (訂 = réserver, 房 = chambre).",
         },
@@ -107,7 +107,7 @@ export const unit54: CourseUnit = {
         {
           type: "example",
           native: "從台北到花蓮坐火車要兩個小時。",
-          romanization: "cóng Táiběi dào Huālián zuò huǒchē yào liǎng gè xiǎoshí.",
+          romanization: "cóng Táiběi dào Huālián zuò huǒchē yào liǎng ge xiǎoshí.",
           translation: "De Taipei à Hualien en train, il faut deux heures.",
           content: "從...到... + moyen de transport + 要 + durée. Structure complète pour décrire un trajet.",
         },
@@ -133,7 +133,7 @@ export const unit54: CourseUnit = {
         {
           type: "example",
           native: "坐高鐵只要一個半小時。",
-          romanization: "zuò gāotiě zhǐ yào yí gè bàn xiǎoshí.",
+          romanization: "zuò gāotiě zhǐ yào yí ge bàn xiǎoshí.",
           translation: "En train à grande vitesse, il ne faut qu'une heure et demie.",
           content: "只要 = il ne faut que. 一個半小時 = une heure et demie. 高鐵 = TGV taïwanais.",
         },
@@ -213,7 +213,7 @@ export const unit54: CourseUnit = {
       {
         speaker: "你",
         native: "坐火車大概要兩個小時。我已經買好機票...不對，火車票了！",
-        romanization: "zuò huǒchē dàgài yào liǎng gè xiǎoshí. wǒ yǐjīng mǎi hǎo jīpiào... búduì, huǒchē piào le!",
+        romanization: "zuò huǒchē dàgài yào liǎng ge xiǎoshí. wǒ yǐjīng mǎi hǎo jīpiào... búduì, huǒchē piào le!",
         french: "En train ça prend environ deux heures. J'ai déjà acheté les billets d'av... non, les billets de train !",
       },
       {
@@ -233,7 +233,7 @@ export const unit54: CourseUnit = {
       {
         speaker: "小明",
         native: "我想去太魯閣看風景，還想去夜市吃東西。",
-        romanization: "wǒ xiǎng qù Tàilǔgé kàn fēngjǐng, hái xiǎng qù yèshì chī dōngxi.",
+        romanization: "wǒ xiǎng qù Tàilǔgé kàn fēngjǐng, hái xiǎng qù yèshì chī dōngxī.",
         french: "Je veux aller voir les paysages à Taroko, et aussi aller au marché de nuit manger.",
       },
       {
@@ -246,7 +246,7 @@ export const unit54: CourseUnit = {
       {
         speaker: "小明",
         native: "好，我也要買一些紀念品回來送朋友。出發吧！",
-        romanization: "hǎo, wǒ yě yào mǎi yìxiē jìniànpǐn huílái sòng péngyou. chūfā ba!",
+        romanization: "hǎo, wǒ yě yào mǎi yìxiē jìniànpǐn huílái sòng péngyǒu. chūfā ba!",
         french: "D'accord, je veux aussi acheter des souvenirs à ramener pour les offrir aux amis. En route !",
         note: "紀念品 = souvenirs. 回來 = revenir, ramener. 出發 = partir.",
       },
@@ -300,13 +300,13 @@ export const unit54: CourseUnit = {
     },
     {
       term: "行李",
-      romanization: "xíngli",
+      romanization: "xínglǐ",
       reading: "ㄒㄧㄥˊ ㄌㄧˇ",
       french: "Bagages",
       english: "Luggage",
       example: {
         sentence: "你的行李在哪裡？",
-        romanization: "nǐ de xíngli zài nǎlǐ?",
+        romanization: "nǐ de xínglǐ zài nǎlǐ?",
         translation: "Où sont tes bagages ?",
       },
     },
@@ -426,7 +426,7 @@ export const unit54: CourseUnit = {
       english: "To depart, to set off",
       example: {
         sentence: "我們明天早上八點出發。",
-        romanization: "wǒmen míngtiān zǎoshang bā diǎn chūfā.",
+        romanization: "wǒmen míngtiān zǎoshàng bā diǎn chūfā.",
         translation: "On part demain matin à huit heures.",
       },
     },
@@ -519,7 +519,7 @@ export const unit54: CourseUnit = {
       correctAnswer: "先吃早餐，再出發",
       options: ["先吃早餐，再出發", "再吃早餐，先出發", "從早餐到出發", "吃早餐以後出發了"],
       optionsHint: ["xiān chī zǎocān, zài chūfā", "zài chī zǎocān, xiān chūfā", "cóng zǎocān dào chūfā", "chī zǎocān yǐhòu chūfā le"],
-      optionsReading: ["ㄒㄧㄢ ㄔ ㄗㄠˇ ㄘㄢ ㄗㄞˋ ㄔㄨ ㄈㄚ", "ㄗㄞˋ ㄔ ㄗㄠˇ ㄘㄢ ㄒㄧㄢ ㄔㄨ ㄈㄚ", "ㄘㄨㄥˊ ㄗㄠˇ ㄘㄢ ㄉㄠˋ ㄔㄨ ㄈㄚ", "ㄔ ㄗㄠˇ ㄘㄢ ㄧˇ ㄏㄡˋ ㄔㄨ ㄈㄚ ㄌㄜ˙"],
+      optionsReading: ["ㄒㄧㄢ ㄔ ㄗㄠˇ ㄘㄢ ㄗㄞˋ ㄔㄨ ㄈㄚ", "ㄗㄞˋ ㄔ ㄗㄠˇ ㄘㄢ ㄒㄧㄢ ㄔㄨ ㄈㄚ", "ㄘㄨㄥˊ ㄗㄠˇ ㄘㄢ ㄉㄠˋ ㄔㄨ ㄈㄚ", "ㄔ ㄗㄠˇ ㄘㄢ ㄧˇ ㄏㄡˋ ㄔㄨ ㄈㄚ ˙ㄌㄜ"],
     },
     {
       id: "unit-54-ex8",

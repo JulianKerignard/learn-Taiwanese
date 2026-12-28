@@ -235,11 +235,11 @@ export const unit31: CourseUnit = {
         },
         {
           type: "example",
-          native: "ㄒㄧㄝˋ ˙ㄒㄧㄝ",
-          romanization: "xièxie",
-          translation: "Merci",
+          native: "ㄅㄚˋ ˙ㄅㄚ",
+          romanization: "bàba",
+          translation: "Papa",
           content:
-            "ㄒ(x) + ㄧ(i) + ㄝ(e) + ˋ(ton 4) = xiè. ˙(ton léger) + ㄒ(x) + ㄧ(i) + ㄝ(e) = xie (neutre). Le point du ton léger se place **avant** la syllabe.",
+            "ㄅ(b) + ㄚ(a) + ˋ(ton 4) = bà. ˙(ton léger) + ㄅ(b) + ㄚ(a) = ba (neutre). Le point du ton léger se place **avant** la syllabe.",
         },
         {
           type: "example",
@@ -570,13 +570,13 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex5",
       type: "translate",
-      question: "Convertis en pinyin : ㄒㄧㄝˋ ˙ㄒㄧㄝ",
-      correctAnswer: "xiè xie (merci)",
+      question: "Convertis en pinyin : ㄅㄚˋ ˙ㄅㄚ",
+      correctAnswer: "bà ba (papa)",
       options: [
-        "xiè xie (merci)",
-        "xié xie (merci)",
-        "xiē xiē (merci)",
-        "xìe xie (merci)",
+        "bà ba (papa)",
+        "bá ba (papa)",
+        "bā bā (papa)",
+        "bǎ ba (papa)",
       ],
     },
     {

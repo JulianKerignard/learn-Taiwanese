@@ -214,7 +214,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "**Acheter.** Au marché : 我要這個 (wǒ yào zhè ge, je veux ceci). Le prix : 多少錢？(duōshǎo qián?). Un sac : 有袋子嗎？(yǒu dàizi ma?). Trop cher : 太貴了 (tài guì le). Négocier : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? « petit rabais ? »). Conclure : 好，我要 (hǎo, wǒ yào : ok, je prends).",
+            "**Acheter.** Au marché : 我要這個 (wǒ yào zhè ge, je veux ceci). Le prix : 多少錢？(duōshǎo qián?). Un sac : 有袋子嗎？(yǒu dàizi ma?). Trop cher : 太貴了 (tài guì le). Négocier : 可以便宜一點嗎？(kěyǐ piányí yìdiǎn ma? « petit rabais ? »). Conclure : 好，我要 (hǎo, wǒ yào : ok, je prends).",
         },
         {
           type: "example",
@@ -367,7 +367,7 @@ export const unit41: CourseUnit = {
       {
         speaker: "小林",
         native: "早上六點，可以嗎？",
-        romanization: "zǎoshang liù diǎn, kěyǐ ma?",
+        romanization: "zǎoshàng liù diǎn, kěyǐ ma?",
         french: "Six heures du matin, ça te va ?",
       },
       {
@@ -391,7 +391,7 @@ export const unit41: CourseUnit = {
     {
       term: "好的",
       romanization: "hǎo de",
-      reading: "ㄏㄠˇ ㄉㄜ˙",
+      reading: "ㄏㄠˇ ˙ㄉㄜ",
       french: "D'accord, OK",
       english: "Okay, alright",
       example: {
@@ -403,7 +403,7 @@ export const unit41: CourseUnit = {
     {
       term: "對啊",
       romanization: "duì a",
-      reading: "ㄉㄨㄟˋ ㄚ",
+      reading: "ㄉㄨㄟˋ ˙ㄚ",
       french: "Oui, exactement !",
       english: "Yes, exactly!",
       example: {
@@ -415,7 +415,7 @@ export const unit41: CourseUnit = {
     {
       term: "真的嗎",
       romanization: "zhēn de ma",
-      reading: "ㄓㄣ ㄉㄜ˙ ㄇㄚ",
+      reading: "ㄓㄣ ˙ㄉㄜ ˙ㄇㄚ",
       french: "C'est vrai ? Sérieux ?",
       english: "Really?!",
       example: {
@@ -427,7 +427,7 @@ export const unit41: CourseUnit = {
     {
       term: "是嗎",
       romanization: "shì ma",
-      reading: "ㄕˋ ㄇㄚ",
+      reading: "ㄕˋ ˙ㄇㄚ",
       french: "Ah bon ?",
       english: "Is that so?",
       example: {
@@ -451,7 +451,7 @@ export const unit41: CourseUnit = {
     {
       term: "好啊",
       romanization: "hǎo a",
-      reading: "ㄏㄠˇ ㄚ",
+      reading: "ㄏㄠˇ ˙ㄚ",
       french: "Ouais OK !",
       english: "Yeah sure!",
       example: {
@@ -468,14 +468,14 @@ export const unit41: CourseUnit = {
       english: "No need",
       example: {
         sentence: "不用了，謝謝。",
-        romanization: "bú yòng le, xièxie.",
+        romanization: "bú yòng le, xièxiè.",
         translation: "Non merci, pas besoin.",
       },
     },
     {
       term: "我知道了",
       romanization: "wǒ zhīdào le",
-      reading: "ㄨㄛˇ ㄓ ㄉㄠˋ ㄌㄜ˙",
+      reading: "ㄨㄛˇ ㄓ ㄉㄠˋ ˙ㄌㄜ",
       french: "J'ai compris, OK",
       english: "I got it, understood",
       example: {
@@ -511,7 +511,7 @@ export const unit41: CourseUnit = {
     {
       term: "算了",
       romanization: "suàn le",
-      reading: "ㄙㄨㄢˋ ㄌㄜ˙",
+      reading: "ㄙㄨㄢˋ ˙ㄌㄜ",
       french: "Laisse tomber, tant pis",
       english: "Forget it, never mind",
       example: {
@@ -523,7 +523,7 @@ export const unit41: CourseUnit = {
     {
       term: "怎麼辦",
       romanization: "zěnme bàn",
-      reading: "ㄗㄣˇ ㄇㄜ˙ ㄅㄢˋ",
+      reading: "ㄗㄣˇ ˙ㄇㄜ ㄅㄢˋ",
       french: "Comment on fait ?",
       english: "What should we do?",
       example: {
@@ -583,7 +583,7 @@ export const unit41: CourseUnit = {
     {
       term: "可以說慢一點嗎",
       romanization: "kěyǐ shuō màn yìdiǎn ma",
-      reading: "ㄎㄜˇ ㄧˇ ㄕㄨㄛ ㄇㄢˋ ㄧˋ ㄉㄧㄢˇ ㄇㄚ",
+      reading: "ㄎㄜˇ ㄧˇ ㄕㄨㄛ ㄇㄢˋ ㄧˋ ㄉㄧㄢˇ ˙ㄇㄚ",
       french: "Tu peux parler plus lentement ?",
       english: "Can you speak more slowly?",
       example: {
@@ -595,7 +595,7 @@ export const unit41: CourseUnit = {
     {
       term: "這個怎麼說",
       romanization: "zhège zěnme shuō",
-      reading: "ㄓㄜˋ ㄍㄜ˙ ㄗㄣˇ ㄇㄜ˙ ㄕㄨㄛ",
+      reading: "ㄓㄜˋ ˙ㄍㄜ ㄗㄣˇ ˙ㄇㄜ ㄕㄨㄛ",
       french: "Comment on dit ça ?",
       english: "How do you say this?",
       example: {

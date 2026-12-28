@@ -301,7 +301,7 @@ const housingLesson: Lesson = {
     {
       term: "鑰匙",
       romanization: "yàoshi",
-      reading: "ㄧㄠˋ ㄕ˙",
+      reading: "ㄧㄠˋ ˙ㄕ",
       french: "Clé",
       english: "Key",
       example: {
@@ -339,7 +339,7 @@ const housingLesson: Lesson = {
     {
       native: "請問，這間套房還有嗎？",
       romanization: "Qǐngwèn, zhè jiān tàofáng hái yǒu ma?",
-      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ㄐㄧㄢ ㄊㄠˋ ㄈㄤˊ ㄏㄞˊ ㄧㄡˇ ㄇㄚ˙",
+      reading: "ㄑㄧㄥˇ ㄨㄣˋ ㄓㄜˋ ㄐㄧㄢ ㄊㄠˋ ㄈㄤˊ ㄏㄞˊ ㄧㄡˇ ˙ㄇㄚ",
       french: "Excusez-moi, ce studio est-il encore disponible ?",
       english: "Excuse me, is this studio still available?",
       context: "Pour contacter un propriétaire sur 591.com.tw.",
@@ -347,14 +347,14 @@ const housingLesson: Lesson = {
     {
       native: "房租一個月多少錢？",
       romanization: "Fángzū yí ge yuè duōshǎo qián?",
-      reading: "ㄈㄤˊ ㄗㄨ ㄧˊ ㄍㄜˋ ㄩㄝˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
+      reading: "ㄈㄤˊ ㄗㄨ ㄧˊ ˙ㄍㄜ ㄩㄝˋ ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
       french: "Combien coûte le loyer par mois ?",
       english: "How much is the monthly rent?",
     },
     {
       native: "包含水電費嗎？",
       romanization: "Bāohán shuǐdiàn fèi ma?",
-      reading: "ㄅㄠ ㄏㄢˊ ㄕㄨㄟˇ ㄉㄧㄢˋ ㄈㄟˋ ㄇㄚ˙",
+      reading: "ㄅㄠ ㄏㄢˊ ㄕㄨㄟˇ ㄉㄧㄢˋ ㄈㄟˋ ˙ㄇㄚ",
       french: "Les charges eau et électricité sont-elles incluses ?",
       english: "Are water and electricity included?",
       context: "À demander avant de signer.",
@@ -362,14 +362,14 @@ const housingLesson: Lesson = {
     {
       native: "我可以去看房子嗎？",
       romanization: "Wǒ kěyǐ qù kàn fángzi ma?",
-      reading: "ㄨㄛˇ ㄎㄜˇ ㄧˇ ㄑㄩˋ ㄎㄢˋ ㄈㄤˊ ㄗ˙ ㄇㄚ˙",
+      reading: "ㄨㄛˇ ㄎㄜˇ ㄧˇ ㄑㄩˋ ㄎㄢˋ ㄈㄤˊ ˙ㄗ ˙ㄇㄚ",
       french: "Est-ce que je peux visiter l'appartement ?",
       english: "Can I go see the apartment?",
     },
     {
       native: "冷氣壞了，可以修嗎？",
       romanization: "Lěngqì huài le, kěyǐ xiū ma?",
-      reading: "ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ㄌㄜ˙ ㄎㄜˇ ㄧˇ ㄒㄧㄡ ㄇㄚ˙",
+      reading: "ㄌㄥˇ ㄑㄧˋ ㄏㄨㄞˋ ˙ㄌㄜ ㄎㄜˇ ㄧˇ ㄒㄧㄡ ˙ㄇㄚ",
       french: "La clim est cassée, on peut la réparer ?",
       english: "The AC is broken, can it be fixed?",
       context: "Message type à envoyer par LINE au 房東.",
@@ -385,14 +385,14 @@ const housingLesson: Lesson = {
     {
       native: "我下個月要搬家。",
       romanization: "Wǒ xià ge yuè yào bānjiā.",
-      reading: "ㄨㄛˇ ㄒㄧㄚˋ ㄍㄜˋ ㄩㄝˋ ㄧㄠˋ ㄅㄢ ㄐㄧㄚ",
+      reading: "ㄨㄛˇ ㄒㄧㄚˋ ˙ㄍㄜ ㄩㄝˋ ㄧㄠˋ ㄅㄢ ㄐㄧㄚ",
       french: "Je déménage le mois prochain.",
       english: "I'm moving next month.",
     },
     {
       native: "可以養寵物嗎？",
       romanization: "Kěyǐ yǎng chǒngwù ma?",
-      reading: "ㄎㄜˇ ㄧˇ ㄧㄤˇ ㄔㄨㄥˇ ㄨˋ ㄇㄚ˙",
+      reading: "ㄎㄜˇ ㄧˇ ㄧㄤˇ ㄔㄨㄥˇ ㄨˋ ˙ㄇㄚ",
       french: "Est-ce qu'on peut avoir des animaux ?",
       english: "Are pets allowed?",
     },

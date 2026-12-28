@@ -366,7 +366,7 @@ export const unit77: CourseUnit = {
       correctAnswer: "正在...呢",
       options: ["正在...呢", "已經...了", "快要...了", "剛...了"],
       optionsHint: ["zhèngzài...ne", "yǐjīng...le", "kuài yào...le", "gāng...le"],
-      optionsReading: ["ㄓㄥˋ ㄗㄞˋ...ㄋㄜ", "ㄧˇ ㄐㄧㄥ...ㄌㄜ", "ㄎㄨㄞˋ ㄧㄠˋ...ㄌㄜ", "ㄍㄤ...ㄌㄜ"],
+      optionsReading: ["ㄓㄥˋ ㄗㄞˋ...˙ㄋㄜ", "ㄧˇ ㄐㄧㄥ...˙ㄌㄜ", "ㄎㄨㄞˋ ㄧㄠˋ...˙ㄌㄜ", "ㄍㄤ...˙ㄌㄜ"],
       hint: "Action en cours au moment où on parle.",
     },
     {
@@ -390,7 +390,7 @@ export const unit77: CourseUnit = {
         "un ㄌㄜ = fini, deux ㄌㄜ = continue",
         "meme sens",
         "passe vs futur",
-        "court vs long",
+        "court vs ˙ㄌㄨㄥ",
       ],
     },
     {
@@ -411,10 +411,10 @@ export const unit77: CourseUnit = {
         "yǐjīng xiàyǔ le.",
       ],
       optionsReading: [
-        "ㄎㄨㄞˋ ㄧㄠˋ ㄒㄧㄚˋ ㄩˇ ㄌㄜ。",
-        "ㄍㄤ ㄒㄧㄚˋ ㄩˇ ㄌㄜ。",
-        "ㄓㄥˋ ㄗㄞˋ ㄒㄧㄚˋ ㄩˇ ㄌㄜ。",
-        "ㄧˇ ㄐㄧㄥ ㄒㄧㄚˋ ㄩˇ ㄌㄜ。",
+        "ㄎㄨㄞˋ ㄧㄠˋ ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ。",
+        "ㄍㄤ ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ。",
+        "ㄓㄥˋ ㄗㄞˋ ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ。",
+        "ㄧˇ ㄐㄧㄥ ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ。",
       ],
     },
     {
@@ -445,10 +445,10 @@ export const unit77: CourseUnit = {
         "wǒ zhù Táiwān liǎng nián le.",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄌㄜ ㄌㄧㄤˇ ㄋㄧㄢˊ ㄌㄜ。",
-        "ㄨㄛˇ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄌㄜ ㄌㄧㄤˇ ㄋㄧㄢˊ。",
+        "ㄨㄛˇ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄓㄨˋ ˙ㄌㄜ ㄌㄧㄤˇ ㄋㄧㄢˊ ˙ㄌㄜ。",
+        "ㄨㄛˇ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄓㄨˋ ˙ㄌㄜ ㄌㄧㄤˇ ㄋㄧㄢˊ。",
         "ㄨㄛˇ ㄗㄞˋ ㄊㄞˊ ㄨㄢ ㄓㄨˋ ㄌㄧㄤˇ ㄋㄧㄢˊ。",
-        "ㄨㄛˇ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ㄌㄧㄤˇ ㄋㄧㄢˊ ㄌㄜ。",
+        "ㄨㄛˇ ㄓㄨˋ ㄊㄞˊ ㄨㄢ ㄌㄧㄤˇ ㄋㄧㄢˊ ˙ㄌㄜ。",
       ],
     },
     {
@@ -471,7 +471,7 @@ export const unit77: CourseUnit = {
       optionsReading: [
         "ㄍㄤ = instant, ㄍㄤ ㄘㄞˊ = tout a l'heure",
         "synonymes",
-        "ㄍㄤ formel, ㄍㄤ ㄘㄞˊ familier",
+        "ㄍㄤ formel， ㄍㄤ ㄘㄞˊ familier",
         "ㄍㄤ ㄘㄞˊ = instant, ㄍㄤ = tout a l'heure",
       ],
     },
@@ -503,10 +503,10 @@ export const unit77: CourseUnit = {
         "nǐ kuài yào lái le!",
       ],
       optionsReading: [
-        "ㄋㄧˇ ㄓㄨㄥ ㄩˊ ㄌㄞˊ ㄌㄜ！",
-        "ㄋㄧˇ ㄧˇ ㄐㄧㄥ ㄌㄞˊ ㄌㄜ！",
-        "ㄋㄧˇ ㄍㄤ ㄌㄞˊ ㄌㄜ！",
-        "ㄋㄧˇ ㄎㄨㄞˋ ㄧㄠˋ ㄌㄞˊ ㄌㄜ！",
+        "ㄋㄧˇ ㄓㄨㄥ ㄩˊ ㄌㄞˊ ˙ㄌㄜ！",
+        "ㄋㄧˇ ㄧˇ ㄐㄧㄥ ㄌㄞˊ ˙ㄌㄜ！",
+        "ㄋㄧˇ ㄍㄤ ㄌㄞˊ ˙ㄌㄜ！",
+        "ㄋㄧˇ ㄎㄨㄞˋ ㄧㄠˋ ㄌㄞˊ ˙ㄌㄜ！",
       ],
     },
   ],

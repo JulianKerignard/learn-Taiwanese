@@ -28,7 +28,7 @@ export const unit71: CourseUnit = {
         {
           type: "example",
           native: "A: 你好，請問捷運站怎麼走？B: 往前走，到紅綠燈左轉，大概五分鐘就到了。A: 謝謝！",
-          romanization: "A: nǐ hǎo, qǐngwèn jiéyùn zhàn zěnme zǒu? B: wǎng qián zǒu, dào hónglǜdēng zuǒ zhuǎn, dàgài wǔ fēnzhōng jiù dào le. A: xièxie!",
+          romanization: "A: nǐ hǎo, qǐngwèn jiéyùn zhàn zěnme zǒu? B: wǎng qián zǒu, dào hónglǜdēng zuǒ zhuǎn, dàgài wǔ fēnzhōng jiù dào le. A: xièxiè!",
           translation:
             "A: Bonjour, comment aller à la station de métro ? B: Allez tout droit, tournez à gauche au feu rouge, c'est à environ 5 minutes. A: Merci !",
           content:
@@ -37,7 +37,7 @@ export const unit71: CourseUnit = {
         {
           type: "example",
           native: "A: 明天天氣怎麼樣？B: 明天會下雨，你要帶雨傘。A: 好，謝謝你告訴我。",
-          romanization: "A: míngtiān tiānqì zěnmeyàng? B: míngtiān huì xiàyǔ, nǐ yào dài yǔsǎn. A: hǎo, xièxie nǐ gàosù wǒ.",
+          romanization: "A: míngtiān tiānqì zěnmeyàng? B: míngtiān huì xiàyǔ, nǐ yào dài yǔsǎn. A: hǎo, xièxiè nǐ gàosù wǒ.",
           translation:
             "A: Quel temps fera-t-il demain ? B: Il pleuvra demain, tu devrais prendre un parapluie. A: D'accord, merci de me le dire.",
           content:
@@ -284,7 +284,7 @@ export const unit71: CourseUnit = {
         "ㄏㄞˊ ㄕˋ",
         "ㄏㄨㄛˋ ㄓㄜˇ",
         "ㄏㄜˊ",
-        "ㄇㄚ˙",
+        "˙ㄇㄚ",
       ],
       hint: "Pour proposer un choix dans une question (A ou B ?), on utilise ce mot.",
     },
@@ -338,10 +338,10 @@ export const unit71: CourseUnit = {
         "明天早上八點，你去學校前面，好不好？",
       ],
       optionsHint: [
-        "míngtiān zǎoshang bā diǎn, wǒmen zài xuéxiào qiánmiàn jiànmiàn, hǎo bù hǎo?",
+        "míngtiān zǎoshàng bā diǎn, wǒmen zài xuéxiào qiánmiàn jiànmiàn, hǎo bù hǎo?",
         "míngtiān xiàwǔ bā diǎn, wǒmen zài xuéxiào lǐmiàn jiànmiàn, hǎo ma?",
-        "jīntiān zǎoshang bā diǎn, wǒmen zài xuéxiào pángbiān jiànmiàn, hǎo bù hǎo?",
-        "míngtiān zǎoshang bā diǎn, nǐ qù xuéxiào qiánmiàn, hǎo bù hǎo?",
+        "jīntiān zǎoshàng bā diǎn, wǒmen zài xuéxiào pángbiān jiànmiàn, hǎo bù hǎo?",
+        "míngtiān zǎoshàng bā diǎn, nǐ qù xuéxiào qiánmiàn, hǎo bù hǎo?",
       ],
     },
 
@@ -357,7 +357,7 @@ export const unit71: CourseUnit = {
         "ㄧㄣ ㄨㄟˋ",
         "ㄒㄧㄚˋ ㄩˇ",
         "ㄙㄨㄛˇ ㄧˇ",
-        "ㄨㄛˇ ㄇㄣ˙",
+        "ㄨㄛˇ ˙ㄇㄣ",
         "ㄅㄨˊ ㄑㄩˋ",
         "ㄍㄨㄥ ㄩㄢˊ",
       ],
@@ -373,7 +373,7 @@ export const unit71: CourseUnit = {
       optionsReading: [
         "ㄇㄧㄥˊ ㄊㄧㄢ",
         "ㄅㄚ ㄉㄧㄢˇ",
-        "ㄨㄛˇ ㄇㄣ˙",
+        "ㄨㄛˇ ˙ㄇㄣ",
         "ㄗㄞˋ",
         "ㄒㄩㄝˊ ㄒㄧㄠˋ",
         "ㄑㄧㄢˊ ㄇㄧㄢˋ",

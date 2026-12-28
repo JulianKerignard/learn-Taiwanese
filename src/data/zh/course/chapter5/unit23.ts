@@ -112,7 +112,7 @@ export const unit23: CourseUnit = {
         {
           type: "example",
           native: "您好，附件是這次的報告。謝謝，祝好。",
-          romanization: "nín hǎo, fùjiàn shì zhè cì de bàogào. xièxie, zhù hǎo.",
+          romanization: "nín hǎo, fùjiàn shì zhè cì de bàogào. xièxiè, zhù hǎo.",
           translation:
             "Bonjour, ci-joint le rapport de cette fois. Merci, cordialement.",
           content: "附件 = pièce jointe. 祝好 = cordialement (litt. « je vous souhaite le meilleur »).",
@@ -382,7 +382,7 @@ export const unit23: CourseUnit = {
       english: "Should / ought to",
       example: {
         sentence: "你應該多休息。",
-        romanization: "nǐ yīnggāi duō xiūxi.",
+        romanization: "nǐ yīnggāi duō xiūxí.",
         translation: "Tu devrais te reposer davantage.",
       },
     },

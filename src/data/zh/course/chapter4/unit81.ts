@@ -31,10 +31,10 @@ export const unit81: CourseUnit = {
         {
           type: "example",
           native: "她長得很漂亮，頭髮很長。",
-          romanization: "tā zhǎng de hěn piàoliang, tóufa hěn cháng.",
+          romanization: "tā zhǎng de hěn piàoliang, tóufǎ hěn cháng.",
           translation: "Elle est très jolie, ses cheveux sont très longs.",
           content:
-            "頭髮 (tóufa) = cheveux. 長 (cháng) = long. 短 (duǎn) = court.",
+            "頭髮 (tóufǎ) = cheveux. 長 (cháng) = long. 短 (duǎn) = court.",
         },
         {
           type: "example",
@@ -71,15 +71,15 @@ export const unit81: CourseUnit = {
         {
           type: "text",
           content:
-            "Le vocabulaire des vêtements sert à faire des achats. Les mots de base : 衣服 (yīfu, vêtements en général), 褲子 (kùzi, pantalon), 裙子 (qúnzi, jupe), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau/casquette). Chaque catégorie a son propre classificateur : 件 (jiàn) pour les hauts, 條 (tiáo) pour les pantalons, 雙 (shuāng) pour les chaussures.",
+            "Le vocabulaire des vêtements sert à faire des achats. Les mots de base : 衣服 (yīfú, vêtements en général), 褲子 (kùzi, pantalon), 裙子 (qúnzi, jupe), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau/casquette). Chaque catégorie a son propre classificateur : 件 (jiàn) pour les hauts, 條 (tiáo) pour les pantalons, 雙 (shuāng) pour les chaussures.",
         },
         {
           type: "example",
           native: "我想買一件衣服。",
-          romanization: "wǒ xiǎng mǎi yí jiàn yīfu.",
+          romanization: "wǒ xiǎng mǎi yí jiàn yīfú.",
           translation: "Je voudrais acheter un vêtement.",
           content:
-            "件 (jiàn) = classificateur pour les hauts et vêtements. 衣服 (yīfu) = vêtement(s).",
+            "件 (jiàn) = classificateur pour les hauts et vêtements. 衣服 (yīfú) = vêtement(s).",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit81: CourseUnit = {
         {
           type: "example",
           native: "你穿紅色的衣服很好看！",
-          romanization: "nǐ chuān hóngsè de yīfu hěn hǎokàn!",
+          romanization: "nǐ chuān hóngsè de yīfú hěn hǎokàn!",
           translation: "Tu es très bien en rouge !",
           content:
             "穿 (chuān) = porter (vêtements). 紅色 = rouge. 好看 = joli/beau.",
@@ -113,7 +113,7 @@ export const unit81: CourseUnit = {
         {
           type: "example",
           native: "我喜歡藍色的帽子。",
-          romanization: "wǒ xǐhuan lánsè de màozi.",
+          romanization: "wǒ xǐhuān lánsè de màozi.",
           translation: "J'aime la casquette bleue.",
           content:
             "藍色 = bleu. 帽子 (màozi) = chapeau/casquette.",
@@ -145,7 +145,7 @@ export const unit81: CourseUnit = {
         {
           type: "example",
           native: "這件衣服很合適！",
-          romanization: "zhè jiàn yīfu hěn héshì!",
+          romanization: "zhè jiàn yīfú hěn héshì!",
           translation: "Ce vêtement me va très bien !",
           content:
             "合適 (héshì) = convenir, aller bien (pour les vêtements).",
@@ -174,7 +174,7 @@ export const unit81: CourseUnit = {
         {
           type: "tip",
           content:
-            "À 五分埔, si tu achètes plusieurs articles chez le même vendeur, tu peux demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányi ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne.",
+            "À 五分埔, si tu achètes plusieurs articles chez le même vendeur, tu peux demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányí ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne.",
         },
       ],
     },
@@ -187,7 +187,7 @@ export const unit81: CourseUnit = {
       {
         speaker: "你",
         native: "小玲，你覺得這件衣服怎麼樣？",
-        romanization: "Xiǎo Líng, nǐ juéde zhè jiàn yīfu zěnmeyàng?",
+        romanization: "Xiǎo Líng, nǐ juéde zhè jiàn yīfú zěnmeyàng?",
         french: "Xiao Ling, tu penses quoi de ce vêtement ?",
       },
       {
@@ -244,7 +244,7 @@ export const unit81: CourseUnit = {
       english: "Clothes",
       example: {
         sentence: "你今天穿的衣服很好看！",
-        romanization: "nǐ jīntiān chuān de yīfu hěn hǎokàn!",
+        romanization: "nǐ jīntiān chuān de yīfú hěn hǎokàn!",
         translation: "Les vêtements que tu portes aujourd'hui sont très jolis !",
       },
     },
@@ -352,7 +352,7 @@ export const unit81: CourseUnit = {
       english: "Long",
       example: {
         sentence: "她的頭髮很長。",
-        romanization: "tā de tóufa hěn cháng.",
+        romanization: "tā de tóufǎ hěn cháng.",
         translation: "Ses cheveux sont très longs.",
       },
     },
@@ -364,7 +364,7 @@ export const unit81: CourseUnit = {
       english: "Short (length)",
       example: {
         sentence: "我喜歡短頭髮。",
-        romanization: "wǒ xǐhuan duǎn tóufa.",
+        romanization: "wǒ xǐhuān duǎn tóufǎ.",
         translation: "J'aime les cheveux courts.",
       },
     },
@@ -376,7 +376,7 @@ export const unit81: CourseUnit = {
       english: "Color",
       example: {
         sentence: "你喜歡什麼顏色？",
-        romanization: "nǐ xǐhuan shénme yánsè?",
+        romanization: "nǐ xǐhuān shénme yánsè?",
         translation: "Tu aimes quelle couleur ?",
       },
     },
@@ -388,7 +388,7 @@ export const unit81: CourseUnit = {
       english: "Red",
       example: {
         sentence: "紅色是台灣人最喜歡的顏色。",
-        romanization: "hóngsè shì Táiwān rén zuì xǐhuan de yánsè.",
+        romanization: "hóngsè shì Táiwān rén zuì xǐhuān de yánsè.",
         translation: "Le rouge est la couleur préférée des Taïwanais.",
       },
     },
@@ -454,16 +454,16 @@ export const unit81: CourseUnit = {
         "試穿衣服可以我嗎？",
       ],
       optionsHint: [
-        "wǒ kěyǐ shìchuān zhè jiàn yīfu ma?",
-        "zhè jiàn yīfu kěyǐ chuān ma?",
-        "wǒ xiǎng mǎi zhè jiàn yīfu ma?",
-        "shìchuān yīfu kěyǐ wǒ ma?",
+        "wǒ kěyǐ shìchuān zhè jiàn yīfú ma?",
+        "zhè jiàn yīfú kěyǐ chuān ma?",
+        "wǒ xiǎng mǎi zhè jiàn yīfú ma?",
+        "shìchuān yīfú kěyǐ wǒ ma?",
       ],
       optionsReading: [
-        "ㄨㄛˇ ㄎㄜˇ ㄧˇ ㄕˋ ㄔㄨㄢ ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ㄇㄚ˙",
-        "ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ㄎㄜˇ ㄧˇ ㄔㄨㄢ ㄇㄚ˙",
-        "ㄨㄛˇ ㄒㄧㄤˇ ㄇㄞˇ ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ㄇㄚ˙",
-        "ㄕˋ ㄔㄨㄢ ㄧ ㄈㄨˊ ㄎㄜˇ ㄧˇ ㄨㄛˇ ㄇㄚ˙",
+        "ㄨㄛˇ ㄎㄜˇ ㄧˇ ㄕˋ ㄔㄨㄢ ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ˙ㄇㄚ",
+        "ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ㄎㄜˇ ㄧˇ ㄔㄨㄢ ˙ㄇㄚ",
+        "ㄨㄛˇ ㄒㄧㄤˇ ㄇㄞˇ ㄓㄜˋ ㄐㄧㄢˋ ㄧ ㄈㄨˊ ˙ㄇㄚ",
+        "ㄕˋ ㄔㄨㄢ ㄧ ㄈㄨˊ ㄎㄜˇ ㄧˇ ㄨㄛˇ ˙ㄇㄚ",
       ],
     },
     {
@@ -504,10 +504,10 @@ export const unit81: CourseUnit = {
         "yǒu méiyǒu kùzi tài xiǎo le?",
       ],
       optionsReading: [
-        "ㄓㄜˋ ㄊㄧㄠˊ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ㄌㄜ˙ ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄉㄚˋ ㄧˋ ㄉㄧㄢˇ ㄉㄜ˙",
-        "ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄉㄚˋ ㄌㄜ˙ ㄧㄡˇ ㄒㄧㄠˇ ㄧˋ ㄉㄧㄢˇ ㄉㄜ˙ ㄇㄚ˙",
-        "ㄨㄛˇ ㄒㄧㄤˇ ㄧㄠˋ ㄉㄚˋ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ㄌㄜ˙",
-        "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ㄌㄜ˙",
+        "ㄓㄜˋ ㄊㄧㄠˊ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ˙ㄌㄜ ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄉㄚˋ ㄧˋ ㄉㄧㄢˇ ˙ㄉㄜ",
+        "ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄉㄚˋ ˙ㄌㄜ ㄧㄡˇ ㄒㄧㄠˇ ㄧˋ ㄉㄧㄢˇ ˙ㄉㄜ ˙ㄇㄚ",
+        "ㄨㄛˇ ㄒㄧㄤˇ ㄧㄠˋ ㄉㄚˋ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ˙ㄌㄜ",
+        "ㄧㄡˇ ㄇㄟˊ ㄧㄡˇ ㄎㄨˋ ˙ㄗ ㄊㄞˋ ㄒㄧㄠˇ ˙ㄌㄜ",
       ],
     },
     {
