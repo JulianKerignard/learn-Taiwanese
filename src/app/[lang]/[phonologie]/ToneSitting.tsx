@@ -143,7 +143,14 @@ function Ask({
                   <span className="sr-only">{pairName(option.pair)}</span>
                 </DrawnChoice>
               ) : (
-                <Choice key={id} {...choice} lang={contentLang} aside={<AudioButton text={option.word.native} className="mr-2" />}>
+                <Choice
+                  key={id}
+                  {...choice}
+                  lang={contentLang}
+                  aside={<AudioButton text={option.word.native} className="mr-1 md:mr-2" />}
+                  // Word, mark and speaker hold on one line at 360 px.
+                  className="whitespace-nowrap max-md:*:data-choice:px-3"
+                >
                   {option.word.native}
                 </Choice>
               );
@@ -153,9 +160,10 @@ function Ask({
         </>
       }
     >
-      {/* Everything the answer brings has its place from the start: it moves nothing. */}
+      {/* The sound beside the melody, the reading and the meaning beside the word.
+          Everything the answer brings has its place from the start: it moves nothing. */}
       <div className="flex gap-4 md:gap-6">
-        <div className={cn("w-36 shrink-0", !byEar && "order-last")}>
+        <div className={cn("w-28 shrink-0 md:w-36", !byEar && "order-last")}>
           {byEar && <Listen text={word.native} rate={RATE} spelt={word.romanization} />}
           {answer && (
             <p className="mt-2 leading-snug">
@@ -181,7 +189,7 @@ function Missed({ answer: { question, picked }, pairs }: { answer: Answer<ToneQu
         <p>
           <Mixed>{word.french}</Mixed>
         </p>
-        <p className="mt-1 text-sm text-soft">
+        <p className="mt-1 text-sm text-pretty text-soft">
           {pairName(pair)}
           {chosen && `, et non ${pairName(chosen)}`}
         </p>

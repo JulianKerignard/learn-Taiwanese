@@ -145,8 +145,8 @@ function Ask({
       }
     >
       {/* Everything the answer brings has its place from the start: it moves nothing. */}
-      <div className="flex gap-4 md:gap-6">
-        <div className="w-36 shrink-0">
+      <div className="flex gap-4 max-md:min-h-38 md:gap-6">
+        <div className="shrink-0">
           <Listen text={word.term} spelt={spell(alone)} />
         </div>
         <div className="min-w-0 flex-1 [container-type:inline-size]">

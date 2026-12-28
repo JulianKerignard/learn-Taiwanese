@@ -100,9 +100,9 @@ export function Listen({ text, rate, spelt }: { text: string; rate?: number; spe
           say();
         }}
         aria-label="Réécouter le mot"
-        className="grid size-36 cursor-pointer place-items-center rounded-md bg-spot text-white transition-colors hover:bg-spot-ink"
+        className="grid size-28 cursor-pointer place-items-center rounded-md bg-spot text-white transition-colors hover:bg-spot-ink md:size-36"
       >
-        <Speaker playing={playing} className="size-16" />
+        <Speaker playing={playing} className="size-14 md:size-16" />
       </button>
       {/* Without sound the question cannot be answered: read what it would have said. */}
       {silent && (
