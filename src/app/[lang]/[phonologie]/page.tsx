@@ -48,7 +48,7 @@ export default async function PhonologyPage({
   const data = await phonologyData(language.code);
 
   return data.kind === "tones" ? (
-    <ToneContent tonePairs={data.tonePairs} sandhiRules={data.sandhiRules} />
+    <ToneContent lang={language.segment} tonePairs={data.tonePairs} sandhiRules={data.sandhiRules} />
   ) : (
     <PitchAccentContent accentGroups={data.accentGroups} minimalPairs={data.minimalPairs} />
   );

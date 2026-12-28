@@ -1,0 +1,179 @@
+"use client";
+
+/* What the listening exercises of both editions share: the run of questions,
+   the word that is heard, and the marked copy. */
+
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { Speaker } from "@/components/AudioButton";
+import PageHead from "@/components/PageHead";
+import { Thumb } from "@/components/Question";
+import { ScoreMark, TopMark } from "@/components/RedPen";
+import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import { speak } from "@/lib/tts";
+
+export interface Answer<Q> {
+  question: Q;
+  picked: string;
+  right: boolean;
+}
+
+/** `draw` makes the questions, at random: mount what calls this in the browser only. */
+export function useSitting<Q>(draw: () => Q[]) {
+  const [questions, setQuestions] = useState(draw);
+  const [answers, setAnswers] = useState<Answer<Q>[]>([]);
+  const [index, setIndex] = useState(0);
+  const answer: Answer<Q> | undefined = answers[index];
+
+  return {
+    index,
+    total: questions.length,
+    /** Undefined once the last answer has been read: time for the copy. */
+    question: questions[index] as Q | undefined,
+    upcoming: questions[index + 1] as Q | undefined,
+    answer,
+    answers,
+    pick(picked: string, right: boolean) {
+      if (!answer) setAnswers([...answers, { question: questions[index], picked, right }]);
+    },
+    next: () => setIndex(index + 1),
+    again() {
+      setQuestions(draw());
+      setAnswers([]);
+      setIndex(0);
+    },
+  };
+}
+
+/** One question, keyed by its number: it takes the focus as it appears, and Space says the word again. */
+export function Stage({ children }: { children: ReactNode }) {
+  const stage = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    stage.current?.focus({ preventScroll: true });
+  }, []);
+
+  function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.target !== event.currentTarget || (event.key !== " " && event.key !== "Enter")) return;
+    event.preventDefault();
+    event.currentTarget.querySelector<HTMLButtonElement>("[data-reveal]")?.click();
+  }
+
+  return (
+    <div ref={stage} tabIndex={-1} onKeyDown={onKeyDown} className="page pb-40 focus-visible:outline-none md:pt-12">
+      {children}
+    </div>
+  );
+}
+
+/** The word to recognise, said as the question appears and again at each press. */
+export function Listen({ text, rate, spelt }: { text: string; rate?: number; spelt: string }) {
+  const [playing, setPlaying] = useState(true);
+  const [silent, setSilent] = useState(false);
+  const request = useRef(0);
+
+  const say = useCallback(() => {
+    const id = ++request.current;
+    speak(text, rate)
+      .catch(() => false)
+      .then((heard) => {
+        if (id !== request.current) return;
+        setPlaying(false);
+        setSilent(!heard);
+      });
+  }, [text, rate]);
+
+  useEffect(say, [say]);
+
+  return (
+    <>
+      <button
+        type="button"
+        data-reveal=""
+        onClick={() => {
+          setPlaying(true);
+          say();
+        }}
+        aria-label="Réécouter le mot"
+        className="grid size-36 cursor-pointer place-items-center rounded-md bg-spot text-white transition-colors hover:bg-spot-ink"
+      >
+        <Speaker playing={playing} className="size-16" />
+      </button>
+      {/* Without sound the question cannot be answered: read what it would have said. */}
+      {silent && (
+        <p role="alert" className="mt-2 text-sm">
+          Son indisponible. Tu aurais entendu <strong>{spelt}</strong>
+        </p>
+      )}
+    </>
+  );
+}
+
+export function Next({ last, onClick }: { last: boolean; onClick: () => void }) {
+  return (
+    <Thumb>
+      <button type="button" autoFocus onClick={onClick} className="btn-primary max-md:w-full">
+        {last ? "Voir le résultat" : "Mot suivant"}
+      </button>
+    </Thumb>
+  );
+}
+
+/** The exercise handed back: the grade in red, a table of figures, then the corrections. */
+export function MarkedCopy({
+  lang,
+  right,
+  total,
+  figures,
+  advice,
+  onAgain,
+  exit,
+  children,
+}: {
+  lang: LanguageSegment;
+  right: number;
+  total: number;
+  figures: [label: ReactNode, value: string][];
+  advice?: ReactNode;
+  onAgain: () => void;
+  exit: ReactNode;
+  children: ReactNode;
+}) {
+  const language = LANGUAGES[lang];
+  return (
+    <>
+      <PageHead lang={lang} title="Exercice corrigé" sign="phonology" tabs={null} />
+      <div className="page">
+        <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
+          <div className="flex flex-col items-start gap-8">
+            {right === total ? (
+              <TopMark language={language} />
+            ) : (
+              <ScoreMark value={right} total={total} lang={language.contentLang} />
+            )}
+            {advice && <p className="max-w-[44ch]">{advice}</p>}
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <button type="button" onClick={onAgain} className="btn-primary">
+                Refaire {total} mots
+              </button>
+              {exit}
+            </div>
+          </div>
+          <dl className="ruled self-start">
+            {figures.map(([label, value], i) => (
+              <div key={i} className="flex justify-between gap-6 py-3">
+                <dt>{label}</dt>
+                <dd className="shrink-0 font-bold tabular-nums">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        {right < total && (
+          <section className="mt-14">
+            <h2 className="mb-3 text-xl md:text-2xl">{total - right > 1 ? "Les mots à reprendre" : "Le mot à reprendre"}</h2>
+            <ul className="ruled">{children}</ul>
+          </section>
+        )}
+      </div>
+    </>
+  );
+}
