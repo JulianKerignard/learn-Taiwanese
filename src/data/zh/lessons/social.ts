@@ -80,7 +80,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Pour le KTV, apprenez quelques chansons chinoises populaires — même si vous chantez mal, les Taiwanais adoreront votre effort. Suggestions pour débutants : 月亮代表我的心 (Yuèliàng dàibiǎo wǒ de xīn, « La lune représente mon coeur ») de Teresa Teng — c'est LA chanson que tout le monde connaît. Ou 小幸運 (Xiǎo xìngyùn) de Hebe Tien pour un choix plus moderne.",
+          "Pour le KTV, apprenez quelques chansons chinoises populaires — même si vous chantez mal, les Taiwanais adoreront votre effort. Suggestions pour débutants : 月亮代表我的心 (Yuèliàng dàibiǎo wǒ de xīn, « La lune représente mon cœur ») de Teresa Teng — c'est LA chanson que tout le monde connaît. Ou 小幸運 (Xiǎo xìngyùn) de Hebe Tien pour un choix plus moderne.",
       },
     ],
   },
@@ -91,7 +91,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "L'expression 我請你 (wǒ qǐng nǐ, « je t'invite ») est au coeur de la culture sociale taiwanaise. Quand quelqu'un dit 我請你, cela signifie qu'il paie l'addition — et il est sincère. À Taiwan, la bataille pour l'addition est un sport national. Dans un groupe d'amis ou de collègues, plusieurs personnes se disputeront le droit de payer, parfois avec une énergie comique. La règle implicite : l'aîné paie pour le cadet, le supérieur hiérarchique pour le subordonné, celui qui a invité paie. En tant qu'étranger, on vous invitera souvent — acceptez avec gratitude la première fois, puis insistez pour payer la fois suivante. Le va-et-vient de l'invitation réciproque est un ciment social essentiel.",
+          "L'expression 我請你 (wǒ qǐng nǐ, « je t'invite ») est au cœur de la culture sociale taiwanaise. Quand quelqu'un dit 我請你, cela signifie qu'il paie l'addition — et il est sincère. À Taiwan, la bataille pour l'addition est un sport national. Dans un groupe d'amis ou de collègues, plusieurs personnes se disputeront le droit de payer, parfois avec une énergie comique. La règle implicite : l'aîné paie pour le cadet, le supérieur hiérarchique pour le subordonné, celui qui a invité paie. En tant qu'étranger, on vous invitera souvent — acceptez avec gratitude la première fois, puis insistez pour payer la fois suivante. Le va-et-vient de l'invitation réciproque est un ciment social essentiel.",
       },
       {
         type: "example",

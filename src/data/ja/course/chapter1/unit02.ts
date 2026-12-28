@@ -12,7 +12,7 @@ export const unit02: CourseUnit = {
 
   sections: [
     {
-      title: "La ligne さ — et l'irrégularité し",
+      title: "La ligne さ et l'irrégularité し",
       type: "theory",
       content: [
         {
@@ -57,7 +57,7 @@ export const unit02: CourseUnit = {
       ],
     },
     {
-      title: "La ligne た — ち, et surtout つ",
+      title: "La ligne た : ち, et surtout つ",
       type: "theory",
       content: [
         {
@@ -96,7 +96,7 @@ export const unit02: CourseUnit = {
       ],
     },
     {
-      title: "La ligne な — cinq formes qui se ressemblent",
+      title: "La ligne な : cinq formes qui se ressemblent",
       type: "theory",
       content: [
         {

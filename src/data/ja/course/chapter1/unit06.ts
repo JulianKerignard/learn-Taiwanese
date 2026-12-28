@@ -12,7 +12,7 @@ export const unit06: CourseUnit = {
 
   sections: [
     {
-      title: "Fermer le tableau — ハ行 マ行 ヤ行 ラ行 ワ ン",
+      title: "Fermer le tableau : ハ行 マ行 ヤ行 ラ行 ワ ン",
       type: "theory",
       content: [
         {

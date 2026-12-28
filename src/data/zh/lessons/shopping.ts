@@ -43,7 +43,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les convenience stores — Le centre de l'univers",
+    title: "Les convenience stores, centre de l'univers",
     type: "culture",
     content: [
       {

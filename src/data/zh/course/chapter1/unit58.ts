@@ -12,7 +12,7 @@ export const unit58: CourseUnit = {
 
   sections: [
     {
-      title: "Les pièces de la maison — 房間 (fángjiān)",
+      title: "Les pièces de la maison : 房間 (fángjiān)",
       type: "theory",
       content: [
         {
@@ -52,7 +52,7 @@ export const unit58: CourseUnit = {
       ],
     },
     {
-      title: "Localiser les choses — 在 + lieu, 裡面/外面/上面/下面",
+      title: "Localiser les choses : 在 + lieu, 裡面/外面/上面/下面",
       type: "grammar",
       content: [
         {
@@ -105,7 +105,7 @@ export const unit58: CourseUnit = {
       ],
     },
     {
-      title: "L'habitat à Taiwan — 台灣的房子",
+      title: "L'habitat à Taiwan : 台灣的房子",
       type: "culture",
       content: [
         {

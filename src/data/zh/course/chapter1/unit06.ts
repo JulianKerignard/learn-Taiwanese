@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit06: CourseUnit = {
   id: "unit-06",
   number: 6,
-  title: "Les classificateurs — Partie 2",
+  title: "Les classificateurs, partie 2",
   titleNative: "量詞——第二部分",
   chapter: 1,
   description:
@@ -672,7 +672,7 @@ export const unit06: CourseUnit = {
       options: ["條", "件", "張", "個"],
       optionsHint: ["tiáo", "jiàn", "zhāng", "ge"],
       optionsReading: ["ㄊㄧㄠˊ", "ㄐㄧㄢˋ", "ㄓㄤ", "ㄍㄜ"],
-      hint: "Le pantalon a une forme allongee (jambes).",
+      hint: "Le pantalon a une forme allongée (jambes).",
     },
     {
       id: "unit-06-ex11",
@@ -705,7 +705,7 @@ export const unit06: CourseUnit = {
     {
       id: "unit-06-ex14",
       type: "translate",
-      question: "Comment dit-on « trois bouteilles de biere » ?",
+      question: "Comment dit-on « trois bouteilles de bière » ?",
       correctAnswer: "三瓶啤酒",
       options: ["三瓶啤酒", "三杯啤酒", "三碗啤酒", "三個啤酒"],
       optionsHint: ["sān píng píjiǔ", "sān bēi píjiǔ", "sān wǎn píjiǔ", "sān ge píjiǔ"],

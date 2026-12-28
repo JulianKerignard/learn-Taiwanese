@@ -60,7 +60,7 @@ export const unit62: CourseUnit = {
       ],
     },
     {
-      title: "今天+météo, 會+verbe et 越來越 — Décrire et prédire le temps",
+      title: "今天+météo, 會+verbe et 越來越 : décrire et prédire le temps",
       type: "grammar",
       content: [
         {
@@ -113,7 +113,7 @@ export const unit62: CourseUnit = {
       ],
     },
     {
-      title: "Typhons et saison des pluies — La météo à Taiwan",
+      title: "Typhons et saison des pluies : la météo à Taiwan",
       type: "culture",
       content: [
         {

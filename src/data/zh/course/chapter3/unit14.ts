@@ -12,7 +12,7 @@ export const unit14: CourseUnit = {
 
   sections: [
     {
-      title: "喜歡, 想, 覺得 — Exprimer ce qu'on aime et pense",
+      title: "喜歡, 想, 覺得 : exprimer ce qu'on aime et pense",
       type: "grammar",
       content: [
         {
@@ -149,18 +149,18 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Le chinois a un systeme de comparaison d'une simplicite elegante. La ou le francais change la forme de l'adjectif (grand, plus grand, le plus grand), le chinois garde l'adjectif identique et ajoute un mot devant : 比 (bǐ, plus que), 更 (gèng, encore plus), 最 (zuì, le plus). La structure est toujours : A + 比 + B + adjectif. JAMAIS de 很 avec 比 — c'est l'erreur numero 1 des debutants. On ne dit PAS 台北比高雄很大, on dit 台北比高雄大. Pourquoi ? Parce que 很 est un marqueur neutre de liaison entre sujet et adjectif (台北很大 = Taipei est grand). Quand 比 est present, c'est LUI qui fait la liaison comparative — 很 devient redondant et grammaticalement incorrect. C'est comme si en francais on disait « plus tres grand » — ca ne fonctionne pas.",
+            "Le chinois a un système de comparaison d'une simplicité élégante. Là où le français change la forme de l'adjectif (grand, plus grand, le plus grand), le chinois garde l'adjectif identique et ajoute un mot devant : 比 (bǐ, plus que), 更 (gèng, encore plus), 最 (zuì, le plus). La structure est toujours : A + 比 + B + adjectif. JAMAIS de 很 avec 比 — c'est l'erreur numéro 1 des débutants. On ne dit PAS 台北比高雄很大, on dit 台北比高雄大. Pourquoi ? Parce que 很 est un marqueur neutre de liaison entre sujet et adjectif (台北很大 = Taipei est grand). Quand 比 est présent, c'est LUI qui fait la liaison comparative — 很 devient redondant et grammaticalement incorrect. C'est comme si en français on disait « plus très grand » — ça ne fonctionne pas.",
         },
         {
           type: "text",
           content:
-            "Il existe aussi des structures plus nuancees pour exprimer des differences de degre. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) apres l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas etre binaire dans ses comparaisons — exactement comme les Taiwanais qui preferent la nuance a l'affirmation tranchee.",
+            "Il existe aussi des structures plus nuancées pour exprimer des différences de degré. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) après l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas être binaire dans ses comparaisons — exactement comme les Taiwanais qui préfèrent la nuance à l'affirmation tranchée.",
         },
         {
           type: "example",
           native: "這家比那家便宜一點",
           romanization: "zhè jiā bǐ nà jiā piányi yìdiǎn",
-          translation: "Celui-ci est un peu moins cher que celui-la",
+          translation: "Celui-ci est un peu moins cher que celui-là",
           content: "比 + adjectif + 一點 = un peu plus [adjectif] que.",
         },
         {
@@ -168,19 +168,19 @@ export const unit14: CourseUnit = {
           native: "台灣的水果比法國的好吃多了",
           romanization: "Táiwān de shuǐguǒ bǐ Fǎguó de hǎochī duō le",
           translation: "Les fruits de Taiwan sont bien meilleurs que ceux de France",
-          content: "比 + adjectif + 多了 = beaucoup plus [adjectif] que. Expression tres courante.",
+          content: "比 + adjectif + 多了 = beaucoup plus [adjectif] que. Expression très courante.",
         },
         {
           type: "text",
           content:
-            "Pour la forme negative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise PAS 不比 pour une simple negation de comparaison. 不比 existe mais a un sens different et plus avance (« n'est pas forcement plus... que »). Au niveau debutant, tenez-vous a 沒有.",
+            "Pour la forme négative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise PAS 不比 pour une simple négation de comparaison. 不比 existe mais a un sens différent et plus avancé (« n'est pas forcément plus... que »). Au niveau débutant, tenez-vous à 沒有.",
         },
         {
           type: "example",
           native: "法國的夏天沒有台灣的熱",
           romanization: "Fǎguó de xiàtiān méiyǒu Táiwān de rè",
-          translation: "L'ete en France n'est pas aussi chaud qu'a Taiwan",
-          content: "A 沒有 B + adjectif = A n'est pas aussi [adj] que B. Forme negative de la comparaison.",
+          translation: "L'été en France n'est pas aussi chaud qu'à Taiwan",
+          content: "A 沒有 B + adjectif = A n'est pas aussi [adj] que B. Forme négative de la comparaison.",
         },
       ],
     },
@@ -230,26 +230,26 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taiwanais evitent la confrontation directe. Quand quelqu'un demande votre avis et que vous n'aimez pas quelque chose, vous ne dites JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/degoutant). Vous dites 還好 (háihǎo, bof/ca va), 不錯 (búcuò, pas mal, meme si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la meme chose quand on vous propose quelque chose que vous ne voulez pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi reflechir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre a refuser poliment est une competence sociale ESSENTIELLE a Taiwan. Si vous etes trop direct, les Taiwanais seront genes — pas faches, mais genes. Et ils eviteront de vous reproposer quoi que ce soit.",
+            "Les Taiwanais évitent la confrontation directe. Quand quelqu'un demande votre avis et que vous n'aimez pas quelque chose, vous ne dites JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Vous dites 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on vous propose quelque chose que vous ne voulez pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taiwan. Si vous êtes trop direct, les Taiwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de vous reproposer quoi que ce soit.",
         },
         {
           type: "text",
           content:
-            "Voici un guide pratique des expressions pour exprimer des opinions negatives de maniere appropriee a Taiwan, classees de la plus neutre a la plus negative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ca va » — la reponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ca peut aller » — legerement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ca ordinaire » — un cran en-dessous, honnete sans etre blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitue » — parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que MOI je n'y suis pas habitue. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ca ne me convient peut-etre pas » — blame SOI-MEME plutot que la chose. Tres taiwanais.\n\nDans tous les cas, la strategie est la meme : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitue » ou « pas adapte », plutot que de dire que la chose est mauvaise. C'est une gymnastique mentale pour un Francais, mais elle deviendra naturelle avec le temps.",
+            "Voici un guide pratique des expressions pour exprimer des opinions négatives de manière appropriée à Taiwan, classées de la plus neutre à la plus négative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ça va » — la réponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ça peut aller » — légèrement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ça ordinaire » — un cran en-dessous, honnête sans être blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitué » — parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que MOI je n'y suis pas habitué. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ça ne me convient peut-être pas » — blâme SOI-MÊME plutôt que la chose. Très taiwanais.\n\nDans tous les cas, la stratégie est la même : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitué » ou « pas adapté », plutôt que de dire que la chose est mauvaise. C'est une gymnastique mentale pour un Français, mais elle deviendra naturelle avec le temps.",
         },
         {
           type: "example",
           native: "這個口味我不太習慣",
           romanization: "zhège kǒuwèi wǒ bú tài xíguàn",
-          translation: "Ce gout, je n'y suis pas trop habitue",
-          content: "不太習慣 est la facon polie de dire qu'on n'aime pas quelque chose. On se blame soi-meme, pas le plat.",
+          translation: "Ce goût, je n'y suis pas trop habitué",
+          content: "不太習慣 est la façon polie de dire qu'on n'aime pas quelque chose. On se blâme soi-même, pas le plat.",
         },
         {
           type: "example",
           native: "這個可能不太適合我",
           romanization: "zhège kěnéng bú tài shìhé wǒ",
-          translation: "Ca ne me convient peut-etre pas",
-          content: "Double adoucissement : 可能 (peut-etre) + 不太 (pas trop). La personne en face comprend que vous n'aimez pas, mais personne ne perd la face.",
+          translation: "Ça ne me convient peut-être pas",
+          content: "Double adoucissement : 可能 (peut-être) + 不太 (pas trop). La personne en face comprend que vous n'aimez pas, mais personne ne perd la face.",
         },
         {
           type: "tip",

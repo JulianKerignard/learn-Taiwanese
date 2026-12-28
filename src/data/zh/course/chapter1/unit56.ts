@@ -12,7 +12,7 @@ export const unit56: CourseUnit = {
 
   sections: [
     {
-      title: "Les animaux courants — 動物 (dòngwù)",
+      title: "Les animaux courants : 動物 (dòngwù)",
       type: "theory",
       content: [
         {
@@ -32,9 +32,9 @@ export const unit56: CourseUnit = {
           type: "example",
           native: "鳥、牛、豬、雞",
           romanization: "niǎo, niú, zhū, jī",
-          translation: "Oiseau, boeuf, cochon, poulet",
+          translation: "Oiseau, bœuf, cochon, poulet",
           content:
-            "Quatre animaux très présents dans la vie quotidienne taiwanaise. 鳥 (niǎo, oiseau) — attention à la prononciation du troisième ton. 牛 (niú, boeuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au boeuf), le plat emblématique de Taiwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
+            "Quatre animaux très présents dans la vie quotidienne taiwanaise. 鳥 (niǎo, oiseau) — attention à la prononciation du troisième ton. 牛 (niú, bœuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au bœuf), le plat emblématique de Taiwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
         },
         {
           type: "example",
@@ -65,7 +65,7 @@ export const unit56: CourseUnit = {
       ],
     },
     {
-      title: "Les classificateurs pour les animaux — 隻、條、頭",
+      title: "Les classificateurs pour les animaux : 隻、條、頭",
       type: "grammar",
       content: [
         {
@@ -93,14 +93,14 @@ export const unit56: CourseUnit = {
           type: "example",
           native: "一頭牛、一頭豬",
           romanization: "yì tóu niú, yì tóu zhū",
-          translation: "Un boeuf, un cochon",
+          translation: "Un bœuf, un cochon",
           content:
-            "頭 (tóu, littéralement « tête ») s'utilise pour les gros animaux : boeufs, cochons, éléphants, lions. C'est logique : on compte les « têtes » de bétail, comme en français. À Taiwan, dans les marchés traditionnels, on entend souvent les vendeurs utiliser 頭 pour compter le bétail.",
+            "頭 (tóu, littéralement « tête ») s'utilise pour les gros animaux : bœufs, cochons, éléphants, lions. C'est logique : on compte les « têtes » de bétail, comme en français. À Taiwan, dans les marchés traditionnels, on entend souvent les vendeurs utiliser 頭 pour compter le bétail.",
         },
         {
           type: "comparison",
           content:
-            "Récapitulatif : 隻 (zhī) pour la plupart des animaux (chiens, chats, oiseaux, poulets, insectes) — 條 (tiáo) pour les animaux longs (poissons, serpents) — 頭 (tóu) pour les gros animaux (boeufs, cochons, éléphants). En cas de doute, 隻 est le choix le plus sûr pour les animaux courants.",
+            "Récapitulatif : 隻 (zhī) pour la plupart des animaux (chiens, chats, oiseaux, poulets, insectes) — 條 (tiáo) pour les animaux longs (poissons, serpents) — 頭 (tóu) pour les gros animaux (bœufs, cochons, éléphants). En cas de doute, 隻 est le choix le plus sûr pour les animaux courants.",
         },
         {
           type: "example",
@@ -209,7 +209,7 @@ export const unit56: CourseUnit = {
         speaker: "Mei-Ling",
         native: "我家養了三隻貓！台灣人很喜歡養貓。你看那邊，有牛和豬！",
         romanization: "wǒ jiā yǎng le sān zhī māo! táiwān rén hěn xǐhuān yǎng māo. nǐ kàn nàbiān, yǒu niú hé zhū!",
-        french: "Chez moi on a trois chats ! Les Taiwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des boeufs et des cochons !",
+        french: "Chez moi on a trois chats ! Les Taiwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des bœufs et des cochons !",
         note: "養了 = on élève/on a (avec le résultat 了).",
       },
       {
@@ -223,7 +223,7 @@ export const unit56: CourseUnit = {
   },
 
   keyPoints: [
-    "Les animaux courants : 狗 (chien), 貓 (chat), 魚 (poisson), 鳥 (oiseau), 牛 (boeuf), 豬 (cochon), 雞 (poulet), 蛇 (serpent)",
+    "Les animaux courants : 狗 (chien), 貓 (chat), 魚 (poisson), 鳥 (oiseau), 牛 (bœuf), 豬 (cochon), 雞 (poulet), 蛇 (serpent)",
     "Trois classificateurs pour les animaux : 隻 (la plupart), 條 (animaux longs), 頭 (gros animaux)",
     "La nature : 花 (fleur), 樹 (arbre), 山 (montagne), 海 (mer), 河 (rivière), 天空 (ciel)",
     "Taiwan est pionnière en Asie pour la protection animale — premier pays asiatique à interdire l'abattage en refuge",
@@ -282,12 +282,12 @@ export const unit56: CourseUnit = {
       term: "牛",
       romanization: "niú",
       reading: "ㄋㄧㄡˊ",
-      french: "Boeuf / Vache",
+      french: "Bœuf / Vache",
       english: "Cow / Ox",
       example: {
         sentence: "台灣的牛肉麵很好吃。",
         romanization: "táiwān de niúròumiàn hěn hǎochī.",
-        translation: "Les nouilles au boeuf de Taiwan sont délicieuses.",
+        translation: "Les nouilles au bœuf de Taiwan sont délicieuses.",
       },
     },
     {
@@ -472,7 +472,7 @@ export const unit56: CourseUnit = {
     {
       id: "unit-56-ex6",
       type: "fill-blank",
-      question: "農場有三___牛。(La ferme a trois boeufs.)",
+      question: "農場有三___牛。(La ferme a trois bœufs.)",
       correctAnswer: "頭",
       options: ["頭", "隻", "條", "個"],
       optionsHint: ["tóu", "zhī", "tiáo", "gè"],

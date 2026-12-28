@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit51: CourseUnit = {
   id: "unit-51",
   number: 51,
-  title: "Checkpoint — Bases de prononciation et grammaire",
+  title: "Point d'étape : prononciation et grammaire de base",
   titleNative: "基礎檢查站",
   chapter: 1,
   description:

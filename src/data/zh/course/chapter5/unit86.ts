@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit86: CourseUnit = {
   id: "unit-86",
   number: 86,
-  title: "Pratique 4 — Traduction FR→ZH",
+  title: "Pratique 4 : traduire du français",
   titleNative: "翻譯練習——法翻中",
   chapter: 5,
   description:

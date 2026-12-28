@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit42: CourseUnit = {
   id: "unit-42",
   number: 42,
-  title: "Les particules taiwanaises — Parler comme un local",
+  title: "Les particules taiwanaises : parler comme un local",
   titleNative: "台灣語氣詞——像本地人一樣說話",
   chapter: 2,
   description:
@@ -129,7 +129,7 @@ export const unit42: CourseUnit = {
       ],
     },
     {
-      title: "La particule 啦 — Le mot le plus taiwanais",
+      title: "La particule 啦, le mot le plus taiwanais",
       type: "culture",
       content: [
         {
@@ -555,7 +555,7 @@ export const unit42: CourseUnit = {
     {
       id: "unit-42-ex10",
       type: "fill-blank",
-      question: "好___！我們去夜市！(Ouais ! On va au marche de nuit !)",
+      question: "好___！我們去夜市！(Ouais ! On va au marché de nuit !)",
       correctAnswer: "啊",
       options: ["啊", "吧", "嘛", "喔"],
       optionsHint: ["a", "ba", "ma", "ō"],
@@ -565,24 +565,24 @@ export const unit42: CourseUnit = {
     {
       id: "unit-42-ex11",
       type: "comprehension",
-      question: "Quelle emotion exprime 耶 dans « 放假了耶！ » ?",
+      question: "Quelle émotion exprime 耶 dans « 放假了耶！ » ?",
       correctAnswer: "Joie et excitation (c'est les vacances !)",
       options: [
         "Joie et excitation (c'est les vacances !)",
         "Tristesse (les vacances sont finies)",
         "Surprise (je ne savais pas)",
-        "Resignation (bon, d'accord...)",
+        "Résignation (bon, d'accord...)",
       ],
     },
     {
       id: "unit-42-ex12",
       type: "comprehension",
-      question: "Quelle emotion exprime 好吧 par rapport a 好啊 ?",
-      correctAnswer: "好吧 = resignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
+      question: "Quelle émotion exprime 好吧 par rapport à 好啊 ?",
+      correctAnswer: "好吧 = résignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
       options: [
-        "好吧 = resignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
+        "好吧 = résignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
         "Les deux expriment la joie",
-        "好吧 = question, 好啊 = reponse",
+        "好吧 = question, 好啊 = réponse",
         "好吧 = formel, 好啊 = informel",
       ],
     },

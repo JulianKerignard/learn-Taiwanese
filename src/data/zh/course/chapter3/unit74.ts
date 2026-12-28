@@ -3,30 +3,30 @@ import type { CourseUnit } from "@/types/course";
 export const unit74: CourseUnit = {
   id: "unit-74",
   number: 74,
-  title: "Les prepositions",
+  title: "Les prépositions",
   titleNative: "介詞",
   chapter: 3,
   description:
-    "Maitrisez les prepositions chinoises : 從...到 (de...a), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (a/pour), 為 (pour), 替 (a la place de). Les prepositions se placent toujours AVANT le verbe en chinois.",
+    "Maîtrisez les prépositions chinoises : 從...到 (de...à), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (à/pour), 為 (pour), 替 (à la place de). Les prépositions se placent toujours AVANT le verbe en chinois.",
   icon: "從",
 
   sections: [
     {
-      title: "從...到 — d'un point a un autre",
+      title: "從...到 : d'un point à un autre",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "從 signifie « de/depuis » et 到 signifie « a/jusqu'a ». Ensemble, ils forment une structure tres courante pour exprimer un trajet dans l'espace ou le temps. En chinois, les prepositions se placent AVANT le verbe, pas apres.",
+            "從 signifie « de/depuis » et 到 signifie « à/jusqu'à ». Ensemble, ils forment une structure très courante pour exprimer un trajet dans l'espace ou le temps. En chinois, les prépositions se placent AVANT le verbe, pas après.",
         },
         {
           type: "example",
           native: "從台北到高雄",
           romanization: "cóng Táiběi dào Gāoxióng",
-          translation: "de Taipei a Kaohsiung",
+          translation: "de Taipei à Kaohsiung",
           content:
-            "從 + point de depart + 到 + destination. C'est la structure de base pour decrire un trajet.",
+            "從 + point de départ + 到 + destination. C'est la structure de base pour décrire un trajet.",
         },
         {
           type: "example",
@@ -40,17 +40,17 @@ export const unit74: CourseUnit = {
           type: "example",
           native: "從台北到高雄坐高鐵要一個半小時。",
           romanization: "cóng Táiběi dào Gāoxióng zuò gāotiě yào yí ge bàn xiǎoshí.",
-          translation: "De Taipei a Kaohsiung, il faut 1h30 en TGV.",
+          translation: "De Taipei à Kaohsiung, il faut 1h30 en TGV.",
           content:
-            "Structure complete : 從 A 到 B + verbe + duree. Le complement prepositionnel est avant le verbe.",
+            "Structure complète : 從 A 到 B + verbe + durée. Le complément prépositionnel est avant le verbe.",
         },
         {
           type: "example",
           native: "從明天開始",
           romanization: "cóng míngtiān kāishǐ",
-          translation: "a partir de demain",
+          translation: "à partir de demain",
           content:
-            "從 + moment + 開始 (commencer) = a partir de. 從下個月開始學中文 (commencer a apprendre le chinois a partir du mois prochain).",
+            "從 + moment + 開始 (commencer) = à partir de. 從下個月開始學中文 (commencer à apprendre le chinois à partir du mois prochain).",
         },
       ],
     },
@@ -61,7 +61,7 @@ export const unit74: CourseUnit = {
         {
           type: "text",
           content:
-            "Quatre prepositions essentielles pour decrire les relations et les directions. Chacune a un usage bien precis qui ne correspond pas toujours a une seule preposition francaise.",
+            "Quatre prépositions essentielles pour décrire les relations et les directions. Chacune a un usage bien précis qui ne correspond pas toujours à une seule préposition française.",
         },
         {
           type: "example",
@@ -75,9 +75,9 @@ export const unit74: CourseUnit = {
           type: "example",
           native: "對他說",
           romanization: "duì tā shuō",
-          translation: "dire a/envers lui",
+          translation: "dire à/envers lui",
           content:
-            "對 = envers, a (direction d'une action). 對 + personne + verbe. 老師對學生說... (Le prof dit aux eleves...)",
+            "對 = envers, à (direction d'une action). 對 + personne + verbe. 老師對學生說... (Le prof dit aux élèves...)",
         },
         {
           type: "example",
@@ -85,20 +85,20 @@ export const unit74: CourseUnit = {
           romanization: "wǎng qián zǒu",
           translation: "marcher vers l'avant",
           content:
-            "往 = vers (direction physique). 往 + direction + verbe. 往右轉 (tourner a droite), 往北走 (aller vers le nord).",
+            "往 = vers (direction physique). 往 + direction + verbe. 往右轉 (tourner à droite), 往北走 (aller vers le nord).",
         },
         {
           type: "example",
           native: "離這裡很近",
           romanization: "lí zhèlǐ hěn jìn",
-          translation: "pres d'ici",
+          translation: "près d'ici",
           content:
-            "離 = distance par rapport a. 離 + lieu + 近/遠. A 離 B 很近 = A est pres de B. 離車站不遠 = pas loin de la gare.",
+            "離 = distance par rapport à. 離 + lieu + 近/遠. A 離 B 很近 = A est près de B. 離車站不遠 = pas loin de la gare.",
         },
         {
           type: "comparison",
           content:
-            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant a l'oral, surtout a Taiwan. 和 est plus formel/ecrit. A l'oral taiwanais, preferez 跟.",
+            "跟 vs 和 : les deux signifient « avec/et » mais 跟 est plus courant à l'oral, surtout à Taiwan. 和 est plus formel/écrit. À l'oral taiwanais, préférez 跟.",
         },
       ],
     },
@@ -109,15 +109,15 @@ export const unit74: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces trois prepositions expriment toutes l'idee de « pour quelqu'un » mais avec des nuances importantes. Les confondre est une erreur frequente.",
+            "Ces trois prépositions expriment toutes l'idée de « pour quelqu'un » mais avec des nuances importantes. Les confondre est une erreur fréquente.",
         },
         {
           type: "example",
           native: "給你看",
           romanization: "gěi nǐ kàn",
-          translation: "montrer a toi / te montrer",
+          translation: "montrer à toi / te montrer",
           content:
-            "給 = a/pour (beneficiaire direct). 給 + personne + verbe. 我給你買了禮物。 (Je t'ai achete un cadeau.) L'action va VERS la personne.",
+            "給 = à/pour (bénéficiaire direct). 給 + personne + verbe. 我給你買了禮物。 (Je t'ai acheté un cadeau.) L'action va VERS la personne.",
         },
         {
           type: "example",
@@ -125,38 +125,38 @@ export const unit74: CourseUnit = {
           romanization: "wèi nǐ zuò",
           translation: "faire pour toi",
           content:
-            "為 = pour (dans l'interet de). 為 + personne + verbe. 我為你高興。 (Je suis content pour toi.) C'est dans l'interet de la personne.",
+            "為 = pour (dans l'intérêt de). 為 + personne + verbe. 我為你高興。 (Je suis content pour toi.) C'est dans l'intérêt de la personne.",
         },
         {
           type: "example",
           native: "替你買",
           romanization: "tì nǐ mǎi",
-          translation: "acheter a ta place",
+          translation: "acheter à ta place",
           content:
-            "替 = a la place de. 替 + personne + verbe. 我替你去。 (J'y vais a ta place.) L'idee est la substitution.",
+            "替 = à la place de. 替 + personne + verbe. 我替你去。 (J'y vais à ta place.) L'idée est la substitution.",
         },
         {
           type: "comparison",
           content:
-            "給 = le beneficiaire recoit directement. 為 = c'est dans son interet. 替 = on agit a sa place. 我給你倒茶 (je te verse du the — tu le recois). 我為你擔心 (je m'inquiete pour toi — dans ton interet). 我替你回答 (je reponds a ta place — substitution).",
+            "給 = le bénéficiaire reçoit directement. 為 = c'est dans son intérêt. 替 = on agit à sa place. 我給你倒茶 (je te verse du thé — tu le reçois). 我為你擔心 (je m'inquiète pour toi — dans ton intérêt). 我替你回答 (je réponds à ta place — substitution).",
         },
         {
           type: "tip",
           content:
-            "A Taiwan, 幫 (aider) est souvent utilise a la place de 替. 我幫你買 (j'achete pour toi / je t'aide a acheter) est tres courant dans la conversation quotidienne.",
+            "À Taiwan, 幫 (aider) est souvent utilisé à la place de 替. 我幫你買 (j'achète pour toi / je t'aide à acheter) est très courant dans la conversation quotidienne.",
         },
       ],
     },
   ],
 
   dialogue: {
-    context: "Julian planifie un voyage en train de Taipei a Tainan avec une amie taiwanaise.",
+    context: "Julian planifie un voyage en train de Taipei à Tainan avec une amie taiwanaise.",
     lines: [
       {
         speaker: "Julian",
         native: "從台北到台南要多久？",
         romanization: "cóng Táiběi dào Táinán yào duō jiǔ?",
-        french: "De Taipei a Tainan, ca prend combien de temps ?",
+        french: "De Taipei à Tainan, ça prend combien de temps ?",
       },
       {
         speaker: "Amie",
@@ -174,19 +174,19 @@ export const unit74: CourseUnit = {
         speaker: "Amie",
         native: "我那天要上班。我替你買票吧。",
         romanization: "wǒ nà tiān yào shàngbān. wǒ tì nǐ mǎi piào ba.",
-        french: "Ce jour-la je travaille. Je t'achete les billets.",
+        french: "Ce jour-la je travaille. Je t'achète les billets.",
       },
       {
         speaker: "Julian",
         native: "謝謝！到了台南以後往哪裡走？",
         romanization: "xièxie! dào le Táinán yǐhòu wǎng nǎlǐ zǒu?",
-        french: "Merci ! Une fois a Tainan, je vais dans quelle direction ?",
+        french: "Merci ! Une fois à Tainan, je vais dans quelle direction ?",
       },
       {
         speaker: "Amie",
         native: "出站以後往右轉，對面就是老街。",
         romanization: "chū zhàn yǐhòu wǎng yòu zhuǎn, duìmiàn jiù shì lǎojiē.",
-        french: "En sortant de la gare, tourne a droite, en face c'est la vieille rue.",
+        french: "En sortant de la gare, tourne à droite, en face c'est la vieille rue.",
       },
     ],
   },
@@ -194,8 +194,8 @@ export const unit74: CourseUnit = {
   keyPoints: [
     "從...到 exprime un trajet dans l'espace (從台北到高雄) ou le temps (從早到晚)",
     "跟 (avec, oral taiwanais), 對 (envers), 往 (direction physique), 離 (distance)",
-    "給 (beneficiaire direct), 為 (dans l'interet de), 替 (a la place de) — trois nuances de « pour »",
-    "Les prepositions se placent TOUJOURS avant le verbe en chinois, jamais apres",
+    "給 (bénéficiaire direct), 為 (dans l'intérêt de), 替 (à la place de) — trois nuances de « pour »",
+    "Les prépositions se placent TOUJOURS avant le verbe en chinois, jamais après",
   ],
 
   vocabulary: [
@@ -215,12 +215,12 @@ export const unit74: CourseUnit = {
       term: "到",
       romanization: "dào",
       reading: "ㄉㄠˋ",
-      french: "a, jusqu'a, arriver",
+      french: "à, jusqu'à, arriver",
       english: "to, until, arrive",
       example: {
         sentence: "我到了！",
         romanization: "wǒ dào le!",
-        translation: "Je suis arrive !",
+        translation: "Je suis arrivé !",
       },
     },
     {
@@ -239,12 +239,12 @@ export const unit74: CourseUnit = {
       term: "對",
       romanization: "duì",
       reading: "ㄉㄨㄟˋ",
-      french: "envers, a, correct",
+      french: "envers, à, correct",
       english: "toward, to, correct",
       example: {
         sentence: "他對我很好。",
         romanization: "tā duì wǒ hěn hǎo.",
-        translation: "Il est tres gentil envers moi.",
+        translation: "Il est très gentil envers moi.",
       },
     },
     {
@@ -268,14 +268,14 @@ export const unit74: CourseUnit = {
       example: {
         sentence: "離這裡很近。",
         romanization: "lí zhèlǐ hěn jìn.",
-        translation: "C'est pres d'ici.",
+        translation: "C'est près d'ici.",
       },
     },
     {
       term: "給",
       romanization: "gěi",
       reading: "ㄍㄟˇ",
-      french: "donner, a, pour",
+      french: "donner, à, pour",
       english: "give, to, for",
       example: {
         sentence: "我給你看照片。",
@@ -287,7 +287,7 @@ export const unit74: CourseUnit = {
       term: "為",
       romanization: "wèi",
       reading: "ㄨㄟˋ",
-      french: "pour (dans l'interet de)",
+      french: "pour (dans l'intérêt de)",
       english: "for (the sake of)",
       example: {
         sentence: "我為你高興。",
@@ -299,12 +299,12 @@ export const unit74: CourseUnit = {
       term: "替",
       romanization: "tì",
       reading: "ㄊㄧˋ",
-      french: "a la place de",
+      french: "à la place de",
       english: "on behalf of, instead of",
       example: {
         sentence: "我替你去。",
         romanization: "wǒ tì nǐ qù.",
-        translation: "J'y vais a ta place.",
+        translation: "J'y vais à ta place.",
       },
     },
     {
@@ -316,14 +316,14 @@ export const unit74: CourseUnit = {
       example: {
         sentence: "向左轉。",
         romanization: "xiàng zuǒ zhuǎn.",
-        translation: "Tournez a gauche.",
+        translation: "Tournez à gauche.",
       },
     },
     {
       term: "按照",
       romanization: "ànzhào",
       reading: "ㄢˋ ㄓㄠˋ",
-      french: "selon, d'apres",
+      french: "selon, d'après",
       english: "according to",
       example: {
         sentence: "按照老師說的做。",
@@ -340,7 +340,7 @@ export const unit74: CourseUnit = {
       example: {
         sentence: "根據天氣預報，明天會下雨。",
         romanization: "gēnjù tiānqì yùbào, míngtiān huì xiàyǔ.",
-        translation: "Selon la meteo, il pleuvra demain.",
+        translation: "Selon la météo, il pleuvra demain.",
       },
     },
   ],
@@ -349,12 +349,12 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex1",
       type: "fill-blank",
-      question: "___台北___高雄坐高鐵要一個半小時。(De Taipei a Kaohsiung en TGV, il faut 1h30.)",
+      question: "___台北___高雄坐高鐵要一個半小時。(De Taipei à Kaohsiung en TGV, il faut 1h30.)",
       correctAnswer: "從...到",
       options: ["從...到", "離...到", "在...到", "跟...到"],
       optionsHint: ["cóng...dào", "lí...dào", "zài...dào", "gēn...dào"],
       optionsReading: ["ㄘㄨㄥˊ...ㄉㄠˋ", "ㄌㄧˊ...ㄉㄠˋ", "ㄗㄞˋ...ㄉㄠˋ", "ㄍㄣ...ㄉㄠˋ"],
-      hint: "De...a pour un trajet.",
+      hint: "De...à pour un trajet.",
     },
     {
       id: "unit-74-ex2",
@@ -383,19 +383,19 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex3",
       type: "comprehension",
-      question: "Quelle est la difference entre 給你買 et 替你買 ?",
-      correctAnswer: "給你買 = acheter pour toi (tu recois), 替你買 = acheter a ta place (tu ne peux pas y aller)",
+      question: "Quelle est la différence entre 給你買 et 替你買 ?",
+      correctAnswer: "給你買 = acheter pour toi (tu reçois), 替你買 = acheter à ta place (tu ne peux pas y aller)",
       options: [
-        "給你買 = acheter pour toi (tu recois), 替你買 = acheter a ta place (tu ne peux pas y aller)",
-        "Aucune difference, les deux sont synonymes",
+        "給你買 = acheter pour toi (tu reçois), 替你買 = acheter à ta place (tu ne peux pas y aller)",
+        "Aucune différence, les deux sont synonymes",
         "給你買 est poli, 替你買 est familier",
-        "替你買 = acheter pour toi, 給你買 = acheter a ta place",
+        "替你買 = acheter pour toi, 給你買 = acheter à ta place",
       ],
       optionsHint: [
-        "gěi = beneficiaire, tì = substitution",
+        "gěi = bénéficiaire, tì = substitution",
         "synonymes",
         "gěi poli, tì familier",
-        "tì = pour toi, gěi = a ta place",
+        "tì = pour toi, gěi = à ta place",
       ],
       optionsReading: [
         "ㄍㄟˇ = beneficiaire, ㄊㄧˋ = substitution",
@@ -407,7 +407,7 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex4",
       type: "fill-blank",
-      question: "___前走，然後___右轉。(Allez tout droit, puis tournez a droite.)",
+      question: "___前走，然後___右轉。(Allez tout droit, puis tournez à droite.)",
       correctAnswer: "往...往",
       options: ["往...往", "對...對", "從...從", "向...離"],
       optionsHint: ["wǎng...wǎng", "duì...duì", "cóng...cóng", "xiàng...lí"],
@@ -417,7 +417,7 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex5",
       type: "translate",
-      question: "Comment dit-on « C'est pres d'ici » ?",
+      question: "Comment dit-on « C'est près d'ici » ?",
       correctAnswer: "離這裡很近。",
       options: [
         "離這裡很近。",
@@ -441,28 +441,28 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex6",
       type: "fill-blank",
-      question: "老師___學生說：「請安靜。」(Le prof dit aux eleves : « Silence. »)",
+      question: "老師___學生說：「請安靜。」(Le prof dit aux élèves : « Silence. »)",
       correctAnswer: "對",
       options: ["對", "給", "跟", "替"],
       optionsHint: ["duì", "gěi", "gēn", "tì"],
       optionsReading: ["ㄉㄨㄟˋ", "ㄍㄟˇ", "ㄍㄣ", "ㄊㄧˋ"],
-      hint: "Dire envers/a quelqu'un = direction de la parole.",
+      hint: "Dire envers/à quelqu'un = direction de la parole.",
     },
     {
       id: "unit-74-ex7",
       type: "comprehension",
-      question: "Ou se place la preposition dans une phrase chinoise ?",
-      correctAnswer: "AVANT le verbe — les prepositions precedent toujours le verbe en chinois",
+      question: "Où se place la préposition dans une phrase chinoise ?",
+      correctAnswer: "AVANT le verbe — les prépositions précèdent toujours le verbe en chinois",
       options: [
-        "AVANT le verbe — les prepositions precedent toujours le verbe en chinois",
-        "APRES le verbe — comme en francais",
-        "Au debut de la phrase uniquement",
-        "A la fin de la phrase",
+        "AVANT le verbe — les prépositions précèdent toujours le verbe en chinois",
+        "APRÈS le verbe — comme en français",
+        "Au début de la phrase uniquement",
+        "À la fin de la phrase",
       ],
       optionsHint: [
         "avant le verbe",
-        "apres le verbe",
-        "debut de phrase",
+        "après le verbe",
+        "début de phrase",
         "fin de phrase",
       ],
       optionsReading: [
@@ -475,7 +475,7 @@ export const unit74: CourseUnit = {
     {
       id: "unit-74-ex8",
       type: "translate",
-      question: "Comment dit-on « A partir de demain, j'apprends le chinois » ?",
+      question: "Comment dit-on « À partir de demain, j'apprends le chinois » ?",
       correctAnswer: "從明天開始，我學中文。",
       options: [
         "從明天開始，我學中文。",

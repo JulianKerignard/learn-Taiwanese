@@ -12,7 +12,7 @@ export const unit57: CourseUnit = {
 
   sections: [
     {
-      title: "Le vocabulaire de l'école — 學校 (xuéxiào)",
+      title: "Le vocabulaire de l'école : 學校 (xuéxiào)",
       type: "theory",
       content: [
         {

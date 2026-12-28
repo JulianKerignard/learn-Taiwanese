@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit38: CourseUnit = {
   id: "unit-38",
   number: 38,
-  title: "Grammaire avancée — 把 et compléments",
+  title: "Grammaire avancée : 把 et les compléments",
   titleNative: "進階語法——把字句與補語",
   chapter: 6,
   description:
@@ -12,7 +12,7 @@ export const unit38: CourseUnit = {
 
   sections: [
     {
-      title: "La structure 把 — Agir sur un objet",
+      title: "La structure 把 : agir sur un objet",
       type: "grammar",
       content: [
         {

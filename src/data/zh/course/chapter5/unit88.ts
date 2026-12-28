@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit88: CourseUnit = {
   id: "unit-88",
   number: 88,
-  title: "Checkpoint HSK 2 — Test final",
+  title: "Point d'étape HSK 2 : test final",
   titleNative: "HSK二級結業考試",
   chapter: 5,
   description:
@@ -18,32 +18,32 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "Felicitations ! Vous arrivez au terme du niveau HSK 2. Voici un resume de tout ce que vous maîtrisez maintenant.",
+            "Félicitations ! Vous arrivez au terme du niveau HSK 2. Voici un résumé de tout ce que vous maîtrisez maintenant.",
         },
         {
           type: "text",
           content:
-            "VOCABULAIRE — Environ 1000 mots couvrant : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, presentation), la vie professionnelle (bureau, conge, reunions), la sante (symptomes, medecin, pharmacie), et la culture taiwanaise (marches de nuit, temples, fetes).",
+            "VOCABULAIRE — Environ 1000 mots couvrant : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, présentation), la vie professionnelle (bureau, congé, réunions), la santé (symptômes, médecin, pharmacie), et la culture taiwanaise (marchés de nuit, temples, fêtes).",
         },
         {
           type: "text",
           content:
-            "GRAMMAIRE — Les 10 structures essentielles : 了/過/會 (aspects), 比/更/最 (comparaisons), 把/被 (disposition et passif), 正在...呢 (progressif), V得/V不 (potentiel resultatif), 從...到/離 (prepositions), 不但...而且/只要...就/雖然...但是 (conjonctions), 快要...了/剛 (aspect imminent/recent).",
+            "GRAMMAIRE — Les 10 structures essentielles : 了/過/會 (aspects), 比/更/最 (comparaisons), 把/被 (disposition et passif), 正在...呢 (progressif), V得/V不 (potentiel résultatif), 從...到/離 (prépositions), 不但...而且/只要...就/雖然...但是 (conjonctions), 快要...了/剛 (aspect imminent/récent).",
         },
         {
           type: "text",
           content:
-            "COMPETENCES — Vous pouvez : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), vous debrouiller dans la plupart des situations pratiques a Taiwan (restaurant, marche, transport, logement, medecin), et exprimer des opinions, des comparaisons et des nuances.",
+            "COMPÉTENCES — Vous pouvez : avoir une conversation quotidienne fluide en chinois, lire et comprendre des textes courts (messages, annonces, avis), vous débrouiller dans la plupart des situations pratiques à Taiwan (restaurant, marché, transport, logement, médecin), et exprimer des opinions, des comparaisons et des nuances.",
         },
         {
           type: "text",
           content:
-            "NIVEAU — Votre niveau correspond a : HSK 2 (nouveau standard) / TOCFL Band A2. Cela signifie que vous pouvez gerer la plupart des situations de la vie quotidienne de maniere autonome. C'est un accomplissement majeur !",
+            "NIVEAU — Votre niveau correspond à : HSK 2 (nouveau standard) / TOCFL Band A2. Cela signifie que vous pouvez gérer la plupart des situations de la vie quotidienne de manière autonome. C'est un accomplissement majeur !",
         },
         {
           type: "tip",
           content:
-            "Le HSK 2 correspond environ a 6-12 mois d'etude intensive. Avoir atteint ce niveau montre que vous avez construit des bases solides. La suite (HSK 3) vous amenera vers la fluidite reelle et la capacite de discuter de sujets plus abstraits.",
+            "Le HSK 2 correspond environ à 6-12 mois d'étude intensive. Avoir atteint ce niveau montre que vous avez construit des bases solides. La suite (HSK 3) vous amènera vers la fluidité réelle et la capacité de discuter de sujets plus abstraits.",
         },
       ],
     },
@@ -54,32 +54,32 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici des ressources pour continuer votre apprentissage au-dela du HSK 2 et viser le HSK 3.",
+            "Voici des ressources pour continuer votre apprentissage au-delà du HSK 2 et viser le HSK 3.",
         },
         {
           type: "text",
           content:
-            "ECOLES DE LANGUE A TAIWAN — Les Mandarin Training Centers (MTC) des universites sont excellents : NTNU 師大 (le plus celebre, a Taipei), NTU 台大, NCKU 成大 (a Tainan, moins cher). Les cours vont de 3 mois a 1 an, avec des bourses disponibles (Taiwan Scholarship, Huayu Enrichment Scholarship).",
+            "ÉCOLES DE LANGUE À TAIWAN — Les Mandarin Training Centers (MTC) des universités sont excellents : NTNU 師大 (le plus célèbre, à Taipei), NTU 台大, NCKU 成大 (à Tainan, moins cher). Les cours vont de 3 mois à 1 an, avec des bourses disponibles (Taiwan Scholarship, Huayu Enrichment Scholarship).",
         },
         {
           type: "text",
           content:
-            "PODCASTS — ChinesePod (niveaux varies), Learning Chinese Through Stories (histoires en chinois simplifie), Mandarin Corner (YouTube, sous-titres chinois + pinyin), TeaTime Chinese (histoires et culture). Pour le taiwanais specifiquement : Glossika (inclut le mandarin taiwanais).",
+            "PODCASTS — ChinesePod (niveaux variés), Learning Chinese Through Stories (histoires en chinois simplifié), Mandarin Corner (YouTube, sous-titres chinois + pinyin), TeaTime Chinese (histoires et culture). Pour le taiwanais spécifiquement : Glossika (inclut le mandarin taiwanais).",
         },
         {
           type: "text",
           content:
-            "SERIES ET FILMS — Commencez par des dramas taiwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, serie), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
+            "SÉRIES ET FILMS — Commencez par des dramas taiwanais avec sous-titres chinois : 我的少女時代 (Our Times, film), 想見你 (Someday or One Day, série), 俗女養成記 (The Making of an Ordinary Woman). Les sous-titres chinois sont essentiels pour progresser en lecture.",
         },
         {
           type: "text",
           content:
-            "OBJECTIFS HSK 3 — Le HSK 3 vise environ 1500-2000 mots. Les nouvelles structures incluent : les complements de degre avances, le discours indirect, les phrases conditionnelles complexes, l'expression d'hypotheses, et la narration d'evenements passes en detail. La lecture de textes plus longs (articles de journal simplifies) sera au programme.",
+            "OBJECTIFS HSK 3 — Le HSK 3 vise environ 1500-2000 mots. Les nouvelles structures incluent : les compléments de degré avancés, le discours indirect, les phrases conditionnelles complexes, l'expression d'hypothèses, et la narration d'événements passés en détail. La lecture de textes plus longs (articles de journal simplifiés) sera au programme.",
         },
         {
           type: "text",
           content:
-            "APPLICATIONS — Pleco (dictionnaire incontournable), Skritter (ecriture des caracteres), Anki (flashcards avec repetition espacee), HelloTalk (echanges linguistiques avec des Taiwanais), The Chairman's Bao (articles d'actualite en chinois par niveau).",
+            "APPLICATIONS — Pleco (dictionnaire incontournable), Skritter (écriture des caractères), Anki (flashcards avec répétition espacée), HelloTalk (échanges linguistiques avec des Taiwanais), The Chairman's Bao (articles d'actualité en chinois par niveau).",
         },
       ],
     },
@@ -90,18 +90,18 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "你已經很棒了！(nǐ yǐjīng hěn bàng le!) — Tu es deja formidable !",
+            "你已經很棒了！(nǐ yǐjīng hěn bàng le!) — Tu es déjà formidable !",
         },
         {
           type: "text",
           content:
-            "Apprendre le chinois est l'un des defis les plus ambitieux qu'un francophone puisse relever. Chaque caractere appris, chaque phrase comprise, chaque conversation reussie est une victoire. Vous avez parcouru un chemin enorme depuis le tout debut.",
+            "Apprendre le chinois est l'un des défis les plus ambitieux qu'un francophone puisse relever. Chaque caractère appris, chaque phrase comprise, chaque conversation réussie est une victoire. Vous avez parcouru un chemin énorme depuis le tout début.",
         },
         {
           type: "example",
           native: "學中文的路很長，但是只要你不放棄，每天進步一點點，你一定會成功的。",
           romanization: "xué Zhōngwén de lù hěn cháng, dànshì zhǐyào nǐ bú fàngqì, měi tiān jìnbù yìdiǎndiǎn, nǐ yídìng huì chénggōng de.",
-          translation: "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, que tu progresses un peu chaque jour, tu reussiras forcement.",
+          translation: "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, que tu progresses un peu chaque jour, tu réussiras forcément.",
           content: "Cette phrase combine plusieurs structures HSK 2 : 只要...就, 不放棄, 每天, 一定會...的.",
         },
         {
@@ -109,12 +109,12 @@ export const unit88: CourseUnit = {
           native: "加油！我們下一個級別見！",
           romanization: "jiāyóu! wǒmen xià yí gè jíbié jiàn!",
           translation: "Courage ! On se retrouve au prochain niveau !",
-          content: "加油 est l'encouragement le plus courant en chinois. Litteralement : ajoute de l'huile (= de l'energie) !",
+          content: "加油 est l'encouragement le plus courant en chinois. Littéralement : ajoute de l'huile (= de l'énergie) !",
         },
         {
           type: "tip",
           content:
-            "N'oubliez pas : la meilleure facon de consolider votre HSK 2 est de VIVRE en chinois. Parlez avec vos amis taiwanais, commandez en chinois au restaurant, lisez les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taiwan est votre meilleure salle de classe !)",
+            "N'oubliez pas : la meilleure façon de consolider votre HSK 2 est de VIVRE en chinois. Parlez avec vos amis taiwanais, commandez en chinois au restaurant, lisez les menus, les panneaux, les messages. Chaque interaction est un exercice. 台灣是你最好的教室！(Taiwan est votre meilleure salle de classe !)",
         },
       ],
     },
@@ -122,9 +122,9 @@ export const unit88: CourseUnit = {
 
   keyPoints: [
     "HSK 2 = ~1000 mots, 10 structures grammaticales essentielles, TOCFL Band A2.",
-    "Vous pouvez gerer la plupart des situations quotidiennes a Taiwan de maniere autonome.",
-    "Pour le HSK 3 : ecoles de langue (NTNU, NTU), podcasts, series taiwanaises, applications.",
-    "La cle de la progression : pratiquer chaque jour, ne pas avoir peur de faire des erreurs.",
+    "Vous pouvez gérer la plupart des situations quotidiennes à Taiwan de manière autonome.",
+    "Pour le HSK 3 : écoles de langue (NTNU, NTU), podcasts, séries taiwanaises, applications.",
+    "La clé de la progression : pratiquer chaque jour, ne pas avoir peur de faire des erreurs.",
     "加油！每天進步一點點，你一定會成功的！",
   ],
 
@@ -133,24 +133,24 @@ export const unit88: CourseUnit = {
       term: "成功",
       romanization: "chénggōng",
       reading: "ㄔㄥˊ ㄍㄨㄥ",
-      french: "Reussir, succes",
+      french: "Réussir, succès",
       english: "To succeed, success",
       example: {
         sentence: "只要努力，一定會成功。",
         romanization: "zhǐyào nǔlì, yídìng huì chénggōng.",
-        translation: "Du moment qu'on fait des efforts, on reussira forcement.",
+        translation: "Du moment qu'on fait des efforts, on réussira forcément.",
       },
     },
     {
       term: "進步",
       romanization: "jìnbù",
       reading: "ㄐㄧㄣˋ ㄅㄨˋ",
-      french: "Progresser, progres",
+      french: "Progresser, progrès",
       english: "To progress, improvement",
       example: {
         sentence: "你的中文進步很多！",
         romanization: "nǐ de Zhōngwén jìnbù hěn duō!",
-        translation: "Ton chinois a beaucoup progresse !",
+        translation: "Ton chinois a beaucoup progressé !",
       },
     },
     {
@@ -162,19 +162,19 @@ export const unit88: CourseUnit = {
       example: {
         sentence: "他很努力學中文。",
         romanization: "tā hěn nǔlì xué Zhōngwén.",
-        translation: "Il travaille tres dur pour apprendre le chinois.",
+        translation: "Il travaille très dur pour apprendre le chinois.",
       },
     },
     {
       term: "堅持",
       romanization: "jiānchí",
       reading: "ㄐㄧㄢ ㄔˊ",
-      french: "Perseverer, tenir bon",
+      french: "Persévérer, tenir bon",
       english: "To persevere, to persist",
       example: {
         sentence: "學語言最重要的是堅持。",
         romanization: "xué yǔyán zuì zhòngyào de shì jiānchí.",
-        translation: "Le plus important pour apprendre une langue, c'est de perseverer.",
+        translation: "Le plus important pour apprendre une langue, c'est de persévérer.",
       },
     },
     {
@@ -186,7 +186,7 @@ export const unit88: CourseUnit = {
       example: {
         sentence: "我的目標是通過HSK三級。",
         romanization: "wǒ de mùbiāo shì tōngguò HSK sān jí.",
-        translation: "Mon objectif est de reussir le HSK 3.",
+        translation: "Mon objectif est de réussir le HSK 3.",
       },
     },
     {
@@ -205,12 +205,12 @@ export const unit88: CourseUnit = {
       term: "畢業",
       romanization: "bìyè",
       reading: "ㄅㄧˋ ㄧㄝˋ",
-      french: "Obtenir son diplome, finir ses etudes",
+      french: "Obtenir son diplôme, finir ses études",
       english: "To graduate",
       example: {
         sentence: "恭喜你從HSK二級畢業了！",
         romanization: "gōngxǐ nǐ cóng HSK èr jí bìyè le!",
-        translation: "Felicitations pour avoir termine le HSK 2 !",
+        translation: "Félicitations pour avoir terminé le HSK 2 !",
       },
     },
     {
@@ -222,7 +222,7 @@ export const unit88: CourseUnit = {
       example: {
         sentence: "請繼續加油！",
         romanization: "qǐng jìxù jiāyóu!",
-        translation: "Continuez a vous donner du courage !",
+        translation: "Continuez à vous donner du courage !",
       },
     },
     {
@@ -241,12 +241,12 @@ export const unit88: CourseUnit = {
       term: "夢想",
       romanization: "mèngxiǎng",
       reading: "ㄇㄥˋ ㄒㄧㄤˇ",
-      french: "Reve, aspiration",
+      french: "Rêve, aspiration",
       english: "Dream, aspiration",
       example: {
         sentence: "我的夢想是在台灣生活。",
         romanization: "wǒ de mèngxiǎng shì zài Táiwān shēnghuó.",
-        translation: "Mon reve est de vivre a Taiwan.",
+        translation: "Mon rêve est de vivre à Taiwan.",
       },
     },
   ],
@@ -255,7 +255,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex1",
       type: "translate",
-      question: "Traduisez : « Je viens d'arriver a Taiwan, je ne comprends pas encore tres bien le chinois. »",
+      question: "Traduisez : « Je viens d'arriver à Taiwan, je ne comprends pas encore très bien le chinois. »",
       correctAnswer: "我剛到台灣，中文還聽不太懂",
       options: [
         "我剛到台灣，中文還聽不太懂",
@@ -279,7 +279,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex2",
       type: "translate",
-      question: "Traduisez : « Non seulement il sait parler chinois, mais en plus il sait ecrire des caracteres traditionnels. »",
+      question: "Traduisez : « Non seulement il sait parler chinois, mais en plus il sait écrire des caractères traditionnels. »",
       correctAnswer: "他不但會說中文，而且還會寫繁體字",
       options: [
         "他不但會說中文，而且還會寫繁體字",
@@ -303,7 +303,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex3",
       type: "translate",
-      question: "Traduisez : « La soupe de boeuf de ce restaurant est la meilleure que j'aie jamais goutee. »",
+      question: "Traduisez : « La soupe de bœuf de ce restaurant est la meilleure que j'aie jamais goûtée. »",
       correctAnswer: "這家餐廳的牛肉麵是我吃過最好吃的",
       options: [
         "這家餐廳的牛肉麵是我吃過最好吃的",
@@ -327,7 +327,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex4",
       type: "translate",
-      question: "Traduisez : « Range ton telephone dans ton sac, le professeur arrive. »",
+      question: "Traduisez : « Range ton téléphone dans ton sac, le professeur arrive. »",
       correctAnswer: "把手機放進包包裡，老師快來了",
       options: [
         "把手機放進包包裡，老師快來了",
@@ -351,7 +351,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex5",
       type: "translate",
-      question: "Traduisez : « Du moment que tu perseveres, tu reussiras. »",
+      question: "Traduisez : « Du moment que tu persévères, tu réussiras. »",
       correctAnswer: "只要你堅持，就一定會成功",
       options: [
         "只要你堅持，就一定會成功",
@@ -376,18 +376,18 @@ export const unit88: CourseUnit = {
       id: "unit-88-ex6",
       type: "comprehension",
       question: "Que signifie 加油 en chinois ?",
-      correctAnswer: "C'est un encouragement qui signifie « Courage ! / Allez ! », litteralement « ajoute de l'huile »",
+      correctAnswer: "C'est un encouragement qui signifie « Courage ! / Allez ! », littéralement « ajoute de l'huile »",
       options: [
-        "C'est un encouragement qui signifie « Courage ! / Allez ! », litteralement « ajoute de l'huile »",
+        "C'est un encouragement qui signifie « Courage ! / Allez ! », littéralement « ajoute de l'huile »",
         "C'est une expression pour dire « j'ai faim »",
-        "C'est une facon de dire « au revoir »",
+        "C'est une façon de dire « au revoir »",
         "C'est un mot pour commander de l'essence",
       ],
     },
     {
       id: "unit-88-ex7",
       type: "comprehension",
-      question: "Quel est l'equivalent du HSK 2 dans le systeme TOCFL taiwanais ?",
+      question: "Quel est l'équivalent du HSK 2 dans le système TOCFL taiwanais ?",
       correctAnswer: "TOCFL Band A2",
       options: [
         "TOCFL Band A2",
@@ -399,10 +399,10 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex8",
       type: "comprehension",
-      question: "Quelle est la meilleure facon de progresser apres le HSK 2 a Taiwan ?",
-      correctAnswer: "S'inscrire dans un Mandarin Training Center (MTC), regarder des series taiwanaises, et pratiquer chaque jour",
+      question: "Quelle est la meilleure façon de progresser après le HSK 2 à Taiwan ?",
+      correctAnswer: "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taiwanaises, et pratiquer chaque jour",
       options: [
-        "S'inscrire dans un Mandarin Training Center (MTC), regarder des series taiwanaises, et pratiquer chaque jour",
+        "S'inscrire dans un Mandarin Training Center (MTC), regarder des séries taiwanaises, et pratiquer chaque jour",
         "Seulement lire des livres de grammaire sans parler",
         "Ne parler qu'en anglais avec des Taiwanais",
         "Attendre d'avoir un niveau parfait avant de parler",
@@ -424,9 +424,9 @@ export const unit88: CourseUnit = {
       id: "unit-88-ex10",
       type: "comprehension",
       question: "Que signifie la phrase 學中文的路很長，但是只要你不放棄，你一定會成功的 ?",
-      correctAnswer: "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, tu reussiras forcement",
+      correctAnswer: "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, tu réussiras forcément",
       options: [
-        "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, tu reussiras forcement",
+        "Le chemin de l'apprentissage du chinois est long, mais du moment que tu n'abandonnes pas, tu réussiras forcément",
         "Le chinois est trop difficile, il vaut mieux abandonner",
         "Il faut aller en Chine pour apprendre le chinois",
         "L'apprentissage du chinois est rapide et facile",
@@ -435,18 +435,18 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex11",
       type: "fill-blank",
-      question: "我的___是在台灣工作和生活。(Mon reve est de travailler et vivre a Taiwan.)",
+      question: "我的___是在台灣工作和生活。(Mon rêve est de travailler et vivre à Taiwan.)",
       correctAnswer: "夢想",
       options: ["夢想", "努力", "堅持", "目標"],
       optionsHint: ["mèngxiǎng", "nǔlì", "jiānchí", "mùbiāo"],
       optionsReading: ["ㄇㄥˋ ㄒㄧㄤˇ", "ㄋㄨˇ ㄌㄧˋ", "ㄐㄧㄢ ㄔˊ", "ㄇㄨˋ ㄅㄧㄠ"],
-      hint: "Quel mot signifie 'reve, aspiration' ?",
+      hint: "Quel mot signifie 'rêve, aspiration' ?",
       hintReading: "Quel mot signifie 'reve, aspiration' ?",
     },
     {
       id: "unit-88-ex12",
       type: "fill-blank",
-      question: "你的中文___很多，比上個月好多了！(Ton chinois a beaucoup progresse, c'est bien mieux que le mois dernier !)",
+      question: "你的中文___很多，比上個月好多了！(Ton chinois a beaucoup progressé, c'est bien mieux que le mois dernier !)",
       correctAnswer: "進步",
       options: ["進步", "成功", "繼續", "加油"],
       optionsHint: ["jìnbù", "chénggōng", "jìxù", "jiāyóu"],
@@ -457,12 +457,12 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex13",
       type: "fill-blank",
-      question: "學語言最重要的是___，不要放棄。(Le plus important pour apprendre une langue est de perseverer, ne pas abandonner.)",
+      question: "學語言最重要的是___，不要放棄。(Le plus important pour apprendre une langue est de persévérer, ne pas abandonner.)",
       correctAnswer: "堅持",
       options: ["堅持", "自信", "畢業", "夢想"],
       optionsHint: ["jiānchí", "zìxìn", "bìyè", "mèngxiǎng"],
       optionsReading: ["ㄐㄧㄢ ㄔˊ", "ㄗˋ ㄒㄧㄣˋ", "ㄅㄧˋ ㄧㄝˋ", "ㄇㄥˋ ㄒㄧㄤˇ"],
-      hint: "Quel mot signifie 'perseverer, tenir bon' ?",
+      hint: "Quel mot signifie 'persévérer, tenir bon' ?",
       hintReading: "Quel mot signifie 'perseverer, tenir bon' ?",
     },
     {
@@ -498,7 +498,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex15",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Felicitations, tu as termine le HSK 2, continue tes efforts ! »",
+      question: "Remettez dans l'ordre : « Félicitations, tu as terminé le HSK 2, continue tes efforts ! »",
       correctAnswer: "恭喜你HSK二級畢業了，繼續努力",
       options: [
         "恭喜你",
@@ -525,7 +525,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex16",
       type: "translate",
-      question: "Traduisez : « Mon objectif est de reussir le HSK 3 l'annee prochaine. »",
+      question: "Traduisez : « Mon objectif est de réussir le HSK 3 l'année prochaine. »",
       correctAnswer: "我的目標是明年通過HSK三級",
       options: [
         "我的目標是明年通過HSK三級",
@@ -573,12 +573,12 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex18",
       type: "fill-blank",
-      question: "恭喜你HSK二級___了！(Felicitations pour avoir termine le HSK 2 !)",
+      question: "恭喜你HSK二級___了！(Félicitations pour avoir terminé le HSK 2 !)",
       correctAnswer: "畢業",
       options: ["畢業", "成功", "繼續", "努力"],
       optionsHint: ["bìyè", "chénggōng", "jìxù", "nǔlì"],
       optionsReading: ["ㄅㄧˋ ㄧㄝˋ", "ㄔㄥˊ ㄍㄨㄥ", "ㄐㄧˋ ㄒㄩˋ", "ㄋㄨˇ ㄌㄧˋ"],
-      hint: "Quel mot signifie 'terminer ses etudes / obtenir son diplome' ?",
+      hint: "Quel mot signifie 'terminer ses études / obtenir son diplôme' ?",
       hintReading: "Quel mot signifie 'terminer ses etudes / obtenir son diplome' ?",
     },
     {
@@ -595,7 +595,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex20",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Chaque jour progresse un petit peu, tu reussiras forcement. »",
+      question: "Remettez dans l'ordre : « Chaque jour progresse un petit peu, tu réussiras forcément. »",
       correctAnswer: "每天進步一點點，你一定會成功的",
       options: [
         "每天",

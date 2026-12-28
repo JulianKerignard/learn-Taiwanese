@@ -72,7 +72,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les caractères traditionnels — L'art d'écrire",
+    title: "Les caractères traditionnels, un art d'écrire",
     type: "theory",
     content: [
       {
@@ -117,7 +117,7 @@ const sections: CourseSection[] = [
         native: "清 晴 請 情",
         romanization: "qīng qíng qǐng qíng",
         translation:
-          "clair/pur, ensoleillé, s'il vous plaît, sentiment — tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(coeur)",
+          "clair/pur, ensoleillé, s'il vous plaît, sentiment — tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(cœur)",
       },
       {
         type: "text",
@@ -145,7 +145,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Le système de tons — Ne le négligez pas",
+    title: "Le système de tons : ne le négligez pas",
     type: "grammar",
     content: [
       {
@@ -254,7 +254,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Pinyin et Zhuyin — Vos deux alliés",
+    title: "Pinyin et zhuyin, vos deux alliés",
     type: "theory",
     content: [
       {

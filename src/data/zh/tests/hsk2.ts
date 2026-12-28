@@ -312,9 +312,9 @@ const listeningSection = {
       id: "hsk2-l-26",
       type: "listen" as const,
       question: "這家餐廳的牛肉麵很好吃",
-      correctAnswer: "La soupe de nouilles au boeuf de ce restaurant est délicieuse",
+      correctAnswer: "La soupe de nouilles au bœuf de ce restaurant est délicieuse",
       options: [
-        "La soupe de nouilles au boeuf de ce restaurant est délicieuse",
+        "La soupe de nouilles au bœuf de ce restaurant est délicieuse",
         "Ce restaurant n'a pas de nouilles",
         "Ce restaurant est trop cher",
         "Ce restaurant est fermé aujourd'hui",
@@ -706,7 +706,7 @@ const readingSection = {
 
 export const hsk2Test: MockTest = {
   id: "hsk-2",
-  title: "HSK 2 — Test blanc",
+  title: "HSK 2 : test blanc",
   titleNative: "HSK二級模擬考試",
   level: 2,
   description:

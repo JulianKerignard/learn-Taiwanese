@@ -87,7 +87,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Taiwan et la Chine continentale — Les différences",
+    title: "Taiwan et la Chine continentale : les différences",
     type: "theory",
     content: [
       {
@@ -340,7 +340,7 @@ const cultureLesson: Lesson = {
       reading: "ㄍㄨㄥ ㄒㄧˇ ㄈㄚ ㄘㄞˊ",
       french: "Félicitations et prospérité !",
       english: "Congratulations and prosperity!",
-      context: "Le voeu classique du Nouvel An chinois.",
+      context: "Le vœu classique du Nouvel An chinois.",
     },
     {
       native: "中秋節快樂！",

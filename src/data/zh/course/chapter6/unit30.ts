@@ -80,7 +80,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Quelques expressions d'encouragement pour la route. Apprends-les par coeur — elles te serviront tous les jours.",
+            "Quelques expressions d'encouragement pour la route. Apprends-les par cœur — elles te serviront tous les jours.",
         },
         {
           type: "example",

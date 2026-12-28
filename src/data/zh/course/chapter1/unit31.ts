@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit31: CourseUnit = {
   id: "unit-31",
   number: 31,
-  title: "Le Zhuyin (Bopomofo) — Le système taiwanais",
+  title: "Le zhuyin (bopomofo), le système taiwanais",
   titleNative: "注音符號——台灣的拼音系統",
   chapter: 1,
   description:
