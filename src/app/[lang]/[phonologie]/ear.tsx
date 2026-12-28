@@ -1,16 +1,16 @@
 "use client";
 
 /* What the listening exercises of both editions share: the run of questions,
-   the word that is heard, and the marked copy. */
+   the word that is heard, the answers that are drawings, and the copy at the end. */
 
 import { useCallback, useEffect, useRef, useState, type ComponentProps, type KeyboardEvent, type ReactNode } from "react";
 import { Speaker } from "@/components/AudioButton";
 import { Choice } from "@/components/Choices";
-import PageHead from "@/components/PageHead";
+import MarkedCopy, { TO_REDO } from "@/components/MarkedCopy";
 import { Thumb } from "@/components/Question";
-import { ScoreMark, TopMark } from "@/components/RedPen";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import type { LanguageSegment } from "@/lib/language";
+import { stampDay } from "@/lib/storage";
 import { speak } from "@/lib/tts";
 
 export interface Answer<Q> {
@@ -24,6 +24,7 @@ export function useSitting<Q>(draw: () => Q[]) {
   const [questions, setQuestions] = useState(draw);
   const [answers, setAnswers] = useState<Answer<Q>[]>([]);
   const [index, setIndex] = useState(0);
+  const [stamped, setStamped] = useState(false);
   const answer: Answer<Q> | undefined = answers[index];
 
   return {
@@ -34,17 +35,24 @@ export function useSitting<Q>(draw: () => Q[]) {
     upcoming: questions[index + 1] as Q | undefined,
     answer,
     answers,
+    /** Brought to its end, it was the first of the day. */
+    stamped,
     pick(picked: string, right: boolean) {
-      if (!answer) setAnswers([...answers, { question: questions[index], picked, right }]);
+      if (answer) return;
+      setAnswers([...answers, { question: questions[index], picked, right }]);
+      if (index === questions.length - 1) setStamped(stampDay());
     },
     next: () => setIndex(index + 1),
-    again() {
-      setQuestions(draw());
+    /** Another sitting, on other questions. */
+    start(others: Q[]) {
+      setQuestions(others);
       setAnswers([]);
       setIndex(0);
     },
   };
 }
+
+type Sitting<Q> = ReturnType<typeof useSitting<Q>>;
 
 /** A view that replaces another starts at its top, and takes the focus: the button that led here is gone. */
 export function Arrival({ className, ...props }: ComponentProps<"div">) {
@@ -65,11 +73,19 @@ export function Stage({ children }: { children: ReactNode }) {
   }
 
   return (
-    <Arrival onKeyDown={onKeyDown} className="page pb-40">
+    <Arrival onKeyDown={onKeyDown} className="page max-md:pt-6 max-md:pb-40">
       {children}
     </Arrival>
   );
 }
+
+/**
+ * On the grid that holds a Listen: what is written when there is no sound takes
+ * the whole width, under the rest. In the column of the speaker it would push
+ * the drawing aside, and the answers off the screen.
+ */
+export const SOUNDLESS =
+  "[&>[role=alert]]:col-span-full [&>[role=alert]]:row-start-3 [&>[role=alert]]:pt-2 [&>[role=alert]]:text-sm";
 
 /** The word to recognise, said as the question appears and again at each press. */
 export function Listen({ text, rate, spelt }: { text: string; rate?: number; spelt: string }) {
@@ -106,7 +122,7 @@ export function Listen({ text, rate, spelt }: { text: string; rate?: number; spe
       </button>
       {/* Without sound the question cannot be answered: read what it would have said. */}
       {silent && (
-        <p role="alert" className="mt-2 text-sm">
+        <p role="alert">
           Son indisponible. Tu aurais entendu <strong>{spelt}</strong>
         </p>
       )}
@@ -115,14 +131,15 @@ export function Listen({ text, rate, spelt }: { text: string; rate?: number; spe
 }
 
 /**
- * An answer that is a drawing. The mark of the verdict has its place from the
- * start: a drawing would shrink to make room for it.
+ * An answer that is a drawing. Marked, it is black: a red melody in the green
+ * frame of the right answer would say two things. The mark of the verdict has
+ * its place from the start: the drawing would shrink to make room for it.
  */
 export function DrawnChoice({ state, children, ...choice }: ComponentProps<typeof Choice>) {
   const marked = state === "right" || state === "wrong";
   return (
     <Choice state={state} {...choice}>
-      <span className={cn("block", !marked && "mr-9")}>
+      <span className={cn("block", marked ? "text-ink" : "mr-9")}>
         <span className="block [container-type:inline-size]">{children}</span>
       </span>
     </Choice>
@@ -139,62 +156,81 @@ export function Next({ last, onClick }: { last: boolean; onClick: () => void }) 
   );
 }
 
-/** The exercise handed back: the grade in red, a table of figures, then the corrections. */
-export function MarkedCopy({
+/** What was answered by mistake, crossed out in red. The right answer stands beside it, in black. */
+export function Struck({ children }: { children: ReactNode }) {
+  return (
+    <del className="decoration-pen decoration-2">
+      <span className="sr-only">Ta réponse : </span>
+      {children}
+    </del>
+  );
+}
+
+/** The exercise handed back: the words missed, a sitting on them alone, and the way out. */
+export function EarCopy<Q>({
   lang,
-  right,
-  total,
+  above,
+  sitting: { answers, stamped, start },
+  retry,
+  draw,
+  note,
   figures,
-  advice,
-  onAgain,
   exit,
   children,
 }: {
   lang: LanguageSegment;
-  right: number;
-  total: number;
+  /** What it was the exercise of. */
+  above: string;
+  sitting: Sitting<Q>;
+  /** The questions missed, ready to be asked again. */
+  retry: (missed: Q[]) => Q[];
+  /** Other questions. */
+  draw: () => Q[];
+  note?: ReactNode;
   figures: [label: ReactNode, value: string][];
-  advice?: ReactNode;
-  onAgain: () => void;
-  exit: ReactNode;
-  children: ReactNode;
+  exit: { label: string; onClick: () => void };
+  /** One correction. */
+  children: (answer: Answer<Q>) => ReactNode;
 }) {
-  const language = LANGUAGES[lang];
+  const missed = answers.filter((answer) => !answer.right);
+  const right = answers.length - missed.length;
+  const redo = right / answers.length < TO_REDO;
+  const leave = (
+    <button type="button" onClick={exit.onClick} className={cn("text-balance", redo ? "btn-secondary" : "btn-primary")}>
+      {exit.label}
+    </button>
+  );
   return (
-    <Arrival>
-      <PageHead lang={lang} title="Exercice corrigé" sign="phonology" tabs={null} />
-      <div className="page">
-        <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
-          <div className="flex flex-col items-start gap-8">
-            {right === total ? (
-              <TopMark language={language} />
-            ) : (
-              <ScoreMark value={right} total={total} lang={language.contentLang} />
-            )}
-            {advice && <p className="max-w-[44ch]">{advice}</p>}
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              <button type="button" onClick={onAgain} className="btn-primary">
-                Refaire {total} mots
-              </button>
-              {exit}
-            </div>
-          </div>
-          <dl className="ruled self-start">
-            {figures.map(([label, value], i) => (
-              <div key={i} className="flex justify-between gap-6 py-3">
-                <dt>{label}</dt>
-                <dd className="shrink-0 font-bold tabular-nums">{value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-        {right < total && (
-          <section className="mt-14">
-            <h2 className="mb-3 text-xl md:text-2xl">{total - right > 1 ? "Les mots à reprendre" : "Le mot à reprendre"}</h2>
-            <ul className="ruled">{children}</ul>
-          </section>
-        )}
-      </div>
-    </Arrival>
+    <MarkedCopy
+      lang={lang}
+      title={redo ? "Exercice à refaire" : "Exercice réussi"}
+      above={above}
+      sign="phonology"
+      right={right}
+      total={answers.length}
+      stamped={stamped}
+      note={note}
+      figures={figures}
+      actions={
+        <>
+          {!redo && leave}
+          <button
+            type="button"
+            onClick={() => start(missed.length ? retry(missed.map((answer) => answer.question)) : draw())}
+            className={cn("text-balance", redo ? "btn-primary" : "btn-secondary")}
+          >
+            {missed.length > 1 ? `Reprendre ces ${missed.length} mots` : missed.length ? "Reprendre ce mot" : "D’autres mots"}
+          </button>
+          {redo && leave}
+        </>
+      }
+    >
+      {missed.length > 0 && (
+        <section>
+          <h2 className="mb-3 text-xl md:text-2xl">{missed.length > 1 ? "Les mots à reprendre" : "Le mot à reprendre"}</h2>
+          <ul className="ruled">{missed.map(children)}</ul>
+        </section>
+      )}
+    </MarkedCopy>
   );
 }

@@ -10,13 +10,13 @@ import type { TonePair } from "@/data/zh/tone-pairs";
 import type { LanguageSegment } from "@/lib/language";
 import { Arrival } from "./ear";
 import ToneStaff from "./ToneStaff";
-import { isAcquired, pairName, pairTones, type PairProgress } from "./tones";
+import { isAcquired, pairName, pairTones, scoreOf, type PairProgress } from "./tones";
 
 /** What the drawing shows that the numbers of the tones do not say. */
 function remarks({ tone1, tone2 }: TonePair): string[] {
   return [
     ...(tone1 === 3 && tone2 === 3
-      ? ["Deux 3e tons à la suite : le premier se dit comme un 2e. En pointillé, le ton écrit."]
+      ? ["Deux 3e tons de suite : le premier se dit comme un 2e. En pointillé, le ton écrit."]
       : tone1 === 3
         ? ["Devant une autre syllabe, le 3e ton reste dans les graves : il ne remonte presque pas."]
         : []),
@@ -56,23 +56,20 @@ export default function TonePairPage({
         tabs={null}
       >
         <p>
-          {pair.words.length} mots suivent cette mélodie.
-          {progress && ` ${progress.correct} / ${progress.total} jusqu’ici${isAcquired(progress) ? ", paire acquise" : ""}.`}
+          {pair.words.length} mots suivent cette mélodie.{" "}
+          {progress && <Mixed>{isAcquired(progress) ? `Paire acquise : ${scoreOf(progress)}.` : `${scoreOf(progress)} jusqu’ici.`}</Mixed>}
         </p>
-        <button type="button" onClick={onPractise} className="btn-primary mt-5">
-          S’exercer sur cette paire
-        </button>
       </PageHead>
-      <div className="page grid gap-x-16 gap-y-8 md:grid-cols-2">
-        <div className="self-start md:sticky md:top-8">
+      <div className="page grid gap-x-16 gap-y-8 md:grid-cols-2 md:grid-rows-[auto_1fr]">
+        <div>
           <ToneStaff key={heard} tones={pairTones(pair)} lines fresh={heard > 0} className="border border-rule" />
           {remarks(pair).map((remark) => (
             <p key={remark} className="mt-4 max-w-[48ch]">
-              {remark}
+              <Mixed>{remark}</Mixed>
             </p>
           ))}
         </div>
-        <ul className="ruled self-start">
+        <ul className="ruled self-start md:col-start-2 md:row-span-2 md:row-start-1">
           {pair.words.map((word) => (
             <li key={word.native} className="flex items-center gap-4 py-3" onClickCapture={() => setHeard(heard + 1)}>
               <Squares text={word.native} lang={contentLang} readings={word.reading.split(" ")} size="4.5rem" className="w-36 shrink-0" />
@@ -84,6 +81,9 @@ export default function TonePairPage({
             </li>
           ))}
         </ul>
+        <button type="button" onClick={onPractise} className="btn-primary self-start md:justify-self-start">
+          S’exercer sur cette paire
+        </button>
       </div>
     </Arrival>
   );

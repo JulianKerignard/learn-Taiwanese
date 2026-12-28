@@ -2,7 +2,7 @@ import Tally from "@/components/Tally";
 import type { TonePair } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import ToneStaff from "./ToneStaff";
-import { ACQUIRED, TONES, TONE_TEXT, isAcquired, pairName, pairTones, toneName, type PairProgress, type ToneProgress } from "./tones";
+import { ACQUIRED, TONES, TONE_TEXT, isAcquired, pairName, pairTones, scoreOf, toneName, type PairProgress, type ToneProgress } from "./tones";
 
 /** Every way two tones follow each other: a double-entry table that fills in as the pairs are learnt. */
 export default function TonePairs({
@@ -64,7 +64,7 @@ export default function TonePairs({
         </p>
         <Tally value={acquired} max={pairs.length} />
         <p className="mt-3 text-sm text-soft">
-          Une paire est acquise à partir de {ACQUIRED.answers} bonnes réponses et de {ACQUIRED.rate} % de réussite.
+          Une paire est acquise à partir de {ACQUIRED.answers} bonnes réponses et de {ACQUIRED.rate}&nbsp;% de réussite.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@ function PairCell({
   onOpen: (pairId: string) => void;
 }) {
   const done = isAcquired(progress);
-  const state = done ? "acquise" : progress ? `${progress.correct} / ${progress.total} bonnes réponses` : "pas encore travaillée";
+  const state = done ? "acquise" : progress ? scoreOf(progress) : "pas encore travaillée";
   return (
     <button
       type="button"

@@ -11,10 +11,10 @@ import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
-import { DrawnChoice, Listen, MarkedCopy, Next, Stage, useSitting, type Answer } from "./ear";
+import { DrawnChoice, EarCopy, Listen, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
 import SungWord from "./SungWord";
 import ToneStaff from "./ToneStaff";
-import { isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion } from "./tones";
+import { askAgain, isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion } from "./tones";
 
 /** Slower than elsewhere: it is the melody that has to be followed. */
 const RATE = 0.7;
@@ -43,6 +43,7 @@ export default function ToneSitting({
   const contentLang = useContentLang();
   const sitting = useSitting(draw);
   const { index, total, question, upcoming, answers } = sitting;
+  const title = focus ? pairName(focus) : "Les tons à l’oreille";
 
   useEffect(() => {
     prefetchSpeech([question, upcoming].flatMap((q) => q?.word.native ?? []), RATE);
@@ -53,37 +54,31 @@ export default function ToneSitting({
       const asked = answers.filter((a) => a.question.find === find);
       return `${asked.filter((a) => a.right).length} / ${asked.length}`;
     };
+    const asked = (find: ToneQuestion["find"]) => answers.some((a) => a.question.find === find);
     return (
-      <MarkedCopy
+      <EarCopy
         lang={lang}
-        right={answers.filter((a) => a.right).length}
-        total={total}
+        above={title}
+        sitting={sitting}
+        retry={askAgain}
+        draw={draw}
         figures={[
-          ["Du son à la mélodie", count("melody")],
-          ["De la mélodie au mot", count("word")],
-          ...(focus ? [[pairName(focus), isAcquired(progress[focus.id]) ? "acquise" : "à revoir"] as [string, string]] : []),
+          ...(asked("melody") ? [["Du son à la mélodie", count("melody")] as [string, string]] : []),
+          ...(asked("word") ? [["De la mélodie au mot", count("word")] as [string, string]] : []),
+          ...(focus ? [["Cette paire", isAcquired(progress[focus.id]) ? "acquise" : "en cours"] as [string, string]] : []),
           ["Paires acquises", `${pairs.filter((p) => isAcquired(progress[p.id])).length} / ${pairs.length}`],
         ]}
-        onAgain={sitting.again}
-        exit={
-          <button type="button" onClick={onExit} className="link">
-            {focus ? "Revenir à la paire" : "Revenir aux tons"}
-          </button>
-        }
+        exit={{ label: focus ? "Retour à la paire" : "Retour aux tons", onClick: onExit }}
       >
-        {answers
-          .filter((a) => !a.right)
-          .map((a, i) => (
-            <Missed key={i} answer={a} pairs={pairs} />
-          ))}
-      </MarkedCopy>
+        {(answer) => <Missed key={answer.question.word.native} answer={answer} />}
+      </EarCopy>
     );
   }
 
   return (
     <>
       <SittingHead
-        title={focus ? pairName(focus) : "Les tons à l’oreille"}
+        title={title}
         exit={onExit}
         written={answers.slice(0, index).map((a) => a.question.word.native[0])}
         total={total}
@@ -126,7 +121,7 @@ function Ask({
 
   return (
     <Question
-      title={byEar ? "Quelle mélodie entends-tu ?" : "Quel mot suit cette mélodie ?"}
+      title={<Mixed>{byEar ? "Quelle mélodie entends-tu ?" : "Quel mot suit cette mélodie ?"}</Mixed>}
       answer={
         <>
           <p role="status" className="sr-only">
@@ -139,7 +134,7 @@ function Ask({
               const choice = { digit: i + 1, disabled: !!answer, state: stateOf(id), onClick: () => onPick(id) };
               return byEar ? (
                 <DrawnChoice key={id} {...choice}>
-                  <ToneStaff tones={pairTones(option.pair)} across={3.5} weight={4} className="max-w-32" />
+                  <ToneStaff tones={pairTones(option.pair)} weight={4} plain={!!answer} className="max-w-32" />
                 </DrawnChoice>
               ) : (
                 <Choice
@@ -159,38 +154,54 @@ function Ask({
         </>
       }
     >
-      {/* The sound beside the melody, the reading and the meaning beside the word.
-          Everything the answer brings has its place from the start: it moves nothing. */}
-      <div className="flex gap-4 md:gap-6">
-        <div className={cn("w-28 shrink-0 md:w-36", !byEar && "order-last")}>
-          {byEar && <Listen text={word.native} rate={RATE} spelt={word.romanization} />}
-          {answer && (
-            <p className="mt-2 leading-snug">
-              <strong className="block text-lg leading-snug">{word.romanization}</strong>
-              <Mixed>{word.french}</Mixed>
-            </p>
-          )}
-        </div>
-        <SungWord {...sung(pair, word)} blankMelody={byEar && !answer} blankWord={!answer} fresh={byEar} />
+      {/* The columns of the answers, on a phone. What the answer brings has its
+          place from the start: it moves nothing. */}
+      <div
+        className={cn(
+          "grid grid-cols-2 grid-rows-[auto_1fr] gap-x-2.5 md:gap-x-6",
+          byEar ? "md:grid-cols-[9rem_minmax(0,14rem)]" : "md:grid-cols-[minmax(0,14rem)_1fr]",
+          SOUNDLESS
+        )}
+      >
+        {byEar && <Listen text={word.native} rate={RATE} spelt={word.romanization} />}
+        <p className={cn("mt-2 leading-snug", byEar ? "row-start-2" : "col-start-2", !answer && "invisible")}>
+          <strong className="block text-lg leading-snug">{word.romanization}</strong>
+          <Mixed>{word.french}</Mixed>
+        </p>
+        <SungWord
+          {...sung(pair, word)}
+          blankMelody={byEar && !answer}
+          blankWord={!answer}
+          plain={!!answer}
+          fresh={byEar}
+          className={cn("row-span-2 row-start-1", byEar ? "col-start-2" : "col-start-1")}
+        />
       </div>
     </Question>
   );
 }
 
-function Missed({ answer: { question, picked }, pairs }: { answer: Answer<ToneQuestion>; pairs: TonePair[] }) {
-  const { pair, word } = question;
-  const chosen = pairs.find((p) => p.id === picked);
+function Missed({ answer: { question, picked } }: { answer: Answer<ToneQuestion> }) {
+  const { find, pair, word, options } = question;
+  const chosen = options.find((option) => option.pair.id === picked)!;
   return (
     <li className="flex items-center gap-4 py-4">
-      <SungWord {...sung(pair, word)} className="w-28 shrink-0 md:w-32" />
-      <div className="min-w-0 flex-1">
-        <p className="text-lg font-bold">{word.romanization}</p>
+      <SungWord {...sung(pair, word)} plain className="w-28 shrink-0 md:w-32" />
+      <div className="min-w-0 flex-1 leading-snug">
+        <p className="text-lg leading-tight">
+          {find === "word" && (
+            <>
+              <Struck>{chosen.word.romanization}</Struck>{" "}
+            </>
+          )}
+          <strong>{word.romanization}</strong>
+        </p>
         <p>
           <Mixed>{word.french}</Mixed>
         </p>
-        <p className="mt-1 text-sm text-pretty text-soft">
-          {pairName(pair)}
-          {chosen && `, et non ${pairName(chosen)}`}
+        <p className="mt-1.5 text-sm">
+          {find === "melody" && <Struck>{pairName(chosen.pair)}</Struck>}
+          <span className="block">{pairName(pair)}</span>
         </p>
       </div>
       <AudioButton text={word.native} rate={RATE} />

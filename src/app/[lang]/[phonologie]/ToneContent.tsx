@@ -1,14 +1,15 @@
 "use client";
 
 import { useState } from "react";
+import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
-import Tabs from "@/components/Tabs";
 // Type-only: `import type` is erased at compile time, so the corpus module
 // itself never reaches the browser. The values arrive as props.
 import type { SandhiRule, TonePair } from "@/data/zh/tone-pairs";
 import type { LanguageSegment } from "@/lib/language";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
+import PageTop from "./PageTop";
 import TonePairPage from "./TonePairPage";
 import TonePairs from "./TonePairs";
 import ToneSandhi from "./ToneSandhi";
@@ -95,13 +96,20 @@ export default function ToneContent({
   return (
     <>
       <PageHead lang={lang} title="Les tons" sign="phonology">
-        <p className="text-balance">« ma » veut dire mère, chanvre, cheval ou gronder : seule la mélodie change.</p>
-        <button type="button" autoFocus={pressed === SITTING} onClick={() => press(SITTING)} className="btn-primary mt-5">
-          S’exercer sur {SITTING_LENGTH} mots
-        </button>
+        <p className="text-balance">
+          <Mixed>« ma » veut dire mère ou cheval : seule la mélodie change.</Mixed>
+        </p>
       </PageHead>
       <div className="page">
-        <Tabs items={VIEWS} value={view} onChange={show} label="Les tons" />
+        <PageTop
+          words={SITTING_LENGTH}
+          autoFocus={pressed === SITTING}
+          onPractise={() => press(SITTING)}
+          items={VIEWS}
+          value={view}
+          onChange={show}
+          label="Les tons"
+        />
         <div role="tabpanel" id={`panel-${view}`} aria-labelledby={`tab-${view}`} className="mt-8 md:mt-10">
           {view === "tones" && (
             <ToneScore

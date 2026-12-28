@@ -10,6 +10,7 @@ export default function SungWord({
   tones,
   blankMelody,
   blankWord,
+  plain,
   fresh,
   className,
 }: {
@@ -19,14 +20,16 @@ export default function SungWord({
   tones: number[];
   blankMelody?: boolean;
   blankWord?: boolean;
+  /** The melody in black. */
+  plain?: boolean;
   fresh?: boolean;
-  /** Sets the width: the squares fill it. */
+  /** A width, if not the whole one: the squares fill it. */
   className?: string;
 }) {
   const lang = useContentLang();
   return (
-    <div className={cn("w-44 md:w-56", className)}>
-      <ToneStaff tones={tones} lines blank={blankMelody} fresh={fresh} className="w-[calc(100%-1px)] border border-b-0 border-rule" />
+    <div className={cn("w-full", className)}>
+      <ToneStaff tones={tones} lines blank={blankMelody} plain={plain} fresh={fresh} className="w-[calc(100%-1px)] border border-b-0 border-rule" />
       <Squares text={text} lang={lang} readings={reading.split(" ")} blank={blankWord} size="8rem" />
     </div>
   );

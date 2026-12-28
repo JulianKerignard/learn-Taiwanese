@@ -1,4 +1,5 @@
 import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
+import { count } from "@/lib/french";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
 import { shuffleArray } from "@/lib/utils";
 
@@ -41,6 +42,9 @@ export const ACQUIRED = { answers: 3, rate: 80 };
 
 export const isAcquired = (p: PairProgress | undefined) =>
   !!p && p.correct >= ACQUIRED.answers && p.correct / p.total >= ACQUIRED.rate / 100;
+
+/** "2 bonnes réponses sur 5". */
+export const scoreOf = ({ correct, total }: PairProgress) => `${count(correct, "bonne réponse", "bonnes réponses")} sur ${total}`;
 
 // ── Questions ─────────────────────────────────────────────────────────
 
@@ -94,3 +98,7 @@ export function drawPair(pair: TonePair, pairs: TonePair[]): ToneQuestion[] {
     ...others.map((p) => ({ pair: p, word: anyWord(p) })),
   ]).map((asked, i) => ask(asked.pair, asked.word, pairs, i));
 }
+
+/** The same questions, in another order. */
+export const askAgain = (questions: ToneQuestion[]): ToneQuestion[] =>
+  shuffleArray(questions).map((question) => ({ ...question, options: shuffleArray(question.options) }));

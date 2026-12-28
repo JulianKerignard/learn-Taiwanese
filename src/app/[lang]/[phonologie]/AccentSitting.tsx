@@ -7,26 +7,23 @@ import { useContentLang } from "@/components/ContentLanguage";
 import Mixed from "@/components/Mixed";
 import Question from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
-import type { AccentWord } from "@/data/ja/pitch-accent";
-import { PITCH_LABELS, splitMora, type PitchPattern } from "@/lib/japanese";
+import type { AccentGroup, AccentWord } from "@/data/ja/pitch-accent";
+import { cn } from "@/lib/cn";
+import { splitMora } from "@/lib/japanese";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
 import { PARTICLE, PATTERNS, drawAccent, melody, patternOf, spell, type AccentQuestion } from "./accent";
-import { DrawnChoice, Listen, MarkedCopy, Next, Stage, useSitting, type Answer } from "./ear";
+import { DrawnChoice, EarCopy, Listen, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
+import PatternName from "./PatternName";
 import PitchWord from "./PitchWord";
 
-/** What the particle adds to a word heard alone. */
-const LESSON: Record<PitchPattern, string> = {
-  atamadaka: "La voix tombe tout de suite après la première more.",
-  nakadaka: "La voix tombe à l’intérieur du mot.",
-  odaka: `Seul, ce mot ne chute pas. Suivi de ${PARTICLE}, si : la voix tombe sur la particule.`,
-  heiban: "La voix reste haute, même sur la particule.",
-};
+const TITLE = "L’accent à l’oreille";
 
-/** Ten words heard alone: where does the voice fall ? */
-export default function AccentSitting({ lang, words, onExit }: { lang: LanguageSegment; words: AccentWord[]; onExit: () => void }) {
+/** Ten words heard alone: where does the voice fall? */
+export default function AccentSitting({ lang, groups, onExit }: { lang: LanguageSegment; groups: AccentGroup[]; onExit: () => void }) {
   const contentLang = useContentLang();
-  const sitting = useSitting(() => drawAccent(words));
+  const draw = () => drawAccent(groups.flatMap((group) => group.words));
+  const sitting = useSitting(draw);
   const { index, total, question, upcoming, answers } = sitting;
 
   useEffect(() => {
@@ -34,43 +31,30 @@ export default function AccentSitting({ lang, words, onExit }: { lang: LanguageS
   }, [question, upcoming]);
 
   if (!question) {
-    const right = answers.filter((a) => a.right).length;
     return (
-      <MarkedCopy
+      <EarCopy
         lang={lang}
-        right={right}
-        total={total}
+        above={TITLE}
+        sitting={sitting}
+        retry={(missed) => drawAccent(missed.map(({ word }) => word))}
+        draw={draw}
         figures={PATTERNS.flatMap((pattern) => {
           const asked = answers.filter((a) => patternOf(a.question.word) === pattern);
           return asked.length
             ? [[<PatternName key={pattern} pattern={pattern} />, `${asked.filter((a) => a.right).length} / ${asked.length}`]]
             : [];
         })}
-        advice={
-          right / total >= 0.7
-            ? "Ton oreille situe déjà la chute. Passe aux paires : là, c’est elle qui donne le sens."
-            : "Guette le moment où la voix chute plutôt que toute la mélodie, et réécoute chaque mot deux fois."
-        }
-        onAgain={sitting.again}
-        exit={
-          <button type="button" onClick={onExit} className="link">
-            Revenir à l’accent
-          </button>
-        }
+        exit={{ label: "Retour à l’accent", onClick: onExit }}
       >
-        {answers
-          .filter((a) => !a.right)
-          .map((a) => (
-            <Missed key={a.question.word.term} answer={a} />
-          ))}
-      </MarkedCopy>
+        {(answer) => <Missed key={answer.question.word.term} answer={answer} />}
+      </EarCopy>
     );
   }
 
   return (
     <>
       <SittingHead
-        title="L’accent à l’oreille"
+        title={TITLE}
         exit={onExit}
         written={answers.slice(0, index).map((a) => a.question.word.term[0])}
         total={total}
@@ -79,6 +63,7 @@ export default function AccentSitting({ lang, words, onExit }: { lang: LanguageS
       <Stage key={index}>
         <Ask
           question={question}
+          lesson={groups.find((group) => group.id === patternOf(question.word))!.description}
           answer={sitting.answer}
           last={index === total - 1}
           onPick={(place) => sitting.pick(String(place), place === question.heard)}
@@ -91,12 +76,15 @@ export default function AccentSitting({ lang, words, onExit }: { lang: LanguageS
 
 function Ask({
   question: { word, heard, options },
+  lesson,
   answer,
   last,
   onPick,
   onNext,
 }: {
   question: AccentQuestion;
+  /** What the voice does in this pattern, once the particle is there. */
+  lesson: string;
   answer?: Answer<AccentQuestion>;
   last: boolean;
   onPick: (place: number) => void;
@@ -104,13 +92,12 @@ function Ask({
 }) {
   const contentLang = useContentLang();
   const alone = { reading: word.reading, downstep: heard };
-  const pattern = patternOf(word);
   const stateOf = (place: number): ChoiceState =>
     !answer ? "idle" : place === heard ? "right" : String(place) === answer.picked ? "wrong" : "rest";
 
   return (
     <Question
-      title="Où la voix chute-t-elle ?"
+      title={<Mixed>Où la voix chute-t-elle ?</Mixed>}
       answer={
         <>
           <p role="status" className="sr-only">
@@ -131,12 +118,11 @@ function Ask({
           </Choices>
           {answer && (
             <>
-              <p className="max-w-[48ch]">
-                <strong>
-                  <PatternName pattern={pattern} />
+              <p className="max-w-[48ch] max-md:-mt-2">
+                <strong className="block">
+                  <PatternName pattern={patternOf(word)} />
                 </strong>
-                <br />
-                <Mixed>{LESSON[pattern]}</Mixed>
+                <Mixed>{lesson}</Mixed>
               </p>
               <Next last={last} onClick={onNext} />
             </>
@@ -144,12 +130,9 @@ function Ask({
         </>
       }
     >
-      {/* Everything the answer brings has its place from the start: it moves nothing. */}
-      <div className="flex gap-4 max-md:min-h-38 md:gap-6">
-        <div className="shrink-0">
-          <Listen text={word.term} spelt={spell(alone)} />
-        </div>
-        <div className="min-w-0 flex-1 [container-type:inline-size]">
+      <div className={cn("grid grid-cols-[auto_1fr] gap-x-4 md:gap-x-6", SOUNDLESS)}>
+        <Listen text={word.term} spelt={spell(alone)} />
+        <div className="col-start-2 row-start-1 [container-type:inline-size]">
           {/* As if every word had four morae: the squares keep their size from one to the next. */}
           <PitchWord
             {...word}
@@ -159,53 +142,46 @@ function Ask({
             fresh
             className="[--cell:min(4.5rem,calc((100cqw-1px)/5))]"
           />
-          {answer && (
-            <p className="mt-1 leading-snug">
-              <span className="chinese block text-2xl leading-tight" lang={contentLang}>
-                {word.term}
-              </span>
-              <Mixed>{word.french}</Mixed>
-            </p>
-          )}
+          {/* In its place from the start: the answers do not move. */}
+          <p className={cn("mt-1 leading-snug", !answer && "invisible")}>
+            <span className="chinese block text-2xl leading-tight" lang={contentLang}>
+              {word.term}
+            </span>
+            <Mixed>{word.french}</Mixed>
+          </p>
         </div>
       </div>
     </Question>
   );
 }
 
-function PatternName({ pattern }: { pattern: PitchPattern }) {
-  const lang = useContentLang();
-  return (
-    <>
-      <span className="chinese" lang={lang}>
-        {PITCH_LABELS[pattern].ja}
-      </span>{" "}
-      {PITCH_LABELS[pattern].fr.toLowerCase()}
-    </>
-  );
-}
+/** Where a word heard alone falls, in words. */
+const placeOf = (word: AccentWord, mora: number) => (mora ? `après ${splitMora(word.reading)[mora - 1]}` : "nulle part");
 
 function Missed({ answer: { question, picked } }: { answer: Answer<AccentQuestion> }) {
   const lang = useContentLang();
-  const { word } = question;
-  const mora = splitMora(word.reading)[Number(picked) - 1];
+  const { word, heard } = question;
+  // Its fall shows on the drawing, which has the particle, and was not to be heard.
+  const later = heard === 0 && word.downstep > 0;
   return (
-    <li className="flex items-center gap-4 py-4">
-      <span className="w-[calc(var(--cell)*5+1px)] shrink-0 [--cell:2.25rem] md:[--cell:2.75rem]">
+    <li className="flex flex-wrap items-center gap-x-4 gap-y-2 py-4">
+      <span className="w-[calc(var(--cell)*5+1px)] shrink-0 [--cell:2.25rem] lg:[--cell:2.75rem]">
         <PitchWord {...word} after={PARTICLE} />
       </span>
-      <div className="min-w-0 flex-1">
-        <p className="chinese text-xl leading-tight" lang={lang}>
+      <p className="min-w-0 flex-1 leading-snug">
+        <span className="chinese block text-xl leading-tight" lang={lang}>
           {word.term}
-        </p>
-        <p>
-          <Mixed>{word.french}</Mixed>
-        </p>
-        <p className="mt-1 text-sm text-soft">
-          <Mixed>{mora ? `Tu avais mis la chute après ${mora}` : "Tu n’avais pas entendu de chute"}</Mixed>
-        </p>
-      </div>
+        </span>
+        <Mixed>{word.french}</Mixed>
+      </p>
       <AudioButton text={word.term} />
+      <p className="w-full">
+        Chute{" "}
+        <Struck>
+          <Mixed>{placeOf(word, Number(picked))}</Mixed>
+        </Struck>{" "}
+        <Mixed>{placeOf(word, heard) + (later ? ` avant ${PARTICLE}` : "")}</Mixed>
+      </p>
     </li>
   );
 }

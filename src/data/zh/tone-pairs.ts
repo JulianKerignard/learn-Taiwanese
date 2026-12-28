@@ -51,7 +51,7 @@ export const tonePairs: TonePair[] = [
     { native: "中間", romanization: "zhōngjiān", reading: "ㄓㄨㄥ ㄐㄧㄢ", french: "Milieu", english: "Middle" },
   ]),
   makePair(1, 2, [
-    { native: "中國", romanization: "zhōngguó", reading: "ㄓㄨㄥ ㄍㄨㄛˊ", french: "Chine", english: "China" },
+    { native: "中國", romanization: "Zhōngguó", reading: "ㄓㄨㄥ ㄍㄨㄛˊ", french: "Chine", english: "China" },
     { native: "公園", romanization: "gōngyuán", reading: "ㄍㄨㄥ ㄩㄢˊ", french: "Parc", english: "Park" },
     { native: "開學", romanization: "kāixué", reading: "ㄎㄞ ㄒㄩㄝˊ", french: "Rentrée scolaire", english: "School starts" },
     { native: "天然", romanization: "tiānrán", reading: "ㄊㄧㄢ ㄖㄢˊ", french: "Naturel", english: "Natural" },
@@ -60,7 +60,7 @@ export const tonePairs: TonePair[] = [
     { native: "生產", romanization: "shēngchǎn", reading: "ㄕㄥ ㄔㄢˇ", french: "Production", english: "Production" },
     { native: "心裡", romanization: "xīnlǐ", reading: "ㄒㄧㄣ ㄌㄧˇ", french: "Dans le cœur", english: "In the heart" },
     { native: "風景", romanization: "fēngjǐng", reading: "ㄈㄥ ㄐㄧㄥˇ", french: "Paysage", english: "Scenery" },
-    { native: "天好", romanization: "tiānhǎo", reading: "ㄊㄧㄢ ㄏㄠˇ", french: "Beau temps", english: "Good weather" },
+    { native: "開始", romanization: "kāishǐ", reading: "ㄎㄞ ㄕˇ", french: "Commencer", english: "To begin" },
   ]),
   makePair(1, 4, [
     { native: "工作", romanization: "gōngzuò", reading: "ㄍㄨㄥ ㄗㄨㄛˋ", french: "Travail", english: "Work" },
@@ -94,14 +94,14 @@ export const tonePairs: TonePair[] = [
     { native: "牛肉", romanization: "niúròu", reading: "ㄋㄧㄡˊ ㄖㄡˋ", french: "Bœuf", english: "Beef" },
     { native: "學校", romanization: "xuéxiào", reading: "ㄒㄩㄝˊ ㄒㄧㄠˋ", french: "École", english: "School" },
     { native: "國際", romanization: "guójì", reading: "ㄍㄨㄛˊ ㄐㄧˋ", french: "International", english: "International" },
-    { native: "完畢", romanization: "wánbì", reading: "ㄨㄢˊ ㄅㄧˋ", french: "Termine", english: "Finished" },
+    { native: "完畢", romanization: "wánbì", reading: "ㄨㄢˊ ㄅㄧˋ", french: "Terminé", english: "Finished" },
     { native: "回去", romanization: "huíqù", reading: "ㄏㄨㄟˊ ㄑㄩˋ", french: "Retourner", english: "Go back" },
     { native: "時代", romanization: "shídài", reading: "ㄕˊ ㄉㄞˋ", french: "Époque", english: "Era" },
   ]),
 
   // Tone 3 + X
   makePair(3, 1, [
-    { native: "北京", romanization: "Běijīng", reading: "ㄅㄟˇ ㄐㄧㄥ", french: "Pekin", english: "Beijing" },
+    { native: "北京", romanization: "Běijīng", reading: "ㄅㄟˇ ㄐㄧㄥ", french: "Pékin", english: "Beijing" },
     { native: "手機", romanization: "shǒujī", reading: "ㄕㄡˇ ㄐㄧ", french: "Téléphone", english: "Phone" },
     { native: "好吃", romanization: "hǎochī", reading: "ㄏㄠˇ ㄔ", french: "Délicieux", english: "Delicious" },
     { native: "早安", romanization: "zǎo'ān", reading: "ㄗㄠˇ ㄢ", french: "Bonjour (matin)", english: "Good morning" },
@@ -158,74 +158,81 @@ export const tonePairs: TonePair[] = [
     { native: "注意", romanization: "zhùyì", reading: "ㄓㄨˋ ㄧˋ", french: "Attention", english: "Pay attention" },
   ]),
 
-  // Neutral tone combinations
+  // Neutral tone combinations. Taiwan gives many of the dictionaries' neutral syllables their
+  // full tone back, and so do the voice (zh-TW-HsiaoChenNeural) and the course: 東西, 先生, 朋友,
+  // 時候, 喜歡, 謝謝, 認識, 客氣 would be heard as another pair. These are neutral in all three.
   makePair(1, 0, [
     { native: "他的", romanization: "tā de", reading: "ㄊㄚ ˙ㄉㄜ", french: "Son/sa (à lui)", english: "His" },
     { native: "桌子", romanization: "zhuōzi", reading: "ㄓㄨㄛ ˙ㄗ", french: "Table", english: "Table" },
-    { native: "東西", romanization: "dōngxi", reading: "ㄉㄨㄥ ˙ㄒㄧ", french: "Chose", english: "Thing" },
-    { native: "先生", romanization: "xiānsheng", reading: "ㄒㄧㄢ ˙ㄕㄥ", french: "Monsieur", english: "Mr./Sir" },
+    { native: "他們", romanization: "tāmen", reading: "ㄊㄚ ˙ㄇㄣ", french: "Ils/elles", english: "They" },
+    { native: "哥哥", romanization: "gēge", reading: "ㄍㄜ ˙ㄍㄜ", french: "Grand frère", english: "Older brother" },
   ]),
   makePair(2, 0, [
-    { native: "朋友", romanization: "péngyou", reading: "ㄆㄥˊ ˙ㄧㄡ", french: "Ami", english: "Friend" },
     { native: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ˙ㄇㄜ", french: "Quoi", english: "What" },
-    { native: "時候", romanization: "shíhou", reading: "ㄕˊ ˙ㄏㄡ", french: "Moment", english: "Time/when" },
-    { native: "名字", romanization: "míngzi", reading: "ㄇㄧㄥˊ ˙ㄗ", french: "Nom", english: "Name" },
+    { native: "鞋子", romanization: "xiézi", reading: "ㄒㄧㄝˊ ˙ㄗ", french: "Chaussures", english: "Shoes" },
+    { native: "兒子", romanization: "érzi", reading: "ㄦˊ ˙ㄗ", french: "Fils", english: "Son" },
+    { native: "爺爺", romanization: "yéye", reading: "ㄧㄝˊ ˙ㄧㄝ", french: "Grand-père", english: "Grandfather" },
   ]),
   makePair(3, 0, [
     { native: "你的", romanization: "nǐ de", reading: "ㄋㄧˇ ˙ㄉㄜ", french: "Ton/ta", english: "Your" },
-    { native: "喜歡", romanization: "xǐhuan", reading: "ㄒㄧˇ ˙ㄏㄨㄢ", french: "Aimer", english: "To like" },
+    { native: "本子", romanization: "běnzi", reading: "ㄅㄣˇ ˙ㄗ", french: "Cahier", english: "Notebook" },
     { native: "椅子", romanization: "yǐzi", reading: "ㄧˇ ˙ㄗ", french: "Chaise", english: "Chair" },
     { native: "我的", romanization: "wǒ de", reading: "ㄨㄛˇ ˙ㄉㄜ", french: "Mon/ma", english: "My" },
   ]),
   makePair(4, 0, [
-    { native: "謝謝", romanization: "xièxie", reading: "ㄒㄧㄝˋ ˙ㄒㄧㄝ", french: "Merci", english: "Thank you" },
     { native: "爸爸", romanization: "bàba", reading: "ㄅㄚˋ ˙ㄅㄚ", french: "Papa", english: "Dad" },
     { native: "漂亮", romanization: "piàoliang", reading: "ㄆㄧㄠˋ ˙ㄌㄧㄤ", french: "Joli", english: "Pretty" },
-    { native: "認識", romanization: "rènshi", reading: "ㄖㄣˋ ˙ㄕ", french: "Connaître", english: "To know (person)" },
-    { native: "客氣", romanization: "kèqi", reading: "ㄎㄜˋ ˙ㄑㄧ", french: "Poli", english: "Polite" },
+    { native: "帽子", romanization: "màozi", reading: "ㄇㄠˋ ˙ㄗ", french: "Chapeau", english: "Hat" },
+    { native: "褲子", romanization: "kùzi", reading: "ㄎㄨˋ ˙ㄗ", french: "Pantalon", english: "Trousers" },
+    { native: "意思", romanization: "yìsi", reading: "ㄧˋ ˙ㄙ", french: "Sens, signification", english: "Meaning" },
   ]),
 ];
 
 export interface SandhiRule {
   title: string;
-  titleFr: string;
   rule: string;
   ruleFr: string;
-  examples: { original: string; actual: string; romanization: string; french: string }[];
+  /** What the course's pinyin shows: the tone a syllable has alone, or the one it takes. */
+  written: "original" | "actual";
+  /** Where the rule stops. */
+  noteFr?: string;
+  examples: { native: string; original: string; actual: string; french: string }[];
 }
 
 export const sandhiRules: SandhiRule[] = [
   {
-    title: "Third tone sandhi",
-    titleFr: "Sandhi du troisième ton",
-    rule: "When two 3rd tones are together, the first becomes 2nd tone",
-    ruleFr: "Quand deux tons 3 se suivent, le premier passe au ton 2",
+    title: "Third tone",
+    rule: "When two 3rd tones are together, the first is said as a 2nd tone",
+    ruleFr: "Deux 3e tons de suite : le premier se dit comme un 2e",
+    written: "original",
     examples: [
-      { original: "nǐ hǎo", actual: "ní hǎo", romanization: "你好", french: "Bonjour" },
-      { original: "kě yǐ", actual: "ké yǐ", romanization: "可以", french: "Pouvoir" },
-      { original: "xǐ shǒu", actual: "xí shǒu", romanization: "洗手", french: "Se laver les mains" },
+      { native: "你好", original: "nǐ hǎo", actual: "ní hǎo", french: "Bonjour" },
+      { native: "可以", original: "kě yǐ", actual: "ké yǐ", french: "Pouvoir" },
+      { native: "洗手", original: "xǐ shǒu", actual: "xí shǒu", french: "Se laver les mains" },
     ],
   },
   {
-    title: "不 (bù) tone sandhi",
-    titleFr: "Sandhi de 不 (bù)",
-    rule: "不 changes to 2nd tone (bú) before a 4th tone syllable",
-    ruleFr: "不 passe au ton 2 (bú) devant une syllabe au ton 4",
+    title: "不 (bù)",
+    rule: "不 changes to 2nd tone (bú) before a 4th tone",
+    ruleFr: "不 (bù) se dit bú devant un 4e ton",
+    written: "actual",
     examples: [
-      { original: "bù shì", actual: "bú shì", romanization: "不是", french: "Ne pas être" },
-      { original: "bù yào", actual: "bú yào", romanization: "不要", french: "Ne pas vouloir" },
-      { original: "bù duì", actual: "bú duì", romanization: "不對", french: "Incorrect" },
+      { native: "不是", original: "bù shì", actual: "bú shì", french: "Ne pas être" },
+      { native: "不要", original: "bù yào", actual: "bú yào", french: "Ne pas vouloir" },
+      { native: "不對", original: "bù duì", actual: "bú duì", french: "Incorrect" },
     ],
   },
   {
-    title: "一 (yī) tone sandhi",
-    titleFr: "Sandhi de 一 (yī)",
-    rule: "一 becomes 2nd tone (yí) before 4th tone, and 4th tone (yì) before 1st/2nd/3rd tones",
-    ruleFr: "一 passe au ton 2 (yí) devant ton 4, et au ton 4 (yì) devant tons 1/2/3",
+    title: "一 (yī)",
+    rule: "一 becomes 2nd tone (yí) before a 4th tone, and 4th tone (yì) before the others",
+    ruleFr: "一 (yī) se dit yí devant un 4e ton, yì devant les autres",
+    written: "actual",
+    noteFr: "Dans un nombre ou un rang, il reste au 1er ton : 十一, 第一.",
     examples: [
-      { original: "yī gè", actual: "yí gè", romanization: "一個", french: "Un (classificateur)" },
-      { original: "yī tiān", actual: "yì tiān", romanization: "一天", french: "Un jour" },
-      { original: "yī nián", actual: "yì nián", romanization: "一年", french: "Un an" },
+      { native: "一個", original: "yī gè", actual: "yí gè", french: "Un (classificateur)" },
+      { native: "一天", original: "yī tiān", actual: "yì tiān", french: "Un jour" },
+      { native: "一年", original: "yī nián", actual: "yì nián", french: "Un an" },
+      { native: "一起", original: "yī qǐ", actual: "yì qǐ", french: "Ensemble" },
     ],
   },
 ];

@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
-import Tabs from "@/components/Tabs";
 // Type-only: `import type` is erased at compile time, so the corpus module
 // itself never reaches the browser. The values arrive as props.
 import type { AccentGroup, MinimalPair } from "@/data/ja/pitch-accent";
@@ -13,6 +12,7 @@ import { PARTICLE, SITTING_LENGTH } from "./accent";
 import AccentPairs from "./AccentPairs";
 import AccentPatterns from "./AccentPatterns";
 import AccentSitting from "./AccentSitting";
+import PageTop from "./PageTop";
 
 type View = "patterns" | "pairs";
 
@@ -45,7 +45,7 @@ export default function PitchAccentContent({
   const [pressed, setPressed] = useState(false);
 
   if (pressed && hash === SITTING) {
-    return <AccentSitting lang={lang} words={accentGroups.flatMap((group) => group.words)} onExit={() => open(null)} />;
+    return <AccentSitting lang={lang} groups={accentGroups} onExit={() => open(null)} />;
   }
 
   const words = {
@@ -63,22 +63,22 @@ export default function PitchAccentContent({
     <>
       <PageHead lang={lang} title="L’accent" sign="phonology">
         <p className="text-balance">
-          Dans un mot japonais, la voix chute une fois au plus. L’accent, c’est l’endroit de cette chute.
+          <Mixed>La voix chute une fois par mot, ou jamais : l’accent dit où.</Mixed>
         </p>
-        <button
-          type="button"
+      </PageHead>
+      <div className="page">
+        <PageTop
+          words={SITTING_LENGTH}
           autoFocus={pressed}
-          onClick={() => {
+          onPractise={() => {
             setPressed(true);
             open(SITTING);
           }}
-          className="btn-primary mt-5"
-        >
-          S’exercer sur {SITTING_LENGTH} mots
-        </button>
-      </PageHead>
-      <div className="page">
-        <Tabs items={VIEWS} value={view} onChange={setView} label="L’accent" />
+          items={VIEWS}
+          value={view}
+          onChange={setView}
+          label="L’accent"
+        />
         <div role="tabpanel" id={`panel-${view}`} aria-labelledby={`tab-${view}`} className="mt-8 md:mt-10">
           {view === "patterns" ? (
             <AccentPatterns groups={accentGroups} {...words} />
