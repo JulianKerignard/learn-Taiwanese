@@ -36,7 +36,7 @@ export default function ToneSandhi({ rules }: { rules: SandhiRule[] }) {
     <>
       <p className="max-w-[58ch] text-lg">
         <Mixed>
-          Certains tons changent devant le suivant : c’est le sandhi, 變調. Le pinyin du cours écrit 不 et 一 comme ils se disent ; le 3e ton, lui, garde son signe.
+          Certains tons changent devant le suivant&nbsp;: c’est le sandhi, 變調. Le pinyin du cours écrit 不 et 一 comme ils se disent&nbsp;; le 3e ton, lui, garde son signe.
         </Mixed>
       </p>
       {rules.map((rule) => (

@@ -206,7 +206,7 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex5",
       type: "comprehension",
       question:
-        "我叫大衛，是法國人，今年二十五歲。我在台北學中文，已經學了六個月了。我的老師姓林，她很好。我每天上午上課，下午去圖書館看書。\n\nDavid apprend le chinois depuis combien de temps ?",
+        "我叫大衛，是法國人，今年二十五歲。我在台北學中文，已經學了六個月了。我的老師姓林，她很好。我每天上午上課，下午去圖書館看書。\n\nDepuis combien de temps David apprend-il le chinois ?",
       correctAnswer: "Six mois.",
       options: [
         "Six mois.",
@@ -232,7 +232,7 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex7",
       type: "comprehension",
       question:
-        "小華每天早上七點半起床，八點吃早餐，然後坐公車去上班。他的公司在台北車站的旁邊。中午他去附近的餐廳吃午餐，下午六點下班回家。\n\nXiaohua comment va-t-il au travail ?",
+        "小華每天早上七點半起床，八點吃早餐，然後坐公車去上班。他的公司在台北車站的旁邊。中午他去附近的餐廳吃午餐，下午六點下班回家。\n\nComment Xiaohua va-t-il au travail ?",
       correctAnswer: "En bus.",
       options: [
         "En bus.",

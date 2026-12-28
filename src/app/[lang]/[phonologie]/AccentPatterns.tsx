@@ -26,7 +26,7 @@ export default function AccentPatterns({ groups, after, toggle }: { groups: Acce
     <>
       <h2 className="text-xl md:text-2xl">Un trait où la voix est haute</h2>
       <p className="mt-2 max-w-[54ch]">
-        <Mixed>Une case par more, c’est-à-dire par kana : きょ n’en fait qu’une. Le trait tombe avec la voix.</Mixed>
+        <Mixed>Une case par more, c’est-à-dire par kana&nbsp;: きょ n’en fait qu’une. Le trait tombe avec la voix.</Mixed>
       </p>
       <ul className="mt-6 space-y-8 [--cell:min(3.5rem,14vw)] md:mt-8 md:[--cell:5rem] lg:space-y-0 lg:[--cell:5.5rem]">
         {patterns.map(({ group, model }) => (
@@ -38,7 +38,7 @@ export default function AccentPatterns({ groups, after, toggle }: { groups: Acce
           <Mixed>
             {after
               ? `Sans ${after}, ${silent} et ${flat} se disent pareil.`
-              : `Seuls, ${silent} et ${flat} se disent pareil : la chute de ${silent} ne s’entend que sur ce qui suit.`}
+              : `Seuls, ${silent} et ${flat} se disent pareil\u00a0: la chute de ${silent} ne s’entend que sur ce qui suit.`}
           </Mixed>
         </p>
         {toggle}

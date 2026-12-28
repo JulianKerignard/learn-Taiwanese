@@ -158,7 +158,7 @@ function reviewStep(language: LanguageConfig, { due, fresh, dueWord, reviewedTod
       href,
       action: `Réviser ${count(due, "carte")}`,
       word: dueWord ?? language.signs.revision.text,
-      caption: dueWord ? "Tu t’en souviens ?" : "",
+      caption: dueWord ? "Tu t’en souviens\u00a0?" : "",
     },
   };
 }

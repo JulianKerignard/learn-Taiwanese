@@ -221,7 +221,7 @@ function Overview({
             {done ? (
               `${duration(minutes(today.seconds))} de travail. ${tomorrow(kana, progress, now)}`
             ) : paused ? (
-              <Mixed>{`Elle t’attend jusqu’à ce soir, là où tu l’as laissée : ${placeOf(paused)}.`}</Mixed>
+              <Mixed>{`Elle t’attend jusqu’à ce soir, là où tu l’as laissée\u00a0: ${placeOf(paused)}.`}</Mixed>
             ) : (
               <Programme plan={plan} answers={today?.answers ?? 0} first={Object.keys(progress).length === 0} />
             )}
@@ -295,7 +295,7 @@ function Programme({ plan, answers, first }: { plan: DailyPlan; answers: number;
       Environ {count(minutes(estimateSeconds), "minute")} : {parts.join(", ")}, puis {first ? "tes premiers mots" : "quelques mots"} à lire.
       {deferred > 0 && ` ${count(deferred, "autre signe à revoir attendra", "autres signes à revoir attendront")} demain.`}
       {noNewReason === "backlog" && " Trop de signes à revoir pour en apprendre de nouveaux aujourd’hui."}
-      {noNewReason === "finished" && " Tu as vu tous les kana : les séances servent maintenant à les garder."}
+      {noNewReason === "finished" && " Tu as vu tous les kana\u00a0: les séances servent maintenant à les garder."}
     </>
   );
 }

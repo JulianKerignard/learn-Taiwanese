@@ -45,7 +45,7 @@ export default function DeckList({
       <div className="md:sticky md:top-20 md:self-start">
         <h2 className="text-xl md:text-2xl">Choisir un paquet</h2>
         <p className="mt-2 text-sm text-soft">
-          {count(total, "carte")} en tout : {states.join(", ")}. Une carte est acquise quand elle attend trois semaines ou plus
+          {count(total, "carte")} en tout&nbsp;: {states.join(", ")}. Une carte est acquise quand elle attend trois semaines ou plus
           avant de revenir.
         </p>
       </div>

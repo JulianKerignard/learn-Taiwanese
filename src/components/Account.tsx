@@ -82,7 +82,7 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
       const res = await fetch("/api/auth/logout", { method: "POST" });
       if (!res.ok) throw new Error(String(res.status));
     } catch {
-      setError("Déconnexion impossible : le serveur ne répond pas. Tu es toujours connecté.");
+      setError("Déconnexion impossible\u00a0: le serveur ne répond pas. Tu es toujours connecté.");
       return;
     }
     setConnected(false);
@@ -138,8 +138,8 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
             </>
           ) : unknown ? (
             <>
-              <p className="font-bold wrap-break-word">Aucun compte ne s’appelle « {unknown} ».</p>
-              <p className="mt-1">S’il est nouveau, crée-le : ce que tu as fait dans ce navigateur y sera enregistré.</p>
+              <p className="font-bold wrap-break-word">Aucun compte ne s’appelle «&nbsp;{unknown} ».</p>
+              <p className="mt-1">S’il est nouveau, crée-le&nbsp;: ce que tu as fait dans ce navigateur y sera enregistré.</p>
               {error && <Refusal>{error}</Refusal>}
               <div className="mt-4 flex flex-wrap gap-3">
                 <button type="button" autoFocus disabled={loading} onClick={() => void handleLogin(true)} className="btn-primary">
@@ -177,8 +177,8 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
                 {loading ? "Connexion…" : "Me connecter"}
               </button>
               <p id="login-help" className="mt-3 text-sm text-soft">
-                Pour retrouver ta progression sur tous tes appareils. Pas encore de compte ? Choisis un nom. Il n’y a pas de mot
-                de passe : quiconque connaît ce nom peut ouvrir le compte.
+                Pour retrouver ta progression sur tous tes appareils. Pas encore de compte&nbsp;? Choisis un nom. Il n’y a pas de mot
+                de passe&nbsp;: quiconque connaît ce nom peut ouvrir le compte.
               </p>
             </form>
           )}

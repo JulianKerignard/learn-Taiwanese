@@ -177,11 +177,6 @@
     padding-inline: 0.15em;
   }
 
-  /* An icon beside a label that wraps must not be squeezed to a dot. */
-  .lucide {
-    flex-shrink: 0;
-  }
-
   ::selection {
     background: color-mix(in oklab, var(--spot) 22%, transparent);
   }
@@ -528,60 +523,4 @@
     transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
-}
-
-/* ── Names of the previous design ─────────────────────────────
-   Only what is still unconverted uses them. To be deleted with the last one. */
-@theme inline {
-  --color-primary: var(--spot);
-  --color-primary-light: var(--rule);
-  --color-primary-dark: var(--spot-ink);
-  --color-surface: #fff;
-  --color-accent: var(--spot);
-  --color-success: #12773c;
-  --color-warning: #a85505;
-  --color-danger: #c62a1b;
-  --color-accent-ink: var(--spot-ink);
-  --color-success-ink: #12773c;
-  --color-warning-ink: #8a4604;
-  --text-display: 2.375rem;
-  --text-display--line-height: 1.06;
-  --text-title: 1.5rem;
-  --text-title--line-height: 1.2;
-  --text-subtitle: 1.25rem;
-  --text-subtitle--line-height: 1.4;
-}
-
-@layer components {
-  /* An unconverted page is one block, with no heading sheet of its own. */
-  main > :only-child:not(.page, .sheet, :has(.sheet)) {
-    max-width: calc(70rem + 2 * var(--gutter));
-    margin-inline: auto;
-    padding: 2rem var(--gutter) 5rem;
-  }
-  .card {
-    @apply rounded-md border border-rule bg-white p-6;
-  }
-  .badge {
-    @apply inline-flex items-center whitespace-nowrap rounded-sm px-2 py-0.5 text-xs font-semibold;
-  }
-  button.badge {
-    @apply min-h-10 px-3;
-  }
-  .term-display {
-    --term-size: 3rem;
-    font-family: var(--font-cjk);
-    font-weight: var(--pen-weight);
-    font-size: clamp(1.5rem, (100cqi - 3rem) / var(--term-length, 1), var(--term-size));
-    @apply leading-none sm:[--term-size:3.75rem];
-  }
-}
-.perspective-1000 {
-  perspective: 1000px;
-}
-.rotate-y-180 {
-  transform: rotateY(180deg);
-}
-.backface-hidden {
-  backface-visibility: hidden;
 }

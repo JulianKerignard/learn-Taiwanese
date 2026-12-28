@@ -40,7 +40,7 @@ export default function ReviewCopy({ lang, title, review }: { lang: LanguageSegm
         <>
           {achievements.map(({ id, description }) => (
             <p key={id} className="mb-2">
-              <strong>Nouveau tampon :</strong> {description.charAt(0).toLowerCase() + description.slice(1)}.
+              <strong>Nouveau tampon&nbsp;:</strong> {description.charAt(0).toLowerCase() + description.slice(1)}.
             </p>
           ))}
           {next && <p>{returning(next)}</p>}

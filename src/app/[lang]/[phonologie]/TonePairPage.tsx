@@ -16,9 +16,9 @@ import { isAcquired, pairName, pairTones, scoreOf, type PairProgress } from "./t
 function remarks({ tone1, tone2 }: TonePair): string[] {
   return [
     ...(tone1 === 3 && tone2 === 3
-      ? ["Deux 3e tons de suite : le premier se dit comme un 2e. En pointillé, le ton écrit."]
+      ? ["Deux 3e tons de suite\u00a0: le premier se dit comme un 2e. En pointillé, le ton écrit."]
       : tone1 === 3
-        ? ["Devant une autre syllabe, le 3e ton reste dans les graves : il ne remonte presque pas."]
+        ? ["Devant une autre syllabe, le 3e ton reste dans les graves\u00a0: il ne remonte presque pas."]
         : []),
     ...(tone2 === 0 ? ["Le ton neutre est court, et prend sa hauteur du ton d’avant."] : []),
   ];
@@ -57,7 +57,7 @@ export default function TonePairPage({
       >
         <p>
           {pair.words.length} mots suivent cette mélodie.{" "}
-          {progress && <Mixed>{isAcquired(progress) ? `Paire acquise : ${scoreOf(progress)}.` : `${scoreOf(progress)} jusqu’ici.`}</Mixed>}
+          {progress && <Mixed>{isAcquired(progress) ? `Paire acquise\u00a0: ${scoreOf(progress)}.` : `${scoreOf(progress)} jusqu’ici.`}</Mixed>}
         </p>
       </PageHead>
       <div className="page grid gap-x-16 gap-y-8 md:grid-cols-2 md:grid-rows-[auto_1fr]">

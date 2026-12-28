@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { langHref, type LanguageSegment } from "@/lib/language";
-import { KEYS, getMistakes, storageSet } from "@/lib/storage";
+import { SETTLED } from "@/lib/storage";
 import type { SM2Card } from "@/types";
 import type { Exercise } from "@/types/course";
 import type { Learner } from "./learner";
@@ -8,18 +8,6 @@ import type { CourseQuestion, QuestionIndex } from "./questions/route";
 
 /** What a sitting asks again at once: the most often missed. */
 export const PER_SITTING = 8;
-
-/**
- * A right answer settles the misses counted so far, under a key of its own in
- * the same map: two devices keep the higher of each count, so nothing can be
- * taken away from one. Missed again, the question comes back.
- */
-const SETTLED = "settled:";
-
-export function settle(answer: string): void {
-  const mistakes = getMistakes();
-  storageSet(KEYS.mistakes, { ...mistakes, [SETTLED + answer]: mistakes[answer] ?? 0 });
-}
 
 export function unsettled(mistakes: Record<string, number>): [answer: string, times: number][] {
   return Object.entries(mistakes)
@@ -89,7 +77,7 @@ function askCard(cards: SM2Card[], at: number): Exercise {
   return {
     id: front,
     type: "translate",
-    question: `Traduis : « ${back} »`,
+    question: `Traduis\u00a0: «\u00a0${back} »`,
     options: [front, ...new Set(others.slice(0, 3).map((card) => card.front))],
     correctAnswer: front,
   };

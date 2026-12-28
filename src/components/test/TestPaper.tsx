@@ -83,7 +83,7 @@ export default function TestPaper({
               <p
                 className={cn("rounded-sm text-lg font-bold tabular-nums", timeRemaining <= 300 && "bg-white px-2 text-spot-ink")}
               >
-                <span className="sr-only">Temps restant : </span>
+                <span className="sr-only">Temps restant&nbsp;: </span>
                 {formatClock(timeRemaining)}
               </p>
             </div>
@@ -250,8 +250,8 @@ function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
         {unanswered === 0
           ? "Toutes les questions ont une réponse. Une fois la copie rendue, tu ne pourras plus rien changer."
           : unanswered === 1
-            ? "Une question n’a pas de réponse : elle sera comptée fausse."
-            : `${unanswered} questions n’ont pas de réponse : elles seront comptées fausses.`}
+            ? "Une question n’a pas de réponse\u00a0: elle sera comptée fausse."
+            : `${unanswered} questions n’ont pas de réponse\u00a0: elles seront comptées fausses.`}
       </p>
       <button type="button" onClick={() => goTo(currentIndex)} className="link tap-target mt-2">
         Revenir à la question {currentIndex + 1}

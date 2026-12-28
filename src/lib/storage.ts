@@ -35,6 +35,7 @@ export const KEYS = {
   readingCompleted: "reading-completed",
   testResults: "test-results",
   testDraft: "test-draft",
+  exercises: "exercises",
   toneDrillProgress: "tone-drill-progress",
   kanaProgress: "kana-progress",
   kanjiProgress: "kanji-progress",
@@ -330,6 +331,21 @@ export function getMistakes(): Record<string, number> {
 export function addMistake(word: string): void {
   const data = getMistakes();
   data[word] = (data[word] || 0) + 1;
+  set(KEYS.mistakes, data);
+}
+
+/** Before an answer, in the same map: how many of its misses a right answer has made up for. */
+export const SETTLED = "settled:";
+
+/**
+ * A right answer settles the misses counted so far. Two devices keep the higher
+ * of each count, so nothing can be taken away from one: hence a key of its own.
+ * Missed again, the question comes back.
+ */
+export function settleMistake(word: string): void {
+  const data = getMistakes();
+  if (!data[word] || data[SETTLED + word] === data[word]) return;
+  data[SETTLED + word] = data[word];
   set(KEYS.mistakes, data);
 }
 

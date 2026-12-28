@@ -49,7 +49,7 @@ export default function AskCard({ card, mode, again, distractors, furigana, onGr
     case "recognize":
       return (
         <Question
-          title={phrase ? "Que veut dire cette phrase ?" : "Que veut dire ce mot ?"}
+          title={phrase ? "Que veut dire cette phrase\u00a0?" : "Que veut dire ce mot\u00a0?"}
           answer={
             <>
               <Options card={card} distractors={distractors} side="back" onAnswer={settle} />
@@ -66,7 +66,7 @@ export default function AskCard({ card, mode, again, distractors, furigana, onGr
     case "listening":
       return (
         <Question
-          title={phrase ? "Quelle phrase entends-tu ?" : "Quel mot entends-tu ?"}
+          title={phrase ? "Quelle phrase entends-tu\u00a0?" : "Quel mot entends-tu\u00a0?"}
           answer={
             <>
               <Options card={card} distractors={distractors} side="front" lang={contentLang} onAnswer={settle} />
@@ -87,7 +87,7 @@ export default function AskCard({ card, mode, again, distractors, furigana, onGr
     case "recall":
       return (
         <Question
-          title={phrase ? "Comment se dit cette phrase ?" : "Comment s’écrit ce mot ?"}
+          title={phrase ? "Comment se dit cette phrase\u00a0?" : "Comment s’écrit ce mot\u00a0?"}
           answer={
             <>
               <Term card={card} annotation={annotation} showReading blank={!answered} />
@@ -153,7 +153,7 @@ function Options({
     <>
       {/* The verdict, for those who cannot see the colours. */}
       <p role="status" className="sr-only">
-        {picked && (picked === card ? "Bonne réponse" : `Mauvaise réponse. La bonne réponse était : ${card[side]}`)}
+        {picked && (picked === card ? "Bonne réponse" : `Mauvaise réponse. La bonne réponse était\u00a0: ${card[side]}`)}
       </p>
       <Choices>
         {options.map((option, i) => (

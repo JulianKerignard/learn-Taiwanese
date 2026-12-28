@@ -130,7 +130,7 @@ export default function Drill<Mode extends string>({
 
   return (
     <div className="page grid grid-cols-1 gap-y-8 pt-8 md:pt-10">
-      <Pick legend="Quel exercice ?" className="md:grid-cols-4" options={modes} value={mode} onChange={setMode} />
+      <Pick legend="Quel exercice&nbsp;?" className="md:grid-cols-4" options={modes} value={mode} onChange={setMode} />
       <div>
         <Pick
           legend={`Sur quels ${noun[1]} ?`}

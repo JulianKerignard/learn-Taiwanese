@@ -13,9 +13,9 @@ import { TONES, TONE_TEXT, toneName } from "./tones";
 /** One syllable said five ways. */
 const EXAMPLES: Record<number, { char: string; reading: string; pinyin: string; french: string; how: string }> = {
   1: { char: "媽", reading: "ㄇㄚ", pinyin: "mā", french: "mère", how: "La voix reste en haut, comme une note tenue." },
-  2: { char: "麻", reading: "ㄇㄚˊ", pinyin: "má", french: "chanvre", how: "Elle monte, comme dans un « hein ? » surpris." },
+  2: { char: "麻", reading: "ㄇㄚˊ", pinyin: "má", french: "chanvre", how: "Elle monte, comme dans un «\u00a0hein\u00a0? » surpris." },
   3: { char: "馬", reading: "ㄇㄚˇ", pinyin: "mǎ", french: "cheval", how: "Elle descend dans les graves, puis remonte. Dans une phrase, elle reste souvent en bas." },
-  4: { char: "罵", reading: "ㄇㄚˋ", pinyin: "mà", french: "gronder", how: "Elle tombe d’un coup, comme dans un « non » sec." },
+  4: { char: "罵", reading: "ㄇㄚˋ", pinyin: "mà", french: "gronder", how: "Elle tombe d’un coup, comme dans un «\u00a0non\u00a0» sec." },
   0: { char: "嗎", reading: "˙ㄇㄚ", pinyin: "ma", french: "question", how: "Court et léger, il prend sa hauteur du ton d’avant. C’est celui de 嗎, 的 et 了." },
 };
 
@@ -86,21 +86,21 @@ export default function ToneScore({ pairs, onPairs }: { pairs: number; onPairs: 
       </dl>
 
       <section className="mt-14">
-        <h2 className="text-xl md:text-2xl"><Mixed>Cinq « ma » font une phrase</Mixed></h2>
+        <h2 className="text-xl md:text-2xl"><Mixed>Cinq «&nbsp;ma&nbsp;» font une phrase</Mixed></h2>
         <div className="mt-4 grid gap-x-12 gap-y-5 md:grid-cols-[minmax(0,30rem)_1fr]">
           <SungWord key={sentence} {...SENTENCE} fresh={sentence > 0} />
           <div>
             <div className="flex items-start gap-3">
               <p>
                 <strong className="block text-lg leading-tight">Māma mà mǎ ma?</strong>
-                <Mixed>Maman gronde-t-elle le cheval ?</Mixed>
+                <Mixed>Maman gronde-t-elle le cheval&nbsp;?</Mixed>
               </p>
               <span onClickCapture={() => setSentence(sentence + 1)}>
                 <AudioButton text={`${SENTENCE.text}？`} />
               </span>
             </div>
             <p className="mt-4 max-w-[44ch]">
-              <Mixed>Un ton s’entend mieux à côté d’un autre : écoute-les maintenant deux par deux.</Mixed>
+              <Mixed>Un ton s’entend mieux à côté d’un autre&nbsp;: écoute-les maintenant deux par deux.</Mixed>
             </p>
             <button type="button" onClick={onPairs} className="btn-secondary mt-5">
               Voir les {pairs} paires

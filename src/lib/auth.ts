@@ -19,7 +19,7 @@ const SECRET =
 function assertSecret() {
   if (process.env.NODE_ENV === "production" && !process.env.SESSION_SECRET) {
     throw new Error(
-      "SESSION_SECRET manquant : les cookies de session ne peuvent pas être signés en production."
+      "SESSION_SECRET manquant\u00a0: les cookies de session ne peuvent pas être signés en production."
     );
   }
 }

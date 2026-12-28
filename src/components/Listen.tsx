@@ -44,7 +44,10 @@ export default function Listen({ text, rate, spelt }: { text: string; rate?: num
       </button>
       {silent && (
         <p role="alert">
-          Son indisponible. Tu aurais entendu <strong><Mixed>{spelt}</Mixed></strong>
+          Son indisponible. Tu aurais entendu{" "}
+          <strong>
+            <Mixed>{spelt}</Mixed>
+          </strong>
         </p>
       )}
     </>

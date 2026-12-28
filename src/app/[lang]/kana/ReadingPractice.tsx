@@ -70,7 +70,7 @@ export default function ReadingPractice({
           </p>
         </div>
         <Pick
-          legend="Quels mots ?"
+          legend="Quels mots&nbsp;?"
           hideLegend
           className="grid-cols-3"
           options={[

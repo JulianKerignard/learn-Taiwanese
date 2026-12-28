@@ -12,7 +12,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang, topic } = await params;
   const language = getLanguage(lang);
-  return language ? { title: `Révision : ${topicLabel(language.segment, topic)}` } : {};
+  return language ? { title: `Révision\u00a0: ${topicLabel(language.segment, topic)}` } : {};
 }
 
 export default async function RevisionTopicPage({

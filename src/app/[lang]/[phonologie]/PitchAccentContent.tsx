@@ -63,7 +63,7 @@ export default function PitchAccentContent({
     <>
       <PageHead lang={lang} title="L’accent" sign="phonology">
         <p className="text-balance">
-          <Mixed>La voix chute une fois par mot, ou jamais : l’accent dit où.</Mixed>
+          <Mixed>La voix chute une fois par mot, ou jamais&nbsp;: l’accent dit où.</Mixed>
         </p>
       </PageHead>
       <div className="page">

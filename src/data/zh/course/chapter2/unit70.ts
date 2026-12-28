@@ -219,7 +219,7 @@ export const unit70: CourseUnit = {
       id: "unit-70-ex4",
       type: "comprehension",
       question:
-        "小明有兩隻貓和一隻狗。貓喜歡在椅子上面睡覺，狗喜歡在桌子下面。\n\nLes chats de Xiaoming dorment où ?",
+        "小明有兩隻貓和一隻狗。貓喜歡在椅子上面睡覺，狗喜歡在桌子下面。\n\nOù dorment les chats de Xiaoming ?",
       correctAnswer: "Sur les chaises.",
       options: [
         "Sur les chaises.",

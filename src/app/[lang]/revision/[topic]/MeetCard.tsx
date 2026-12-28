@@ -37,7 +37,7 @@ export default function MeetCard({
           <p className="text-2xl leading-tight font-bold wrap-break-word md:text-3xl">
             <Mixed>{card.back}</Mixed>
           </p>
-          {first && <p className="max-w-[40ch]">Regarde-le et écoute-le bien : il te sera demandé dans un instant.</p>}
+          {first && <p className="max-w-[40ch]">Regarde-le et écoute-le bien&nbsp;: il te sera demandé dans un instant.</p>}
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <button type="button" data-next="" data-reveal="" onClick={onNext} className="btn-primary max-md:w-full">
               Suivant

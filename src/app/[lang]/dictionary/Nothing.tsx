@@ -28,7 +28,7 @@ export default function Nothing({
     return (
       <div className="max-w-[62ch]">
         <p className="text-xl font-bold">
-          {query ? <Mixed>{`« ${query} » n’est pas dans cette partie du dictionnaire`}</Mixed> : "Aucun mot ici"}
+          {query ? <Mixed>{`« ${query}\u00a0» n’est pas dans cette partie du dictionnaire`}</Mixed> : "Aucun mot ici"}
         </p>
         {query && (
           <p className="mt-2">
@@ -52,7 +52,7 @@ export default function Nothing({
     <div className={className}>
       <div>
         <p className="text-xl font-bold">
-          <Mixed>{`Rien pour « ${query} »`}</Mixed>
+          <Mixed>{`Rien pour «\u00a0${query} »`}</Mixed>
         </p>
         <p className="mt-2">
           Le dictionnaire ne contient que les mots du parcours, des thèmes et des lectures. Ils se cherchent de quatre façons.

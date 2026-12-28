@@ -181,7 +181,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
     levels: {
       code: "HSK",
       ascending: true,
-      about: "Les niveaux suivent le HSK, l’examen officiel de mandarin : 1 est le plus simple. Taïwan a aussi le sien, le TOCFL.",
+      about: "Les niveaux suivent le HSK, l’examen officiel de mandarin\u00a0: 1 est le plus simple. Taïwan a aussi le sien, le TOCFL.",
     },
     // The slug is the route, not the label: /taiwan/tones is the URL the
     // Mandarin edition already had, and the merge must not move it.
@@ -236,7 +236,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
     levels: {
       code: "JLPT",
       ascending: false,
-      about: "Les niveaux suivent le JLPT, l’examen officiel de japonais : N5 est le plus simple, N1 le plus avancé.",
+      about: "Les niveaux suivent le JLPT, l’examen officiel de japonais\u00a0: N5 est le plus simple, N1 le plus avancé.",
     },
     phonology: { slug: "accent", label: "Accent" },
     readingCourse: {

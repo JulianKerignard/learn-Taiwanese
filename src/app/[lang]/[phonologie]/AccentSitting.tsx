@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Listen from "@/components/Listen";
 import AudioButton from "@/components/AudioButton";
 import { Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
@@ -13,7 +14,7 @@ import { splitMora } from "@/lib/japanese";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
 import { PARTICLE, PATTERNS, drawAccent, melody, patternOf, spell, type AccentQuestion } from "./accent";
-import { DrawnChoice, EarCopy, Listen, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
+import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
 import PatternName from "./PatternName";
 import PitchWord from "./PitchWord";
 
@@ -97,7 +98,7 @@ function Ask({
 
   return (
     <Question
-      title={<Mixed>Où la voix chute-t-elle ?</Mixed>}
+      title={<Mixed>Où la voix chute-t-elle&nbsp;?</Mixed>}
       answer={
         <>
           <p role="status" className="sr-only">

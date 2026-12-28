@@ -69,7 +69,7 @@ export default function TestResults({
                 <button
                   type="button"
                   onClick={() => goToCorrection(exercise.id)}
-                  aria-label={`Question ${number} : voir la correction`}
+                  aria-label={`Question ${number}\u00a0: voir la correction`}
                   className="block cursor-pointer rounded-full font-bold text-ink transition-colors hover:bg-wash"
                 >
                   <QuestionNumber number={number} missed />
@@ -107,7 +107,7 @@ export default function TestResults({
       note={
         <div className="flex flex-col gap-3">
           {copy.timeUsedSeconds >= test.timeLimitMinutes * 60 && (
-            <p>Temps écoulé : la copie a été ramassée avec les réponses déjà données.</p>
+            <p>Temps écoulé&nbsp;: la copie a été ramassée avec les réponses déjà données.</p>
           )}
           {passed ? (
             <p>

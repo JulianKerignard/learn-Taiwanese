@@ -90,7 +90,7 @@ export default function QuestionsCopy({
                   </p>
                   <p className="mt-2">
                     <del className="text-soft decoration-pen decoration-[1.5px]">
-                      <span className="sr-only">Ta réponse : </span>
+                      <span className="sr-only">Ta réponse&nbsp;: </span>
                       <Mixed>{picked}</Mixed>
                     </del>
                   </p>

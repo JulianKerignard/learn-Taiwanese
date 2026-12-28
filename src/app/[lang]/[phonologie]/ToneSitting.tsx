@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Listen from "@/components/Listen";
 import AudioButton from "@/components/AudioButton";
 import { Choice, Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
@@ -11,7 +12,7 @@ import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
-import { DrawnChoice, EarCopy, Listen, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
+import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
 import SungWord from "./SungWord";
 import ToneStaff from "./ToneStaff";
 import { askAgain, isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion } from "./tones";
@@ -121,7 +122,7 @@ function Ask({
 
   return (
     <Question
-      title={<Mixed>{byEar ? "Quelle mélodie entends-tu ?" : "Quel mot suit cette mélodie ?"}</Mixed>}
+      title={<Mixed>{byEar ? "Quelle mélodie entends-tu\u00a0?" : "Quel mot suit cette mélodie\u00a0?"}</Mixed>}
       answer={
         <>
           <p role="status" className="sr-only">

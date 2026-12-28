@@ -82,7 +82,7 @@ export default function StartOver({
         <h2 className="text-xl md:text-2xl">Repartir de zéro</h2>
         <p className="mt-2">
           {typeset(
-            `Efface tout ce que tu as fait en ${language} : cartes et dates de révision, unités, ${subjects}, tests, lectures, favoris, série, points, tampons et réglages.`
+            `Efface tout ce que tu as fait en ${language}\u00a0: cartes et dates de révision, unités, ${subjects}, tests, lectures, favoris, série, points, tampons et réglages.`
           )}
         </p>
         <p className="mt-2 text-soft">

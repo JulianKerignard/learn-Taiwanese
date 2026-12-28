@@ -140,7 +140,7 @@ export default function HomeContent({
         </section>
 
         <section className="lg:col-span-2">
-          <h2 className="mb-3 text-xl md:text-2xl">Le vocabulaire par thème</h2>
+          <h2 className="mb-3 text-xl md:text-2xl">Mots par thème</h2>
           <div className="grid gap-x-16 md:grid-cols-2">
             {themes.map((theme) => {
               const done = ready && lessonsCompleted.includes(theme.id);

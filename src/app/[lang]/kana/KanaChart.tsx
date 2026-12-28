@@ -114,8 +114,8 @@ export default function KanaChart({ script, course, progress, spelt }: ChartProp
           <section className="grid gap-y-4 max-md:mt-9 md:self-end">
             <Heading title={cells.special.length > 1 ? "Deux signes sans son propre" : "Un signe sans son propre"} className="md:pr-10">
               {cells.special.length > 1
-                ? "Ils changent la durée du son voisin : le petit ッ double la consonne qui suit, ー allonge la voyelle qui précède."
-                : "Il change la durée du son voisin : le petit っ double la consonne qui suit."}
+                ? "Ils changent la durée du son voisin\u00a0: le petit ッ double la consonne qui suit, ー allonge la voyelle qui précède."
+                : "Il change la durée du son voisin\u00a0: le petit っ double la consonne qui suit."}
             </Heading>
             {squares("special")}
           </section>

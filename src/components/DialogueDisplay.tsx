@@ -1,102 +1,136 @@
 "use client";
 
-import { useState } from "react";
-import AudioButton from "./AudioButton";
-import type { Dialogue } from "@/types/course";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { Speaker } from "./AudioButton";
+import Mixed from "./Mixed";
+import Native from "./Native";
+import { Inline, PROSE } from "./RichText";
 import { cn } from "@/lib/cn";
-import { useContentLang } from "./ContentLanguage";
+import { isSupported, prefetchSpeech, speak, stopSpeech } from "@/lib/tts";
+import { useClientState } from "@/lib/use-client-state";
+import type { Dialogue, DialogueLine } from "@/types/course";
 
-interface DialogueDisplayProps {
-  dialogue: Dialogue;
-  className?: string;
-}
-
-export default function DialogueDisplay({ dialogue, className }: DialogueDisplayProps) {
-  const speakers = Array.from(new Set(dialogue.lines.map((l) => l.speaker)));
-  const speakerB = speakers[1] ?? "";
-
-  return (
-    <div className={cn("flex flex-col gap-4", className)}>
-      <p className="text-sm italic text-stone-500">{dialogue.context}</p>
-      <div className="flex flex-col gap-3">
-        {dialogue.lines.map((line, i) => {
-          const isRight = line.speaker === speakerB;
-          return (
-            <DialogueBubble
-              key={i}
-              speaker={line.speaker}
-              native={line.native}
-              romanization={line.romanization}
-              french={line.french}
-              note={line.note}
-              isRight={isRight}
-            />
-          );
-        })}
-      </div>
-    </div>
-  );
-}
-
-function DialogueBubble({
-  speaker,
-  native,
-  romanization,
-  french,
-  note,
-  isRight,
-}: {
-  speaker: string;
-  native: string;
-  romanization: string;
-  french: string;
-  note?: string;
-  isRight: boolean;
-}) {
-  const contentLang = useContentLang();
-  const [showTranslation, setShowTranslation] = useState(false);
+/** A scene to read, to hear from one end to the other, and to understand line by line. */
+export default function DialogueDisplay({ dialogue }: { dialogue: Dialogue }) {
+  const { context, lines } = dialogue;
+  const [translated, setTranslated] = useState(true);
+  const [supported] = useClientState(isSupported, true);
+  const { playing, silent, play, stop } = useScene(lines);
 
   return (
-    <div className={cn("flex flex-col max-w-[80%]", isRight ? "self-end items-end" : "self-start items-start")}>
-      {/* Names like 小美 or 田中さん are content; a Latin "A" / "B" stays French. */}
-      <span
-        className="mb-1 text-xs font-medium text-stone-400"
-        lang={/[\u3040-\u30ff\u3400-\u9fff]/.test(speaker) ? contentLang : undefined}
-      >
-        {speaker}
-      </span>
-      <div
-        className={cn(
-          "rounded-2xl px-4 py-3",
-          isRight
-            ? "rounded-br-md bg-primary/10 text-stone-800"
-            : "rounded-bl-md bg-stone-100 text-stone-800"
+    <>
+      <p className={cn("mt-5 max-w-[62ch]", PROSE)}>
+        <Inline>{context}</Inline>
+      </p>
+      <div data-keep-playing className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+        {supported && (
+          <button type="button" onClick={playing === null ? play : stop} className="btn-secondary">
+            <Speaker playing={playing !== null} className="size-6" />
+            {playing === null ? "Écouter le dialogue" : "Arrêter"}
+          </button>
         )}
-      >
-        <div className="flex items-center gap-2">
-          <span className="chinese text-lg" lang={contentLang}>
-            {native}
-          </span>
-          <AudioButton text={native} size="sm" />
-        </div>
-        <p className="text-xs italic text-stone-500 mt-0.5">{romanization}</p>
+        <button type="button" onClick={() => setTranslated(!translated)} className="link tap-target">
+          {translated ? "Cacher la traduction" : "Montrer la traduction"}
+        </button>
       </div>
-      <button
-        onClick={() => setShowTranslation(!showTranslation)}
-        className="min-h-10 px-1 text-xs text-stone-400 hover:text-stone-600 transition-colors"
-      >
-        {showTranslation ? "Masquer la traduction" : "Voir la traduction"}
-      </button>
-      {showTranslation && (
-        <div className="-mt-1.5 px-1">
-          <p className="text-sm text-stone-600">{french}</p>
-          {note && (
-            <p className="mt-0.5 text-xs text-stone-500 italic">
-              📌 {note}
-            </p>
-          )}
-        </div>
+      {silent && (
+        <p role="alert" className="mt-3 text-pen">
+          Son indisponible. Vérifie ta connexion, puis réessaie.
+        </p>
       )}
-    </div>
+      <ol className="ruled mt-6">
+        {lines.map((line, i) => (
+          <Line key={i} line={line} translated={translated} playing={playing === i} />
+        ))}
+      </ol>
+    </>
   );
+}
+
+function Line({ line, translated, playing }: { line: DialogueLine; translated: boolean; playing: boolean }) {
+  // Asked for on this line while the others stay hidden.
+  const [asked, setAsked] = useState(false);
+  return (
+    <li
+      className={cn(
+        "relative isolate grid gap-x-8 gap-y-1 py-4 md:grid-cols-[8.5rem_1fr] lg:grid-cols-[8.5rem_1fr_22rem]",
+        // The line being said stands on a tint that reaches past the text.
+        playing && "before:absolute before:inset-y-0 before:-inset-x-(--gutter) before:-z-10 before:bg-wash md:before:-inset-x-6"
+      )}
+    >
+      <p className="text-sm font-bold wrap-anywhere md:pt-3 md:text-base">
+        <Mixed>{line.speaker}</Mixed>
+      </p>
+      <Native native={line.native} romanization={line.romanization} />
+      <div className="md:col-start-2 lg:col-start-3 lg:pt-3">
+        {translated || asked ? (
+          <>
+            <p>
+              <Inline>{line.french}</Inline>
+            </p>
+            {line.note && (
+              <p className={cn("mt-1 text-sm text-soft", PROSE)}>
+                <Inline>{line.note}</Inline>
+              </p>
+            )}
+          </>
+        ) : (
+          <button
+            type="button"
+            data-keep-playing
+            onClick={() => setAsked(true)}
+            className="link tap-target text-sm"
+            aria-label={`Traduire\u00a0: ${line.native}`}
+          >
+            Traduire
+          </button>
+        )}
+      </div>
+    </li>
+  );
+}
+
+/** Plays the lines one after the other. Another sound, or leaving the page, stops it. */
+function useScene(lines: DialogueLine[]) {
+  const [playing, setPlaying] = useState<number | null>(null);
+  const [silent, setSilent] = useState(false);
+  /** Bumped by every start and stop: a run that no longer holds it has been stopped. */
+  const run = useRef(0);
+
+  const stop = useCallback(() => {
+    run.current += 1;
+    setPlaying(null);
+    stopSpeech();
+  }, []);
+  useEffect(() => stop, [stop]);
+
+  const speaking = playing !== null;
+  useEffect(() => {
+    if (!speaking) return;
+    const onClick = ({ target }: MouseEvent) => {
+      const button = (target as Element).closest("button");
+      if (button && !button.closest("[data-keep-playing]")) stop();
+    };
+    // Ahead of the button's own handler: it may be about to say something else.
+    window.addEventListener("click", onClick, true);
+    return () => window.removeEventListener("click", onClick, true);
+  }, [speaking, stop]);
+
+  async function play() {
+    const id = ++run.current;
+    setSilent(false);
+    for (let i = 0; i < lines.length; i++) {
+      setPlaying(i);
+      if (lines[i + 1]) prefetchSpeech([lines[i + 1].native]);
+      const heard = await speak(lines[i].native).catch(() => false);
+      if (run.current !== id) return;
+      if (!heard) {
+        setSilent(true);
+        break;
+      }
+    }
+    setPlaying(null);
+  }
+
+  return { playing, silent, play, stop };
 }

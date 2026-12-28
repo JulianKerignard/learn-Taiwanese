@@ -109,7 +109,7 @@ export default function HiddenWordContent({ lang, title, words }: { lang: Langua
       />
       <Stage at={at}>
         <Question
-          title={japanese ? "Comment se dit ce mot ?" : "Comment s’écrit ce mot ?"}
+          title={japanese ? "Comment se dit ce mot\u00a0?" : "Comment s’écrit ce mot\u00a0?"}
           answer={
             <>
               <div className="flex h-20 items-end md:h-26">

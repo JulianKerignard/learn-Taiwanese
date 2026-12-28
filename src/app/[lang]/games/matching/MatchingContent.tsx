@@ -161,8 +161,8 @@ export default function MatchingContent({ lang, title, words: pool }: { lang: La
         </div>
         <p role="status" className="sr-only">
           {wrong
-            ? `Non : « ${words[wrong.from].term} » ne veut pas dire « ${words[order[wrong.to]].french} ».`
-            : last && `Oui : « ${words[last.from].french} ».`}
+            ? `Non\u00a0: «\u00a0${words[wrong.from].term}\u00a0» ne veut pas dire «\u00a0${words[order[wrong.to]].french} ».`
+            : last && `Oui\u00a0: «\u00a0${words[last.from].french} ».`}
         </p>
 
         <LinkBoard

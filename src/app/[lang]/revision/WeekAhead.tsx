@@ -39,7 +39,7 @@ export default function WeekAhead({
     <section className="grid gap-x-12 gap-y-6 md:grid-cols-[17rem_1fr]">
       <div>
         <h2 className="text-xl md:text-2xl">La semaine à venir</h2>
-        <p className="mt-2 text-sm text-soft">Chaque carte révisée reçoit une nouvelle date : les piles changent à chaque séance.</p>
+        <p className="mt-2 text-sm text-soft">Chaque carte révisée reçoit une nouvelle date&nbsp;: les piles changent à chaque séance.</p>
       </div>
       <div className="min-w-0">
         <Piles piles={piles} />

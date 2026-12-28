@@ -1,306 +1,207 @@
 "use client";
 
-import { useState, useCallback } from "react";
-import {
-  BookOpen,
-  MessageSquare,
-  HelpCircle,
-  Plus,
-  CheckCircle2,
-  ChevronLeft,
-  Trophy,
-} from "lucide-react";
+import { useState } from "react";
 import Link from "next/link";
-import CharacterCard from "@/components/CharacterCard";
-import AudioButton from "@/components/AudioButton";
-import PinyinDisplay from "@/components/PinyinDisplay";
-import QuizQuestion from "@/components/QuizQuestion";
 import CourseContent from "@/components/CourseContent";
-import { createCard } from "@/lib/cards";
-import { addNewCards, getCards, getProgress, saveProgress } from "@/lib/storage";
+import ExerciseCover, { Invitation } from "@/components/exercise/ExerciseCover";
+import ExerciseSitting from "@/components/exercise/ExerciseSitting";
+import { useExercises } from "@/components/exercise/use-exercises";
+import IntentLink from "@/components/IntentLink";
+import Native from "@/components/Native";
+import PageHead from "@/components/PageHead";
+import RichText, { Inline, PROSE } from "@/components/RichText";
+import { Glyph } from "@/components/Squares";
+import Tabs from "@/components/Tabs";
+import Vocabulary from "@/components/Vocabulary";
 import { cn } from "@/lib/cn";
+import type { Asked } from "@/lib/exercises";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import type { Lesson } from "@/types";
-import { useClientState } from "@/lib/use-client-state";
+import { getProgress, saveProgress } from "@/lib/storage";
+import { useStoredState } from "@/lib/use-client-state";
+import { useHashView } from "@/lib/use-hash-view";
+import type { Lesson, Phrase } from "@/types";
 
-type Tab = "cours" | "vocabulary" | "phrases" | "quiz";
-
-/**
- * One themed lesson. The lesson itself arrives as a prop: the page above is a
- * server component precisely so that no lesson module reaches the browser
- * bundle — see src/data/server.ts.
- */
-export default function LessonContent({
-  lang,
-  lesson,
-}: {
+interface Props {
   lang: LanguageSegment;
-  lesson: Lesson;
-}) {
-  const hasCourse = lesson.sections && lesson.sections.length > 0;
-  // No Japanese lesson has a course part: opening on that tab showed an empty page.
-  const [tab, setTab] = useState<Tab>(hasCourse ? "cours" : "vocabulary");
-  const [quizIndex, setQuizIndex] = useState(0);
-  const [quizScore, setQuizScore] = useState(0);
-  const [quizFinished, setQuizFinished] = useState(false);
+  lesson: Omit<Lesson, "quiz">;
+  questions: Asked[];
+}
 
+/** On the coloured sheet, over the title. */
+const UP = "tap-target cursor-pointer font-semibold underline decoration-1 underline-offset-4 hover:decoration-2";
+
+/** A theme, laid out as a unit is. The first view has no hash; not every theme opens on a lesson. */
+export default function LessonContent({ lang, lesson, questions }: Props) {
   const language = LANGUAGES[lang];
+  const { sections = [], culturalNotes = [] } = lesson;
+  const [hash, open] = useHashView();
+  const [done, setDone] = useStoredState(() => getProgress().lessonsCompleted.includes(lesson.id), false);
+  const [fresh, setFresh] = useState(false);
+  const exercises = useExercises(questions, { id: lesson.id });
 
-  // Only the progression needs the browser; the lesson came prerendered.
-  const [completed, setCompleted] = useClientState(
-    () => getProgress().lessonsCompleted.includes(lesson.id),
-    false,
-    lesson.id
-  );
+  const tabs = [
+    ...(sections.length > 0 ? [{ id: "cours", label: "Cours" }] : []),
+    { id: "vocabulaire", label: "Vocabulaire" },
+    { id: "phrases", label: "Phrases" },
+    { id: "exercices", label: "Exercices" },
+  ];
+  const first = tabs[0].id;
+  const view = tabs.find((tab) => tab.id === hash)?.id ?? first;
 
-  // Likewise: the button used to offer the same words again on every visit.
-  const [addedToFlashcards, setAddedToFlashcards] = useClientState(
-    () => {
-      const existingIds = new Set(getCards().map((c) => c.id));
-      return lesson.vocabulary.every((item) => existingIds.has(`${lesson.id}-${item.term}`));
-    },
-    false,
-    lesson.id
-  );
-
-  const handleQuizAnswer = useCallback(
-    (correct: boolean) => {
-      if (correct) setQuizScore((s) => s + 1);
-
-      setTimeout(() => {
-        if (quizIndex + 1 < lesson.quiz.length) {
-          setQuizIndex((i) => i + 1);
-        } else {
-          setQuizFinished(true);
-        }
-      }, 300);
-    },
-    [lesson.quiz.length, quizIndex]
-  );
-
-  function handleAddFlashcards() {
-    const stored = addNewCards(
-      lesson.vocabulary.map((item) =>
-        createCard({
-          id: `${lesson.id}-${item.term}`,
-          front: item.term,
-          back: item.french,
-          romanization: item.romanization,
-          reading: item.reading,
-          segments: item.segments,
-          type: "vocabulary",
-          lessonId: lesson.id,
-        })
-      )
-    );
-
-    const progress = getProgress();
-    progress.termsLearned = Math.max(
-      progress.termsLearned,
-      stored.filter((c) => c.repetitions > 0).length
-    );
-    saveProgress(progress);
-    setAddedToFlashcards(true);
-  }
-
-  function handleComplete() {
+  function complete() {
     const progress = getProgress();
     if (!progress.lessonsCompleted.includes(lesson.id)) {
       progress.lessonsCompleted.push(lesson.id);
       saveProgress(progress);
-      setCompleted(true);
     }
+    setDone(true);
+    setFresh(true);
+    // The button leaves the page; focus goes to what is written in its place.
+    requestAnimationFrame(() => document.getElementById("verdict")?.focus());
   }
 
-  const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
-    ...(hasCourse ? [{ key: "cours" as Tab, label: "Cours", icon: <BookOpen className="h-4 w-4" /> }] : []),
-    { key: "vocabulary", label: "Vocabulaire", icon: <BookOpen className="h-4 w-4" /> },
-    { key: "phrases", label: "Phrases", icon: <MessageSquare className="h-4 w-4" /> },
-    { key: "quiz", label: "Quiz", icon: <HelpCircle className="h-4 w-4" /> },
-  ];
+  const another = (look: string) => (
+    <Link href={langHref(lang, "/lessons")} className={look}>
+      Choisir un autre thème
+    </Link>
+  );
+
+  if (hash === "questions") {
+    return (
+      <ExerciseSitting
+        lang={lang}
+        title={lesson.title}
+        exercises={exercises}
+        exit={() => open("exercices")}
+        above={
+          <button type="button" onClick={() => open(null)} className={UP}>
+            <Inline>{lesson.title}</Inline>
+          </button>
+        }
+        sign={{ text: lesson.icon, readings: [] }}
+        onward={(look) =>
+          done ? (
+            another(look)
+          ) : (
+            <button
+              type="button"
+              onClick={() => {
+                open("exercices");
+                complete();
+              }}
+              className={look}
+            >
+              Terminer le thème
+            </button>
+          )
+        }
+      />
+    );
+  }
+
+  const invitation = (
+    <Invitation lang={lang} exercises={exercises} done={done ? "Thème terminé" : undefined} fresh={fresh} onOpen={() => open("questions")}>
+      {done ? (
+        another("btn-primary")
+      ) : (
+        <button type="button" onClick={complete} className="link tap-target">
+          Marquer le thème comme terminé
+        </button>
+      )}
+    </Invitation>
+  );
 
   return (
-    <div className="flex flex-col gap-8">
-      {/* Header */}
-      <div>
-        <Link
-          href={langHref(lang, "/lessons")}
-          className="tap-target mb-4 inline-flex items-center gap-1 text-sm text-stone-500 hover:text-primary transition-colors"
-        >
-          <ChevronLeft className="h-4 w-4" /> Retour aux leçons
-        </Link>
-        <div className="flex items-center gap-4">
-          <span className="text-4xl sm:text-5xl">{lesson.icon}</span>
-          <div>
-            <h1 className="text-display font-bold text-stone-900">{lesson.title}</h1>
-            <p className="chinese text-lg text-stone-500" lang={language.contentLang}>
-              {lesson.titleNative}
-            </p>
-            <p className="mt-1 text-stone-500">{lesson.description}</p>
+    <>
+      <PageHead
+        lang={lang}
+        title={lesson.title}
+        sign={{ text: lesson.icon, readings: [] }}
+        above={
+          <IntentLink href={langHref(lang, "/lessons")} className={UP}>
+            Mots par thème
+          </IntentLink>
+        }
+        tabs={<Tabs items={tabs} value={view} onChange={(id) => open(id === first ? null : id)} label="Contenu du thème" variant="head" />}
+      >
+        <p lang={language.contentLang} className="chinese text-xl">
+          {lesson.titleNative}
+        </p>
+        {/* On a phone it would push what the other views hold under the fold. */}
+        <p className={cn("mt-2.5", view !== first && "max-md:hidden")}>
+          <Inline>{lesson.description}</Inline>
+        </p>
+      </PageHead>
+
+      <div id={`panel-${view}`} role="tabpanel" aria-labelledby={`tab-${view}`} className="page">
+        {view === "cours" && <CourseContent sections={sections}>{invitation}</CourseContent>}
+
+        {view === "vocabulaire" && (
+          <Vocabulary
+            words={lesson.vocabulary}
+            prefix={lesson.id}
+            lessonId={lesson.id}
+            reviewHref={langHref(lang, `/revision/${lesson.slug}`)}
+            onAdd={(cards) => {
+              const progress = getProgress();
+              progress.termsLearned = Math.max(progress.termsLearned, cards.filter((card) => card.repetitions > 0).length);
+              saveProgress(progress);
+            }}
+          />
+        )}
+
+        {view === "phrases" && (
+          <div className="grid gap-x-16 gap-y-14 lg:grid-cols-[1fr_22rem]">
+            <ul className="ruled self-start">
+              {lesson.phrases.map((phrase) => (
+                <PhraseRow key={phrase.native} phrase={phrase} />
+              ))}
+            </ul>
+            {culturalNotes.length > 0 && <Culture lang={language.contentLang} notes={culturalNotes} />}
           </div>
-        </div>
-      </div>
+        )}
 
-      {/* Actions */}
-      <div className="flex flex-wrap gap-3">
-        <button
-          onClick={handleAddFlashcards}
-          disabled={addedToFlashcards}
-          className={cn(
-            "btn-secondary gap-2",
-            addedToFlashcards && "opacity-60 cursor-not-allowed"
-          )}
-        >
-          <Plus className="h-4 w-4" />
-          {addedToFlashcards ? "Ajouté aux flashcards" : "Ajouter aux flashcards"}
-        </button>
-        <button
-          onClick={handleComplete}
-          disabled={completed}
-          className={cn(
-            "btn-primary gap-2",
-            completed && "bg-green-700 hover:bg-green-700 cursor-not-allowed"
-          )}
-        >
-          <CheckCircle2 className="h-4 w-4" />
-          {completed ? "Leçon complétée" : "Marquer comme complétée"}
-        </button>
+        {view === "exercices" && (
+          <ExerciseCover exercises={exercises} title={`${questions.length} questions`}>
+            {invitation}
+          </ExerciseCover>
+        )}
       </div>
+    </>
+  );
+}
 
-      {/* Tabs */}
-      <div role="tablist" aria-label="Sections de la leçon" className="flex gap-1 rounded-lg bg-stone-100 p-1">
-        {tabs.map((t) => (
-          <button
-            key={t.key}
-            role="tab"
-            aria-selected={tab === t.key}
-            onClick={() => setTab(t.key)}
-            className={cn(
-              "flex min-h-10 flex-1 items-center justify-center gap-1 sm:gap-2 rounded-md px-2 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-medium transition-colors",
-              tab === t.key
-                ? "bg-white text-stone-900 shadow-sm"
-                : "text-stone-500 hover:text-stone-700"
-            )}
-          >
-            <span className="hidden sm:inline">{t.icon}</span>
-            {t.label}
-          </button>
+function PhraseRow({ phrase: { french, context, ...text } }: { phrase: Phrase }) {
+  return (
+    <li className="py-5">
+      <Native {...text} size="xl" />
+      <p className="mt-1.5 max-w-[62ch] text-lg leading-snug font-bold">
+        <Inline>{french}</Inline>
+      </p>
+      {context && (
+        <p className={cn("mt-1.5 max-w-[62ch] text-sm text-soft", PROSE)}>
+          <Inline>{context}</Inline>
+        </p>
+      )}
+    </li>
+  );
+}
+
+/** What the country makes of these situations, beside what one says in them. */
+function Culture({ lang, notes }: { lang: string; notes: string[] }) {
+  return (
+    <aside aria-labelledby="culture">
+      <h2 id="culture" className="mb-3 flex items-center gap-3 text-xl">
+        <Glyph char="文" lang={lang} size="2.75rem" className="text-spot" />
+        Culture
+      </h2>
+      <ul className="ruled text-sm">
+        {notes.map((note) => (
+          <li key={note} className="py-4">
+            <RichText>{note}</RichText>
+          </li>
         ))}
-      </div>
-
-      {/* Tab content */}
-      {tab === "cours" && hasCourse && (
-        <CourseContent sections={lesson.sections!} />
-      )}
-
-      {tab === "vocabulary" && (
-        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-          {lesson.vocabulary.map((item) => (
-            <CharacterCard key={item.term} item={item} />
-          ))}
-        </div>
-      )}
-
-      {tab === "phrases" && (
-        <div className="flex flex-col gap-4">
-          {lesson.phrases.map((phrase) => (
-            <div key={phrase.native} className="card flex items-start gap-4">
-              <AudioButton text={phrase.native} size="md" />
-              <div className="flex-1">
-                <p className="chinese text-2xl font-medium text-stone-800" lang={language.contentLang}>
-                  {phrase.native}
-                </p>
-                <PinyinDisplay romanization={phrase.romanization} reading={phrase.reading} size="md" />
-                <p className="mt-1 text-stone-600">{phrase.french}</p>
-                {phrase.context && (
-                  <p className="mt-2 text-xs text-stone-500 italic">{phrase.context}</p>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
-
-      {tab === "quiz" && (
-        <div className="mx-auto w-full max-w-lg">
-          {quizFinished ? (
-            <div className="card flex flex-col items-center gap-4 text-center">
-              <Trophy className="h-12 w-12 text-warning" />
-              <h3 className="text-2xl font-bold text-stone-800">Quiz terminé !</h3>
-              <p className="text-lg text-stone-600">
-                Score : {quizScore} / {lesson.quiz.length}
-              </p>
-              <p className="text-sm text-stone-500">
-                {quizScore === lesson.quiz.length
-                  ? "Parfait ! Tu maîtrises cette leçon."
-                  : quizScore >= lesson.quiz.length / 2
-                  ? "Bon travail ! Continue à pratiquer."
-                  : "Continue d'apprendre, tu vas progresser !"}
-              </p>
-              <div className="flex flex-wrap justify-center gap-3">
-                <button
-                  onClick={() => {
-                    setQuizIndex(0);
-                    setQuizScore(0);
-                    setQuizFinished(false);
-                  }}
-                  className="btn-secondary"
-                >
-                  Recommencer
-                </button>
-                {/* The end of the lesson: the button that says so is a screen
-                    and a half above. */}
-                {completed ? (
-                  <Link href={langHref(lang, "/lessons")} className="btn-primary">
-                    Choisir une autre leçon
-                  </Link>
-                ) : (
-                  <button onClick={handleComplete} className="btn-primary gap-2">
-                    <CheckCircle2 className="h-4 w-4" />
-                    Marquer comme complétée
-                  </button>
-                )}
-              </div>
-            </div>
-          ) : (
-            <div className="flex flex-col gap-4">
-              <div className="flex items-center justify-between text-sm text-stone-500">
-                <span>
-                  Question {quizIndex + 1} / {lesson.quiz.length}
-                </span>
-                <span>Score : {quizScore}</span>
-              </div>
-              <div className="h-1.5 w-full overflow-hidden rounded-full bg-stone-100">
-                <div
-                  className="h-full rounded-full bg-primary transition-all duration-300"
-                  style={{
-                    width: `${((quizIndex + 1) / lesson.quiz.length) * 100}%`,
-                  }}
-                />
-              </div>
-              <QuizQuestion
-                key={lesson.quiz[quizIndex].id}
-                question={lesson.quiz[quizIndex]}
-                onAnswer={handleQuizAnswer}
-              />
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* Cultural notes */}
-      {lesson.culturalNotes && lesson.culturalNotes.length > 0 && (
-        <section>
-          <h2 className="text-title font-bold mb-3 text-stone-800">Notes culturelles</h2>
-          <div className="flex flex-col gap-3">
-            {lesson.culturalNotes.map((note, i) => (
-              <div key={i} className="card bg-amber-50/50 border-amber-200/50">
-                <p className="text-sm text-stone-700">{note}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-    </div>
+      </ul>
+    </aside>
   );
 }

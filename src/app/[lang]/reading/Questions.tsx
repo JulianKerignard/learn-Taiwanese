@@ -116,11 +116,11 @@ export default function Questions({
       />
       <Stage at={at}>
         <p role="status" className="sr-only">
-          {answered && (picked === sentence.french ? "Bonne réponse" : `Mauvaise réponse. La bonne réponse était : ${sentence.french}`)}
+          {answered && (picked === sentence.french ? "Bonne réponse" : `Mauvaise réponse. La bonne réponse était\u00a0: ${sentence.french}`)}
         </p>
         <Question
           key={at}
-          title="Que veut dire cette phrase ?"
+          title="Que veut dire cette phrase&nbsp;?"
           answer={
             <>
               <Choices>

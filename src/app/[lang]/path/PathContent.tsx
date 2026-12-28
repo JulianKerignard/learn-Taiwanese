@@ -62,7 +62,7 @@ export default function PathContent({ lang, slug }: { lang: LanguageSegment; slu
   return (
     <>
       <PageHead lang={lang} title={slug ? `Parcours ${levelShortName(language, level.level)}` : "Ton parcours"} sign="path">
-        {allUnitMetas.length} unités, dans l’ordre : réussir l’une ouvre la suivante.
+        {allUnitMetas.length} unités, dans l’ordre&nbsp;: réussir l’une ouvre la suivante.
       </PageHead>
 
       <div className="page">
@@ -272,7 +272,7 @@ function ChapterContents({
               glyph={language.signs.kana.text[0]}
               contentLang={language.contentLang}
               title={`Apprendre à lire les ${language.readingCourse.label.toLowerCase()}`}
-              note={readsScript ? undefined : "À faire avant tout : le parcours suppose que tu les connais."}
+              note={readsScript ? undefined : "À faire avant tout\u00a0: le parcours suppose que tu les connais."}
               tone={readsScript ? "done" : "open"}
             />
           </li>

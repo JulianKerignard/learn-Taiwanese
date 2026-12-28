@@ -3,15 +3,13 @@
 /* What the listening exercises of both editions share: the run of questions,
    the word that is heard, the answers that are drawings, and the copy at the end. */
 
-import { useCallback, useEffect, useRef, useState, type ComponentProps, type KeyboardEvent, type ReactNode } from "react";
-import { Speaker } from "@/components/AudioButton";
+import { useEffect, useRef, useState, type ComponentProps, type KeyboardEvent, type ReactNode } from "react";
 import { Choice } from "@/components/Choices";
 import MarkedCopy, { TO_REDO } from "@/components/MarkedCopy";
 import { Thumb } from "@/components/Question";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { stampDay } from "@/lib/storage";
-import { speak } from "@/lib/tts";
 
 export interface Answer<Q> {
   question: Q;
@@ -87,49 +85,6 @@ export function Stage({ children }: { children: ReactNode }) {
 export const SOUNDLESS =
   "[&>[role=alert]]:col-span-full [&>[role=alert]]:row-start-3 [&>[role=alert]]:pt-2 [&>[role=alert]]:text-sm";
 
-/** The word to recognise, said as the question appears and again at each press. */
-export function Listen({ text, rate, spelt }: { text: string; rate?: number; spelt: string }) {
-  const [playing, setPlaying] = useState(true);
-  const [silent, setSilent] = useState(false);
-  const request = useRef(0);
-
-  const say = useCallback(() => {
-    const id = ++request.current;
-    speak(text, rate)
-      .catch(() => false)
-      .then((heard) => {
-        if (id !== request.current) return;
-        setPlaying(false);
-        setSilent(!heard);
-      });
-  }, [text, rate]);
-
-  useEffect(say, [say]);
-
-  return (
-    <>
-      <button
-        type="button"
-        data-reveal=""
-        onClick={() => {
-          setPlaying(true);
-          say();
-        }}
-        aria-label="Réécouter le mot"
-        className="grid size-28 cursor-pointer place-items-center rounded-md bg-spot text-white transition-colors hover:bg-spot-ink md:size-36"
-      >
-        <Speaker playing={playing} className="size-14 md:size-16" />
-      </button>
-      {/* Without sound the question cannot be answered: read what it would have said. */}
-      {silent && (
-        <p role="alert">
-          Son indisponible. Tu aurais entendu <strong>{spelt}</strong>
-        </p>
-      )}
-    </>
-  );
-}
-
 /**
  * An answer that is a drawing. Marked, it is black: a red melody in the green
  * frame of the right answer would say two things. The mark of the verdict has
@@ -160,7 +115,7 @@ export function Next({ last, onClick }: { last: boolean; onClick: () => void }) 
 export function Struck({ children }: { children: ReactNode }) {
   return (
     <del className="decoration-pen decoration-2">
-      <span className="sr-only">Ta réponse : </span>
+      <span className="sr-only">Ta réponse&nbsp;: </span>
       {children}
     </del>
   );

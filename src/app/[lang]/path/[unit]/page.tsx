@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import UnitContent from "./UnitContent";
+import UnitContent, { type UnitRef } from "./UnitContent";
 import { courseData } from "@/data/server";
 import { courseMeta, getLevelForUnit, getLevelUnitMetas, getUnitMetaById, unitPosition } from "@/data/meta";
-import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
+import { askExercise } from "@/lib/exercises";
+import { LANGUAGE_SEGMENTS, getLanguage, type LanguageCode } from "@/lib/language";
+import type { CourseUnitMeta } from "@/types/course";
 
 export function generateStaticParams() {
   return LANGUAGE_SEGMENTS.flatMap((segment) => {
@@ -23,10 +25,12 @@ export async function generateMetadata({
   const { lang, unit: unitId } = await params;
   const language = getLanguage(lang);
   const unit = language && getUnitMetaById(language.code, unitId);
-  return unit
-    ? { title: `Unité ${unitPosition(language.code, unitId)} : ${unit.title}`, description: unit.description }
-    : {};
+  if (!unit) notFound();
+  return { title: `Unité ${unitPosition(language.code, unitId)} : ${unit.title}`, description: unit.description };
 }
+
+const refTo = (code: LanguageCode, unit?: CourseUnitMeta): UnitRef | undefined =>
+  unit && { id: unit.id, position: unitPosition(code, unit.id) };
 
 export default async function UnitPage({
   params,
@@ -38,23 +42,28 @@ export default async function UnitPage({
   if (!language) notFound();
 
   // Resolved on the server, not in a client effect: the unit is known at build
-  // time, so its lesson belongs in the prerendered HTML. Its navigation metadata
-  // travels with it as props — were UnitContent to reach for the catalogue
-  // itself, every unit module would land back in the client bundle.
-  const { getUnitById } = await courseData(language.code);
-  const { chapters } = courseMeta(language.code);
-  const unit = getUnitById(unitId);
-  const level = unit ? getLevelForUnit(language.code, unit) : undefined;
+  // time, so its lesson belongs in the prerendered HTML. What the page says of
+  // other units travels with it as props: were UnitContent to reach for the
+  // catalogue itself, 20 KB of it would land in the client bundle.
+  const { code } = language;
+  const unit = (await courseData(code)).getUnitById(unitId);
+  if (!unit) notFound();
+  const { exercises, ...lesson } = unit;
+  const level = getLevelForUnit(code, unit);
+  const siblings = level ? getLevelUnitMetas(code, level) : [];
+  const at = siblings.findIndex((sibling) => sibling.id === unitId);
 
   return (
     <UnitContent
+      key={unitId}
       lang={language.segment}
-      unitId={unitId}
-      unit={unit}
-      position={unitPosition(language.code, unitId)}
-      chapters={chapters}
+      unit={lesson}
+      questions={exercises.map(askExercise)}
+      position={unitPosition(code, unitId)}
+      chapters={courseMeta(code).chapters}
       level={level}
-      levelUnitIds={level ? getLevelUnitMetas(language.code, level).map((u) => u.id) : []}
+      next={refTo(code, siblings[at + 1])}
+      prerequisite={refTo(code, unit.prerequisites[0] ? getUnitMetaById(code, unit.prerequisites[0]) : undefined)}
     />
   );
 }

@@ -424,7 +424,7 @@ export const unit08: CourseUnit = {
     {
       id: "unit-08-ex4",
       type: "fill-blank",
-      question: "Quelle formule les collègues japonais emploient-ils réellement en quittant le bureau le soir ? ___ .",
+      question: "Le soir, en quittant le bureau, on dit à ses collègues : ___",
       correctAnswer: "おつかれさまです",
       options: ["おつかれさまです", "さようなら", "おやすみなさい", "はじめまして"],
       optionsReading: ["おつかれさまです", "さようなら", "おやすみなさい", "はじめまして"],

@@ -16,7 +16,7 @@ export default function AccentPairs({ pairs, after, toggle }: { pairs: MinimalPa
     <>
       <div className="flex flex-wrap items-center justify-between gap-x-12 gap-y-4">
         <p className="max-w-[48ch] text-lg">
-          <Mixed>Mêmes kana, mêmes sons : seule la place de la chute dit de quel mot tu parles.</Mixed>
+          <Mixed>Mêmes kana, mêmes sons&nbsp;: seule la place de la chute dit de quel mot tu parles.</Mixed>
         </p>
         {toggle}
       </div>

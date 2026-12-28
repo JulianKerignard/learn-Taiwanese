@@ -227,7 +227,7 @@ function buildQuestion(target: KanjiCard, mode: QuizMode, ctx: QuizContext, rand
     return {
       id: char,
       sign: char,
-      title: "Comment se lit ce mot ?",
+      title: "Comment se lit ce mot\u00a0?",
       show: { kind: "squares", text: word.term, segments: word.segments, note: word.french },
       options: readingOptions(word, ctx, rand).map((w): QuizOption => ({
         id: w.reading,
@@ -249,7 +249,7 @@ function buildQuestion(target: KanjiCard, mode: QuizMode, ctx: QuizContext, rand
     return {
       id: char,
       sign: char,
-      title: "Quel kanji manque dans ce mot ?",
+      title: "Quel kanji manque dans ce mot\u00a0?",
       show: {
         kind: "squares",
         text: word.term,
@@ -271,7 +271,7 @@ function buildQuestion(target: KanjiCard, mode: QuizMode, ctx: QuizContext, rand
   return {
     id: char,
     sign: char,
-    title: "Que signifie ce kanji ?",
+    title: "Que signifie ce kanji\u00a0?",
     show: { kind: "squares", text: char },
     options: buildKanjiOptions(target, optionPool(ctx), 4, rand, "meaning").map((k): QuizOption => ({
       id: k.char,

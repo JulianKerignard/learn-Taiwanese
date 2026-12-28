@@ -51,7 +51,7 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
         <div className={cn(wait && "[[data-returning]_&_h1]:invisible")}>
           <PageHead lang={lang} title="Pas encore de cartes" sign="revision">
             <div className={wait}>
-              <p>Ajoute les mots que tu apprends : chacun revient juste avant que tu l’oublies, puis de plus en plus tard.</p>
+              <p>Ajoute les mots que tu apprends&nbsp;: chacun revient juste avant que tu l’oublies, puis de plus en plus tard.</p>
               <Link href={langHref(lang, "/path")} className="btn-primary mt-6">
                 Ouvrir le parcours
               </Link>
@@ -113,7 +113,7 @@ function Sources({ lang, className }: { lang: LanguageSegment; className?: strin
   const { navGlyphs, signs, contentLang } = LANGUAGES[lang];
   const sources = [
     { path: "/path", glyph: navGlyphs.learn, title: "Une unité du parcours", note: "Un bouton ajoute tout son vocabulaire." },
-    { path: "/lessons", glyph: signs.lessons.text[0], title: "Un thème", note: "Restaurant, transports, santé : les mots d’une situation, tous ensemble." },
+    { path: "/lessons", glyph: signs.lessons.text[0], title: "Un thème", note: "Restaurant, transports, santé\u00a0: les mots d’une situation, tous ensemble." },
     { path: "/reading", glyph: signs.reading.text[0], title: "Un texte court", note: "Touche un mot inconnu pour voir son sens et l’ajouter." },
     { path: "/dictionary", glyph: navGlyphs.dictionary, title: "Le dictionnaire", note: "Le mot que tu cherchais, ajouté d’un geste." },
   ];

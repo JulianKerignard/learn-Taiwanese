@@ -97,7 +97,7 @@ export default function ToneContent({
     <>
       <PageHead lang={lang} title="Les tons" sign="phonology">
         <p className="text-balance">
-          <Mixed>« ma » veut dire mère ou cheval : seule la mélodie change.</Mixed>
+          <Mixed>«&nbsp;ma&nbsp;» veut dire mère ou cheval&nbsp;: seule la mélodie change.</Mixed>
         </p>
       </PageHead>
       <div className="page">

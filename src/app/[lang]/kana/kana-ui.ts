@@ -40,7 +40,7 @@ export const GROUP_TEXTS: Record<Exclude<KanaGroup, "special">, { title: string;
   },
   dakuten: {
     title: "Avec deux traits ou un rond",
-    text: "Deux petits traits font vibrer la voix : k devient g, s devient z. Un petit rond change h en p.",
+    text: "Deux petits traits font vibrer la voix\u00a0: k devient g, s devient z. Un petit rond change h en p.",
   },
   yoon: {
     title: "Les sons contractés",
@@ -102,8 +102,8 @@ export function describeSign(k: Kana): string | null {
   const [head, small] = [...k.char];
   if (small) {
     return k.group === "yoon"
-      ? `${head} suivi d’un petit ${small} : on ne lit pas deux syllabes, on les fond en une seule.`
-      : `${head} suivi d’un petit ${small} : une combinaison créée pour un son étranger.`;
+      ? `${head} suivi d’un petit ${small}\u00a0: on ne lit pas deux syllabes, on les fond en une seule.`
+      : `${head} suivi d’un petit ${small}\u00a0: une combinaison créée pour un son étranger.`;
   }
   const [base, mark] = [...k.char.normalize("NFD")];
   if (!mark) return null;
@@ -209,7 +209,7 @@ function wordQuestion(target: Kana, { words, kana }: KanaCourse, known: Set<stri
   return {
     id: target.id,
     sign: target.char,
-    title: "Comment se lit ce mot ?",
+    title: "Comment se lit ce mot\u00a0?",
     show: { kind: "squares", text: word.term },
     options: shuffle(readings, rand).map((label) => ({ id: label, label, native: false })),
     right: word.romaji,
@@ -245,7 +245,7 @@ function buildQuestion(
   if (mode === "type") {
     return {
       ...item,
-      title: "Comment se lit ce signe ?",
+      title: "Comment se lit ce signe\u00a0?",
       show: { kind: "squares", text: char },
       options: null,
       accepts: acceptedAnswers(target),
@@ -255,7 +255,7 @@ function buildQuestion(
   if (mode === "kana-romaji") {
     return {
       ...item,
-      title: "Comment se lit ce signe ?",
+      title: "Comment se lit ce signe\u00a0?",
       show: { kind: "squares", text: char },
       options: options.map((k): QuizOption => ({
         id: k.id,
@@ -267,7 +267,7 @@ function buildQuestion(
   }
   return {
     ...item,
-    title: mode === "listen" ? "Quel signe entends-tu ?" : "Quel signe se lit ainsi ?",
+    title: mode === "listen" ? "Quel signe entends-tu\u00a0?" : "Quel signe se lit ainsi\u00a0?",
     show: mode === "listen" ? { kind: "sound", reading: romaji } : { kind: "reading", text: romaji },
     options: options.map((k): QuizOption => ({
       id: k.id,

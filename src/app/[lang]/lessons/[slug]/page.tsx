@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import LessonContent from "./LessonContent";
 import { lessonsData } from "@/data/server";
+import { askQuiz } from "@/lib/exercises";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 
 export async function generateStaticParams() {
@@ -21,10 +22,9 @@ export async function generateMetadata({
 }) {
   const { lang, slug } = await params;
   const language = getLanguage(lang);
-  if (!language) return {};
-  const { getLessonBySlug } = await lessonsData(language.code);
-  const lesson = getLessonBySlug(slug);
-  return lesson ? { title: lesson.title, description: lesson.description } : {};
+  const lesson = language && (await lessonsData(language.code)).getLessonBySlug(slug);
+  if (!lesson) notFound();
+  return { title: lesson.title, description: lesson.description };
 }
 
 export default async function LessonPage({
@@ -40,8 +40,9 @@ export default async function LessonPage({
   // time, so it belongs in the prerendered HTML — and reaching for the corpus
   // from LessonContent would put every lesson of both editions in the bundle.
   const { getLessonBySlug } = await lessonsData(language.code);
-  const lesson = getLessonBySlug(slug);
-  if (!lesson) notFound();
+  const theme = getLessonBySlug(slug);
+  if (!theme) notFound();
+  const { quiz, ...lesson } = theme;
 
-  return <LessonContent lang={language.segment} lesson={lesson} />;
+  return <LessonContent key={slug} lang={language.segment} lesson={lesson} questions={quiz.map(askQuiz)} />;
 }

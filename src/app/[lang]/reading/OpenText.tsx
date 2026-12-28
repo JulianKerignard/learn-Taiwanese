@@ -275,7 +275,7 @@ function End({
   return (
     <Part
       ref={part}
-      title={isRead ? "Texte lu" : "As-tu compris ?"}
+      title={isRead ? "Texte lu" : "As-tu compris\u00a0?"}
       aside={
         isRead ? (
           <Stamp char={language.marks.stamp} lang={language.contentLang} size="4.5rem" fresh={stamped} className="mt-4" />
@@ -287,7 +287,7 @@ function End({
       <div className="flex flex-wrap gap-3">
         {isRead && (
           <button type="button" onClick={() => onOpen(next?.id ?? null)} className="btn-primary">
-            {next ? <Mixed>{`Lire « ${next.titleFr} »`}</Mixed> : "Revenir aux textes"}
+            {next ? <Mixed>{`Lire «\u00a0${next.titleFr} »`}</Mixed> : "Revenir aux textes"}
           </button>
         )}
         <button type="button" onClick={onAsk} className={isRead ? "btn-secondary" : "btn-primary"}>

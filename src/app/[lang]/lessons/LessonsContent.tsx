@@ -1,102 +1,74 @@
 "use client";
 
-import { BookOpen } from "lucide-react";
-import IntentLink from "@/components/IntentLink";
-import { getProgress } from "@/lib/storage";
+import ContentsRow from "@/components/ContentsRow";
+import PageHead from "@/components/PageHead";
+import { typeset } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import type { UserProgress } from "@/types";
+import { getProgress } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 
-/**
- * Everything a lesson card shows, and nothing more.
- *
- * The lesson bodies — sections, phrases, quizzes — stay on the server: this
- * list would otherwise carry the whole 296 kB corpus of the edition into the
- * page just to print ten titles.
- */
-export interface LessonSummary {
+/** What the list prints of a theme, and nothing more: the lessons themselves stay on the server. */
+export interface ThemeSummary {
   id: string;
   slug: string;
   title: string;
   titleNative: string;
-  description: string;
-  category: string;
   icon: string;
-  termCount: number;
+  /** How many it teaches, and a few of them. */
+  words: number;
+  sample: { term: string; french: string }[];
 }
 
-const categoryLabels: Record<string, { label: string; color: string }> = {
-  basics: { label: "Bases", color: "bg-primary/10 text-primary-dark" },
-  survival: { label: "Survie", color: "bg-warning/10 text-warning-ink" },
-  daily: { label: "Quotidien", color: "bg-accent/10 text-accent-ink" },
-  social: { label: "Social", color: "bg-success/10 text-success-ink" },
-  culture: { label: "Culture", color: "bg-purple-100 text-purple-700" },
-};
-
-export default function LessonsContent({
-  lang,
-  lessons,
-}: {
-  lang: LanguageSegment;
-  lessons: LessonSummary[];
-}) {
-  // localStorage after hydration only: the cards themselves come prerendered.
-  const [progress] = useStoredState<UserProgress | null>(getProgress, null);
-
-  const language = LANGUAGES[lang];
-
+export default function LessonsContent({ lang, themes }: { lang: LanguageSegment; themes: ThemeSummary[] }) {
+  const { contentLang } = LANGUAGES[lang];
+  const [completed] = useStoredState<string[]>(() => getProgress().lessonsCompleted, []);
   return (
-    <div className="flex flex-col gap-8">
-      <div>
-        <h1 className="text-display font-bold text-stone-900">Leçons</h1>
-        <p className="mt-1 text-stone-500">
-          Progresse à ton rythme à travers les leçons thématiques.
-        </p>
+    <>
+      <PageHead lang={lang} title="Mots par thème" sign="lessons">
+        {themes.length} thèmes, à prendre dans l’ordre que tu veux.
+      </PageHead>
+      <div className="page">
+        <ul className="ruled">
+          {themes.map(({ id, slug, title, titleNative, icon, words, sample }) => {
+            const done = completed.includes(id);
+            return (
+              <li key={id}>
+                <ContentsRow
+                  href={langHref(lang, `/lessons/${slug}`)}
+                  glyph={icon}
+                  contentLang={contentLang}
+                  title={title}
+                  native={titleNative}
+                  headingLevel="h2"
+                  tone={done ? "done" : "open"}
+                  aside={
+                    <span className="flex items-center gap-8">
+                      <Sample words={sample} lang={contentLang} />
+                      <span className="w-16">{done ? "Terminé" : `${words} mots`}</span>
+                    </span>
+                  }
+                />
+              </li>
+            );
+          })}
+        </ul>
       </div>
+    </>
+  );
+}
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {lessons.map((lesson) => {
-          const completed = progress?.lessonsCompleted.includes(lesson.id) ?? false;
-          const cat = categoryLabels[lesson.category] ?? {
-            label: lesson.category,
-            color: "bg-stone-100 text-stone-600",
-          };
-
-          return (
-            <IntentLink
-              key={lesson.id}
-              href={langHref(lang, `/lessons/${lesson.slug}`)}
-              className="card group cursor-pointer flex flex-col gap-3"
-            >
-              <div className="flex items-start justify-between">
-                <span className="text-4xl">{lesson.icon}</span>
-                {completed && (
-                  <span className="badge bg-success/10 text-success-ink">Complétée</span>
-                )}
-              </div>
-
-              <div>
-                <h2 className="text-title font-bold text-stone-800 group-hover:text-primary transition-colors">
-                  {lesson.title}
-                </h2>
-                <p className="chinese text-sm text-stone-500" lang={language.contentLang}>
-                  {lesson.titleNative}
-                </p>
-              </div>
-
-              <p className="text-sm text-stone-500 line-clamp-2">{lesson.description}</p>
-
-              <div className="mt-auto flex items-center justify-between">
-                <span className={`badge ${cat.color}`}>{cat.label}</span>
-                <span className="flex items-center gap-1 text-xs text-stone-400">
-                  <BookOpen className="h-3.5 w-3.5" />
-                  {lesson.termCount} mots
-                </span>
-              </div>
-            </IntentLink>
-          );
-        })}
-      </div>
-    </div>
+/** A taste of the theme, where there is room for it. */
+function Sample({ words, lang }: { words: ThemeSummary["sample"]; lang: string }) {
+  return (
+    <span aria-hidden="true" className="hidden w-[36rem] grid-cols-4 gap-4 text-left lg:grid">
+      {words.map(({ term, french }) => (
+        <span key={term}>
+          <span lang={lang} className="chinese block text-2xl leading-tight text-ink">
+            {term}
+          </span>
+          {typeset(french)}
+        </span>
+      ))}
+    </span>
   );
 }

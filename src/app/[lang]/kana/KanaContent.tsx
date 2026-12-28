@@ -91,7 +91,7 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
     <div className="group/page">
       <div className={WHILE_ON_STAGE}>
         <PageHead lang={lang} title="Apprends à lire" sign="kana">
-          D’abord les hiragana, puis les katakana : les mêmes sons.
+          D’abord les hiragana, puis les katakana&nbsp;: les mêmes sons.
         </PageHead>
         <div className="page pt-1.5 pb-0 md:pt-8 md:pb-0">
           <Tabs
@@ -104,7 +104,7 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
           {/* The daily session follows the order of the lessons across both scripts, the words mix them. */}
           {(tab === "path" || tab === "chart" || tab === "drill") && (
             <div className="mt-3.5 grid grid-cols-[auto_1fr] items-center gap-3 md:mt-8 md:flex md:gap-x-6 lg:gap-x-10">
-              <Pick legend="Quels signes ?" hideLegend className="w-56 grid-cols-2" options={SCRIPTS} value={script} onChange={setScript} />
+              <Pick legend="Quels signes&nbsp;?" hideLegend className="w-56 grid-cols-2" options={SCRIPTS} value={script} onChange={setScript} />
               {tab === "chart" && <ChartKey script={script} course={course} progress={progress} spelt={spelt} onSpelt={setSpelt} />}
             </div>
           )}
@@ -153,7 +153,7 @@ function KanjiNext({ lang, course, progress }: { lang: LanguageSegment; course: 
           glyph={signs.kanji.text[0]}
           contentLang={contentLang}
           title="Passe aux kanji"
-          note="Tu lis déjà les hiragana : découvre les kanji des mots de ton parcours."
+          note="Tu lis déjà les hiragana&nbsp;: découvre les kanji des mots de ton parcours."
           headingLevel="h2"
         />
       </div>

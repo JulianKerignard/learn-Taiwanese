@@ -193,7 +193,7 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
       <div className="page max-md:py-5">
         {round && (
           <Question
-            title="Que veut dire ce mot ?"
+            title="Que veut dire ce mot&nbsp;?"
             answer={
               // Rows of two lines, whatever is in them: the answers stay where the hand expects them.
               <Choices className="grid-rows-[repeat(4,4.25rem)]">

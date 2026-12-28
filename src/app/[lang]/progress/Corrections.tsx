@@ -1,14 +1,15 @@
 "use client";
 
-import AudioButton from "@/components/AudioButton";
+import { Fragment } from "react";
 import { useContentLang } from "@/components/ContentLanguage";
 import IntentLink from "@/components/IntentLink";
 import Mixed from "@/components/Mixed";
+import Native, { HAND } from "@/components/Native";
 import { unitPosition } from "@/data/meta";
 import { cn } from "@/lib/cn";
+import { BLANK, askExercise, fillings, isNative } from "@/lib/exercises";
 import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { BLANK, askExercise, isNative } from "./ask";
 import { PER_SITTING, type Missed } from "./mistakes";
 
 /** What was missed in the exercises, answered, and the sitting that asks it again: the list is what the button starts. */
@@ -53,16 +54,16 @@ export default function Corrections({
 }
 
 /** What was asked, small, then what had to be answered. */
-export function Row({ lang, question: { answer, times, exercise, unitId } }: { lang: LanguageSegment; question: Missed }) {
+function Row({ lang, question: { answer, times, exercise, unitId } }: { lang: LanguageSegment; question: Missed }) {
   const { title, subject, context, spoken } = askExercise(exercise);
-  const sentence = subject && BLANK.test(subject) ? subject : undefined;
-  const about = sentence ? context : subject;
+  const words = subject && BLANK.test(subject) ? fillings(subject, answer) : null;
+  const about = words ? context : subject?.replace(new RegExp(BLANK, "g"), "…");
   return (
     <li className="grid grid-cols-[1fr_auto] gap-x-5 py-3">
       <div className="min-w-0">
         {/* "Traduis" goes without saying; a question does not. */}
         <div className="text-sm text-soft">
-          {(!(about || sentence) || /[?？]$/.test(title)) && (
+          {(!(about || words) || /[?？]$/.test(title)) && (
             <p>
               <Mixed>{title}</Mixed>
             </p>
@@ -73,11 +74,11 @@ export function Row({ lang, question: { answer, times, exercise, unitId } }: { l
             </p>
           )}
         </div>
-        {spoken && <Native text={spoken} className="text-lg text-soft" />}
-        {sentence ? (
-          <Completed sentence={sentence} answer={answer} />
+        {spoken && <Native native={spoken} size="md" className="text-soft" />}
+        {subject && words ? (
+          <Completed sentence={subject} words={words} />
         ) : isNative(answer) ? (
-          <Native text={answer} className="text-xl" />
+          <Native native={answer} size="md" />
         ) : (
           <p>
             <Mixed>{answer}</Mixed>
@@ -96,42 +97,33 @@ export function Row({ lang, question: { answer, times, exercise, unitId } }: { l
   );
 }
 
-/** A long line breaks between phrases where the browser can tell them apart. */
-const HAND = "chinese leading-relaxed wrap-anywhere [word-break:auto-phrase]";
-
-function Native({ text, className }: { text: string; className: string }) {
-  const contentLang = useContentLang();
-  return (
-    <p lang={contentLang} className={cn(HAND, className)}>
-      {text}
-      <AudioButton text={text} size="sm" className="ml-1 align-middle" />
-    </p>
-  );
-}
-
 /** Set against what it follows. */
 const PUNCTUATION = /^[.,、。，！？]/;
 
-/** The printed sentence, and in black what goes on its line. */
-function Completed({ sentence, answer }: { sentence: string; answer: string }) {
+/** The printed sentence, and in black what goes on its lines. */
+function Completed({ sentence, words }: { sentence: string; words: string[] }) {
   const contentLang = useContentLang();
-  const [before, after] = sentence.split(BLANK).map((part) => part.trim());
-  const native = isNative(before + after);
-  const part = (text: string) => (native ? text : <Mixed>{text}</Mixed>);
+  const native = isNative(sentence);
+  const parts = sentence.split(BLANK).map((part) => part.trim());
   return (
-    <p lang={native ? contentLang : undefined} className={cn("text-soft", native && [HAND, "text-xl"])}>
-      {part(before)}
-      <span
-        lang={isNative(answer) ? contentLang : undefined}
-        className={cn(
-          "ml-1 inline-block border-b-2 border-current leading-snug text-ink",
-          !PUNCTUATION.test(after) && "mr-1",
-          isNative(answer) ? "chinese text-xl" : native && "font-sans text-base"
-        )}
-      >
-        {answer}
-      </span>
-      {part(after)}
+    <p lang={native ? contentLang : undefined} className={cn("text-soft", native && [HAND, "text-xl leading-relaxed"])}>
+      {parts.map((part, i) => (
+        <Fragment key={i}>
+          {i > 0 && (
+            <span
+              lang={isNative(words[i - 1]) ? contentLang : undefined}
+              className={cn(
+                "ml-1 inline-block border-b-2 border-current leading-snug text-ink",
+                !PUNCTUATION.test(part) && "mr-1",
+                isNative(words[i - 1]) ? "chinese text-xl" : native && "font-sans text-base"
+              )}
+            >
+              {words[i - 1]}
+            </span>
+          )}
+          {native ? part : <Mixed>{part}</Mixed>}
+        </Fragment>
+      ))}
     </p>
   );
 }

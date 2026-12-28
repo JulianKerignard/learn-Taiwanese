@@ -1,16 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import LessonsContent, { type LessonSummary } from "./LessonsContent";
+import LessonsContent, { type ThemeSummary } from "./LessonsContent";
 import { lessonsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
+import type { VocabularyItem } from "@/types";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const language = getLanguage((await params).lang);
-  return language ? { title: `Leçons — ${language.name}` } : {};
+export const metadata: Metadata = { title: "Mots par thème" };
+
+/** A few words short enough to stand side by side, each with its first meaning: "L’addition (…)" is "L’addition". */
+function sample(vocabulary: VocabularyItem[]): ThemeSummary["sample"] {
+  return vocabulary
+    .map(({ term, french }) => ({ term, french: french.split(/\s*[/,;(]/)[0] }))
+    .filter(({ term, french }, i, words) => {
+      const short = [...term].length <= 4 && french.length <= 15;
+      return short && words.findIndex((word) => word.french === french) === i;
+    })
+    .slice(0, 4);
 }
 
 export default async function LessonsPage({
@@ -22,21 +27,22 @@ export default async function LessonsPage({
   const language = getLanguage(lang);
   if (!language) notFound();
 
-  // The catalogue is read here and reduced to card-sized summaries: a client
-  // component importing @/data/<lang>/lessons would ship both editions' lessons
-  // to the browser, and even one edition's is 296 kB of quiz and section data
-  // this page never renders.
+  // Reduced here to what the list prints: a client component importing
+  // @/data/<lang>/lessons would ship both editions' lessons to the browser, and
+  // even one edition's is 296 kB of quiz and section data.
   const { lessons } = await lessonsData(language.code);
-  const summaries: LessonSummary[] = lessons.map((lesson) => ({
-    id: lesson.id,
-    slug: lesson.slug,
-    title: lesson.title,
-    titleNative: lesson.titleNative,
-    description: lesson.description,
-    category: lesson.category,
-    icon: lesson.icon,
-    termCount: lesson.vocabulary.length,
-  }));
-
-  return <LessonsContent lang={language.segment} lessons={summaries} />;
+  return (
+    <LessonsContent
+      lang={language.segment}
+      themes={lessons.map(({ id, slug, title, titleNative, icon, vocabulary }) => ({
+        id,
+        slug,
+        title,
+        titleNative,
+        icon,
+        words: vocabulary.length,
+        sample: sample(vocabulary),
+      }))}
+    />
+  );
 }

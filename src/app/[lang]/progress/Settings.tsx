@@ -75,7 +75,7 @@ export default function Settings({ language, sample }: { language: LanguageConfi
         label="Prononciation sous les mots"
         help={
           weaned
-            ? `Tu lis les ${copy.readingSecondary} : le ${copy.readingPrimary} est masqué dans tes révisions et tes lectures, seuls les ${copy.readingSecondary} restent.`
+            ? `Tu lis les ${copy.readingSecondary}\u00a0: le ${copy.readingPrimary} est masqué dans tes révisions et tes lectures, seuls les ${copy.readingSecondary} restent.`
             : "Affichée en révision, dans le dictionnaire et dans les lectures."
         }
       >
@@ -100,7 +100,7 @@ export default function Settings({ language, sample }: { language: LanguageConfi
           label={`Masquer le ${copy.readingPrimary} quand tu sais lire les ${copy.readingSecondary}`}
           help={
             mastered >= HIRAGANA_READY
-              ? `C’est le cas : tu connais ${mastered} des ${BASIC_HIRAGANA_IDS.length} signes de base du cours ${readingCourse.label}.`
+              ? `C’est le cas\u00a0: tu connais ${mastered} des ${BASIC_HIRAGANA_IDS.length} signes de base du cours ${readingCourse.label}.`
               : `À partir de ${HIRAGANA_READY} signes de base acquis sur ${BASIC_HIRAGANA_IDS.length} dans le cours ${readingCourse.label}.${ready ? ` Tu en es à ${mastered}.` : ""}`
           }
           className="max-md:grid-cols-[1fr_auto]"
