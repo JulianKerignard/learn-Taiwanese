@@ -1,6 +1,12 @@
 import type { MockTest } from "@/types/test";
 import type { Exercise } from "@/types/course";
 
+/*
+ * `hint` is printed on the corrected copy only: what is heard or read, in
+ * pinyin, or the meaning of the missing word. The paper gives no help, so every
+ * question must have a single right answer without it.
+ */
+
 /* ─────────────────────────────────────────────
    Section 1 — Écoute (聽力)  20 questions
    type: "listen"
@@ -77,7 +83,7 @@ const listeningExercises: Exercise[] = [
     options: [
       "Il n'est pas chinois.",
       "Il est chinois.",
-      "Elle n'est pas chinoise.",
+      "Il n'est pas japonais.",
       "Il ne parle pas chinois.",
     ],
     hint: "tā bú shì zhōngguó rén.",
@@ -279,7 +285,7 @@ const readingExercises: Exercise[] = [
     id: "hsk1-r-01",
     type: "comprehension",
     question:
-      "「我叫李明，我是臺灣人。我住在臺北。」\n— Où habite Li Ming ?",
+      "「我叫李明，我是台灣人。我住在台北。」\n— Où habite Li Ming ?",
     correctAnswer: "À Taipei.",
     options: ["À Taipei.", "À Shanghai.", "À Pékin.", "À Hong Kong."],
     hint: "wǒ jiào Lǐ Míng, wǒ shì Táiwān rén. wǒ zhù zài Táiběi.",
@@ -362,7 +368,7 @@ const readingExercises: Exercise[] = [
   {
     id: "hsk1-r-09",
     type: "fill-blank",
-    question: "我___學生。",
+    question: "他___我的老師。",
     correctAnswer: "是",
     options: ["是", "有", "在", "去"],
     hint: "shì — être",
@@ -372,7 +378,7 @@ const readingExercises: Exercise[] = [
     type: "fill-blank",
     question: "他喜歡___茶。",
     correctAnswer: "喝",
-    options: ["喝", "吃", "看", "買"],
+    options: ["喝", "吃", "看", "說"],
     hint: "hē — boire",
   },
   {
@@ -380,7 +386,7 @@ const readingExercises: Exercise[] = [
     type: "fill-blank",
     question: "你住___哪裡？",
     correctAnswer: "在",
-    options: ["在", "是", "去", "到"],
+    options: ["在", "是", "去", "有"],
     hint: "zài — à / dans",
   },
   {
@@ -388,7 +394,7 @@ const readingExercises: Exercise[] = [
     type: "fill-blank",
     question: "她___兩個弟弟。",
     correctAnswer: "有",
-    options: ["有", "是", "在", "要"],
+    options: ["有", "是", "在", "去"],
     hint: "yǒu — avoir",
   },
   {
@@ -396,7 +402,7 @@ const readingExercises: Exercise[] = [
     type: "fill-blank",
     question: "我們明天___學校。",
     correctAnswer: "去",
-    options: ["去", "來", "在", "是"],
+    options: ["去", "是", "有", "叫"],
     hint: "qù — aller",
   },
   {
@@ -404,7 +410,7 @@ const readingExercises: Exercise[] = [
     type: "fill-blank",
     question: "這個蘋果很___。",
     correctAnswer: "大",
-    options: ["大", "多", "去", "是"],
+    options: ["大", "有", "去", "是"],
     hint: "dà — grand",
   },
 
@@ -443,7 +449,7 @@ const readingExercises: Exercise[] = [
     options: [
       "我們去餐廳。",
       "我們在餐廳。",
-      "我們去學校。",
+      "我們去醫院。",
       "他們去餐廳。",
     ],
     hint: "wǒmen qù cāntīng.",

@@ -1,5 +1,8 @@
 import type { MockTest } from "@/types/test";
 
+// `hint` is printed on the corrected copy only: it explains the answer. The paper
+// gives no help, so every question must have a single right answer without it.
+
 // ─── Section 1 : Écoute (聽力) — 35 questions ───────────────────────────────
 
 const listeningSection = {
@@ -84,9 +87,9 @@ const listeningSection = {
       id: "hsk2-l-07",
       type: "listen" as const,
       question: "今天打八折，很划算",
-      correctAnswer: "Aujourd'hui c'est 20% de réduction, c'est une bonne affaire",
+      correctAnswer: "Aujourd'hui c'est 20 % de réduction, c'est une bonne affaire",
       options: [
-        "Aujourd'hui c'est 20% de réduction, c'est une bonne affaire",
+        "Aujourd'hui c'est 20 % de réduction, c'est une bonne affaire",
         "Aujourd'hui tout est gratuit",
         "Le magasin est fermé aujourd'hui",
         "Les prix ont augmenté aujourd'hui",
@@ -447,7 +450,7 @@ const readingSection = {
         "小美每天早上七點起床，先去公園跑步半個小時，然後回家吃早餐。她最喜歡吃蛋餅和喝豆漿。\n\n小美早上先做什麼？",
       correctAnswer: "去公園跑步",
       options: ["去公園跑步", "吃早餐", "喝豆漿", "去上班"],
-      hint: "Lis la première phrase attentivement",
+      hint: "先…然後… : « d'abord…, ensuite… ». Elle court avant de rentrer prendre son petit-déjeuner.",
     },
     {
       id: "hsk2-r-02",
@@ -456,7 +459,7 @@ const readingSection = {
         "王先生在銀行工作，他每天坐捷運去上班。從他家到公司大概要四十分鐘。他覺得坐捷運比開車方便。\n\n王先生怎麼去上班？",
       correctAnswer: "坐捷運",
       options: ["坐捷運", "開車", "坐公車", "騎腳踏車"],
-      hint: "Regarde le moyen de transport mentionné",
+      hint: "他每天坐捷運去上班 : tous les jours, il va travailler en MRT.",
     },
     {
       id: "hsk2-r-03",
@@ -465,7 +468,7 @@ const readingSection = {
         "今天是星期六，天氣很好。小明和他的朋友去爬山了。他們帶了很多水和食物。下午三點他們到了山頂，非常開心。\n\n他們什麼時候到山頂？",
       correctAnswer: "下午三點",
       options: ["下午三點", "早上十點", "中午十二點", "下午五點"],
-      hint: "Cherche l'heure mentionnée dans le texte",
+      hint: "下午三點他們到了山頂 : ils arrivent au sommet à trois heures de l'après-midi.",
     },
     {
       id: "hsk2-r-04",
@@ -479,7 +482,7 @@ const readingSection = {
         "離家太遠",
         "服務態度不好",
       ],
-      hint: "Quels points négatifs sont mentionnés ?",
+      hint: "有點貴 : « un peu cher ». 要等很久 : « il faut attendre longtemps ».",
     },
     {
       id: "hsk2-r-05",
@@ -488,7 +491,7 @@ const readingSection = {
         "李太太去超市買了一些水果。她買了三個蘋果、五根香蕉，還有一個西瓜。一共花了四百二十元。\n\n李太太一共花了多少錢？",
       correctAnswer: "四百二十元",
       options: ["四百二十元", "三百五十元", "五百元", "二百元"],
-      hint: "Cherche le montant total mentionné",
+      hint: "一共 annonce le total : 一共花了四百二十元.",
     },
     {
       id: "hsk2-r-06",
@@ -502,7 +505,7 @@ const readingSection = {
         "吃辣的東西",
         "住在醫院",
       ],
-      hint: "Que recommande le médecin ?",
+      hint: "多 devant un verbe veut dire « davantage » : 多休息、多喝水, « se reposer et boire davantage ».",
     },
     {
       id: "hsk2-r-07",
@@ -511,7 +514,7 @@ const readingSection = {
         "我的房間不大，但是很舒服。裡面有一張床、一個書桌和一個書架。窗戶旁邊放了一盆花，很漂亮。\n\n房間裡沒有什麼？",
       correctAnswer: "沙發",
       options: ["沙發", "書桌", "書架", "床"],
-      hint: "Quels meubles sont mentionnés et lequel manque ?",
+      hint: "床, 書桌 et 書架 sont dans le texte. 沙發, le canapé, n'y est pas.",
     },
     {
       id: "hsk2-r-08",
@@ -520,7 +523,7 @@ const readingSection = {
         "小華的生日是十月十五號。他打算請朋友到家裡吃晚飯。他媽媽會做很多好吃的菜。他們還會一起唱歌、切蛋糕。\n\n小華的生日派對在哪裡？",
       correctAnswer: "在他家裡",
       options: ["在他家裡", "在餐廳", "在學校", "在公園"],
-      hint: "Cherche le lieu de la fête",
+      hint: "他打算請朋友到家裡吃晚飯 : il compte inviter ses amis à dîner chez lui.",
     },
     {
       id: "hsk2-r-09",
@@ -529,7 +532,7 @@ const readingSection = {
         "台北的夏天很熱，有時候會到三十五度以上。很多人喜歡去游泳或者待在有冷氣的地方。冬天比較冷，大概十度左右。\n\n台北的夏天大概幾度？",
       correctAnswer: "三十五度以上",
       options: ["三十五度以上", "二十度", "十度", "四十度以上"],
-      hint: "Cherche la température estivale",
+      hint: "以上 veut dire « et plus » : 三十五度以上, « 35 degrés et plus ». Dix degrés, c'est l'hiver.",
     },
     {
       id: "hsk2-r-10",
@@ -538,7 +541,7 @@ const readingSection = {
         "我昨天在夜市買了一件T恤，只要一百五十元。老闆人很好，還送了我一個小禮物。我覺得很開心。\n\n那件T恤多少錢？",
       correctAnswer: "一百五十元",
       options: ["一百五十元", "兩百元", "一百元", "三百元"],
-      hint: "Cherche le prix mentionné",
+      hint: "只要 veut dire « seulement » : le T-shirt ne coûte que 150 元.",
     },
 
     // ── Remplir les blancs (8 questions) ─────────────────────────────────
@@ -548,23 +551,23 @@ const readingSection = {
       question: "他在台灣住___三年了。",
       correctAnswer: "了",
       options: ["了", "過", "著", "的"],
-      hint: "Quelle particule exprime la durée jusqu'au présent ?",
+      hint: "Verbe + 了 + durée + 了 : l'action dure encore.",
     },
     {
       id: "hsk2-r-12",
       type: "fill-blank" as const,
-      question: "你去___日本嗎？",
+      question: "我沒去___日本，很想去。",
       correctAnswer: "過",
       options: ["過", "了", "在", "著"],
-      hint: "Quelle particule exprime une expérience passée ?",
+      hint: "Verbe + 過 : une expérience déjà vécue. Avec 沒, elle ne l'a jamais été.",
     },
     {
       id: "hsk2-r-13",
       type: "fill-blank" as const,
-      question: "桌子上放___一本書。",
+      question: "他喜歡看___電視吃飯。",
       correctAnswer: "著",
-      options: ["著", "了", "過", "在"],
-      hint: "Quelle particule exprime un état continu ?",
+      options: ["著", "過", "在", "的"],
+      hint: "Verbe + 著 : une action qui dure pendant qu'on en fait une autre. Il mange en regardant la télévision.",
     },
     {
       id: "hsk2-r-14",
@@ -572,7 +575,7 @@ const readingSection = {
       question: "我要買三___蘋果。",
       correctAnswer: "個",
       options: ["個", "本", "杯", "張"],
-      hint: "Quel classificateur utilise-t-on pour les fruits ?",
+      hint: "個 est le classificateur des fruits.",
     },
     {
       id: "hsk2-r-15",
@@ -580,15 +583,15 @@ const readingSection = {
       question: "他___圖書館看書。",
       correctAnswer: "在",
       options: ["在", "是", "有", "了"],
-      hint: "Quel mot indique le lieu d'une action en cours ?",
+      hint: "在 + lieu + verbe : où se passe l'action.",
     },
     {
       id: "hsk2-r-16",
       type: "fill-blank" as const,
       question: "你喜歡喝茶___喝咖啡？",
       correctAnswer: "還是",
-      options: ["還是", "或者", "和", "但是"],
-      hint: "Quel mot de liaison sert à poser une question avec deux choix ?",
+      options: ["還是", "或者", "所以", "但是"],
+      hint: "Dans une question, « ou » se dit 還是 ; 或者 s'emploie dans une affirmation.",
     },
     {
       id: "hsk2-r-17",
@@ -596,15 +599,15 @@ const readingSection = {
       question: "這___書是我的。",
       correctAnswer: "本",
       options: ["本", "個", "張", "件"],
-      hint: "Quel classificateur utilise-t-on pour les livres ?",
+      hint: "本 est le classificateur des livres.",
     },
     {
       id: "hsk2-r-18",
       type: "fill-blank" as const,
       question: "你吃飯了___？",
       correctAnswer: "嗎",
-      options: ["嗎", "吧", "呢", "了"],
-      hint: "Quelle particule transforme une phrase en question oui/non ?",
+      options: ["嗎", "呢", "了", "的"],
+      hint: "嗎, à la fin, fait de la phrase une question à laquelle on répond par oui ou par non.",
     },
 
     // ── Traduction (7 questions) ─────────────────────────────────────────

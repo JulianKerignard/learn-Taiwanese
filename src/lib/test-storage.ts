@@ -9,24 +9,52 @@ export interface TestDraft {
   answers: [string, string][];
   index: number;
   timeRemaining: number;
+  /** What the options were shuffled with: a test taken up again shows them in the same order. */
+  seed?: number;
 }
 
-export function getTestDraft(testId: string): TestDraft | null {
-  const draft = storageGet<Record<string, TestDraft>>(KEYS.testDraft, {})[testId];
-  return draft?.timeRemaining > 0 ? draft : null;
+/** A copy as it was handed in. Its mark and its corrections are worked out again from its answers. */
+export interface TestCopy {
+  answers: [string, string][];
+  timeUsedSeconds: number;
+  /** ISO. */
+  date: string;
 }
 
-/**
- * One draft per test: opening another one must not erase the one paused. Written
- * every second of the test: straight to localStorage, so that it never schedules a sync.
- */
-export function saveTestDraft(testId: string, draft: TestDraft | null): void {
+/** Where that copy is read again: /tests/jlpt-n5#copie. */
+export const COPY_VIEW = "copie";
+
+/** What this device keeps of a test: the attempt under way, and the last copy handed in. */
+type Kept = Partial<TestDraft> & { copy?: TestCopy };
+
+/** One entry per test: opening another one must not erase the one paused. */
+const kept = () => storageGet<Record<string, Kept>>(KEYS.testDraft, {});
+
+/** Written every second of a test: straight to localStorage, so that it never schedules a sync. */
+function keep(testId: string, entry: Kept): void {
   try {
-    const { [testId]: _previous, ...others } = storageGet<Record<string, TestDraft>>(KEYS.testDraft, {});
-    localStorage.setItem(storageKey(KEYS.testDraft), JSON.stringify(draft ? { ...others, [testId]: draft } : others));
+    localStorage.setItem(storageKey(KEYS.testDraft), JSON.stringify({ ...kept(), [testId]: entry }));
   } catch {
     // localStorage full or unavailable: the test goes on without a safety net.
   }
+}
+
+export function getTestDraft(testId: string): TestDraft | null {
+  const { answers = [], index = 0, timeRemaining = 0, seed } = kept()[testId] ?? {};
+  return timeRemaining > 0 ? { answers, index, timeRemaining, seed } : null;
+}
+
+export function saveTestDraft(testId: string, draft: TestDraft): void {
+  keep(testId, { ...draft, copy: kept()[testId]?.copy });
+}
+
+export function getTestCopy(testId: string): TestCopy | null {
+  return kept()[testId]?.copy ?? null;
+}
+
+/** Handed in: the copy takes the place of the draft, and of the copy before it. */
+export function saveTestCopy(testId: string, copy: TestCopy): void {
+  keep(testId, { copy });
 }
 
 export function getTestResults(): TestResult[] {

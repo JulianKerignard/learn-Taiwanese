@@ -1,249 +1,234 @@
 "use client";
 
-import { useState, useCallback, type CSSProperties } from "react";
-import { type GameWord } from "@/lib/game-data";
+import { useState, type CSSProperties } from "react";
 import AudioButton from "@/components/AudioButton";
 import Mixed from "@/components/Mixed";
+import PinyinDisplay from "@/components/PinyinDisplay";
 import Question, { Thumb } from "@/components/Question";
-import { Stamp } from "@/components/RedPen";
+import { Cross, Tick } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
+import Stage from "@/components/signs/Stage";
 import { cn } from "@/lib/cn";
-import { shuffleArray } from "@/lib/utils";
-import { splitMora } from "@/lib/japanese";
+import { useDisplayMode } from "@/lib/display";
+import { count } from "@/lib/french";
+import type { GameWord } from "@/lib/game-data";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { stampDay } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
+import GameCopy from "../GameCopy";
 import ReadingSwitch from "../ReadingSwitch";
 import { StrokeCount } from "../pieces";
+import { COLUMNS, KEY_COUNT, MAX_ERRORS, ROUND_COUNT, drawRounds, errorsIn, type Round } from "./rounds";
 
-type Phase = "playing" | "won" | "lost";
+/** Until the draw: a word of three empty squares, and a board with nothing on it. */
+const NO_ROUND: Round = {
+  word: { term: "", reading: "", romanization: "", french: "", from: "" },
+  units: ["", "", ""],
+  keys: Array.from({ length: KEY_COUNT }, () => ""),
+};
 
-const MAX_ERRORS = 6;
-const CHOICE_COUNT = 20;
+// The word pool arrives as a prop: see ./page.tsx.
+export default function HiddenWordContent({ lang, title, words }: { lang: LanguageSegment; title: string; words: GameWord[] }) {
+  const { code, contentLang } = LANGUAGES[lang];
+  const japanese = code === "ja";
+  const mode = useDisplayMode();
 
-function buildChoices(
-  target: GameWord,
-  allWords: GameWord[],
-  unitsOf: (word: GameWord) => string[]
-): string[] {
-  const pool = new Set<string>(unitsOf(target));
+  // The draw is random: it waits for the client.
+  const [rounds, setRounds, ready] = useClientState(() => drawRounds(words, japanese), [NO_ROUND]);
+  const [at, setAt] = useState(0);
+  const { word, units, keys } = rounds[at];
+  /** The signs pressed for this word. */
+  const [tried, setTried] = useState<string[]>([]);
+  const [results, setResults] = useState<{ found: boolean; errors: number }[]>([]);
+  const [stamped, setStamped] = useState(false);
+  const [finished, setFinished] = useState(false);
+  // The rōmaji spells the kana out loud: the Japanese board starts without it. The pinyin gives away no character.
+  const [showReading, setShowReading] = useState(!japanese);
 
-  const allUnits = allWords.flatMap(unitsOf);
-  const shuffled = shuffleArray([...new Set(allUnits)].filter((c) => !pool.has(c)));
+  const errors = errorsIn(tried, units);
+  const over = results.length > at;
+  const found = over && results[at].found;
 
-  const needed = CHOICE_COUNT - pool.size;
-  for (let i = 0; i < needed && i < shuffled.length; i++) {
-    pool.add(shuffled[i]);
+  function press(sign: string) {
+    if (!ready || over || tried.includes(sign)) return;
+    const next = [...tried, sign];
+    setTried(next);
+    const complete = units.every((unit) => next.includes(unit));
+    const mistakes = errorsIn(next, units);
+    if (!complete && mistakes < MAX_ERRORS) return;
+    setResults([...results, { found: complete, errors: mistakes }]);
+    if (at === rounds.length - 1) setStamped(stampDay());
   }
 
-  return shuffleArray([...pool]);
-}
-
-interface Round {
-  target: GameWord;
-  choices: string[];
-}
-
-function drawRound(words: GameWord[], unitsOf: (word: GameWord) => string[]): Round | null {
-  if (words.length === 0) return null;
-  const target = words[Math.floor(Math.random() * words.length)];
-  return { target, choices: buildChoices(target, words, unitsOf) };
-}
-
-const plural = (count: number, word: string) => `${count} ${word}${count > 1 ? "s" : ""}`;
-
-/**
- * One game, two boards. Mandarin hides the characters of the word and the reader
- * guesses those; Japanese hides the mora of the reading: 今日 is read きょ・う,
- * and neither mora belongs to one of its characters. They come from the word's
- * kana `reading`, which every generated game word carries, so kanji words play
- * too; the written form is revealed once the round is over.
- *
- * The word pool arrives as a prop: see ./page.tsx.
- */
-export default function HiddenWordContent({
-  lang,
-  title,
-  words,
-}: {
-  lang: LanguageSegment;
-  title: string;
-  words: GameWord[];
-}) {
-  const language = LANGUAGES[lang];
-  const { contentLang } = language;
-  const isJapanese = language.code === "ja";
-
-  const unitsOf = useCallback(
-    // Letters only: 你從哪裡來？ asked for its question mark too.
-    (word: GameWord) => (isJapanese ? splitMora(word.reading) : [...word.term].filter((c) => /\p{L}/u.test(c))),
-    [isJapanese]
-  );
-
-  // The first word is drawn at random, which the prerender cannot do without
-  // the server and the client disagreeing: draw it once hydration is over.
-  const [round, setRound] = useClientState<Round | null>(() => drawRound(words, unitsOf), null);
-  const target = round?.target ?? null;
-  const [guessed, setGuessed] = useState<Set<string>>(new Set());
-  const [errors, setErrors] = useState(0);
-  // The rōmaji spells the kana out loud, so it would hand over the answer: the
-  // Japanese board starts with it hidden. The pinyin gives away no character.
-  const [showRomanization, setShowRomanization] = useState(!isJapanese);
-  const [phase, setPhase] = useState<Phase>("playing");
-  /** Words found and words played since the page was opened. */
-  const [tally, setTally] = useState({ found: 0, played: 0 });
-
-  function initGame() {
-    setRound(drawRound(words, unitsOf));
-    setGuessed(new Set());
-    setErrors(0);
-    setPhase("playing");
-  }
-
-  function finish(outcome: "won" | "lost") {
-    setPhase(outcome);
-    setTally(({ found, played }) => ({ found: found + (outcome === "won" ? 1 : 0), played: played + 1 }));
-  }
-
-  function handleChoice(unit: string) {
-    if (phase !== "playing" || !target || guessed.has(unit)) return;
-
-    const newGuessed = new Set(guessed);
-    newGuessed.add(unit);
-    setGuessed(newGuessed);
-
-    const targetUnits = unitsOf(target);
-
-    if (targetUnits.includes(unit)) {
-      if (targetUnits.every((c) => newGuessed.has(c))) finish("won");
-    } else {
-      const newErrors = errors + 1;
-      setErrors(newErrors);
-      if (newErrors >= MAX_ERRORS) finish("lost");
+  function goOn() {
+    if (at === rounds.length - 1) {
+      setFinished(true);
+      return;
     }
+    setAt(at + 1);
+    setTried([]);
   }
 
-  // Until the draw: a word of three empty squares, and a keyboard with nothing on it.
-  const units = target ? unitsOf(target) : ["", "", ""];
-  const choices = round?.choices ?? Array.from({ length: CHOICE_COUNT }, () => "");
-  const over = phase !== "playing";
+  function replay() {
+    setRounds(drawRounds(words, japanese));
+    setAt(0);
+    setTried([]);
+    setResults([]);
+    setFinished(false);
+  }
 
+  if (finished) {
+    return (
+      <GameCopy
+        lang={lang}
+        game={title}
+        right={results.filter((result) => result.found).length}
+        total={rounds.length}
+        stamped={stamped}
+        figures={[
+          ["Mots trouvés sans erreur", String(results.filter((result) => result.found && result.errors === 0).length)],
+          ["Erreurs", String(results.reduce((sum, result) => sum + result.errors, 0))],
+        ]}
+        missed={rounds.filter((_, i) => !results[i].found).map((round) => round.word)}
+        onReplay={replay}
+      />
+    );
+  }
+
+  const initial = (round: Round) => [...round.word.term][0];
   return (
     <>
-      <SittingHead title={title} exit={langHref(lang, "/games")} lang={contentLang}>
-        {null}
-      </SittingHead>
-      <div className="page max-md:pt-6 max-md:pb-8">
+      <SittingHead
+        title={title}
+        exit={langHref(lang, "/games")}
+        written={rounds.slice(0, at).map((round, i) => (results[i].found ? initial(round) : undefined))}
+        traced={rounds.slice(0, at).map(initial)}
+        total={ROUND_COUNT}
+        unit="Mot"
+        lang={contentLang}
+      />
+      <Stage at={at}>
         <Question
-          title={<Mixed>{target ? `Comment dit-on « ${target.french} » ?` : "\u00a0"}</Mixed>}
+          title={japanese ? "Comment se dit ce mot ?" : "Comment s’écrit ce mot ?"}
           answer={
             <>
-              <div className="flex items-center gap-4">
-                <StrokeCount count={errors} max={MAX_ERRORS} size="3.5rem" />
-                <p role="status">
-                  {errors === 0 ? "Aucune erreur" : plural(errors, "erreur")}
-                  {!over && <span className="block text-soft">Encore {plural(MAX_ERRORS - errors, "essai")}</span>}
-                </p>
+              <div className="flex h-20 items-end md:h-26">
+                <HiddenWord units={units} tried={tried} over={over} lang={contentLang} />
               </div>
-
-              {!over && (
-                <div className="squares-fit">
-                  <div className="squares flex-wrap" lang={contentLang} style={{ "--n": 5, "--size": "5.5rem", width: "calc(var(--cell) * 5 + 1px)" } as CSSProperties}>
-                    {choices.map((unit, i) => {
-                      const tried = guessed.has(unit);
-                      const inWord = units.includes(unit);
-                      return (
-                        <button
-                          key={unit || i}
-                          type="button"
-                          onClick={() => handleChoice(unit)}
-                          aria-disabled={tried}
-                          aria-label={tried ? `${unit}, ${inWord ? "dans le mot" : "pas dans le mot"}` : undefined}
-                          className={cn("transition-colors", tried ? "text-rule" : "cursor-pointer hover:bg-wash hover:text-spot")}
-                          style={unitSize(unit)}
-                        >
-                          {unit}
-                          {tried && !inWord && <Strike />}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-
-              {over && target && (
-                <div role="status" className="flex flex-col items-start gap-6">
-                  {phase === "won" ? (
-                    <div className="flex items-center gap-4">
-                      <Stamp char={language.marks.stamp} lang={contentLang} size="3.5rem" fresh />
-                      <p>
-                        <strong className="block">Mot trouvé</strong>
-                        {tally.played > 1 && `${tally.found} sur ${tally.played} depuis le début`}
-                      </p>
-                    </div>
-                  ) : (
-                    <p>
-                      <strong className="block text-pen">Mot manqué</strong>
-                      Les signes en rouge sont ceux qu’il te restait à trouver.
+              {over ? (
+                <>
+                  <div role="status">
+                    <p className={cn("flex items-center gap-2.5 text-lg font-bold", found ? "text-ok" : "text-pen")}>
+                      {found ? <Tick /> : <Cross />}
+                      {found ? "Mot trouvé" : "Mot manqué"}
                     </p>
-                  )}
-                  <Thumb className="w-full">
-                    <button type="button" autoFocus onClick={initGame} className="btn-primary max-md:w-full">
-                      Mot suivant
+                    {!found && <p className="mt-1">Les signes en noir sont ceux qu’il te restait à trouver.</p>}
+                  </div>
+                  <Thumb>
+                    <button type="button" data-next="" autoFocus onClick={goOn} className="btn-primary max-md:w-full">
+                      {at === rounds.length - 1 ? "Voir ma note" : "Mot suivant"}
                     </button>
                   </Thumb>
-                </div>
+                </>
+              ) : (
+                <>
+                  <div className="flex items-center gap-4">
+                    <StrokeCount count={errors} max={MAX_ERRORS} size="3rem" />
+                    <p role="status" className="leading-snug">
+                      {errors === 0 ? "Aucune erreur" : count(errors, "erreur")}
+                      <span className="block text-soft">Encore {count(MAX_ERRORS - errors, "essai")}</span>
+                    </p>
+                  </div>
+                  <Board keys={keys} units={units} tried={tried} lang={contentLang} onPress={press} />
+                </>
               )}
             </>
           }
         >
-          <span className="squares-fit">
-            <span className="sr-only">
-              {units.map((unit) => (guessed.has(unit) || over ? unit : "case vide")).join(", ")}
-            </span>
-            <span
-              aria-hidden="true"
-              lang={contentLang}
-              className="squares flex-wrap"
-              style={
-                {
-                  "--n": units.length > 7 ? Math.ceil(units.length / 2) : units.length,
-                  "--size": "7rem",
-                  width: "calc(var(--cell) * var(--n) + 1px)",
-                } as CSSProperties
-              }
-            >
-              {units.map((unit, i) => (
-                <span key={i} className={cn(over && !guessed.has(unit) && "text-pen")} style={unitSize(unit)}>
-                  {(guessed.has(unit) || over) && unit}
-                </span>
-              ))}
-            </span>
-          </span>
-          {over && target ? (
-            <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
-              <AudioButton text={target.term} />
-              {/* The Mandarin board has just spelt it. */}
-              {isJapanese && target.reading !== target.term && (
-                <span className="chinese text-3xl" lang={contentLang}>
-                  {target.term}
-                </span>
-              )}
-              <span className="text-lg text-soft">{target.romanization}</span>
-            </p>
-          ) : (
-            <div className="flex min-h-7 flex-wrap items-center justify-between gap-x-6 gap-y-2">
-              <p className="text-lg text-soft">{showRomanization && target?.romanization}</p>
-              <ReadingSwitch reading={language.copy.readingPrimary} checked={showRomanization} onChange={setShowRomanization} />
-            </div>
-          )}
+          {/* Two lines, whatever is in them: the board stays where the hand expects it. */}
+          <p className="min-h-[2lh] text-2xl leading-tight font-bold wrap-break-word md:text-3xl">
+            <Mixed>{word.french}</Mixed>
+          </p>
+          <div className="flex min-h-9 items-center justify-between gap-x-6">
+            {over ? (
+              <p className="flex flex-wrap items-center gap-x-3">
+                <AudioButton text={word.term} className="-ml-1.5" />
+                {/* The Mandarin board has just spelt it. */}
+                {japanese && word.reading !== word.term && (
+                  <span className="chinese text-2xl" lang={contentLang}>
+                    {word.term}
+                  </span>
+                )}
+                <PinyinDisplay romanization={word.romanization} reading={japanese ? undefined : word.reading} mode={japanese ? "romanization" : mode} size="lg" />
+              </p>
+            ) : (
+              <>
+                <p>{showReading && <PinyinDisplay romanization={word.romanization} reading={japanese ? undefined : word.reading} mode={japanese ? "romanization" : mode} size="lg" />}</p>
+                <ReadingSwitch label={japanese ? "Afficher le rōmaji" : undefined} checked={showReading} onChange={setShowReading} />
+              </>
+            )}
+          </div>
         </Question>
-      </div>
+      </Stage>
     </>
   );
 }
 
 /** A mora can be two kana (きょ): both fit in its square. */
 const unitSize = (unit: string) => ([...unit].length > 1 ? { fontSize: "calc(var(--cell) * 0.46)" } : undefined);
+
+/** The signs found so far, in the colour of the edition; once it is over, the missing ones in black. */
+function HiddenWord({ units, tried, over, lang }: { units: string[]; tried: string[]; over: boolean; lang: string }) {
+  const shown = (unit: string) => over || tried.includes(unit);
+  return (
+    <span className="squares-fit">
+      <span className="sr-only">{units.map((unit) => (shown(unit) ? unit : "case vide")).join(", ")}</span>
+      <span
+        aria-hidden="true"
+        lang={lang}
+        className="squares [--size:5rem] md:[--size:6.5rem]"
+        style={{ "--n": units.length } as CSSProperties}
+      >
+        {units.map((unit, i) => (
+          <span key={i} className={cn(tried.includes(unit) && "text-spot")} style={unitSize(unit)}>
+            {shown(unit) && unit}
+          </span>
+        ))}
+      </span>
+    </span>
+  );
+}
+
+function Board({ keys, units, tried, lang, onPress }: { keys: string[]; units: string[]; tried: string[]; lang: string; onPress: (sign: string) => void }) {
+  return (
+    <div className="squares-fit">
+      <div
+        lang={lang}
+        className="squares flex-wrap [--size:4.5rem]"
+        style={{ "--n": COLUMNS, width: `calc(var(--cell) * ${COLUMNS} + 1px)` } as CSSProperties}
+      >
+        {keys.map((sign, i) => {
+          const pressed = tried.includes(sign);
+          const inWord = units.includes(sign);
+          return (
+            <button
+              key={sign || i}
+              type="button"
+              onClick={() => onPress(sign)}
+              aria-disabled={pressed}
+              aria-label={pressed ? `${sign}, ${inWord ? "dans le mot" : "pas dans le mot"}` : undefined}
+              className={cn("transition-colors", pressed ? "text-rule" : "cursor-pointer hover:bg-wash hover:text-spot")}
+              style={unitSize(sign)}
+            >
+              {sign}
+              {pressed && !inWord && <Strike />}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
 
 /** A sign that is not in the word, crossed out. */
 function Strike() {

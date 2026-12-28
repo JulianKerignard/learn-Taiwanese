@@ -1,8 +1,12 @@
 import type { Exercise } from "@/types/course";
-import { hasJapanese } from "@/lib/japanese";
-import type { LanguageConfig } from "@/lib/language";
-import { hasChinese } from "@/lib/utils";
 import type { TestSection } from "@/types/test";
+
+/** A blank in a text, and the question that asks for it. */
+export interface Blank {
+  exercise: Exercise;
+  /** Printed in it, where the text has several. */
+  number?: number;
+}
 
 /** A question of a mock test, cut into what the paper prints. */
 export interface Printed {
@@ -12,9 +16,11 @@ export interface Printed {
   routine?: boolean;
   /** What it is asked about: a word, a sentence, a text, a timetable. */
   passage?: string;
+  /** The ___ of the passage, in order. */
+  blanks?: Blank[];
   /** The pieces of a sentence to put back in order. */
   pieces?: string[];
-  /** Help, which can give the answer away: left folded. */
+  /** Explains the answer: for the corrected copy only. */
   hint?: string;
 }
 
@@ -22,13 +28,16 @@ export interface Printed {
  * The tests write a question as one string: 「sentence」, a line break, a dash,
  * then the question in French (after an empty line when it is in Chinese).
  */
-export function print({ type, question, hint }: Exercise): Printed {
+export function print(exercise: Exercise, questions: Exercise[]): Printed {
+  const { type, question, options = [], hint } = exercise;
   switch (type) {
     case "listen":
+      // Something to answer: the French of the hint would say what is about to be heard.
+      if (options.some(isContent)) return { ask: "Écoute, puis choisis ce qu’il faut répondre.", routine: true, hint };
       // In French, the hint is the question; in pinyin, it spells out what is heard.
       return hint && /^\p{Lu}/u.test(hint)
         ? { ask: inOnePiece(hint) }
-        : { ask: "Écoute, puis choisis la bonne réponse.", routine: true, hint };
+        : { ask: "Écoute, puis choisis la bonne traduction.", routine: true, hint };
     case "translate":
       return { ask: "Choisis la bonne traduction.", routine: true, passage: question, hint };
     case "reorder":
@@ -37,12 +46,24 @@ export function print({ type, question, hint }: Exercise): Printed {
   // The last dash: a text can hold others.
   const dash = question.lastIndexOf("\n— ");
   const [text, ask] = dash > 0 ? [question.slice(0, dash), question.slice(dash + 3)] : question.split("\n\n");
-  if (!ask) return { ask: "Complète la phrase.", routine: true, passage: unquote(text), hint };
-  return { ask: inOnePiece(ask), passage: underline(unquote(text), ask), hint };
+  if (ask) return { ask: inOnePiece(ask), passage: underline(unquote(text), ask), hint };
+
+  // Several blanks: one text for as many questions, which it numbers.
+  const sharing = questions.filter((other) => other.question === question);
+  const numberOf = (one: Exercise) => questions.indexOf(one) + 1;
+  return sharing.length > 1
+    ? {
+        ask: `Que met-on dans le blanc ${numberOf(exercise)} ?`,
+        passage: unquote(text),
+        blanks: sharing.map((one) => ({ exercise: one, number: numberOf(one) })),
+        hint,
+      }
+    : { ask: "Complète la phrase.", routine: true, passage: unquote(text), blanks: [{ exercise }], hint };
 }
 
-/** "va-t-il": a word joiner after each hyphen, where a line could otherwise break. */
-const inOnePiece = (ask: string) => ask.replace(/-(?=(?:t-)?(?:je|tu|ils?|elles?|on|nous|vous|ce)\b)/g, "-\u2060");
+/** "va-t-il", "y a-t-il": a word joiner after each hyphen, where a line could otherwise break. */
+const inOnePiece = (ask: string) =>
+  ask.replace(/-(?=(?:t-)?(?:je|tu|ils?|elles?|on|nous|vous|ce)\b)/g, "-\u2060").replace(/\by (?=a)/g, "y\u00a0");
 
 /** Quotes around the whole passage: the paper already sets it apart. */
 const unquote = (text: string) => (/^「[^「」]*」$/.test(text) ? text.slice(1, -1) : text);
@@ -53,15 +74,8 @@ function underline(text: string, ask: string): string {
   return word && text !== word && !text.includes("<") ? text.replace(word, `<${word}>`) : text;
 }
 
-/**
- * Which strings are in the language rather than in French. Kanji alone does not
- * settle it for Japanese: a question written in kana carries no Han character.
- */
-export const isContent = (language: LanguageConfig, value: string): boolean =>
-  language.code === "ja" ? hasJapanese(value) : hasChinese(value);
-
-/** Beginners' Japanese is written with a space between words: a line breaks there, not inside one. */
-export const breaks = (text: string) => text.includes(" ") && "wrap-break-word [word-break:keep-all]";
+/** In the language rather than in French, which can quote it: "Celui-ci (200 元)." is French, "T恤" is not. */
+export const isContent = (text: string): boolean => /[\p{sc=Han}\p{sc=Hira}\p{sc=Kana}]/u.test(text) && !/\p{Ll}{2}/u.test(text);
 
 /** "Écoute (聽力)": the Chinese name has its own field, `titleNative`. */
 export const sectionName = ({ title }: Pick<TestSection, "title">): string => title.replace(/ \(.+\)$/, "");

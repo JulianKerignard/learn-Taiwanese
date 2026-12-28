@@ -1,19 +1,22 @@
 "use client";
 
-import { Fragment, useEffect, type RefObject } from "react";
-import AudioButton from "@/components/AudioButton";
+import { useEffect, type RefObject } from "react";
 import { Choice, Choices } from "@/components/Choices";
+import Listen from "@/components/Listen";
 import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, langHref, levelName, type LanguageConfig, type LanguageSegment } from "@/lib/language";
+import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
+import { prefetchSpeech, stopSpeech } from "@/lib/tts";
 import { formatClock } from "@/lib/utils";
 import type { MockTest } from "@/types/test";
 import AnswerSheet from "./AnswerSheet";
+import { shuffledOptions } from "./mark";
 import Passage from "./Passage";
-import { breaks, isContent, print, sectionName } from "./print";
+import { isContent, print, sectionName } from "./print";
 import type { Attempt } from "./useMockTest";
+import Words, { breaks } from "./Words";
 
 /** The test under way: one question at a time, the clock, the answer sheet. Nothing is corrected here. */
 export default function TestPaper({
@@ -51,6 +54,13 @@ export default function TestPaper({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [currentIndex, goTo, questions, sheetOpen]);
+
+  // What is about to be heard is fetched while this question is being answered.
+  const upcoming = questions[currentIndex + 1];
+  const toHear = upcoming?.type === "listen" ? upcoming.question : null;
+  useEffect(() => {
+    if (toHear) prefetchSpeech([toHear]);
+  }, [toHear]);
 
   return (
     <>
@@ -104,7 +114,7 @@ export default function TestPaper({
               </span>
               {sectionName(test.sections.find((section) => section.exercises.includes(current))!)}
             </p>
-            <PaperQuestion language={language} attempt={attempt} />
+            <PaperQuestion lang={contentLang} attempt={attempt} />
           </>
         )}
       </div>
@@ -112,10 +122,10 @@ export default function TestPaper({
   );
 }
 
-function PaperQuestion({ language, attempt }: { language: LanguageConfig; attempt: Attempt }) {
-  const { questions, currentIndex, answers, shownOptions, answer } = attempt;
+function PaperQuestion({ lang, attempt }: { lang: string; attempt: Attempt }) {
+  const { questions, currentIndex, answers, seed, answer } = attempt;
   const current = questions[currentIndex];
-  const printed = print(current);
+  const printed = print(current, questions);
   const given = answers.get(current.id);
 
   return (
@@ -131,9 +141,9 @@ function PaperQuestion({ language, attempt }: { language: LanguageConfig; attemp
       answer={
         <>
           <Choices>
-            {(shownOptions.get(current.id) ?? []).map((option, i) => (
+            {shuffledOptions(current, seed + currentIndex).map((option, i) => (
               <Choice key={option} state={given === option ? "picked" : "idle"} onClick={() => answer(option)}>
-                <Option number={i + 1} picked={given === option} language={language}>
+                <Option number={i + 1} picked={given === option} lang={lang}>
                   {option}
                 </Option>
               </Choice>
@@ -143,59 +153,40 @@ function PaperQuestion({ language, attempt }: { language: LanguageConfig; attemp
         </>
       }
     >
-      {/* Keyed: neither a sound being played nor an open hint goes on to the next question. */}
-      <Fragment key={current.id}>
-        {current.type === "listen" ? (
-          <AudioButton
-            text={current.question}
-            size="lg"
-            className="size-28 bg-spot text-white ring-0 hover:bg-spot-ink md:size-36 [&_svg]:size-14"
-          />
-        ) : (
-          <Passage printed={printed} answer={current.type === "fill-blank" ? given : undefined} language={language} />
-        )}
-        {printed.hint && (
-          <details>
-            <summary className="link tap-target w-fit list-none [&::-webkit-details-marker]:hidden">Voir l’indice</summary>
-            <p className="mt-2 max-w-[62ch]">
-              <Mixed>{printed.hint}</Mixed>
-            </p>
-          </details>
-        )}
-      </Fragment>
+      {current.type === "listen" ? (
+        <Heard key={current.id} text={current.question} />
+      ) : (
+        <Passage printed={printed} exercise={current} written={({ id }) => answers.get(id)} lang={lang} />
+      )}
     </Question>
   );
 }
 
-/** An answer and its square, filled in with the pen as on the answer sheet of an exam. */
-function Option({
-  number,
-  picked,
-  language,
-  children,
-}: {
-  number: number;
-  picked: boolean;
-  language: LanguageConfig;
-  children: string;
-}) {
-  const content = isContent(language, children);
+/** Said as the question appears, and no longer than it stays. */
+function Heard({ text }: { text: string }) {
+  useEffect(() => stopSpeech, []);
+  return <Listen text={text} spelt={text} />;
+}
+
+/** An answer and its number, ringed and filled in with the pen as on the answer sheet of an exam. */
+function Option({ number, picked, lang, children }: { number: number; picked: boolean; lang: string; children: string }) {
+  const content = isContent(children);
   return (
     <span className="flex items-center gap-4">
       <span
         aria-hidden="true"
         className={cn(
-          "grid size-8 shrink-0 place-items-center border-[1.5px] tabular-nums transition-colors",
-          picked ? "border-spot bg-spot text-white" : "border-soft/50 font-normal text-soft"
+          "grid size-8 shrink-0 place-items-center rounded-full border-[1.5px] tabular-nums transition-colors",
+          picked ? "border-spot bg-spot text-white" : "border-soft/60 font-normal text-soft"
         )}
       >
         {number}
       </span>
       <span
-        lang={content ? language.contentLang : undefined}
-        className={cn("min-w-0", content && "chinese text-xl", breaks(children))}
+        lang={content ? lang : undefined}
+        className={cn("min-w-0", content && "chinese text-xl", content && breaks(children))}
       >
-        {content ? children : <Mixed>{children}</Mixed>}
+        {content ? <Words>{children}</Words> : <Mixed>{children}</Mixed>}
       </span>
     </span>
   );

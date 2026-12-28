@@ -1,8 +1,10 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { ComponentProps, CSSProperties } from "react";
 import { cn } from "@/lib/cn";
 
 /* What the three games are played with. The games page draws its samples with
    the same pieces: what a visitor sees there is what they will play. */
+
+export type Side = "left" | "right";
 
 export interface Pair {
   /** Row of the word, on the left. */
@@ -10,36 +12,48 @@ export interface Pair {
   /** Row of the translation, on the right. */
   to: number;
   wrong?: boolean;
+  /** Its line was drawn by hand: it is there already, and does not draw itself. */
+  traced?: boolean;
+}
+
+/** A stroke being drawn: from the dot of a row to where the pen is, in pixels from the corner of the strokes. */
+export interface Pen {
+  side: Side;
+  row: number;
+  /** A row, once the pen has reached the other side: the stroke ends on its dot. */
+  to: { x: number; y: number } | number;
 }
 
 /**
  * Two columns to link with a pen, dot to dot. The rows share one height, so a
- * stroke knows where to land without anything being measured.
+ * stroke knows where to land without anything being measured. The children are
+ * the cells, each placed by `linkCell()`.
  */
 export function LinkBoard({
   rows,
   pairs,
+  pen,
   className,
   children,
-}: {
+  ...board
+}: ComponentProps<"div"> & {
   rows: number;
   pairs: Pair[];
-  className?: string;
-  /** The cells, each at its `gridArea`: `linkCell()`. */
-  children: ReactNode;
+  pen?: Pen | null;
 }) {
   return (
-    <div className={cn("relative grid auto-rows-fr", className)}>
+    <div className={cn("relative grid auto-rows-fr", className)} {...board}>
       {children}
       {/* No viewBox: percentages reach the corners, and nothing is stretched. */}
       <svg
+        data-strokes=""
         className="pointer-events-none col-start-2 size-full overflow-visible"
         style={{ gridRow: `1 / span ${rows}` }}
         strokeWidth="3"
         strokeLinecap="round"
         aria-hidden="true"
       >
-        {pairs.map(({ from, to, wrong }) => (
+        {pairs.map(({ from, to, wrong, traced }) => (
           <line
             key={`${from}-${to}`}
             x1="0"
@@ -47,23 +61,33 @@ export function LinkBoard({
             x2="100%"
             y2={middle(to, rows)}
             pathLength={1}
-            className={cn("drawn [animation-duration:300ms]", wrong ? "stroke-pen" : "stroke-spot")}
+            className={cn(!traced && "drawn [animation-duration:300ms]", wrong ? "stroke-pen" : "stroke-spot")}
           />
         ))}
+        {pen && (
+          <line
+            x1={edge(pen.side)}
+            y1={middle(pen.row, rows)}
+            x2={typeof pen.to === "number" ? edge(pen.side === "left" ? "right" : "left") : pen.to.x}
+            y2={typeof pen.to === "number" ? middle(pen.to, rows) : pen.to.y}
+            className="stroke-spot"
+          />
+        )}
       </svg>
     </div>
   );
 }
 
 const middle = (row: number, rows: number) => `${((row + 0.5) / rows) * 100}%`;
+const edge = (side: Side) => (side === "left" ? "0" : "100%");
 
-export const linkCell = (side: "left" | "right", row: number): CSSProperties => ({
+export const linkCell = (side: Side, row: number): CSSProperties => ({
   gridColumn: side === "left" ? 1 : 3,
   gridRow: row + 1,
 });
 
 /** Where a stroke starts and lands: on the edge of the cell, halfway down. */
-export function Dot({ side, className }: { side: "left" | "right"; className?: string }) {
+export function Dot({ side, className }: { side: Side; className?: string }) {
   return (
     <span
       aria-hidden="true"

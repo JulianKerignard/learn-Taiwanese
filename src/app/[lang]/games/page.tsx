@@ -52,7 +52,12 @@ export default async function GamesPage({
         {gameWords.length} mots du parcours et des thèmes, tirés au hasard.
       </PageHead>
       <ul className="page py-0! md:py-0!">
-        <Game href={langHref(segment, "/games/matching")} name="Associations" rule="Relie d’un trait chaque mot à sa traduction.">
+        <Game
+          href={langHref(segment, "/games/matching")}
+          name="Associations"
+          rule="Relie d’un trait chaque mot à sa traduction."
+          action="Relier 6 mots"
+        >
           <LinkBoard rows={3} pairs={[{ from: 0, to: 2 }, { from: 2, to: 1 }]} className="grid-cols-[4.75rem_1fr_auto] md:grid-cols-[7rem_1fr_auto]">
             {link.map((w, row) => (
               <span key={w.term} className="relative py-1 pr-6 md:py-1.5" style={linkCell("left", row)}>
@@ -72,11 +77,12 @@ export default async function GamesPage({
         <Game
           href={langHref(segment, "/games/speed-quiz")}
           name="Quiz éclair"
-          rule={"Traduis le plus de mots possible en 60\u00a0secondes."}
+          rule="Traduis le plus de mots possible avant la fin du temps."
           note={<SpeedRecord />}
+          action="Jouer 60 secondes"
         >
           <Countdown left={38} total={60} className="text-spot" />
-          <div className="mt-4 grid items-center gap-4 sm:grid-cols-[auto_1fr] md:mt-6 md:gap-10">
+          <div className="mt-4 grid items-center gap-4 md:mt-6 md:gap-6 lg:grid-cols-[auto_1fr] lg:gap-10">
             <span className="w-44 md:w-64">
               <Squares text={asked.term} lang={contentLang} size="8rem" />
             </span>
@@ -93,7 +99,8 @@ export default async function GamesPage({
         <Game
           href={langHref(segment, "/games/hangman")}
           name="Le mot caché"
-          rule={`Retrouve un mot ${code === "ja" ? "kana par kana" : "caractère par caractère"}. Chaque erreur ajoute un trait à 正, et la sixième termine la partie.`}
+          rule={`Retrouve chaque mot ${code === "ja" ? "kana par kana" : "caractère par caractère"}. Une erreur ajoute un trait à 正, et la sixième fait perdre le mot.`}
+          action="Trouver 10 mots"
         >
           <p className="mb-3 font-semibold md:mb-4 md:text-xl"><Mixed>{hidden.french}</Mixed></p>
           <div className="flex items-end gap-5 md:gap-10">
@@ -114,29 +121,32 @@ function Game({
   name,
   rule,
   note,
+  action,
   children,
 }: {
   href: string;
   name: string;
   rule: string;
   note?: ReactNode;
+  /** What pressing it does: "Relier 6 mots". */
+  action: string;
   children: ReactNode;
 }) {
   return (
     <li className="border-b border-rule last:border-0">
       <IntentLink
         href={href}
-        className="group grid grid-cols-[1fr_auto] gap-x-4 py-7 md:grid-cols-[19rem_1fr] md:grid-rows-[1fr_auto_1fr] md:gap-x-16 md:py-14"
+        className="group grid py-7 md:grid-cols-[19rem_1fr] md:grid-rows-[1fr_auto_1fr] md:gap-x-16 md:py-14"
       >
-        <h2 className="self-center text-2xl group-hover:text-spot md:self-end md:text-3xl">{name}</h2>
-        <div className="col-span-2 mt-1.5 md:col-span-1 md:mt-3">
+        <h2 className="self-end text-2xl group-hover:text-spot md:text-3xl">{name}</h2>
+        <div className="mt-1.5 md:mt-3">
           <p>
             <Mixed>{rule}</Mixed>
           </p>
           {note}
         </div>
-        <span className="btn-secondary group-hover:bg-wash max-md:col-start-2 max-md:row-start-1 md:mt-5 md:place-self-start">Jouer</span>
-        <div aria-hidden="true" className="col-span-2 mt-5 min-w-0 md:col-span-1 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0 md:self-center">
+        <span className="btn-secondary mt-6 group-hover:bg-wash max-md:order-last md:mt-5 md:place-self-start">{action}</span>
+        <div aria-hidden="true" className="mt-5 min-w-0 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0 md:self-center">
           {children}
         </div>
       </IntentLink>

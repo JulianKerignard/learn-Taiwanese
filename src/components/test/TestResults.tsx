@@ -1,266 +1,168 @@
 "use client";
 
-import { useState, type CSSProperties, type RefObject } from "react";
+import { useState, type ReactNode } from "react";
 import Link from "next/link";
-import AudioButton from "@/components/AudioButton";
-import Mixed from "@/components/Mixed";
-import PageHead from "@/components/PageHead";
-import { ScoreMark, Tick, TopMark } from "@/components/RedPen";
+import MarkedCopy, { TO_REDO } from "@/components/MarkedCopy";
+import { ScoreMark, TopMark } from "@/components/RedPen";
 import Tabs from "@/components/Tabs";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, langHref, levelName, type LanguageConfig, type LanguageSegment } from "@/lib/language";
-import { SKIP_OFFSCREEN } from "@/lib/offscreen";
-import { formatDuration } from "@/lib/utils";
-import type { Exercise } from "@/types/course";
-import type { MockTest, TestResult } from "@/types/test";
-import Passage from "./Passage";
+import { count, fullDate } from "@/lib/french";
+import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
+import { layOutEverything } from "@/lib/offscreen";
+import type { TestCopy } from "@/lib/test-storage";
+import { formatDuration, localDayKey } from "@/lib/utils";
+import type { MockTest } from "@/types/test";
+import Correction from "./Correction";
+import { markCopy, passingCount } from "./mark";
 import PassSeal from "./PassSeal";
-import { breaks, isContent, print, sectionName } from "./print";
-import SheetSquares from "./SheetSquares";
-import { passingCount, type Attempt } from "./useMockTest";
+import { sectionName } from "./print";
+import QuestionNumber from "./QuestionNumber";
+import type { Attempt } from "./useMockTest";
 
-/** The corrected copy: the grade, the seal, each section, then every question. */
+/** The corrected copy: the grade and the seal, the mistakes, then the sections with their numbers. */
 export default function TestResults({
   lang,
   test,
-  attempt: { questions, answers, timeRemaining, resetTest },
-  result,
-  rootRef,
+  copy,
+  attempt: { questions, stamped, closeCopy },
 }: {
   lang: LanguageSegment;
   test: MockTest;
+  copy: TestCopy;
   attempt: Attempt;
-  result: TestResult;
-  rootRef: RefObject<HTMLDivElement | null>;
 }) {
   const language = LANGUAGES[lang];
+  const answers = new Map(copy.answers);
+  const { totalCorrect, totalQuestions, percentage, passed, sectionResults } = markCopy(test, answers);
   const missed = questions.filter((ex) => answers.get(ex.id) !== ex.correctAnswer);
   const [shown, setShown] = useState<"missed" | "all">(missed.length > 0 ? "missed" : "all");
-  const passMark = Math.round(test.passingScore * 100);
-  const short = passingCount(test) - result.totalCorrect;
+  const redo = totalCorrect / totalQuestions < TO_REDO;
 
-  return (
-    <>
-      <PageHead lang={lang} title="Copie corrigée" above={`${levelName(language, test.level)}, test blanc`} sign="tests" />
-      <div ref={rootRef} tabIndex={-1} className="page focus-visible:outline-none">
-        {timeRemaining === 0 && (
-          <p role="status" className="mb-8 font-semibold">
-            Temps écoulé : la copie a été ramassée avec les réponses déjà données.
-          </p>
-        )}
-        <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
-          <div className="flex flex-col items-start gap-8">
-            <div className="flex items-center gap-6 md:gap-10">
-              {missed.length > 0 ? (
-                <ScoreMark value={result.totalCorrect} total={result.totalQuestions} lang={language.contentLang} />
-              ) : (
-                <TopMark language={language} />
-              )}
-              {result.passed && <PassSeal lang={language.contentLang} size="clamp(2.5rem, 12vw, 3.25rem)" fresh />}
-            </div>
-            <p className="max-w-[40ch] text-lg">
-              {result.passed ? (
-                <>
-                  <strong>Reçu.</strong> C’est ce que dit le sceau{" "}
-                  <span className="whitespace-nowrap">
-                    <span className="chinese" lang={language.contentLang}>
-                      合格
-                    </span>
-                    ,
-                  </span>{" "}
-                  {language.code === "ja" ? "gōkaku" : "hégé"}.
-                </>
-              ) : (
-                <>
-                  <strong>Pas encore reçu.</strong> Il manque {short} {short > 1 ? "bonnes réponses" : "bonne réponse"} pour
-                  atteindre la note de passage.
-                </>
-              )}
-            </p>
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link href={langHref(lang, "/tests")} className="btn-primary">
-                Retour aux tests
-              </Link>
-              <button type="button" onClick={resetTest} className="link tap-target">
-                Repasser l’épreuve
-              </button>
-            </div>
-          </div>
-          <dl className="ruled self-start">
-            {[
-              ["Ta note", `${result.percentage} %`],
-              ["Note de passage", `${passMark} %`],
-              ["Temps", `${formatDuration(result.timeUsedSeconds)} sur ${test.timeLimitMinutes} min`],
-            ].map(([label, value]) => (
-              <div key={label} className="flex justify-between gap-6 py-3">
-                <dt>{label}</dt>
-                <dd className="text-right font-bold tabular-nums">{value}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-
-        <section className="mt-14">
-          <h2 className="mb-5 text-xl md:text-2xl">Par section</h2>
-          <ul className="grid gap-x-12 gap-y-8 md:grid-cols-3">
-            {result.sectionResults.map((section, i) => (
-              <li key={section.sectionId}>
-                <p className="mb-2 flex items-baseline justify-between gap-4">
-                  <span>{sectionName(test.sections[i])}</span>
-                  <span className="shrink-0 font-bold tabular-nums">
-                    {section.correct} / {section.total}
-                  </span>
-                </p>
-                <SheetSquares
-                  first={questions.indexOf(test.sections[i].exercises[0]) + 1}
-                  squares={test.sections[i].exercises.map((ex) => (missed.includes(ex) ? "struck" : "filled"))}
-                />
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="mt-14">
-          <h2 className="mb-3 text-xl md:text-2xl">Correction</h2>
-          {missed.length > 0 && (
-            <Tabs
-              label="Questions à montrer"
-              items={[
-                { id: "missed", label: `Tes erreurs (${missed.length})` },
-                { id: "all", label: `Toute la copie (${questions.length})` },
-              ]}
-              value={shown}
-              onChange={setShown}
-            />
-          )}
-          <div {...(missed.length > 0 && { id: `panel-${shown}`, role: "tabpanel", "aria-label": "Questions corrigées" })}>
-            <ol className="ruled [&>:first-child]:border-t-0">
-              {(shown === "missed" ? missed : questions).map((exercise) => (
-                <CorrectedQuestion
-                  key={exercise.id}
-                  number={questions.indexOf(exercise) + 1}
-                  exercise={exercise}
-                  given={answers.get(exercise.id)}
-                  language={language}
-                />
-              ))}
-            </ol>
-          </div>
-        </section>
-      </div>
-    </>
+  const again = (
+    <button key="again" type="button" onClick={closeCopy} className={cn(redo ? "btn-primary" : "btn-secondary", "max-md:px-2")}>
+      Refaire l’épreuve
+    </button>
   );
-}
-
-function CorrectedQuestion({
-  number,
-  exercise,
-  given,
-  language,
-}: {
-  number: number;
-  exercise: Exercise;
-  given: string | undefined;
-  language: LanguageConfig;
-}) {
-  const printed = print(exercise);
-  const right = given === exercise.correctAnswer;
-  const heard = exercise.type === "listen";
-  const note = printed.hint && (
-    <p className="text-sm text-soft">
-      <Mixed>{printed.hint}</Mixed>
-    </p>
+  const back = (
+    <Link key="back" href={langHref(lang, "/tests")} className={cn(redo ? "btn-secondary" : "btn-primary", "max-md:px-2")}>
+      Retour aux tests
+    </Link>
   );
 
-  return (
-    <li
-      className={cn(SKIP_OFFSCREEN, "grid gap-x-16 gap-y-4 py-6 md:grid-cols-2")}
-      style={{ "--offscreen-size": "11rem" } as CSSProperties}
-    >
-      <div className="flex gap-4">
-        <span
-          className={cn(
-            "grid size-8 shrink-0 place-items-center border font-bold tabular-nums",
-            right ? "border-rule" : "border-pen text-pen"
-          )}
-        >
-          {number}
-        </span>
-        <div className="flex min-w-0 flex-col items-start gap-2.5">
-          {!printed.routine && (
-            <p className="font-semibold">
-              <Mixed>{printed.ask}</Mixed>
-            </p>
-          )}
-          {heard ? (
-            <>
-              <p className="-ml-1.5 flex items-start gap-1.5">
-                <AudioButton text={exercise.question} />
-                <span
-                  className={cn("chinese pt-0.5 text-lg leading-relaxed", breaks(exercise.question))}
-                  lang={language.contentLang}
+  /** The mistakes are in both lists: no tab to change. */
+  function goToCorrection(id: string) {
+    layOutEverything();
+    const row = document.getElementById(id);
+    row?.scrollIntoView();
+    row?.focus({ preventScroll: true });
+  }
+
+  const sections = test.sections.map((section, i): [ReactNode, ReactNode] => [
+    <div key={section.id}>
+      <p>{sectionName(section)}</p>
+      <ul className="mt-1 -ml-2.5 flex flex-wrap text-soft">
+        {section.exercises.map((exercise) => {
+          const number = questions.indexOf(exercise) + 1;
+          return (
+            <li key={exercise.id}>
+              {missed.includes(exercise) ? (
+                <button
+                  type="button"
+                  onClick={() => goToCorrection(exercise.id)}
+                  aria-label={`Question ${number} : voir la correction`}
+                  className="block cursor-pointer rounded-full font-bold text-ink transition-colors hover:bg-wash"
                 >
-                  {exercise.question}
-                </span>
-              </p>
-              {note}
-            </>
+                  <QuestionNumber number={number} missed />
+                </button>
+              ) : (
+                <QuestionNumber number={number} missed={false} />
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </div>,
+    `${sectionResults[i].correct} / ${sectionResults[i].total}`,
+  ]);
+
+  return (
+    <MarkedCopy
+      lang={lang}
+      title="Copie corrigée"
+      above={`${levelName(language, test.level)}, le ${fullDate(localDayKey(new Date(copy.date)))}`}
+      sign="tests"
+      right={totalCorrect}
+      total={totalQuestions}
+      mark={
+        <div className="flex items-center gap-6 md:gap-10">
+          {missed.length > 0 ? (
+            <ScoreMark value={totalCorrect} total={totalQuestions} lang={language.contentLang} />
           ) : (
-            <Passage
-              printed={printed}
-              answer={exercise.type === "fill-blank" ? exercise.correctAnswer : undefined}
-              language={language}
-              corrected={right ? "right" : "wrong"}
-            />
+            <TopMark language={language} />
+          )}
+          {passed && <PassSeal lang={language.contentLang} size="clamp(2.5rem, 12vw, 3.25rem)" fresh />}
+        </div>
+      }
+      stamped={stamped}
+      note={
+        <div className="flex flex-col gap-3">
+          {copy.timeUsedSeconds >= test.timeLimitMinutes * 60 && (
+            <p>Temps écoulé : la copie a été ramassée avec les réponses déjà données.</p>
+          )}
+          {passed ? (
+            <p>
+              <strong>Test réussi.</strong> C’est ce que dit le sceau{" "}
+              <span className="whitespace-nowrap">
+                <span className="chinese" lang={language.contentLang}>
+                  合格
+                </span>
+                ,
+              </span>{" "}
+              {language.code === "ja" ? "gōkaku" : "hégé"}.
+            </p>
+          ) : (
+            <p>
+              <strong>Pas encore réussi.</strong> Il manque{" "}
+              {count(passingCount(test) - totalCorrect, "bonne réponse", "bonnes réponses")} pour atteindre la note de passage.
+            </p>
           )}
         </div>
-      </div>
-      {/* On a phone, under the question and not under its number. */}
-      <div className="flex flex-col gap-3 max-md:pl-12">
-        <dl className="grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-x-5 gap-y-2">
-          <dt className="text-sm text-soft">Ta réponse</dt>
-          <dd className="flex gap-2">
-            {given === undefined ? (
-              <span className="text-soft">aucune</span>
-            ) : right ? (
-              <>
-                <Answer language={language}>{given}</Answer>
-                <Tick className="size-5 self-center text-pen" />
-              </>
-            ) : (
-              <Answer language={language} struck>
-                {given}
-              </Answer>
-            )}
-          </dd>
-          {!right && (
-            <>
-              <dt className="text-sm text-soft">Il fallait</dt>
-              <dd className="text-pen">
-                <Answer language={language}>{exercise.correctAnswer}</Answer>
-              </dd>
-            </>
-          )}
-        </dl>
-        {!heard && note}
-      </div>
-    </li>
-  );
-}
-
-function Answer({ children, language, struck }: { children: string; language: LanguageConfig; struck?: boolean }) {
-  const Tag = struck ? "s" : "span";
-  const content = isContent(language, children);
-  return (
-    <Tag
-      lang={content ? language.contentLang : undefined}
-      className={cn(
-        content ? "chinese text-lg" : "font-semibold",
-        content && breaks(children),
-        struck && "decoration-pen decoration-2"
-      )}
+      }
+      actions={redo ? [again, back] : [back, again]}
+      figures={[
+        ...sections,
+        ["Ta note", `${percentage} %`],
+        ["Note de passage", `${Math.round(test.passingScore * 100)} %`],
+        ["Temps", `${formatDuration(copy.timeUsedSeconds)} sur ${test.timeLimitMinutes} min`],
+      ]}
     >
-      {content ? children : <Mixed>{children}</Mixed>}
-    </Tag>
+      <section>
+        <h2 className="sr-only">Correction</h2>
+        {missed.length > 0 && (
+          <Tabs
+            label="Questions à montrer"
+            items={[
+              { id: "missed", label: `Tes erreurs (${missed.length})` },
+              { id: "all", label: `Toute la copie (${questions.length})` },
+            ]}
+            value={shown}
+            onChange={setShown}
+          />
+        )}
+        <div {...(missed.length > 0 && { id: `panel-${shown}`, role: "tabpanel", "aria-label": "Questions corrigées" })}>
+          <ol className="ruled [&>:first-child]:border-t-0">
+            {(shown === "missed" ? missed : questions).map((exercise) => (
+              <Correction
+                key={exercise.id}
+                exercise={exercise}
+                questions={questions}
+                given={answers.get(exercise.id)}
+                language={language}
+              />
+            ))}
+          </ol>
+        </div>
+      </section>
+    </MarkedCopy>
   );
 }

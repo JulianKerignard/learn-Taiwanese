@@ -1,272 +1,233 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef } from "react";
-import { type GameWord } from "@/lib/game-data";
-import { KEYS, storageGet, storageSet } from "@/lib/storage";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { Choice, Choices } from "@/components/Choices";
 import Mixed from "@/components/Mixed";
-import Question, { Thumb } from "@/components/Question";
-import { ScoreMark, Stamp } from "@/components/RedPen";
+import PageHead from "@/components/PageHead";
+import PinyinDisplay from "@/components/PinyinDisplay";
+import Question from "@/components/Question";
+import { ScoreMark } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
 import Squares from "@/components/Squares";
-import { LANGUAGES, langHref, type LanguageCode, type LanguageSegment, type Sign } from "@/lib/language";
+import { cn } from "@/lib/cn";
+import { useDisplayMode } from "@/lib/display";
+import { getRandomWords, type GameWord } from "@/lib/game-data";
+import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { KEYS, stampDay, storageGet, storageSet } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
 import GameCopy from "../GameCopy";
 import ReadingSwitch from "../ReadingSwitch";
 import { Countdown } from "../pieces";
 
-type Phase = "ready" | "playing" | "result";
+const DURATION = 60;
+/** A translation past this many letters would run over two lines at the size of the others. */
+const LONG = 46;
+
+/** What a right answer brings after `series` others in a row. */
+const worth = (series: number) => 10 * Math.min(Math.floor(series / 3) + 1, 5);
+
+const RULES = [
+  "Une bonne réponse vaut 10\u00a0points.",
+  "Toutes les trois bonnes réponses d’affilée, chacune vaut 10\u00a0points de plus, jusqu’à 50.",
+  "Une erreur ne retire rien, mais la série repart de zéro.",
+];
 
 interface Round {
   word: GameWord;
+  /** Translations, one of them right. */
   options: string[];
-  correctIndex: number;
 }
 
-function generateQuestion(allWords: GameWord[], usedSet: Set<string>): Round | null {
-  const available = allWords.filter((w) => !usedSet.has(w.term));
-  if (available.length === 0) return null;
-
-  const word = available[Math.floor(Math.random() * available.length)];
-  // Distinct translations only: 紅 and 紅色 are both « Rouge », and of two
-  // identical options only the first counted as right.
-  const others = new Set(allWords.map((w) => w.french).filter((french) => french !== word.french));
-  const distractors = shuffleArray([...others]).slice(0, 3);
-
-  const options = shuffleArray([...distractors, word.french]);
-  const correctIndex = options.indexOf(word.french);
-
-  return { word, options, correctIndex };
+interface Tally {
+  points: number;
+  /** Right answers in a row. */
+  series: number;
+  right: number;
+  missed: GameWord[];
 }
 
-const DURATION = 60;
-/** "Sixty seconds", in the squares where the first word will be. */
-const SIXTY_SECONDS: Record<LanguageCode, Sign> = {
-  zh: { text: "六十秒", readings: ["ㄌㄧㄡˋ", "ㄕˊ", "ㄇㄧㄠˇ"] },
-  ja: { text: "六十秒", readings: ["ろく", "じゅう", "びょう"] },
-};
-// The key is scoped per edition by storageKey(): a Japanese record never
-// overwrites a Mandarin one.
-const STORAGE_KEY = KEYS.speedRecord;
+const NOTHING: Tally = { points: 0, series: 0, right: 0, missed: [] };
+
+/** Called from event handlers and the timer only; a module function keeps the render pure. */
+const clock = () => Date.now();
 
 // The word pool arrives as a prop: see ./page.tsx.
-export default function SpeedQuizContent({
-  lang,
-  title,
-  words: allWords,
-}: {
-  lang: LanguageSegment;
-  title: string;
-  words: GameWord[];
-}) {
-  const language = LANGUAGES[lang];
-  const { contentLang } = language;
+export default function SpeedQuizContent({ lang, title, words }: { lang: LanguageSegment; title: string; words: GameWord[] }) {
+  const { contentLang } = LANGUAGES[lang];
+  const mode = useDisplayMode();
 
-  const [phase, setPhase] = useState<Phase>("ready");
-  const [question, setQuestion] = useState<Round | null>(null);
-  const [score, setScore] = useState(0);
-  const [combo, setCombo] = useState(0);
-  const [correct, setCorrect] = useState(0);
-  const [missed, setMissed] = useState<GameWord[]>([]);
+  const [phase, setPhase] = useState<"ready" | "playing" | "over">("ready");
+  const [round, setRound] = useState<Round | null>(null);
+  /** The option pressed: the round shows its answer. */
+  const [picked, setPicked] = useState<number | null>(null);
+  const [tally, setTally] = useState(NOTHING);
   const [timeLeft, setTimeLeft] = useState(DURATION);
-  const [feedback, setFeedback] = useState<number | null>(null);
-  const [showRomanization, setShowRomanization] = useState(true);
-  const usedRef = useRef(new Set<string>());
-  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const [stamped, setStamped] = useState(false);
+  const [showReading, setShowReading] = useState(true);
+  /** The best before the game under way. Scoped per edition by storageKey(). */
+  const [record, setRecord] = useClientState(() => storageGet<number>(KEYS.speedRecord, 0), 0);
 
-  // localStorage is invisible to the prerender: read the record after hydration.
-  // It holds the record as of the last game start; the game in progress or just
-  // finished is folded in by `bestRecord` rather than written back in an effect.
-  const [record, setRecord] = useClientState(() => storageGet<number>(STORAGE_KEY, 0), 0);
-  const bestRecord = phase === "result" ? Math.max(record, score) : record;
+  /** Words still to come: none is asked twice before all have been. */
+  const deck = useRef<GameWord[]>([]);
+  const endsAt = useRef(0);
+  const pause = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(pause.current), []);
 
-  const nextQuestion = useCallback(() => {
-    if (allWords.length === 0) return;
-    const q = generateQuestion(allWords, usedRef.current);
-    if (q) {
-      usedRef.current.add(q.word.term);
-      setQuestion(q);
-    } else {
-      // Reset pool if exhausted
-      usedRef.current.clear();
-      const q2 = generateQuestion(allWords, usedRef.current);
-      if (q2) {
-        usedRef.current.add(q2.word.term);
-        setQuestion(q2);
-      }
-    }
-    setFeedback(null);
-  }, [allWords]);
+  function ask() {
+    if (deck.current.length === 0) deck.current = shuffleArray(words);
+    const word = deck.current.pop()!;
+    setRound({ word, options: shuffleArray([word, ...getRandomWords(words, 3, [word])]).map(({ french }) => french) });
+    setPicked(null);
+  }
 
-  function startGame() {
-    setRecord(bestRecord);
-    setPhase("playing");
-    setScore(0);
-    setCombo(0);
-    setCorrect(0);
-    setMissed([]);
+  function start() {
+    setRecord(Math.max(record, tally.points));
+    setTally(NOTHING);
     setTimeLeft(DURATION);
-    usedRef.current.clear();
-    nextQuestion();
-
-    if (timerRef.current) clearInterval(timerRef.current);
-    timerRef.current = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (prev <= 1) {
-          if (timerRef.current) clearInterval(timerRef.current);
-          timerRef.current = null;
-          setPhase("result");
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
+    setPhase("playing");
+    deck.current = [];
+    endsAt.current = clock() + DURATION * 1000;
+    ask();
+    window.scrollTo(0, 0);
   }
 
-  // Save record when game ends
-  useEffect(() => {
-    if (phase === "result" && score > storageGet<number>(STORAGE_KEY, 0)) {
-      storageSet(STORAGE_KEY, score);
-    }
-  }, [phase, score]);
-
-  // Cleanup timer on unmount only
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) clearInterval(timerRef.current);
-    };
-  }, []);
-
-  const multiplier = Math.min(Math.floor(combo / 3) + 1, 5);
-
-  function handleAnswer(index: number) {
-    if (!question || feedback !== null) return;
-
-    setFeedback(index);
-    if (index === question.correctIndex) {
-      setScore((s) => s + 10 * multiplier);
-      setCombo((c) => c + 1);
-      setCorrect((c) => c + 1);
-    } else {
-      setScore((s) => Math.max(0, s - 5));
-      setCombo(0);
-      setMissed((m) => [...m, question.word]);
-    }
-
-    // A mistake stays long enough to read the right answer; its cost is the clock.
-    setTimeout(nextQuestion, index === question.correctIndex ? 150 : 900);
+  function answer(index: number) {
+    if (!round || picked !== null) return;
+    const { word, options } = round;
+    const right = options[index] === word.french;
+    setPicked(index);
+    setTally(
+      right
+        ? { ...tally, points: tally.points + worth(tally.series), series: tally.series + 1, right: tally.right + 1 }
+        : { ...tally, series: 0, missed: [...tally.missed, word] }
+    );
+    // A mistake stays long enough to read the right answer: that is what it costs.
+    pause.current = setTimeout(ask, right ? 250 : 900);
   }
 
-  if (phase === "result") {
+  // Wall clock, not ticks: a background tab only ticks once a minute.
+  const tick = useEffectEvent(() => {
+    if (endsAt.current === 0) return;
+    const left = Math.max(0, Math.ceil((endsAt.current - clock()) / 1000));
+    setTimeLeft(left);
+    if (left > 0) return;
+    endsAt.current = 0;
+    clearTimeout(pause.current);
+    if (tally.points > storageGet<number>(KEYS.speedRecord, 0)) storageSet(KEYS.speedRecord, tally.points);
+    setStamped(tally.right + tally.missed.length > 0 && stampDay());
+    setPhase("over");
+  });
+  useEffect(() => {
+    if (phase !== "playing") return;
+    const timer = setInterval(() => tick(), 200);
+    return () => clearInterval(timer);
+  }, [phase]);
+
+  if (phase === "ready") {
+    return (
+      <>
+        <PageHead lang={lang} title={title} sign="games">
+          {record > 0 ? `Ton record\u00a0: ${record}\u00a0points.` : "Le plus de mots possible en 60\u00a0secondes."}
+        </PageHead>
+        <div className="page grid gap-x-16 gap-y-5 max-md:pt-5 md:grid-cols-2">
+          <ol className="flex flex-col gap-3">
+            {RULES.map((rule, i) => (
+              <li key={rule} className="flex gap-4">
+                <span className="w-3 shrink-0 font-bold text-spot tabular-nums">{i + 1}</span>
+                {rule}
+              </li>
+            ))}
+          </ol>
+          <div className="flex flex-col items-start gap-5">
+            <ReadingSwitch checked={showReading} onChange={setShowReading} />
+            <button type="button" onClick={start} className="btn-primary max-md:w-full">
+              Lancer le chronomètre
+            </button>
+          </div>
+        </div>
+      </>
+    );
+  }
+
+  if (phase === "over") {
+    const { points, right, missed } = tally;
     return (
       <GameCopy
         lang={lang}
         game={title}
+        right={right}
+        total={right + missed.length}
+        mark={<ScoreMark value={points} lang={contentLang} />}
+        stamped={stamped}
+        note={
+          // The first game sets the record, it does not beat it.
+          record > 0 &&
+          points > record && (
+            <p>
+              <strong>Nouveau record.</strong> L’ancien était de {record}&nbsp;points.
+            </p>
+          )
+        }
         figures={[
-          ["Bonnes réponses", String(correct)],
+          ["Bonnes réponses", String(right)],
           ["Erreurs", String(missed.length)],
-          ["Ton record", `${bestRecord} points`],
+          ["Ton record", `${Math.max(record, points)}\u00a0points`],
         ]}
         missed={missed}
-        onReplay={startGame}
-      >
-        <ScoreMark value={score} lang={contentLang} />
-        {score > record && (
-          <div className="flex items-center gap-4">
-            <Stamp char="新" lang={contentLang} size="3.5rem" fresh />
-            <p>
-              <strong className="block">Nouveau record</strong>
-              {record > 0 && `L’ancien était de ${record} points.`}
-            </p>
-          </div>
-        )}
-      </GameCopy>
+        onReplay={start}
+      />
     );
   }
 
-  const readingSwitch = (
-    <ReadingSwitch reading={language.copy.readingPrimary} checked={showRomanization} onChange={setShowRomanization} />
-  );
   return (
     <>
       <SittingHead
         title={title}
         exit={langHref(lang, "/games")}
         lang={contentLang}
-        aside={
-          phase === "playing" && (
-            <p className="shrink-0 font-bold tabular-nums">
-              {score} points{multiplier > 1 && <span className="font-normal"> × {multiplier}</span>}
-            </p>
-          )
-        }
+        aside={<p className="shrink-0 font-bold tabular-nums">{tally.points} points</p>}
       >
-        <div className="mt-3 flex items-center gap-3 md:gap-4">
-          <Countdown left={timeLeft} total={DURATION} className="flex-1" />
-          <p className="w-10 shrink-0 text-right tabular-nums">{timeLeft} s</p>
-        </div>
+        <Countdown left={timeLeft} total={DURATION} className="mt-3" />
       </SittingHead>
-
-      <div className="page max-md:pt-6 max-md:pb-8">
-        {phase === "ready" ? (
+      <div className="page max-md:py-5">
+        {round && (
           <Question
-            title="Traduis le plus de mots possible avant la fin du temps."
+            title="Que veut dire ce mot ?"
             answer={
-              <>
-                <ul className="ruled">
-                  <li className="py-3">Une bonne réponse rapporte 10 points.</li>
-                  <li className="py-3">Trois de suite, et la suivante en vaut 20, puis 30, jusqu’à 50.</li>
-                  <li className="py-3">Une erreur en retire 5 et casse la série.</li>
-                  {record > 0 && <li className="py-3 font-semibold">Ton record : {record} points.</li>}
-                </ul>
-                {readingSwitch}
-                <Thumb>
-                  <button type="button" onClick={startGame} disabled={allWords.length === 0} className="btn-primary w-full md:w-auto">
-                    Lancer le chronomètre
-                  </button>
-                </Thumb>
-              </>
+              // Rows of two lines, whatever is in them: the answers stay where the hand expects them.
+              <Choices className="grid-rows-[repeat(4,4.25rem)]">
+                {round.options.map((option, i) => (
+                  <Choice
+                    key={i}
+                    digit={i + 1}
+                    className="items-stretch"
+                    state={picked === null ? "idle" : option === round.word.french ? "right" : i === picked ? "wrong" : "rest"}
+                    onClick={() => answer(i)}
+                  >
+                    <span className={cn(option.length > LONG && "block text-sm leading-snug")}>
+                      <Mixed>{option}</Mixed>
+                    </span>
+                  </Choice>
+                ))}
+              </Choices>
             }
           >
-            <Squares text={SIXTY_SECONDS[language.code].text} readings={SIXTY_SECONDS[language.code].readings} lang={contentLang} size="10rem" />
+            {/* The same height for one character as for eleven. */}
+            <div className="flex h-28 items-end [--word:7rem] md:h-40 md:[--word:10rem]">
+              <Squares text={round.word.term} lang={contentLang} size="var(--word)" />
+            </div>
+            <p className="h-7">
+              {showReading && (
+                <PinyinDisplay
+                  romanization={round.word.romanization}
+                  reading={round.word.reading === round.word.term ? undefined : round.word.reading}
+                  mode={mode === "reading" ? "reading" : "romanization"}
+                  size="lg"
+                />
+              )}
+            </p>
           </Question>
-        ) : (
-          question && (
-            <Question
-              title="Que veut dire ce mot ?"
-              answer={
-                <Choices>
-                  {question.options.map((option, i) => (
-                    <Choice
-                      key={i}
-                      digit={i + 1}
-                      state={
-                        feedback === null
-                          ? "idle"
-                          : i === question.correctIndex
-                            ? "right"
-                            : i === feedback
-                              ? "wrong"
-                              : "rest"
-                      }
-                      onClick={() => handleAnswer(i)}
-                    >
-                      <span>
-                        <Mixed>{option}</Mixed>
-                      </span>
-                    </Choice>
-                  ))}
-                </Choices>
-              }
-            >
-              <Squares text={question.word.term} lang={contentLang} size="11rem" />
-              <div className="flex min-h-7 flex-wrap items-center justify-between gap-x-6 gap-y-2">
-                <p className="text-lg text-soft">{showRomanization && question.word.romanization}</p>
-                {readingSwitch}
-              </div>
-            </Question>
-          )
         )}
       </div>
     </>

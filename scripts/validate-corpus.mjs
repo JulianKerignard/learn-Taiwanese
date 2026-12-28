@@ -966,6 +966,73 @@ if (kanjiCourse && kanjiLib) {
   }
 }
 
+// ── The mock tests: a grade has to measure something ──────────────────
+//
+// The paper gives no help, so a question that has no right answer, or one that
+// another question prints in full, falsifies the mark without anyone noticing.
+
+async function checkTests() {
+  const { mockTests } = await import(`${DIR}/tests/index.ts`);
+  const flat = (text) => text.replace(/[\s「」『』<>]/g, "");
+  const words = (text) => text.split(/[\s「」『』<>、。，？！?!]+/);
+
+  for (const test of mockTests) {
+    const questions = test.sections.flatMap((section) => section.exercises);
+    const label = (one) => `${test.id}, question ${questions.indexOf(one) + 1} (${one.id})`;
+    if (questions.length !== test.totalQuestions) {
+      err("tests", `${test.id}: ${questions.length} questions, ${test.totalQuestions} annoncées`);
+    }
+    if (new Set(questions.map((one) => one.id)).size !== questions.length) {
+      err("tests", `${test.id}: un id sert à deux questions`);
+    }
+    // What is only heard is not printed.
+    const printed = questions.map((one) => [one.type === "listen" ? "" : one.question, ...(one.options ?? [])]);
+
+    for (const one of questions) {
+      const { type, question, options = [], correctAnswer } = one;
+      if (!options.includes(correctAnswer)) err("tests", `${label(one)}: la bonne réponse n'est pas proposée`);
+      if (new Set(options).size !== options.length) err("tests", `${label(one)}: deux réponses identiques`);
+
+      const gaps = flat(question.split("\n— ")[0]).split("___");
+      const sharing = questions.filter((other) => other.question === question);
+      if (type === "fill-blank" && gaps.length - 1 !== sharing.length) {
+        err("tests", `${label(one)}: ${gaps.length - 1} blanc(s) dans le texte pour ${sharing.length} question(s)`);
+        continue;
+      }
+
+      // The answer, with enough around it to be recognised as such.
+      let gives = null;
+      if (type === "fill-blank") {
+        const at = sharing.indexOf(one);
+        const filled = gaps[at].slice(-3) + flat(correctAnswer) + gaps[at + 1].slice(0, 2);
+        gives = (texts) => texts.some((text) => flat(text).includes(filled));
+      } else if (type === "translate" || type === "reorder") {
+        gives = (texts) => texts.some((text) => flat(text).includes(flat(correctAnswer)));
+      } else if (/— Comment (se lit|s'écrit) /.test(question)) {
+        gives = (texts) => texts.some((text) => words(text).some((word) => word.startsWith(correctAnswer)));
+      }
+      const from = gives ? printed.findIndex((texts, i) => questions[i] !== one && gives(texts)) : -1;
+      if (from >= 0) err("tests", `${label(one)}: la question ${from + 1} imprime sa réponse`);
+    }
+  }
+}
+
+await checkTests();
+
+// ── No game gives its answer away ─────────────────────────────────────
+//
+// The games print a translation and ask for its word, or the reverse.
+
+function checkGameWords() {
+  for (const { term, french } of gameWords) {
+    if (french.includes(term) || /[\p{sc=Han}\p{sc=Hira}\p{sc=Kana}\p{sc=Bopo}]/u.test(french)) {
+      err("game-words", `${term} : sa traduction dans les jeux n'est pas qu'en français (« ${french} »)`);
+    }
+  }
+}
+
+checkGameWords();
+
 // ── Zhuyin follows from the pinyin ────────────────────────────────────
 
 /**

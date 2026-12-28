@@ -12,11 +12,16 @@ import type { Exercise } from "@/types/course";
  *
  * Conventions:
  *   - `question` holds the Japanese material; the French instruction follows after "— ".
- *   - For `type: "listen"` the runner hides the text and only plays it, so the French
- *     instruction lives in `hint` (it plays the role of the picture in the real exam).
- *   - `hint` never names the answer: it points at the trap or the rule being tested.
- *   - Content stays inside chapters 1–3 of the course (kana, greetings, particles,
- *     ます forms, time, restaurant, shopping, transport, adjectives, past tense).
+ *   - For `type: "listen"` the runner hides the text and only plays it. With French
+ *     answers, `hint` is the question put to the candidate; with Japanese ones it would
+ *     tell what the recording says, and is left for the corrected copy.
+ *   - Otherwise `hint` is printed on the corrected copy only: it explains the answer.
+ *   - A text with several blanks is shared by as many questions, one per blank, in order.
+ *   - No question may print the answer to another one: see checkTests() in
+ *     scripts/validate-corpus.mjs.
+ *   - Content stays within the N5 syllabus, close to chapters 1–3 of the course (kana,
+ *     greetings, particles, ます forms, time, restaurant, shopping, transport,
+ *     adjectives, past tense).
  */
 
 /* ─────────────────────────────────────────────────────────────
@@ -29,7 +34,7 @@ const vocabularyExercises: Exercise[] = [
   {
     id: "n5-v-01",
     type: "comprehension",
-    question: "「毎日 六時に 起きます。」\n— Comment se lit 「毎日」 ?",
+    question: "「毎日 六時に おきます。」\n— Comment se lit 「毎日」 ?",
     correctAnswer: "まいにち",
     options: ["まいにち", "まいじつ", "まいねん", "まいひ"],
     optionsHint: ["mainichi", "maijitsu", "mainen", "maihi"],
@@ -78,7 +83,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "たかい",
     options: ["たかい", "たがい", "ながい", "こうい"],
     optionsHint: ["takai", "tagai", "nagai", "koui"],
-    hint: "長 (ながい) ressemble beaucoup à 高 : vérifie lequel est écrit avant de choisir.",
+    hint: "長い (ながい) ressemble beaucoup à 高い (たかい).",
   },
   {
     id: "n5-v-07",
@@ -97,7 +102,7 @@ const vocabularyExercises: Exercise[] = [
     question: "「わたしは <にほんご>を はなします。」\n— Comment s'écrit 「にほんご」 en kanji ?",
     correctAnswer: "日本語",
     options: ["日本語", "日木語", "目本語", "日本話"],
-    hint: "Trois propositions ne changent qu'un trait ou qu'un radical. Compare caractère par caractère.",
+    hint: "木 n'est pas 本, 目 n'est pas 日 ; et 話 veut dire « parler », 語 « langue ».",
   },
   {
     id: "n5-v-09",
@@ -113,7 +118,7 @@ const vocabularyExercises: Exercise[] = [
     question: "「<やすい> レストランで 食べました。」\n— Comment s'écrit 「やすい」 en kanji ?",
     correctAnswer: "安い",
     options: ["安い", "案い", "完い", "実い"],
-    hint: "Les quatre partagent le radical du toit 宀. Regarde ce qu'il abrite.",
+    hint: "Les quatre portent le toit 宀 : 安 abrite une femme 女.",
   },
   {
     id: "n5-v-11",
@@ -126,10 +131,10 @@ const vocabularyExercises: Exercise[] = [
   {
     id: "n5-v-12",
     type: "comprehension",
-    question: "「兄は <かいしゃいん>です。」\n— Comment s'écrit 「かいしゃいん」 en kanji ?",
-    correctAnswer: "会社員",
-    options: ["会社員", "会社貝", "合社員", "会杜員"],
-    hint: "Deux pièges : 員 n'est pas 貝 tout seul, et le radical de gauche de 社 n'est pas l'arbre 木.",
+    question: "「父は 毎朝 <しんぶん>を 読みます。」\n— Comment s'écrit 「しんぶん」 en kanji ?",
+    correctAnswer: "新聞",
+    options: ["新聞", "新間", "新問", "親聞"],
+    hint: "Trois portes 門 se ressemblent : 聞 abrite une oreille 耳, 間 un soleil 日, 問 une bouche 口. Et 親 n'est pas 新, « nouveau ».",
   },
 
   /* ── 問題3 文脈規定 — choisir le mot que le contexte impose (6) ── */
@@ -140,7 +145,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "買いました",
     options: ["買いました", "飲みました", "話しました", "帰りました"],
     optionsHint: ["kaimashita", "nomimashita", "hanashimashita", "kaerimashita"],
-    hint: "を marque l'objet direct : demande-toi quel verbe accepte « un billet » comme objet.",
+    hint: "切符を 買う : acheter un billet. Les trois autres verbes ne se disent pas d'un billet.",
   },
   {
     id: "n5-v-14",
@@ -163,20 +168,20 @@ const vocabularyExercises: Exercise[] = [
   {
     id: "n5-v-16",
     type: "fill-blank",
-    question: "「この 部屋は とても ___ です。だれも いません。」",
+    question: "「この 公園は とても ___ です。だれも いません。」",
     correctAnswer: "しずか",
     options: ["しずか", "にぎやか", "べんり", "ゆうめい"],
     optionsHint: ["shizuka", "nigiyaka", "benri", "yuumei"],
-    hint: "Ce sont quatre adjectifs en な. La seconde phrase indique lequel convient.",
+    hint: "だれも いません : il n'y a personne, donc c'est calme.",
   },
   {
     id: "n5-v-17",
     type: "fill-blank",
-    question: "「東京駅で 電車に ___ 。」",
+    question: "「東京駅で バスに ___ 。」",
     correctAnswer: "乗ります",
     options: ["乗ります", "降ります", "歩きます", "帰ります"],
     optionsHint: ["norimasu", "orimasu", "arukimasu", "kaerimasu"],
-    hint: "La particule に est déjà écrite : un seul de ces verbes de déplacement la gouverne (les autres prennent を ou rien).",
+    hint: "On monte dans un véhicule avec に : バスに 乗る. Pour en descendre, c'est を : バスを 降りる.",
   },
   {
     id: "n5-v-18",
@@ -206,28 +211,28 @@ const vocabularyExercises: Exercise[] = [
   {
     id: "n5-v-20",
     type: "comprehension",
-    question: "「この かばんは 安く ありません。」\n— Quelle phrase a le même sens ?",
+    question: "「この かばんは やすく ありません。」\n— Quelle phrase a le même sens ?",
     correctAnswer: "この かばんは 高いです。",
     options: [
       "この かばんは 高いです。",
-      "この かばんは 安いです。",
+      "この かばんは やすいです。",
       "この かばんは 大きいです。",
       "この かばんは 新しいです。",
     ],
-    hint: "安く ありません est la négation polie de 安い. Cherche l'adjectif contraire.",
+    hint: "やすく ありません, la négation polie de やすい : « pas bon marché », donc cher.",
   },
   {
     id: "n5-v-21",
     type: "comprehension",
-    question: "「毎朝 六時に 起きます。」\n— Quelle phrase a le même sens ?",
-    correctAnswer: "いつも 朝 六時に 起きます。",
+    question: "「毎朝 六時に おきます。」\n— Quelle phrase a le même sens ?",
+    correctAnswer: "いつも 朝 六時に おきます。",
     options: [
-      "いつも 朝 六時に 起きます。",
-      "ときどき 朝 六時に 起きます。",
-      "毎晩 六時に 寝ます。",
-      "毎朝 六時まで 寝ます。",
+      "いつも 朝 六時に おきます。",
+      "ときどき 朝 六時に おきます。",
+      "毎晩 六時に ねます。",
+      "毎朝 六時まで ねます。",
     ],
-    hint: "毎朝 = 毎 (chaque) + 朝 (matin). Attention aussi à 起きる / 寝る.",
+    hint: "毎朝 = 毎 (chaque) + 朝 (matin). Attention aussi à おきる, se lever, et ねる, dormir.",
   },
 ];
 
@@ -236,6 +241,14 @@ const vocabularyExercises: Exercise[] = [
    問題1 文法形式 9 · 問題2 文の組み立て 4 · 問題3 文章の文法 4
    問題4 短文 3 · 問題5 中文 2 · 問題6 情報検索 1
    ───────────────────────────────────────────────────────────── */
+
+/** 問題3: a blank for each of its four questions. */
+const CLOZE =
+  "「トマさんは フランス人 ___ 学生です。今、東京 ___ 住んで います。毎日 電車 ___ 学校へ 行きます。土曜日と 日曜日は 学校が ___ 。うちで 休みます。」";
+
+/** 問題5, read for two questions. */
+const DAY_OF_YAMADA =
+  "「わたしは 山田です。会社員です。毎朝 六時に おきて、七時の 電車に 乗ります。会社は 東京に あります。昼は 会社の 近くの 食堂で ご飯を 食べます。やすくて おいしいです。土曜日は 仕事に 行きません。家で 本を 読みます。」";
 
 const grammarExercises: Exercise[] = [
   /* ── 問題1 文法形式の判断 — la bonne particule, la bonne forme (9) ── */
@@ -260,7 +273,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-03",
     type: "fill-blank",
-    question: "「コンビニ ___ お茶を 買いました。」",
+    question: "「駅の 前 ___ 友だちに 会いました。」",
     correctAnswer: "で",
     options: ["で", "に", "へ", "を"],
     optionsHint: ["de", "ni", "e", "o"],
@@ -287,10 +300,10 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-06",
     type: "fill-blank",
-    question: "「昨日 友だちと 映画を ___ 。」",
-    correctAnswer: "見ました",
-    options: ["見ました", "見ます", "見ません", "見ましょう"],
-    optionsHint: ["mimashita", "mimasu", "mimasen", "mimashou"],
+    question: "「昨日 母に 手紙を ___ 。」",
+    correctAnswer: "書きました",
+    options: ["書きました", "書きます", "書きません", "書きましょう"],
+    optionsHint: ["kakimashita", "kakimasu", "kakimasen", "kakimashou"],
     hint: "昨日 fixe le temps de la phrase ; le verbe doit s'y accorder.",
   },
   {
@@ -300,16 +313,16 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "食べましょう",
     options: ["食べましょう", "食べません", "食べました", "食べたく ありません"],
     optionsHint: ["tabemashou", "tabemasen", "tabemashita", "tabetaku arimasen"],
-    hint: "B accepte l'invitation : quelle forme veut dire « allons-y, mangeons » ?",
+    hint: "B accepte l'invitation : la forme en ましょう veut dire « allons-y, faisons-le ».",
   },
   {
     id: "n5-g-08",
     type: "fill-blank",
-    question: "「東京 ___ 大阪まで 新幹線で 行きます。」",
+    question: "「毎日 九時 ___ 五時まで 仕事を します。」",
     correctAnswer: "から",
     options: ["から", "まで", "に", "で"],
     optionsHint: ["kara", "made", "ni", "de"],
-    hint: "まで est déjà écrit dans la phrase : quelle particule lui répond ?",
+    hint: "から et まで vont ensemble : de neuf heures à cinq heures.",
   },
   {
     id: "n5-g-09",
@@ -318,7 +331,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "しずかな",
     options: ["しずかな", "しずかい", "しずかの", "しずかで"],
     optionsHint: ["shizukana", "shizukai", "shizukano", "shizukade"],
-    hint: "しずか appartient à la famille des adjectifs en な. Quelle forme prend-il juste devant un nom ?",
+    hint: "しずか est un adjectif en な : il garde ce な juste devant un nom.",
   },
 
   /* ── 問題2 文の組み立て — remettre la phrase dans l'ordre (4) ── */
@@ -326,13 +339,13 @@ const grammarExercises: Exercise[] = [
     id: "n5-g-10",
     type: "reorder",
     question:
-      "Remets ces éléments dans l'ordre :\nわたし / は / 毎朝 / 七時に / 起きます",
-    correctAnswer: "わたしは 毎朝 七時に 起きます。",
+      "Remets ces éléments dans l'ordre :\nわたし / は / 毎朝 / 七時に / おきます",
+    correctAnswer: "わたしは 毎朝 七時に おきます。",
     options: [
-      "わたしは 毎朝 七時に 起きます。",
-      "わたしは 毎朝 起きます 七時に。",
-      "わたしが 毎朝 七時を 起きます。",
-      "毎朝 わたしは 七時で 起きます。",
+      "わたしは 毎朝 七時に おきます。",
+      "わたしは 毎朝 おきます 七時に。",
+      "わたしが 毎朝 七時を おきます。",
+      "毎朝 わたしは 七時で おきます。",
     ],
     hint: "En japonais le verbe ferme toujours la phrase, et l'heure précise prend に.",
   },
@@ -383,8 +396,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-14",
     type: "fill-blank",
-    question:
-      "「わたしは フランス人 ___ 学生です。今、東京に 住んで います。毎日 電車で 学校へ 行きます。土曜日と 日曜日は 学校が ありません。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "の",
     options: ["の", "は", "と", "が"],
     optionsHint: ["no", "wa", "to", "ga"],
@@ -393,8 +405,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-15",
     type: "fill-blank",
-    question:
-      "「わたしは フランス人の 学生です。今、東京 ___ 住んで います。毎日 電車で 学校へ 行きます。土曜日と 日曜日は 学校が ありません。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "に",
     options: ["に", "で", "へ", "を"],
     optionsHint: ["ni", "de", "e", "o"],
@@ -403,8 +414,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-16",
     type: "fill-blank",
-    question:
-      "「わたしは フランス人の 学生です。今、東京に 住んで います。毎日 電車 ___ 学校へ 行きます。土曜日と 日曜日は 学校が ありません。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "で",
     options: ["で", "に", "を", "と"],
     optionsHint: ["de", "ni", "o", "to"],
@@ -413,12 +423,11 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-17",
     type: "fill-blank",
-    question:
-      "「わたしは フランス人の 学生です。今、東京に 住んで います。毎日 電車で 学校へ 行きます。土曜日と 日曜日は 学校が ___ 。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "ありません",
     options: ["ありません", "あります", "います", "いません"],
     optionsHint: ["arimasen", "arimasu", "imasu", "imasen"],
-    hint: "います ne s'emploie que pour les êtres animés. Et le week-end, pas de cours.",
+    hint: "います ne s'emploie que pour les êtres animés. Et la phrase suivante dit que Thomas se repose chez lui : pas d'école ces jours-là.",
   },
 
   /* ── 問題4 内容理解（短文） (3) ── */
@@ -429,13 +438,13 @@ const grammarExercises: Exercise[] = [
       "「今日は 木曜日です。あした 友だちと 買い物に 行きます。」\n— Quel jour cette personne va-t-elle faire les courses ?",
     correctAnswer: "Vendredi.",
     options: ["Vendredi.", "Jeudi.", "Mercredi.", "Samedi."],
-    hint: "あした = le lendemain. Repère d'abord quel jour on est.",
+    hint: "木曜日 est jeudi, et あした, le lendemain.",
   },
   {
     id: "n5-g-19",
     type: "comprehension",
     question:
-      "「わたしの 部屋は あまり 大きく ありませんが、とても しずかです。駅から 歩いて 五分です。」\n— Que dit cette personne de sa chambre ?",
+      "「わたしの 部屋は あまり 大きく ありませんが、しずかです。駅から 歩いて 五分です。」\n— Que dit cette personne de sa chambre ?",
     correctAnswer: "Elle est petite mais calme, et proche de la gare.",
     options: [
       "Elle est petite mais calme, et proche de la gare.",
@@ -464,8 +473,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-21",
     type: "comprehension",
-    question:
-      "「わたしは 山田です。会社員です。毎朝 六時に 起きて、七時の 電車に 乗ります。会社は 東京に あります。昼は 会社の 近くの 食堂で ご飯を 食べます。安くて おいしいです。土曜日は 仕事が ありませんから、家で 本を 読みます。」\n— À quelle heure Yamada prend-il son train ?",
+    question: `${DAY_OF_YAMADA}\n— À quelle heure Yamada prend-il son train ?`,
     correctAnswer: "À 7 heures.",
     options: ["À 7 heures.", "À 6 heures.", "À 8 heures.", "À 6 h 30."],
     hint: "Deux heures sont citées dans la même phrase : l'une pour le lever, l'autre pour le train.",
@@ -473,8 +481,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n5-g-22",
     type: "comprehension",
-    question:
-      "「わたしは 山田です。会社員です。毎朝 六時に 起きて、七時の 電車に 乗ります。会社は 東京に あります。昼は 会社の 近くの 食堂で ご飯を 食べます。安くて おいしいです。土曜日は 仕事が ありませんから、家で 本を 読みます。」\n— Que fait Yamada le samedi ?",
+    question: `${DAY_OF_YAMADA}\n— Que fait Yamada le samedi ?`,
     correctAnswer: "Il lit chez lui.",
     options: [
       "Il lit chez lui.",
@@ -482,7 +489,7 @@ const grammarExercises: Exercise[] = [
       "Il déjeune au petit restaurant près du bureau.",
       "Il prend le train de 7 heures.",
     ],
-    hint: "から exprime ici la cause. La dernière phrase suffit à répondre.",
+    hint: "Le samedi, il ne va pas au travail (仕事に 行きません) : il lit chez lui (家で 本を 読みます).",
   },
 
   /* ── 問題6 情報検索 (1) ── */
@@ -501,7 +508,7 @@ const grammarExercises: Exercise[] = [
    Section 3 — 聴解 (24 items)
    問題1 課題理解 7 · 問題2 ポイント理解 6
    問題3 発話表現 5 · 問題4 即時応答 6
-   `question` = ce qui est prononcé ; `hint` = la consigne française.
+   `question` = ce qui est prononcé.
    ───────────────────────────────────────────────────────────── */
 
 const listeningExercises: Exercise[] = [
@@ -723,7 +730,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "田中です。",
     options: ["田中です。", "はい、そうです。", "フランスです。", "二十歳です。"],
     optionsHint: ["Tanaka desu", "hai, sou desu", "Furansu desu", "hatachi desu"],
-    hint: "Choisis la réponse qui convient à cette question.",
+    hint: "On te demande ton nom : はい、そうです ne répond qu'à une question par oui ou par non.",
   },
   {
     id: "n5-l-20",
@@ -799,7 +806,7 @@ const listeningSection: TestSection = {
   title: "Compréhension orale",
   titleNative: "聴解",
   description:
-    "Écoute chaque énoncé, puis choisis la réponse correcte. La consigne française accompagne l'audio. 24 questions.",
+    "Écoute chaque énoncé, puis choisis la bonne réponse. 24 questions.",
   exercises: listeningExercises,
 };
 

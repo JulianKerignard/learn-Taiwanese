@@ -13,11 +13,13 @@ import type { Exercise } from "@/types/course";
  *
  * Conventions (same as n5.ts):
  *   - `question` holds the Japanese material; the French instruction follows after "— ".
- *   - For `type: "listen"` the runner hides the text and only plays it, so the French
- *     instruction lives in `hint` (it plays the role of the picture in the real exam).
- *   - `hint` is shown during the exam: it never names the answer, it points at the
- *     trap or the rule being tested.
- *   - The runner does not shuffle options, so the correct one moves from item to item.
+ *   - For `type: "listen"` the runner hides the text and only plays it. With French
+ *     answers, `hint` is the question put to the candidate; with Japanese ones it would
+ *     tell what the recording says, and is left for the corrected copy.
+ *   - Otherwise `hint` is printed on the corrected copy only: it explains the answer.
+ *   - A text with several blanks is shared by as many questions, one per blank, in order.
+ *   - No question may print the answer to another one: see checkTests() in
+ *     scripts/validate-corpus.mjs.
  *   - Content stays within the N4 syllabus: て-form requests and permissions, giving
  *     and receiving, potential, volitional, passive, causative, conditionals,
  *     そう・よう, のに・ので, basic 尊敬語・謙譲語, and some 300 kanji.
@@ -145,7 +147,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "つけて",
     options: ["けして", "つけて", "しめて", "あけて"],
     optionsHint: ["keshite", "tsukete", "shimete", "akete"],
-    hint: "La pièce est sombre : que fait-on de la lumière ? しめる et あける s'emploient pour une porte.",
+    hint: "La pièce est sombre : on allume, 電気を つける. しめる et あける s'emploient pour une porte.",
   },
   {
     id: "n4-v-14",
@@ -154,7 +156,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "こんで",
     options: ["すいて", "しまって", "こんで", "あいて"],
     optionsHint: ["suite", "shimatte", "konde", "aite"],
-    hint: "なので donne la raison : que se passe-t-il dans un grand magasin un dimanche ?",
+    hint: "なので donne la raison : c'est dimanche, le grand magasin est bondé, こんで いる.",
   },
   {
     id: "n4-v-15",
@@ -172,7 +174,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "しらべました",
     options: ["しらべました", "おしえました", "わすれました", "なおしました"],
     optionsHint: ["shirabemashita", "oshiemashita", "wasuremashita", "naoshimashita"],
-    hint: "ために indique le but : que fait-on de la documentation avant d'écrire un rapport ?",
+    hint: "ために indique le but : pour écrire un rapport, on fait des recherches, 資料を しらべる.",
   },
   {
     id: "n4-v-17",
@@ -190,7 +192,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "のんで",
     options: ["かんで", "すって", "あらって", "のんで"],
     optionsHint: ["kande", "sutte", "aratte", "nonde"],
-    hint: "Le verbe dépend de la forme du médicament : ici, des comprimés à avaler après le repas.",
+    hint: "En japonais, un médicament « se boit » : 薬を のむ.",
   },
 
   /* ── 問題4 言い換え類義 — la phrase de même sens (3) ── */
@@ -246,7 +248,7 @@ const vocabularyExercises: Exercise[] = [
       "きのうは おおぜい 雨が 降りました。",
       "水を おおぜい 飲みました。",
     ],
-    hint: "おおぜい ne quantifie qu'une seule sorte de chose.",
+    hint: "おおぜい ne se dit que des gens.",
   },
   {
     id: "n4-v-23",
@@ -269,7 +271,7 @@ const vocabularyExercises: Exercise[] = [
     options: [
       "店の 人が わたしの 注文を 招待しました。",
       "電車の 中で お年寄りに 席を 招待しました。",
-      "先生に 宿題の 質問を 招待しました。",
+      "先生に 来週の 予定を 招待しました。",
       "友だちを 誕生日の パーティーに 招待しました。",
     ],
     hint: "招待する a toujours une personne pour objet, et un événement comme destination.",
@@ -281,6 +283,14 @@ const vocabularyExercises: Exercise[] = [
    問題1 文法形式 10 · 問題2 文の組み立て 3 · 問題3 文章の文法 4
    問題4 短文 3 · 問題5 中文 3 · 問題6 情報検索 1
    ───────────────────────────────────────────────────────────── */
+
+/** 問題3: a blank for each of its four questions. */
+const CLOZE =
+  "「わたしは 去年の 四月に 日本へ 来ました。来た ばかりの ころは、日本語が よく わからなくて、困る ことが 多かったです。でも、となりに 住んで いる 佐藤さんが いろいろ 教えて ___ 。佐藤さんの おかげで、今では 一人で 買い物も できる ___ なりました。来月、わたしは 国へ 帰る ___ です。その 前に、佐藤さんに お礼の 手紙を 書こう ___ 思って います。」";
+
+/** 問題5, read for three questions. */
+const DAY_IN_KYOTO =
+  "「先週の 土曜日、友だちの リサさんと 京都へ 行きました。朝 早く 新幹線に 乗って、京都に 着いてから、まず 有名な お寺を 見に 行きました。人が とても 多かったので、写真を 撮るのが 大変でした。昼ご飯は、リサさんが 食べて みたいと 言って いた 豆腐料理の 店で 食べました。わたしは 豆腐が あまり 好きでは ありませんが、その 店の 料理は おいしいと 思いました。午後は 雨が 降り出したので、予定を 変えて、デパートで お土産を 買いました。」";
 
 const grammarExercises: Exercise[] = [
   /* ── 問題1 文法形式の判断 (10) ── */
@@ -318,7 +328,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "こと",
     options: ["もの", "ところ", "の", "こと"],
     optionsHint: ["mono", "tokoro", "no", "koto"],
-    hint: "La forme en た suivie de ___ が ある sert à parler d'une expérience vécue.",
+    hint: "La forme en た suivie de こと が ある parle d'une expérience vécue.",
   },
   {
     id: "n4-g-05",
@@ -327,7 +337,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "ながら",
     options: ["たり", "ながら", "てから", "まま"],
     optionsHint: ["tari", "nagara", "te kara", "mama"],
-    hint: "Regarde la forme du verbe juste avant le blanc : c'est le radical en ます, sans ます.",
+    hint: "聞き, le radical sans ます, suivi de ながら : deux actions en même temps.",
   },
   {
     id: "n4-g-06",
@@ -336,7 +346,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "そう",
     options: ["よう", "らしい", "そう", "みたい"],
     optionsHint: ["you", "rashii", "sou", "mitai"],
-    hint: "Une seule de ces expressions de l'apparence se greffe sur le radical en ます.",
+    hint: "Seul そう se greffe sur le radical sans ます : 降りそう, « il va sans doute pleuvoir, à voir le ciel ».",
   },
   {
     id: "n4-g-07",
@@ -363,7 +373,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "しなければ なりません",
     options: ["しなくても いいです", "しては いけません", "しなければ なりません", "した ことが あります"],
     optionsHint: ["shinakute mo ii desu", "shite wa ikemasen", "shinakereba narimasen", "shita koto ga arimasu"],
-    hint: "ので donne une raison : qu'impose un examen important le lendemain ?",
+    hint: "ので donne la raison, l'examen de demain ; しなければ なりません, l'obligation qui en découle.",
   },
   {
     id: "n4-g-10",
@@ -372,7 +382,7 @@ const grammarExercises: Exercise[] = [
     correctAnswer: "します",
     options: ["に なります", "ください", "です", "します"],
     optionsHint: ["ni narimasu", "kudasai", "desu", "shimasu"],
-    hint: "わたしが : c'est toi qui proposes d'agir. お＋radical＋___ est la forme humble.",
+    hint: "わたしが : c'est toi qui proposes d'agir. お＋radical＋します est la forme humble.",
   },
 
   /* ── 問題2 文の組み立て — remettre la phrase dans l'ordre (3) ── */
@@ -423,8 +433,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n4-g-14",
     type: "fill-blank",
-    question:
-      "「わたしは 去年の 四月に 日本へ 来ました。来た ばかりの ころは、日本語が よく わからなくて、困る ことが 多かったです。でも、となりに 住んで いる 佐藤さんが いろいろ 教えて ___ 。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "くれました",
     options: ["あげました", "やりました", "くれました", "もらいました"],
     optionsHint: ["agemashita", "yarimashita", "kuremashita", "moraimashita"],
@@ -433,32 +442,29 @@ const grammarExercises: Exercise[] = [
   {
     id: "n4-g-15",
     type: "fill-blank",
-    question:
-      "「佐藤さんの おかげで、今では 一人で 買い物も できる ___ なりました。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "ように",
     options: ["ように", "そうに", "ために", "ことに"],
     optionsHint: ["you ni", "sou ni", "tame ni", "koto ni"],
-    hint: "Verbe potentiel + ___ なる : l'expression d'une capacité acquise peu à peu.",
+    hint: "Verbe potentiel + ように なる : une capacité acquise peu à peu.",
   },
   {
     id: "n4-g-16",
     type: "fill-blank",
-    question:
-      "「来月、わたしは 国へ 帰る ___ です。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "つもり",
     options: ["ながら", "まま", "つもり", "たり"],
     optionsHint: ["nagara", "mama", "tsumori", "tari"],
-    hint: "Il s'agit d'une intention, et le mot doit pouvoir suivre la forme du dictionnaire.",
+    hint: "つもり suit la forme du dictionnaire et dit une intention.",
   },
   {
     id: "n4-g-17",
     type: "fill-blank",
-    question:
-      "「その 前に、佐藤さんに お礼の 手紙を 書こう ___ 思って います。」\n— Que met-on dans le blanc ?",
+    question: CLOZE,
     correctAnswer: "と",
     options: ["を", "に", "が", "と"],
     optionsHint: ["o", "ni", "ga", "to"],
-    hint: "La forme volitive 書こう devient une intention avec ___ 思う.",
+    hint: "La forme volitive 書こう devient une intention avec と 思う.",
   },
 
   /* ── 問題4 内容理解（短文） (3) ── */
@@ -475,7 +481,7 @@ const grammarExercises: Exercise[] = [
     id: "n4-g-19",
     type: "comprehension",
     question:
-      "「わたしは 毎朝 公園を 走って います。前は 一人で 走って いましたが、去年から 犬と いっしょに 走るように なりました。犬が いるので、雨の 日も 休む ことが できません。」\n— Pourquoi l'auteur ne peut-il pas se reposer les jours de pluie ?",
+      "「わたしは 毎朝 公園を 走って います。前は 一人で 走って いましたが、去年から 犬と いっしょに 走って います。犬が いるので、雨の 日も 休む ことが できません。」\n— Pourquoi l'auteur ne peut-il pas se reposer les jours de pluie ?",
     correctAnswer: "Parce qu'il court maintenant avec son chien.",
     options: [
       "Parce qu'il aime courir sous la pluie.",
@@ -504,8 +510,7 @@ const grammarExercises: Exercise[] = [
   {
     id: "n4-g-21",
     type: "comprehension",
-    question:
-      "「先週の 土曜日、友だちの リサさんと 京都へ 行きました。朝 早く 新幹線に 乗って、京都に 着いてから、まず 有名な お寺を 見に 行きました。人が とても 多かったので、写真を 撮るのが 大変でした。昼ご飯は、リサさんが 食べて みたいと 言って いた 豆腐料理の 店で 食べました。わたしは 豆腐が あまり 好きでは ありませんが、その 店の 料理は おいしいと 思いました。午後は 雨が 降り出したので、予定を 変えて、デパートで お土産を 買いました。」\n— Pourquoi était-il difficile de prendre des photos au temple ?",
+    question: `${DAY_IN_KYOTO}\n— Pourquoi était-il difficile de prendre des photos au temple ?`,
     correctAnswer: "Il y avait beaucoup de monde.",
     options: [
       "Il pleuvait déjà.",
@@ -513,13 +518,12 @@ const grammarExercises: Exercise[] = [
       "Il y avait beaucoup de monde.",
       "Elles étaient arrivées trop tard.",
     ],
-    hint: "Cherche la phrase qui contient ので juste avant 写真.",
+    hint: "La raison est juste avant 写真 : 人が とても 多かったので.",
   },
   {
     id: "n4-g-22",
     type: "comprehension",
-    question:
-      "「先週の 土曜日、友だちの リサさんと 京都へ 行きました。朝 早く 新幹線に 乗って、京都に 着いてから、まず 有名な お寺を 見に 行きました。人が とても 多かったので、写真を 撮るのが 大変でした。昼ご飯は、リサさんが 食べて みたいと 言って いた 豆腐料理の 店で 食べました。わたしは 豆腐が あまり 好きでは ありませんが、その 店の 料理は おいしいと 思いました。午後は 雨が 降り出したので、予定を 変えて、デパートで お土産を 買いました。」\n— Qu'a pensé l'auteur du restaurant de tofu ?",
+    question: `${DAY_IN_KYOTO}\n— Qu'a pensé l'auteur du restaurant de tofu ?`,
     correctAnswer: "Elle n'aime pas trop le tofu, mais elle a trouvé les plats bons.",
     options: [
       "Elle adore le tofu et voulait y aller depuis longtemps.",
@@ -527,13 +531,12 @@ const grammarExercises: Exercise[] = [
       "Elle n'a pas aimé les plats, comme elle s'y attendait.",
       "Elle a trouvé le restaurant trop cher.",
     ],
-    hint: "Qui voulait y aller ? Et que dit la proposition qui suit が ?",
+    hint: "C'est Lisa qui voulait y aller. Après が vient l'avis de l'auteur : おいしいと 思いました.",
   },
   {
     id: "n4-g-23",
     type: "comprehension",
-    question:
-      "「先週の 土曜日、友だちの リサさんと 京都へ 行きました。朝 早く 新幹線に 乗って、京都に 着いてから、まず 有名な お寺を 見に 行きました。人が とても 多かったので、写真を 撮るのが 大変でした。昼ご飯は、リサさんが 食べて みたいと 言って いた 豆腐料理の 店で 食べました。わたしは 豆腐が あまり 好きでは ありませんが、その 店の 料理は おいしいと 思いました。午後は 雨が 降り出したので、予定を 変えて、デパートで お土産を 買いました。」\n— Pourquoi ont-elles changé de programme l'après-midi ?",
+    question: `${DAY_IN_KYOTO}\n— Pourquoi ont-elles changé de programme l'après-midi ?`,
     correctAnswer: "Parce qu'il s'est mis à pleuvoir.",
     options: [
       "Parce qu'elles étaient fatiguées.",
@@ -552,7 +555,7 @@ const grammarExercises: Exercise[] = [
       "〈さくら市 スポーツセンター プール〉\n利用時間：火曜日〜日曜日 ９：００〜２１：００（月曜日は 休み）\n料金：大人 ５００円　子ども（中学生まで） ２００円\n※ 土曜日・日曜日は 子どもは 無料です。\n— Le dimanche, deux adultes y vont avec un enfant de l'école primaire. Combien paient-ils en tout ?",
     correctAnswer: "1 000 yens.",
     options: ["1 200 yens.", "700 yens.", "1 000 yens.", "La piscine est fermée."],
-    hint: "Lis bien la note marquée ※ : elle modifie un des deux tarifs.",
+    hint: "La note marquée ※ dit que les enfants ne paient pas le week-end : restent deux adultes à 500 yens.",
   },
 ];
 
@@ -560,7 +563,7 @@ const grammarExercises: Exercise[] = [
    Section 3 — 聴解 (24 items)
    問題1 課題理解 6 · 問題2 ポイント理解 6
    問題3 発話表現 5 · 問題4 即時応答 7
-   `question` = ce qui est prononcé ; `hint` = la consigne française.
+   `question` = ce qui est prononcé.
    ───────────────────────────────────────────────────────────── */
 
 const listeningExercises: Exercise[] = [
@@ -905,7 +908,7 @@ const listeningSection: TestSection = {
   title: "Compréhension orale",
   titleNative: "聴解",
   description:
-    "Écoute chaque énoncé, puis choisis la réponse correcte. La consigne française accompagne l'audio. 24 questions.",
+    "Écoute chaque énoncé, puis choisis la bonne réponse. 24 questions.",
   exercises: listeningExercises,
 };
 
