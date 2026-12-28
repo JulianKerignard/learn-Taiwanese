@@ -103,7 +103,7 @@ export default function TestPaper({
                   className="btn-secondary max-md:px-3.5"
                 >
                   <svg viewBox="0 0 24 24" className="size-5 md:hidden" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d="M14.500 5 7.500 12l7 7" />
+                    <path d="M14.5 5 7.5 12l7 7" />
                   </svg>
                   <span className="max-md:sr-only">Précédente</span>
                 </button>

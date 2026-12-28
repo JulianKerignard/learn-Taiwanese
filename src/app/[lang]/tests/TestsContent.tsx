@@ -1,146 +1,129 @@
 "use client";
 
-import Link from "next/link";
-import { ChevronRight, Clock, Trophy, Lock } from "lucide-react";
+import IntentLink from "@/components/IntentLink";
+import PageHead from "@/components/PageHead";
+import PassSeal from "@/components/test/PassSeal";
 import { cn } from "@/lib/cn";
-import { getBestResult } from "@/lib/test-storage";
-import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import type { LevelColor } from "@/types/course";
-import type { TestResult } from "@/types/test";
-import { useClientState } from "@/lib/use-client-state";
+import { LANGUAGES, langHref, levelName, levelShortName, type LanguageSegment } from "@/lib/language";
+import { getBestResult, getTestDraft, type TestDraft } from "@/lib/test-storage";
+import { useStoredState } from "@/lib/use-client-state";
+import { formatClock } from "@/lib/utils";
+import type { MockTest, TestResult } from "@/types/test";
 
-// A mock test carries its sections, and those carry every exercise — 34 kB for
-// the Japanese N5 alone. This list needs none of it, so the server page projects
-// each test down to the card's fields before handing them over. See ./page.tsx.
+/** A test without its questions, which weigh 34 KB for the Japanese N5 alone: see ./page.tsx. */
+export type TestSummary = Pick<
+  MockTest,
+  "id" | "level" | "titleNative" | "totalQuestions" | "timeLimitMinutes" | "passingScore"
+>;
 
-/** A published mock test, reduced to what the card shows. */
-export interface TestCard {
-  id: string;
-  title: string;
-  titleNative: string;
-  description: string;
-  totalQuestions: number;
-  timeLimitMinutes: number;
-  passingScorePercent: number;
-  icon: string;
-  color: LevelColor;
+interface Attempts {
+  best: TestResult | null;
+  /** Left unfinished. */
+  draft: TestDraft | null;
 }
 
-/** A proficiency level of the parcours that has no mock test yet. */
-export interface UpcomingTestCard {
-  slug: string;
-  title: string;
-  titleNative: string;
-  description: string;
-  icon: string;
-  color: LevelColor;
-}
-
-interface TestsContentProps {
+export default function TestsContent({
+  lang,
+  tests,
+  missing,
+}: {
   lang: LanguageSegment;
-  tests: TestCard[];
-  upcoming: UpcomingTestCard[];
-}
-
-const NO_RESULTS: Record<string, TestResult | null> = {};
-
-export default function TestsContent({ lang, tests, upcoming }: TestsContentProps) {
+  tests: TestSummary[];
+  /** The levels of the course that have no test yet. */
+  missing: number[];
+}) {
   const language = LANGUAGES[lang];
-  // Results live in localStorage, which the prerender cannot see: read after hydration.
-  const [bestResults] = useClientState<Record<string, TestResult | null>>(
-    () => Object.fromEntries(tests.map((test) => [test.id, getBestResult(test.id)])),
-    NO_RESULTS,
-    tests.map((test) => test.id).join(",")
+  const [attempts, , ready] = useStoredState<Record<string, Attempts>>(
+    () => Object.fromEntries(tests.map(({ id }) => [id, { best: getBestResult(id), draft: getTestDraft(id) }])),
+    {}
   );
+  const next = tests.find(({ id }) => attempts[id]?.draft) ?? tests.find(({ id }) => !attempts[id]?.best?.passed);
 
   return (
-    <div className="flex flex-col gap-10">
-      <section className="text-center">
-        <h1 className="text-display font-bold text-stone-900">Tests {language.levels.code}</h1>
-        <p className="mt-1 text-stone-500">
-          Évalue ton niveau avec des examens blancs au format officiel
-        </p>
-      </section>
+    <>
+      <PageHead lang={lang} title={`Tests ${language.levels.code}`} sign="tests">
+        Des épreuves entières, chronométrées et corrigées.
+      </PageHead>
+      <div className="page">
+        <ul className="grid gap-x-16 gap-y-12 lg:grid-cols-2">
+          {tests.map((test) => (
+            <Test key={test.id} lang={lang} test={test} {...attempts[test.id]} next={test === next} ready={ready} />
+          ))}
+        </ul>
+        {missing.length > 0 && (
+          <p className="mt-12 border-t border-rule pt-4 text-sm text-soft">
+            Pas encore de test pour {missing.map((level) => `le ${levelShortName(language, level)}`).join(" et ")}.
+          </p>
+        )}
+      </div>
+    </>
+  );
+}
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {tests.map((test) => {
-          const best = bestResults[test.id];
+function Test({
+  lang,
+  test,
+  best,
+  draft,
+  next,
+  ready,
+}: Partial<Attempts> & {
+  lang: LanguageSegment;
+  test: TestSummary;
+  /** The one to take now: the only filled button of the page. */
+  next: boolean;
+  ready: boolean;
+}) {
+  const language = LANGUAGES[lang];
+  const name = levelName(language, test.level);
+  const facts = [
+    draft ? ["Réponses", `${draft.answers.length} / ${test.totalQuestions}`] : ["Questions", test.totalQuestions],
+    draft ? ["Temps restant", formatClock(draft.timeRemaining)] : ["Durée", `${test.timeLimitMinutes} min`],
+    ["Note de passage", `${Math.round(test.passingScore * 100)} %`],
+    ...(best ? [[best.passed ? "Reçu avec" : "Meilleure note", `${best.percentage} %`]] : []),
+  ];
 
-          return (
-            <Link
-              key={test.id}
-              href={langHref(lang, `/tests/${test.id}`)}
-              className="card group relative overflow-hidden transition-all hover:shadow-lg hover:-translate-y-0.5"
-            >
-              <div className="flex items-start gap-4">
-                <div className={cn(
-                  "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm",
-                  test.color.badge
-                )}>
-                  {test.icon}
-                </div>
-                <div className="flex-1 min-w-0">
-                  <h2 className="text-title font-bold text-stone-800 group-hover:text-primary transition-colors">
-                    {test.title}
-                  </h2>
-                  <p className="chinese text-sm text-stone-500" lang={language.contentLang}>
-                    {test.titleNative}
-                  </p>
-                  <p className="mt-1 text-sm text-stone-500">{test.description}</p>
-                </div>
-                <ChevronRight className="h-5 w-5 shrink-0 text-stone-300 group-hover:text-primary transition-colors mt-1" />
-              </div>
-
-              <div className="mt-4 flex items-center gap-4 text-xs text-stone-500">
-                <span className="flex items-center gap-1">
-                  <Clock className="h-3.5 w-3.5" />
-                  {test.timeLimitMinutes} min
-                </span>
-                <span>{test.totalQuestions} questions</span>
-                <span>{test.passingScorePercent}% pour réussir</span>
-              </div>
-
-              {best && (
-                <div className="mt-3 flex items-center gap-2 rounded-lg bg-stone-50 px-3 py-2">
-                  <Trophy className={cn("h-4 w-4", best.passed ? "text-success" : "text-warning")} />
-                  <span className="text-sm font-medium text-stone-700">
-                    Meilleur score : {best.percentage}%
-                  </span>
-                  {best.passed && (
-                    <span className="badge bg-success/10 text-success-ink text-xs ml-auto">Réussi</span>
-                  )}
-                </div>
-              )}
-            </Link>
-          );
-        })}
-
-        {upcoming.map((level) => (
-          <div key={level.slug} className="card relative overflow-hidden bg-stone-50 shadow-none hover:shadow-none">
-            <div className="flex items-start gap-4">
-              <div className={cn(
-                "flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-2xl font-bold text-white shadow-sm opacity-50",
-                level.color.badge
-              )}>
-                {level.icon}
-              </div>
-              <div className="flex-1 min-w-0">
-                <div className="flex items-center gap-2">
-                  <h2 className="text-title font-bold text-stone-500">{level.title}</h2>
-                  <Lock className="h-4 w-4 text-stone-400" aria-hidden />
-                </div>
-                <p className="chinese text-sm text-stone-500" lang={language.contentLang}>
-                  {level.titleNative}
-                </p>
-                <p className="mt-1 text-sm text-stone-500">{level.description}</p>
-              </div>
-            </div>
-            <div className="mt-4 flex items-center justify-end text-xs">
-              <span className="badge bg-stone-100 text-stone-500">Bientôt disponible</span>
-            </div>
+  return (
+    <li className="group relative grid grid-cols-[auto_1fr] gap-x-5 gap-y-4 md:gap-x-8">
+      <div className="relative aspect-[1/1.4] w-[36vw] border-[1.5px] border-spot transition-colors [container-type:inline-size] group-hover:bg-wash md:row-span-2 md:w-64">
+        <div className="flex h-full flex-col p-[9cqw]">
+          <h2 className="[font-stretch:88%]">
+            <span className="block text-[12cqw] leading-none">{name.split(" ")[0]}</span>{" "}
+            <span className="mt-[3cqw] -ml-[3.5cqw] block text-[64cqw] leading-[0.8] text-spot">{name.split(" ")[1]}</span>
+          </h2>
+          {/* keep-all: it breaks at its spaces, not inside 模擬試験. */}
+          <p className="chinese mt-auto max-w-[8em] text-[max(0.8125rem,8cqw)] leading-snug [word-break:keep-all]" lang={language.contentLang}>
+            {test.titleNative}
+          </p>
+        </div>
+        {best && (
+          <span aria-hidden="true" className="chinese absolute top-[7cqw] right-[8cqw] -rotate-3 text-[15cqw] leading-none text-pen">
+            {best.percentage} %
+          </span>
+        )}
+        {best?.passed && (
+          <PassSeal lang={language.contentLang} size="16cqw" className="absolute right-[-8cqw] bottom-[24cqw] bg-white" />
+        )}
+      </div>
+      <dl className="self-start max-md:text-sm">
+        {facts.map(([label, value]) => (
+          <div key={label} className="flex justify-between gap-3 border-b border-rule py-2 first:pt-0 md:py-3">
+            <dt>{label}</dt>
+            <dd className="shrink-0 font-bold tabular-nums">{value}</dd>
           </div>
         ))}
-      </div>
-    </div>
+      </dl>
+      <IntentLink
+        href={langHref(lang, `/tests/${test.id}`)}
+        className={cn(
+          next ? "btn-primary" : "btn-secondary",
+          "self-end after:absolute after:inset-0 max-md:col-span-2 md:justify-self-start",
+          !ready && "until-ready"
+        )}
+      >
+        {draft ? "Reprendre" : "Ouvrir le sujet"}
+        <span className="sr-only"> {name}</span>
+      </IntentLink>
+    </li>
   );
 }
