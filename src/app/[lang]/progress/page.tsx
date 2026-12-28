@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import ProgressContent from "./ProgressContent";
 import type { SampleWord } from "./Settings";
 import type { Course } from "./Subjects";
-import HashLinks from "@/components/HashLinks";
 import { courseData, kanaData, kanjiData, lessonsData, phonologyData, readingsData, testsData } from "@/data/server";
 import { pathOrder } from "@/data/meta";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
@@ -49,10 +48,5 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
     ? { term: word.term, reading: word.reading, romanization: word.romanization }
     : null;
 
-  return (
-    <>
-      <HashLinks />
-      <ProgressContent lang={language.segment} course={course} sample={sample} />
-    </>
-  );
+  return <ProgressContent lang={language.segment} course={course} sample={sample} />;
 }

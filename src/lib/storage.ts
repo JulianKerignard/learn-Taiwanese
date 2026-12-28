@@ -39,6 +39,8 @@ export const KEYS = {
   kanaProgress: "kana-progress",
   kanjiProgress: "kanji-progress",
   kanaDaily: "kana-daily",
+  /** The session under way, on this device only. */
+  kanaSession: "kana-session",
 } as const;
 
 function isClient(): boolean {

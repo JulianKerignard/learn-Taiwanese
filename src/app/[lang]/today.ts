@@ -49,6 +49,8 @@ export interface Learner {
   path: PathProgress;
   kana: KanaProgress;
   kanaDaily: KanaDaily | null;
+  /** Today's session was left halfway. */
+  kanaPaused: boolean;
   /** Nothing asked in the reading course for a week. */
   kanaIdle: boolean;
   textsRead: string[];
@@ -89,7 +91,7 @@ const masteredIn = (ids: string[], progress: KanaProgress) => ids.filter((id) =>
 /** The day's session of the reading course, while there is something left to read. */
 function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, today: string, onPath: boolean): Step | null {
   if (!language.readingCourse) return null;
-  const { kana, kanaDaily, kanaIdle } = learner;
+  const { kana, kanaDaily, kanaIdle, kanaPaused } = learner;
   const hiragana = masteredIn(course.hiragana, kana);
   const katakana = masteredIn(course.katakana, kana);
   const started = Object.keys(kana).length > 0;
@@ -104,7 +106,7 @@ function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, 
   const minutes = `${kanaDaily?.minutes ?? 15} min`;
   const href = langHref(language.segment, `/${language.readingCourse.slug}`);
   // Someone who has gone on with the path without it is reminded, not held up.
-  const optional = onPath && kanaIdle;
+  const optional = onPath && kanaIdle && !kanaPaused;
   const caption: Phrase = { term: line, reading: "", romanization: splitKana(line).map(kanaToRomaji).join(", "), french: "" };
   return {
     key: "kana",
@@ -112,16 +114,16 @@ function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, 
     href,
     title: "Séance de kana",
     note: `${hiragana + katakana} signes acquis sur ${course.hiragana.length + course.katakana.length}`,
-    aside: optional ? "en plus" : minutes,
+    aside: optional ? "en plus" : kanaPaused ? "en pause" : minutes,
     done: kanaDaily?.days?.[today]?.done,
     optional,
     headline: started
       ? {
           above: `Séance de kana, ${minutes}`,
-          title: `Continue les ${script}`,
+          title: kanaPaused ? "Reprends ta séance" : `Continue les ${script}`,
           note: `Tu en as acquis ${known} sur ${total}.`,
           href,
-          action: "Commencer la séance",
+          action: kanaPaused ? "Reprendre la séance" : "Commencer la séance",
           word: line,
           caption,
         }

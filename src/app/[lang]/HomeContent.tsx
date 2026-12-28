@@ -8,6 +8,7 @@ import StampCard from "@/components/StampCard";
 import { getStats, isDue, isNewCard } from "@/lib/cards";
 import { cn } from "@/lib/cn";
 import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
+import { pausedSession } from "@/lib/kana";
 import { LANGUAGES, langHref, type LanguageConfig, type LanguageSegment } from "@/lib/language";
 import { EMPTY_PATH_PROGRESS, getPathProgress } from "@/lib/progress";
 import { nextReturn, returning } from "@/lib/schedule";
@@ -40,6 +41,7 @@ const FIRST_VISIT = {
     path: EMPTY_PATH_PROGRESS,
     kana: {},
     kanaDaily: null,
+    kanaPaused: false,
     kanaIdle: false,
     textsRead: [],
   } as Learner,
@@ -67,6 +69,7 @@ function readStore(): typeof FIRST_VISIT {
       path: getPathProgress(),
       kana,
       kanaDaily: storageGet<KanaDaily | null>(KEYS.kanaDaily, null),
+      kanaPaused: pausedSession(storageGet<{ day: string } | null>(KEYS.kanaSession, null), Date.now()) !== null,
       kanaIdle: Object.values(kana).every(({ lastSeen }) => lastSeen < weekAgo),
       textsRead: storageGet<string[]>(KEYS.readingCompleted, []),
     },

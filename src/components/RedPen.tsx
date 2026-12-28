@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import { cn } from "@/lib/cn";
+import { count } from "@/lib/french";
 import type { LanguageConfig } from "@/lib/language";
 
 /* The teacher's marks. Red appears nowhere else in the app. */
@@ -90,10 +91,10 @@ export function ScoreMark({ value, total, lang, className }: { value: number; to
   const share = total ? value / total : Number(value > 0);
   return (
     <p className={cn("w-fit text-pen", className)} style={{ transform: "rotate(-3deg)" }}>
-      <span className="sr-only">{total === undefined ? `${value} points` : `${value} bonnes réponses sur ${total}`}</span>
+      <span className="sr-only">{total === undefined ? count(value, "point") : `${count(value, "bonne réponse", "bonnes réponses")} sur ${total}`}</span>
       <span aria-hidden="true" lang={lang} className="chinese block text-[4.5rem] leading-none tabular-nums">
         {value}
-        <span className="text-[0.62em]">{total === undefined ? " points" : ` / ${total}`}</span>
+        <span className="text-[0.62em]">{total === undefined ? (value > 1 ? " points" : " point") : ` / ${total}`}</span>
       </span>
       <svg viewBox="0 0 200 16" preserveAspectRatio="none" className="mt-1 h-4 w-full" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true">
         {/* No non-scaling-stroke: it measures the dash of `.drawn` before the stretch, and cuts a long underline short. */}

@@ -3,7 +3,7 @@
 import { useEffect, useEffectEvent, useMemo, useRef } from "react";
 import { newQuiz, resultsOf, type Quiz, type QuizResult } from "@/components/signs/quiz";
 import { checkAchievements } from "@/lib/gamification";
-import { SESSION_KEY, dayKey, pausedSession, planDailySession, type DailyGoal, type DailyPlan } from "@/lib/kana";
+import { dayKey, pausedSession, planDailySession, type DailyGoal, type DailyPlan } from "@/lib/kana";
 import { KEYS, addStudyTime, getGamification, saveGamification, stampDay, storageGet, storageKey, storageSet } from "@/lib/storage";
 import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
@@ -71,12 +71,12 @@ const BLANK = newQuiz([]);
 /** Called from event handlers only; a module function keeps the render pure. */
 const clock = () => Date.now();
 
-const readSession = () => pausedSession(storageGet<Session | null>(SESSION_KEY, null), clock());
+const readSession = () => pausedSession(storageGet<Session | null>(KEYS.kanaSession, null), clock());
 
 /** Straight to localStorage, like the drafts of the mock tests: written at every answer, it never schedules a sync. */
 function storeSession(session: Session) {
   try {
-    const key = storageKey(SESSION_KEY);
+    const key = storageKey(KEYS.kanaSession);
     if (isOver(session)) localStorage.removeItem(key);
     else localStorage.setItem(key, JSON.stringify(session));
   } catch {

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Speaker } from "./AudioButton";
+import Mixed from "./Mixed";
 import { speak } from "@/lib/tts";
 
 /**
@@ -43,7 +44,7 @@ export default function Listen({ text, rate, spelt }: { text: string; rate?: num
       </button>
       {silent && (
         <p role="alert">
-          Son indisponible. Tu aurais entendu <strong>{spelt}</strong>
+          Son indisponible. Tu aurais entendu <strong><Mixed>{spelt}</Mixed></strong>
         </p>
       )}
     </>

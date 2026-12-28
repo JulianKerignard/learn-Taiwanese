@@ -15,7 +15,8 @@ function subscribe(onChange: () => void): () => void {
   };
 }
 
-const notify = () => listeners.forEach((listener) => listener());
+/** For whoever changes the address without an event. */
+export const notifyHashView = () => listeners.forEach((listener) => listener());
 
 /** The view named in the URL right now. Browser only: read it from useClientState() or an event. */
 export function currentHashView(): string | null {
@@ -52,7 +53,7 @@ export function useHashView(): [id: string | null, open: (id: string | null) => 
       window.history.replaceState(null, "", `${pathname}${search}`);
       window.scrollTo(0, 0);
     }
-    notify();
+    notifyHashView();
   }, []);
 
   return [id, open];

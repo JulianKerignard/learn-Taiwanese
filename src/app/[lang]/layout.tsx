@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { Contents, TabBar, TopBar } from "@/components/SiteNav";
+import HashLinks from "@/components/HashLinks";
 import ContentLanguageProvider from "@/components/ContentLanguage";
 import { LANGUAGE_SEGMENTS, getLanguage, type LanguageCode } from "@/lib/language";
 import jaTouchIcon from "./icons/ja.png";
@@ -47,6 +48,7 @@ export default async function LanguageLayout({
 
   return (
     <ContentLanguageProvider lang={language.segment}>
+      <HashLinks />
       <div data-lang={language.code}>
         <a href="#main-content" className="skip-link">
           Aller au contenu principal

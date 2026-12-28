@@ -12,6 +12,7 @@
  */
 
 import { createCard } from "@/lib/cards";
+import { senses } from "@/lib/french";
 import { shuffleArray } from "@/lib/utils";
 import type { Segment, SM2Card } from "@/types";
 
@@ -31,15 +32,6 @@ export interface GameWord {
   full?: string;
   segments?: Segment[];
 }
-
-/** « L'amour » and « Amour (familial) » are the same answer. */
-const senses = (french: string) =>
-  french
-    .toLowerCase()
-    .replace(/\([^()]*\)/g, " ")
-    .split(/[,;/]/)
-    .map((sense) => sense.trim().replace(/^(?:l['’]|(?:les?|la|une?|des|du) )/, ""))
-    .filter(Boolean);
 
 /**
  * A shuffled draw from `words`, which is never mutated. No two share a term or a

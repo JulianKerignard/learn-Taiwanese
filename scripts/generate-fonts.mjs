@@ -44,7 +44,7 @@ const PUNCTUATION = [..."。、，！？「」『』（）：；・〜"];
 const FIGURES = [..."0123456789/?!+-.,:%"];
 const LETTERS = [...range(0x21, 0x7e), ..."àâçèéêëîïôùûÀÉœ’—…"];
 /** Written by the pages themselves, outside the data and the registry: the quiz's seconds, the names of the accents. */
-const PAGES = { zh: "秒", ja: "秒尾板" };
+const PAGES = { zh: "秒語習日得優", ja: "秒尾板語習日得優" };
 
 /** The characters of an edition, in the groups the files are cut from. */
 export async function characterGroups(code) {

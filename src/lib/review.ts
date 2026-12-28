@@ -1,6 +1,7 @@
 // The plan of a review sitting, and what an answer changes in the store. No UI.
 
 import { isNewCard } from "@/lib/cards";
+import { senses } from "@/lib/french";
 import { calculateXP, checkAchievements, getLevelFromTotalXP, recordXpEvent } from "@/lib/gamification";
 import {
   addStudyTime,
@@ -54,14 +55,6 @@ export function planSitting(queue: SM2Card[]): Step[] {
 }
 
 // ── Wrong answers to choose from ──────────────────────────────────────
-
-const senses = (meaning: string) =>
-  meaning
-    .toLowerCase()
-    .replace(/\([^)]*\)/g, " ")
-    .split(/[,;/]/)
-    .map((sense) => sense.trim().replace(/^(?:l['’]|(?:les?|la|une?|des|du) )/, ""))
-    .filter(Boolean);
 
 const sound = (card: SM2Card) => (card.reading || card.romanization).replace(/\s/g, "").toLowerCase();
 

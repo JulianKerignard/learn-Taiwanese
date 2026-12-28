@@ -50,3 +50,12 @@ const WEEKDAYS = ["dim", "lun", "mar", "mer", "jeu", "ven", "sam"];
 
 /** "mar", from a localDayKey(). */
 export const shortWeekday = (day: string): string => WEEKDAYS[noon(day).getDay()];
+
+/** The meanings a translation gives, to compare two: « L'amour » and « Amour (familial) » share one. */
+export const senses = (meaning: string): string[] =>
+  meaning
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .split(/[,;/]/)
+    .map((sense) => sense.trim().replace(/^(?:l['’]|(?:les?|la|une?|des|du) )/, ""))
+    .filter(Boolean);

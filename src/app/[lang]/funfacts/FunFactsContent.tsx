@@ -76,7 +76,7 @@ export default function FunFactsContent({
   return (
     <>
       <PageHead lang={lang} title="Anecdotes" sign="funfacts">
-        Une par jour, ou les {funFacts.length} d’affilée, sur la langue et le pays.
+        Une par jour, ou les {funFacts.length} d’affilée : ce que la langue et le pays ont d’étonnant.
       </PageHead>
       <div className="page grid gap-x-12 gap-y-14 md:grid-cols-[minmax(0,38rem)_17rem] md:justify-between">
         {/* The prerender knows neither the day nor the address: it only holds the place. */}

@@ -719,9 +719,6 @@ export function dailyStreak(daily: KanaDaily, now: number): number {
   return streak;
 }
 
-/** Where the session under way is kept, on this device only. */
-export const SESSION_KEY = "kana-session";
-
-/** The session left halfway today, if there is one. `kept`: what SESSION_KEY holds. */
+/** The session left halfway today, if there is one. `kept`: what KEYS.kanaSession holds. */
 export const pausedSession = <T extends { day: string }>(kept: T | null, now: number): T | null =>
   kept?.day === dayKey(now) ? kept : null;

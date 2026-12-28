@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FunFactsContent from "./FunFactsContent";
-import HashLinks from "@/components/HashLinks";
 import { funFactsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
@@ -20,10 +19,5 @@ export default async function FunFactsPage({
   // so that neither corpus is reachable from the client component.
   const { funFacts, categories } = await funFactsData(language.code);
 
-  return (
-    <>
-      <HashLinks />
-      <FunFactsContent lang={language.segment} funFacts={funFacts} categories={categories} />
-    </>
-  );
+  return <FunFactsContent lang={language.segment} funFacts={funFacts} categories={categories} />;
 }
