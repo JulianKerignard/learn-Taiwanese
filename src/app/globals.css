@@ -318,7 +318,8 @@
   .square-read {
     grid-template-columns: 1fr auto;
     justify-items: center;
-    padding-inline: 4% 3%;
+    /* Of the square: a percentage would be of the whole word. */
+    padding-inline: calc(var(--cell) * 0.04) calc(var(--cell) * 0.03);
     font-size: calc(var(--cell) * 0.66) !important;
   }
 
