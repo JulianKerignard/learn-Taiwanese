@@ -327,6 +327,12 @@ export async function speak(text: string, rate = 0.85): Promise<boolean> {
   return speakFallback(text, rate, id);
 }
 
+/** Silence now. The speak() cut short counts as heard, like one overtaken by the next. */
+export function stopSpeech(): void {
+  requestId += 1;
+  stopCurrent();
+}
+
 /**
  * The utterance being spoken. Chrome stops an utterance mid-word, without
  * firing onend, once nothing references it any more and it is garbage

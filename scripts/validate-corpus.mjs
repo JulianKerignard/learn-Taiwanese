@@ -363,8 +363,8 @@ for (const lesson of lessons) {
 
 // ── 6. Graded readings ────────────────────────────────────────────────
 //
-// ReadingText renders the sentences one by one and reveals the translation on
-// tap; `text` is only the running version of the same sentences. A sentence
+// The reading page shows the sentences and gives the translation of the one
+// tapped; `text` is only the running version of the same sentences. A sentence
 // without its translation is a dead end for the reader.
 
 const textIds = new Map();

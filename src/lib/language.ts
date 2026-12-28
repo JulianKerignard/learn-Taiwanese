@@ -65,6 +65,9 @@ export interface LanguageConfig {
     topMeaning: string;
   };
 
+  /** Squares the country's schools leave blank on manuscript paper, before a title and before a paragraph. */
+  manuscript: { title: number; paragraph: number };
+
   /** `lang` attribute for content in this language. The UI stays French. */
   contentLang: string;
 
@@ -150,6 +153,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       top: "甲上",
       topMeaning: "la meilleure note des instituteurs taïwanais",
     },
+    manuscript: { title: 4, paragraph: 2 },
     contentLang: "zh-Hant-TW",
     storagePrefix: "taiwan",
     tts: {
@@ -199,6 +203,7 @@ export const LANGUAGES: Record<LanguageSegment, LanguageConfig> = {
       top: "hanamaru",
       topMeaning: "la fleur que les instituteurs japonais dessinent sur une copie parfaite",
     },
+    manuscript: { title: 3, paragraph: 1 },
     contentLang: "ja",
     storagePrefix: "japon",
     tts: {

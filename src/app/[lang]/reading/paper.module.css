@@ -1,0 +1,226 @@
+/* Squared manuscript paper (原稿用紙, 稿紙): one character per square and, above
+   each line, a narrower strip for its readings. The paper draws the squares, not
+   the characters: those left empty at the end of a line belong to it.
+
+   On a phone each sentence starts on a new line, and its note opens under it. On
+   a wider screen the sentences run on, and the note goes in the margin. */
+
+.fit {
+  container-type: inline-size;
+  /* A note that closes above the sentence just tapped is made up for by hand (Note.tsx). */
+  overflow-anchor: none;
+}
+
+.paper {
+  --cols: 10;
+  --cell: calc(100cqw / var(--cols));
+  --strip: 1rem;
+  --squares:
+    linear-gradient(
+      to bottom,
+      #fff calc(var(--strip) - 1px),
+      var(--rule) calc(var(--strip) - 1px) var(--strip),
+      transparent var(--strip) calc(100% - 1px),
+      var(--rule) calc(100% - 1px)
+    ),
+    linear-gradient(to right, var(--rule) 1px, transparent 1px);
+  position: relative;
+  /* Nothing between two squares. */
+  font-size: 0;
+}
+
+/* Whole pixels: rules and characters would drift apart. */
+@supports (width: round(down, 1px, 1px)) {
+  .paper {
+    --cell: round(down, 100cqw / var(--cols), 1px);
+  }
+}
+
+.title,
+.sentence {
+  display: block;
+  width: calc(var(--cell) * var(--cols) + 1px);
+  background-image: var(--squares);
+  background-size:
+    100% calc(var(--cell) + var(--strip)),
+    var(--cell) 100%;
+}
+
+.block {
+  position: relative;
+  display: inline-block;
+  height: var(--cell);
+  margin-top: var(--strip);
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.cell {
+  display: inline-block;
+  width: var(--cell);
+  height: var(--cell);
+  /* Coloured, a square stays inside its rules. */
+  padding: 0 0 1px 1px;
+  background-clip: content-box;
+  font-size: calc(var(--cell) * 0.74);
+  line-height: calc(var(--cell) - 1px);
+  text-align: center;
+  vertical-align: top;
+  transition: background-color 150ms;
+}
+
+.reading {
+  position: absolute;
+  bottom: 100%;
+  display: flex;
+  height: var(--strip);
+  align-items: center;
+  justify-content: center;
+  font-size: max(var(--cell) * 0.3, 0.72rem);
+  line-height: 1;
+  white-space: nowrap;
+  visibility: hidden;
+  user-select: none;
+}
+
+.indent {
+  display: none;
+}
+
+.sentence {
+  cursor: pointer;
+  scroll-margin: 1.5rem 0 calc(var(--bar) + 6rem);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* An inline box has no height of its own here: it takes its line's, strip included. */
+.word {
+  padding-bottom: calc(var(--cell) + var(--strip));
+}
+
+.sentence:focus-visible {
+  outline: none;
+}
+
+.sentence:focus-visible .cell {
+  background-color: var(--wash);
+  box-shadow: inset 0 -4px var(--spot);
+}
+
+.paper[data-readings] .reading,
+.sentence[data-open] .reading,
+.word[data-open] .reading {
+  visibility: visible;
+}
+
+.sentence[data-open] .cell,
+.sentence[data-heard] .cell {
+  background-color: var(--wash);
+}
+
+.word[data-open] .cell:not(.mark) {
+  background-color: var(--rule);
+}
+
+/* What the word means, in the strip under it: a gloss between the lines. */
+.gloss {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 1px;
+  display: none;
+  height: calc(var(--strip) - 1px);
+  background: #fff;
+  font-size: 0.9375rem;
+  line-height: calc(var(--strip) - 2px);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .sentence:hover .cell {
+    background-color: var(--wash);
+  }
+
+  .word:hover .cell:not(.mark) {
+    background-color: var(--rule);
+  }
+
+  .word:hover .reading {
+    visibility: visible;
+  }
+
+  .word:not([data-open]):hover .gloss {
+    display: block;
+  }
+}
+
+.note {
+  scroll-margin: 1.5rem 0 calc(var(--bar) + 6rem);
+  font-size: 1.0625rem;
+}
+
+@media (width >= 48rem) {
+  .paper {
+    --strip: 1.375rem;
+    width: calc(var(--cell) * var(--cols) + 1px);
+    background-image: var(--squares);
+    background-size:
+      100% calc(var(--cell) + var(--strip)),
+      var(--cell) 100%;
+  }
+
+  .title,
+  .sentence {
+    width: auto;
+    background: none;
+  }
+
+  .line,
+  .sentence {
+    display: inline;
+  }
+
+  .sentence {
+    padding-bottom: calc(var(--cell) + var(--strip));
+  }
+
+  .indent {
+    display: inline-block;
+  }
+
+  .title .indent {
+    display: none;
+  }
+
+  /* Placed level with its sentence by Note.tsx. */
+  .note {
+    position: absolute;
+    left: calc(100% + 3rem);
+    /* The paper is three fifths of the page. */
+    width: calc(100cqw * 2 / 3 - 3rem);
+  }
+}
+
+@media (width >= 60rem) {
+  .paper {
+    --cols: 12;
+  }
+}
+
+/* 48px squares, whose edge falls on a rule of the heading. */
+@media (width >= 74rem) {
+  .paper {
+    --cols: 14;
+  }
+
+  .title .indent {
+    display: inline-block;
+  }
+
+  /* Under the top bar, which stays on screen. */
+  .sentence,
+  .note {
+    scroll-margin-top: 5rem;
+  }
+}
