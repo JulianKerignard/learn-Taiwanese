@@ -306,6 +306,18 @@
     --rule: rgb(255 255 255 / 0.4);
   }
 
+  /* A word across the top of a phone's screen, --n squares from edge to edge:
+     fewer pixels each on a screen held sideways, so that what follows shows. */
+  .sheet-word {
+    @variant max-md {
+      --cell: min(100cqw / var(--n), 24svh);
+      .squares-sheet {
+        border-right: 0;
+        box-shadow: 1px 0 0 var(--rule);
+      }
+    }
+  }
+
   /* On squares already drawn. */
   .squares-bare {
     --cell: inherit;

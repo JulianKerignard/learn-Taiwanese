@@ -31,7 +31,7 @@ export default function Hero({
   const chars = [...word];
   const columns = Math.max(LINE, chars.length);
   return (
-    <section className="sheet max-md:[--cols:var(--n)]" style={{ "--n": columns } as React.CSSProperties}>
+    <section className="sheet sheet-word" style={{ "--n": columns } as React.CSSProperties}>
       <div className={cn("sheet-in flex flex-col gap-x-10 md:flex-row md:justify-between lg:gap-x-16", className)}>
         <div className="flex flex-1 flex-col items-start justify-center px-(--gutter) pt-5 pb-8 md:px-0 md:py-10">
           {above && <p className="mb-2 text-white/85">{above}</p>}
@@ -51,7 +51,7 @@ export default function Hero({
           <span
             aria-hidden="true"
             lang={contentLang}
-            className="squares squares-sheet grid grid-cols-[repeat(var(--n),var(--cell))] max-md:border-r-0"
+            className="squares squares-sheet grid grid-cols-[repeat(var(--n),var(--cell))]"
           >
             {INK.map((opacity, line) =>
               Array.from({ length: columns }, (_, i) => (
