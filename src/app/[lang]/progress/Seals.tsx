@@ -61,7 +61,7 @@ export default function Seals({
           const next = line.find((seal) => !earnedOn.has(seal.id));
           return (
             <ReportLine key={kind} title={title} note={noteFor({ kind, now, next, one, many })}>
-              <ul className="grid grid-cols-3 gap-y-5 md:grid-cols-[repeat(5,8.5rem)]">
+              <ul className="grid grid-cols-3 gap-y-5 md:grid-cols-[repeat(auto-fill,8.5rem)]">
                 {line.map((seal, i) => {
                   const date = earnedOn.get(seal.id);
                   return (

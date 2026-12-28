@@ -43,8 +43,8 @@ export interface Studied {
 export default function Subjects({ lang, course, studied }: { lang: LanguageSegment; course: Course; studied: Studied }) {
   const language = LANGUAGES[lang];
   const { contentLang, readingCourse, kanjiCourse, phonology } = language;
-  const knows = ({ id }: Sign) => isMastered(studied.kana[id]);
   const href = (path: string) => langHref(lang, path);
+  const knowsKana = ({ id }: Sign) => isMastered(studied.kana[id]);
   const kanji = Object.values(studied.kanji).filter(isMastered).length;
   // The bar of the tone drill itself: three right answers, and four out of five.
   const tones = Object.values(studied.tones).filter(({ correct, total }) => correct >= 3 && correct / total >= 0.8).length;
@@ -59,20 +59,54 @@ export default function Subjects({ lang, course, studied }: { lang: LanguageSegm
     <section>
       <h2 className="mb-5 text-xl md:text-2xl">Les autres matières</h2>
       <div className="ruled">
-        {readingCourse && (
-          <>
-            <Written title="Hiragana" signs={course.hiragana} isDone={knows} done={["acquis", "acquis"]} href={href(`/${readingCourse.slug}`)} lang={contentLang} byTens />
-            <Written title="Katakana" signs={course.katakana} isDone={knows} done={["acquis", "acquis"]} href={href(`/${readingCourse.slug}`)} lang={contentLang} byTens />
-          </>
-        )}
+        {readingCourse &&
+          [
+            { title: "Hiragana", signs: course.hiragana },
+            { title: "Katakana", signs: course.katakana },
+          ].map((script) => (
+            <Written
+              key={script.title}
+              {...script}
+              isDone={knowsKana}
+              done={["acquis", "acquis"]}
+              href={href(`/${readingCourse.slug}`)}
+              lang={contentLang}
+              byTens
+            />
+          ))}
         {kanjiCourse && (
-          <Counted title={kanjiCourse.label} value={kanji} max={course.kanji} done={["acquis", "acquis"]} href={href(`/${kanjiCourse.slug}`)} />
+          <Counted
+            title={kanjiCourse.label}
+            value={kanji}
+            max={course.kanji}
+            done={["acquis", "acquis"]}
+            href={href(`/${kanjiCourse.slug}`)}
+          />
         )}
         {course.tonePairs > 0 && (
-          <Counted title={phonology.label} value={tones} max={course.tonePairs} done={["paire acquise", "paires acquises"]} href={href(`/${phonology.slug}`)} />
+          <Counted
+            title={phonology.label}
+            value={tones}
+            max={course.tonePairs}
+            done={["paire acquise", "paires acquises"]}
+            href={href(`/${phonology.slug}`)}
+          />
         )}
-        <Written title="Thèmes" signs={course.themes} isDone={({ id }) => studied.themes.includes(id)} done={["terminé", "terminés"]} href={href("/lessons")} lang={contentLang} />
-        <Counted title="Lecture" value={texts} max={course.texts.length} done={["texte lu", "textes lus"]} href={href("/reading")} />
+        <Written
+          title="Thèmes"
+          signs={course.themes}
+          isDone={({ id }) => studied.themes.includes(id)}
+          done={["terminé", "terminés"]}
+          href={href("/lessons")}
+          lang={contentLang}
+        />
+        <Counted
+          title="Lecture"
+          value={texts}
+          max={course.texts.length}
+          done={["texte lu", "textes lus"]}
+          href={href("/reading")}
+        />
         <ReportLine
           title="Tests"
           note={`${count(taken, "passé")} sur ${tests.length}${taken > 0 ? ", meilleure note gardée" : ""}`}
@@ -117,8 +151,8 @@ function Written({
 }) {
   return (
     <ReportLine title={title} note={`${count(signs.filter(isDone).length, one, many)} sur ${signs.length}`} href={href}>
-      <span aria-hidden="true" className="block [container-type:inline-size]">
-        <span className={cn("flex flex-wrap gap-1", byTens && "max-w-[46rem]")}>
+      <span aria-hidden="true" className="@container block">
+        <span className={cn("flex flex-wrap gap-1", byTens && "max-w-[23rem] @[46rem]:max-w-[46rem]")}>
           {signs.map((sign) => (
             <Glyph
               key={sign.id}

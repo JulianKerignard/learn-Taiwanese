@@ -17,7 +17,8 @@ import { getTestResults } from "@/lib/test-storage";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
 import { localDayKey } from "@/lib/utils";
-import type { SM2Card, UserProgress } from "@/types";
+import type { GamificationData, SM2Card, UserProgress } from "@/types";
+import type { PathProgress } from "@/types/course";
 import Attendance from "./Attendance";
 import Chapters from "./Chapters";
 import Corrections from "./Corrections";
@@ -28,34 +29,49 @@ import Settings, { type SampleWord } from "./Settings";
 import StartOver from "./StartOver";
 import Subjects, { type Course, type Studied } from "./Subjects";
 
-export type { SampleWord };
+interface Learner {
+  progress: UserProgress;
+  gamification: GamificationData;
+  path: PathProgress;
+  studyTime: Record<string, number>;
+  mistakes: Record<string, number>;
+  cards: SM2Card[];
+  toReview: number;
+  /** null as long as the reader's calendar is unknown. */
+  days: Set<string> | null;
+  studied: Studied;
+}
 
-const readLearner = () => ({
-  progress: getProgress(),
-  gamification: getGamification(),
-  path: getPathProgress(),
-  studyTime: getStudyTime(),
-  mistakes: getMistakes(),
-  cards: getCards(),
-  toReview: getStats(getCards(), readSettings().dailyNewCards).due,
-  days: readStudyDays() as Set<string> | null,
-  studied: {
-    kana: storageGet(KEYS.kanaProgress, {}),
-    kanji: storageGet(KEYS.kanjiProgress, {}),
-    tones: storageGet(KEYS.toneDrillProgress, {}),
-    themes: getProgress().lessonsCompleted,
-    texts: storageGet<string[]>(KEYS.readingCompleted, []),
-    tests: getTestResults(),
-  } as Studied,
-});
+function readLearner(): Learner {
+  const progress = getProgress();
+  const cards = getCards();
+  return {
+    progress,
+    gamification: getGamification(),
+    path: getPathProgress(),
+    studyTime: getStudyTime(),
+    mistakes: getMistakes(),
+    cards,
+    toReview: getStats(cards, readSettings().dailyNewCards).due,
+    days: readStudyDays(),
+    studied: {
+      kana: storageGet(KEYS.kanaProgress, {}),
+      kanji: storageGet(KEYS.kanjiProgress, {}),
+      tones: storageGet(KEYS.toneDrillProgress, {}),
+      themes: progress.lessonsCompleted,
+      texts: storageGet<string[]>(KEYS.readingCompleted, []),
+      tests: getTestResults(),
+    },
+  };
+}
 
-const NOBODY: ReturnType<typeof readLearner> = {
+const NOBODY: Learner = {
   progress: defaultProgress,
   gamification: getDefaultGamificationData(),
   path: EMPTY_PATH_PROGRESS,
   studyTime: {},
   mistakes: {},
-  cards: [] as SM2Card[],
+  cards: [],
   toReview: 0,
   days: null,
   studied: { kana: {}, kanji: {}, tones: {}, themes: [], texts: [], tests: [] },

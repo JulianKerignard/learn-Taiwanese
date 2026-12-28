@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import ProgressContent, { type SampleWord } from "./ProgressContent";
+import ProgressContent from "./ProgressContent";
+import type { SampleWord } from "./Settings";
 import type { Course } from "./Subjects";
 import { courseData, kanaData, kanjiData, lessonsData, phonologyData, readingsData, testsData } from "@/data/server";
 import { pathOrder } from "@/data/meta";

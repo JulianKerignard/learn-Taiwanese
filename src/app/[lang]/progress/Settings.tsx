@@ -148,7 +148,7 @@ const box =
 
 /** What is asked on the left, the answer on the right. */
 function FormRow({ id, label, help, group, children }: { id: string; label: string; help: string; group?: boolean; children: ReactNode }) {
-  const row = "grid gap-x-16 gap-y-4 py-6 md:grid-cols-[28rem_1fr]";
+  const row = "grid gap-x-16 gap-y-4 py-6 md:grid-cols-[17rem_1fr] lg:grid-cols-[28rem_1fr]";
   const helpText = (
     <p id={`${id}-help`} className="mt-1 text-sm text-soft">
       {help}

@@ -71,7 +71,7 @@ export default function StartOver({
   ].filter((part) => part !== false);
 
   return (
-    <section className="mt-14 grid gap-x-16 gap-y-6 md:grid-cols-[28rem_1fr]">
+    <section className="mt-14 grid gap-x-16 gap-y-6 md:grid-cols-[17rem_1fr] lg:grid-cols-[28rem_1fr]">
       <div>
         <h2 className="text-xl md:text-2xl">Repartir de zéro</h2>
         <p className="mt-2">
@@ -84,7 +84,7 @@ export default function StartOver({
             ? null
             : account
               ? `La copie gardée sur le compte ${account} est effacée aussi, donc sur tes autres appareils.`
-              : "Tu n’es pas connecté : elle n’existe que dans ce navigateur, rien ne pourra la ramener."}
+              : "Sans compte connecté, ce qui est effacé ici ne reviendra pas."}
         </p>
       </div>
       {!asking ? (

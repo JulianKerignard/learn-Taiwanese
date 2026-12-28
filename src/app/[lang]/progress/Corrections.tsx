@@ -16,6 +16,9 @@ import type { AskedQuestion, QuestionIndex } from "./questions/route";
 
 const SHOWN_FIRST = 6;
 
+/** The button that shows the rest goes away: the reader lands on the first of them. */
+const focusOnMount = (item: HTMLElement | null) => item?.focus();
+
 /** The answers missed in the exercises, most often first, each in the question that expects it. */
 export default function Corrections({
   lang,
@@ -73,7 +76,8 @@ export default function Corrections({
             return (
               <li
                 key={answer}
-                className={cn("grid gap-x-12 gap-y-1 py-4 md:grid-cols-[17rem_1fr]", i >= SHOWN_FIRST && SKIP_OFFSCREEN)}
+                {...(i === SHOWN_FIRST && { ref: focusOnMount, tabIndex: -1 })}
+                className={cn("grid gap-x-12 gap-y-1 py-4 md:grid-cols-[17rem_1fr]", i >= SHOWN_FIRST && [SKIP_OFFSCREEN, "[--offscreen-size:10rem] md:[--offscreen-size:6.4rem]"])}
               >
                 <p className="text-sm text-soft md:pt-1.5">
                   Manquée {count(times, "fois", "fois")}
