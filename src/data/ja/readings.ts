@@ -303,7 +303,7 @@ const sources: ReadingSource[] = [
       { term: "五分", reading: "ごふん", romanization: "gofun", segments: [{ text: "五分", reading: "ごふん" }], french: "Cinq minutes", english: "Five minutes", isNew: false },
     ],
     culturalNote:
-      "La ponctualité des trains est réelle : quand un train a plus de cinq minutes de retard, la compagnie distribue un certificat de retard (遅延証明書) que le voyageur remet à son employeur ou à son école. Dans les wagons, on met son téléphone en « mode manière » (マナーモード) et on ne téléphone pas — d'où le silence qui surprend les visiteurs.",
+      "La ponctualité des trains est réelle : quand un train a plus de cinq minutes de retard, la compagnie distribue un certificat de retard (遅延証明書) que le voyageur remet à son employeur ou à son école. Dans les wagons, on met son téléphone en « mode manière » (マナーモード) et on ne téléphone pas, d'où le silence qui surprend les visiteurs.",
   },
 
   // ─────────────────────────────────────────────────────────────────────
@@ -585,7 +585,7 @@ const sources: ReadingSource[] = [
       { term: "来月", reading: "らいげつ", romanization: "raigetsu", segments: [{ text: "来月", reading: "らいげつ" }], french: "Le mois prochain", english: "Next month", isNew: false },
     ],
     culturalNote:
-      "Le salaire minimum horaire est fixé préfecture par préfecture, autour de 1 000 yens, et l'アルバイト étudiant est la norme. Ce qu'on apprend le premier jour, ce sont les formules figées du commerce : いらっしゃいませ quand le client entre, ありがとうございました quand il sort. Elles se disent telles quelles, sans les adapter — c'est justement ce qui les rend faciles à retenir.",
+      "Le salaire minimum horaire est fixé préfecture par préfecture, autour de 1 000 yens, et l'アルバイト étudiant est la norme. Ce qu'on apprend le premier jour, ce sont les formules figées du commerce : いらっしゃいませ quand le client entre, ありがとうございました quand il sort. Elles se disent telles quelles, sans les adapter : c'est justement ce qui les rend faciles à retenir.",
   },
 
   // ─────────────────────────────────────────────────────────────────────
@@ -841,7 +841,7 @@ const sources: ReadingSource[] = [
         native: "決める前に関係者に一人ずつ話しておく「根回し」があるので、会議の場で反対が出ることは少ない。",
         reading: "きめるまえにかんけいしゃにひとりずつはなしておく「ねまわし」があるので、かいぎのばではんたいがでることはすくない。",
         romanization: "kimeru mae ni kankeisha ni hitori zutsu hanashite oku nemawashi ga aru node, kaigi no ba de hantai ga deru koto wa sukunai.",
-        french: "Comme on parle à chaque personne concernée avant de trancher — c'est le nemawashi —, les oppositions éclatent rarement en séance.",
+        french: "Comme on parle à chaque personne concernée avant de trancher (c'est le nemawashi), les oppositions éclatent rarement en séance.",
         segments: [{ text: "決", reading: "き" }, { text: "める" }, { text: "前", reading: "まえ" }, { text: "に" }, { text: "関係者", reading: "かんけいしゃ" }, { text: "に" }, { text: "一人", reading: "ひとり" }, { text: "ずつ" }, { text: "話", reading: "はな" }, { text: "しておく「" }, { text: "根", reading: "ね" }, { text: "回", reading: "まわ" }, { text: "し」があるので、" }, { text: "会議", reading: "かいぎ" }, { text: "の" }, { text: "場", reading: "ば" }, { text: "で" }, { text: "反対", reading: "はんたい" }, { text: "が" }, { text: "出", reading: "で" }, { text: "ることは" }, { text: "少", reading: "すく" }, { text: "ない。" }],
       },
       {
@@ -886,7 +886,7 @@ const sources: ReadingSource[] = [
       { term: "驚く", reading: "おどろく", romanization: "odoroku", segments: [{ text: "驚", reading: "おどろ" }, { text: "く" }], pitch: 3, french: "Être surpris", english: "To be surprised", isNew: false },
     ],
     culturalNote:
-      "Trois mots résument la communication interne : 報告 (rendre compte), 連絡 (informer), 相談 (consulter). On les retient sous l'acronyme ホウレンソウ, qui est aussi le mot « épinard » — la blague est ancienne, mais tout salarié la connaît. Quant au 飲み会 d'après-travail, il n'est pas qu'un loisir : c'est la soupape d'une hiérarchie très codée pendant la journée.",
+      "Trois mots résument la communication interne : 報告 (rendre compte), 連絡 (informer), 相談 (consulter). On les retient sous l'acronyme ホウレンソウ, qui est aussi le mot « épinard » : la blague est ancienne, mais tout salarié la connaît. Quant au 飲み会 d'après-travail, il n'est pas qu'un loisir : c'est la soupape d'une hiérarchie très codée pendant la journée.",
   },
 ];
 

@@ -154,14 +154,14 @@ export const unit65: CourseUnit = {
           type: "example",
           native: "這附近有便利商店嗎？—— 前面那個巷子裡面有一家7-11。",
           romanization: "zhè fùjìn yǒu biànlì shāngdiàn ma? —— qiánmiàn nàge xiàngzi lǐmiàn yǒu yì jiā qī-shíyī.",
-          translation: "Il y a un convenience store dans le coin ? —— Dans la ruelle là-devant, il y a un 7-11.",
+          translation: "Il y a une supérette dans le coin ? —— Dans la ruelle là-devant, il y a un 7-11.",
           content:
-            "Les convenience stores (便利商店, biànlì shāngdiàn) sont PARTOUT à Taïwan — il y en a plus de 13 000 ! 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
+            "Les supérettes (便利商店, biànlì shāngdiàn) sont PARTOUT à Taïwan — il y en a plus de 13 000 ! 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : quand tu prends un taxi à Taïwan, montre l'adresse écrite en chinois sur ton téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilise aussi les convenience stores comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
+            "Conseil pratique : quand tu prends un taxi à Taïwan, montre l'adresse écrite en chinois sur ton téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilise aussi les supérettes comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
         },
       ],
     },
@@ -508,14 +508,14 @@ export const unit65: CourseUnit = {
       id: "unit-65-ex8",
       type: "comprehension",
       question:
-        "Pourquoi les convenience stores (便利商店) sont-ils souvent utilisés comme points de repère à Taïwan ?",
+        "Pourquoi les supérettes (便利商店) sont-elles souvent utilisées comme points de repère à Taïwan ?",
       correctAnswer:
-        "Parce qu'il y en a plus de 13 000 dans tout le pays — ils sont omniprésents et facilement identifiables",
+        "Parce qu'il y en a plus de 13 000 dans tout le pays : elles sont omniprésentes et faciles à identifier",
       options: [
-        "Parce qu'il y en a plus de 13 000 dans tout le pays — ils sont omniprésents et facilement identifiables",
-        "Parce qu'ils sont les seuls bâtiments avec un numéro d'adresse",
-        "Parce que le gouvernement les a désignés comme points de repère officiels",
-        "Parce qu'ils sont tous peints en rouge pour être visibles de loin",
+        "Parce qu'il y en a plus de 13 000 dans tout le pays : elles sont omniprésentes et faciles à identifier",
+        "Parce qu'elles sont les seules à avoir un numéro d'adresse",
+        "Parce que le gouvernement en a fait des points de repère officiels",
+        "Parce qu'elles sont toutes peintes en rouge pour être visibles de loin",
       ],
     },
   ],

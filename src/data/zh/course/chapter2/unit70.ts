@@ -126,7 +126,7 @@ export const unit70: CourseUnit = {
           native: "超商在學校的旁邊，銀行在超商的對面。",
           romanization: "chāoshāng zài xuéxiào de pángbiān, yínháng zài chāoshāng de duìmiàn.",
           translation:
-            "Le convenience store est à côté de l'école, la banque est en face du convenience store.",
+            "La supérette est à côté de l'école, la banque est en face de la supérette.",
           content:
             "Structure clé : A + 在 + B + 的 + position. Permet de situer n'importe quoi par rapport à un repère.",
         },
@@ -147,12 +147,12 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "AU CONVENIENCE STORE — 你好，我要這個 (bonjour, je veux celui-ci). 要不要加熱？(voulez-vous le réchauffer ?). 幫我加熱 (réchauffez-le pour moi). 一共多少錢？(combien en tout ?). 可以刷卡嗎？(puis-je payer par carte ?).",
+            "À LA SUPÉRETTE — 你好，我要這個 (bonjour, je veux celui-ci). 要不要加熱？(voulez-vous le réchauffer ?). 幫我加熱 (réchauffez-le pour moi). 一共多少錢？(combien en tout ?). 可以刷卡嗎？(puis-je payer par carte ?).",
         },
         {
           type: "tip",
           content:
-            "Pour ce checkpoint, tu dois pouvoir décrire ta journée type, donner des directions, et faire un achat simple au convenience store entièrement en chinois. Entraîne-toi à voix haute !",
+            "Pour ce checkpoint, tu dois pouvoir décrire ta journée type, donner des directions, et faire un achat simple à la supérette entièrement en chinois. Entraîne-toi à voix haute !",
         },
       ],
     },
@@ -170,7 +170,7 @@ export const unit70: CourseUnit = {
     "Salutations et formules de politesse",
     "Positions et directions avec 上/下/前/後/左/右",
     "先...然後... pour enchaîner les actions",
-    "Commandes et achats au convenience store",
+    "Commandes et achats à la supérette",
   ],
 
   vocabulary: [],
@@ -193,12 +193,12 @@ export const unit70: CourseUnit = {
       id: "unit-70-ex2",
       type: "listen",
       question: "Écoute et choisis la bonne traduction de : 超商在學校的旁邊，你往左走就到了。",
-      correctAnswer: "Le convenience store est à côté de l'école, allez à gauche et vous y êtes.",
+      correctAnswer: "La supérette est à côté de l'école, allez à gauche et vous y êtes.",
       options: [
-        "Le convenience store est à côté de l'école, allez à gauche et vous y êtes.",
-        "L'école est à côté du convenience store, allez à droite et vous y êtes.",
-        "Le convenience store est en face de l'école, allez tout droit.",
-        "L'école est derrière le convenience store, tournez à gauche.",
+        "La supérette est à côté de l'école, allez à gauche et vous y êtes.",
+        "L'école est à côté de la supérette, allez à droite et vous y êtes.",
+        "La supérette est en face de l'école, allez tout droit.",
+        "L'école est derrière la supérette, tournez à gauche.",
       ],
     },
     {

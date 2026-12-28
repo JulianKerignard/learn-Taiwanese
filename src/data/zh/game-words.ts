@@ -437,7 +437,7 @@ export const gameWords: GameWord[] = [
   { term: "遲到", reading: "ㄔˊ ㄉㄠˋ", romanization: "chídào", french: "Être en retard" },
   { term: "休息", reading: "ㄒㄧㄡ ㄒㄧˊ", romanization: "xiūxí", french: "Se reposer" },
   { term: "散步", reading: "ㄙㄢˋ ㄅㄨˋ", romanization: "sànbù", french: "Se promener" },
-  { term: "便利商店", reading: "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", romanization: "biànlì shāngdiàn", french: "Convenience store / supérette" },
+  { term: "便利商店", reading: "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", romanization: "biànlì shāngdiàn", french: "Supérette ouverte jour et nuit" },
   { term: "結帳", reading: "ㄐㄧㄝˊ ㄓㄤˋ", romanization: "jiézhàng", french: "Payer / régler" },
   { term: "加熱", reading: "ㄐㄧㄚ ㄖㄜˋ", romanization: "jiārè", french: "Réchauffer" },
   { term: "微波爐", reading: "ㄨㄟˊ ㄅㄛ ㄌㄨˊ", romanization: "wéibōlú", french: "Four à micro-ondes" },

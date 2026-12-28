@@ -201,7 +201,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est bien plus qu'une simple carte de transport — c'est un véritable portefeuille électronique qui t'accompagnera partout à Taïwan. Lancée en 2002 initialement pour le MRT, elle a progressivement étendu ses usages jusqu'à devenir un outil quasi-indispensable de la vie quotidienne. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les convenience stores (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
+          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est bien plus qu'une simple carte de transport — c'est un véritable portefeuille électronique qui t'accompagnera partout à Taïwan. Lancée en 2002 initialement pour le MRT, elle a progressivement étendu ses usages jusqu'à devenir un outil quasi-indispensable de la vie quotidienne. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les supérettes (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
       },
       {
         type: "text",
@@ -219,11 +219,11 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Recharger (加值 jiāzhí) ton EasyCard est facile et peut se faire à de nombreux endroits : les machines de recharge dans les stations de MRT (elles acceptent les billets de 100 à 1000 NT$), les caisses des convenience stores (dis simplement '加值' suivi du montant), et certains distributeurs automatiques dans les gares. Le montant minimum de recharge est généralement de 100 NT$, et le solde maximum est de 10,000 NT$. Petite astuce : quand tu passes ta carte au portique du MRT, le solde restant s'affiche à l'écran. Si tu vois un solde bas, recharge avant ton prochain trajet pour éviter d'être bloqué au portique de sortie.",
+          "Recharger (加值 jiāzhí) ton EasyCard est facile et peut se faire à de nombreux endroits : les machines de recharge dans les stations de MRT (elles acceptent les billets de 100 à 1000 NT$), les caisses des supérettes (dis simplement '加值' suivi du montant), et certains distributeurs automatiques dans les gares. Le montant minimum de recharge est généralement de 100 NT$, et le solde maximum est de 10,000 NT$. Petite astuce : quand tu passes ta carte au portique du MRT, le solde restant s'affiche à l'écran. Si tu vois un solde bas, recharge avant ton prochain trajet pour éviter d'être bloqué au portique de sortie.",
       },
       {
         type: "example",
-        content: "Recharger au convenience store",
+        content: "Recharger à la supérette",
         native: "我要加值三百。",
         romanization: "Wǒ yào jiāzhí sānbǎi.",
         translation: "Je voudrais recharger de 300 (dollars).",
@@ -318,7 +318,7 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "La pluie à Taïwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter extrêmement dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taïwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant — tu en trouveras dans tous les convenience stores pour 100-200 NT$. Si la pluie est forte, prends le MRT.",
+          "La pluie à Taïwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter extrêmement dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taïwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant — tu en trouveras dans toutes les supérettes pour 100-200 NT$. Si la pluie est forte, prends le MRT.",
       },
       {
         type: "example",
@@ -515,7 +515,7 @@ const transportLesson: Lesson = {
       french: "Puis-je recharger la EasyCard ?",
       english: "Can I top up the EasyCard?",
       context:
-        "On peut recharger aux bornes du MRT ou dans les convenience stores (7-Eleven, FamilyMart).",
+        "On peut recharger aux bornes du MRT ou dans les supérettes (7-Eleven, FamilyMart).",
     },
     {
       native: "請問出口幾號？",

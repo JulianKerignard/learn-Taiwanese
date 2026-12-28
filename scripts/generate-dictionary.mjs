@@ -20,7 +20,7 @@ import path from "node:path";
 export const LANG = process.env.CORPUS_LANG ?? process.argv.find((a) => a === "zh" || a === "ja") ?? "zh";
 const DIR = `../src/data/${LANG}`;
 
-const { allUnits, chapters, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
+const { allUnits, chapters, levels, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
 const { lessons } = await import(`${DIR}/lessons.ts`);
 const { gradedTexts } = await import(`${DIR}/readings.ts`);
 const { cardSegments } = await import("../src/lib/display.ts");
@@ -44,6 +44,9 @@ function neededSegments({ term, reading, segments }) {
   const guessed = cardSegments({ front: term, reading });
   return guessed && JSON.stringify(guessed) !== JSON.stringify(segments) ? segments : undefined;
 }
+
+/** From the easiest: the levels are declared in that order, while the JLPT numbers them backwards. */
+const rank = (level) => levels.findIndex((l) => l.level === level);
 
 /**
  * One entry per character, course units first, then lessons, then readings —
@@ -74,8 +77,8 @@ export function collectDictionary() {
     if (!existing.sources.some((s) => s.kind === source.kind && s.label === source.label)) {
       existing.sources.push(source);
     }
-    // A word taught in several units belongs to the earliest level that teaches it.
-    if (level !== undefined && (existing.level === undefined || level < existing.level)) {
+    // A word taught in several units belongs to the easiest level that teaches it.
+    if (level !== undefined && (existing.level === undefined || rank(level) < rank(existing.level))) {
       existing.level = level;
     }
   };

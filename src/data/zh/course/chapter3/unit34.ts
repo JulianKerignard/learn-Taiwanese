@@ -190,7 +190,7 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "先去便利商店買水，再去捷運站。",
           romanization: "xiān qù biànlì shāngdiàn mǎi shuǐ, zài qù jiéyùn zhàn.",
-          translation: "D'abord aller au convenience store acheter de l'eau, puis aller à la station de MRT.",
+          translation: "D'abord aller à la supérette acheter de l'eau, puis aller à la station de MRT.",
           content:
             "先...再... = d'abord...puis... Variante de 先...然後...",
         },

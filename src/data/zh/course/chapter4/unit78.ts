@@ -18,7 +18,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Le e-commerce à Taïwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taïwanais est le 超商取貨 (chāoshāng qǔhuò, retrait au convenience store) — on se fait livrer au 7-Eleven ou FamilyMart le plus proche !",
+            "Le e-commerce à Taïwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taïwanais est le 超商取貨 (chāoshāng qǔhuò, retrait à la supérette) — on se fait livrer au 7-Eleven ou FamilyMart le plus proche !",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit78: CourseUnit = {
           romanization: "wǒ xuǎn chāoshāng qǔhuò, bǐjiào fāngbiàn.",
           translation: "Je choisis le retrait au conbini, c'est plus pratique.",
           content:
-            "超商取貨 (chāoshāng qǔhuò) = retrait au convenience store. 超商 = abréviation de 超級商店.",
+            "超商取貨 (chāoshāng qǔhuò) = retrait à la supérette. 超商 = abréviation de 超級商店.",
         },
         {
           type: "example",
@@ -418,9 +418,9 @@ export const unit78: CourseUnit = {
       id: "unit-78-ex1",
       type: "comprehension",
       question: "Que signifie 超商取貨 ?",
-      correctAnswer: "Retirer son colis au convenience store (7-Eleven, FamilyMart...)",
+      correctAnswer: "Retirer son colis à la supérette (7-Eleven, FamilyMart...)",
       options: [
-        "Retirer son colis au convenience store (7-Eleven, FamilyMart...)",
+        "Retirer son colis à la supérette (7-Eleven, FamilyMart...)",
         "Acheter des articles au supermarché",
         "Se faire livrer à domicile",
         "Payer en espèces au magasin",

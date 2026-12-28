@@ -38,11 +38,11 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "SYSTÈME 3 : CONVENIENCE STORE — Les 7-Eleven et FamilyMart sont partout à Taïwan (il y en a plus de 13 000 sur l'île). On y achète des bentos (便當 biàndāng) frais, des onigiri, des sandwichs, et bien plus. Quand tu achètes de la nourriture chauffable, le caissier te posera LA question : 要加熱嗎？(yào jiārè ma? — voulez-vous qu'on réchauffe ?). Réponds simplement 好 (hǎo — oui) ou 不用，謝謝 (bú yòng, xiè xiè — non merci). Les convenience stores taïwanais sont un univers en soi : on peut y payer ses factures, retirer de l'argent, imprimer des documents, acheter des billets de concert, et même poster des colis.",
+          "SYSTÈME 3 : SUPÉRETTE — Les 7-Eleven et FamilyMart sont partout à Taïwan (il y en a plus de 13 000 sur l'île). On y achète des bentos (便當 biàndāng) frais, des onigiri, des sandwichs, et bien plus. Quand tu achètes de la nourriture chauffable, le caissier te posera LA question : 要加熱嗎？(yào jiārè ma? — voulez-vous qu'on réchauffe ?). Réponds simplement 好 (hǎo — oui) ou 不用，謝謝 (bú yòng, xiè xiè — non merci). Les supérettes taïwanaises sont un univers en soi : on peut y payer ses factures, retirer de l'argent, imprimer des documents, acheter des billets de concert, et même poster des colis.",
       },
       {
         type: "example",
-        content: "Au convenience store",
+        content: "À la supérette",
         native: "要加熱嗎？— 好，謝謝。",
         romanization: "Yào jiārè ma? — Hǎo, xiè xiè.",
         translation: "Voulez-vous réchauffer ? — Oui, merci.",
@@ -216,7 +216,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Taïwan est un PARADIS pour les végétariens — et c'est une surprise pour beaucoup d'Occidentaux. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture taïwanaise. Environ 13% de la population est végétarienne, soit l'un des taux les plus élevés au monde. Résultat : il y a des restaurants 素食 PARTOUT. Chaque quartier a le sien, et même les convenience stores proposent des bentos végétariens marqués d'un symbole vert. Les buffets végétariens (素食自助餐 sùshí zìzhù cān) sont particulièrement populaires — tu te sers au poids, et c'est délicieux et pas cher.",
+          "Taïwan est un PARADIS pour les végétariens — et c'est une surprise pour beaucoup d'Occidentaux. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture taïwanaise. Environ 13% de la population est végétarienne, soit l'un des taux les plus élevés au monde. Résultat : il y a des restaurants 素食 PARTOUT. Chaque quartier a le sien, et même les supérettes proposent des bentos végétariens marqués d'un symbole vert. Les buffets végétariens (素食自助餐 sùshí zìzhù cān) sont particulièrement populaires — tu te sers au poids, et c'est délicieux et pas cher.",
       },
       {
         type: "text",

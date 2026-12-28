@@ -127,7 +127,7 @@ export const unit58: CourseUnit = {
           romanization: "táiwān de fángzi hěn xiǎo, dànshì hěn fāngbiàn.",
           translation: "Les logements à Taïwan sont petits, mais très pratiques.",
           content:
-            "Les appartements taïwanais sont souvent plus petits que les logements français, surtout à Taipei. Un studio (套房) fait typiquement 8 à 15 坪 (píng, unité de surface taïwanaise, 1 坪 ≈ 3,3 m²). Malgré la taille réduite, les logements sont bien équipés et proches des transports en commun, des convenience stores (便利商店) et des marchés.",
+            "Les appartements taïwanais sont souvent plus petits que les logements français, surtout à Taipei. Un studio (套房) fait typiquement 8 à 15 坪 (píng, unité de surface taïwanaise, 1 坪 ≈ 3,3 m²). Malgré la taille réduite, les logements sont bien équipés et proches des transports en commun, des supérettes (便利商店) et des marchés.",
         },
         {
           type: "text",

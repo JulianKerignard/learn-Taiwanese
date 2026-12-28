@@ -3,28 +3,28 @@ import type { CourseUnit } from "@/types/course";
 export const unit67: CourseUnit = {
   id: "unit-67",
   number: 67,
-  title: "Au convenience store",
+  title: "À la supérette",
   titleNative: "在便利商店",
   chapter: 2,
   description:
-    "Faire ses achats dans un convenience store taïwanais. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
+    "Faire ses achats dans une supérette taïwanaise. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
   icon: "店",
 
   sections: [
     {
-      title: "Le vocabulaire du convenience store",
+      title: "Le vocabulaire de la supérette",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Les convenience stores (便利商店, biànlì shāngdiàn) sont absolument partout à Taïwan — il y en a plus de 13 000 sur l'île ! 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. Ce ne sont pas de simples épiceries : on peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Connaître le vocabulaire du convenience store est essentiel pour la vie quotidienne à Taïwan.",
+            "Les supérettes (便利商店, biànlì shāngdiàn) sont absolument partout à Taïwan — il y en a plus de 13 000 sur l'île ! 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. Ce ne sont pas de simples épiceries : on peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Connaître le vocabulaire de la supérette est essentiel pour la vie quotidienne à Taïwan.",
         },
         {
           type: "example",
           native: "便利商店",
           romanization: "biànlì shāngdiàn",
-          translation: "Convenience store / supérette",
+          translation: "Supérette ouverte jour et nuit",
           content:
             "便利 (biànlì) = pratique, commode. 商店 (shāngdiàn) = magasin. À l'oral, les Taïwanais disent souvent simplement 超商 (chāoshāng, abréviation de 超級商店) ou directement le nom de la chaîne : 小七 (xiǎo qī, surnom de 7-Eleven) ou 全家 (quánjiā, FamilyMart).",
         },
@@ -50,7 +50,7 @@ export const unit67: CourseUnit = {
           romanization: "guāndōng zhǔ, cháyè dàn",
           translation: "Oden (pot-au-feu japonais), œuf au thé",
           content:
-            "Les deux stars du convenience store taïwanais ! 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices — leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
+            "Les deux stars de la supérette taïwanaise ! 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices — leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit67: CourseUnit = {
           romanization: "yǐnliào, língshí",
           translation: "Boissons, snacks / en-cas",
           content:
-            "飲料 : 飲 (boire) + 料 (ingrédient) = boisson. 零食 : 零 (petit, menus) + 食 (nourriture) = grignotage, snack. Les rayons boissons des convenience stores taïwanais sont immenses : thé vert, thé au lait, jus de fruits, café glacé... Le choix est impressionnant et les nouveautés apparaissent chaque semaine.",
+            "飲料 : 飲 (boire) + 料 (ingrédient) = boisson. 零食 : 零 (petit, menus) + 食 (nourriture) = grignotage, snack. Les rayons boissons des supérettes taïwanaises sont immenses : thé vert, thé au lait, jus de fruits, café glacé... Le choix est impressionnant et les nouveautés apparaissent chaque semaine.",
         },
         {
           type: "tip",
           content:
-            "En entrant dans un convenience store à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
+            "En entrant dans une supérette à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "Au convenience store, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Maîtriser ces trois formes te permettra de gérer toute interaction au comptoir.",
+            "À la supérette, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Maîtriser ces trois formes te permettra de gérer toute interaction au comptoir.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit67: CourseUnit = {
           romanization: "yào bùyào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les convenience stores taïwanais. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les supérettes taïwanaises. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
         },
         {
           type: "example",
@@ -124,52 +124,52 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au convenience store, le caissier parle vite ! Voici les phrases que tu entendras le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Prépare tes réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
+            "À la supérette, le caissier parle vite ! Voici les phrases que tu entendras le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Prépare tes réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
         },
       ],
     },
     {
-      title: "La culture du convenience store à Taïwan",
+      title: "La culture de la supérette à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le convenience store taïwanais est bien plus qu'un simple magasin — c'est un véritable centre de services et un pilier de la vie quotidienne. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde !), il y a littéralement un convenience store à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
+            "La supérette taïwanaise est bien plus qu'un simple magasin — c'est un véritable centre de services et un pilier de la vie quotidienne. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde !), il y a littéralement une supérette à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
         },
         {
           type: "example",
           native: "我要在超商繳水電費。",
           romanization: "wǒ yào zài chāoshāng jiǎo shuǐdiàn fèi.",
-          translation: "Je vais payer mes factures d'eau et d'électricité au convenience store.",
+          translation: "Je vais payer mes factures d'eau et d'électricité à la supérette.",
           content:
-            "繳 (jiǎo) = payer (une facture). 水電費 : 水 (eau) + 電 (électricité) + 費 (frais). On peut payer presque toutes ses factures au convenience store : eau, électricité, gaz, téléphone, amendes, impôts locaux... Il suffit d'apporter le code-barres de la facture et de payer au comptoir. Plus besoin d'aller à la banque !",
+            "繳 (jiǎo) = payer (une facture). 水電費 : 水 (eau) + 電 (électricité) + 費 (frais). On peut payer presque toutes ses factures à la supérette : eau, électricité, gaz, téléphone, amendes, impôts locaux... Il suffit d'apporter le code-barres de la facture et de payer au comptoir. Plus besoin d'aller à la banque !",
         },
         {
           type: "example",
           native: "我的包裹到了，我去超商取件。",
           romanization: "wǒ de bāoguǒ dào le, wǒ qù chāoshāng qǔjiàn.",
-          translation: "Mon colis est arrivé, je vais le récupérer au convenience store.",
+          translation: "Mon colis est arrivé, je vais le récupérer à la supérette.",
           content:
-            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand tu commandes en ligne, tu peux choisir de te faire livrer au convenience store le plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si tu n'es pas chez toi la journée — et c'est gratuit ou presque !",
+            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand tu commandes en ligne, tu peux choisir de te faire livrer à la supérette la plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si tu n'es pas chez toi la journée — et c'est gratuit ou presque !",
         },
         {
           type: "example",
           native: "我要用超商的影印機印東西。",
           romanization: "wǒ yào yòng chāoshāng de yǐnyìn jī yìn dōngxī.",
-          translation: "Je vais utiliser la photocopieuse du convenience store pour imprimer des choses.",
+          translation: "Je vais utiliser la photocopieuse de la supérette pour imprimer des choses.",
           content:
-            "影印 (yǐnyìn) = photocopier / imprimer. Chaque convenience store a une machine multifonction (ibon chez 7-Eleven, FamiPort chez FamilyMart) qui permet d'imprimer des documents, des photos, de scanner, d'acheter des billets de concert ou de train, et même de faire des démarches administratives.",
+            "影印 (yǐnyìn) = photocopier / imprimer. Chaque supérette a une machine multifonction (ibon chez 7-Eleven, FamiPort chez FamilyMart) qui permet d'imprimer des documents, des photos, de scanner, d'acheter des billets de concert ou de train, et même de faire des démarches administratives.",
         },
         {
           type: "text",
           content:
-            "Les convenience stores taïwanais ont aussi un coin repas chaud avec des 關東煮 (oden), des 茶葉蛋 (œufs au thé), des 熱狗 (rè gǒu, hot-dogs), des 包子 (bāozi, brioches farcies) et du café fraîchement préparé. Le café des convenience stores (surtout City Café de 7-Eleven et Let's Café de FamilyMart) est étonnamment bon et beaucoup moins cher que dans les cafés classiques.",
+            "Les supérettes taïwanaises ont aussi un coin repas chaud avec des 關東煮 (oden), des 茶葉蛋 (œufs au thé), des 熱狗 (rè gǒu, hot-dogs), des 包子 (bāozi, brioches farcies) et du café fraîchement préparé. Le café des supérettes (surtout City Café de 7-Eleven et Let's Café de FamilyMart) est étonnamment bon et beaucoup moins cher que dans les cafés classiques.",
         },
         {
           type: "tip",
           content:
-            "Astuce de local : les promotions sont très fréquentes dans les convenience stores taïwanais. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achètes-en un, reçois-en un gratuit. Regarde les affiches près des rayons boissons — il y a presque toujours une promo !",
+            "Astuce de local : les promotions sont très fréquentes dans les supérettes taïwanaises. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achètes-en un, reçois-en un gratuit. Regarde les affiches près des rayons boissons — il y a presque toujours une promo !",
         },
       ],
     },
@@ -243,7 +243,7 @@ export const unit67: CourseUnit = {
     "要不要 + nom/verbe pour proposer quelque chose — répondre 要 (oui) ou 不用 (pas besoin)",
     "幫我 + verbe pour demander poliment un service — 請幫我加熱 (réchauffez-moi ça s'il vous plaît)",
     "多少錢 pour demander le prix, 幾 + classificateur pour les petites quantités",
-    "Le convenience store à Taïwan est un centre multiservices : repas, colis, factures, impression, café",
+    "La supérette à Taïwan est un centre multiservices : repas, colis, factures, impression, café",
   ],
 
   vocabulary: [
@@ -251,12 +251,12 @@ export const unit67: CourseUnit = {
       term: "便利商店",
       romanization: "biànlì shāngdiàn",
       reading: "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ",
-      french: "Convenience store / supérette",
+      french: "Supérette ouverte jour et nuit",
       english: "Convenience store",
       example: {
         sentence: "台灣的便利商店很多。",
         romanization: "táiwān de biànlì shāngdiàn hěn duō.",
-        translation: "Il y a beaucoup de convenience stores à Taïwan.",
+        translation: "Il y a beaucoup de supérettes à Taïwan.",
       },
     },
     {
@@ -388,7 +388,7 @@ export const unit67: CourseUnit = {
       example: {
         sentence: "我要在超商影印文件。",
         romanization: "wǒ yào zài chāoshāng yǐnyìn wénjiàn.",
-        translation: "Je veux photocopier des documents au convenience store.",
+        translation: "Je veux photocopier des documents à la supérette.",
       },
     },
     {
@@ -504,7 +504,7 @@ export const unit67: CourseUnit = {
     {
       id: "unit-67-ex7",
       type: "translate",
-      question: "Comment dire « Je veux récupérer un colis au convenience store » ?",
+      question: "Comment dire « Je veux récupérer un colis à la supérette » ?",
       correctAnswer: "我要在超商取件。",
       options: [
         "我要在超商取件。",
@@ -517,7 +517,7 @@ export const unit67: CourseUnit = {
       id: "unit-67-ex8",
       type: "comprehension",
       question:
-        "Lequel de ces services ne peut PAS être fait dans un convenience store taïwanais ?",
+        "Lequel de ces services ne peut PAS être fait dans une supérette taïwanaise ?",
       correctAnswer: "Voir un médecin",
       options: [
         "Voir un médecin",

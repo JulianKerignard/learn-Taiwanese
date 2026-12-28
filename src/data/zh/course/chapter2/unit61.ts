@@ -18,7 +18,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "La nourriture est au cœur de la culture taïwanaise. Au-delà des restaurants, les Taïwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, convenience stores) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taïwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
+            "La nourriture est au cœur de la culture taïwanaise. Au-delà des restaurants, les Taïwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, supérettes) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taïwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
         },
         {
           type: "example",
@@ -74,7 +74,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir commander de la nourriture est une compétence essentielle à Taïwan, que ce soit dans une 早餐店, un marché de nuit ou un convenience store. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
+            "Savoir commander de la nourriture est une compétence essentielle à Taïwan, que ce soit dans une 早餐店, un marché de nuit ou une supérette. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
         },
         {
           type: "example",
@@ -149,9 +149,9 @@ export const unit61: CourseUnit = {
           type: "example",
           native: "便利商店什麼都有。",
           romanization: "biànlì shāngdiàn shénme dōu yǒu.",
-          translation: "Le convenience store a de tout.",
+          translation: "La supérette a de tout.",
           content:
-            "Taïwan possède la plus haute densité de convenience stores au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les convenience stores sont ouverts 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
+            "Taïwan possède la plus haute densité de supérettes au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les supérettes sont ouvertes 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
         },
         {
           type: "example",
@@ -262,7 +262,7 @@ export const unit61: CourseUnit = {
     "Commander avec 要 (direct) ou 想要 (plus poli) : 我要一杯咖啡, 我想要吃蛋餅",
     "Exprimer la quantité : 一點 (un peu), 很多 (beaucoup), 多一點 (un peu plus), 少一點 (un peu moins)",
     "Les trois repas : 早餐 (petit-déjeuner), 午餐 (déjeuner), 晚餐 (dîner), plus 點心 (en-cas)",
-    "La culture culinaire taïwanaise : 早餐店, convenience stores 24h, marchés de nuit, repas partagés",
+    "La culture culinaire taïwanaise : 早餐店, supérettes 24h, marchés de nuit, repas partagés",
   ],
 
   vocabulary: [
@@ -481,7 +481,7 @@ export const unit61: CourseUnit = {
       options: [
         "Une petite boutique de quartier spécialisée dans les petits-déjeuners bon marché",
         "Un restaurant gastronomique qui sert des brunchs",
-        "Un convenience store ouvert 24h/24",
+        "Une supérette ouverte 24h/24",
         "Un marché de nuit qui vend des snacks",
       ],
     },

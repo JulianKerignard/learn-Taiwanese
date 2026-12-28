@@ -7,7 +7,7 @@ export const unit37: CourseUnit = {
   titleNative: "閱讀練習二：菜單與公告",
   chapter: 6,
   description:
-    "Lecture de documents réels de la vie à Taïwan : menus de restaurant, annonces immobilières, horaires de train et reçus de convenience store.",
+    "Lecture de documents réels de la vie à Taïwan : menus de restaurant, annonces immobilières, horaires de train et reçus de supérette.",
   icon: "菜",
 
   sections: [
@@ -99,7 +99,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Les reçus de 7-Eleven (統一超商) et autres convenience stores sont partout à Taïwan. Le reçu fait aussi office de billet de loterie (統一發票) — garde-les !",
+            "Les reçus de 7-Eleven (統一超商) et autres supérettes sont partout à Taïwan. Le reçu fait aussi office de billet de loterie (統一發票) — garde-les !",
         },
         {
           type: "example",

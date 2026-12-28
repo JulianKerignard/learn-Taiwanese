@@ -71,7 +71,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les factures à Taïwan se gèrent différemment de la France. L'électricité est facturée tous les deux mois par 台電 (Táidiàn, Taiwan Power Company). L'eau est également bimestrielle via 台水 (Táishuǐ). Le gaz naturel (si tu en as — beaucoup d'appartements utilisent des bonbonnes de gaz ou des plaques électriques) est mensuel. Tu peux payer tes factures dans n'importe quel convenience store (7-Eleven, FamilyMart) en présentant la facture papier, ou configurer le prélèvement automatique. L'électricité coûte environ 2-4 NT$ par kWh selon ta consommation, et la facture monte en flèche l'été à cause de la climatisation — compte 2,000-5,000 NT$ pour un studio climatisé en été.",
+          "Les factures à Taïwan se gèrent différemment de la France. L'électricité est facturée tous les deux mois par 台電 (Táidiàn, Taiwan Power Company). L'eau est également bimestrielle via 台水 (Táishuǐ). Le gaz naturel (si tu en as — beaucoup d'appartements utilisent des bonbonnes de gaz ou des plaques électriques) est mensuel. Tu peux payer tes factures dans n'importe quelle supérette (7-Eleven, FamilyMart) en présentant la facture papier, ou configurer le prélèvement automatique. L'électricité coûte environ 2-4 NT$ par kWh selon ta consommation, et la facture monte en flèche l'été à cause de la climatisation — compte 2,000-5,000 NT$ pour un studio climatisé en été.",
       },
       {
         type: "example",

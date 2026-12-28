@@ -145,7 +145,7 @@ export const gradedTexts: GradedText[] = [
       { term: "開心", romanization: "kāixīn", reading: "ㄎㄞ ㄒㄧㄣ", french: "content, joyeux", isNew: true },
     ],
     culturalNote:
-      "Les 夜市 (yèshì) sont une institution à Taïwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique incontournable !",
+      "Les 夜市 (yèshì) sont une institution à Taïwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique incontournable.",
   },
   {
     id: "take-mrt",
@@ -202,7 +202,7 @@ export const gradedTexts: GradedText[] = [
       { term: "座位", romanization: "zuòwèi", reading: "ㄗㄨㄛˋ ㄨㄟˋ", french: "place assise", isNew: true },
     ],
     culturalNote:
-      "La 悠遊卡 (yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taïwan. Elle sert aussi pour payer dans les convenience stores (便利商店), les restaurants et même les taxis.",
+      "La 悠遊卡 (yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taïwan. Elle sert aussi pour payer dans les supérettes (便利商店), les restaurants et même les taxis.",
   },
 
   // ──────────────── Niveau 3 ────────────────
@@ -268,7 +268,7 @@ export const gradedTexts: GradedText[] = [
       { term: "適合", romanization: "shìhé", reading: "ㄕˋ ㄏㄜˊ", french: "convenir, être adapté", isNew: true },
     ],
     culturalNote:
-      "Taïwan subit en moyenne 3 à 4 typhons par an, principalement entre juillet et octobre. Les jours de typhon (颱風假, táifēng jià), les écoles et bureaux ferment, et tout le monde reste à la maison. C'est devenu une sorte de tradition : on fait des provisions et on regarde les informations !",
+      "Taïwan subit en moyenne 3 à 4 typhons par an, principalement entre juillet et octobre. Les jours de typhon (颱風假, táifēng jià), les écoles et bureaux ferment, et tout le monde reste à la maison. C'est devenu une sorte de tradition : on fait des provisions et on regarde les informations.",
   },
   {
     id: "taiwanese-friend",
@@ -348,14 +348,14 @@ export const gradedTexts: GradedText[] = [
   {
     id: "at-convenience-store",
     title: "在便利商店",
-    titleFr: "Au convenience store",
+    titleFr: "À la supérette",
     level: 1,
     text: "我去便利商店買東西。我想買一個飯糰和一杯咖啡。飯糰二十五塊，咖啡四十五塊。我用悠遊卡付錢。便利商店很方便，什麼都有。",
     sentences: [
       {
         native: "我去便利商店買東西。",
         romanization: "Wǒ qù biànlì shāngdiàn mǎi dōngxī.",
-        french: "Je vais au convenience store acheter des choses.",
+        french: "Je vais à la supérette acheter des choses.",
       },
       {
         native: "我想買一個飯糰和一杯咖啡。",
@@ -375,11 +375,11 @@ export const gradedTexts: GradedText[] = [
       {
         native: "便利商店很方便，什麼都有。",
         romanization: "Biànlì shāngdiàn hěn fāngbiàn, shénme dōu yǒu.",
-        french: "Le convenience store est très pratique, on y trouve tout.",
+        french: "La supérette est très pratique, on y trouve tout.",
       },
     ],
     vocabulary: [
-      { term: "便利商店", romanization: "biànlì shāngdiàn", reading: "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", french: "convenience store", isNew: true },
+      { term: "便利商店", romanization: "biànlì shāngdiàn", reading: "ㄅㄧㄢˋ ㄌㄧˋ ㄕㄤ ㄉㄧㄢˋ", french: "supérette", isNew: true },
       { term: "買", romanization: "mǎi", reading: "ㄇㄞˇ", french: "acheter", isNew: true },
       { term: "想", romanization: "xiǎng", reading: "ㄒㄧㄤˇ", french: "vouloir, penser", isNew: true },
       { term: "飯糰", romanization: "fàntuán", reading: "ㄈㄢˋ ㄊㄨㄢˊ", french: "onigiri, boulette de riz", isNew: true },
@@ -389,7 +389,7 @@ export const gradedTexts: GradedText[] = [
       { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ㄇㄜ˙", french: "quoi, que", isNew: true },
     ],
     culturalNote:
-      "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), soit la plus forte densité au monde ! Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
+      "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), soit la plus forte densité au monde. Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
   },
 
   // Niveau 2 — Plans du week-end
@@ -571,6 +571,6 @@ export const gradedTexts: GradedText[] = [
       { term: "烤肉", romanization: "kǎoròu", reading: "ㄎㄠˇ ㄖㄡˋ", french: "barbecue, viande grillée", isNew: true },
     ],
     culturalNote:
-      "Le barbecue de la fête de la mi-automne (中秋烤肉) est une tradition typiquement taïwanaise qui date des années 1980, popularisée par une publicité pour de la sauce barbecue. Aujourd'hui, presque toutes les familles, entreprises et groupes d'amis font un barbecue en plein air pendant le 中秋節. C'est une occasion de se retrouver, bien plus que la simple contemplation de la lune !",
+      "Le barbecue de la fête de la mi-automne (中秋烤肉) est une tradition typiquement taïwanaise qui date des années 1980, popularisée par une publicité pour de la sauce barbecue. Aujourd'hui, presque toutes les familles, entreprises et groupes d'amis font un barbecue en plein air pendant le 中秋節. C'est une occasion de se retrouver, bien plus que de contempler la lune.",
   },
 ];

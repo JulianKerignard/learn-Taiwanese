@@ -134,12 +134,12 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est un PARADIS pour les végétariens. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture — environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les convenience stores proposent des bentos végétariens. MAIS attention : le végétarisme bouddhiste exclut aussi les « cinq pungents » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si tu dis 素食, on te servira sans viande NI ail NI oignon. Pour du végétarien « occidental » avec ail et oignon, précise : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
+            "Taïwan est un PARADIS pour les végétariens. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture — environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les supérettes proposent des bentos végétariens. MAIS attention : le végétarisme bouddhiste exclut aussi les « cinq pungents » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si tu dis 素食, on te servira sans viande NI ail NI oignon. Pour du végétarien « occidental » avec ail et oignon, précise : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
         },
         {
           type: "text",
           content:
-            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, pas de cinq pungents. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherche ces symboles sur les emballages dans les convenience stores.",
+            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, pas de cinq pungents. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherche ces symboles sur les emballages dans les supérettes.",
         },
         {
           type: "example",
@@ -485,7 +485,7 @@ export const unit12: CourseUnit = {
         "藥局 (pharmacie)",
         "醫院 (hôpital)",
         "診所 (clinique)",
-        "便利商店 (convenience store)",
+        "便利商店 (supérette)",
       ],
     },
     {

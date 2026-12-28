@@ -26,7 +26,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les billets taïwanais se déclinent en 5 coupures : 100 NT$ (rouge, le plus courant), 200 NT$ (vert, assez rare en circulation), 500 NT$ (marron), 1,000 NT$ (bleu, celui que les distributeurs te donneront le plus souvent), et 2,000 NT$ (violet, très rare — certains commerçants le refusent par peur des faux billets). Les pièces existent en 1, 5, 10 et 50 NT$. La pièce de 50 NT$ est dorée et légèrement plus grande — elle est très utile pour les machines à laver en laverie automatique et les distributeurs. Conseil pratique : quand tu retires de l'argent au distributeur, tu recevras généralement des billets de 1,000 NT$. Fais-les casser dans un convenience store en achetant quelque chose de petit — les petits commerçants et vendeurs de rue n'ont pas toujours la monnaie sur un billet de 1,000.",
+          "Les billets taïwanais se déclinent en 5 coupures : 100 NT$ (rouge, le plus courant), 200 NT$ (vert, assez rare en circulation), 500 NT$ (marron), 1,000 NT$ (bleu, celui que les distributeurs te donneront le plus souvent), et 2,000 NT$ (violet, très rare — certains commerçants le refusent par peur des faux billets). Les pièces existent en 1, 5, 10 et 50 NT$. La pièce de 50 NT$ est dorée et légèrement plus grande — elle est très utile pour les machines à laver en laverie automatique et les distributeurs. Conseil pratique : quand tu retires de l'argent au distributeur, tu recevras généralement des billets de 1,000 NT$. Fais-les casser dans une supérette en achetant quelque chose de petit — les petits commerçants et vendeurs de rue n'ont pas toujours la monnaie sur un billet de 1,000.",
       },
       {
         type: "example",
@@ -43,18 +43,18 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Les convenience stores, centre de l'univers",
+    title: "Les supérettes, centre de l'univers",
     type: "culture",
     content: [
       {
         type: "text",
         content:
-          "Si tu ne dois retenir qu'une seule chose sur la vie quotidienne à Taïwan, c'est celle-ci : les convenience stores (便利商店 biànlì shāngdiàn) sont le centre névralgique de la société taïwanaise. Avec plus de 13,000 établissements à travers l'île — dont environ 6,900 7-Eleven (Taïwan a la plus haute densité de 7-Eleven au monde) et 4,000 FamilyMart — tu n'es jamais à plus de quelques minutes à pied d'un conbini. Ils sont ouverts 24h/24, 7j/7, 365 jours par an, et proposent une gamme de services qui ferait pâlir n'importe quel commerce occidental.",
+          "Si tu ne dois retenir qu'une seule chose sur la vie quotidienne à Taïwan, c'est celle-ci : les supérettes (便利商店 biànlì shāngdiàn) sont le centre névralgique de la société taïwanaise. Avec plus de 13,000 établissements à travers l'île — dont environ 6,900 7-Eleven (Taïwan a la plus haute densité de 7-Eleven au monde) et 4,000 FamilyMart — tu n'es jamais à plus de quelques minutes à pied d'un conbini. Ils sont ouverts 24h/24, 7j/7, 365 jours par an, et proposent une gamme de services qui ferait pâlir n'importe quel commerce occidental.",
       },
       {
         type: "text",
         content:
-          "Ce que tu peux faire dans un convenience store taïwanais : manger (bentos 便當, onigiri, sandwichs, soupes — avec micro-ondes et eau chaude en libre-service), boire un bon café (City Café chez 7-Eleven, Let's Café chez FamilyMart — 45-65 NT$ pour un latte, qualité comparable à une chaîne de café classique), payer tes factures (électricité, eau, téléphone, Internet, amendes de circulation — il suffit de présenter le code-barres de la facture au comptoir), envoyer et recevoir des colis (超商取貨 chāoshāng qǔhuò — la livraison au convenience store est LE mode de livraison préféré des Taïwanais), imprimer et scanner des documents (les machines ibon chez 7-Eleven et FamiPort chez FamilyMart font tout), acheter des billets (concerts, matchs, trains, bus longue distance), recharger ton EasyCard, retirer de l'argent au distributeur intégré, et même collecter des points fidélité (集點 jídiǎn) pour obtenir des cadeaux gratuits.",
+          "Ce que tu peux faire dans une supérette taïwanaise : manger (bentos 便當, onigiri, sandwichs, soupes — avec micro-ondes et eau chaude en libre-service), boire un bon café (City Café chez 7-Eleven, Let's Café chez FamilyMart — 45-65 NT$ pour un latte, qualité comparable à une chaîne de café classique), payer tes factures (électricité, eau, téléphone, Internet, amendes de circulation — il suffit de présenter le code-barres de la facture au comptoir), envoyer et recevoir des colis (超商取貨 chāoshāng qǔhuò — la livraison à la supérette est LE mode de livraison préféré des Taïwanais), imprimer et scanner des documents (les machines ibon chez 7-Eleven et FamiPort chez FamilyMart font tout), acheter des billets (concerts, matchs, trains, bus longue distance), recharger ton EasyCard, retirer de l'argent au distributeur intégré, et même collecter des points fidélité (集點 jídiǎn) pour obtenir des cadeaux gratuits.",
       },
       {
         type: "example",
@@ -78,7 +78,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Les bentos (便當) des convenience stores taïwanais n'ont rien à voir avec ceux que tu connais peut-être en France. Ils sont préparés quotidiennement, variés (poulet, porc, poisson, végétarien), et coûtent entre 60 et 90 NT$. Le micro-ondes est en libre-service dans le magasin. C'est un repas complet, équilibré et bon marché — beaucoup de Taïwanais en mangent plusieurs fois par semaine.",
+          "Les bentos (便當) des supérettes taïwanaises n'ont rien à voir avec ceux que tu connais peut-être en France. Ils sont préparés quotidiennement, variés (poulet, porc, poisson, végétarien), et coûtent entre 60 et 90 NT$. Le micro-ondes est en libre-service dans le magasin. C'est un repas complet, équilibré et bon marché — beaucoup de Taïwanais en mangent plusieurs fois par semaine.",
       },
     ],
   },
@@ -89,7 +89,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le e-commerce est extrêmement développé à Taïwan, et les habitudes d'achat en ligne diffèrent sensiblement de celles en Europe. La plateforme dominante est 蝦皮 (xiāpí — Shopee), qui combine marketplace type Amazon et réseau social. On y trouve absolument tout : vêtements, électronique, produits de beauté, nourriture, articles ménagers. La spécificité taïwanaise : la livraison au convenience store (超商取貨 chāoshāng qǔhuò) est le mode de livraison favori. Tu commandes en ligne, choisis le 7-Eleven ou FamilyMart le plus proche de chez toi, et va récupérer ton colis quand ça t'arrange. Pas besoin d'être chez soi, pas de créneau de livraison raté, pas de problème de boîte aux lettres trop petite.",
+          "Le e-commerce est extrêmement développé à Taïwan, et les habitudes d'achat en ligne diffèrent sensiblement de celles en Europe. La plateforme dominante est 蝦皮 (xiāpí — Shopee), qui combine marketplace type Amazon et réseau social. On y trouve absolument tout : vêtements, électronique, produits de beauté, nourriture, articles ménagers. La spécificité taïwanaise : la livraison à la supérette (超商取貨 chāoshāng qǔhuò) est le mode de livraison favori. Tu commandes en ligne, choisis le 7-Eleven ou FamilyMart le plus proche de chez toi, et va récupérer ton colis quand ça t'arrange. Pas besoin d'être chez soi, pas de créneau de livraison raté, pas de problème de boîte aux lettres trop petite.",
       },
       {
         type: "text",
@@ -101,12 +101,12 @@ const sections: CourseSection[] = [
         content: "Vocabulaire du shopping en ligne",
         native: "我在蝦皮下單了，選超商取貨。",
         romanization: "Wǒ zài xiāpí xiàdān le, xuǎn chāoshāng qǔhuò.",
-        translation: "J'ai commandé sur Shopee, avec retrait au convenience store.",
+        translation: "J'ai commandé sur Shopee, avec retrait à la supérette.",
       },
       {
         type: "text",
         content:
-          "Le vocabulaire essentiel du shopping en ligne : 下單 (xiàdān — passer commande), 付款 (fùkuǎn — payer), 運費 (yùnfèi — frais de livraison), 免運 (miǎn yùn — livraison gratuite, le graal de tout acheteur taïwanais), 超商取貨 (chāoshāng qǔhuò — retrait au convenience store), 貨到付款 (huò dào fùkuǎn — paiement à la livraison). Sur Shopee, guette les événements promotionnels mensuels : le « double jour » (雙11, 雙12, etc.) offre des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant — 免運 est le mot magique à chercher.",
+          "Le vocabulaire essentiel du shopping en ligne : 下單 (xiàdān — passer commande), 付款 (fùkuǎn — payer), 運費 (yùnfèi — frais de livraison), 免運 (miǎn yùn — livraison gratuite, le graal de tout acheteur taïwanais), 超商取貨 (chāoshāng qǔhuò — retrait à la supérette), 貨到付款 (huò dào fùkuǎn — paiement à la livraison). Sur Shopee, guette les événements promotionnels mensuels : le « double jour » (雙11, 雙12, etc.) offre des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant — 免運 est le mot magique à chercher.",
       },
       {
         type: "tip",
@@ -122,7 +122,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La négociation (殺價 shājià, littéralement « tuer le prix ») fait partie de la culture commerciale taïwanaise, mais uniquement dans certains contextes précis. OÙ négocier : les marchés de nuit (夜市) pour les vêtements, accessoires et souvenirs, le quartier textile de 五分埔 (Wǔfēnpǔ) à Taipei — un labyrinthe de petites boutiques de vêtements en gros et au détail près de la gare de Songshan —, les marchés aux fleurs et aux plantes (花市), et les boutiques de souvenirs dans les zones touristiques. OÙ NE JAMAIS négocier : les supermarchés, les convenience stores, les grands magasins, les restaurants, les chaînes de magasins — partout où les prix sont affichés clairement, le prix est fixe et tenter de négocier serait très mal perçu.",
+          "La négociation (殺價 shājià, littéralement « tuer le prix ») fait partie de la culture commerciale taïwanaise, mais uniquement dans certains contextes précis. OÙ négocier : les marchés de nuit (夜市) pour les vêtements, accessoires et souvenirs, le quartier textile de 五分埔 (Wǔfēnpǔ) à Taipei — un labyrinthe de petites boutiques de vêtements en gros et au détail près de la gare de Songshan —, les marchés aux fleurs et aux plantes (花市), et les boutiques de souvenirs dans les zones touristiques. OÙ NE JAMAIS négocier : les supermarchés, les supérettes, les grands magasins, les restaurants, les chaînes de magasins — partout où les prix sont affichés clairement, le prix est fixe et tenter de négocier serait très mal perçu.",
       },
       {
         type: "example",
@@ -139,7 +139,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les promotions à Taïwan ont leur propre logique qu'il faut comprendre pour ne pas se tromper. Le système de remise 打折 (dǎzhé) fonctionne à l'INVERSE du français : 打八折 (dǎ bā zhé) signifie que tu PAIES 80% du prix, soit une réduction de 20%. 打七折 = tu paies 70% = -30%. 打五折 = tu paies 50% = -50%. Plus le chiffre est bas, plus la réduction est importante. C'est le piège classique des francophones qui pensent que 打八折 signifie 80% de réduction. Les autres promotions courantes : 買一送一 (mǎi yī sòng yī — un acheté, un offert, extrêmement populaire pour les boissons dans les conbini), 加一元多一件 (jiā yī yuán duō yī jiàn — +1 NT$ pour un article supplémentaire), et le système de 集點 (jídiǎn — points fidélité) dans les convenience stores, où l'on accumule des points à chaque achat pour obtenir des peluches, des ustensiles, ou d'autres objets promotionnels en édition limitée.",
+          "Les promotions à Taïwan ont leur propre logique qu'il faut comprendre pour ne pas se tromper. Le système de remise 打折 (dǎzhé) fonctionne à l'INVERSE du français : 打八折 (dǎ bā zhé) signifie que tu PAIES 80% du prix, soit une réduction de 20%. 打七折 = tu paies 70% = -30%. 打五折 = tu paies 50% = -50%. Plus le chiffre est bas, plus la réduction est importante. C'est le piège classique des francophones qui pensent que 打八折 signifie 80% de réduction. Les autres promotions courantes : 買一送一 (mǎi yī sòng yī — un acheté, un offert, extrêmement populaire pour les boissons dans les conbini), 加一元多一件 (jiā yī yuán duō yī jiàn — +1 NT$ pour un article supplémentaire), et le système de 集點 (jídiǎn — points fidélité) dans les supérettes, où l'on accumule des points à chaque achat pour obtenir des peluches, des ustensiles, ou d'autres objets promotionnels en édition limitée.",
       },
       {
         type: "example",
@@ -184,7 +184,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Si tu ne veux pas accumuler des montagnes de reçus papier, deux options : 1) Télécharge l'app 發票存摺 et configure les reçus électroniques (plus écologique et les numéros sont vérifiés automatiquement), ou 2) Donne tes reçus papier aux boîtes de collecte (發票捐贈箱) que tu trouveras dans tous les convenience stores — ils sont reversés à des associations caritatives qui les vérifient et collectent les gains. C'est un geste simple et courant à Taïwan.",
+          "Si tu ne veux pas accumuler des montagnes de reçus papier, deux options : 1) Télécharge l'app 發票存摺 et configure les reçus électroniques (plus écologique et les numéros sont vérifiés automatiquement), ou 2) Donne tes reçus papier aux boîtes de collecte (發票捐贈箱) que tu trouveras dans toutes les supérettes — ils sont reversés à des associations caritatives qui les vérifient et collectent les gains. C'est un geste simple et courant à Taïwan.",
       },
       {
         type: "example",
@@ -389,9 +389,9 @@ const shoppingLesson: Lesson = {
   ],
   culturalNotes: [
     "À Taïwan, les reçus (統一發票 tǒngyī fāpiào) servent aussi de billets de loterie ! Le gouvernement organise un tirage tous les deux mois. Garde tes reçus, tu pourrais gagner jusqu'à 10 millions de NT$.",
-    "Le marchandage est courant dans les marchés de nuit et les boutiques de souvenirs, mais PAS dans les magasins avec des prix affichés (supermarchés, malls, convenience stores).",
+    "Le marchandage est courant dans les marchés de nuit et les boutiques de souvenirs, mais PAS dans les magasins avec des prix affichés (supermarchés, malls, supérettes).",
     "Les sacs plastiques sont payants à Taïwan (environ 1-2 NT$). Apporte ton propre sac réutilisable.",
-    "Les convenience stores (7-Eleven, FamilyMart) sont partout à Taïwan (plus de 13 000 dans tout le pays). On peut y payer ses factures, recevoir des colis, imprimer, et bien sûr acheter de la nourriture 24h/24.",
+    "Les supérettes (7-Eleven, FamilyMart) sont partout à Taïwan (plus de 13 000 dans tout le pays). On peut y payer ses factures, recevoir des colis, imprimer, et bien sûr acheter de la nourriture 24h/24.",
   ],
   quiz: [
     {

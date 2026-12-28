@@ -66,7 +66,7 @@ export const unit11: CourseUnit = {
         {
           type: "tip",
           content:
-            "La 悠遊卡 (EasyCard) est ton meilleur investissement à Taïwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), tout convenience store (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que tu charges\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de convenience stores, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), convenience stores, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscris ton EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : garde toujours au moins 100 NT$ sur ta carte pour les urgences transport",
+            "La 悠遊卡 (EasyCard) est ton meilleur investissement à Taïwan. Voici le guide complet :\n- **Où l'acheter** : n'importe quelle station MRT (guichet ou distributeur), toute supérette (7-Eleven, FamilyMart), et même à l'aéroport\n- **Coût** : 100 NT$ pour la carte (non remboursable) + le montant que tu charges\n- **Où la recharger (加值)** : machines dans les stations MRT, comptoirs de supérettes, distributeurs automatiques. Montants : 100, 500, 1000 NT$\n- **Où l'utiliser** : MRT, bus, YouBike, taxis (certains), supérettes, supermarchés, distributeurs automatiques, parkings, machines à laver dans les laveries\n- **YouBike** : le vélo en libre-service de Taipei. Inscris ton EasyCard sur le site YouBike. 30 premières minutes : 5 NT$ (quasi gratuit). Stations PARTOUT dans Taipei.\n- **Astuce** : garde toujours au moins 100 NT$ sur ta carte pour les urgences transport",
         },
         {
           type: "text",
@@ -158,19 +158,19 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est LA carte indispensable à Taïwan. C'est une carte rechargeable sans contact qui fonctionne partout : MRT, bus, YouBike (vélos en libre-service), convenience stores, supermarchés, certains restaurants et même les distributeurs automatiques.",
+            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est LA carte indispensable à Taïwan. C'est une carte rechargeable sans contact qui fonctionne partout : MRT, bus, YouBike (vélos en libre-service), supérettes, supermarchés, certains restaurants et même les distributeurs automatiques.",
         },
         {
           type: "text",
           content:
-            "Tu peux acheter une 悠遊卡 dans n'importe quelle station de MRT ou convenience store pour 100 NT$ (non remboursable). Il existe des versions collector avec des designs mignons (personnages de dessins animés, Hello Kitty, etc.) qui sont très populaires.",
+            "Tu peux acheter une 悠遊卡 dans n'importe quelle station de MRT ou supérette pour 100 NT$ (non remboursable). Il existe des versions collector avec des designs mignons (personnages de dessins animés, Hello Kitty, etc.) qui sont très populaires.",
         },
         {
           type: "example",
           native: "我要加值",
           romanization: "wǒ yào jiāzhí",
           translation: "Je veux recharger (ma carte)",
-          content: "加值 (jiāzhí) = recharger. Tu peux recharger aux bornes du MRT ou au comptoir des convenience stores.",
+          content: "加值 (jiāzhí) = recharger. Tu peux recharger aux bornes du MRT ou au comptoir des supérettes.",
         },
         {
           type: "example",
@@ -242,7 +242,7 @@ export const unit11: CourseUnit = {
     "Les transports principaux : 捷運 (MRT), 公車 (bus), 計程車 (taxi jaune), 高鐵 (TGV).",
     "我要去 + lieu pour indiquer la destination. 坐 + transport pour préciser le moyen.",
     "轉 + ligne pour les correspondances. 到了 pour signaler l'arrivée.",
-    "La 悠遊卡 est indispensable : MRT, bus, YouBike, convenience stores. Se recharge avec 加值.",
+    "La 悠遊卡 est indispensable : MRT, bus, YouBike, supérettes. Se recharge avec 加值.",
   ],
 
   vocabulary: [
@@ -476,9 +476,9 @@ export const unit11: CourseUnit = {
       id: "unit-11-ex5",
       type: "comprehension",
       question: "Que peut-on faire avec une 悠遊卡 ?",
-      correctAnswer: "Payer le MRT, le bus, les convenience stores et le YouBike",
+      correctAnswer: "Payer le MRT, le bus, les supérettes et le YouBike",
       options: [
-        "Payer le MRT, le bus, les convenience stores et le YouBike",
+        "Payer le MRT, le bus, les supérettes et le YouBike",
         "Seulement prendre le MRT",
         "Seulement payer dans les magasins",
         "Prendre l'avion et le TGV",

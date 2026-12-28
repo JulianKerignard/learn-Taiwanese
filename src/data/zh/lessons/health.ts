@@ -233,7 +233,7 @@ const healthLesson: Lesson = {
       example: {
         sentence: "藥局在便利商店旁邊。",
         romanization: "Yàojú zài biànlì shāngdiàn pángbiān.",
-        translation: "La pharmacie est à côté du convenience store.",
+        translation: "La pharmacie est à côté de la supérette.",
       },
     },
     {

@@ -192,12 +192,12 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex4",
       type: "listen",
       question: "Écoute et choisis la bonne traduction de : 我先去超商買東西，然後回家做飯。",
-      correctAnswer: "Je vais d'abord au convenience store acheter des choses, puis je rentre cuisiner.",
+      correctAnswer: "Je vais d'abord à la supérette acheter des choses, puis je rentre cuisiner.",
       options: [
-        "Je vais d'abord au convenience store acheter des choses, puis je rentre cuisiner.",
+        "Je vais d'abord à la supérette acheter des choses, puis je rentre cuisiner.",
         "Je vais d'abord à l'école, puis je rentre à la maison.",
-        "Je vais d'abord au restaurant, puis je vais au convenience store.",
-        "Je rentre d'abord à la maison, puis je vais au convenience store.",
+        "Je vais d'abord au restaurant, puis je vais à la supérette.",
+        "Je rentre d'abord à la maison, puis je vais à la supérette.",
       ],
     },
 

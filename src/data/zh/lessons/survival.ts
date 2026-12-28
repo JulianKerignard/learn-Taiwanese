@@ -78,7 +78,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "ACHETER — Au marché ou dans un convenience store, les échanges sont rapides et formulaiques. Pour dire « je veux ceci » en pointant du doigt : 我要這個 (wǒ yào zhè ge). Pour demander le prix : 多少錢？(duōshǎo qián?). Pour demander un sac : 有袋子嗎？(yǒu dàizi ma?). Pour dire « c'est trop cher » (utile au marché, jamais dans un magasin avec prix fixes) : 太貴了 (tài guì le). Pour négocier gentiment : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? — peut-on avoir un petit rabais ?). Et pour conclure : 好，我要 (hǎo, wǒ yào — ok, je le prends).",
+          "ACHETER — Au marché ou dans une supérette, les échanges sont rapides et formulaiques. Pour dire « je veux ceci » en pointant du doigt : 我要這個 (wǒ yào zhè ge). Pour demander le prix : 多少錢？(duōshǎo qián?). Pour demander un sac : 有袋子嗎？(yǒu dàizi ma?). Pour dire « c'est trop cher » (utile au marché, jamais dans un magasin avec prix fixes) : 太貴了 (tài guì le). Pour négocier gentiment : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? — peut-on avoir un petit rabais ?). Et pour conclure : 好，我要 (hǎo, wǒ yào — ok, je le prends).",
       },
       {
         type: "example",
@@ -163,7 +163,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux du MRT de Taipei sont un cours de chinois à eux seuls. 月台 (yuètái, quai) — littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) — quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) — la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les convenience stores, et même certains taxis. 儲值 (chǔzhí, recharger) — tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT de Taipei est l'un des meilleurs du monde : propre, ponctuel, climatisé, bon marché. Maîtrise son vocabulaire et tu maîtrises la ville.",
+          "Les panneaux du MRT de Taipei sont un cours de chinois à eux seuls. 月台 (yuètái, quai) — littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) — quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) — la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les supérettes, et même certains taxis. 儲值 (chǔzhí, recharger) — tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT de Taipei est l'un des meilleurs du monde : propre, ponctuel, climatisé, bon marché. Maîtrise son vocabulaire et tu maîtrises la ville.",
       },
       {
         type: "example",
@@ -176,7 +176,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux des magasins et restaurants : 營業中 (yíngyè zhōng, ouvert — littéralement « en cours d'activité commerciale »), 休息中 (xiūxí zhōng, fermé/en pause — littéralement « en repos »). 打折 (dǎzhé, soldes/réduction) et 特價 (tèjià, prix spécial) sont les mots magiques pour les bonnes affaires. 買一送一 (mǎi yī sòng yī, « achetez-en un, recevez-en un gratuit ») — une promotion très courante dans les convenience stores taïwanais. 7-11 (prononcé « seven-eleven ») et 全家 (Quánjiā, FamilyMart) sont les deux principales chaînes de convenience stores — il y en a littéralement à chaque coin de rue.",
+          "Les panneaux des magasins et restaurants : 營業中 (yíngyè zhōng, ouvert — littéralement « en cours d'activité commerciale »), 休息中 (xiūxí zhōng, fermé/en pause — littéralement « en repos »). 打折 (dǎzhé, soldes/réduction) et 特價 (tèjià, prix spécial) sont les mots magiques pour les bonnes affaires. 買一送一 (mǎi yī sòng yī, « achetez-en un, recevez-en un gratuit ») — une promotion très courante dans les supérettes taïwanaises. 7-11 (prononcé « seven-eleven ») et 全家 (Quánjiā, FamilyMart) sont les deux principales chaînes de supérettes — il y en a littéralement à chaque coin de rue.",
       },
       {
         type: "example",

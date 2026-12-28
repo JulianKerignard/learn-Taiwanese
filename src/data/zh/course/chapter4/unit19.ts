@@ -149,7 +149,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "LINE Pay est un système de paiement mobile intégré à LINE. On peut payer au convenience store, au restaurant, et même partager les additions entre amis. 我LINE Pay給你 (wǒ LINE Pay gěi nǐ, je te LINE Pay) = je te transfère l'argent par LINE Pay.",
+            "LINE Pay est un système de paiement mobile intégré à LINE. On peut payer à la supérette, au restaurant, et même partager les additions entre amis. 我LINE Pay給你 (wǒ LINE Pay gěi nǐ, je te LINE Pay) = je te transfère l'argent par LINE Pay.",
         },
         {
           type: "text",
