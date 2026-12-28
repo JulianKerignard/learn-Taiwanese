@@ -58,8 +58,8 @@
   --radius-lg: 4px;
 
   /* --font-archivo is injected by next/font in the root layout. French comes
-     first; the characters fall through to the edition's face, whose rules only
-     the pages of that edition load (src/fonts/EditionFont.tsx). */
+     first; the characters fall through to the edition's face
+     (scripts/generate-fonts.mjs). */
   --font-sans: var(--font-archivo), var(--font-pen), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
     "Helvetica Neue", Arial, sans-serif;
   --font-cjk: var(--font-pen), sans-serif;
@@ -90,7 +90,7 @@
 
   :root,
   [data-lang="zh"] {
-    --font-pen: "Iansui", "Iansui Fallback", "PingFang TC", "Microsoft JhengHei";
+    --font-pen: "Iansui", "PingFang TC", "Microsoft JhengHei";
     --pen-weight: 400;
     /* Thin beside Klee One, and the browser's own emboldening clogs 麼 and 學:
        its outline is thickened by a hair instead. */
@@ -98,7 +98,7 @@
   }
 
   [data-lang="ja"] {
-    --font-pen: "Klee One", "Klee One Fallback", "Hiragino Sans", "Yu Gothic", Meiryo;
+    --font-pen: "Klee One", "Hiragino Sans", "Yu Gothic", Meiryo;
     --pen-weight: 600;
     --pen-stroke: 0;
   }

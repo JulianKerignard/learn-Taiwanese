@@ -57,6 +57,7 @@ const {
   render: renderDictionary,
   OUTPUT: DICTIONARY_FILE,
 } = await import("./generate-dictionary.mjs");
+const { characterGroups, drawnCharacters } = await import("./generate-fonts.mjs");
 const { splitListening } = await import("../src/lib/utils.ts");
 const readGeneratedFile = readFileSync;
 
@@ -945,6 +946,16 @@ if (kanjiCourse && kanjiLib) {
   kanjiSummary =
     `Kanji : ${kanji.length} entrées, ${kanjiLessons.length} leçons dérivées, ` +
     `${readingsChecked} lectures de mots vérifiées`;
+}
+
+// ── Every character is drawn in the edition's hand ────────────────────
+
+{
+  const drawn = await drawnCharacters(LANG);
+  const missing = [...new Set((await characterGroups(LANG)).flat())].filter((c) => !drawn.has(c));
+  if (missing.length > 0) {
+    warn("polices", `${missing.length} caractère(s) hors de la police du site, à ajouter avec npm run generate-fonts : ${missing.join("")}`);
+  }
 }
 
 // ── Report ────────────────────────────────────────────────────────────

@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { LANGUAGES } from "@/lib/language";
+import "../fonts/iansui.css";
+import "../fonts/klee-one.css";
 import "./globals.css";
 
 /**
@@ -16,7 +18,7 @@ import "./globals.css";
  *
  * To regenerate: fetch fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&text=<characters>,
  * then fontTools' `varLib.instancer <file> wdth=84:100 wght=400:800`.
- * The characters' faces are per edition: see src/fonts/EditionFont.tsx.
+ * The characters' faces, one per edition, come from scripts/generate-fonts.mjs.
  */
 const archivo = localFont({
   src: "../fonts/archivo.woff2",
