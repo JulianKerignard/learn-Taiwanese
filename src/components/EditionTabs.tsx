@@ -66,7 +66,7 @@ export default function EditionTabs({ lang }: { lang: LanguageSegment }) {
             data-edition={edition.code}
             aria-current={active ? "true" : undefined}
             className={cn(
-              "flex min-h-11 items-center gap-1.5 rounded-t-md px-3 text-sm font-semibold transition-colors",
+              "flex min-h-11 items-center gap-1.5 rounded-t-md px-3 text-sm font-semibold transition-colors max-[359px]:gap-1 max-[359px]:px-2",
               active ? "bg-spot text-white" : "text-soft hover:bg-wash hover:text-spot-ink"
             )}
           >

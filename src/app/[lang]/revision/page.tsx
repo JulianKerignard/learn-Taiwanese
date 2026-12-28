@@ -7,7 +7,7 @@ export function generateStaticParams() {
   return LANGUAGE_SEGMENTS.map((lang) => ({ lang }));
 }
 
-export const metadata = { title: "Révision" };
+export const metadata = { title: "Réviser" };
 
 export default async function RevisionPage({
   params,
