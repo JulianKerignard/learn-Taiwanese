@@ -1,18 +1,18 @@
 "use client";
 
-import { useEffect, type RefObject } from "react";
+import { Fragment, useEffect, type RefObject } from "react";
 import AudioButton from "@/components/AudioButton";
 import { Choice, Choices } from "@/components/Choices";
 import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
 import { cn } from "@/lib/cn";
-import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
+import { LANGUAGES, langHref, levelName, type LanguageConfig, type LanguageSegment } from "@/lib/language";
 import { formatClock } from "@/lib/utils";
 import type { MockTest } from "@/types/test";
 import AnswerSheet from "./AnswerSheet";
 import Passage from "./Passage";
-import { isContent, print, sectionName } from "./print";
+import { breaks, isContent, print, sectionName, typeset } from "./print";
 import type { Attempt } from "./useMockTest";
 
 /** The test under way: one question at a time, the clock, the answer sheet. Nothing is corrected here. */
@@ -31,18 +31,26 @@ export default function TestPaper({
   const { contentLang } = language;
   const { questions, currentIndex, answers, timeRemaining, sheetOpen, goTo, openSheet } = attempt;
   const current = questions[currentIndex];
-  const last = currentIndex === questions.length - 1;
 
   // The digits pick an answer; the arrows turn the page.
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (!step || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || !questions[currentIndex + step]) return;
+      if (
+        !step ||
+        sheetOpen ||
+        event.ctrlKey ||
+        event.metaKey ||
+        event.altKey ||
+        event.shiftKey ||
+        !questions[currentIndex + step]
+      )
+        return;
       goTo(currentIndex + step);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [currentIndex, goTo, questions]);
+  }, [currentIndex, goTo, questions, sheetOpen]);
 
   return (
     <>
@@ -54,11 +62,17 @@ export default function TestPaper({
           aside={
             <div className="flex shrink-0 items-center gap-6">
               {!sheetOpen && (
-                <button type="button" onClick={openSheet} className="tap-target cursor-pointer font-semibold underline decoration-1 underline-offset-4 hover:decoration-2 max-lg:hidden">
+                <button
+                  type="button"
+                  onClick={openSheet}
+                  className="tap-target cursor-pointer font-semibold underline decoration-1 underline-offset-4 hover:decoration-2 max-lg:hidden"
+                >
                   Rendre la copie
                 </button>
               )}
-              <p className={cn("rounded-sm text-lg font-bold tabular-nums", timeRemaining <= 300 && "bg-white px-2 text-spot-ink")}>
+              <p
+                className={cn("rounded-sm text-lg font-bold tabular-nums", timeRemaining <= 300 && "bg-white px-2 text-spot-ink")}
+              >
                 <span className="sr-only">Temps restant : </span>
                 {formatClock(timeRemaining)}
               </p>
@@ -75,11 +89,7 @@ export default function TestPaper({
 
       {/* Announced twice, not every second */}
       <p role="status" className="sr-only">
-        {timeRemaining <= 60
-          ? "Il reste moins d’une minute"
-          : timeRemaining <= 300
-            ? "Il reste moins de cinq minutes"
-            : ""}
+        {timeRemaining <= 60 ? "Il reste moins d’une minute" : timeRemaining <= 300 ? "Il reste moins de cinq minutes" : ""}
       </p>
 
       <div ref={rootRef} tabIndex={-1} className="page focus-visible:outline-none max-md:pt-5 max-md:pb-32">
@@ -87,34 +97,14 @@ export default function TestPaper({
           <HandIn test={test} attempt={attempt} />
         ) : (
           <>
-            <p role="status" className="mb-4 text-sm text-soft">
+            {/* On a wide screen, the strip already says where this is. */}
+            <p role="status" className="mb-4 text-sm text-soft lg:sr-only">
               <span className="sr-only">
                 Question {currentIndex + 1} sur {questions.length},{" "}
               </span>
               {sectionName(test.sections.find((section) => section.exercises.includes(current))!)}
             </p>
-            <PaperQuestion key={current.id} language={language} attempt={attempt} />
-            <Thumb className="md:mt-10">
-              <div className="flex gap-2.5 md:justify-end">
-                <button
-                  type="button"
-                  onClick={() => goTo(currentIndex - 1)}
-                  disabled={currentIndex === 0}
-                  className="btn-secondary max-md:px-3.5"
-                >
-                  <svg viewBox="0 0 24 24" className="size-5 md:hidden" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d="M14.5 5 7.5 12l7 7" />
-                  </svg>
-                  <span className="max-md:sr-only">Précédente</span>
-                </button>
-                <button type="button" onClick={openSheet} className="btn-secondary px-3 tabular-nums max-md:flex-1 lg:hidden">
-                  Réponses {answers.size}/{questions.length}
-                </button>
-                <button type="button" onClick={() => (last ? openSheet() : goTo(currentIndex + 1))} className="btn-primary min-w-32">
-                  {last ? "Terminer" : "Suivante"}
-                </button>
-              </div>
-            </Thumb>
+            <PaperQuestion language={language} attempt={attempt} />
           </>
         )}
       </div>
@@ -122,7 +112,7 @@ export default function TestPaper({
   );
 }
 
-function PaperQuestion({ language, attempt }: { language: (typeof LANGUAGES)[LanguageSegment]; attempt: Attempt }) {
+function PaperQuestion({ language, attempt }: { language: LanguageConfig; attempt: Attempt }) {
   const { questions, currentIndex, answers, shownOptions, answer } = attempt;
   const current = questions[currentIndex];
   const printed = print(current);
@@ -132,48 +122,127 @@ function PaperQuestion({ language, attempt }: { language: (typeof LANGUAGES)[Lan
     <Question
       title={
         <span className="flex gap-3">
-          <span className="-mt-0.5 grid h-8 min-w-8 shrink-0 place-items-center border border-spot px-1 text-base text-spot tabular-nums">
-            {currentIndex + 1}
-          </span>
+          <span className="shrink-0 text-spot tabular-nums">{currentIndex + 1}</span>
           <span className="min-w-0">
-            <Mixed>{printed.ask}</Mixed>
+            <Mixed>{typeset(printed.ask)}</Mixed>
           </span>
         </span>
       }
       answer={
-        <Choices>
-          {(shownOptions.get(current.id) ?? []).map((option, i) => (
-            <Choice
-              key={option}
-              digit={i + 1}
-              state={given === option ? "picked" : "idle"}
-              lang={isContent(language, option) ? language.contentLang : undefined}
-              onClick={() => answer(option)}
-            >
-              {option}
-            </Choice>
-          ))}
-        </Choices>
+        <>
+          <Choices>
+            {(shownOptions.get(current.id) ?? []).map((option, i) => (
+              <Choice key={option} state={given === option ? "picked" : "idle"} onClick={() => answer(option)}>
+                <Option number={i + 1} picked={given === option} language={language}>
+                  {option}
+                </Option>
+              </Choice>
+            ))}
+          </Choices>
+          <TurnPage attempt={attempt} />
+        </>
       }
     >
-      {current.type === "listen" ? (
-        <AudioButton
-          text={current.question}
-          size="lg"
-          className="size-28 bg-spot text-white ring-0 hover:bg-spot-ink md:size-36 [&_svg]:size-14"
-        />
-      ) : (
-        <Passage printed={printed} answer={current.type === "fill-blank" ? given : undefined} language={language} />
-      )}
-      {printed.hint && (
-        <details>
-          <summary className="link tap-target w-fit list-none [&::-webkit-details-marker]:hidden">Voir l’indice</summary>
-          <p className="mt-2 max-w-[62ch]">
-            <Mixed>{printed.hint}</Mixed>
-          </p>
-        </details>
-      )}
+      {/* Keyed: neither a sound being played nor an open hint goes on to the next question. */}
+      <Fragment key={current.id}>
+        {current.type === "listen" ? (
+          <AudioButton
+            text={current.question}
+            size="lg"
+            className="size-28 bg-spot text-white ring-0 hover:bg-spot-ink md:size-36 [&_svg]:size-14"
+          />
+        ) : (
+          <Passage printed={printed} answer={current.type === "fill-blank" ? given : undefined} language={language} />
+        )}
+        {printed.hint && (
+          <details>
+            <summary className="link tap-target w-fit list-none [&::-webkit-details-marker]:hidden">Voir l’indice</summary>
+            <p className="mt-2 max-w-[62ch]">
+              <Mixed>{typeset(printed.hint)}</Mixed>
+            </p>
+          </details>
+        )}
+      </Fragment>
     </Question>
+  );
+}
+
+/** An answer and its square, filled in with the pen as on the answer sheet of an exam. */
+function Option({
+  number,
+  picked,
+  language,
+  children,
+}: {
+  number: number;
+  picked: boolean;
+  language: LanguageConfig;
+  children: string;
+}) {
+  const content = isContent(language, children);
+  return (
+    <span className="flex items-center gap-4">
+      <span
+        aria-hidden="true"
+        className={cn(
+          "grid size-8 shrink-0 place-items-center border-[1.5px] tabular-nums transition-colors",
+          picked ? "border-spot bg-spot text-white" : "border-soft/50 font-normal text-soft"
+        )}
+      >
+        {number}
+      </span>
+      <span
+        lang={content ? language.contentLang : undefined}
+        className={cn("min-w-0", content && "chinese text-xl", breaks(children))}
+      >
+        {typeset(children)}
+      </span>
+    </span>
+  );
+}
+
+/** Under the answers rather than under the text, so that "Suivante" stays put from one question to the next. */
+function TurnPage({ attempt: { questions, currentIndex, answers, goTo, openSheet } }: { attempt: Attempt }) {
+  const last = currentIndex === questions.length - 1;
+  return (
+    <Thumb>
+      <div className="flex gap-2 md:justify-end md:gap-2.5">
+        <button
+          type="button"
+          onClick={() => goTo(currentIndex - 1)}
+          disabled={currentIndex === 0}
+          className="btn-secondary max-md:px-3.5"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            className="size-5 md:hidden"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.6"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M14.5 5 7.5 12l7 7" />
+          </svg>
+          <span className="max-md:sr-only">Précédente</span>
+        </button>
+        <button
+          type="button"
+          onClick={openSheet}
+          className="btn-secondary px-2 whitespace-nowrap tabular-nums max-md:flex-1 max-md:text-sm md:px-5 lg:hidden"
+        >
+          Réponses {answers.size} / {questions.length}
+        </button>
+        <button
+          type="button"
+          onClick={() => (last ? openSheet() : goTo(currentIndex + 1))}
+          className="btn-primary min-w-28 md:min-w-32"
+        >
+          {last ? "Terminer" : "Suivante"}
+        </button>
+      </div>
+    </Thumb>
   );
 }
 
@@ -208,7 +277,8 @@ function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
           ) : (
             <>
               <button type="button" autoFocus onClick={() => goTo(firstEmpty)} className="btn-primary max-md:px-2">
-                Répondre à la {firstEmpty + 1}
+                Répondre à la <span className="max-md:hidden">question </span>
+                {firstEmpty + 1}
               </button>
               <button type="button" onClick={handleSubmit} className="btn-secondary max-md:px-2">
                 Rendre ainsi

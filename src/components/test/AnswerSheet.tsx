@@ -23,6 +23,8 @@ export default function AnswerSheet({
   variant: "head" | "page";
 }) {
   const head = variant === "head";
+  // The strip comes before the question, which is the page's first heading after the title.
+  const Name = head ? "p" : "h3";
   const columns = test.sections.map((section) => (head ? Math.ceil(section.exercises.length / 2) : 7));
   const width = columns.reduce((sum, count) => sum + count, 0);
   const starts = test.sections.map((_, i) => test.sections.slice(0, i).reduce((sum, s) => sum + s.exercises.length, 0));
@@ -31,11 +33,21 @@ export default function AnswerSheet({
     <nav aria-label="Feuille de réponses" className={cn(head && "[container-type:inline-size]")}>
       <div
         className={head ? "flex gap-8" : "grid gap-x-12 gap-y-8 md:grid-cols-2 lg:grid-cols-3"}
-        style={{ "--cell": head ? `min(1.75rem, (100cqw - ${test.sections.length - 1} * 2rem) / ${width})` : "auto" } as CSSProperties}
+        style={
+          { "--cell": head ? `min(1.75rem, (100cqw - ${test.sections.length - 1} * 2rem) / ${width})` : "auto" } as CSSProperties
+        }
       >
         {test.sections.map((section, s) => (
           <section key={section.id}>
-            <h3 className={cn("mb-1.5 [font-stretch:100%]", head ? "text-sm font-semibold" : "text-base")}>{sectionName(section)}</h3>
+            <Name
+              className={cn(
+                "mb-1.5 [font-stretch:100%]",
+                head ? "text-sm" : "text-base",
+                head && (current >= starts[s] && current < starts[s] + section.exercises.length ? "font-bold" : "text-white/85")
+              )}
+            >
+              {sectionName(section)}
+            </Name>
             <ul
               className={cn("grid border-t border-l", head ? "w-fit border-white/45" : "max-w-96 border-rule")}
               style={{ gridTemplateColumns: `repeat(${columns[s]}, ${head ? "var(--cell)" : "1fr"})` }}
@@ -44,7 +56,10 @@ export default function AnswerSheet({
                 const index = starts[s] + i;
                 const answered = answers.has(exercise.id);
                 return (
-                  <li key={exercise.id} className={cn("aspect-square border-r border-b", head ? "border-white/45" : "border-rule")}>
+                  <li
+                    key={exercise.id}
+                    className={cn("aspect-square border-r border-b", head ? "border-white/45" : "border-rule")}
+                  >
                     <button
                       type="button"
                       onClick={() => onGo(index)}

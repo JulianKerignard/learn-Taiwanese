@@ -19,7 +19,10 @@ export default function PassSeal({
     <span
       aria-hidden="true"
       lang={lang}
-      className={cn("chinese flex w-fit flex-col rounded-md border-[0.06em] border-pen px-[0.16em] py-[0.12em] leading-[1.08] text-pen", className)}
+      className={cn(
+        "chinese flex w-fit flex-col rounded-md border-[0.06em] border-pen px-[0.16em] py-[0.12em] leading-[1.08] text-pen",
+        className
+      )}
       style={
         {
           "--tilt": "-7deg",

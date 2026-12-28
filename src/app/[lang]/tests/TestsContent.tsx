@@ -11,10 +11,7 @@ import { formatClock } from "@/lib/utils";
 import type { MockTest, TestResult } from "@/types/test";
 
 /** A test without its questions, which weigh 34 KB for the Japanese N5 alone: see ./page.tsx. */
-export type TestSummary = Pick<
-  MockTest,
-  "id" | "level" | "titleNative" | "totalQuestions" | "timeLimitMinutes" | "passingScore"
->;
+export type TestSummary = Pick<MockTest, "id" | "level" | "titleNative" | "totalQuestions" | "timeLimitMinutes" | "passingScore">;
 
 interface Attempts {
   best: TestResult | null;
@@ -92,12 +89,18 @@ function Test({
             <span className="mt-[3cqw] -ml-[3.5cqw] block text-[64cqw] leading-[0.8] text-spot">{name.split(" ")[1]}</span>
           </h2>
           {/* keep-all: it breaks at its spaces, not inside 模擬試験. */}
-          <p className="chinese mt-auto max-w-[8em] text-[max(0.8125rem,8cqw)] leading-snug [word-break:keep-all]" lang={language.contentLang}>
+          <p
+            className="chinese mt-auto max-w-[8em] text-[max(0.8125rem,8cqw)] leading-snug [word-break:keep-all]"
+            lang={language.contentLang}
+          >
             {test.titleNative}
           </p>
         </div>
         {best && (
-          <span aria-hidden="true" className="chinese absolute top-[7cqw] right-[8cqw] -rotate-3 text-[15cqw] leading-none text-pen">
+          <span
+            aria-hidden="true"
+            className="chinese absolute top-[7cqw] right-[8cqw] -rotate-3 text-[15cqw] leading-none text-pen"
+          >
             {best.percentage} %
           </span>
         )}

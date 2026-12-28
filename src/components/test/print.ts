@@ -8,6 +8,8 @@ import type { TestSection } from "@/types/test";
 export interface Printed {
   /** What is asked, or what to do. */
   ask: string;
+  /** `ask` is what to do, the same for every question of its kind: the corrected copy leaves it out. */
+  routine?: boolean;
   /** What it is asked about: a word, a sentence, a text, a timetable. */
   passage?: string;
   /** The pieces of a sentence to put back in order. */
@@ -24,16 +26,18 @@ export function print({ type, question, hint }: Exercise): Printed {
   switch (type) {
     case "listen":
       // In French, the hint is the question; in pinyin, it spells out what is heard.
-      return hint && /^\p{Lu}/u.test(hint) ? { ask: hint } : { ask: "Écoute, puis choisis la bonne réponse.", hint };
+      return hint && /^\p{Lu}/u.test(hint)
+        ? { ask: hint }
+        : { ask: "Écoute, puis choisis la bonne réponse.", routine: true, hint };
     case "translate":
-      return { ask: "Choisis la bonne traduction.", passage: question, hint };
+      return { ask: "Choisis la bonne traduction.", routine: true, passage: question, hint };
     case "reorder":
-      return { ask: "Remets ces éléments dans l’ordre.", pieces: question.split("\n").at(-1)!.split(" / "), hint };
+      return { ask: "Remets ces éléments dans l’ordre.", routine: true, pieces: question.split("\n").at(-1)!.split(" / "), hint };
   }
   // The last dash: a text can hold others.
   const dash = question.lastIndexOf("\n— ");
-  const [text, ask = "Complète la phrase."] =
-    dash > 0 ? [question.slice(0, dash), question.slice(dash + 3)] : question.split("\n\n");
+  const [text, ask] = dash > 0 ? [question.slice(0, dash), question.slice(dash + 3)] : question.split("\n\n");
+  if (!ask) return { ask: "Complète la phrase.", routine: true, passage: unquote(text), hint };
   return { ask, passage: underline(unquote(text), ask), hint };
 }
 
@@ -52,6 +56,12 @@ function underline(text: string, ask: string): string {
  */
 export const isContent = (language: LanguageConfig, value: string): boolean =>
   language.code === "ja" ? hasJapanese(value) : hasChinese(value);
+
+/** The corpus puts plain spaces before French punctuation: a "?" would start a line of its own. */
+export const typeset = (text: string) => text.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0");
+
+/** Beginners' Japanese is written with a space between words: a line breaks there, not inside one. */
+export const breaks = (text: string) => text.includes(" ") && "wrap-break-word [word-break:keep-all]";
 
 /** "Écoute (聽力)": the Chinese name has its own field, `titleNative`. */
 export const sectionName = ({ title }: Pick<TestSection, "title">): string => title.replace(/ \(.+\)$/, "");

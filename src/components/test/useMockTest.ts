@@ -55,17 +55,13 @@ export function useMockTest(test: MockTest) {
     const timeUsed = Math.min(totalTime, Math.round((clock() - startedAt.current) / 1000));
 
     const sectionResults: TestSectionResult[] = test.sections.map((section) => {
-      const correct = section.exercises.filter(
-        (ex) => currentAnswers.get(ex.id) === ex.correctAnswer
-      ).length;
+      const correct = section.exercises.filter((ex) => currentAnswers.get(ex.id) === ex.correctAnswer).length;
       return {
         sectionId: section.id,
         sectionTitle: section.title,
         correct,
         total: section.exercises.length,
-        percentage: section.exercises.length > 0
-          ? Math.round((correct / section.exercises.length) * 100)
-          : 0,
+        percentage: section.exercises.length > 0 ? Math.round((correct / section.exercises.length) * 100) : 0,
       };
     });
 

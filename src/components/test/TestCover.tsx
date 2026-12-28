@@ -37,21 +37,28 @@ export default function TestCover({
   return (
     <>
       <PageHead lang={lang} title={levelName(language, test.level)} above="Test blanc" sign="tests" />
-      <div ref={rootRef} tabIndex={-1} className="page grid gap-x-16 gap-y-10 focus-visible:outline-none max-md:pb-40 md:grid-cols-2">
+      <div
+        ref={rootRef}
+        tabIndex={-1}
+        className="page grid gap-x-16 gap-y-10 focus-visible:outline-none max-md:pb-40 md:grid-cols-2"
+      >
         <dl className="ruled self-start">
           {test.sections.map((section) => (
             <div key={section.id} className="flex items-baseline justify-between gap-6 py-3.5">
-              <dt className="font-semibold">
+              <dt>
                 {sectionName(section)}{" "}
-                <span lang={language.contentLang} className="chinese ml-1 text-soft">
+                <span lang={language.contentLang} className="chinese text-soft max-md:block md:ml-2">
                   {section.titleNative}
                 </span>
               </dt>
-              <dd className="shrink-0 tabular-nums">{section.exercises.length} questions</dd>
+              <dd className="shrink-0 font-bold tabular-nums">{section.exercises.length} questions</dd>
             </div>
           ))}
           <Fact label="Durée" value={`${test.timeLimitMinutes} min`} />
-          <Fact label="Note de passage" value={`${Math.round(test.passingScore * 100)} %, soit ${passingCount(test)} sur ${test.totalQuestions}`} />
+          <Fact
+            label="Note de passage"
+            value={`${Math.round(test.passingScore * 100)} %, soit ${passingCount(test)} sur ${test.totalQuestions}`}
+          />
           {best && <Fact label="Ton meilleur résultat" value={`${best.percentage} %`} />}
         </dl>
 
@@ -68,8 +75,8 @@ export default function TestCover({
             {draft ? (
               <div className="flex flex-col gap-3">
                 <p>
-                  <strong>Épreuve en pause.</strong> {answered} {answered > 1 ? "réponses" : "réponse"} sur {test.totalQuestions}, il reste{" "}
-                  {formatClock(draft.timeRemaining)}.
+                  <strong>Épreuve en pause.</strong> {answered} {answered > 1 ? "réponses" : "réponse"} sur {test.totalQuestions},
+                  il reste {formatClock(draft.timeRemaining)}.
                 </p>
                 <div className="flex flex-wrap gap-2.5 max-md:*:flex-1">
                   <button type="button" onClick={() => startTest(draft)} className="btn-primary">
