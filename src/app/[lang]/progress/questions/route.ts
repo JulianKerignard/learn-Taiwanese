@@ -1,5 +1,4 @@
 import { courseData } from "@/data/server";
-import { unbroken } from "@/lib/french";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
 import { splitListening } from "@/lib/utils";
 
@@ -39,11 +38,11 @@ export async function GET(_request: Request, { params }: { params: Promise<{ lan
   const index: QuestionIndex = {};
   for (const unit of allUnits) {
     for (const { type, question, correctAnswer } of unit.exercises) {
-      const asked: AskedQuestion = { unitId: unit.id, question: unbroken(question.replace(INSTRUCTION, "")) };
+      const asked: AskedQuestion = { unitId: unit.id, question: question.replace(INSTRUCTION, "") };
       if (type === "listen") {
         const { spoken, prompt } = splitListening(question);
         asked.heard = spoken;
-        asked.question = unbroken(prompt ?? "");
+        asked.question = prompt ?? "";
       }
       (index[correctAnswer] ??= []).push(asked);
     }

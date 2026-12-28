@@ -7,7 +7,7 @@ import Mixed from "@/components/Mixed";
 import { useContentLang } from "@/components/ContentLanguage";
 import { unitPosition } from "@/data/meta";
 import { cn } from "@/lib/cn";
-import { count, unbroken } from "@/lib/french";
+import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import type { SM2Card } from "@/types";
@@ -132,7 +132,11 @@ function Corrected({ answer, asked, meaning }: { answer: string; asked?: AskedQu
           </span>
           <Mixed>{end}</Mixed>
         </p>
-        {translation && <p className="text-soft">{translation.replace(/^\(([^()]*)\)$/, "$1")}</p>}
+        {translation && (
+          <p className="text-soft">
+            <Mixed>{translation.replace(/^\(([^()]*)\)$/, "$1")}</Mixed>
+          </p>
+        )}
       </div>
     );
   }
@@ -154,7 +158,7 @@ function Corrected({ answer, asked, meaning }: { answer: string; asked?: AskedQu
       )}
       <p className="flex items-center gap-2 text-pen">
         <span lang={inHand ? contentLang : undefined} className={inHand ? "chinese text-2xl leading-relaxed" : "max-w-[62ch] font-medium"}>
-          {inHand ? answer : <Mixed>{unbroken(answer)}</Mixed>}
+          {inHand ? answer : <Mixed>{answer}</Mixed>}
         </span>
         {inHand && <AudioButton text={answer} size="sm" />}
       </p>

@@ -6,9 +6,6 @@ const NBSP = "\u00a0";
 export const count = (n: number, one: string, many = `${one}s`): string =>
   `${n.toLocaleString("fr-FR")}${NBSP}${n > 1 ? many : one}`;
 
-/** Corpus text as French sets it: no line starts with a "?" or ends with a "«". */
-export const unbroken = (text: string): string => text.replace(/ (?=[?!:;»])/g, NBSP).replace(/« /g, `«${NBSP}`);
-
 /** "4 min", "1 h 05". */
 export function duration(minutes: number): string {
   const hours = Math.floor(minutes / 60);
