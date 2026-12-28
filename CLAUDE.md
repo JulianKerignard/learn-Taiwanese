@@ -21,6 +21,9 @@ npm run start        # Start production server
 npm run lint         # ESLint
 npm run generate-game-words  # Regenerate src/data/<lang>/game-words.ts (both languages)
 npm run generate-dictionary  # Regenerate src/data/<lang>/dictionary.ts (both languages)
+npm run generate-fonts       # Cut Iansui and Klee One to the characters the app writes, into
+                             #   src/fonts/ (both languages). Needs network access to Google Fonts.
+                             #   `npm run validate` warns when a character is missing.
 npm run generate-audio       # Pre-generate TTS files into public/audio/<lang>/ (both languages;
                              #   generate-audio:zh / :ja for one). Needs network access to Edge TTS.
                              #   In practice the "Generate audio" GitHub workflow does it: it runs
@@ -291,8 +294,10 @@ In `src/types/`:
   never write a Tailwind palette colour (`stone-500`, `rose-600`).
 - Fonts: `--font-cjk` resolves to Iansui, and to Klee One under `[data-lang="ja"]`, which
   `src/app/[lang]/layout.tsx` stamps: shared characters are drawn differently in the two countries.
-  Each face is some 120 `@font-face` rules: `src/fonts/EditionFont.tsx` loads the one of the
-  edition being read, never both. French, pinyin and rōmaji are set in Archivo, a 56 KB subset
+  Both are cut by `scripts/generate-fonts.mjs` to the characters of their edition, in files of 60
+  that follow the pages (signs of the interface, titles, units' signs, common characters, the
+  rest): a first screen loads one to four of them. A character outside the data and the registry
+  goes in the script's `PAGES`. French, pinyin and rōmaji are set in Archivo, a 56 KB subset
   (`src/fonts/archivo.woff2`, regenerated as `src/app/layout.tsx` explains).
 - Links in navigation and long lists are `IntentLink` (`src/components/IntentLink.tsx`), which
   prefetches when the reader reaches for it: every page is static, so `next/link` would download
