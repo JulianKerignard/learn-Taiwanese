@@ -8,10 +8,13 @@ import { ACQUIRED, TONES, TONE_TEXT, isAcquired, pairName, pairTones, toneName, 
 export default function TonePairs({
   pairs,
   progress,
+  last,
   onOpen,
 }: {
   pairs: TonePair[];
   progress: ToneProgress;
+  /** The view the learner comes back from, by its hash. */
+  last: string | null;
   onOpen: (pairId: string) => void;
 }) {
   const acquired = pairs.filter((pair) => isAcquired(progress[pair.id])).length;
@@ -45,7 +48,9 @@ export default function TonePairs({
                 const pair = pairs.find((p) => p.tone1 === first && p.tone2 === second);
                 return (
                   <td key={second} className="border border-rule p-0">
-                    {pair && <PairCell pair={pair} progress={progress[pair.id]} onOpen={onOpen} />}
+                    {pair && (
+                      <PairCell pair={pair} progress={progress[pair.id]} focused={last?.startsWith(pair.id)} onOpen={onOpen} />
+                    )}
                   </td>
                 );
               })}
@@ -75,12 +80,23 @@ function ToneHeading({ tone }: { tone: number }) {
   );
 }
 
-function PairCell({ pair, progress, onOpen }: { pair: TonePair; progress?: PairProgress; onOpen: (pairId: string) => void }) {
+function PairCell({
+  pair,
+  progress,
+  focused,
+  onOpen,
+}: {
+  pair: TonePair;
+  progress?: PairProgress;
+  focused?: boolean;
+  onOpen: (pairId: string) => void;
+}) {
   const done = isAcquired(progress);
   const state = done ? "acquise" : progress ? `${progress.correct} bonnes réponses sur ${progress.total}` : "pas encore travaillée";
   return (
     <button
       type="button"
+      autoFocus={focused}
       onClick={() => onOpen(pair.id)}
       aria-label={`${pairName(pair)}, ${state}`}
       className={cn(

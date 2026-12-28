@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import AudioButton from "@/components/AudioButton";
 import { Choice, Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
+import Mixed from "@/components/Mixed";
 import Question from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
 import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
@@ -159,7 +160,7 @@ function Ask({
           {answer && (
             <p className="mt-2 leading-snug">
               <strong className="block text-lg leading-snug">{word.romanization}</strong>
-              {word.french}
+              <Mixed>{word.french}</Mixed>
             </p>
           )}
         </div>
@@ -177,7 +178,9 @@ function Missed({ answer: { question, picked }, pairs }: { answer: Answer<ToneQu
       <SungWord {...sung(pair, word)} className="w-28 shrink-0 md:w-32" />
       <div className="min-w-0 flex-1">
         <p className="text-lg font-bold">{word.romanization}</p>
-        <p>{word.french}</p>
+        <p>
+          <Mixed>{word.french}</Mixed>
+        </p>
         <p className="mt-1 text-sm text-soft">
           {pairName(pair)}
           {chosen && `, et non ${pairName(chosen)}`}

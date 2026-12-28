@@ -49,7 +49,9 @@ export default function AccentPatterns({ groups, after, toggle }: { groups: Acce
           <div>
             <h2 className="text-xl md:text-2xl">{PITCH_LABELS[group.id].fr}</h2>
             <PatternNames group={group} />
-            <p className="mt-2">{group.description}</p>
+            <p className="mt-2">
+              <Mixed>{group.description}</Mixed>
+            </p>
           </div>
           <ul className="grid gap-x-12 [--cell:2.5rem] md:[--cell:2.75rem] lg:grid-cols-2">
             {group.words.map((word) => (
@@ -75,15 +77,15 @@ function PatternNames({ group }: { group: AccentGroup }) {
   );
 }
 
-const WHOLE_ROW = "absolute inset-0 size-auto items-center justify-end rounded-none pr-1 after:inset-0";
+/** The whole row is the button: what it holds is laid over it. */
+const WHOLE_ROW = "absolute inset-0 size-auto items-start justify-end rounded-none pr-1 after:inset-0";
 
 function Model({ group, word, after }: { group: AccentGroup; word: AccentWord; after: string }) {
   const lang = useContentLang();
   const [heard, setHeard] = useState(0);
   return (
     <li className="relative -mt-px flex flex-wrap items-end" onClickCapture={() => setHeard(heard + 1)}>
-      {/* The whole row is the button: what it holds is laid over it. */}
-      <AudioButton text={word.term + after} className={WHOLE_ROW} />
+      <AudioButton text={word.term + after} className={cn(WHOLE_ROW, "pt-5 md:items-end md:pt-0 md:pb-[calc((var(--cell)-1.5rem)/2)]")} />
       <p className="pointer-events-none relative max-md:w-full max-md:pt-5 max-md:pb-1 md:flex md:h-(--cell) md:w-36 md:flex-col md:justify-center">
         <strong className="md:text-lg md:leading-tight">{PITCH_LABELS[group.id].fr}</strong>{" "}
         <span className="chinese text-lg text-soft md:text-xl" lang={lang}>
@@ -96,7 +98,9 @@ function Model({ group, word, after }: { group: AccentGroup; word: AccentWord; a
           {word.term}
           <span className="text-soft">{after}</span>
         </span>
-        <span className="max-md:text-sm">{word.french}</span>
+        <span className="max-md:text-sm">
+          <Mixed>{word.french}</Mixed>
+        </span>
       </p>
     </li>
   );
@@ -108,7 +112,7 @@ function Word({ word, after }: { word: AccentWord; after: string }) {
   const [heard, setHeard] = useState(0);
   return (
     <li className="relative flex items-end gap-4 border-t border-rule pt-1 pb-4" onClickCapture={() => setHeard(heard + 1)}>
-      <AudioButton text={word.term + after} className={cn(WHOLE_ROW, "items-start pt-3")} />
+      <AudioButton text={word.term + after} className={cn(WHOLE_ROW, "pt-3")} />
       {/* As wide as the longest word: the texts line up. */}
       <span className="pointer-events-none relative w-[calc(var(--cell)*5+1px)] shrink-0">
         <PitchWord key={heard} {...word} after={after} fresh={heard > 0} />
@@ -118,7 +122,7 @@ function Word({ word, after }: { word: AccentWord; after: string }) {
           {word.term}
         </span>
         {mode !== "reading" && <span className="block text-soft">{word.romanization}</span>}
-        {word.french}
+        <Mixed>{word.french}</Mixed>
       </p>
     </li>
   );

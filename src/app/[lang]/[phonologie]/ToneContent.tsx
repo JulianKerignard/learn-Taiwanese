@@ -45,22 +45,23 @@ export default function ToneContent({
   const [view, setView] = useState<View>("tones");
   const [progress, setProgress] = useStoredState(readToneProgress, NO_PROGRESS);
   const [hash, open] = useHashView();
-  // A sitting is opened by a press, never by its address: the first word could
-  // not be heard, and a reload is not a wish to start again.
-  const [started, setStarted] = useState(false);
+  // What was opened last, by a press. It gets the focus back on the way out, and
+  // a sitting needs one: opened by its address, or by a reload, its first word
+  // could not be heard.
+  const [pressed, setPressed] = useState<string | null>(null);
   const pair = tonePairs.find((p) => hash?.startsWith(p.id));
 
-  function showPairs() {
-    setView("pairs");
-    document.getElementById("tab-pairs")?.focus();
+  function show(next: View) {
+    setView(next);
+    setPressed(null);
   }
 
-  function practise(id: string) {
-    setStarted(true);
+  function press(id: string) {
+    setPressed(id);
     open(id);
   }
 
-  if (started && hash?.endsWith(SITTING)) {
+  if (hash?.endsWith(SITTING) && hash === pressed) {
     return (
       <ToneSitting
         key={hash}
@@ -86,7 +87,7 @@ export default function ToneContent({
           setView("pairs");
           open(null);
         }}
-        onPractise={() => practise(`${pair.id}-${SITTING}`)}
+        onPractise={() => press(`${pair.id}-${SITTING}`)}
       />
     );
   }
@@ -95,15 +96,23 @@ export default function ToneContent({
     <>
       <PageHead lang={lang} title="Les tons" sign="phonology">
         <p className="text-balance">« ma » veut dire mère, chanvre, cheval ou gronder : seule la mélodie change.</p>
-        <button type="button" onClick={() => practise(SITTING)} className="btn-primary mt-5">
+        <button type="button" autoFocus={pressed === SITTING} onClick={() => press(SITTING)} className="btn-primary mt-5">
           S’exercer sur {SITTING_LENGTH} mots
         </button>
       </PageHead>
       <div className="page">
-        <Tabs items={VIEWS} value={view} onChange={setView} label="Les tons" />
+        <Tabs items={VIEWS} value={view} onChange={show} label="Les tons" />
         <div role="tabpanel" id={`panel-${view}`} aria-labelledby={`tab-${view}`} className="mt-8 md:mt-10">
-          {view === "tones" && <ToneScore pairs={tonePairs.length} onPairs={showPairs} />}
-          {view === "pairs" && <TonePairs pairs={tonePairs} progress={progress} onOpen={open} />}
+          {view === "tones" && (
+            <ToneScore
+              pairs={tonePairs.length}
+              onPairs={() => {
+                show("pairs");
+                document.getElementById("tab-pairs")?.focus();
+              }}
+            />
+          )}
+          {view === "pairs" && <TonePairs pairs={tonePairs} progress={progress} last={pressed} onOpen={press} />}
           {view === "sandhi" && <ToneSandhi rules={sandhiRules} />}
         </div>
       </div>

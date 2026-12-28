@@ -42,9 +42,9 @@ export default function PitchAccentContent({
   const [hash, open] = useHashView();
   // A sitting is opened by a press, never by its address: the first word could
   // not be heard, and a reload is not a wish to start again.
-  const [started, setStarted] = useState(false);
+  const [pressed, setPressed] = useState(false);
 
-  if (started && hash === SITTING) {
+  if (pressed && hash === SITTING) {
     return <AccentSitting lang={lang} words={accentGroups.flatMap((group) => group.words)} onExit={() => open(null)} />;
   }
 
@@ -67,8 +67,9 @@ export default function PitchAccentContent({
         </p>
         <button
           type="button"
+          autoFocus={pressed}
           onClick={() => {
-            setStarted(true);
+            setPressed(true);
             open(SITTING);
           }}
           className="btn-primary mt-5"

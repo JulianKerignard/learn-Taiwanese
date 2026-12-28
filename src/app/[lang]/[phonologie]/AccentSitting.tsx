@@ -164,7 +164,7 @@ function Ask({
               <span className="chinese block text-2xl leading-tight" lang={contentLang}>
                 {word.term}
               </span>
-              {word.french}
+              <Mixed>{word.french}</Mixed>
             </p>
           )}
         </div>
@@ -198,7 +198,9 @@ function Missed({ answer: { question, picked } }: { answer: Answer<AccentQuestio
         <p className="chinese text-xl leading-tight" lang={lang}>
           {word.term}
         </p>
-        <p>{word.french}</p>
+        <p>
+          <Mixed>{word.french}</Mixed>
+        </p>
         <p className="mt-1 text-sm text-soft">
           <Mixed>{mora ? `Tu avais mis la chute après ${mora}` : "Tu n’avais pas entendu de chute"}</Mixed>
         </p>

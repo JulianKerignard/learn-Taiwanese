@@ -3,10 +3,12 @@
 import { useState } from "react";
 import AudioButton from "@/components/AudioButton";
 import { useContentLang } from "@/components/ContentLanguage";
+import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
 import Squares from "@/components/Squares";
 import type { TonePair } from "@/data/zh/tone-pairs";
 import type { LanguageSegment } from "@/lib/language";
+import { Arrival } from "./ear";
 import ToneStaff from "./ToneStaff";
 import { isAcquired, pairName, pairTones, type PairProgress } from "./tones";
 
@@ -41,7 +43,7 @@ export default function TonePairPage({
   const model = pair.words[0];
 
   return (
-    <>
+    <Arrival>
       <PageHead
         lang={lang}
         title={pairName(pair)}
@@ -76,13 +78,13 @@ export default function TonePairPage({
               <Squares text={word.native} lang={contentLang} readings={word.reading.split(" ")} size="4.5rem" className="w-36 shrink-0" />
               <p className="min-w-0 flex-1">
                 <strong className="block text-lg leading-tight">{word.romanization}</strong>
-                {word.french}
+                <Mixed>{word.french}</Mixed>
               </p>
               <AudioButton text={word.native} />
             </li>
           ))}
         </ul>
       </div>
-    </>
+    </Arrival>
   );
 }

@@ -74,7 +74,9 @@ function Change({ examples }: { examples: Example[] }) {
                 <span aria-hidden="true"> → </span>
                 <span className="sr-only">, se dit </span>
                 <strong>{changed}</strong> {rest.join(" ")}
-                <span className="block text-sm">{example.french}</span>
+                <span className="block text-sm">
+                  <Mixed>{example.french}</Mixed>
+                </span>
               </p>
               <AudioButton text={example.romanization} />
             </li>

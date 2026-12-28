@@ -46,14 +46,18 @@ export function useSitting<Q>(draw: () => Q[]) {
   };
 }
 
-/** One question, keyed by its number: it takes the focus as it appears, and Space says the word again. */
-export function Stage({ children }: { children: ReactNode }) {
-  const stage = useRef<HTMLDivElement>(null);
+/** A view that replaces another starts at its top, and takes the focus: the button that led here is gone. */
+export function Arrival({ className, ...props }: ComponentProps<"div">) {
+  const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
     window.scrollTo(0, 0);
-    stage.current?.focus({ preventScroll: true });
+    root.current?.focus({ preventScroll: true });
   }, []);
+  return <div ref={root} tabIndex={-1} className={cn("focus-visible:outline-none", className)} {...props} />;
+}
 
+/** One question, keyed by its number. Space says the word again, from wherever no control has the focus. */
+export function Stage({ children }: { children: ReactNode }) {
   function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
     if (event.target !== event.currentTarget || (event.key !== " " && event.key !== "Enter")) return;
     event.preventDefault();
@@ -61,9 +65,9 @@ export function Stage({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div ref={stage} tabIndex={-1} onKeyDown={onKeyDown} className="page pb-40 focus-visible:outline-none md:pt-12">
+    <Arrival onKeyDown={onKeyDown} className="page pb-40 md:pt-12">
       {children}
-    </div>
+    </Arrival>
   );
 }
 
@@ -157,7 +161,7 @@ export function MarkedCopy({
 }) {
   const language = LANGUAGES[lang];
   return (
-    <>
+    <Arrival>
       <PageHead lang={lang} title="Exercice corrigé" sign="phonology" tabs={null} />
       <div className="page">
         <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
@@ -191,6 +195,6 @@ export function MarkedCopy({
           </section>
         )}
       </div>
-    </>
+    </Arrival>
   );
 }

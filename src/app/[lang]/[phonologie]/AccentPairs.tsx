@@ -57,7 +57,9 @@ function Sense({ sense, reading, after }: { sense: MinimalPair["senses"][number]
           <span className="chinese block text-3xl leading-tight md:text-4xl" lang={lang}>
             {term}
           </span>
-          <span className="max-md:text-sm md:pb-1">{french}</span>
+          <span className="max-md:text-sm md:pb-1">
+            <Mixed>{french}</Mixed>
+          </span>
         </p>
         <PitchWord
           key={heard}

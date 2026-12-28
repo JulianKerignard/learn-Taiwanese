@@ -13,9 +13,9 @@ import { TONES, TONE_TEXT, toneName } from "./tones";
 /** One syllable said five ways. */
 const EXAMPLES: Record<number, { char: string; reading: string; pinyin: string; french: string; how: string }> = {
   1: { char: "媽", reading: "ㄇㄚ", pinyin: "mā", french: "mère", how: "La voix reste en haut, comme une note tenue." },
-  2: { char: "麻", reading: "ㄇㄚˊ", pinyin: "má", french: "chanvre", how: "Elle monte, comme dans un «\u00a0hein\u00a0?\u00a0» surpris." },
+  2: { char: "麻", reading: "ㄇㄚˊ", pinyin: "má", french: "chanvre", how: "Elle monte, comme dans un « hein ? » surpris." },
   3: { char: "馬", reading: "ㄇㄚˇ", pinyin: "mǎ", french: "cheval", how: "Elle descend dans les graves, puis remonte. Dans une phrase, elle reste souvent en bas." },
-  4: { char: "罵", reading: "ㄇㄚˋ", pinyin: "mà", french: "gronder", how: "Elle tombe d’un coup, comme dans un «\u00a0non\u00a0» sec." },
+  4: { char: "罵", reading: "ㄇㄚˋ", pinyin: "mà", french: "gronder", how: "Elle tombe d’un coup, comme dans un « non » sec." },
   0: { char: "嗎", reading: "˙ㄇㄚ", pinyin: "ma", french: "question", how: "Court et léger, il prend sa hauteur du ton d’avant. C’est celui de 嗎, 的 et 了." },
 };
 
