@@ -216,7 +216,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "5. 心/忄 (xīn — coeur). Forme complète : 心. Forme réduite : 忄. Aussi sous forme de 灬 en bas (comme dans 想). Caractères : 想 (penser), 感 (sentir), 情 (émotion), 快 (rapide/content), 怕 (avoir peur). Émotions et sentiments.",
+            "5. 心/忄 (xīn — cœur). Forme complète : 心. Forme réduite : 忄. Aussi sous forme de 灬 en bas (comme dans 想). Caractères : 想 (penser), 感 (sentir), 情 (émotion), 快 (rapide/content), 怕 (avoir peur). Émotions et sentiments.",
         },
         {
           type: "text",
@@ -241,7 +241,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "10. 女 (nǚ — femme). Caractères : 好 (bon), 她 (elle), 媽 (maman), 姐 (grande soeur), 妹 (petite soeur). Relations féminines et certains concepts abstraits.",
+            "10. 女 (nǚ — femme). Caractères : 好 (bon), 她 (elle), 媽 (maman), 姐 (grande sœur), 妹 (petite sœur). Relations féminines et certains concepts abstraits.",
         },
         {
           type: "text",
@@ -276,7 +276,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "17. 目 (mù — oeil). Caractères : 看 (regarder), 眼 (oeil), 睡 (dormir), 眾 (foule). Vision et regard.",
+            "17. 目 (mù — œil). Caractères : 看 (regarder), 眼 (œil), 睡 (dormir), 眾 (foule). Vision et regard.",
         },
         {
           type: "text",
@@ -334,9 +334,9 @@ export const unit32: CourseUnit = {
           type: "example",
           native: "想",
           romanization: "xiǎng",
-          translation: "penser = 相 (apparence) en haut + 心 (coeur) en bas",
+          translation: "penser = 相 (apparence) en haut + 心 (cœur) en bas",
           content:
-            "想 : 相 (apparence/mutuel) en haut + 心 (coeur) en bas. Penser = le coeur qui examine les apparences. 13 traits.",
+            "想 : 相 (apparence/mutuel) en haut + 心 (cœur) en bas. Penser = le cœur qui examine les apparences. 13 traits.",
         },
         {
           type: "example",
@@ -397,7 +397,7 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prenez l'habitude de décomposer chaque nouveau caractère que vous apprenez : identifiez le radical (sens) et le composant phonétique (son). Cela rend la mémorisation beaucoup plus efficace que le par-coeur visuel.",
+            "Prenez l'habitude de décomposer chaque nouveau caractère que vous apprenez : identifiez le radical (sens) et le composant phonétique (son). Cela rend la mémorisation beaucoup plus efficace que le par-cœur visuel.",
         },
         {
           type: "tip",
@@ -458,7 +458,7 @@ export const unit32: CourseUnit = {
   keyPoints: [
     "Les 8 traits fondamentaux : 橫 (horizontal), 豎 (vertical), 撇 (descendant gauche), 捺 (descendant droit), 點 (point), 提 (montant), 折 (coudé), 鉤 (crochet). Tous les caractères se composent de ces 8 briques.",
     "Les 6 règles d'ordre des traits : haut→bas, gauche→droite, horizontal→vertical, extérieur→intérieur, fermer en dernier, centre→côtés.",
-    "Les radicaux (部首) donnent un indice sur le SENS du caractère : 氵= eau, 口 = bouche, 訁= parole, 心/忄= coeur, 釒= métal, etc.",
+    "Les radicaux (部首) donnent un indice sur le SENS du caractère : 氵= eau, 口 = bouche, 訁= parole, 心/忄= cœur, 釒= métal, etc.",
     "Chaque caractère peut se décomposer : un radical (sémantique) + un composant phonétique (son). Exemple : 請 = 訁(parole) + 青(son qīng).",
     "Le caractère 永 (yǒng, éternel) contient les 8 traits fondamentaux — c'est l'exercice de base en calligraphie chinoise.",
   ],

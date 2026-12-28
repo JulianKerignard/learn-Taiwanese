@@ -162,31 +162,31 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "La culture du travail a Taiwan est un melange de confucianisme et de modernite. Voici ce qu'un etranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taiwanais restent jusqu'a 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir a l'heure est percu comme un manque d'engagement — meme si vous avez fini votre travail. C'est en train de changer chez les jeunes generations, mais lentement. La loi du travail taiwanaise (勞基法 láojī fǎ) a ete renforcee ces dernieres annees, mais la culture de presenteisme reste forte. Conseil : observez ce que font vos collegues les premieres semaines avant de prendre vos propres habitudes.\n\nLa hierarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prenom seul est UNIQUEMENT entre collegues du meme niveau qui sont devenus amis. Avec un superieur, TOUJOURS le titre. Meme si votre boss dit « appelle-moi par mon prenom », les Taiwanais continueront a utiliser le titre. Suivez leur exemple.\n\nLes repas au bureau : la plupart des Taiwanais commandent un 便當 (biàndāng, bento) pour le dejeuner, livre au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent a son poste. Apres le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tete posee sur le bureau. Ne soyez pas surpris de voir tout l'open space endormi a 13h. C'est parfaitement normal et accepte.",
+            "La culture du travail à Taiwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taiwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si vous avez fini votre travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taiwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observez ce que font vos collègues les premières semaines avant de prendre vos propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si votre boss dit « appelle-moi par mon prénom », les Taiwanais continueront à utiliser le titre. Suivez leur exemple.\n\nLes repas au bureau : la plupart des Taiwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne soyez pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
         },
         {
           type: "text",
           content:
-            "加油 (jiāyóu) : litteralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile — 加油！C'est l'equivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Vous l'entendrez crie dans les stades, murmure entre collegues, ecrit sur les messages LINE. C'est probablement l'expression la plus utilisee de la langue chinoise apres 你好 et 謝謝.",
+            "加油 (jiāyóu) : littéralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile — 加油！C'est l'équivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Vous l'entendrez crié dans les stades, murmuré entre collègues, écrit sur les messages LINE. C'est probablement l'expression la plus utilisée de la langue chinoise après 你好 et 謝謝.",
         },
         {
           type: "text",
           content:
-            "Autres aspects importants de la vie professionnelle taiwanaise :\n\n- Les 尾牙 (wěiyá, fete de fin d'annee de l'entreprise) : generalement en janvier, c'est un grand banquet organise par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un evenement social majeur.\n- Les cartes de visite (名片 míngpiàn) : echangez-les avec les deux mains, lisez la carte de l'autre personne avant de la ranger. Ne la mettez JAMAIS dans votre poche arriere — c'est un signe de mepris.\n- Le 茶 (chá, the) : offrir du the est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un vous sert du the, tapotez doucement la table avec deux doigts plies — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et meme encouragees. On vous demandera si vous etes marie, combien vous gagnez, votre age — des questions considerees indiscretes en France mais parfaitement normales a Taiwan. Ne soyez pas offense, c'est de l'interet sincere.",
+            "Autres aspects importants de la vie professionnelle taiwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échangez-les avec les deux mains, lisez la carte de l'autre personne avant de la ranger. Ne la mettez JAMAIS dans votre poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un vous sert du thé, tapotez doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On vous demandera si vous êtes marié, combien vous gagnez, votre âge — des questions considérées indiscrètes en France mais parfaitement normales à Taiwan. Ne soyez pas offensé, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
           native: "老闆，這是我的名片",
           romanization: "lǎobǎn, zhè shì wǒ de míngpiàn",
           translation: "Boss, voici ma carte de visite",
-          content: "Presentez votre carte avec les deux mains, texte face au destinataire.",
+          content: "Présentez votre carte avec les deux mains, texte face au destinataire.",
         },
         {
           type: "example",
           native: "大家辛苦了，下班吧",
           romanization: "dàjiā xīnkǔ le, xiàbān ba",
-          translation: "Tout le monde a bien travaille, rentrez chez vous",
-          content: "辛苦了 est utilise par le superieur pour dire a l'equipe qu'elle peut partir. Attendez ce signal.",
+          translation: "Tout le monde a bien travaillé, rentrez chez vous",
+          content: "辛苦了 est utilisé par le supérieur pour dire à l'équipe qu'elle peut partir. Attendez ce signal.",
         },
         {
           type: "text",

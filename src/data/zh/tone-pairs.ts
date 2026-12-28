@@ -47,18 +47,18 @@ export const tonePairs: TonePair[] = [
     { native: "今天", romanization: "jīntiān", reading: "ㄐㄧㄣ ㄊㄧㄢ", french: "Aujourd'hui", english: "Today" },
     { native: "飛機", romanization: "fēijī", reading: "ㄈㄟ ㄐㄧ", french: "Avion", english: "Airplane" },
     { native: "星期", romanization: "xīngqī", reading: "ㄒㄧㄥ ㄑㄧ", french: "Semaine", english: "Week" },
-    { native: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "Cafe", english: "Coffee" },
+    { native: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "Café", english: "Coffee" },
     { native: "中間", romanization: "zhōngjiān", reading: "ㄓㄨㄥ ㄐㄧㄢ", french: "Milieu", english: "Middle" },
   ]),
   makePair(1, 2, [
     { native: "中國", romanization: "zhōngguó", reading: "ㄓㄨㄥ ㄍㄨㄛˊ", french: "Chine", english: "China" },
     { native: "公園", romanization: "gōngyuán", reading: "ㄍㄨㄥ ㄩㄢˊ", french: "Parc", english: "Park" },
-    { native: "開學", romanization: "kāixué", reading: "ㄎㄞ ㄒㄩㄝˊ", french: "Rentree scolaire", english: "School starts" },
+    { native: "開學", romanization: "kāixué", reading: "ㄎㄞ ㄒㄩㄝˊ", french: "Rentrée scolaire", english: "School starts" },
     { native: "天然", romanization: "tiānrán", reading: "ㄊㄧㄢ ㄖㄢˊ", french: "Naturel", english: "Natural" },
   ]),
   makePair(1, 3, [
     { native: "生產", romanization: "shēngchǎn", reading: "ㄕㄥ ㄔㄢˇ", french: "Production", english: "Production" },
-    { native: "心裡", romanization: "xīnlǐ", reading: "ㄒㄧㄣ ㄌㄧˇ", french: "Dans le coeur", english: "In the heart" },
+    { native: "心裡", romanization: "xīnlǐ", reading: "ㄒㄧㄣ ㄌㄧˇ", french: "Dans le cœur", english: "In the heart" },
     { native: "風景", romanization: "fēngjǐng", reading: "ㄈㄥ ㄐㄧㄥˇ", french: "Paysage", english: "Scenery" },
     { native: "天好", romanization: "tiānhǎo", reading: "ㄊㄧㄢ ㄏㄠˇ", french: "Beau temps", english: "Good weather" },
   ]),
@@ -80,35 +80,35 @@ export const tonePairs: TonePair[] = [
   ]),
   makePair(2, 2, [
     { native: "人民", romanization: "rénmín", reading: "ㄖㄣˊ ㄇㄧㄣˊ", french: "Peuple", english: "People" },
-    { native: "學習", romanization: "xuéxí", reading: "ㄒㄩㄝˊ ㄒㄧˊ", french: "Etudier", english: "To study" },
-    { native: "文學", romanization: "wénxué", reading: "ㄨㄣˊ ㄒㄩㄝˊ", french: "Litterature", english: "Literature" },
+    { native: "學習", romanization: "xuéxí", reading: "ㄒㄩㄝˊ ㄒㄧˊ", french: "Étudier", english: "To study" },
+    { native: "文學", romanization: "wénxué", reading: "ㄨㄣˊ ㄒㄩㄝˊ", french: "Littérature", english: "Literature" },
     { native: "銀行", romanization: "yínháng", reading: "ㄧㄣˊ ㄏㄤˊ", french: "Banque", english: "Bank" },
   ]),
   makePair(2, 3, [
     { native: "蘋果", romanization: "píngguǒ", reading: "ㄆㄧㄥˊ ㄍㄨㄛˇ", french: "Pomme", english: "Apple" },
     { native: "圖表", romanization: "túbiǎo", reading: "ㄊㄨˊ ㄅㄧㄠˇ", french: "Graphique", english: "Chart" },
     { native: "游泳", romanization: "yóuyǒng", reading: "ㄧㄡˊ ㄩㄥˇ", french: "Nager", english: "Swimming" },
-    { native: "啤酒", romanization: "píjiǔ", reading: "ㄆㄧˊ ㄐㄧㄡˇ", french: "Biere", english: "Beer" },
+    { native: "啤酒", romanization: "píjiǔ", reading: "ㄆㄧˊ ㄐㄧㄡˇ", french: "Bière", english: "Beer" },
   ]),
   makePair(2, 4, [
-    { native: "牛肉", romanization: "niúròu", reading: "ㄋㄧㄡˊ ㄖㄡˋ", french: "Boeuf", english: "Beef" },
-    { native: "學校", romanization: "xuéxiào", reading: "ㄒㄩㄝˊ ㄒㄧㄠˋ", french: "Ecole", english: "School" },
+    { native: "牛肉", romanization: "niúròu", reading: "ㄋㄧㄡˊ ㄖㄡˋ", french: "Bœuf", english: "Beef" },
+    { native: "學校", romanization: "xuéxiào", reading: "ㄒㄩㄝˊ ㄒㄧㄠˋ", french: "École", english: "School" },
     { native: "國際", romanization: "guójì", reading: "ㄍㄨㄛˊ ㄐㄧˋ", french: "International", english: "International" },
     { native: "完畢", romanization: "wánbì", reading: "ㄨㄢˊ ㄅㄧˋ", french: "Termine", english: "Finished" },
     { native: "回去", romanization: "huíqù", reading: "ㄏㄨㄟˊ ㄑㄩˋ", french: "Retourner", english: "Go back" },
-    { native: "時代", romanization: "shídài", reading: "ㄕˊ ㄉㄞˋ", french: "Epoque", english: "Era" },
+    { native: "時代", romanization: "shídài", reading: "ㄕˊ ㄉㄞˋ", french: "Époque", english: "Era" },
   ]),
 
   // Tone 3 + X
   makePair(3, 1, [
     { native: "北京", romanization: "Běijīng", reading: "ㄅㄟˇ ㄐㄧㄥ", french: "Pekin", english: "Beijing" },
-    { native: "手機", romanization: "shǒujī", reading: "ㄕㄡˇ ㄐㄧ", french: "Telephone", english: "Phone" },
-    { native: "好吃", romanization: "hǎochī", reading: "ㄏㄠˇ ㄔ", french: "Delicieux", english: "Delicious" },
+    { native: "手機", romanization: "shǒujī", reading: "ㄕㄡˇ ㄐㄧ", french: "Téléphone", english: "Phone" },
+    { native: "好吃", romanization: "hǎochī", reading: "ㄏㄠˇ ㄔ", french: "Délicieux", english: "Delicious" },
     { native: "早安", romanization: "zǎo'ān", reading: "ㄗㄠˇ ㄢ", french: "Bonjour (matin)", english: "Good morning" },
   ]),
   makePair(3, 2, [
     { native: "旅行", romanization: "lǚxíng", reading: "ㄌㄩˇ ㄒㄧㄥˊ", french: "Voyage", english: "Travel" },
-    { native: "美國", romanization: "Měiguó", reading: "ㄇㄟˇ ㄍㄨㄛˊ", french: "Etats-Unis", english: "USA" },
+    { native: "美國", romanization: "Měiguó", reading: "ㄇㄟˇ ㄍㄨㄛˊ", french: "États-Unis", english: "USA" },
     { native: "語言", romanization: "yǔyán", reading: "ㄩˇ ㄧㄢˊ", french: "Langue", english: "Language" },
     { native: "起來", romanization: "qǐlái", reading: "ㄑㄧˇ ㄌㄞˊ", french: "Se lever", english: "Get up" },
     { native: "感覺", romanization: "gǎnjué", reading: "ㄍㄢˇ ㄐㄩㄝˊ", french: "Sentiment", english: "Feeling" },
@@ -124,7 +124,7 @@ export const tonePairs: TonePair[] = [
   ),
   makePair(3, 4, [
     { native: "比較", romanization: "bǐjiào", reading: "ㄅㄧˇ ㄐㄧㄠˋ", french: "Comparer", english: "Compare" },
-    { native: "寫字", romanization: "xiězì", reading: "ㄒㄧㄝˇ ㄗˋ", french: "Ecrire", english: "Write" },
+    { native: "寫字", romanization: "xiězì", reading: "ㄒㄧㄝˇ ㄗˋ", french: "Écrire", english: "Write" },
     { native: "好看", romanization: "hǎokàn", reading: "ㄏㄠˇ ㄎㄢˋ", french: "Beau/joli", english: "Good-looking" },
     { native: "打算", romanization: "dǎsuàn", reading: "ㄉㄚˇ ㄙㄨㄢˋ", french: "Avoir l'intention de", english: "To plan" },
   ]),
@@ -137,13 +137,13 @@ export const tonePairs: TonePair[] = [
     { native: "下班", romanization: "xiàbān", reading: "ㄒㄧㄚˋ ㄅㄢ", french: "Quitter le travail", english: "Get off work" },
   ]),
   makePair(4, 2, [
-    { native: "問題", romanization: "wèntí", reading: "ㄨㄣˋ ㄊㄧˊ", french: "Question/probleme", english: "Question/problem" },
-    { native: "特別", romanization: "tèbié", reading: "ㄊㄜˋ ㄅㄧㄝˊ", french: "Special", english: "Special" },
-    { native: "上學", romanization: "shàngxué", reading: "ㄕㄤˋ ㄒㄩㄝˊ", french: "Aller a l'ecole", english: "Go to school" },
+    { native: "問題", romanization: "wèntí", reading: "ㄨㄣˋ ㄊㄧˊ", french: "Question/problème", english: "Question/problem" },
+    { native: "特別", romanization: "tèbié", reading: "ㄊㄜˋ ㄅㄧㄝˊ", french: "Spécial", english: "Special" },
+    { native: "上學", romanization: "shàngxué", reading: "ㄕㄤˋ ㄒㄩㄝˊ", french: "Aller à l'école", english: "Go to school" },
     { native: "下來", romanization: "xiàlái", reading: "ㄒㄧㄚˋ ㄌㄞˊ", french: "Descendre", english: "Come down" },
   ]),
   makePair(4, 3, [
-    { native: "自己", romanization: "zìjǐ", reading: "ㄗˋ ㄐㄧˇ", french: "Soi-meme", english: "Oneself" },
+    { native: "自己", romanization: "zìjǐ", reading: "ㄗˋ ㄐㄧˇ", french: "Soi-même", english: "Oneself" },
     { native: "報紙", romanization: "bàozhǐ", reading: "ㄅㄠˋ ㄓˇ", french: "Journal", english: "Newspaper" },
     { native: "汽水", romanization: "qìshuǐ", reading: "ㄑㄧˋ ㄕㄨㄟˇ", french: "Soda", english: "Soda" },
     { native: "電腦", romanization: "diànnǎo", reading: "ㄉㄧㄢˋ ㄋㄠˇ", french: "Ordinateur", english: "Computer" },
@@ -151,7 +151,7 @@ export const tonePairs: TonePair[] = [
   makePair(4, 4, [
     { native: "再見", romanization: "zàijiàn", reading: "ㄗㄞˋ ㄐㄧㄢˋ", french: "Au revoir", english: "Goodbye" },
     { native: "教室", romanization: "jiàoshì", reading: "ㄐㄧㄠˋ ㄕˋ", french: "Salle de classe", english: "Classroom" },
-    { native: "電話", romanization: "diànhuà", reading: "ㄉㄧㄢˋ ㄏㄨㄚˋ", french: "Telephone", english: "Phone call" },
+    { native: "電話", romanization: "diànhuà", reading: "ㄉㄧㄢˋ ㄏㄨㄚˋ", french: "Téléphone", english: "Phone call" },
     { native: "現在", romanization: "xiànzài", reading: "ㄒㄧㄢˋ ㄗㄞˋ", french: "Maintenant", english: "Now" },
     { native: "外面", romanization: "wàimiàn", reading: "ㄨㄞˋ ㄇㄧㄢˋ", french: "Dehors", english: "Outside" },
     { native: "到處", romanization: "dàochù", reading: "ㄉㄠˋ ㄔㄨˋ", french: "Partout", english: "Everywhere" },
@@ -160,7 +160,7 @@ export const tonePairs: TonePair[] = [
 
   // Neutral tone combinations
   makePair(1, 0, [
-    { native: "他的", romanization: "tā de", reading: "ㄊㄚ ˙ㄉㄜ", french: "Son/sa (a lui)", english: "His" },
+    { native: "他的", romanization: "tā de", reading: "ㄊㄚ ˙ㄉㄜ", french: "Son/sa (à lui)", english: "His" },
     { native: "桌子", romanization: "zhuōzi", reading: "ㄓㄨㄛ ˙ㄗ", french: "Table", english: "Table" },
     { native: "東西", romanization: "dōngxi", reading: "ㄉㄨㄥ ˙ㄒㄧ", french: "Chose", english: "Thing" },
     { native: "先生", romanization: "xiānsheng", reading: "ㄒㄧㄢ ˙ㄕㄥ", french: "Monsieur", english: "Mr./Sir" },
@@ -181,7 +181,7 @@ export const tonePairs: TonePair[] = [
     { native: "謝謝", romanization: "xièxie", reading: "ㄒㄧㄝˋ ˙ㄒㄧㄝ", french: "Merci", english: "Thank you" },
     { native: "爸爸", romanization: "bàba", reading: "ㄅㄚˋ ˙ㄅㄚ", french: "Papa", english: "Dad" },
     { native: "漂亮", romanization: "piàoliang", reading: "ㄆㄧㄠˋ ˙ㄌㄧㄤ", french: "Joli", english: "Pretty" },
-    { native: "認識", romanization: "rènshi", reading: "ㄖㄣˋ ˙ㄕ", french: "Connaitre", english: "To know (person)" },
+    { native: "認識", romanization: "rènshi", reading: "ㄖㄣˋ ˙ㄕ", french: "Connaître", english: "To know (person)" },
     { native: "客氣", romanization: "kèqi", reading: "ㄎㄜˋ ˙ㄑㄧ", french: "Poli", english: "Polite" },
   ]),
 ];
@@ -197,7 +197,7 @@ export interface SandhiRule {
 export const sandhiRules: SandhiRule[] = [
   {
     title: "Third tone sandhi",
-    titleFr: "Sandhi du troisieme ton",
+    titleFr: "Sandhi du troisième ton",
     rule: "When two 3rd tones are together, the first becomes 2nd tone",
     ruleFr: "Quand deux tons 3 se suivent, le premier passe au ton 2",
     examples: [
@@ -212,7 +212,7 @@ export const sandhiRules: SandhiRule[] = [
     rule: "不 changes to 2nd tone (bú) before a 4th tone syllable",
     ruleFr: "不 passe au ton 2 (bú) devant une syllabe au ton 4",
     examples: [
-      { original: "bù shì", actual: "bú shì", romanization: "不是", french: "Ne pas etre" },
+      { original: "bù shì", actual: "bú shì", romanization: "不是", french: "Ne pas être" },
       { original: "bù yào", actual: "bú yào", romanization: "不要", french: "Ne pas vouloir" },
       { original: "bù duì", actual: "bú duì", romanization: "不對", french: "Incorrect" },
     ],

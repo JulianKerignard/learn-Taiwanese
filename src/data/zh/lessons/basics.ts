@@ -117,7 +117,7 @@ const sections: CourseSection[] = [
         native: "清 晴 請 情",
         romanization: "qīng qíng qǐng qíng",
         translation:
-          "clair/pur, ensoleillé, s'il vous plaît, sentiment — tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(coeur)",
+          "clair/pur, ensoleillé, s'il vous plaît, sentiment — tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(cœur)",
       },
       {
         type: "text",

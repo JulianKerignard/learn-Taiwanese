@@ -48,7 +48,7 @@ export const unit28: CourseUnit = {
           romanization: "zhè shǒu gē zhēn hǎotīng!",
           translation: "Cette chanson est vraiment belle !",
           content:
-            "首 est élégant — il s'utilise pour les oeuvres lyriques (chansons, poèmes).",
+            "首 est élégant — il s'utilise pour les œuvres lyriques (chansons, poèmes).",
         },
         {
           type: "text",
@@ -132,7 +132,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "Réponses :\n1. 雙 (paire) — 一雙鞋子\n2. 首 (oeuvre lyrique) — 一首歌\n3. 棟 (bâtiment) — 一棟大樓\n4. 頓 (repas) — 一頓飯\n5. 台 (machine) — 一台電腦\n6. 封 (lettre/email) — 一封信\n7. 道 (plat) — 一道菜\n8. 把 (objet avec poignée) — 一把傘\n9. 支 (objet long et fin) — 一支筆\n10. 間 (pièce) — 一間房間",
+            "Réponses :\n1. 雙 (paire) — 一雙鞋子\n2. 首 (œuvre lyrique) — 一首歌\n3. 棟 (bâtiment) — 一棟大樓\n4. 頓 (repas) — 一頓飯\n5. 台 (machine) — 一台電腦\n6. 封 (lettre/email) — 一封信\n7. 道 (plat) — 一道菜\n8. 把 (objet avec poignée) — 一把傘\n9. 支 (objet long et fin) — 一支筆\n10. 間 (pièce) — 一間房間",
         },
         {
           type: "text",

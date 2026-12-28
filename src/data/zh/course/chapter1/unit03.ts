@@ -118,7 +118,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "學校 / 牛肉 / 足夠",
           romanization: "xuéxiào / niúròu / zúgòu",
-          translation: "école / boeuf / suffisant",
+          translation: "école / bœuf / suffisant",
           content: "Ton 2+4 : montée puis chute.",
         },
         {

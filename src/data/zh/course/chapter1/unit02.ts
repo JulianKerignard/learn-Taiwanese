@@ -153,7 +153,7 @@ export const unit02: CourseUnit = {
         {
           type: "text",
           content:
-            "La clé pour maîtriser les tons, c'est la répétition par paires. Entraînez-vous avec des « tone pairs » : ton 1 + ton 1, ton 1 + ton 2, ton 1 + ton 3... jusqu'à couvrir les 20 combinaisons possibles (4 × 5). Commencez par les plus courantes. Voici les combinaisons les plus fréquentes avec des mots réels pour pratiquer :\n\n• Ton 1 + Ton 1 : 今天 jīntiān (aujourd'hui), 飛機 fēijī (avion)\n• Ton 1 + Ton 2 : 中文 zhōngwén (chinois), 喝茶 hē chá (boire du thé)\n• Ton 1 + Ton 3 : 咖啡 kāfēi (café — le 啡 est ton 1, pas ton 3 ! Piège classique)\n• Ton 1 + Ton 4 : 工作 gōngzuò (travailler), 吃飯 chī fàn (manger/repas)\n• Ton 2 + Ton 1 : 明天 míngtiān (demain), 學生 xuéshēng (étudiant)\n• Ton 2 + Ton 2 : 人民 rénmín (peuple), 牛肉 niúròu (boeuf — attention, 肉 est ton 4 !)\n• Ton 2 + Ton 4 : 朋友 péngyǒu (ami — attention, 友 est ton 3 !)\n• Ton 3 + Ton 3 : 你好 nǐ hǎo → ní hǎo (bonjour, sandhi !)\n• Ton 4 + Ton 1 : 電腦 diànnǎo (ordinateur — attention, 腦 est ton 3)\n• Ton 4 + Ton 4 : 再見 zàijiàn (au revoir), 漂亮 piàoliang (joli)\n\nEntraînez-vous avec 2-3 paires par jour. En un mois, vous aurez couvert toutes les combinaisons et vos tons seront beaucoup plus stables.",
+            "La clé pour maîtriser les tons, c'est la répétition par paires. Entraînez-vous avec des « tone pairs » : ton 1 + ton 1, ton 1 + ton 2, ton 1 + ton 3... jusqu'à couvrir les 20 combinaisons possibles (4 × 5). Commencez par les plus courantes. Voici les combinaisons les plus fréquentes avec des mots réels pour pratiquer :\n\n• Ton 1 + Ton 1 : 今天 jīntiān (aujourd'hui), 飛機 fēijī (avion)\n• Ton 1 + Ton 2 : 中文 zhōngwén (chinois), 喝茶 hē chá (boire du thé)\n• Ton 1 + Ton 3 : 咖啡 kāfēi (café — le 啡 est ton 1, pas ton 3 ! Piège classique)\n• Ton 1 + Ton 4 : 工作 gōngzuò (travailler), 吃飯 chī fàn (manger/repas)\n• Ton 2 + Ton 1 : 明天 míngtiān (demain), 學生 xuéshēng (étudiant)\n• Ton 2 + Ton 2 : 人民 rénmín (peuple), 牛肉 niúròu (bœuf — attention, 肉 est ton 4 !)\n• Ton 2 + Ton 4 : 朋友 péngyǒu (ami — attention, 友 est ton 3 !)\n• Ton 3 + Ton 3 : 你好 nǐ hǎo → ní hǎo (bonjour, sandhi !)\n• Ton 4 + Ton 1 : 電腦 diànnǎo (ordinateur — attention, 腦 est ton 3)\n• Ton 4 + Ton 4 : 再見 zàijiàn (au revoir), 漂亮 piàoliang (joli)\n\nEntraînez-vous avec 2-3 paires par jour. En un mois, vous aurez couvert toutes les combinaisons et vos tons seront beaucoup plus stables.",
         },
         {
           type: "tip",
@@ -532,7 +532,7 @@ export const unit02: CourseUnit = {
     {
       id: "unit-02-ex11",
       type: "fill-blank",
-      question: "Je veux ___ (acheter) un cafe. Quel est le bon ton ?",
+      question: "Je veux ___ (acheter) un café. Quel est le bon ton ?",
       correctAnswer: "買 mǎi (ton 3)",
       options: [
         "買 mǎi (ton 3)",

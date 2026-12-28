@@ -216,18 +216,18 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "面子 (miànzi, la face) est peut-etre LE concept le plus important pour comprendre la societe taiwanaise. Ce n'est pas juste « la fierte » — c'est un systeme social complet qui regit les interactions quotidiennes.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collegue presente son idee en reunion, meme si elle est mauvaise, vous dites d'abord quelque chose de positif AVANT de suggerer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idee n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit votre vraie pensee en douceur.\n\n丟臉 (diūliǎn, perdre la face) : etre critique en public, faire une erreur visible, etre embarrasse devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taiwanais. Un employe corrige devant ses collegues par son manager ne sera pas motive — il sera humilie et pourrait meme demissionner. Un etudiant ridiculise devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un a ne pas etre embarrasse. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est rate au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe — on attend d'etre en prive ou on change subtilement de sujet.\n\nPour un Francais, ca signifie concretement :\n- Ne JAMAIS critiquer quelqu'un directement devant d'autres personnes. Meme si vous avez raison. Meme si c'est important.\n- Toujours offrir une porte de sortie : dites 可能是因為... (kěnéng shì yīnwèi..., c'est peut-etre parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait percu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment — il dit VRAIMENT non. Plus vous insistez, plus il est gene.\n- Quand vous faites un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : vous insistez, elle refuse, vous insistez encore, elle accepte. Ne prenez pas le premier refus au serieux.",
+            "面子 (miànzi, la face) est peut-être LE concept le plus important pour comprendre la société taiwanaise. Ce n'est pas juste « la fierté » — c'est un système social complet qui régit les interactions quotidiennes.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collègue présente son idée en réunion, même si elle est mauvaise, vous dites d'abord quelque chose de positif AVANT de suggérer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idée n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit votre vraie pensée en douceur.\n\n丟臉 (diūliǎn, perdre la face) : être critiqué en public, faire une erreur visible, être embarrassé devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taiwanais. Un employé corrigé devant ses collègues par son manager ne sera pas motivé — il sera humilié et pourrait même démissionner. Un étudiant ridiculisé devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un à ne pas être embarrassé. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est raté au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe — on attend d'être en privé ou on change subtilement de sujet.\n\nPour un Français, ça signifie concrètement :\n- Ne JAMAIS critiquer quelqu'un directement devant d'autres personnes. Même si vous avez raison. Même si c'est important.\n- Toujours offrir une porte de sortie : dites 可能是因為... (kěnéng shì yīnwèi..., c'est peut-être parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait perçu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment — il dit VRAIMENT non. Plus vous insistez, plus il est gêné.\n- Quand vous faites un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : vous insistez, elle refuse, vous insistez encore, elle accepte. Ne prenez pas le premier refus au sérieux.",
         },
         {
           type: "text",
           content:
-            "Au-dela de 面子, il existe un autre concept cle : 客氣 (kèqi, la ceremonie/politesse). 不要客氣 (bú yào kèqi, ne fais pas de ceremonies) est une phrase que vous entendrez constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'etre poli ». Paradoxalement, un Taiwanais qui vous dit 不要客氣 s'attend a ce que vous restiez un minimum poli. C'est une invitation a se detendre, pas a abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laissez-le payer et dites 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on vous offre quelque chose : refusez une fois, la personne insiste, vous acceptez. Si vous acceptez immediatement, ca peut paraitre gourmand. Si vous refusez trop, la personne se sentira rejetee.\n- Quand on vous complimente : minimisez toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
+            "Au-delà de 面子, il existe un autre concept clé : 客氣 (kèqi, la cérémonie/politesse). 不要客氣 (bú yào kèqi, ne fais pas de cérémonies) est une phrase que vous entendrez constamment. Elle signifie « fais comme chez toi » ou « pas besoin d'être poli ». Paradoxalement, un Taiwanais qui vous dit 不要客氣 s'attend à ce que vous restiez un minimum poli. C'est une invitation à se détendre, pas à abandonner toute politesse.\n\nLa danse de la 客氣 se joue constamment dans les situations suivantes :\n- Au restaurant : quand l'addition arrive, tout le monde se bat pour payer. 我來付 (wǒ lái fù, laisse-moi payer), 不行不行，是我請你 (bùxíng bùxíng, shì wǒ qǐng nǐ, non non, c'est moi qui t'invite). C'est un rituel. Si quelqu'un insiste plus de 3 fois, laissez-le payer et dites 那下次我請你 (nà xià cì wǒ qǐng nǐ, alors la prochaine fois c'est moi).\n- Quand on vous offre quelque chose : refusez une fois, la personne insiste, vous acceptez. Si vous acceptez immédiatement, ça peut paraître gourmand. Si vous refusez trop, la personne se sentira rejetée.\n- Quand on vous complimente : minimisez toujours. 你的中文好好 (ton chinois est super) → 哪裡，還在學 (nǎlǐ, hái zài xué, mais non, j'apprends encore).",
         },
         {
           type: "example",
           native: "這個想法不錯，不過我們也可以考慮另一個方法",
           romanization: "zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ lìng yí ge fāngfǎ",
-          translation: "Cette idee n'est pas mal, mais on pourrait aussi envisager une autre methode",
+          translation: "Cette idée n'est pas mal, mais on pourrait aussi envisager une autre méthode",
           content: "Structure pour critiquer en donnant de la face : compliment + 不過 + suggestion alternative.",
         },
         {
@@ -235,7 +235,7 @@ export const unit20: CourseUnit = {
           native: "那下次我請你",
           romanization: "nà xià cì wǒ qǐng nǐ",
           translation: "Alors la prochaine fois c'est moi qui invite",
-          content: "La phrase magique apres que quelqu'un a insiste pour payer. Equilibre social retabli.",
+          content: "La phrase magique après que quelqu'un a insisté pour payer. Équilibre social rétabli.",
         },
       ],
     },
@@ -587,10 +587,10 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex7",
       type: "comprehension",
-      question: "Vous voulez demander les toilettes a un inconnu dans la rue. Quelle formule utilisez-vous ?",
-      correctAnswer: "不好意思，請問洗手間在哪裡？ (gene legere + formule polie)",
+      question: "Vous voulez demander les toilettes à un inconnu dans la rue. Quelle formule utilisez-vous ?",
+      correctAnswer: "不好意思，請問洗手間在哪裡？ (gêne légère + formule polie)",
       options: [
-        "不好意思，請問洗手間在哪裡？ (gene legere + formule polie)",
+        "不好意思，請問洗手間在哪裡？ (gêne légère + formule polie)",
         "欸，洗手間在哪裡？ (trop informel pour un inconnu)",
         "對不起，洗手間在哪裡？ (trop grave, c'est une vraie excuse)",
         "抱歉，洗手間在哪裡？ (trop formel pour la rue)",
@@ -599,11 +599,11 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex8",
       type: "comprehension",
-      question: "Vous avez renverse du cafe sur le document de votre collegue. Quelle expression utilisez-vous ?",
-      correctAnswer: "對不起 — c'est une vraie faute qui merite une excuse sincere",
+      question: "Vous avez renversé du café sur le document de votre collègue. Quelle expression utilisez-vous ?",
+      correctAnswer: "對不起 — c'est une vraie faute qui mérite une excuse sincère",
       options: [
-        "對不起 — c'est une vraie faute qui merite une excuse sincere",
-        "不好意思 — c'est juste une gene legere",
+        "對不起 — c'est une vraie faute qui mérite une excuse sincère",
+        "不好意思 — c'est juste une gêne légère",
         "算了 — laissez tomber",
         "沒關係 — ce n'est pas grave",
       ],
@@ -611,7 +611,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex9",
       type: "translate",
-      question: "Comment dit-on « Excuse-moi de te deranger » (avant une demande) ?",
+      question: "Comment dit-on « Excuse-moi de te déranger » (avant une demande) ?",
       correctAnswer: "不好意思麻煩你",
       options: [
         "不好意思麻煩你",

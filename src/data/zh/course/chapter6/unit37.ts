@@ -27,7 +27,7 @@ export const unit37: CourseUnit = {
           romanization:
             "jīnrì càidān\n\nfàn lèi:\nlǔròufàn ......... wǔshí yuán\njītuǐfàn ......... jiǔshí yuán\npáigǔfàn ......... bāshíwǔ yuán\nsùshí biàndāng ... qīshí yuán\n\nmiàn lèi:\nniúròumiàn ....... yībǎi èrshí yuán\nyángchūnmiàn ..... sìshí yuán\n\nyǐnliào:\nzhēnzhū nǎichá ... wǔshíwǔ yuán\nhóngchá .......... èrshíwǔ yuán\nníngméng lǜchá ... sìshí yuán\n\njiā lǔdàn +shí yuán\njiā dà wǎn +shíwǔ yuán",
           translation:
-            "Menu du jour\n\nRiz :\nRiz au porc braisé ......... 50 NT$\nRiz au pilon de poulet ...... 90 NT$\nRiz aux côtes de porc ....... 85 NT$\nBento végétarien ............ 70 NT$\n\nNouilles :\nNouilles au boeuf ........... 120 NT$\nNouilles simples ............ 40 NT$\n\nBoissons :\nBubble tea .................. 55 NT$\nThé noir .................... 25 NT$\nThé vert au citron .......... 40 NT$\n\n+ oeuf braisé +10 NT$\n+ grande portion +15 NT$",
+            "Menu du jour\n\nRiz :\nRiz au porc braisé ......... 50 NT$\nRiz au pilon de poulet ...... 90 NT$\nRiz aux côtes de porc ....... 85 NT$\nBento végétarien ............ 70 NT$\n\nNouilles :\nNouilles au bœuf ........... 120 NT$\nNouilles simples ............ 40 NT$\n\nBoissons :\nBubble tea .................. 55 NT$\nThé noir .................... 25 NT$\nThé vert au citron .......... 40 NT$\n\n+ œuf braisé +10 NT$\n+ grande portion +15 NT$",
           content:
             "類 = catégorie. 飯類 = catégorie riz, 麵類 = catégorie nouilles. 加 = ajouter. Les menus taiwanais sont organisés par type de plat principal.",
         },
@@ -187,7 +187,7 @@ export const unit37: CourseUnit = {
       example: {
         sentence: "我要加一顆滷蛋。",
         romanization: "wǒ yào jiā yì kē lǔdàn.",
-        translation: "Je voudrais ajouter un oeuf braisé.",
+        translation: "Je voudrais ajouter un œuf braisé.",
       },
     },
     {
@@ -233,9 +233,9 @@ export const unit37: CourseUnit = {
       id: "unit-37-ex1",
       type: "comprehension",
       question: "Sur le menu, quel est le plat le plus cher ?",
-      correctAnswer: "Le boeuf aux nouilles (牛肉麵) à 120 NT$",
+      correctAnswer: "Le bœuf aux nouilles (牛肉麵) à 120 NT$",
       options: [
-        "Le boeuf aux nouilles (牛肉麵) à 120 NT$",
+        "Le bœuf aux nouilles (牛肉麵) à 120 NT$",
         "Le riz au pilon de poulet (雞腿飯) à 90 NT$",
         "Le riz aux côtes de porc (排骨飯) à 85 NT$",
         "Le bubble tea (珍珠奶茶) à 55 NT$",
@@ -245,10 +245,10 @@ export const unit37: CourseUnit = {
       id: "unit-37-ex2",
       type: "comprehension",
       question:
-        "Si tu commandes un 滷肉飯 avec un oeuf braisé, combien ça coûte ?",
-      correctAnswer: "60 NT$ (50 + 10 pour l'oeuf)",
+        "Si tu commandes un 滷肉飯 avec un œuf braisé, combien ça coûte ?",
+      correctAnswer: "60 NT$ (50 + 10 pour l'œuf)",
       options: [
-        "60 NT$ (50 + 10 pour l'oeuf)",
+        "60 NT$ (50 + 10 pour l'œuf)",
         "50 NT$",
         "65 NT$ (50 + 15 pour la grande portion)",
         "75 NT$",

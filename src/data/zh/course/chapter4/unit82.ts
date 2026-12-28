@@ -39,28 +39,28 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Les frères et soeurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande soeur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite soeur). Attention : les Taiwanais utilisent aussi ces termes pour des non-parents ! 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
+            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taiwanais utilisent aussi ces termes pour des non-parents ! 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
         },
         {
           type: "example",
           native: "你有哥哥姐姐嗎？",
           romanization: "nǐ yǒu gēge jiějie ma?",
-          translation: "Tu as des grands frères ou des grandes soeurs ?",
+          translation: "Tu as des grands frères ou des grandes sœurs ?",
           content:
-            "哥哥 = grand frère, 姐姐 = grande soeur. On demande souvent les aînés en premier par politesse.",
+            "哥哥 = grand frère, 姐姐 = grande sœur. On demande souvent les aînés en premier par politesse.",
         },
         {
           type: "example",
           native: "我有一個弟弟和一個妹妹。",
           romanization: "wǒ yǒu yí gè dìdi hé yí gè mèimei.",
-          translation: "J'ai un petit frère et une petite soeur.",
+          translation: "J'ai un petit frère et une petite sœur.",
           content:
-            "弟弟 = petit frère, 妹妹 = petite soeur. 和 = et.",
+            "弟弟 = petit frère, 妹妹 = petite sœur. 和 = et.",
         },
         {
           type: "tip",
           content:
-            "À Taiwan, appeler un inconnu 叔叔 ou 阿姨 est une marque de respect. Les enfants appellent les amis de leurs parents ainsi. Même les adultes utilisent 大哥 (dàgē, « grand frère ») ou 大姐 (dàjiě, « grande soeur ») pour s'adresser à des inconnus d'âge similaire de façon amicale.",
+            "À Taiwan, appeler un inconnu 叔叔 ou 阿姨 est une marque de respect. Les enfants appellent les amis de leurs parents ainsi. Même les adultes utilisent 大哥 (dàgē, « grand frère ») ou 大姐 (dàjiě, « grande sœur ») pour s'adresser à des inconnus d'âge similaire de façon amicale.",
         },
       ],
     },
@@ -116,15 +116,15 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taiwan, parler de sa famille est une conversation courante et tout à fait normale. On vous demandera souvent 你有幾個兄弟姐妹？ (combien de frères et soeurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour vous.",
+            "À Taiwan, parler de sa famille est une conversation courante et tout à fait normale. On vous demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour vous.",
         },
         {
           type: "example",
           native: "你有幾個兄弟姐妹？",
           romanization: "nǐ yǒu jǐ gè xiōngdì jiěmèi?",
-          translation: "Tu as combien de frères et soeurs ?",
+          translation: "Tu as combien de frères et sœurs ?",
           content:
-            "兄弟姐妹 (xiōngdì jiěmèi) = frères et soeurs. 幾個 = combien (nombre limité).",
+            "兄弟姐妹 (xiōngdì jiěmèi) = frères et sœurs. 幾個 = combien (nombre limité).",
         },
         {
           type: "example",
@@ -161,7 +161,7 @@ export const unit82: CourseUnit = {
         {
           type: "comparison",
           content:
-            "親戚 vs 家人 : 家人 (jiārén) = famille proche (parents, frères/soeurs, conjoint, enfants). 親戚 (qīnqi) = famille élargie (oncles, tantes, cousins, etc.). On dit 我的家人 (ma famille) pour les proches et 我的親戚 (mes parents/famille élargie) pour le reste.",
+            "親戚 vs 家人 : 家人 (jiārén) = famille proche (parents, frères/sœurs, conjoint, enfants). 親戚 (qīnqi) = famille élargie (oncles, tantes, cousins, etc.). On dit 我的家人 (ma famille) pour les proches et 我的親戚 (mes parents/famille élargie) pour le reste.",
         },
       ],
     },
@@ -175,14 +175,14 @@ export const unit82: CourseUnit = {
         speaker: "朋友",
         native: "你有兄弟姐妹嗎？",
         romanization: "nǐ yǒu xiōngdì jiěmèi ma?",
-        french: "Tu as des frères et soeurs ?",
+        french: "Tu as des frères et sœurs ?",
       },
       {
         speaker: "你",
         native: "有，我有一個姐姐和一個弟弟。",
         romanization: "yǒu, wǒ yǒu yí gè jiějie hé yí gè dìdi.",
-        french: "Oui, j'ai une grande soeur et un petit frère.",
-        note: "姐姐 = grande soeur (plus âgée), 弟弟 = petit frère (plus jeune).",
+        french: "Oui, j'ai une grande sœur et un petit frère.",
+        note: "姐姐 = grande sœur (plus âgée), 弟弟 = petit frère (plus jeune).",
       },
       {
         speaker: "朋友",
@@ -215,7 +215,7 @@ export const unit82: CourseUnit = {
 
   keyPoints: [
     "Côté paternel : 爺爺/奶奶 (grands-parents). Côté maternel : 外公/外婆 (外 = extérieur).",
-    "Frères/soeurs par âge : 哥哥 (grand frère), 姐姐 (grande soeur), 弟弟 (petit frère), 妹妹 (petite soeur).",
+    "Frères/sœurs par âge : 哥哥 (grand frère), 姐姐 (grande sœur), 弟弟 (petit frère), 妹妹 (petite sœur).",
     "結婚 = se marier. 紅包 au mariage : 1 600~3 600 NT$. Toujours pair, jamais avec 4.",
     "Les Taiwanais utilisent les termes familiaux pour les non-parents : 叔叔, 阿姨, 大哥, 大姐.",
     "Questions sur la famille (mariage, enfants) = tout à fait normales à Taiwan.",
@@ -262,12 +262,12 @@ export const unit82: CourseUnit = {
       term: "姐姐",
       romanization: "jiějie",
       reading: "ㄐㄧㄝˇ ㄐㄧㄝ˙",
-      french: "Grande soeur",
+      french: "Grande sœur",
       english: "Older sister",
       example: {
         sentence: "姐姐在台北上班。",
         romanization: "jiějie zài Táiběi shàngbān.",
-        translation: "Ma grande soeur travaille à Taipei.",
+        translation: "Ma grande sœur travaille à Taipei.",
       },
     },
     {
@@ -286,12 +286,12 @@ export const unit82: CourseUnit = {
       term: "妹妹",
       romanization: "mèimei",
       reading: "ㄇㄟˋ ㄇㄟ˙",
-      french: "Petite soeur",
+      french: "Petite sœur",
       english: "Younger sister",
       example: {
         sentence: "妹妹很喜歡畫畫。",
         romanization: "mèimei hěn xǐhuan huàhuà.",
-        translation: "Ma petite soeur aime beaucoup dessiner.",
+        translation: "Ma petite sœur aime beaucoup dessiner.",
       },
     },
     {
@@ -420,7 +420,7 @@ export const unit82: CourseUnit = {
     {
       id: "unit-82-ex2",
       type: "fill-blank",
-      question: "我有一個___和一個妹妹。(J'ai un grand frère et une petite soeur.)",
+      question: "我有一個___和一個妹妹。(J'ai un grand frère et une petite sœur.)",
       correctAnswer: "哥哥",
       options: ["哥哥", "弟弟", "姐姐", "爸爸"],
       optionsHint: ["gēge", "dìdi", "jiějie", "bàba"],

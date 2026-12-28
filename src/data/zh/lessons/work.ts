@@ -19,7 +19,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le 便當 (biàndāng, boîte-repas/bento) est au coeur de la pause déjeuner taiwanaise. Plutôt que de sortir au restaurant, beaucoup de Taiwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide — 20-30 minutes maximum — et la sieste de midi (午休, wǔxiū) est une institution. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. Ce n'est pas de la paresse — c'est culturellement accepté et même encouragé pour la productivité.",
+          "Le 便當 (biàndāng, boîte-repas/bento) est au cœur de la pause déjeuner taiwanaise. Plutôt que de sortir au restaurant, beaucoup de Taiwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide — 20-30 minutes maximum — et la sieste de midi (午休, wǔxiū) est une institution. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. Ce n'est pas de la paresse — c'est culturellement accepté et même encouragé pour la productivité.",
       },
       {
         type: "example",

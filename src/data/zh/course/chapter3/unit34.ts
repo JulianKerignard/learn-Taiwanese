@@ -131,7 +131,7 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "我覺得牛肉麵最好吃。",
           romanization: "wǒ juéde niúròu miàn zuì hǎochī.",
-          translation: "Je trouve que les nouilles au boeuf sont les meilleures.",
+          translation: "Je trouve que les nouilles au bœuf sont les meilleures.",
           content:
             "覺得 + 最 + adj = superlatif subjectif.",
         },
