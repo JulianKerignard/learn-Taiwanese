@@ -63,6 +63,9 @@ export function countToReview(cards: SM2Card[], newLeft: number): number {
   return cards.filter(isDue).length + Math.min(newLeft, cards.filter(isNewCard).length);
 }
 
+/** How long a session over `count` cards takes: 14 s each, answer and grade included. */
+export const reviewMinutes = (count: number): number => Math.max(1, Math.round((count * 14) / 60));
+
 /** `due` is what today's session serves, so the count on a button matches the session it opens. */
 export function getStats(cards: SM2Card[], dailyNewCards: number) {
   const due = countToReview(cards, newCardsLeftToday(cards, dailyNewCards));

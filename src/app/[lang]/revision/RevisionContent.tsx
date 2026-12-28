@@ -4,7 +4,7 @@ import Link from "next/link";
 import ContentsRow from "@/components/ContentsRow";
 import PageHead from "@/components/PageHead";
 import { getUnitMetaById, unitPosition } from "@/data/meta";
-import { getStats } from "@/lib/cards";
+import { getStats, reviewMinutes } from "@/lib/cards";
 import { cn } from "@/lib/cn";
 import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
 import { count, duration, longDay } from "@/lib/french";
@@ -19,8 +19,6 @@ import WeekAhead from "./WeekAhead";
 import type { DeckLesson } from "./lessonRefs";
 import { comingDays, nextReturn } from "./schedule";
 
-/** What one flashcard takes, answer and grade included. */
-const SECONDS_PER_CARD = 14;
 /** A sitting of this many minutes is no longer done in one go. */
 const LONG = 20;
 
@@ -73,7 +71,7 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
   const back = due - today.fresh;
   const later = today.back - back;
   const next = nextReturn(cards, dailyNewCards);
-  const minutes = Math.max(1, Math.round((due * SECONDS_PER_CARD) / 60));
+  const minutes = reviewMinutes(due);
 
   return (
     <>

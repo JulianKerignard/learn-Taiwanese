@@ -7,6 +7,7 @@ import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/lang
 import type { TestResult } from "@/types/test";
 import type { KanaProgress } from "@/types/kana";
 import type { KanjiProgress } from "@/types/kanji";
+import { isAcquired, type ToneProgress } from "../[phonologie]/tones";
 import ReportLine from "./ReportLine";
 
 /** What there is to learn beside the path, resolved by the server page. */
@@ -33,7 +34,7 @@ interface Sign {
 export interface Studied {
   kana: KanaProgress;
   kanji: KanjiProgress;
-  tones: Record<string, { correct: number; total: number }>;
+  tones: ToneProgress;
   themes: string[];
   texts: string[];
   tests: TestResult[];
@@ -46,8 +47,7 @@ export default function Subjects({ lang, course, studied }: { lang: LanguageSegm
   const href = (path: string) => langHref(lang, path);
   const knowsKana = ({ id }: Sign) => isMastered(studied.kana[id]);
   const kanji = Object.values(studied.kanji).filter(isMastered).length;
-  // The bar of the tone drill itself: three right answers, and four out of five.
-  const tones = Object.values(studied.tones).filter(({ correct, total }) => correct >= 3 && correct / total >= 0.8).length;
+  const tones = Object.values(studied.tones).filter(isAcquired).length;
   const texts = course.texts.filter((id) => studied.texts.includes(id)).length;
   const tests = course.tests.map(({ id, level }) => {
     const grades = studied.tests.flatMap(({ testId, percentage }) => (testId === id ? [percentage] : []));

@@ -8,7 +8,7 @@ import Mixed from "@/components/Mixed";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { Glyph } from "@/components/Squares";
 import StampCard from "@/components/StampCard";
-import { getStats } from "@/lib/cards";
+import { getStats, reviewMinutes } from "@/lib/cards";
 import { cn } from "@/lib/cn";
 // The same threshold weans the rōmaji: the home page stops leading with "learn
 // to read" exactly when the cards stop showing it.
@@ -57,9 +57,6 @@ export interface KanaGoal {
   hiragana: { id: string; char: string }[];
   katakana: { id: string; char: string }[];
 }
-
-/** What one flashcard takes, answer and grade included. */
-const SECONDS_PER_CARD = 14;
 
 const EMPTY = {
   progress: defaultProgress,
@@ -131,7 +128,7 @@ export default function HomeContent({
       href: href("/revision/all"),
       title: `Réviser ${cards.due} carte${cards.due > 1 ? "s" : ""}`,
       note: "Les mots que tu allais oublier",
-      minutes: Math.max(1, Math.round((cards.due * SECONDS_PER_CARD) / 60)),
+      minutes: reviewMinutes(cards.due),
     });
   } else if (cards.total > 0) {
     tasks.push({
