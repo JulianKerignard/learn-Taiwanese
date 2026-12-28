@@ -3,18 +3,16 @@ import KanjiContent from "./KanjiContent";
 import { courseData, kanjiData, lessonsData, readingsData } from "@/data/server";
 import { hasKanji, toSegments } from "@/lib/japanese";
 import { deriveKanjiLessons, examplesFor, kanjiIndex, type KanjiSourceUnit } from "@/lib/kanji";
-import { LANGUAGE_SEGMENTS, LANGUAGES, getLanguage, langHref, levelName } from "@/lib/language";
+import { LANGUAGE_SEGMENTS, LANGUAGES, getLanguage } from "@/lib/language";
 import type { Segment, VocabularyItem } from "@/types";
 import type { Kanji } from "@/types/kanji";
 import type { KanjiCard, KanjiWord, PageLesson } from "./kanji-ui";
 
 /**
  * The kanji course, after the kana: one lesson per course unit that brings new
- * kanji, a searchable list and a drill. Only the editions with a `kanjiCourse`
- * have the route; Mandarin learners read hanzi from their first lesson.
+ * kanji, a searchable wall and a drill. Without a `kanjiCourse` the page is a
+ * missing one: Mandarin learners read hanzi from their first lesson.
  */
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return LANGUAGE_SEGMENTS.filter((segment) => LANGUAGES[segment].kanjiCourse !== null).map((lang) => ({
     lang,
@@ -23,8 +21,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  const language = getLanguage(lang);
-  return language?.kanjiCourse ? { title: `${language.kanjiCourse.label} — ${language.name}` } : {};
+  return { title: getLanguage(lang)?.kanjiCourse?.label };
 }
 
 /** Examples per kanji: enough to see its readings at work, few enough to stay compact. */
@@ -128,16 +125,6 @@ export default async function KanjiPage({ params }: { params: Promise<{ lang: st
   });
 
   const unitNumbers = Object.fromEntries(course.allUnits.map((unit) => [unit.id, unit.number]));
-  const levelLabels = Object.fromEntries([1, 2, 3, 4, 5].map((level) => [level, levelName(language, level)]));
 
-  return (
-    <KanjiContent
-      kanji={cards}
-      words={words}
-      lessons={lessons}
-      unitNumbers={unitNumbers}
-      levelLabels={levelLabels}
-      kanaHref={language.readingCourse ? langHref(language.segment, `/${language.readingCourse.slug}`) : null}
-    />
-  );
+  return <KanjiContent lang={language.segment} course={{ kanji: cards, words, lessons }} unitNumbers={unitNumbers} />;
 }

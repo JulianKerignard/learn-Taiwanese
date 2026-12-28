@@ -2,6 +2,7 @@
 
 import { useEffect, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
+import Mixed from "./Mixed";
 import { cn } from "@/lib/cn";
 
 /** Past this many the squares are thinner than their borders. */
@@ -20,6 +21,7 @@ export default function SittingHead({
   exit,
   written = [],
   total = 0,
+  unit = "Question",
   lang,
   aside,
   children,
@@ -30,6 +32,8 @@ export default function SittingHead({
   /** What each finished question leaves in its square: a character of its answer. */
   written?: string[];
   total?: number;
+  /** What is counted, for screen readers. */
+  unit?: string;
   /** The contentLang of the characters. */
   lang: string;
   /** In place of the count: a clock, a score. */
@@ -67,11 +71,13 @@ export default function SittingHead({
               {quitLabel}
             </button>
           )}
-          <h1 className="min-w-0 flex-1 truncate text-base font-bold [font-stretch:100%]">{title}</h1>
+          <h1 className="min-w-0 flex-1 truncate text-base font-bold [font-stretch:100%]">
+            <Mixed>{title}</Mixed>
+          </h1>
           {aside ??
             (total > 0 && (
               <p className="shrink-0 tabular-nums">
-                <span className="sr-only">Question </span>
+                <span className="sr-only">{unit} </span>
                 {Math.min(written.length + 1, total)}
                 <span aria-hidden="true"> / </span>
                 <span className="sr-only"> sur </span>

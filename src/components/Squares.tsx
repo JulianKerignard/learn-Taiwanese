@@ -89,7 +89,8 @@ export default function Squares({
 function Furigana({ segment }: { segment: Segment }) {
   return (
     <span
-      className="pb-[0.35em] text-center whitespace-nowrap"
+      // A reading lies over the squares, not in one: no ruling through it.
+      className="pb-[0.35em] text-center whitespace-nowrap before:content-none"
       style={{ width: `calc(var(--cell) * ${[...segment.text].length})`, height: "auto", display: "block", fontSize: "1em" }}
     >
       {segment.reading ?? " "}
