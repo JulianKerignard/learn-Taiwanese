@@ -1,4 +1,4 @@
-import { Fragment, type CSSProperties } from "react";
+import { Fragment } from "react";
 import { cn } from "@/lib/cn";
 import { toneName } from "./tones";
 
@@ -114,8 +114,8 @@ export default function ToneStaff({
                 <path
                   d={contour(said, w, !written && i < tones.length - 1)}
                   pathLength={1}
-                  className={cn(fresh && "drawn [animation-duration:400ms] [stroke-dasharray:1_2]! motion-safe:[animation-delay:var(--at)]")}
-                  style={fresh ? ({ "--at": `${i * 400}ms` } as CSSProperties) : undefined}
+                  className={cn(fresh && "drawn [animation-duration:400ms] [stroke-dasharray:1_2]!")}
+                  style={fresh ? { animationDelay: `${i * 400}ms` } : undefined}
                 />
               </Fragment>
             )}

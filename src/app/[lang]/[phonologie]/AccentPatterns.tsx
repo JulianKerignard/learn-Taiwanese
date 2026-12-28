@@ -53,7 +53,7 @@ export default function AccentPatterns({ groups, after, toggle }: { groups: Acce
               <Mixed>{group.description}</Mixed>
             </p>
           </div>
-          <ul className="grid gap-x-12 [--cell:2.5rem] md:[--cell:2.75rem] lg:grid-cols-2">
+          <ul className="grid min-w-0 grid-cols-1 gap-x-12 [--cell:min(2.5rem,20vw_-_2rem)] md:[--cell:2.75rem] lg:grid-cols-2">
             {group.words.map((word) => (
               <Word key={word.term} word={word} after={after} />
             ))}
