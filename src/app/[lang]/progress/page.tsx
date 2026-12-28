@@ -33,14 +33,14 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
     ]);
 
   const basic = (script: string) =>
-    kanaCourse?.kana.filter((sign) => sign.script === script && sign.group === "basic").map((sign) => sign.id) ?? [];
+    kanaCourse?.kana.filter((sign) => sign.script === script && sign.group === "basic").map(({ id, char }) => ({ id, char })) ?? [];
 
   const course: Course = {
     hiragana: basic("hiragana"),
     katakana: basic("katakana"),
     kanji: kanjiCourse?.kanji.length ?? 0,
     tonePairs: phonology.kind === "tones" ? phonology.tonePairs.length : 0,
-    themes: lessons.map(({ id, icon }) => ({ id, glyph: icon })),
+    themes: lessons.map(({ id, icon }) => ({ id, char: icon })),
     texts: gradedTexts.map(({ id }) => id),
     tests: mockTests.map(({ id, level }) => ({ id, level })),
   };

@@ -43,13 +43,12 @@ export default function Attendance({ days, language }: { days: Set<string> | nul
   );
 }
 
-/** The month, beside the first week shown and each week that opens one. */
+/** The month of each Monday, where it changes. */
 function monthLabels(now: Date | null, weeks: number): string[] {
-  return Array.from({ length: weeks }, (_, week) => {
+  const months = Array.from({ length: weeks }, (_, week) => {
     if (!now) return "";
-    const monday = (week - weeks + 1) * 7 - ((now.getDay() + 6) % 7);
-    const days = Array.from({ length: 7 }, (_, i) => shiftedDayKey(monday + i, now));
-    const day = days.find((d) => d.endsWith("-01")) ?? (week === 0 ? days[0] : undefined);
-    return day ? new Date(`${day}T12:00:00`).toLocaleDateString("fr-FR", { month: "short" }) : "";
+    const monday = shiftedDayKey((week - weeks + 1) * 7 - ((now.getDay() + 6) % 7), now);
+    return new Date(`${monday}T12:00:00`).toLocaleDateString("fr-FR", { month: "short" });
   });
+  return months.map((month, week) => (month === months[week - 1] ? "" : month));
 }

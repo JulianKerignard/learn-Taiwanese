@@ -12,7 +12,7 @@ export function generateStaticParams() {
 /** An exercise of the course, reduced to what a correction quotes. */
 export interface AskedQuestion {
   unitId: string;
-  /** Empty for a sentence that is only heard. */
+  /** Empty when there was only something to hear. */
   question: string;
   /** What the voice said. */
   heard?: string;
@@ -21,10 +21,14 @@ export interface AskedQuestion {
 /** By right answer: several exercises can share one. */
 export type QuestionIndex = Record<string, AskedQuestion[]>;
 
+/** A correction quotes the sentence, not the order to translate it. */
+const INSTRUCTION = /^(?:Traduis(?:ez)?(?: en (?:chinois|japonais))?|Remet(?:s|tez)(?: les (?:éléments|blocs))? dans l['’]ordre)\s*:\s*/;
+
 /**
  * The mistakes store keeps the right answers that were missed, not what was
- * asked. The progress page looks the questions up here, and only when there are
- * mistakes to show: the whole course is some 80 KB of them.
+ * asked, and an answer alone ("Six mois.") teaches nothing. The progress page
+ * looks the questions up here, only when there are mistakes to show: with the
+ * page itself, every visitor would download the exercises of the whole course.
  */
 export async function GET(_request: Request, { params }: { params: Promise<{ lang: string }> }) {
   const language = getLanguage((await params).lang);
@@ -34,11 +38,14 @@ export async function GET(_request: Request, { params }: { params: Promise<{ lan
   const index: QuestionIndex = {};
   for (const unit of allUnits) {
     for (const { type, question, correctAnswer } of unit.exercises) {
-      const { spoken, prompt } = splitListening(question);
-      const asked: AskedQuestion =
-        type === "listen" ? { unitId: unit.id, question: prompt ?? "", heard: spoken } : { unitId: unit.id, question };
+      const asked: AskedQuestion = { unitId: unit.id, question: question.replace(INSTRUCTION, "") };
+      if (type === "listen") {
+        const { spoken, prompt } = splitListening(question);
+        asked.heard = spoken;
+        asked.question = prompt ?? "";
+      }
       (index[correctAnswer] ??= []).push(asked);
     }
   }
-  return Response.json(index);
+  return Response.json(index, { headers: { "Cache-Control": "public, max-age=3600" } });
 }

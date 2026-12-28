@@ -17,9 +17,14 @@ export function duration(minutes: number): string {
 /** Noon, so that no time zone and no clock change can move a day key to its neighbour. */
 const noon = (day: string) => new Date(`${day}T12:00:00`);
 
+const write = (day: string, options: Intl.DateTimeFormatOptions) =>
+  noon(day).toLocaleDateString("fr-FR", { day: "numeric", month: "long", ...options }).replace(/\b1 /, "1er ");
+
 /** "mardi 29 décembre", from a localDayKey(). */
-export const longDay = (day: string): string =>
-  noon(day).toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+export const longDay = (day: string): string => write(day, { weekday: "long" });
+
+/** "29 décembre 2026", from a localDayKey(). */
+export const fullDate = (day: string): string => write(day, { year: "numeric" });
 
 const WEEKDAYS = ["dim", "lun", "mar", "mer", "jeu", "ven", "sam"];
 
