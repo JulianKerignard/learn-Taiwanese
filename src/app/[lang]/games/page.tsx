@@ -63,7 +63,7 @@ export default async function GamesPage({
             {[link[1], link[2], link[0]].map((w, row) => (
               <span key={w.term} className="relative flex items-center pl-6 font-semibold md:text-xl" style={linkCell("right", row)}>
                 <Dot side="right" className={row === 0 ? "bg-white" : "bg-spot text-spot"} />
-                {w.french}
+                <Mixed>{w.french}</Mixed>
               </span>
             ))}
           </LinkBoard>
@@ -83,7 +83,7 @@ export default async function GamesPage({
             <span className="grid grid-cols-2 gap-2.5">
               {[others[0], asked, others[1], others[2]].map((w) => (
                 <span key={w.term} className="flex min-h-12 items-center rounded-md border-[1.5px] border-soft/50 px-4 font-semibold md:min-h-14">
-                  {w.french}
+                  <Mixed>{w.french}</Mixed>
                 </span>
               ))}
             </span>
@@ -95,7 +95,7 @@ export default async function GamesPage({
           name="Le mot caché"
           rule={`Retrouve un mot ${code === "ja" ? "kana par kana" : "caractère par caractère"}. Chaque erreur ajoute un trait à 正, et la sixième termine la partie.`}
         >
-          <p className="mb-3 font-semibold md:mb-4 md:text-xl">{hidden.french}</p>
+          <p className="mb-3 font-semibold md:mb-4 md:text-xl"><Mixed>{hidden.french}</Mixed></p>
           <div className="flex items-end gap-5 md:gap-10">
             <span className="min-w-0 flex-1 md:max-w-96">
               <Squares text={units.map((unit, i) => (i === 1 ? "\u3000" : unit)).join("")} lang={contentLang} size="8rem" />

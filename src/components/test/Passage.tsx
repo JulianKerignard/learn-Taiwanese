@@ -1,3 +1,4 @@
+import Mixed from "@/components/Mixed";
 import Squares from "@/components/Squares";
 import { cn } from "@/lib/cn";
 import type { LanguageConfig } from "@/lib/language";
@@ -31,7 +32,13 @@ export default function Passage({
     );
   }
   if (!passage) return null;
-  if (!isContent(language, passage)) return <p className={cn("text-pretty", !small && "text-xl md:text-2xl")}>{passage}</p>;
+  if (!isContent(language, passage)) {
+    return (
+      <p className={cn("text-pretty", !small && "text-xl md:text-2xl")}>
+        <Mixed>{passage}</Mixed>
+      </p>
+    );
+  }
 
   const length = [...passage].length;
   if (length <= 4) return <Squares text={passage} lang={lang} size={small ? "3rem" : "7rem"} />;

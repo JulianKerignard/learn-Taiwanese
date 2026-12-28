@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import { getRandomWords, type GameWord } from "@/lib/game-data";
 import AudioButton from "@/components/AudioButton";
+import Mixed from "@/components/Mixed";
 import { ScoreMark, TopMark } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
 import { cn } from "@/lib/cn";
@@ -184,7 +185,7 @@ export default function MatchingContent({
           {order.map((word, row) => (
             <Cell key={row} side="right" row={row} state={stateOf("right", word)} label={words[word].french} onPick={() => handlePick("right", word)}>
               <span className={cn("min-w-0 text-sm leading-snug font-semibold wrap-break-word hyphens-auto md:text-lg", words[word].french.length > 36 && "max-md:text-xs")}>
-                {words[word].french}
+                <Mixed>{words[word].french}</Mixed>
               </span>
             </Cell>
           ))}

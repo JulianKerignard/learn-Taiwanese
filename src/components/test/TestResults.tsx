@@ -15,7 +15,7 @@ import type { Exercise } from "@/types/course";
 import type { MockTest, TestResult } from "@/types/test";
 import Passage from "./Passage";
 import PassSeal from "./PassSeal";
-import { breaks, isContent, print, sectionName, typeset } from "./print";
+import { breaks, isContent, print, sectionName } from "./print";
 import SheetSquares from "./SheetSquares";
 import { passingCount, type Attempt } from "./useMockTest";
 
@@ -166,13 +166,9 @@ function CorrectedQuestion({
   const printed = print(exercise);
   const right = given === exercise.correctAnswer;
   const heard = exercise.type === "listen";
-  const text = (value: string) => ({
-    lang: isContent(language, value) ? language.contentLang : undefined,
-    className: isContent(language, value) ? cn("chinese text-lg", breaks(value)) : "font-semibold",
-  });
   const note = printed.hint && (
     <p className="text-sm text-soft">
-      <Mixed>{typeset(printed.hint)}</Mixed>
+      <Mixed>{printed.hint}</Mixed>
     </p>
   );
 
@@ -193,7 +189,7 @@ function CorrectedQuestion({
         <div className="flex min-w-0 flex-col items-start gap-2.5">
           {!printed.routine && (
             <p className="font-semibold">
-              <Mixed>{typeset(printed.ask)}</Mixed>
+              <Mixed>{printed.ask}</Mixed>
             </p>
           )}
           {heard ? (
@@ -228,20 +224,20 @@ function CorrectedQuestion({
               <span className="text-soft">aucune</span>
             ) : right ? (
               <>
-                <span {...text(given)}>{typeset(given)}</span>
+                <Answer language={language}>{given}</Answer>
                 <Tick className="size-5 self-center text-pen" />
               </>
             ) : (
-              <s {...text(given)} className={cn(text(given).className, "decoration-pen decoration-2")}>
-                {typeset(given)}
-              </s>
+              <Answer language={language} struck>
+                {given}
+              </Answer>
             )}
           </dd>
           {!right && (
             <>
               <dt className="text-sm text-soft">Il fallait</dt>
-              <dd {...text(exercise.correctAnswer)} className={cn(text(exercise.correctAnswer).className, "text-pen")}>
-                {typeset(exercise.correctAnswer)}
+              <dd className="text-pen">
+                <Answer language={language}>{exercise.correctAnswer}</Answer>
               </dd>
             </>
           )}
@@ -249,5 +245,22 @@ function CorrectedQuestion({
         {!heard && note}
       </div>
     </li>
+  );
+}
+
+function Answer({ children, language, struck }: { children: string; language: LanguageConfig; struck?: boolean }) {
+  const Tag = struck ? "s" : "span";
+  const content = isContent(language, children);
+  return (
+    <Tag
+      lang={content ? language.contentLang : undefined}
+      className={cn(
+        content ? "chinese text-lg" : "font-semibold",
+        content && breaks(children),
+        struck && "decoration-pen decoration-2"
+      )}
+    >
+      {content ? children : <Mixed>{children}</Mixed>}
+    </Tag>
   );
 }

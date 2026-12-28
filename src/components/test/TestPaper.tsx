@@ -12,7 +12,7 @@ import { formatClock } from "@/lib/utils";
 import type { MockTest } from "@/types/test";
 import AnswerSheet from "./AnswerSheet";
 import Passage from "./Passage";
-import { breaks, isContent, print, sectionName, typeset } from "./print";
+import { breaks, isContent, print, sectionName } from "./print";
 import type { Attempt } from "./useMockTest";
 
 /** The test under way: one question at a time, the clock, the answer sheet. Nothing is corrected here. */
@@ -124,7 +124,7 @@ function PaperQuestion({ language, attempt }: { language: LanguageConfig; attemp
         <span className="flex gap-3">
           <span className="shrink-0 text-spot tabular-nums">{currentIndex + 1}</span>
           <span className="min-w-0">
-            <Mixed>{typeset(printed.ask)}</Mixed>
+            <Mixed>{printed.ask}</Mixed>
           </span>
         </span>
       }
@@ -158,7 +158,7 @@ function PaperQuestion({ language, attempt }: { language: LanguageConfig; attemp
           <details>
             <summary className="link tap-target w-fit list-none [&::-webkit-details-marker]:hidden">Voir l’indice</summary>
             <p className="mt-2 max-w-[62ch]">
-              <Mixed>{typeset(printed.hint)}</Mixed>
+              <Mixed>{printed.hint}</Mixed>
             </p>
           </details>
         )}
@@ -195,7 +195,7 @@ function Option({
         lang={content ? language.contentLang : undefined}
         className={cn("min-w-0", content && "chinese text-xl", breaks(children))}
       >
-        {typeset(children)}
+        {content ? children : <Mixed>{children}</Mixed>}
       </span>
     </span>
   );

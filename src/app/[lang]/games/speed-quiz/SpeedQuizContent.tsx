@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import { type GameWord } from "@/lib/game-data";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
 import { Choice, Choices } from "@/components/Choices";
+import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
 import { ScoreMark, Stamp } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
@@ -251,7 +252,9 @@ export default function SpeedQuizContent({
                       }
                       onClick={() => handleAnswer(i)}
                     >
-                      {option}
+                      <span>
+                        <Mixed>{option}</Mixed>
+                      </span>
                     </Choice>
                   ))}
                 </Choices>

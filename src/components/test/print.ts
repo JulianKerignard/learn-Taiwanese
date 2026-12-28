@@ -57,9 +57,6 @@ function underline(text: string, ask: string): string {
 export const isContent = (language: LanguageConfig, value: string): boolean =>
   language.code === "ja" ? hasJapanese(value) : hasChinese(value);
 
-/** The corpus puts plain spaces before French punctuation: a "?" would start a line of its own. */
-export const typeset = (text: string) => text.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0");
-
 /** Beginners' Japanese is written with a space between words: a line breaks there, not inside one. */
 export const breaks = (text: string) => text.includes(" ") && "wrap-break-word [word-break:keep-all]";
 

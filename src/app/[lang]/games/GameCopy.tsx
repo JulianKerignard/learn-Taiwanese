@@ -3,6 +3,7 @@
 import { useEffect, type ReactNode } from "react";
 import Link from "next/link";
 import AudioButton from "@/components/AudioButton";
+import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import type { GameWord } from "@/lib/game-data";
@@ -87,7 +88,9 @@ function MissedWord({ word, contentLang }: { word: GameWord; contentLang: string
           {/* A word written in kana is its own reading. */}
           <PinyinDisplay romanization={word.romanization} reading={word.reading === word.term ? undefined : word.reading} mode={mode} size="lg" />
         </span>
-        <span className="block">{word.french}</span>
+        <span className="block">
+          <Mixed>{word.french}</Mixed>
+        </span>
       </span>
     </li>
   );

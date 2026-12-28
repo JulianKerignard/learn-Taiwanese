@@ -3,6 +3,7 @@
 import { useState, useCallback, type CSSProperties } from "react";
 import { type GameWord } from "@/lib/game-data";
 import AudioButton from "@/components/AudioButton";
+import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
 import { Stamp } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
@@ -133,7 +134,7 @@ export default function HiddenWordContent({
       </SittingHead>
       <div className="page max-md:pt-6 max-md:pb-8">
         <Question
-          title={target ? `Comment dit-on « ${target.french} » ?` : "\u00a0"}
+          title={<Mixed>{target ? `Comment dit-on « ${target.french} » ?` : "\u00a0"}</Mixed>}
           answer={
             <>
               <div className="flex items-center gap-4">
