@@ -9,6 +9,7 @@ import { useClientState } from "@/lib/use-client-state";
 import { formatClock } from "@/lib/utils";
 import type { MockTest } from "@/types/test";
 import { sectionName } from "./print";
+import SheetSquares from "./SheetSquares";
 import { passingCount, type Attempt } from "./useMockTest";
 
 const RULES = [
@@ -22,7 +23,7 @@ const RULES = [
 export default function TestCover({
   lang,
   test,
-  attempt: { draft, startTest },
+  attempt: { questions, draft, startTest },
   rootRef,
 }: {
   lang: LanguageSegment;
@@ -32,7 +33,7 @@ export default function TestCover({
 }) {
   const language = LANGUAGES[lang];
   const [best] = useClientState(() => getBestResult(test.id), null, test.id);
-  const answered = draft?.answers.length ?? 0;
+  const answered = new Map(draft?.answers);
 
   return (
     <>
@@ -42,25 +43,35 @@ export default function TestCover({
         tabIndex={-1}
         className="page grid gap-x-16 gap-y-10 focus-visible:outline-none max-md:pb-40 md:grid-cols-2"
       >
-        <dl className="ruled self-start">
-          {test.sections.map((section) => (
-            <div key={section.id} className="flex items-baseline justify-between gap-6 py-3.5">
-              <dt>
-                {sectionName(section)}{" "}
-                <span lang={language.contentLang} className="chinese text-soft max-md:block md:ml-2">
-                  {section.titleNative}
-                </span>
-              </dt>
-              <dd className="shrink-0 font-bold tabular-nums">{section.exercises.length} questions</dd>
-            </div>
-          ))}
-          <Fact label="Durée" value={`${test.timeLimitMinutes} min`} />
-          <Fact
-            label="Note de passage"
-            value={`${Math.round(test.passingScore * 100)} %, soit ${passingCount(test)} sur ${test.totalQuestions}`}
-          />
-          {best && <Fact label="Ton meilleur résultat" value={`${best.percentage} %`} />}
-        </dl>
+        <div>
+          <ul className="ruled">
+            {test.sections.map((section) => (
+              <li key={section.id} className="flex flex-col gap-3 pt-3.5 pb-5">
+                <p className="flex items-baseline justify-between gap-6">
+                  <span>
+                    {sectionName(section)}{" "}
+                    <span lang={language.contentLang} className="chinese whitespace-nowrap text-soft max-lg:block lg:ml-2">
+                      {section.titleNative}
+                    </span>
+                  </span>
+                  <strong className="shrink-0 tabular-nums">{section.exercises.length} questions</strong>
+                </p>
+                <SheetSquares
+                  first={questions.indexOf(section.exercises[0]) + 1}
+                  squares={section.exercises.map((ex) => (answered.has(ex.id) ? "filled" : "blank"))}
+                />
+              </li>
+            ))}
+          </ul>
+          <dl className="ruled [&>:first-child]:border-t-0">
+            <Fact label="Durée" value={`${test.timeLimitMinutes} min`} />
+            <Fact
+              label="Note de passage"
+              value={`${Math.round(test.passingScore * 100)} %, soit ${passingCount(test)} sur ${test.totalQuestions}`}
+            />
+            {best && <Fact label="Ton meilleur résultat" value={`${best.percentage} %`} />}
+          </dl>
+        </div>
 
         <div className="flex flex-col items-start gap-8">
           <ol className="flex flex-col gap-3">
@@ -75,10 +86,10 @@ export default function TestCover({
             {draft ? (
               <div className="flex flex-col gap-3">
                 <p>
-                  <strong>Épreuve en pause.</strong> {answered} {answered > 1 ? "réponses" : "réponse"} sur {test.totalQuestions},
-                  il reste {formatClock(draft.timeRemaining)}.
+                  <strong>Épreuve en pause.</strong> {answered.size} {answered.size > 1 ? "réponses" : "réponse"} sur{" "}
+                  {test.totalQuestions}, il reste {formatClock(draft.timeRemaining)}.
                 </p>
-                <div className="flex flex-wrap gap-2.5 max-md:*:flex-1">
+                <div className="flex gap-2.5 max-md:*:flex-auto max-md:*:px-2">
                   <button type="button" onClick={() => startTest(draft)} className="btn-primary">
                     Reprendre
                   </button>

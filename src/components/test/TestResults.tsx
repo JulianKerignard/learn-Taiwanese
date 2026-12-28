@@ -16,6 +16,7 @@ import type { MockTest, TestResult } from "@/types/test";
 import Passage from "./Passage";
 import PassSeal from "./PassSeal";
 import { breaks, isContent, print, sectionName, typeset } from "./print";
+import SheetSquares from "./SheetSquares";
 import { passingCount, type Attempt } from "./useMockTest";
 
 /** The corrected copy: the grade, the seal, each section, then every question. */
@@ -110,10 +111,9 @@ export default function TestResults({
                     {section.correct} / {section.total}
                   </span>
                 </p>
-                <MarkedSquares
-                  exercises={test.sections[i].exercises}
+                <SheetSquares
                   first={questions.indexOf(test.sections[i].exercises[0]) + 1}
-                  answers={answers}
+                  squares={test.sections[i].exercises.map((ex) => (missed.includes(ex) ? "struck" : "filled"))}
                 />
               </li>
             ))}
@@ -133,67 +133,22 @@ export default function TestResults({
               onChange={setShown}
             />
           )}
-          <ol
-            id={`panel-${shown}`}
-            role={missed.length > 0 ? "tabpanel" : undefined}
-            aria-label="Correction"
-            className="ruled [&>:first-child]:border-t-0"
-          >
-            {(shown === "missed" ? missed : questions).map((exercise) => (
-              <CorrectedQuestion
-                key={exercise.id}
-                number={questions.indexOf(exercise) + 1}
-                exercise={exercise}
-                given={answers.get(exercise.id)}
-                language={language}
-              />
-            ))}
-          </ol>
+          <div {...(missed.length > 0 && { id: `panel-${shown}`, role: "tabpanel", "aria-label": "Questions corrigées" })}>
+            <ol className="ruled [&>:first-child]:border-t-0">
+              {(shown === "missed" ? missed : questions).map((exercise) => (
+                <CorrectedQuestion
+                  key={exercise.id}
+                  number={questions.indexOf(exercise) + 1}
+                  exercise={exercise}
+                  given={answers.get(exercise.id)}
+                  language={language}
+                />
+              ))}
+            </ol>
+          </div>
         </section>
       </div>
     </>
-  );
-}
-
-/** A section of the answer sheet, handed back: filled in where the answer is right, struck out where it is not. */
-function MarkedSquares({
-  exercises,
-  first,
-  answers,
-}: {
-  exercises: Exercise[];
-  /** Number of the first question. */
-  first: number;
-  answers: Map<string, string>;
-}) {
-  const columns = Math.min(12, Math.ceil(exercises.length / 2));
-  return (
-    <div aria-hidden="true" className="[container-type:inline-size]">
-      <div
-        className="grid w-fit border-t border-l border-rule"
-        style={{ gridTemplateColumns: `repeat(${columns}, min(1.75rem, (100cqw - 1px) / ${columns}))` }}
-      >
-        {exercises.map((exercise, i) => {
-          const right = answers.get(exercise.id) === exercise.correctAnswer;
-          return (
-            <span
-              key={exercise.id}
-              className={cn(
-                "relative grid aspect-square place-items-center border-r border-b border-rule text-xs tabular-nums",
-                right && "bg-spot text-white"
-              )}
-            >
-              {first + i}
-              {!right && (
-                <svg viewBox="0 0 28 28" className="absolute inset-0 stroke-pen" strokeWidth="2.4" strokeLinecap="round">
-                  <path d="M4 24 24 4" />
-                </svg>
-              )}
-            </span>
-          );
-        })}
-      </div>
-    </div>
   );
 }
 
@@ -266,7 +221,7 @@ function CorrectedQuestion({
       </div>
       {/* On a phone, under the question and not under its number. */}
       <div className="flex flex-col gap-3 max-md:pl-12">
-        <dl className="grid grid-cols-[auto_1fr] items-baseline gap-x-5 gap-y-2">
+        <dl className="grid grid-cols-[auto_minmax(0,1fr)] items-baseline gap-x-5 gap-y-2">
           <dt className="text-sm text-soft">Ta réponse</dt>
           <dd className="flex gap-2">
             {given === undefined ? (
