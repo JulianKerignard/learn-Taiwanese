@@ -65,7 +65,7 @@ export default function ToneScore({ pairs, onPairs }: { pairs: number; onPairs: 
                     <SideReading reading={reading} className="text-[0.27em] text-soft" />
                   </span>
                 </span>
-                <p className="p-1.5 leading-tight md:p-3">
+                <p className="p-1.5 leading-tight max-[22rem]:px-0.5 md:p-3">
                   <span className="block font-semibold md:text-xl">{pinyin}</span>
                   <span className="text-xs md:text-base">{french}</span>
                 </p>
