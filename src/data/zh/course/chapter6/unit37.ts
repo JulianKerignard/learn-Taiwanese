@@ -115,7 +115,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne jette jamais tes reçus à Taïwan. La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (~280 000€).",
+            "Ne jette jamais tes reçus à Taïwan. La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (environ 280 000 €).",
         },
       ],
     },

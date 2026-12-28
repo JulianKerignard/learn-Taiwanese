@@ -205,7 +205,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Garde tes reçus. À Taïwan, les reçus de caisse (統一發票 tǒngyī fāpiào) participent à une loterie nationale bimestrielle. Le gros lot : 10 millions NT$ (~280 000€). Les Taïwanais vérifient religieusement leurs numéros tous les deux mois. De nombreuses apps (comme 發票存摺) permettent de scanner et vérifier automatiquement. Même les petits reçus de 50 NT$ peuvent gagner le gros lot.",
+          "Garde tes reçus. À Taïwan, les reçus de caisse (統一發票 tǒngyī fāpiào) participent à une loterie nationale bimestrielle. Le gros lot : 10 millions NT$ (environ 280 000 €). Les Taïwanais vérifient religieusement leurs numéros tous les deux mois. De nombreuses apps (comme 發票存摺) permettent de scanner et vérifier automatiquement. Même les petits reçus de 50 NT$ peuvent gagner le gros lot.",
       },
     ],
   },

@@ -80,7 +80,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Erreur 4 : Confondre les paires de tons 2+4 et 4+2.\n\n明天 (míng²tiān¹) vs 問題 (wèn⁴tí²) : l'ordre des tons change le rythme complètement. Les Français ont du mal à maintenir la distinction quand les mots s'enchaînent.\n\nSolution : exagère le contraste. Sur 2+4 (montée-descente), pense à une montagne. Sur 4+2 (descente-montée), pense à une vallée.",
+            "Erreur 4 : Confondre les paires de tons 2+4 et 4+2.\n\n學校 (xué²xiào⁴) vs 問題 (wèn⁴tí²) : l'ordre des tons change le rythme complètement. Les Français ont du mal à maintenir la distinction quand les mots s'enchaînent.\n\nSolution : exagère le contraste. Sur 2+4 (montée-descente), pense à une montagne. Sur 4+2 (descente-montée), pense à une vallée.",
         },
         {
           type: "text",
@@ -111,7 +111,7 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 星期 xīngqī, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 中國 zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn\n4+neutre : 認識 rènshi",
+            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 星期 xīngqī, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 中國 zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學校 xuéxiào, 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn\n4+neutre : 認識 rènshi",
         },
         {
           type: "tip",

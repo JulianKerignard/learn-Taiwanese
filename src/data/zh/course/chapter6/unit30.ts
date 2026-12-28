@@ -23,7 +23,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Depuis le début du parcours, tu as appris :\n\n- ~500 mots de vocabulaire en caractères traditionnels\n- Les 4 tons + le ton neutre, le sandhi tonal, et les erreurs à éviter\n- 30+ classificateurs (de 個 à 把)\n- Les particules aspectuelles : 了 (accompli/changement), 過 (expérience), 會 (futur/capacité)\n- Les structures comparatives : 比, 最, 更, 跟...一樣\n- Les connecteurs logiques : 因為...所以, 雖然...但是, 如果...就\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- La négation : 不 (présent/futur) vs 沒 (passé)\n- Les questions : 嗎, A不A, mots interrogatifs",
+            "Depuis le début du parcours, tu as appris :\n\n- Près de 800 mots, en caractères traditionnels\n- Les 4 tons + le ton neutre, le sandhi tonal, et les erreurs à éviter\n- 30+ classificateurs (de 個 à 把)\n- Les particules aspectuelles : 了 (accompli/changement), 過 (expérience), 會 (futur/capacité)\n- Les structures comparatives : 比, 最, 更, 跟...一樣\n- Les connecteurs logiques : 因為...所以, 雖然...但是, 如果...就\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- La négation : 不 (présent/futur) vs 沒 (passé)\n- Les questions : 嗎, A不A, mots interrogatifs",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit30: CourseUnit = {
         {
           type: "tip",
           content:
-            "500 mots peuvent sembler peu, mais ils suffisent pour se débrouiller. Avec eux et les structures grammaticales que tu connais, tu peux exprimer ~80% de ce que tu veux dire au quotidien à Taïwan.",
+            "800 mots peuvent sembler peu, mais ils suffisent pour se débrouiller. Avec eux et les structures que tu connais, tu peux dire l'essentiel au quotidien à Taïwan.",
         },
       ],
     },
@@ -49,7 +49,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Le prochain palier : TOCFL Level 2 (Band A2 complet) = ~1000 mots. C'est le double de ce que tu sais, mais la moitié du travail est déjà faite : tu as les structures, il te manque juste du vocabulaire.",
+            "Le prochain palier : TOCFL Level 2 (Band A2 complet), environ 1 000 mots. Tu n'en es pas loin : tu as les structures, il te manque environ 200 mots.",
         },
         {
           type: "text",
@@ -188,7 +188,7 @@ export const unit30: CourseUnit = {
   },
 
   keyPoints: [
-    "Depuis le début du parcours : ~500 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire de base, culture taïwanaise.",
+    "Depuis le début du parcours : près de 800 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire de base, culture taïwanaise.",
     "Niveau atteint : TOCFL Band A1-A2, suffisant pour te débrouiller et communiquer au quotidien à Taïwan.",
     "Prochaine étape : TOCFL Level 2 (~1000 mots). Écoles recommandées : NTNU MTC, NTU ICLP. Apps : Pleco, Anki, HelloTalk.",
     "Pour progresser en immersion : parler avec les gens, regarder des dramas, écouter des podcasts, lire dans la rue.",

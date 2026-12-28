@@ -169,7 +169,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche :\n1) Le gouvernement annonce 停班停課 (suspension du travail et de l'école). Consulte le site officiel DGBAS la veille au soir.\n2) Stocke eau et nourriture pour 2-3 jours.\n3) Ferme les fenêtres et colle du ruban adhésif en X.\n4) Ne sors pas pendant le typhon.\n5) Après le typhon, les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
+            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche :\n1) Chaque ville ou comté décide du 停班停課 (suspension du travail et de l'école). La liste paraît sur le site de la DGPA (人事行政總處), en général la veille au soir.\n2) Stocke eau et nourriture pour 2-3 jours.\n3) Ferme les fenêtres et colle du ruban adhésif en X.\n4) Ne sors pas pendant le typhon.\n5) Après le typhon, les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
         },
         {
           type: "tip",

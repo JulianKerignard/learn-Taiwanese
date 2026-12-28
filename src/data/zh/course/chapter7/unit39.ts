@@ -33,7 +33,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Avec ce parcours, tu vises le Band A, Level 1-2. Tu connais environ 600 mots et les principales structures grammaticales : c'est suffisant pour passer le test avec confiance.",
+            "Avec ce parcours, tu vises le Band A, Level 1-2. Tu connais près de 800 mots et les principales structures : de quoi passer le Level 1 sans crainte, et tenter le Level 2.",
         },
         {
           type: "tip",

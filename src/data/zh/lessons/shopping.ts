@@ -14,7 +14,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Pour te donner des repères concrets en 2026 : un repas dans un stand de rue ou un petit restaurant coûte entre 60 et 120 NT$, un bubble tea entre 40 et 70 NT$, un trajet en MRT entre 20 et 65 NT$, un café chez Starbucks entre 120 et 180 NT$, un loyer pour un studio à Taipei entre 8 000 et 15 000 NT$ par mois selon le quartier, et le SMIC taïwanais est d'environ 27 470 NT$ par mois. Le coût de la vie à Taïwan est significativement inférieur à celui de la France, surtout pour la nourriture et les transports, mais les loyers à Taipei peuvent être élevés dans les quartiers centraux.",
+          "Pour te donner des repères concrets en 2026 : un repas dans un stand de rue ou un petit restaurant coûte entre 60 et 120 NT$, un bubble tea entre 40 et 70 NT$, un trajet en MRT entre 20 et 65 NT$, un café chez Starbucks entre 120 et 180 NT$, un loyer pour un studio à Taipei entre 8 000 et 15 000 NT$ par mois selon le quartier, et le SMIC taïwanais est de 29 500 NT$ par mois. Le coût de la vie à Taïwan est significativement inférieur à celui de la France, surtout pour la nourriture et les transports, mais les loyers à Taipei peuvent être élevés dans les quartiers centraux.",
       },
       {
         type: "example",
@@ -49,7 +49,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les supérettes (便利商店 biànlì shāngdiàn) font partie de la vie de tous les jours à Taïwan. Il y en a plus de 13 000 à travers l'île, dont environ 6 900 7-Eleven (la plus haute densité de 7-Eleven au monde) et 4 000 FamilyMart : tu n'es jamais à plus de quelques minutes à pied d'une supérette. Elles sont ouvertes 24h/24, 7j/7, 365 jours par an, et on n'y va pas que pour faire ses courses.",
+          "Les supérettes (便利商店 biànlì shāngdiàn) font partie de la vie de tous les jours à Taïwan. Il y en a plus de 13 000 à travers l'île, dont plus de 7 000 7-Eleven et plus de 4 000 FamilyMart : tu n'es jamais à plus de quelques minutes à pied d'une supérette. Elles sont ouvertes 24h/24, 7j/7, 365 jours par an, et on n'y va pas que pour faire ses courses.",
       },
       {
         type: "text",

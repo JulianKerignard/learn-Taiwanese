@@ -7,7 +7,7 @@ export const unit88: CourseUnit = {
   titleNative: "HSK二級結業考試",
   chapter: 5,
   description:
-    "L'examen de fin du HSK 2 et le bilan de ce que tu sais : environ 1 000 mots, la grammaire du niveau, des textes simples et la conversation du quotidien. Avec des ressources pour la suite.",
+    "L'examen de fin du HSK 2 et le bilan de ce que tu sais : environ 750 mots, la grammaire du niveau, des textes simples et la conversation du quotidien. Avec des ressources pour la suite.",
   icon: "考",
 
   sections: [
@@ -23,7 +23,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "**Vocabulaire.** Environ 1000 mots couvrant : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, présentation), la vie professionnelle (bureau, congé, réunions), la santé (symptômes, médecin, pharmacie), et la culture taïwanaise (marchés de nuit, temples, fêtes).",
+            "**Vocabulaire.** Environ 750 mots : la vie quotidienne (nourriture, transport, logement, achats), les interactions sociales (invitations, refus, compliments, présentation), la vie professionnelle (bureau, congé, réunions), la santé (symptômes, médecin, pharmacie), et la culture taïwanaise (marchés de nuit, temples, fêtes).",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "**Niveau.** Ton niveau correspond à : HSK 2 (nouveau standard) / TOCFL Band A2. Cela signifie que tu peux gérer la plupart des situations de la vie quotidienne de manière autonome.",
+            "**Niveau.** Tu approches du TOCFL Band A2, qui demande environ 1 000 mots. Tu peux déjà te débrouiller seul dans la plupart des situations de la vie quotidienne.",
         },
         {
           type: "tip",
@@ -121,7 +121,7 @@ export const unit88: CourseUnit = {
   ],
 
   keyPoints: [
-    "HSK 2 = ~1000 mots, 10 structures de base, TOCFL Band A2.",
+    "Fin du HSK 2 : environ 750 mots, 10 structures de base, un pied dans le TOCFL Band A2.",
     "Tu peux gérer la plupart des situations quotidiennes à Taïwan de manière autonome.",
     "Pour le HSK 3 : écoles de langue (NTNU, NTU), podcasts, séries taïwanaises, applications.",
     "Pour progresser : pratiquer chaque jour et ne pas avoir peur de se tromper.",
@@ -411,7 +411,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex9",
       type: "comprehension",
-      question: "Combien de mots environ connaît-on au niveau HSK 2 ?",
+      question: "Combien de mots demande à peu près le TOCFL Band A2 ?",
       correctAnswer: "Environ 1000 mots",
       options: [
         "Environ 1000 mots",

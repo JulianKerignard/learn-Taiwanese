@@ -18,7 +18,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Au bout du parcours, voici ce que tu connais :\n\n- ~600 mots de vocabulaire actif en caractères traditionnels\n- Les 4 tons + le ton neutre + le sandhi tonal complet\n- Le zhuyin (Bopomofo) : tu sais lire et transcrire\n- La grammaire : 了₁/了₂, 過, 會, 把, 的/得/地, 比, 太...了, 最, 更\n- 30+ classificateurs courants\n- Les connecteurs : 因為...所以, 雖然...但是, 如果...就, 不但...而且\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- Les compléments directionnels, de degré et résultatifs",
+            "Au bout du parcours, voici ce que tu connais :\n\n- Près de 800 mots, en caractères traditionnels\n- Les 4 tons + le ton neutre + le sandhi tonal complet\n- Le zhuyin (Bopomofo) : tu sais lire et transcrire\n- La grammaire : 了₁/了₂, 過, 會, 把, 的/得/地, 比, 太...了, 最, 更\n- 30+ classificateurs courants\n- Les connecteurs : 因為...所以, 雖然...但是, 如果...就, 不但...而且\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- Les compléments directionnels, de degré et résultatifs",
         },
         {
           type: "text",
@@ -147,7 +147,7 @@ export const unit40: CourseUnit = {
   },
 
   keyPoints: [
-    "Au bout du parcours : ~600 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taïwanaise.",
+    "Au bout du parcours : près de 800 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taïwanaise.",
     "Niveau atteint : TOCFL Band A (Level 1-2) / HSK 2-3 / CECR A1-A2. De quoi te débrouiller à Taïwan.",
     "Prochaine étape : TOCFL Level 3 (Band B, ~2500 mots). Ressources : NTNU MTC, séries TV, podcasts taïwanais.",
     "Trois habitudes à garder : immersion (vivre en chinois), étude structurée (manuels/école), pratique active (parler chaque jour).",

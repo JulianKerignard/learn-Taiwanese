@@ -250,7 +250,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Classificateur taïwanais notable : 台 (tái) pour les machines et appareils. 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur), 一台電視 (un téléviseur). En Chine continentale, on dit plutôt 臺 ou on utilise d'autres classificateurs, mais à Taïwan 台 est standard et très fréquent.",
+            "台 (tái) compte les machines et les appareils : 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur), 一台電視 (un téléviseur). À Taïwan, il sert aussi pour les voitures et les scooters : 一台車 (une voiture).",
         },
         {
           type: "example",
@@ -258,7 +258,7 @@ export const unit06: CourseUnit = {
           romanization: "yì tái diànnǎo / yì tái lěngqì / yì tái shǒujī",
           translation: "un ordinateur, un climatiseur, un téléphone",
           content:
-            "台 (tái) : classificateur taïwanais pour les machines et appareils électroniques.",
+            "台 (tái) : le classificateur des machines et des appareils électroniques.",
         },
         {
           type: "tip",

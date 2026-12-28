@@ -43,7 +43,7 @@ export const unit29: CourseUnit = {
         {
           type: "tip",
           content:
-            "Tu n'as pas besoin de connaître toute la grammaire chinoise pour communiquer. Ces 10 structures + 500 mots de vocabulaire = conversations fluides au quotidien. La suite, c'est du perfectionnement.",
+            "Tu n'as pas besoin de connaître toute la grammaire chinoise pour communiquer. Avec ces 10 structures et les mots du parcours, tu tiens déjà une conversation du quotidien.",
         },
       ],
     },

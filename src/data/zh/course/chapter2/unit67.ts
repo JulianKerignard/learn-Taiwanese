@@ -135,7 +135,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "La supérette taïwanaise est à la fois un magasin et un centre de services. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde), il y en a une à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
+            "La supérette taïwanaise est à la fois un magasin et un centre de services. Avec plus de 13 000 points de vente pour 23 millions d'habitants (une des plus fortes densités au monde), il y en a une à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
         },
         {
           type: "example",

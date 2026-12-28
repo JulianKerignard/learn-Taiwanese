@@ -952,7 +952,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     chapter: 5,
     title: "Examen du HSK 2",
     titleNative: "HSK二級結業考試",
-    description: "L'examen de fin du HSK 2 et le bilan de ce que tu sais : environ 1 000 mots, la grammaire du niveau, des textes simples et la conversation du quotidien. Avec des ressources pour la suite.",
+    description: "L'examen de fin du HSK 2 et le bilan de ce que tu sais : environ 750 mots, la grammaire du niveau, des textes simples et la conversation du quotidien. Avec des ressources pour la suite.",
     icon: "考",
     requiredScore: 0.7,
     prerequisites: ["unit-87"],

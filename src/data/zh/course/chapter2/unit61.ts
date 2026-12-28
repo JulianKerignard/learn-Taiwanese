@@ -151,7 +151,7 @@ export const unit61: CourseUnit = {
           romanization: "biànlì shāngdiàn shénme dōu yǒu.",
           translation: "La supérette a de tout.",
           content:
-            "Taïwan possède la plus haute densité de supérettes au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les supérettes sont ouvertes 24h/24 : on y mange, on y paie ses factures, on y retire de l'argent.",
+            "Taïwan a une des plus fortes densités de supérettes au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les supérettes sont ouvertes 24h/24 : on y mange, on y paie ses factures, on y retire de l'argent.",
         },
         {
           type: "example",

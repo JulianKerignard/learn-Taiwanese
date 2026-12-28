@@ -44,7 +44,7 @@ export const unit86: CourseUnit = {
         {
           type: "tip",
           content:
-            "En traduction FR→ZH, la difficulté principale est l'ordre des mots. Le chinois suit strictement le schéma Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps et de lieu se placent **avant** le verbe, contrairement au français.",
+            "En traduction FR→ZH, la difficulté principale est l'ordre des mots. Le chinois suit le schéma Sujet + Temps + Lieu + Verbe + Objet. Les compléments de temps et de lieu se placent **avant** le verbe, contrairement au français.",
         },
       ],
     },
@@ -125,7 +125,7 @@ export const unit86: CourseUnit = {
   ],
 
   keyPoints: [
-    "L'ordre des mots chinois : Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps se placent **avant** le verbe.",
+    "L'ordre des mots chinois : Sujet + Temps + Lieu + Verbe + Objet. Les compléments de temps et de lieu se placent **avant** le verbe.",
     "Avec 把, le verbe doit toujours être suivi d'un complément (résultatif, directionnel, 了).",
     "被 + agent + verbe + complément pour le passif. L'agent peut être omis si on ne sait pas qui a fait l'action.",
     "只要...就 = du moment que. 雖然...但是 = bien que. 不但...而且 = non seulement...mais aussi.",
