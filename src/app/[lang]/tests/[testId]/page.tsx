@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import TestPage from "./TestPage";
+import TestRunner from "@/components/TestRunner";
 import { testsData } from "@/data/server";
-import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
+import { LANGUAGE_SEGMENTS, getLanguage, levelName } from "@/lib/language";
 
 /** Every published exam of every edition; the ids differ per language. */
 export async function generateStaticParams() {
@@ -25,7 +25,7 @@ export async function generateMetadata({
   if (!language) return {};
   const { getTestById } = await testsData(language.code);
   const test = getTestById(testId);
-  return test ? { title: test.title, description: test.description } : {};
+  return test ? { title: `${levelName(language, test.level)}, test blanc`, description: test.description } : {};
 }
 
 export default async function TestRoute({
@@ -40,6 +40,8 @@ export default async function TestRoute({
   // The exam is resolved here, not in the client component: a client import of
   // @/data/<lang>/tests would ship both editions' question banks to the browser.
   const { getTestById } = await testsData(language.code);
+  const test = getTestById(testId);
+  if (!test) notFound();
 
-  return <TestPage lang={language.segment} test={getTestById(testId)} />;
+  return <TestRunner lang={language.segment} test={test} />;
 }

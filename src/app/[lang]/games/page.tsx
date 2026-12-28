@@ -1,60 +1,20 @@
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
+import IntentLink from "@/components/IntentLink";
+import Mixed from "@/components/Mixed";
+import PageHead from "@/components/PageHead";
+import Squares from "@/components/Squares";
+import { gameWordsData } from "@/data/server";
+import { splitMora } from "@/lib/japanese";
 import { getLanguage, langHref, type LanguageCode } from "@/lib/language";
+import SpeedRecord from "./SpeedRecord";
+import { Countdown, Dot, LinkBoard, StrokeCount, linkCell } from "./pieces";
 
-// No client state here: three links. The word list the games run on is resolved
-// by each game's own server page — see ./hangman/page.tsx.
-
-interface GameCard {
-  path: string;
-  emoji: string;
-  name: string;
-  description: string;
-  color: string;
-  bg: string;
-  border: string;
-}
-
-/** Chrome shared by both editions; only the wording below changes. */
-const STYLE = {
-  matching: {
-    path: "/games/matching",
-    emoji: "\u{1F0CF}",
-    color: "from-violet-500 to-purple-600",
-    bg: "bg-violet-50",
-    border: "border-violet-200 hover:border-violet-400",
-  },
-  speedQuiz: {
-    path: "/games/speed-quiz",
-    emoji: "⚡",
-    color: "from-amber-500 to-orange-600",
-    bg: "bg-amber-50",
-    border: "border-amber-200 hover:border-amber-400",
-  },
-  hangman: {
-    path: "/games/hangman",
-    emoji: "\u{1F3AF}",
-    color: "from-emerald-500 to-teal-600",
-    bg: "bg-emerald-50",
-    border: "border-emerald-200 hover:border-emerald-400",
-  },
-} as const;
-
-// The hangman is not the same game in the two editions — Mandarin guesses the
-// characters of the word, Japanese the mora of its reading — so the names are
-// written out per edition rather than composed from the domain nouns.
-const COPY: Record<LanguageCode, Record<keyof typeof STYLE, { name: string; description: string }>> = {
-  zh: {
-    matching: { name: "Associations", description: "Relie les caractères à leur traduction" },
-    speedQuiz: { name: "Quiz éclair", description: "Traduis le plus de mots en 60 secondes" },
-    hangman: { name: "Pendu chinois", description: "Devine le caractère chinois" },
-  },
-  ja: {
-    matching: { name: "Associations", description: "Relie les mots à leur traduction" },
-    speedQuiz: { name: "Quiz éclair", description: "Traduis le plus de mots en 60 secondes" },
-    hangman: { name: "Pendu japonais", description: "Devine la lecture en kana" },
-  },
+/** The words each sample is drawn with, looked up in the list the games run on. */
+const SAMPLES: Record<LanguageCode, { link: string[]; quiz: string[]; hidden: string }> = {
+  zh: { link: ["魚", "貓", "鳥"], quiz: ["朋友", "老師", "花", "傘"], hidden: "圖書館" },
+  ja: { link: ["駅", "水", "本"], quiz: ["電車", "春", "鍵", "傘"], hidden: "魚" },
 };
 
 export async function generateMetadata({
@@ -65,7 +25,7 @@ export async function generateMetadata({
   const { lang } = await params;
   const language = getLanguage(lang);
   return language
-    ? { title: "Mini-jeux", description: `Pratiquer le vocabulaire ${language.name.toLowerCase()} en s'amusant.` }
+    ? { title: "Jeux", description: `Trois jeux pour réviser le vocabulaire en ${language.shortName.toLowerCase()}.` }
     : {};
 }
 
@@ -78,39 +38,108 @@ export default async function GamesPage({
   const language = getLanguage(lang);
   if (!language) notFound();
 
-  const copy = COPY[language.code];
-  const games: GameCard[] = (Object.keys(STYLE) as (keyof typeof STYLE)[]).map((key) => ({
-    ...STYLE[key],
-    ...copy[key],
-  }));
+  const { contentLang, segment, code } = language;
+  const { gameWords } = await gameWordsData(code);
+  const word = (term: string) => gameWords.find((w) => w.term === term) ?? gameWords[0];
+  const link = SAMPLES[code].link.map(word);
+  const [asked, ...others] = SAMPLES[code].quiz.map(word);
+  const hidden = word(SAMPLES[code].hidden);
+  const units = code === "ja" ? splitMora(hidden.reading) : [...hidden.term];
 
   return (
-    <div className="w-full mx-auto max-w-4xl">
-      <div className="mb-10 text-center">
-        <h1 className="text-display font-bold text-stone-900">Mini-jeux</h1>
-        <p className="mt-2 text-stone-500">Pratique le vocabulaire en t&apos;amusant</p>
-      </div>
+    <>
+      <PageHead lang={segment} title="Jeux" sign="games">
+        {gameWords.length} mots du parcours et des thèmes, tirés au hasard.
+      </PageHead>
+      <ul className="page py-0! md:py-0!">
+        <Game href={langHref(segment, "/games/matching")} name="Associations" rule="Relie d’un trait chaque mot à sa traduction.">
+          <LinkBoard rows={3} pairs={[{ from: 0, to: 2 }, { from: 2, to: 1 }]} className="grid-cols-[4.75rem_1fr_auto] md:grid-cols-[7rem_1fr_auto]">
+            {link.map((w, row) => (
+              <span key={w.term} className="relative py-1 pr-6 md:py-1.5" style={linkCell("left", row)}>
+                <Squares text={w.term} lang={contentLang} size="6rem" />
+                <Dot side="left" className={row === 1 ? "bg-white" : "bg-spot text-spot"} />
+              </span>
+            ))}
+            {[link[1], link[2], link[0]].map((w, row) => (
+              <span key={w.term} className="relative flex items-center pl-6 font-semibold md:text-xl" style={linkCell("right", row)}>
+                <Dot side="right" className={row === 0 ? "bg-white" : "bg-spot text-spot"} />
+                <Mixed>{w.french}</Mixed>
+              </span>
+            ))}
+          </LinkBoard>
+        </Game>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {games.map((game) => (
-          <Link
-            key={game.path}
-            href={langHref(language.segment, game.path)}
-            className={`group relative overflow-hidden rounded-2xl border ${game.border} ${game.bg} p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg`}
-          >
-            <div
-              className={`mb-4 inline-flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-to-br ${game.color} text-2xl shadow-md`}
-            >
-              {game.emoji}
-            </div>
-            <h2 className="text-title font-bold mb-1 text-stone-900">{game.name}</h2>
-            <p className="text-sm text-stone-500">{game.description}</p>
-            <div className="mt-4 text-sm font-medium text-stone-600 transition-colors group-hover:text-stone-900">
-              Jouer &rarr;
-            </div>
-          </Link>
-        ))}
-      </div>
-    </div>
+        <Game
+          href={langHref(segment, "/games/speed-quiz")}
+          name="Quiz éclair"
+          rule={"Traduis le plus de mots possible en 60\u00a0secondes."}
+          note={<SpeedRecord />}
+        >
+          <Countdown left={38} total={60} className="text-spot" />
+          <div className="mt-4 grid items-center gap-4 sm:grid-cols-[auto_1fr] md:mt-6 md:gap-10">
+            <span className="w-44 md:w-64">
+              <Squares text={asked.term} lang={contentLang} size="8rem" />
+            </span>
+            <span className="grid grid-cols-2 gap-2.5">
+              {[others[0], asked, others[1], others[2]].map((w) => (
+                <span key={w.term} className="flex min-h-12 items-center rounded-md border-[1.5px] border-soft/50 px-4 font-semibold md:min-h-14">
+                  <Mixed>{w.french}</Mixed>
+                </span>
+              ))}
+            </span>
+          </div>
+        </Game>
+
+        <Game
+          href={langHref(segment, "/games/hangman")}
+          name="Le mot caché"
+          rule={`Retrouve un mot ${code === "ja" ? "kana par kana" : "caractère par caractère"}. Chaque erreur ajoute un trait à 正, et la sixième termine la partie.`}
+        >
+          <p className="mb-3 font-semibold md:mb-4 md:text-xl"><Mixed>{hidden.french}</Mixed></p>
+          <div className="flex items-end gap-5 md:gap-10">
+            <span className="min-w-0 flex-1 md:max-w-96">
+              <Squares text={units.map((unit, i) => (i === 1 ? "\u3000" : unit)).join("")} lang={contentLang} size="8rem" />
+            </span>
+            <StrokeCount count={3} max={6} size="clamp(3.25rem, 6vw, 4.5rem)" />
+          </div>
+        </Game>
+      </ul>
+    </>
+  );
+}
+
+/** A game on the page: a piece of it, and its rule. */
+function Game({
+  href,
+  name,
+  rule,
+  note,
+  children,
+}: {
+  href: string;
+  name: string;
+  rule: string;
+  note?: ReactNode;
+  children: ReactNode;
+}) {
+  return (
+    <li className="border-b border-rule last:border-0">
+      <IntentLink
+        href={href}
+        className="group grid grid-cols-[1fr_auto] gap-x-4 py-7 md:grid-cols-[19rem_1fr] md:grid-rows-[1fr_auto_1fr] md:gap-x-16 md:py-14"
+      >
+        <h2 className="self-center text-2xl group-hover:text-spot md:self-end md:text-3xl">{name}</h2>
+        <div className="col-span-2 mt-1.5 md:col-span-1 md:mt-3">
+          <p>
+            <Mixed>{rule}</Mixed>
+          </p>
+          {note}
+        </div>
+        <span className="btn-secondary group-hover:bg-wash max-md:col-start-2 max-md:row-start-1 md:mt-5 md:place-self-start">Jouer</span>
+        <div aria-hidden="true" className="col-span-2 mt-5 min-w-0 md:col-span-1 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0 md:self-center">
+          {children}
+        </div>
+      </IntentLink>
+    </li>
   );
 }

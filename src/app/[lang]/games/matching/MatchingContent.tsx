@@ -1,66 +1,42 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
-import Link from "next/link";
+import { useState, useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import { getRandomWords, type GameWord } from "@/lib/game-data";
 import AudioButton from "@/components/AudioButton";
+import Mixed from "@/components/Mixed";
+import { ScoreMark, TopMark } from "@/components/RedPen";
+import SittingHead from "@/components/SittingHead";
+import { cn } from "@/lib/cn";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";
-
-interface Card {
-  id: number;
-  pairId: number;
-  text: string;
-  type: "term" | "french";
-  word: GameWord;
-  flipped: boolean;
-  matched: boolean;
-}
-
-function buildCards(words: GameWord[]): Card[] {
-  const cards: Card[] = [];
-  words.forEach((word, i) => {
-    cards.push({
-      id: i * 2,
-      pairId: i,
-      text: word.term,
-      type: "term",
-      word,
-      flipped: false,
-      matched: false,
-    });
-    cards.push({
-      id: i * 2 + 1,
-      pairId: i,
-      text: word.french,
-      type: "french",
-      word,
-      flipped: false,
-      matched: false,
-    });
-  });
-  // Fisher-Yates shuffle
-  for (let i = cards.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [cards[i], cards[j]] = [cards[j], cards[i]];
-  }
-  return cards;
-}
+import { formatClock, formatDuration, shuffleArray } from "@/lib/utils";
+import GameCopy from "../GameCopy";
+import ReadingSwitch from "../ReadingSwitch";
+import { Dot, LinkBoard, linkCell } from "../pieces";
 
 const PAIR_COUNT = 6;
 
 interface Game {
+  /** The left column, top to bottom. */
   words: GameWord[];
-  cards: Card[];
+  /** The right column: the word that each row translates. */
+  order: number[];
   startTime: number;
 }
 
-const NO_GAME: Game = { words: [], cards: [], startTime: 0 };
+/** Until the draw: empty squares where the words will be. */
+const NO_GAME: Game = {
+  words: Array.from({ length: PAIR_COUNT }, () => ({ term: "\u3000\u3000", reading: "", romanization: "", french: "" })),
+  order: Array.from({ length: PAIR_COUNT }, (_, i) => i),
+  startTime: 0,
+};
 
 function newGame(pool: GameWord[]): Game {
   const words = getRandomWords(pool, PAIR_COUNT);
-  return { words, cards: buildCards(words), startTime: Date.now() };
+  return { words, order: shuffleArray(words.map((_, i) => i)), startTime: Date.now() };
 }
+
+type Side = "left" | "right";
 
 // The word pool arrives as a prop: see ./page.tsx.
 export default function MatchingContent({
@@ -73,26 +49,30 @@ export default function MatchingContent({
   words: GameWord[];
 }) {
   const language = LANGUAGES[lang];
+  const { contentLang } = language;
 
   // The draw is random and the clock starts now: both wait for the client.
   const [game, setGame] = useClientState(() => newGame(pool), NO_GAME);
-  const { words, cards, startTime } = game;
-  const setCards = (update: (prev: Card[]) => Card[]) =>
-    setGame((g) => ({ ...g, cards: update(g.cards) }));
-  const [selected, setSelected] = useState<number[]>([]);
+  const { words, order, startTime } = game;
+  /** The dot the pen starts from. */
+  const [picked, setPicked] = useState<{ side: Side; word: number } | null>(null);
+  const [found, setFound] = useState<number[]>([]);
+  /** The stroke just drawn wrong: a word, and the one whose translation it reached. */
+  const [wrong, setWrong] = useState<{ left: number; right: number } | null>(null);
+  const [missed, setMissed] = useState<number[]>([]);
   const [attempts, setAttempts] = useState(0);
   const [elapsed, setElapsed] = useState(0);
   const [finished, setFinished] = useState(false);
   const [showRomanization, setShowRomanization] = useState(true);
   const locked = useRef(false);
-  /** Pairs already found. A ref, not state: nothing renders it. */
-  const matched = useRef(0);
 
   function initGame() {
     setGame(newGame(pool));
-    setSelected([]);
+    setPicked(null);
+    setFound([]);
+    setWrong(null);
+    setMissed([]);
     setAttempts(0);
-    matched.current = 0;
     setElapsed(0);
     setFinished(false);
     locked.current = false;
@@ -106,169 +86,185 @@ export default function MatchingContent({
     return () => clearInterval(interval);
   }, [startTime, finished]);
 
-  function handleCardClick(cardId: number) {
-    if (locked.current) return;
-    const card = cards.find((c) => c.id === cardId);
-    if (!card || card.flipped || card.matched) return;
-    if (selected.includes(cardId)) return;
+  function handlePick(side: Side, word: number) {
+    if (locked.current || found.includes(word)) return;
+    if (picked?.side !== (side === "left" ? "right" : "left")) {
+      setPicked(picked?.word === word ? null : { side, word });
+      return;
+    }
 
-    const newSelected = [...selected, cardId];
-    setCards((prev) =>
-      prev.map((c) => (c.id === cardId ? { ...c, flipped: true } : c))
-    );
-    setSelected(newSelected);
-
-    if (newSelected.length === 2) {
-      locked.current = true;
-      setAttempts((a) => a + 1);
-      const [firstId, secondId] = newSelected;
-      const first = cards.find((c) => c.id === firstId)!;
-      const second = cards.find((c) => c.id === secondId)!;
-
-      if (first.pairId === second.pairId) {
-        setTimeout(() => {
-          setCards((prev) =>
-            prev.map((c) =>
-              c.pairId === first.pairId ? { ...c, matched: true, flipped: true } : c
-            )
-          );
-          setSelected([]);
-          locked.current = false;
-          matched.current += 1;
-          if (matched.current === PAIR_COUNT) setFinished(true);
-        }, 400);
-      } else {
-        setTimeout(() => {
-          setCards((prev) =>
-            prev.map((c) =>
-              newSelected.includes(c.id) ? { ...c, flipped: false } : c
-            )
-          );
-          setSelected([]);
-          locked.current = false;
-        }, 1000);
+    setAttempts((a) => a + 1);
+    if (picked.word === word) {
+      setPicked(null);
+      setFound([...found, word]);
+      if (found.length + 1 === PAIR_COUNT) {
+        locked.current = true;
+        setTimeout(() => setFinished(true), 700);
       }
+    } else {
+      locked.current = true;
+      setWrong(side === "left" ? { left: word, right: picked.word } : { left: picked.word, right: word });
+      setMissed((m) => (m.includes(picked.word) ? m : [...m, picked.word]));
+      setTimeout(() => {
+        setWrong(null);
+        setPicked(null);
+        locked.current = false;
+      }, 1000);
     }
   }
 
-  const formatTime = (s: number) =>
-    `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-
-  if (words.length === 0) {
+  if (finished) {
     return (
-      <div className="w-full mx-auto max-w-4xl py-12 text-center">
-        <p className="text-stone-500">Chargement...</p>
-      </div>
+      <GameCopy
+        lang={lang}
+        game={title}
+        figures={[
+          ["Essais", String(attempts)],
+          ["Erreurs", String(attempts - PAIR_COUNT)],
+          ["Temps", formatDuration(elapsed)],
+        ]}
+        missed={missed.map((word) => words[word])}
+        onReplay={initGame}
+      >
+        {attempts === PAIR_COUNT ? (
+          <TopMark language={language} />
+        ) : (
+          <ScoreMark value={PAIR_COUNT} total={attempts} lang={contentLang} />
+        )}
+      </GameCopy>
     );
   }
 
+  const stateOf = (side: Side, word: number): CellState =>
+    found.includes(word)
+      ? "found"
+      : wrong?.[side] === word
+        ? "wrong"
+        : picked?.side === side && picked.word === word
+          ? "picked"
+          : "idle";
+  const pairs = found.map((word) => ({ from: word, to: order.indexOf(word), wrong: false }));
+  if (wrong) pairs.push({ from: wrong.left, to: order.indexOf(wrong.right), wrong: true });
+
   return (
-    <div className="w-full mx-auto max-w-2xl">
-      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <Link
-          href={langHref(lang, "/games")}
-          className="tap-target text-sm text-stone-400 hover:text-stone-600 transition-colors"
-        >
-          &larr; Retour aux jeux
-        </Link>
-        <div className="flex items-center gap-4 text-sm text-stone-600">
-          <label className="flex items-center gap-1">
-            <input
-              type="checkbox"
-              checked={showRomanization}
-              onChange={(e) => setShowRomanization(e.target.checked)}
-              className="rounded"
-            />
-            {language.copy.readingPrimary}
-          </label>
-          <span>
-            Tentatives : <strong>{attempts}</strong>
-          </span>
-          <span>
-            Temps : <strong>{formatTime(elapsed)}</strong>
-          </span>
-        </div>
-      </div>
-
-      <h1 className="text-display font-bold mb-6 text-center text-stone-900">{title}</h1>
-
-      {finished ? (
-        <div role="status" className="rounded-2xl border border-emerald-200 bg-emerald-50 p-8 text-center">
-          <div className="mb-2 text-4xl" aria-hidden>&#127881;</div>
-          <h2 className="text-title font-bold mb-2 text-emerald-700">Bravo !</h2>
-          <p className="mb-1 text-stone-600">
-            {PAIR_COUNT} paires trouvées en <strong>{attempts}</strong> tentatives
+    <>
+      <SittingHead
+        title={title}
+        exit={langHref(lang, "/games")}
+        written={found.map((word) => [...words[word].term][0])}
+        total={PAIR_COUNT}
+        lang={contentLang}
+        aside={
+          <p className="shrink-0 tabular-nums">
+            {attempts > 0 && <span className="max-sm:hidden">{attempts > 1 ? `${attempts} essais, ` : "1 essai, "}</span>}
+            {formatClock(elapsed)}
           </p>
-          <p className="mb-6 text-stone-600">
-            Temps : <strong>{formatTime(elapsed)}</strong>
-          </p>
-          <button
-            autoFocus
-            onClick={initGame}
-            className="rounded-xl bg-primary px-6 py-2.5 text-sm font-medium text-white transition-colors hover:bg-primary/90"
-          >
-            Rejouer
-          </button>
+        }
+      />
+      <div className="page grid items-center gap-y-3 max-md:pt-5 max-md:pb-8 md:grid-cols-[1fr_auto] md:gap-y-6">
+        <h2 className="text-lg md:text-xl">Relie chaque mot à sa traduction.</h2>
+        <div className="max-md:order-last max-md:mt-2">
+          <ReadingSwitch reading={language.copy.readingPrimary} checked={showRomanization} onChange={setShowRomanization} />
         </div>
-      ) : (
-        <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-          {cards.map((card, index) => (
-            <div key={card.id} className="relative aspect-[3/4] [perspective:600px]">
-              {/* Under the faces, not around them: the speaker on a revealed card
-                  is a button too, and the text of a hidden card was read aloud. */}
-              <button
-                type="button"
-                onClick={() => handleCardClick(card.id)}
-                aria-label={
-                  card.flipped || card.matched
-                    ? `${card.text}${card.matched ? ", paire trouvée" : ""}`
-                    : `Carte ${index + 1}, face cachée`
-                }
-                className="absolute inset-0 rounded-xl"
-              />
-              <div
-                className={`pointer-events-none absolute inset-0 transition-transform duration-500 [transform-style:preserve-3d] ${
-                  card.flipped || card.matched ? "[transform:rotateY(180deg)]" : ""
-                }`}
-              >
-                {/* Face cachée */}
-                <div aria-hidden="true" className="absolute inset-0 flex items-center justify-center rounded-xl bg-gradient-to-br from-primary to-primary/80 shadow-md [backface-visibility:hidden]">
-                  <span className="text-2xl font-bold text-white/80">?</span>
-                </div>
+        <p role="status" className="sr-only">
+          {wrong
+            ? `Non : « ${words[wrong.left].term} » ne veut pas dire « ${words[wrong.right].french} ».`
+            : found.length > 0 && `Oui : « ${words[found[found.length - 1]].french} ».`}
+        </p>
 
-                {/* Face visible */}
-                <div
-                  className={`absolute inset-0 flex flex-col items-center justify-center rounded-xl border-2 shadow-md [backface-visibility:hidden] [transform:rotateY(180deg)] ${
-                    card.matched ? "border-emerald-300 bg-emerald-50" : "border-stone-200 bg-white"
-                  }`}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`max-w-full px-1.5 text-center font-bold leading-tight wrap-break-word hyphens-auto ${
-                      card.type === "term"
-                        ? "chinese text-xl text-stone-900 sm:text-2xl"
-                        : "text-xs text-stone-700 sm:text-sm"
-                    }`}
-                    lang={card.type === "term" ? language.contentLang : undefined}
-                  >
-                    {card.text}
-                  </span>
-                  {card.type === "term" && (card.flipped || card.matched) && (
-                    <div className="mt-1 flex flex-col items-center gap-0.5">
-                      {showRomanization && (
-                        <span className="text-xs text-stone-500 italic">
-                          {card.word.romanization}
-                        </span>
-                      )}
-                      <AudioButton text={card.word.term} size="sm" className="pointer-events-auto" />
-                    </div>
-                  )}
-                </div>
-              </div>
-            </div>
+        <LinkBoard rows={PAIR_COUNT} pairs={pairs} className="grid-cols-[minmax(0,1.15fr)_3.25rem_minmax(0,1fr)] md:col-span-2 md:grid-cols-[26rem_1fr_26rem]">
+          {words.map((word, row) => (
+            <Cell key={row} side="left" row={row} state={stateOf("left", row)} label={word.term} lang={contentLang} onPick={() => handlePick("left", row)}>
+              <Term text={word.term} lang={contentLang} />
+              <span className="flex min-h-7 items-center gap-1.5 text-sm text-soft">
+                {word.romanization && <AudioButton text={word.term} size="sm" className="pointer-events-auto z-10 -ml-1" />}
+                {showRomanization && <span className="leading-tight">{word.romanization}</span>}
+              </span>
+            </Cell>
           ))}
-        </div>
+          {order.map((word, row) => (
+            <Cell key={row} side="right" row={row} state={stateOf("right", word)} label={words[word].french} onPick={() => handlePick("right", word)}>
+              <span className={cn("min-w-0 text-sm leading-snug font-semibold wrap-break-word hyphens-auto md:text-lg", words[word].french.length > 36 && "max-md:text-xs")}>
+                <Mixed>{words[word].french}</Mixed>
+              </span>
+            </Cell>
+          ))}
+        </LinkBoard>
+      </div>
+    </>
+  );
+}
+
+type CellState = "idle" | "picked" | "found" | "wrong";
+
+const LOOK: Record<CellState, string> = {
+  idle: "hover:bg-wash",
+  picked: "bg-wash text-spot ring-[1.5px] ring-spot ring-inset",
+  found: "text-soft",
+  wrong: "bg-pen-wash text-pen",
+};
+
+function Cell({
+  side,
+  row,
+  state,
+  label,
+  lang,
+  onPick,
+  children,
+}: {
+  side: Side;
+  row: number;
+  state: CellState;
+  label: string;
+  lang?: string;
+  onPick: () => void;
+  children: ReactNode;
+}) {
+  return (
+    <div
+      className={cn(
+        "relative my-0.5 flex rounded-md py-1.5 transition-colors md:my-1 md:py-2",
+        side === "left" ? "-ml-2 flex-col justify-center gap-0.5 pr-5 pl-2 md:flex-row md:items-center md:justify-start md:gap-4" : "items-center pr-2 pl-5",
+        LOOK[state]
       )}
+      style={linkCell(side, row)}
+    >
+      {/* Under the word, not around it: the speaker is a button too. */}
+      <button
+        type="button"
+        onClick={onPick}
+        aria-label={label}
+        aria-pressed={state === "picked"}
+        aria-disabled={state === "found"}
+        lang={lang}
+        className="absolute inset-0 cursor-pointer rounded-md aria-disabled:cursor-default"
+      />
+      <span className="pointer-events-none contents">{children}</span>
+      <Dot side={side} className={cn("pointer-events-none", state === "idle" ? "bg-white" : "bg-current", state === "found" && "text-spot")} />
     </div>
+  );
+}
+
+/** Written on one line up to four characters, on two beyond. */
+function Term({ text, lang }: { text: string; lang: string }) {
+  const chars = [...text];
+  const long = chars.length > 4;
+  return (
+    <span aria-hidden="true" lang={lang} className="squares-fit pointer-events-none block md:w-60">
+      <span
+        className={cn("squares flex-wrap", long ? "[--size:2.25rem]" : "[--size:2.75rem] md:[--size:3.25rem]")}
+        style={
+          {
+            "--n": long ? Math.ceil(chars.length / 2) : chars.length,
+            width: "calc(var(--cell) * var(--n) + 1px)",
+          } as CSSProperties
+        }
+      >
+        {chars.map((char, i) => (
+          <span key={i}>{char}</span>
+        ))}
+      </span>
+    </span>
   );
 }
