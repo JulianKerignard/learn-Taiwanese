@@ -8,7 +8,7 @@ import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 /** Past five characters the squares shrink, and furigana over them could not be read on a phone. */
 const SHORT = 5;
 
-/** The word an anecdote is about, as large as it fits: this page's picture. */
+/** The word an anecdote is about, once the text has said why. */
 export default function FactWord({ lang, native, romanization }: { lang: LanguageSegment; native: string; romanization?: string }) {
   const contentLang = useContentLang();
   const mode = useDisplayMode();
@@ -18,9 +18,9 @@ export default function FactWord({ lang, native, romanization }: { lang: Languag
   const latin = LANGUAGES[lang].readingCourse && mode === "reading" ? undefined : romanization;
 
   return (
-    <div>
-      <Squares text={term} lang={contentLang} segments={above} size={short ? "clamp(7rem, 11vw, 9rem)" : "5rem"} />
-      <p className="mt-2 flex flex-wrap items-center gap-x-3 text-lg text-soft">
+    <div className="mt-6">
+      <Squares text={term} lang={contentLang} segments={above} size="4rem" />
+      <p className="mt-1 flex flex-wrap items-center gap-x-3 text-lg text-soft">
         {reading && !above && (
           <span className="chinese" lang={contentLang}>
             {reading}

@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import ProgressContent from "./ProgressContent";
 import type { SampleWord } from "./Settings";
 import type { Course } from "./Subjects";
+import HashLinks from "@/components/HashLinks";
 import { courseData, kanaData, kanjiData, lessonsData, phonologyData, readingsData, testsData } from "@/data/server";
 import { pathOrder } from "@/data/meta";
 import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
@@ -20,8 +21,7 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
   if (!language) notFound();
   const { code } = language;
 
-  // A report only counts: what crosses to the browser is ids and characters,
-  // never a corpus.
+  // A report only counts: what crosses to the browser is ids, never a corpus.
   const [{ getUnitById }, { lessons }, { gradedTexts }, { mockTests }, phonology, kanaCourse, kanjiCourse] =
     await Promise.all([
       courseData(code),
@@ -33,15 +33,11 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
       kanjiData(code),
     ]);
 
-  const basic = (script: string) =>
-    kanaCourse?.kana.filter((sign) => sign.script === script && sign.group === "basic").map(({ id, char }) => ({ id, char })) ?? [];
-
   const course: Course = {
-    hiragana: basic("hiragana"),
-    katakana: basic("katakana"),
+    kana: kanaCourse?.kana.filter((sign) => sign.group === "basic").map(({ id }) => id) ?? [],
     kanji: kanjiCourse?.kanji.length ?? 0,
     tonePairs: phonology.kind === "tones" ? phonology.tonePairs.length : 0,
-    themes: lessons.map(({ id, icon }) => ({ id, char: icon })),
+    themes: lessons.map(({ id }) => id),
     texts: gradedTexts.map(({ id }) => id),
     tests: mockTests.map(({ id, level }) => ({ id, level })),
   };
@@ -53,5 +49,10 @@ export default async function ProgressPage({ params }: { params: Promise<{ lang:
     ? { term: word.term, reading: word.reading, romanization: word.romanization }
     : null;
 
-  return <ProgressContent lang={language.segment} course={course} sample={sample} />;
+  return (
+    <>
+      <HashLinks />
+      <ProgressContent lang={language.segment} course={course} sample={sample} />
+    </>
+  );
 }

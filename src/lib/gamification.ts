@@ -1,5 +1,4 @@
 import type { GamificationData, Achievement, XPEvent } from "@/types";
-import { currentLanguage } from "@/lib/language";
 
 // XP rewards per grade
 const XP_BY_GRADE: Record<number, number> = {
@@ -95,29 +94,27 @@ export function calculateXP(
   };
 }
 
-/** What can be earned, in the order it is shown. Named at the end of a session and on the progress page. */
+/**
+ * What can be earned, named after what it counts: `name` under a stamp,
+ * `description` in a sentence. The ids and conditions are stored, and keep their
+ * first names: a level stands for a number of points, see totalXpForLevel().
+ */
 export const ACHIEVEMENT_DEFS: Omit<Achievement, "unlockedAt">[] = [
-  { id: "first_char", name: "Premier pas", description: "Apprendre son premier {term}", icon: "sparkles", condition: "characters_1" },
-  { id: "char_10", name: "Débutant", description: "Apprendre 10 {terms}", icon: "book", condition: "characters_10" },
-  { id: "char_50", name: "Apprenti", description: "Apprendre 50 {terms}", icon: "trophy", condition: "characters_50" },
-  { id: "char_100", name: "Centurion", description: "Apprendre 100 {terms}", icon: "star", condition: "characters_100" },
-  { id: "char_500", name: "Érudit", description: "Apprendre 500 {terms}", icon: "crown", condition: "characters_500" },
-  { id: "streak_7", name: "Semaine parfaite", description: "7 jours d’affilée", icon: "flame", condition: "streak_7" },
-  { id: "streak_30", name: "Mois dédié", description: "30 jours d’affilée", icon: "flame", condition: "streak_30" },
-  { id: "streak_100", name: "Centenaire", description: "100 jours d’affilée", icon: "flame", condition: "streak_100" },
-  { id: "level_5", name: "Niveau 5", description: "Atteindre le niveau 5", icon: "zap", condition: "level_5" },
-  { id: "level_10", name: "Niveau 10", description: "Atteindre le niveau 10", icon: "zap", condition: "level_10" },
-  { id: "level_20", name: "Niveau 20", description: "Atteindre le niveau 20", icon: "zap", condition: "level_20" },
-  { id: "review_100", name: "Réviseur", description: "100 cartes révisées", icon: "repeat", condition: "reviews_100" },
-  { id: "review_1000", name: "Marathonien", description: "1\u00a0000 cartes révisées", icon: "repeat", condition: "reviews_1000" },
-  { id: "perfect_session", name: "Sans faute", description: "Une révision où chaque carte est sue", icon: "check-circle", condition: "perfect_session" },
+  { id: "first_char", name: "Premier mot", description: "Un premier mot révisé", icon: "sparkles", condition: "characters_1" },
+  { id: "char_10", name: "10 mots", description: "10 mots révisés", icon: "book", condition: "characters_10" },
+  { id: "char_50", name: "50 mots", description: "50 mots révisés", icon: "trophy", condition: "characters_50" },
+  { id: "char_100", name: "100 mots", description: "100 mots révisés", icon: "star", condition: "characters_100" },
+  { id: "char_500", name: "500 mots", description: "500 mots révisés", icon: "crown", condition: "characters_500" },
+  { id: "streak_7", name: "7 jours d’affilée", description: "7 jours d’étude d’affilée", icon: "flame", condition: "streak_7" },
+  { id: "streak_30", name: "30 jours d’affilée", description: "30 jours d’étude d’affilée", icon: "flame", condition: "streak_30" },
+  { id: "streak_100", name: "100 jours d’affilée", description: "100 jours d’étude d’affilée", icon: "flame", condition: "streak_100" },
+  { id: "level_5", name: "1\u00a0000 points", description: "1\u00a0000 points gagnés", icon: "zap", condition: "level_5" },
+  { id: "level_10", name: "4\u00a0500 points", description: "4\u00a0500 points gagnés", icon: "zap", condition: "level_10" },
+  { id: "level_20", name: "19\u00a0000 points", description: "19\u00a0000 points gagnés", icon: "zap", condition: "level_20" },
+  { id: "review_100", name: "100 réponses", description: "100 réponses données en révision", icon: "repeat", condition: "reviews_100" },
+  { id: "review_1000", name: "1\u00a0000 réponses", description: "1\u00a0000 réponses données en révision", icon: "repeat", condition: "reviews_1000" },
+  { id: "perfect_session", name: "Sans faute", description: "Une révision sans faute", icon: "check-circle", condition: "perfect_session" },
 ];
-
-/** An edition teaches caractères or mots; the badges have to say which. */
-function fillCopy(description: string): string {
-  const { copy } = currentLanguage();
-  return description.replace("{terms}", copy.terms).replace("{term}", copy.term);
-}
 
 export function checkAchievements(data: GamificationData): Achievement[] {
   const newAchievements: Achievement[] = [];
@@ -149,11 +146,7 @@ export function checkAchievements(data: GamificationData): Achievement[] {
     }
 
     if (earned) {
-      newAchievements.push({
-        ...def,
-        description: fillCopy(def.description),
-        unlockedAt: new Date().toISOString(),
-      });
+      newAchievements.push({ ...def, unlockedAt: new Date().toISOString() });
     }
   }
 

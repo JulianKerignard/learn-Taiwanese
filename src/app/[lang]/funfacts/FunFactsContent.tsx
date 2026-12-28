@@ -1,13 +1,15 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
-import { Thumb } from "@/components/Question";
 import { cn } from "@/lib/cn";
+import { longDay } from "@/lib/french";
 import type { LanguageSegment } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
+import { localDayKey } from "@/lib/utils";
 import FactIndex from "./FactIndex";
 import FactWord from "./FactWord";
 
@@ -31,18 +33,16 @@ export interface FunFactCategoryView {
 }
 
 /**
- * The page of the day, the same until midnight. The stride is a prime: every
- * anecdote has its day before one comes back, and two days running are far
- * apart in a list that goes by category.
+ * An almanac open at `day`, then leafed through backwards: the days to come
+ * keep theirs. The stride is a prime: every anecdote has its day before one
+ * comes back, and two days running are far apart in a list that goes by
+ * category.
  */
-function today(facts: readonly FunFactView[]) {
-  const now = new Date();
-  const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000;
-  const date = now.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).replace(/\b1 /, "1er ");
-  return { fact: facts[(day * 1009) % facts.length], date: date[0].toUpperCase() + date.slice(1) };
+function almanac(facts: readonly FunFactView[], day: string): FunFactView[] {
+  const number = Date.parse(day) / 86_400_000;
+  return facts.map((_, back) => facts[((number - back) * 1009) % facts.length]);
 }
 
-/** An almanac: the page of the day, then any other. */
 export default function FunFactsContent({
   lang,
   funFacts,
@@ -52,76 +52,58 @@ export default function FunFactsContent({
   funFacts: readonly FunFactView[];
   categories: readonly FunFactCategoryView[];
 }) {
-  const [{ fact: ofTheDay, date }, , ready] = useClientState(() => today(funFacts), { fact: funFacts[0], date: "" });
+  const [day, , ready] = useClientState(() => localDayKey(new Date()), "2026-01-01");
   const [hash, open] = useHashView();
   const [category, setCategory] = useState<string | null>(null);
-  const [read, setRead] = useState<string[]>([]);
   const page = useRef<HTMLElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
 
-  const fact = funFacts.find((f) => f.id === hash) ?? ofTheDay;
+  const pages = almanac(funFacts, day);
+  const fact = funFacts.find((f) => f.id === hash) ?? pages[0];
+  // An open heading is read down its list, the almanac from page to page.
+  const order = category ? funFacts.filter((f) => f.category === category) : pages;
+  const next = order[(order.indexOf(fact) + 1) % order.length];
 
+  /** In the place of the last one, for the reader who had scrolled down to it. */
   function show(id: string) {
-    const start = page.current!.getBoundingClientRect().top + window.scrollY - 16;
-    const position = Math.min(window.scrollY, start);
-    setRead([...read, fact.id]);
-    // Goes back to the top of the window. The reader who had scrolled down to
-    // the anecdote finds the next one in its place.
-    open(id);
+    const top = page.current!.getBoundingClientRect().top + window.scrollY - 16;
+    const position = Math.min(window.scrollY, top);
+    flushSync(() => open(id));
     window.scrollTo(0, position);
-  }
-
-  /** Any of those not read yet. Once all are, the one read the longest ago. */
-  function another() {
-    const pool = funFacts.filter((f) => f.id !== fact.id && (!category || f.category === category));
-    const lastRead = (f: FunFactView) => read.lastIndexOf(f.id);
-    const oldest = Math.min(...pool.map(lastRead));
-    const next = pool.filter((f) => lastRead(f) === oldest);
-    show(next[Math.floor(Math.random() * next.length)].id);
+    heading.current!.focus({ preventScroll: true });
   }
 
   return (
     <>
       <PageHead lang={lang} title="Anecdotes" sign="funfacts">
-        <p>Une par jour, ou les {funFacts.length} d’affilée.</p>
+        Une par jour, ou les {funFacts.length} d’affilée, sur la langue et le pays.
       </PageHead>
-      <div className="page grid gap-x-12 gap-y-10 max-md:pb-40 md:grid-cols-[17rem_1fr]">
+      <div className="page grid gap-x-12 gap-y-14 md:grid-cols-[minmax(0,38rem)_17rem] md:justify-between">
         {/* The prerender knows neither the day nor the address: it only holds the place. */}
-        <article ref={page} tabIndex={-1} className={cn("min-w-0 focus-visible:outline-none", !ready && "invisible")}>
-          <p className="mb-6 flex justify-between gap-4 border-b border-rule pb-2 text-sm text-soft">
+        <article ref={page} className={cn(!ready && "invisible")}>
+          <p className="mb-2 flex justify-between gap-4 text-sm text-soft">
             <span>{categories.find((c) => c.key === fact.category)?.label}</span>
-            <span className="tabular-nums">
-              {fact === ofTheDay ? date : `${funFacts.indexOf(fact) + 1} / ${funFacts.length}`}
-            </span>
+            {fact === pages[0] && <span className="first-letter:uppercase">{longDay(day)}</span>}
           </p>
-          {fact.native && <FactWord key={fact.id} lang={lang} native={fact.native} romanization={fact.romanization} />}
-          <h2 className="mt-6 max-w-[32ch] text-2xl text-balance md:text-3xl">
+          <h2 ref={heading} tabIndex={-1} className="text-xl text-balance focus-visible:outline-none md:text-3xl">
             <Mixed>{fact.title}</Mixed>
           </h2>
-          <p className="mt-4 max-w-[60ch] md:text-lg md:leading-relaxed">
+          <p className="mt-3 md:mt-4 md:text-lg md:leading-relaxed">
             <Mixed>{fact.text}</Mixed>
           </p>
+          {fact.native && <FactWord key={fact.id} lang={lang} native={fact.native} romanization={fact.romanization} />}
+          <button type="button" onClick={() => show(next.id)} className="btn-primary mt-8">
+            {category ? "Une autre de cette rubrique" : next === pages[0] ? "Revenir à celle du jour" : "Une autre anecdote"}
+          </button>
         </article>
-        <div className="flex flex-col gap-8 md:order-first">
-          <Thumb>
-            <button type="button" onClick={another} className="btn-primary w-full">
-              {category ? "Une autre de cette rubrique" : "Une autre anecdote"}
-            </button>
-          </Thumb>
-          <FactIndex
-            facts={funFacts}
-            categories={categories}
-            category={category}
-            current={ready ? fact.id : undefined}
-            onCategory={setCategory}
-            onOpen={(id) => {
-              show(id);
-              page.current?.focus({ preventScroll: true });
-            }}
-          />
-        </div>
-        <p role="status" className="sr-only">
-          {read.length > 0 && fact.title}
-        </p>
+        <FactIndex
+          facts={funFacts}
+          categories={categories}
+          category={category}
+          current={ready ? fact.id : undefined}
+          onCategory={setCategory}
+          onOpen={show}
+        />
       </div>
     </>
   );

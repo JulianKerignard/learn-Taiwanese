@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import FunFactsContent from "./FunFactsContent";
+import HashLinks from "@/components/HashLinks";
 import { funFactsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
@@ -20,10 +21,9 @@ export default async function FunFactsPage({
   const { funFacts, categories } = await funFactsData(language.code);
 
   return (
-    <FunFactsContent
-      lang={language.segment}
-      funFacts={funFacts}
-      categories={categories}
-    />
+    <>
+      <HashLinks />
+      <FunFactsContent lang={language.segment} funFacts={funFacts} categories={categories} />
+    </>
   );
 }

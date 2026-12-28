@@ -1,9 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { count } from "@/lib/french";
+import { count, list, typeset } from "@/lib/french";
 import { LANGUAGES, LANGUAGE_SEGMENTS, type LanguageSegment } from "@/lib/language";
 import { checkUser, resetEdition } from "@/lib/sync";
+
+/** The view of the page once everything is erased. */
+export const ERASED = "efface";
 
 /** What the learner would lose, counted. */
 export interface AtStake {
@@ -61,6 +64,9 @@ export default function StartOver({
       setFailed(true);
       return;
     }
+    // Every part of the page forgets what it had read, and the report says that it is done.
+    window.scrollTo(0, 0);
+    window.history.replaceState(null, "", `#${ERASED}`);
     window.location.reload();
   }
 
@@ -75,8 +81,9 @@ export default function StartOver({
       <div>
         <h2 className="text-xl md:text-2xl">Repartir de zéro</h2>
         <p className="mt-2">
-          Efface tout ce que tu as fait en {language} : cartes et dates de révision, unités, {subjects}, tests, lectures,
-          favoris, série, points, tampons et réglages.
+          {typeset(
+            `Efface tout ce que tu as fait en ${language} : cartes et dates de révision, unités, ${subjects}, tests, lectures, favoris, série, points, tampons et réglages.`
+          )}
         </p>
         <p className="mt-2 text-soft">
           Ta progression en {others.join(" et en ")} n’est pas touchée.{" "}
@@ -84,23 +91,23 @@ export default function StartOver({
             ? null
             : account
               ? `La copie gardée sur le compte ${account} est effacée aussi, donc sur tes autres appareils.`
-              : "Sans compte, ce qui est effacé ici ne reviendra pas. Si tu en as un, connecte-toi d’abord : sa copie sera effacée aussi."}
+              : "Sans compte, ce qui est effacé ici ne reviendra pas. Si tu en as un, connecte-toi d’abord\u00a0: sa copie sera effacée aussi."}
         </p>
       </div>
       {!asking ? (
         <div>
           <button ref={open} type="button" onClick={() => setAsking(true)} className="btn-secondary">
-            Effacer ma progression
+            Effacer ta progression
           </button>
         </div>
       ) : (
         <div role="group" aria-labelledby="erase-question">
           <p id="erase-question" className="text-lg font-bold">
-            {lost.length > 0 ? `Effacer ${list(lost)} ?` : `Effacer ta progression en ${language} ?`}
+            {typeset(`Effacer ${lost.length > 0 ? list(lost) : `ta progression en ${language}`} ?`)}
           </p>
           {failed && (
             <p role="alert" className="mt-2 font-semibold text-pen">
-              Le serveur ne répond pas : rien n’a été effacé, ni ici ni sur ton compte. Réessaie plus tard.
+              Le serveur ne répond pas&nbsp;: rien n’a été effacé, ni ici ni sur ton compte. Réessaie plus tard.
             </p>
           )}
           <div className="mt-4 flex flex-wrap gap-3">
@@ -116,7 +123,3 @@ export default function StartOver({
     </section>
   );
 }
-
-/** "99 cartes, 5 unités et une série de 12 jours". */
-const list = (parts: string[]) =>
-  parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} et ${parts[parts.length - 1]}`;

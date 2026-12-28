@@ -13,6 +13,10 @@ export const typeset = (text: string): string =>
 export const count = (n: number, one: string, many = `${one}s`): string =>
   `${n.toLocaleString("fr-FR")}${NBSP}${n > 1 ? many : one}`;
 
+/** "99 cartes, 5 unités et une série de 12 jours". */
+export const list = (parts: string[]): string =>
+  parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} et ${parts[parts.length - 1]}`;
+
 /** "4 min", "1 h 05". */
 export function duration(minutes: number): string {
   const hours = Math.floor(minutes / 60);

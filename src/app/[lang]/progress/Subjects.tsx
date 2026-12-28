@@ -1,192 +1,136 @@
-import Tally from "@/components/Tally";
-import { Glyph } from "@/components/Squares";
-import { cn } from "@/lib/cn";
+import type { ReactNode } from "react";
+import IntentLink from "@/components/IntentLink";
+import { courseMeta } from "@/data/meta";
 import { count } from "@/lib/french";
 import { isMastered } from "@/lib/kana";
-import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
-import type { TestResult } from "@/types/test";
-import type { KanaProgress } from "@/types/kana";
-import type { KanjiProgress } from "@/types/kanji";
-import { isAcquired, type ToneProgress } from "../[phonologie]/tones";
-import ReportLine from "./ReportLine";
+import { LANGUAGES, langHref, levelShortName, type LanguageSegment } from "@/lib/language";
+import { isAcquired } from "../[phonologie]/tones";
+import type { Learner } from "./learner";
 
 /** What there is to learn beside the path, resolved by the server page. */
 export interface Course {
-  /** The basic signs. Empty in an edition without a reading course. */
-  hiragana: Sign[];
-  katakana: Sign[];
+  /** The basic signs of both scripts. Empty in an edition without a reading course. */
+  kana: string[];
   /** How many the kanji course teaches. 0 without one. */
   kanji: number;
   /** How many the tone drill asks. 0 in an edition without tones. */
   tonePairs: number;
-  themes: Sign[];
+  themes: string[];
   texts: string[];
   tests: { id: string; level: number }[];
 }
 
-/** Something to learn that one character stands for. */
-interface Sign {
-  id: string;
-  char: string;
-}
-
-/** What the learner has done of it. */
-export interface Studied {
-  kana: KanaProgress;
-  kanji: KanjiProgress;
-  tones: ToneProgress;
-  themes: string[];
-  texts: string[];
-  tests: TestResult[];
-}
-
-/** Every subject but the path, in the order of the menus. */
-export default function Subjects({ lang, course, studied }: { lang: LanguageSegment; course: Course; studied: Studied }) {
-  const language = LANGUAGES[lang];
-  const { contentLang, readingCourse, kanjiCourse, phonology } = language;
-  const href = (path: string) => langHref(lang, path);
-  const knowsKana = ({ id }: Sign) => isMastered(studied.kana[id]);
-  const kanji = Object.values(studied.kanji).filter(isMastered).length;
-  const tones = Object.values(studied.tones).filter(isAcquired).length;
-  const texts = course.texts.filter((id) => studied.texts.includes(id)).length;
-  const tests = course.tests.map(({ id, level }) => {
-    const grades = studied.tests.flatMap(({ testId, percentage }) => (testId === id ? [percentage] : []));
-    return { id, name: levelName(language, level), best: grades.length > 0 ? Math.max(...grades) : null };
-  });
-  const taken = tests.filter(({ best }) => best !== null).length;
-
-  return (
-    <section>
-      <h2 className="mb-5 text-xl md:text-2xl">Les autres matières</h2>
-      <div className="ruled">
-        {readingCourse &&
-          [
-            { title: "Hiragana", signs: course.hiragana },
-            { title: "Katakana", signs: course.katakana },
-          ].map((script) => (
-            <Written
-              key={script.title}
-              {...script}
-              isDone={knowsKana}
-              done={["acquis", "acquis"]}
-              href={href(`/${readingCourse.slug}`)}
-              lang={contentLang}
-              byTens
-            />
-          ))}
-        {kanjiCourse && (
-          <Counted
-            title={kanjiCourse.label}
-            value={kanji}
-            max={course.kanji}
-            done={["acquis", "acquis"]}
-            href={href(`/${kanjiCourse.slug}`)}
-          />
-        )}
-        {course.tonePairs > 0 && (
-          <Counted
-            title={phonology.label}
-            value={tones}
-            max={course.tonePairs}
-            done={["paire acquise", "paires acquises"]}
-            href={href(`/${phonology.slug}`)}
-          />
-        )}
-        <Written
-          title="Thèmes"
-          signs={course.themes}
-          isDone={({ id }) => studied.themes.includes(id)}
-          done={["terminé", "terminés"]}
-          href={href("/lessons")}
-          lang={contentLang}
-        />
-        <Counted
-          title="Lecture"
-          value={texts}
-          max={course.texts.length}
-          done={["texte lu", "textes lus"]}
-          href={href("/reading")}
-        />
-        <ReportLine
-          title="Tests"
-          note={`${count(taken, "passé")} sur ${tests.length}${taken > 0 ? ", meilleure note gardée" : ""}`}
-          href={href("/tests")}
-        >
-          <span className="flex flex-wrap items-baseline gap-x-8 gap-y-4 md:gap-x-12">
-            {tests.map(({ id, name, best }) => (
-              <span key={id} className="flex items-baseline gap-3">
-                {name}
-                {/* A grade to come is a line left blank; the space keeps it at the height of a written one. */}
-                <span lang={contentLang} className="chinese h-8 min-w-16 border-b border-rule text-center text-2xl leading-none text-pen md:h-9 md:min-w-20 md:text-3xl">
-                  {best === null ? "\u00a0" : `${best}\u00a0%`}
-                  {best === null && <span className="sr-only">pas encore passé</span>}
-                </span>
-              </span>
-            ))}
-          </span>
-        </ReportLine>
-      </div>
-    </section>
-  );
-}
-
-/** A subject whose parts are characters: each is written in once known. */
-function Written({
-  title,
-  signs,
-  isDone,
-  done: [one, many],
-  href,
-  lang,
-  byTens,
-}: {
+export interface Subject {
   title: string;
-  signs: Sign[];
-  isDone: (sign: Sign) => boolean;
-  /** What a done one is called, for one and for several. */
-  done: [string, string];
-  href: string;
-  lang: string;
-  /** Too many for a line: smaller, ten or twenty to a row, two or four rows of the kana table. */
-  byTens?: boolean;
-}) {
-  return (
-    <ReportLine title={title} note={`${count(signs.filter(isDone).length, one, many)} sur ${signs.length}`} href={href}>
-      <span aria-hidden="true" className="@container block">
-        <span className={cn("flex flex-wrap gap-1", byTens && "max-w-[23rem] @[46rem]:max-w-[46rem]")}>
-          {signs.map((sign) => (
-            <Glyph
-              key={sign.id}
-              char={sign.char}
-              lang={lang}
-              size={byTens ? "min(2rem, (100cqw - 2.25rem) / 10 - 1px)" : "2.5rem"}
-              tone={isDone(sign) ? "done" : "locked"}
-            />
+  path: string;
+  figure: ReactNode;
+}
+
+/** "31 signes acquis sur 92"; before the first one, "5 en cours"; before the first try, nothing. */
+function acquired(all: { done: boolean }[], max: number, one: string, many: string): string | null {
+  const done = all.filter((sign) => sign.done).length;
+  if (done > 0) return `${count(done, one, many)} sur ${max}`;
+  return all.length > 0 ? `${all.length} en cours` : null;
+}
+
+/** The subjects begun, in the order of the menus: a line of zeros has nothing to say. */
+export function subjectsOf(lang: LanguageSegment, course: Course, learner: Learner): Subject[] {
+  const language = LANGUAGES[lang];
+  const { readingCourse, kanjiCourse, phonology } = language;
+  const { path, stats, progress } = learner;
+  const units = path.completedUnits.length;
+  const themes = course.themes.filter((id) => progress.lessonsCompleted.includes(id)).length;
+  const texts = course.texts.filter((id) => learner.texts.includes(id)).length;
+  const kana = course.kana.flatMap((id) => (learner.kana[id] ? [{ done: isMastered(learner.kana[id]) }] : []));
+  const kanji = Object.values(learner.kanji).map((sign) => ({ done: isMastered(sign) }));
+  const tones = Object.values(learner.tones).map((pair) => ({ done: isAcquired(pair) }));
+  const cards = [
+    stats.mature > 0 && count(stats.mature, "acquise"),
+    stats.learned > stats.mature && `${stats.learned - stats.mature} en cours`,
+    stats.learned === 0 && stats.total > 0 && `${stats.total} à voir`,
+  ].filter(Boolean);
+  const grades = course.tests.flatMap(({ id, level }) => {
+    const taken = learner.tests.filter(({ testId }) => testId === id).map(({ percentage }) => percentage);
+    return taken.length > 0 ? [{ id, name: levelShortName(language, level), best: Math.max(...taken) }] : [];
+  });
+
+  const subjects: (Subject | false | null)[] = [
+    {
+      title: "Parcours",
+      path: "/path",
+      figure: units > 0 && `${count(units, "unité réussie", "unités réussies")} sur ${courseMeta(language.code).allUnitMetas.length}`,
+    },
+    { title: "Cartes", path: "/revision", figure: cards.join(", ") },
+    readingCourse && {
+      title: readingCourse.label,
+      path: `/${readingCourse.slug}`,
+      figure: acquired(kana, course.kana.length, "signe acquis", "signes acquis"),
+    },
+    kanjiCourse && {
+      title: kanjiCourse.label,
+      path: `/${kanjiCourse.slug}`,
+      figure: acquired(kanji, course.kanji, "acquis", "acquis"),
+    },
+    {
+      title: phonology.label,
+      path: `/${phonology.slug}`,
+      figure: acquired(tones, course.tonePairs, "paire acquise", "paires acquises"),
+    },
+    { title: "Thèmes", path: "/lessons", figure: themes > 0 && `${count(themes, "terminé")} sur ${course.themes.length}` },
+    { title: "Lecture", path: "/reading", figure: texts > 0 && `${count(texts, "texte lu", "textes lus")} sur ${course.texts.length}` },
+    {
+      title: "Tests",
+      path: "/tests",
+      figure: grades.length > 0 && (
+        <span className="flex flex-wrap justify-end gap-x-5">
+          {grades.map(({ id, name, best }) => (
+            <span key={id}>
+              {name}{" "}
+              <span lang={language.contentLang} className="chinese text-xl leading-none text-pen">
+                {best}&nbsp;%
+              </span>
+            </span>
           ))}
         </span>
-      </span>
-    </ReportLine>
-  );
+      ),
+    },
+  ];
+  return subjects.filter((subject): subject is Subject => !!subject && !!subject.figure);
 }
 
-/** A subject whose parts are only counted. */
-function Counted({
-  title,
-  value,
-  max,
-  done: [one, many],
-  href,
+/** One line per subject: where it stands, and the way to it. */
+export default function Subjects({
+  lang,
+  subjects,
+  points,
+  className,
 }: {
-  title: string;
-  value: number;
-  max: number;
-  /** What `value` counts, for one and for several. */
-  done: [string, string];
-  href: string;
+  lang: LanguageSegment;
+  subjects: Subject[];
+  points: number;
+  className?: string;
 }) {
+  if (subjects.length === 0) return null;
+  const line = "flex items-baseline justify-between gap-6 py-3";
   return (
-    <ReportLine title={title} note={`${count(value, one, many)} sur ${max}`} href={href}>
-      <Tally value={value} max={max} className="md:max-w-[38rem]" />
-    </ReportLine>
+    <section className={className}>
+      <h2 className="mb-4 text-xl md:text-2xl">Matière par matière</h2>
+      <ul className="ruled">
+        {subjects.map(({ title, path, figure }) => (
+          <li key={path} className={line}>
+            <IntentLink href={langHref(lang, path)} className="link tap-target">
+              {title}
+            </IntentLink>
+            <span className="text-right tabular-nums">{figure}</span>
+          </li>
+        ))}
+        {points > 0 && (
+          <li className={line}>
+            <span className="font-semibold">Points</span>
+            <span className="tabular-nums">{points.toLocaleString("fr-FR")}</span>
+          </li>
+        )}
+      </ul>
+    </section>
   );
 }

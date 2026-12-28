@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import { Tick } from "@/components/RedPen";
+import Pick from "@/components/signs/Pick";
 import { cn } from "@/lib/cn";
 import {
   BASIC_HIRAGANA_IDS,
@@ -18,6 +19,7 @@ import {
   readSettings,
   type DisplayMode,
 } from "@/lib/display";
+import { typeset } from "@/lib/french";
 import type { LanguageConfig } from "@/lib/language";
 import { saveSettings } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
@@ -59,10 +61,10 @@ export default function Settings({ language, sample }: { language: LanguageConfi
     setState((prev) => ({ ...prev, settings: next }));
   }
 
-  const modes: { value: DisplayMode; label: string }[] = [
-    { value: "romanization", label: capitalize(copy.readingPrimary) },
-    { value: "reading", label: capitalize(copy.readingSecondary) },
-    { value: "both", label: "Les deux" },
+  const modes: { id: DisplayMode; label: string; readings: DisplayMode[] }[] = [
+    { id: "romanization", label: capitalize(copy.readingPrimary), readings: ["romanization"] },
+    { id: "reading", label: capitalize(copy.readingSecondary), readings: ["reading"] },
+    { id: "both", label: "Les deux", readings: ["romanization", "reading"] },
   ];
   const weaned = ready && isWeaned(settings, language, kana);
   const mastered = masteredBasicHiragana(kana);
@@ -70,62 +72,38 @@ export default function Settings({ language, sample }: { language: LanguageConfi
   return (
     <div className="ruled">
       <FormRow
-        id="annotation"
         label="Prononciation sous les mots"
         help={
           weaned
             ? `Tu lis les ${copy.readingSecondary} : le ${copy.readingPrimary} est masqué dans tes révisions et tes lectures, seuls les ${copy.readingSecondary} restent.`
             : "Affichée en révision, dans le dictionnaire et dans les lectures."
         }
-        group
       >
-        {modes.map(({ value, label }) => (
-          <label key={value} className="cursor-pointer py-1">
-            <span className="flex items-center gap-2">
-              <input
-                type="radio"
-                name="annotation"
-                value={value}
-                checked={settings.displayMode === value}
-                disabled={!ready}
-                onChange={() => update({ displayMode: value })}
-                className={cn(box, "bg-clip-content p-1 checked:bg-spot")}
-              />
-              <span className="font-semibold whitespace-nowrap max-md:text-sm">{label}</span>
-            </span>
-            {sample && (
-              <span aria-hidden="true" className="mt-3 block">
-                <span lang={language.contentLang} className="chinese block text-3xl leading-tight">
-                  {sample.term}
-                </span>
-                {/* Apart, so that a narrow column breaks between the two, never inside one. */}
-                {(["romanization", "reading"] as const).map(
-                  (mode) =>
-                    (value === mode || value === "both") && (
-                      <PinyinDisplay
-                        key={mode}
-                        romanization={sample.romanization}
-                        reading={sample.reading}
-                        mode={mode}
-                        className="mr-3 inline-block"
-                      />
-                    )
-                )}
-              </span>
-            )}
-          </label>
-        ))}
+        <Pick
+          legend="Prononciation sous les mots"
+          hideLegend
+          value={settings.displayMode}
+          onChange={(displayMode) => update({ displayMode })}
+          options={modes.map(({ id, label, readings }) => ({
+            id,
+            label,
+            disabled: !ready,
+            note: sample && <Sample word={sample} readings={readings} lang={language.contentLang} />,
+          }))}
+          className="sm:max-md:grid-cols-3 lg:grid-cols-3"
+        />
       </FormRow>
 
       {readingCourse && (
         <FormRow
           id="wean"
-          label={`Masquer le ${copy.readingPrimary} quand je sais lire les ${copy.readingSecondary}`}
+          label={`Masquer le ${copy.readingPrimary} quand tu sais lire les ${copy.readingSecondary}`}
           help={
             mastered >= HIRAGANA_READY
               ? `C’est le cas : tu connais ${mastered} des ${BASIC_HIRAGANA_IDS.length} signes de base du cours ${readingCourse.label}.`
               : `À partir de ${HIRAGANA_READY} signes de base acquis sur ${BASIC_HIRAGANA_IDS.length} dans le cours ${readingCourse.label}.${ready ? ` Tu en es à ${mastered}.` : ""}`
           }
+          className="max-md:grid-cols-[1fr_auto]"
         >
           <span className="relative grid size-6">
             <input
@@ -135,7 +113,7 @@ export default function Settings({ language, sample }: { language: LanguageConfi
               disabled={!ready}
               onChange={(e) => update({ weanRomanization: e.target.checked })}
               aria-describedby="wean-help"
-              className={cn(box, "peer checked:border-spot checked:bg-spot")}
+              className="tap-target peer size-6 shrink-0 cursor-pointer appearance-none rounded-sm border-[1.5px] border-soft bg-white checked:border-spot checked:bg-spot disabled:cursor-default disabled:opacity-40"
             />
             <Tick className="pointer-events-none absolute inset-0.5 hidden size-5 text-white peer-checked:block" />
           </span>
@@ -153,35 +131,42 @@ export default function Settings({ language, sample }: { language: LanguageConfi
   );
 }
 
-/** A square to tick, in place of the browser's own. */
-const box =
-  "tap-target size-6 shrink-0 cursor-pointer appearance-none rounded-sm border-[1.5px] border-soft bg-white checked:border-spot disabled:cursor-default disabled:opacity-40";
+/** A word of the course, annotated as the option would. */
+function Sample({ word, readings, lang }: { word: SampleWord; readings: DisplayMode[]; lang: string }) {
+  return (
+    <span className="flex flex-wrap items-baseline gap-x-3 pt-1">
+      <span lang={lang} className="chinese text-2xl leading-tight text-ink lg:w-full">
+        {word.term}
+      </span>
+      {readings.map((mode) => (
+        <PinyinDisplay key={mode} romanization={word.romanization} reading={word.reading} mode={mode} />
+      ))}
+    </span>
+  );
+}
 
 /** What is asked on the left, the answer on the right. */
-function FormRow({ id, label, help, group, children }: { id: string; label: string; help: string; group?: boolean; children: ReactNode }) {
-  const row = "grid gap-x-16 gap-y-4 py-6 md:grid-cols-[17rem_1fr] lg:grid-cols-[28rem_1fr]";
-  const helpText = (
-    <p id={`${id}-help`} className="mt-1 text-sm text-soft">
-      {help}
-    </p>
-  );
-  return group ? (
-    <div role="radiogroup" aria-labelledby={`${id}-label`} aria-describedby={`${id}-help`} className={row}>
+function FormRow({
+  id,
+  label,
+  help,
+  className,
+  children,
+}: {
+  /** Of the field, when there is a single one to name. */
+  id?: string;
+  label: string;
+  help: string;
+  className?: string;
+  children: ReactNode;
+}) {
+  return (
+    <div className={cn("grid gap-x-16 gap-y-4 py-6 md:grid-cols-[17rem_1fr] lg:grid-cols-[28rem_1fr]", className)}>
       <div>
-        <h2 id={`${id}-label`} className="text-lg">
-          {label}
-        </h2>
-        {helpText}
-      </div>
-      <div className="grid max-w-[34rem] grid-cols-3 gap-4">{children}</div>
-    </div>
-  ) : (
-    <div className={row}>
-      <div>
-        <h2 className="text-lg">
-          <label htmlFor={id}>{label}</label>
-        </h2>
-        {helpText}
+        <h2 className="text-lg">{id ? <label htmlFor={id}>{label}</label> : label}</h2>
+        <p id={id && `${id}-help`} className="mt-1 text-sm text-soft">
+          {typeset(help)}
+        </p>
       </div>
       <div>{children}</div>
     </div>

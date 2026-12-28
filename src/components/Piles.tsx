@@ -22,11 +22,11 @@ export interface Pile {
   mark?: ReactNode;
 }
 
-/** "mar 29", from a localDayKey(). On two lines on a phone, where seven of them share the width. */
+/** "mar 29", from a localDayKey(). On two lines where seven of them share a narrow column. */
 export function DayLabel({ day, today }: { day: string; today: boolean }) {
   return (
     <>
-      <span className="max-md:block">{today ? "auj." : shortWeekday(day)}</span> {Number(day.slice(8))}
+      <span className="block @sm:inline">{today ? "auj." : shortWeekday(day)}</span> {Number(day.slice(8))}
     </>
   );
 }
@@ -44,7 +44,7 @@ export function squareWorth(piles: Pile[]): number {
 export default function Piles({ piles, className }: { piles: Pile[]; className?: string }) {
   const worth = squareWorth(piles);
   return (
-    <ol className={cn("grid auto-cols-fr grid-flow-col items-end", className)}>
+    <ol className={cn("@container grid auto-cols-fr grid-flow-col items-end", className)}>
       {piles.map((pile) => {
         const squares = Math.ceil(pile.value / worth);
         const open = Math.min(squares, Math.round((pile.open ?? 0) / worth));
