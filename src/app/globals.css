@@ -247,20 +247,9 @@
     outline-color: #fff;
   }
 
-  /* Squares from edge to edge: for a page that is nothing but a word. */
-  .sheet-ruled::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: rgb(255 255 255 / 0.3);
-    --square-origin: calc((100cqw - var(--page)) / 2) 0;
-  }
-
-  .sheet-ruled::before,
   .squares > *::before {
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23000' vector-effect='non-scaling-stroke'%3E%3Cpath d='M0 0H100M0 0V100' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M50 3V100M3 50H100' stroke-opacity='.6' stroke-dasharray='3 4' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E")
-      var(--square-origin, 0 0) / var(--cell) var(--cell);
+      0 0 / var(--cell) var(--cell);
   }
 
   .sheet-in {

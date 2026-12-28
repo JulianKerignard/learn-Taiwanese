@@ -17,27 +17,27 @@ export default function SpoiltPage({
   corrected: (char: string) => ReactNode;
   children: ReactNode;
 }) {
-  const { nameNative, contentLang } = LANGUAGES[lang];
+  const { nameNative, contentLang, code } = LANGUAGES[lang];
   const chars = [...nameNative];
   return (
-    <div className="sheet sheet-ruled [--cols:3] md:[--cols:5]">
-      <div className="sheet-in min-h-[70vh] pb-12 md:pb-16">
-        <span aria-hidden="true" lang={contentLang} className="squares squares-bare">
+    <section className="sheet max-md:[--cols:var(--n)]" style={{ "--n": chars.length } as React.CSSProperties}>
+      <div className="sheet-in flex min-h-[70vh] flex-col gap-x-10 md:flex-row md:justify-between lg:gap-x-16">
+        <div className="flex-1 px-(--gutter) pt-8 pb-12 md:px-0 md:pt-20">
+          <h1 className="text-3xl lg:text-[3.5rem]">{title}</h1>
+          <div className="mt-3 max-w-[46ch] text-white/90">{children}</div>
+        </div>
+        <span aria-hidden="true" lang={contentLang} className="squares squares-sheet self-start max-md:order-first max-md:border-r-0">
           {chars.map((char, i) =>
             i < chars.length - 1 ? (
               <span key={i}>{char}</span>
             ) : (
-              <span key={i} className="bg-white text-ink before:content-['']">
+              <span key={i} data-edition={code} className="bg-white text-ink">
                 {corrected(char)}
               </span>
             )
           )}
         </span>
-        <div className="px-(--gutter) pt-8 md:px-0">
-          <h1 className="text-3xl md:text-4xl">{title}</h1>
-          <div className="mt-3 max-w-[52ch] text-white/90">{children}</div>
-        </div>
       </div>
-    </div>
+    </section>
   );
 }

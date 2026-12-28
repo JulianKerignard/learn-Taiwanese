@@ -27,15 +27,15 @@ export default function NotFound() {
               <Link
                 href={langHref(segment)}
                 data-edition={code}
-                className="sheet sheet-ruled flex aspect-[3/4] flex-col justify-between rounded-md transition-[filter] [--cols:4] [--page:100cqw] hover:brightness-75"
+                className="sheet flex h-full flex-col rounded-md transition-[filter] [--cols:1] [--page:100cqw] hover:brightness-75"
               >
-                {/* The icon's own background sinks into the cover: the ruling shows through. */}
-                <span
-                  aria-hidden="true"
-                  className="size-[calc(var(--cell)*3)] bg-cover mix-blend-lighten"
-                  style={{ backgroundImage: `url(${GLYPHS[code]})` }}
-                />
-                <span className="p-4 text-lg leading-tight font-bold md:p-6 md:text-2xl">{name}</span>
+                <span aria-hidden="true" className="squares squares-sheet border-r-0">
+                  {/* The icon's own background sinks into the cover: the square shows through. */}
+                  <span>
+                    <span className="size-[84%] bg-cover mix-blend-lighten" style={{ backgroundImage: `url(${GLYPHS[code]})` }} />
+                  </span>
+                </span>
+                <span className="p-4 text-lg leading-tight font-bold md:px-6 md:py-5 md:text-2xl">{name}</span>
               </Link>
             </li>
           );
