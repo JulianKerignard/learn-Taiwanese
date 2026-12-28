@@ -38,7 +38,7 @@ export const unit88: CourseUnit = {
         {
           type: "text",
           content:
-            "**Niveau.** Tu approches du TOCFL Band A2, qui demande environ 1 000 mots. Tu peux déjà te débrouiller seul dans la plupart des situations de la vie quotidienne.",
+            "**Niveau.** Tu approches du TOCFL Band A2, qui demande environ 1 000 mots. Tu peux déjà te débrouiller dans la plupart des situations de la vie quotidienne.",
         },
         {
           type: "tip",
