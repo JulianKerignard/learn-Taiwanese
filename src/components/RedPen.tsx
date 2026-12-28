@@ -82,20 +82,19 @@ export function TopMark({ language, className }: { language: LanguageConfig; cla
   );
 }
 
-/** A grade, handwritten and underlined twice. */
-export function ScoreMark({ value, total, lang, className }: { value: number; total: number; lang: string; className?: string }) {
+/** A grade, handwritten and underlined twice. Without a `total`, a number of points. */
+export function ScoreMark({ value, total, lang, className }: { value: number; total?: number; lang: string; className?: string }) {
   return (
     <p className={cn("w-fit text-pen", className)} style={{ transform: "rotate(-3deg)" }}>
-      <span className="sr-only">
-        {value} bonnes réponses sur {total}
-      </span>
+      <span className="sr-only">{total === undefined ? `${value} points` : `${value} bonnes réponses sur ${total}`}</span>
       <span aria-hidden="true" lang={lang} className="chinese block text-[4.5rem] leading-none tabular-nums">
         {value}
-        <span className="text-[0.62em]"> / {total}</span>
+        <span className="text-[0.62em]">{total === undefined ? " points" : ` / ${total}`}</span>
       </span>
       <svg viewBox="0 0 200 16" preserveAspectRatio="none" className="mt-1 h-4 w-full" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true">
-        <path d="M4 6C60 2 130 3 196 5" pathLength={1} vectorEffect="non-scaling-stroke" className="drawn" />
-        <path d="M14 13C70 9 130 10 184 11" pathLength={1} vectorEffect="non-scaling-stroke" className="drawn" style={{ animationDelay: "350ms" }} />
+        {/* No non-scaling-stroke: it measures the dash of `.drawn` before the stretch, and cuts a long underline short. */}
+        <path d="M4 6C60 2 130 3 196 5" pathLength={1} className="drawn" />
+        <path d="M14 13C70 9 130 10 184 11" pathLength={1} className="drawn" style={{ animationDelay: "350ms" }} />
       </svg>
     </p>
   );

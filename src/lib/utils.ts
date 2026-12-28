@@ -51,3 +51,15 @@ export function localDayKey(date: Date): string {
 export function shiftedDayKey(days: number, date: Date = new Date()): string {
   return localDayKey(new Date(date.getFullYear(), date.getMonth(), date.getDate() + days, 12));
 }
+
+/** "45 s", "12 min 05 s": how long something took. */
+export function formatDuration(seconds: number): string {
+  const minutes = Math.floor(seconds / 60);
+  const rest = seconds % 60;
+  return minutes ? `${minutes}\u00a0min ${String(rest).padStart(2, "0")}\u00a0s` : `${rest}\u00a0s`;
+}
+
+/** "4:05": what a running clock shows. */
+export function formatClock(seconds: number): string {
+  return `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+}

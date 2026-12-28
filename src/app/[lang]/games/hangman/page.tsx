@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import HangmanContent from "./HangmanContent";
+import HiddenWordContent from "./HiddenWordContent";
 import { gameWordsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
-const TITLES = { zh: "Pendu chinois", ja: "Pendu japonais" } as const;
+// The URL is that of the hangman this game used to be: it is public, and stays.
+const TITLE = "Le mot caché";
 
 export async function generateMetadata({
   params,
@@ -13,10 +14,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const language = getLanguage(lang);
-  return language ? { title: TITLES[language.code] } : {};
+  return language ? { title: TITLE } : {};
 }
 
-export default async function HangmanPage({
+export default async function HiddenWordPage({
   params,
 }: {
   params: Promise<{ lang: string }>;
@@ -29,9 +30,5 @@ export default async function HangmanPage({
   // @/data/<lang>/game-words would put both editions' vocabulary in the bundle.
   const { gameWords } = await gameWordsData(language.code);
 
-  // Every word of the list plays: the Japanese board hides the mora of the
-  // word's kana *reading* (carried by the generated list since it gained
-  // `reading`), so a kanji word such as 今日 is guessed as き・ょ… — see
-  // HangmanContent. The Mandarin board still hides the characters themselves.
-  return <HangmanContent lang={language.segment} words={gameWords} />;
+  return <HiddenWordContent lang={language.segment} title={TITLE} words={gameWords} />;
 }

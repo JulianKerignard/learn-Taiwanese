@@ -1,22 +1,29 @@
 "use client";
 
-import { useState, useEffect, useCallback, useRef, type CSSProperties } from "react";
-import Link from "next/link";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { type GameWord } from "@/lib/game-data";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
-import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
+import { Choice, Choices } from "@/components/Choices";
+import Question, { Thumb } from "@/components/Question";
+import { ScoreMark, Stamp } from "@/components/RedPen";
+import SittingHead from "@/components/SittingHead";
+import Squares from "@/components/Squares";
+import { LANGUAGES, langHref, type LanguageCode, type LanguageSegment, type Sign } from "@/lib/language";
 import { useClientState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
+import GameCopy from "../GameCopy";
+import ReadingSwitch from "../ReadingSwitch";
+import { Countdown } from "../pieces";
 
 type Phase = "ready" | "playing" | "result";
 
-interface Question {
+interface Round {
   word: GameWord;
   options: string[];
   correctIndex: number;
 }
 
-function generateQuestion(allWords: GameWord[], usedSet: Set<string>): Question | null {
+function generateQuestion(allWords: GameWord[], usedSet: Set<string>): Round | null {
   const available = allWords.filter((w) => !usedSet.has(w.term));
   if (available.length === 0) return null;
 
@@ -33,6 +40,11 @@ function generateQuestion(allWords: GameWord[], usedSet: Set<string>): Question 
 }
 
 const DURATION = 60;
+/** "Sixty seconds", in the squares where the first word will be. */
+const SIXTY_SECONDS: Record<LanguageCode, Sign> = {
+  zh: { text: "六十秒", readings: ["ㄌㄧㄡˋ", "ㄕˊ", "ㄇㄧㄠˇ"] },
+  ja: { text: "六十秒", readings: ["ろく", "じゅう", "びょう"] },
+};
 // The key is scoped per edition by storageKey(): a Japanese record never
 // overwrites a Mandarin one.
 const STORAGE_KEY = KEYS.speedRecord;
@@ -48,13 +60,14 @@ export default function SpeedQuizContent({
   words: GameWord[];
 }) {
   const language = LANGUAGES[lang];
+  const { contentLang } = language;
 
   const [phase, setPhase] = useState<Phase>("ready");
-  const [question, setQuestion] = useState<Question | null>(null);
+  const [question, setQuestion] = useState<Round | null>(null);
   const [score, setScore] = useState(0);
   const [combo, setCombo] = useState(0);
   const [correct, setCorrect] = useState(0);
-  const [wrong, setWrong] = useState(0);
+  const [missed, setMissed] = useState<GameWord[]>([]);
   const [timeLeft, setTimeLeft] = useState(DURATION);
   const [feedback, setFeedback] = useState<number | null>(null);
   const [showRomanization, setShowRomanization] = useState(true);
@@ -91,7 +104,7 @@ export default function SpeedQuizContent({
     setScore(0);
     setCombo(0);
     setCorrect(0);
-    setWrong(0);
+    setMissed([]);
     setTimeLeft(DURATION);
     usedRef.current.clear();
     nextQuestion();
@@ -124,161 +137,135 @@ export default function SpeedQuizContent({
     };
   }, []);
 
+  const multiplier = Math.min(Math.floor(combo / 3) + 1, 5);
+
   function handleAnswer(index: number) {
     if (!question || feedback !== null) return;
 
     setFeedback(index);
     if (index === question.correctIndex) {
-      const multiplier = Math.min(Math.floor(combo / 3) + 1, 5);
       setScore((s) => s + 10 * multiplier);
       setCombo((c) => c + 1);
       setCorrect((c) => c + 1);
     } else {
       setScore((s) => Math.max(0, s - 5));
       setCombo(0);
-      setWrong((w) => w + 1);
+      setMissed((m) => [...m, question.word]);
     }
 
     // A mistake stays long enough to read the right answer; its cost is the clock.
     setTimeout(nextQuestion, index === question.correctIndex ? 150 : 900);
   }
 
-  const multiplier = Math.min(Math.floor(combo / 3) + 1, 5);
-  const timerPercent = (timeLeft / DURATION) * 100;
-
-  if (phase === "ready") {
-    return (
-      <div className="w-full mx-auto max-w-xl py-4 text-center">
-        <Link
-          href={langHref(lang, "/games")}
-          className="tap-target mb-8 inline-block text-sm text-stone-400 hover:text-stone-600 transition-colors"
-        >
-          &larr; Retour aux jeux
-        </Link>
-        <h1 className="text-display font-bold mb-4 text-stone-900">{title}</h1>
-        <p className="mb-8 text-stone-500">
-          Traduis le plus de mots possible en {DURATION} secondes !
-        </p>
-        <label className="mb-6 flex items-center justify-center gap-2 text-sm text-stone-600">
-          <input
-            type="checkbox"
-            checked={showRomanization}
-            onChange={(e) => setShowRomanization(e.target.checked)}
-            className="rounded"
-          />
-          Afficher le {language.copy.readingPrimary}
-        </label>
-        <button
-          onClick={startGame}
-          disabled={allWords.length === 0}
-          className="rounded-2xl bg-gradient-to-r from-amber-700 to-orange-700 px-10 py-4 text-lg font-bold text-white shadow-lg transition-transform hover:scale-105 disabled:opacity-50"
-        >
-          Commencer
-        </button>
-      </div>
-    );
-  }
-
   if (phase === "result") {
-    const isNewRecord = score > record;
     return (
-      <div className="w-full mx-auto max-w-xl py-4 text-center">
-        <div role="status" className="rounded-2xl border border-amber-200 bg-amber-50 p-8">
-          <div className="mb-2 text-4xl" aria-hidden>&#9201;</div>
-          <h2 className="text-title font-bold mb-4 text-amber-700">Temps écoulé !</h2>
-          <div className="mb-6 text-5xl font-bold text-stone-900">{score} pts</div>
-          {isNewRecord && (
-            <p className="mb-4 text-lg font-bold text-amber-700">Nouveau record !</p>
-          )}
-          <div className="mb-6 flex justify-center gap-8 text-sm text-stone-600">
-            <div>
-              <div className="text-2xl font-bold text-emerald-600">{correct}</div>
-              Bonnes réponses
-            </div>
-            <div>
-              <div className="text-2xl font-bold text-red-500">{wrong}</div>
-              Mauvaises réponses
-            </div>
-          </div>
-          <p className="mb-6 text-sm text-stone-400">
-            Record : <strong>{bestRecord}</strong> pts
-          </p>
-          <button
-            onClick={startGame}
-            className="rounded-xl bg-gradient-to-r from-amber-700 to-orange-700 px-8 py-3 font-medium text-white transition-transform hover:scale-105"
-          >
-            Rejouer
-          </button>
-          <Link
-            href={langHref(lang, "/games")}
-            className="mt-4 block text-sm text-stone-500 transition-colors hover:text-stone-700"
-          >
-            &larr; Retour aux jeux
-          </Link>
-        </div>
-      </div>
-    );
-  }
-
-  return (
-    <div className="w-full mx-auto max-w-xl">
-      <div className="mb-4 flex items-center justify-between">
-        <div className="text-2xl font-bold text-stone-900">{score} pts</div>
-        {combo >= 3 && (
-          <div className="rounded-full bg-amber-100 px-3 py-1 text-sm font-bold text-amber-700">
-            x{multiplier}
+      <GameCopy
+        lang={lang}
+        game={title}
+        figures={[
+          ["Bonnes réponses", String(correct)],
+          ["Erreurs", String(missed.length)],
+          ["Ton record", `${bestRecord} points`],
+        ]}
+        missed={missed}
+        onReplay={startGame}
+      >
+        <ScoreMark value={score} lang={contentLang} />
+        {score > record && (
+          <div className="flex items-center gap-4">
+            <Stamp char="新" lang={contentLang} size="3.5rem" fresh />
+            <p>
+              <strong className="block">Nouveau record</strong>
+              {record > 0 && `L’ancien était de ${record} points.`}
+            </p>
           </div>
         )}
-        <div className="text-2xl font-bold text-stone-700">{timeLeft}s</div>
-      </div>
+      </GameCopy>
+    );
+  }
 
-      {/* Timer bar */}
-      <div className="mb-8 h-2 overflow-hidden rounded-full bg-stone-200">
-        <div
-          className={`h-full rounded-full transition-all duration-1000 ease-linear ${
-            timeLeft > 20 ? "bg-emerald-500" : timeLeft > 10 ? "bg-amber-500" : "bg-red-500"
-          }`}
-          style={{ width: `${timerPercent}%` }}
-        />
-      </div>
+  const readingSwitch = (
+    <ReadingSwitch reading={language.copy.readingPrimary} checked={showRomanization} onChange={setShowRomanization} />
+  );
+  return (
+    <>
+      <SittingHead
+        title={title}
+        exit={langHref(lang, "/games")}
+        lang={contentLang}
+        aside={
+          phase === "playing" && (
+            <p className="shrink-0 font-bold tabular-nums">
+              {score} points{multiplier > 1 && <span className="font-normal"> × {multiplier}</span>}
+            </p>
+          )
+        }
+      >
+        <div className="mt-3 flex items-center gap-3 md:gap-4">
+          <Countdown left={timeLeft} total={DURATION} className="flex-1" />
+          <p className="w-10 shrink-0 text-right tabular-nums">{timeLeft} s</p>
+        </div>
+      </SittingHead>
 
-      {question && (
-        <>
-          <div className="@container mb-8 text-center">
-            <span
-              className="term-display text-stone-900"
-              style={{ "--term-length": [...question.word.term].length } as CSSProperties}
-              lang={language.contentLang}
-            >
-              {question.word.term}
-            </span>
-            {showRomanization && (
-              <p className="mt-2 text-sm text-stone-500 italic">{question.word.romanization}</p>
-            )}
-          </div>
-
-          <div className="grid grid-cols-2 gap-3">
-            {question.options.map((option, i) => {
-              let cls =
-                "rounded-xl border-2 border-stone-200 bg-white px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-stone-700 transition-all hover:border-primary hover:bg-primary/5";
-              if (feedback !== null) {
-                if (i === question.correctIndex) {
-                  cls =
-                    "rounded-xl border-2 border-emerald-400 bg-emerald-50 px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-emerald-700";
-                } else if (i === feedback && i !== question.correctIndex) {
-                  cls =
-                    "rounded-xl border-2 border-red-400 bg-red-50 px-3 py-4 text-center font-medium min-w-0 wrap-break-word hyphens-auto sm:px-4 text-red-700";
-                }
+      <div className="page max-md:pt-6 max-md:pb-8">
+        {phase === "ready" ? (
+          <Question
+            title="Traduis le plus de mots possible avant la fin du temps."
+            answer={
+              <>
+                <ul className="ruled">
+                  <li className="py-3">Une bonne réponse rapporte 10 points.</li>
+                  <li className="py-3">Trois de suite, et la suivante en vaut 20, puis 30, jusqu’à 50.</li>
+                  <li className="py-3">Une erreur en retire 5 et casse la série.</li>
+                  {record > 0 && <li className="py-3 font-semibold">Ton record : {record} points.</li>}
+                </ul>
+                {readingSwitch}
+                <Thumb>
+                  <button type="button" onClick={startGame} disabled={allWords.length === 0} className="btn-primary w-full md:w-auto">
+                    Lancer le chronomètre
+                  </button>
+                </Thumb>
+              </>
+            }
+          >
+            <Squares text={SIXTY_SECONDS[language.code].text} readings={SIXTY_SECONDS[language.code].readings} lang={contentLang} size="10rem" />
+          </Question>
+        ) : (
+          question && (
+            <Question
+              title="Que veut dire ce mot ?"
+              answer={
+                <Choices>
+                  {question.options.map((option, i) => (
+                    <Choice
+                      key={i}
+                      digit={i + 1}
+                      state={
+                        feedback === null
+                          ? "idle"
+                          : i === question.correctIndex
+                            ? "right"
+                            : i === feedback
+                              ? "wrong"
+                              : "rest"
+                      }
+                      onClick={() => handleAnswer(i)}
+                    >
+                      {option}
+                    </Choice>
+                  ))}
+                </Choices>
               }
-              return (
-                <button key={i} onClick={() => handleAnswer(i)} className={cls}>
-                  {option}
-                </button>
-              );
-            })}
-          </div>
-        </>
-      )}
-    </div>
+            >
+              <Squares text={question.word.term} lang={contentLang} size="11rem" />
+              <div className="flex min-h-7 flex-wrap items-center justify-between gap-x-6 gap-y-2">
+                <p className="text-lg text-soft">{showRomanization && question.word.romanization}</p>
+                {readingSwitch}
+              </div>
+            </Question>
+          )
+        )}
+      </div>
+    </>
   );
 }
