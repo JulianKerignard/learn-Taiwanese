@@ -33,7 +33,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "まいにち",
     options: ["まいにち", "まいじつ", "まいねん", "まいひ"],
     optionsHint: ["mainichi", "maijitsu", "mainen", "maihi"],
-    hint: "毎年 (まいねん) et 毎朝 (まいあさ) existent aussi : regardez bien le second kanji.",
+    hint: "毎年 (まいねん) et 毎朝 (まいあさ) existent aussi : regarde bien le second kanji.",
   },
   {
     id: "n5-v-02",
@@ -113,7 +113,7 @@ const vocabularyExercises: Exercise[] = [
     question: "「<やすい> レストランで 食べました。」\n— Comment s'écrit 「やすい」 en kanji ?",
     correctAnswer: "安い",
     options: ["安い", "案い", "完い", "実い"],
-    hint: "Les quatre partagent le radical du toit 宀. Regardez ce qu'il abrite.",
+    hint: "Les quatre partagent le radical du toit 宀. Regarde ce qu'il abrite.",
   },
   {
     id: "n5-v-11",
@@ -140,7 +140,7 @@ const vocabularyExercises: Exercise[] = [
     correctAnswer: "買いました",
     options: ["買いました", "飲みました", "話しました", "帰りました"],
     optionsHint: ["kaimashita", "nomimashita", "hanashimashita", "kaerimashita"],
-    hint: "を marque l'objet direct : demandez-vous quel verbe accepte « un billet » comme objet.",
+    hint: "を marque l'objet direct : demande-toi quel verbe accepte « un billet » comme objet.",
   },
   {
     id: "n5-v-14",
@@ -214,7 +214,7 @@ const vocabularyExercises: Exercise[] = [
       "この かばんは 大きいです。",
       "この かばんは 新しいです。",
     ],
-    hint: "安く ありません est la négation polie de 安い. Cherchez l'adjectif contraire.",
+    hint: "安く ありません est la négation polie de 安い. Cherche l'adjectif contraire.",
   },
   {
     id: "n5-v-21",
@@ -429,7 +429,7 @@ const grammarExercises: Exercise[] = [
       "「今日は 木曜日です。あした 友だちと 買い物に 行きます。」\n— Quel jour cette personne va-t-elle faire les courses ?",
     correctAnswer: "Vendredi.",
     options: ["Vendredi.", "Jeudi.", "Mercredi.", "Samedi."],
-    hint: "あした = le lendemain. Repérez d'abord quel jour on est.",
+    hint: "あした = le lendemain. Repère d'abord quel jour on est.",
   },
   {
     id: "n5-g-19",
@@ -656,7 +656,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "はじめまして。",
     options: ["はじめまして。", "おかえりなさい。", "いただきます。", "おつかれさまです。"],
     optionsHint: ["hajimemashite", "okaerinasai", "itadakimasu", "otsukaresama desu"],
-    hint: "Vous rencontrez quelqu'un pour la première fois. Que dites-vous ?",
+    hint: "Tu rencontres quelqu'un pour la première fois. Que dis-tu ?",
   },
   {
     id: "n5-l-15",
@@ -665,7 +665,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "おやすみなさい。",
     options: ["おやすみなさい。", "こんばんは。", "さようなら。", "いってきます。"],
     optionsHint: ["oyasuminasai", "konbanwa", "sayounara", "ittekimasu"],
-    hint: "Le soir, avant d'aller vous coucher, vous vous adressez à votre famille.",
+    hint: "Le soir, avant d'aller te coucher, tu t'adresses à ta famille.",
   },
   {
     id: "n5-l-16",
@@ -684,7 +684,7 @@ const listeningExercises: Exercise[] = [
       "okaikei onegai shimasu",
       "itadakimasu",
     ],
-    hint: "Au restaurant, vous passez commande auprès du serveur.",
+    hint: "Au restaurant, tu passes commande auprès du serveur.",
   },
   {
     id: "n5-l-17",
@@ -693,7 +693,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "ごちそうさまでした。",
     options: ["ごちそうさまでした。", "いただきます。", "おねがいします。", "おいしいですか。"],
     optionsHint: ["gochisousama deshita", "itadakimasu", "onegai shimasu", "oishii desu ka"],
-    hint: "Vous venez de terminer votre repas. Que dites-vous ?",
+    hint: "Tu viens de terminer ton repas. Que dis-tu ?",
   },
   {
     id: "n5-l-18",
@@ -712,7 +712,7 @@ const listeningExercises: Exercise[] = [
       "Toukyou-eki e ikimashou",
       "Toukyou-eki wa takai desu",
     ],
-    hint: "Vous ne connaissez pas le chemin et vous demandez la gare de Tokyo à un passant.",
+    hint: "Tu ne connais pas le chemin et tu demandes la gare de Tokyo à un passant.",
   },
 
   /* ── 問題4 即時応答 — la réponse qui convient (6) ── */
@@ -723,7 +723,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "田中です。",
     options: ["田中です。", "はい、そうです。", "フランスです。", "二十歳です。"],
     optionsHint: ["Tanaka desu", "hai, sou desu", "Furansu desu", "hatachi desu"],
-    hint: "Choisissez la réponse qui convient à cette question.",
+    hint: "Choisis la réponse qui convient à cette question.",
   },
   {
     id: "n5-l-20",
@@ -732,7 +732,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "どういたしまして。",
     options: ["どういたしまして。", "はじめまして。", "すみません。", "いただきます。"],
     optionsHint: ["dou itashimashite", "hajimemashite", "sumimasen", "itadakimasu"],
-    hint: "Que répond-on à quelqu'un qui vous remercie ?",
+    hint: "Que répond-on à quelqu'un qui te remercie ?",
   },
   {
     id: "n5-l-21",
@@ -741,7 +741,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "はい、食べましょう。",
     options: ["はい、食べましょう。", "はい、食べました。", "いいえ、食べます。", "はい、おいしいです。"],
     optionsHint: ["hai, tabemashou", "hai, tabemashita", "iie, tabemasu", "hai, oishii desu"],
-    hint: "On vous invite à déjeuner et vous acceptez.",
+    hint: "On t'invite à déjeuner et tu acceptes.",
   },
   {
     id: "n5-l-22",
@@ -759,7 +759,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "ありがとうございます。",
     options: ["ありがとうございます。", "はい、上手です。", "いいえ、けっこうです。", "はじめまして。"],
     optionsHint: ["arigatou gozaimasu", "hai, jouzu desu", "iie, kekkou desu", "hajimemashite"],
-    hint: "On vous fait un compliment. Que répondez-vous ?",
+    hint: "On te fait un compliment. Que réponds-tu ?",
   },
   {
     id: "n5-l-24",
@@ -768,7 +768,7 @@ const listeningExercises: Exercise[] = [
     correctAnswer: "三時半です。",
     options: ["三時半です。", "三時間です。", "水曜日です。", "三つです。"],
     optionsHint: ["sanji han desu", "sanjikan desu", "suiyoubi desu", "mittsu desu"],
-    hint: "On vous demande l'heure. Attention à ne pas confondre l'heure et la durée.",
+    hint: "On te demande l'heure. Attention à ne pas confondre l'heure et la durée.",
   },
 ];
 
@@ -799,7 +799,7 @@ const listeningSection: TestSection = {
   title: "Compréhension orale",
   titleNative: "聴解",
   description:
-    "Écoutez chaque énoncé, puis choisissez la réponse correcte. La consigne française accompagne l'audio. 24 questions.",
+    "Écoute chaque énoncé, puis choisis la réponse correcte. La consigne française accompagne l'audio. 24 questions.",
   exercises: listeningExercises,
 };
 
