@@ -27,7 +27,7 @@ export default function NotFound() {
               <Link
                 href={langHref(segment)}
                 data-edition={code}
-                className="sheet flex aspect-[3/4] flex-col justify-between rounded-md transition-[filter] [--cols:4] [--page:100cqw] hover:brightness-75"
+                className="sheet sheet-ruled flex aspect-[3/4] flex-col justify-between rounded-md transition-[filter] [--cols:4] [--page:100cqw] hover:brightness-75"
               >
                 {/* The icon's own background sinks into the cover: the ruling shows through. */}
                 <span

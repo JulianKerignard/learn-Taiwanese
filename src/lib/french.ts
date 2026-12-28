@@ -1,6 +1,13 @@
-/** Figures and dates as the interface writes them. */
+/** French as a page sets it: its spaces and apostrophes, figures and dates. */
 
 const NBSP = "\u00a0";
+
+/**
+ * The corpus is typed with plain spaces and straight apostrophes. No line may
+ * start with « : ; ? ! » or a dash, end after «, or cut "HSK 1" in two.
+ */
+export const typeset = (text: string): string =>
+  text.replace(/(?<=\p{L})'(?=[\p{L}«])/gu, "’").replace(/ (?=[:;?!»—])|(?<=«) |(?<=\p{Lu}{2}) (?=\p{Lu}?\d)/gu, NBSP);
 
 /** "1 carte", "17 cartes": French counts 0 in the singular. */
 export const count = (n: number, one: string, many = `${one}s`): string =>

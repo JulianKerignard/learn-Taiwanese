@@ -6,7 +6,7 @@ import { cn } from "@/lib/cn";
 /** A divider sticking out of the sheet: the open one is the page itself. */
 export const headTab = (active: boolean) =>
   cn(
-    "flex min-h-11 shrink-0 items-center gap-1.5 rounded-t-md px-3.5 text-base font-semibold whitespace-nowrap transition-colors md:px-5",
+    "flex min-h-11 shrink-0 items-center gap-1.5 rounded-t-md px-2.5 text-sm font-semibold whitespace-nowrap transition-colors min-[400px]:px-3 md:px-5 md:text-base",
     active ? "bg-white text-ink" : "text-white hover:bg-white/15"
   );
 

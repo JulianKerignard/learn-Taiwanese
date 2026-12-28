@@ -276,7 +276,7 @@ export default function ReviewSession({ lang, title, cardFilter }: ReviewSession
       <div
         ref={stageRef}
         tabIndex={-1}
-        className="page scroll-mt-4 pb-40 focus-visible:outline-none md:pt-12"
+        className="page scroll-mt-4 pb-40 focus-visible:outline-none"
         // Focus lands here on each new card: Space turns it over.
         onKeyDown={(e) => {
           if (e.target !== e.currentTarget || (e.key !== " " && e.key !== "Enter")) return;

@@ -65,7 +65,7 @@ export function Stage({ children }: { children: ReactNode }) {
   }
 
   return (
-    <Arrival onKeyDown={onKeyDown} className="page pb-40 md:pt-12">
+    <Arrival onKeyDown={onKeyDown} className="page pb-40">
       {children}
     </Arrival>
   );

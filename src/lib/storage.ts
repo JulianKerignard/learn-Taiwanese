@@ -274,6 +274,13 @@ export function updateStreak(): UserProgress {
   return progress;
 }
 
+/** Any sitting brought to its end stamps the day. True when it is the first of the day. */
+export function stampDay(): boolean {
+  const first = !studiedToday(getProgress());
+  updateStreak();
+  return first;
+}
+
 // Settings
 const defaultSettings: UserSettings = {
   displayMode: "romanization",

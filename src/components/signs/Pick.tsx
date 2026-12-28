@@ -3,7 +3,7 @@
 import { useId, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
-/** One of a few settings, each a square to fill in. */
+/** One of a few settings, each with the round mark of a choice that rules out the others. */
 export default function Pick<T extends string | number>({
   legend,
   hideLegend,
@@ -32,7 +32,7 @@ export default function Pick<T extends string | number>({
             className={cn(
               "@container relative flex min-h-12 items-center rounded-md border-[1.5px] border-soft/50 px-3.5 py-2 leading-snug font-semibold transition-colors",
               "has-checked:border-spot has-checked:bg-wash has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-spot",
-              disabled ? "opacity-40" : "cursor-pointer hover:border-spot hover:bg-wash"
+              disabled ? "opacity-40" : "cursor-pointer hover:border-spot"
             )}
           >
             <input
@@ -44,7 +44,7 @@ export default function Pick<T extends string | number>({
               className="peer sr-only"
             />
             {/* Left out where the label needs the room. */}
-            <span aria-hidden="true" className="mr-3 hidden size-3.5 shrink-0 border-[1.5px] border-soft peer-checked:border-spot peer-checked:bg-spot @min-[8rem]:block" />
+            <span aria-hidden="true" className="mr-3 hidden size-4.5 shrink-0 rounded-full border-[1.5px] border-soft peer-checked:border-[5.5px] peer-checked:border-spot @min-[8rem]:block" />
             <span className="min-w-0">
               {label}
               {note !== undefined && <span className="block text-sm font-normal text-soft">{note}</span>}

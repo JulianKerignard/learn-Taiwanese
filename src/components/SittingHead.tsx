@@ -7,14 +7,15 @@ import { cn } from "@/lib/cn";
 
 /** Past this many the squares are thinner than their borders. */
 const COUNTABLE = 60;
-/** Past this many a phone fills its squares in instead of writing in them. */
-const LEGIBLE_ON_PHONE = 22;
+/** Past this many, a character no longer reads in its square: it is filled in instead. */
+const LEGIBLE = 40;
+const LEGIBLE_ON_PHONE = 14;
 
 /**
  * The top of a sitting (a review, a quiz, a mock test): the way out, what is
  * being done, and a line of practice squares, written in one answer at a time.
- * While it is on screen, the tab bar, the footer and a phone's top bar are not:
- * a quiz inside a page (the kana) gets the same quiet as one with its own route.
+ * While it is on screen, the navigation and the footer are not: a quiz inside a
+ * page (the kana) gets the same quiet as one with its own route.
  */
 export default function SittingHead({
   title,
@@ -49,7 +50,7 @@ export default function SittingHead({
     };
   }, []);
 
-  const quit = "tap-target -ml-2 flex shrink-0 cursor-pointer items-center gap-1.5 pr-2 font-semibold hover:underline hover:underline-offset-4";
+  const quit = "tap-target -ml-2 flex shrink-0 cursor-pointer items-center gap-1.5 pr-2 hover:underline hover:underline-offset-4";
   const quitLabel = (
     <>
       <svg viewBox="0 0 24 24" className="size-6" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
@@ -61,7 +62,7 @@ export default function SittingHead({
   return (
     <header className="bg-spot text-white [&_:focus-visible]:outline-white">
       <div className="mx-auto w-full max-w-[calc(70rem+2*var(--gutter))] px-(--gutter) pt-3 pb-4 md:pt-5 md:pb-6">
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3 md:gap-4">
           {typeof exit === "string" ? (
             <Link href={exit} className={quit}>
               {quitLabel}
@@ -71,7 +72,7 @@ export default function SittingHead({
               {quitLabel}
             </button>
           )}
-          <h1 className="min-w-0 flex-1 truncate text-base font-bold [font-stretch:100%]">
+          <h1 className="min-w-0 flex-1 truncate border-l border-white/40 pl-3 text-base font-bold [font-stretch:100%] md:pl-4">
             <Mixed>{title}</Mixed>
           </h1>
           {aside ??
@@ -105,7 +106,7 @@ export default function SittingHead({
                     className={cn(
                       "grid size-(--cell) shrink-0 place-items-center overflow-hidden border border-l-0 border-white/45",
                       i === written.length && "bg-white/25",
-                      i < written.length && total > LEGIBLE_ON_PHONE && "max-md:bg-white max-md:text-transparent"
+                      i < written.length && total > LEGIBLE_ON_PHONE && (total > LEGIBLE ? "bg-white text-transparent" : "max-md:bg-white max-md:text-transparent")
                     )}
                   >
                     {written[i]}

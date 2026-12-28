@@ -82,8 +82,12 @@ export function TopMark({ language, className }: { language: LanguageConfig; cla
   );
 }
 
-/** A grade, handwritten and underlined twice. Without a `total`, a number of points. */
+/**
+ * A grade, handwritten: underlined twice when it is good, once when it will do.
+ * Without a `total`, a number of points.
+ */
 export function ScoreMark({ value, total, lang, className }: { value: number; total?: number; lang: string; className?: string }) {
+  const share = total ? value / total : Number(value > 0);
   return (
     <p className={cn("w-fit text-pen", className)} style={{ transform: "rotate(-3deg)" }}>
       <span className="sr-only">{total === undefined ? `${value} points` : `${value} bonnes réponses sur ${total}`}</span>
@@ -93,8 +97,8 @@ export function ScoreMark({ value, total, lang, className }: { value: number; to
       </span>
       <svg viewBox="0 0 200 16" preserveAspectRatio="none" className="mt-1 h-4 w-full" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true">
         {/* No non-scaling-stroke: it measures the dash of `.drawn` before the stretch, and cuts a long underline short. */}
-        <path d="M4 6C60 2 130 3 196 5" pathLength={1} className="drawn" />
-        <path d="M14 13C70 9 130 10 184 11" pathLength={1} className="drawn" style={{ animationDelay: "350ms" }} />
+        {share >= 0.5 && <path d="M4 6C60 2 130 3 196 5" pathLength={1} className="drawn" />}
+        {share >= 0.8 && <path d="M14 13C70 9 130 10 184 11" pathLength={1} className="drawn" style={{ animationDelay: "350ms" }} />}
       </svg>
     </p>
   );

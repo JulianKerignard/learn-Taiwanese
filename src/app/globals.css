@@ -139,7 +139,16 @@
     font-weight: 750;
     font-stretch: 88%;
     letter-spacing: -0.012em;
+    /* Set narrow, the words would otherwise run together. */
+    word-spacing: 0.07em;
     text-wrap: balance;
+  }
+
+  /* No line of a single word at the end of a paragraph. */
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
   }
 
   /* Text in the language being learned, whichever edition renders it (the name
@@ -184,15 +193,9 @@
 }
 
 @layer components {
-  /* See SittingHead: nothing but the question within reach of the thumb. */
-  :root[data-sitting] :is(.tab-bar, .site-contents) {
+  /* See SittingHead: nothing but the question, on any screen. */
+  :root[data-sitting] :is(.top-bar, .tab-bar, .site-contents) {
     display: none;
-  }
-
-  @media (width < theme(--breakpoint-lg)) {
-    :root[data-sitting] .top-bar {
-      display: none;
-    }
   }
 
   /* See RETURNING in the root layout. */
@@ -209,12 +212,17 @@
     padding: 2rem var(--gutter) 5rem;
     @variant md {
       padding-block: 3rem 7rem;
+      /* A question sits at eye level, not against the head of the page. */
+      :root[data-sitting] & {
+        padding-top: clamp(3rem, 12vh, 7.5rem);
+      }
     }
   }
 
-  /* A field of the edition's colour, ruled in practice squares from edge to
-     edge. Desktop: the squares are the ten columns of the page, so whatever is
-     --cell wide lands on them. Phone: --cols squares across the screen. */
+  /* A field of the edition's colour. The characters printed on it sit in
+     practice squares --cell wide: a tenth of the page on a desktop, one --cols-th
+     of the screen on a phone. The text beside them is on plain colour: a ruling
+     behind it reads as crossed out. */
   .sheet {
     --cols: 6;
     --page: 100cqw;
@@ -239,17 +247,17 @@
     outline-color: #fff;
   }
 
-  .sheet::before {
+  /* Squares from edge to edge: for a page that is nothing but a word. */
+  .sheet-ruled::before {
     content: "";
     position: absolute;
     inset: 0;
     z-index: -1;
-    /* Quieter on the left, where the title is set. */
-    background: linear-gradient(to right, rgb(255 255 255 / 0.16), rgb(255 255 255 / 0.34) 70%);
+    background: rgb(255 255 255 / 0.3);
     --square-origin: calc((100cqw - var(--page)) / 2) 0;
   }
 
-  .sheet::before,
+  .sheet-ruled::before,
   .squares > *::before {
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23000' vector-effect='non-scaling-stroke'%3E%3Cpath d='M0 0H100M0 0V100' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3Cpath d='M50 3V100M3 50H100' stroke-opacity='.6' stroke-dasharray='3 4' vector-effect='non-scaling-stroke'/%3E%3C/g%3E%3C/svg%3E")
       var(--square-origin, 0 0) / var(--cell) var(--cell);
@@ -303,7 +311,13 @@
     background: var(--rule);
   }
 
-  /* Printed on a sheet, which already draws the squares, at their size. */
+  /* Printed on a sheet, at the size of its cells. */
+  .squares-sheet {
+    --cell: inherit;
+    --rule: rgb(255 255 255 / 0.4);
+  }
+
+  /* On squares already drawn. */
   .squares-bare {
     --cell: inherit;
     border: 0;
@@ -324,7 +338,7 @@
   }
 
   /* A sheet's last column ends at the edge of a phone's screen. */
-  .squares-bare > .square-read {
+  .squares-sheet > .square-read {
     padding-inline: 1% 8%;
   }
 

@@ -137,7 +137,7 @@ export function SheetSign({ sign, lang, className }: { sign: Sign; lang: string;
     <span
       aria-hidden="true"
       lang={lang}
-      className={cn("squares squares-bare flex-col", chars.length === 1 && "md:[&>*]:size-[calc(var(--cell)*2)] md:[&>*]:text-[length:calc(var(--cell)*1.6)]", className)}
+      className={cn("squares squares-sheet flex-col max-md:border-r-0", chars.length === 1 && "md:[&>*]:size-[calc(var(--cell)*2)] md:[&>*]:text-[length:calc(var(--cell)*1.6)]", className)}
     >
       {chars.map((char, i) => (
         <span key={i} className={cn(sign.readings[i] && "square-read")}>

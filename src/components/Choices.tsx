@@ -32,8 +32,8 @@ export function Choices({ children, className, columns = 1 }: { children: ReactN
 export type ChoiceState = "idle" | "picked" | "right" | "wrong" | "rest";
 
 const LOOK: Record<ChoiceState, string> = {
-  idle: "border-soft/50 bg-white hover:border-spot hover:bg-wash",
-  picked: "border-spot bg-wash",
+  idle: "border-soft/50 bg-white hover:border-spot",
+  picked: "border-spot bg-wash ring-1 ring-spot ring-inset",
   right: "border-ok bg-ok-wash text-ok",
   wrong: "border-pen bg-pen-wash text-pen",
   rest: "border-rule text-soft",

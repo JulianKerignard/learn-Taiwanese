@@ -20,7 +20,7 @@ export default function SpoiltPage({
   const { nameNative, contentLang } = LANGUAGES[lang];
   const chars = [...nameNative];
   return (
-    <div className="sheet [--cols:3] md:[--cols:5]">
+    <div className="sheet sheet-ruled [--cols:3] md:[--cols:5]">
       <div className="sheet-in min-h-[70vh] pb-12 md:pb-16">
         <span aria-hidden="true" lang={contentLang} className="squares squares-bare">
           {chars.map((char, i) =>

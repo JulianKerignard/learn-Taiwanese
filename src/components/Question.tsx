@@ -1,4 +1,6 @@
-import type { ReactNode } from "react";
+"use client";
+
+import { useEffect, useRef, type MouseEvent, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 /**
@@ -29,13 +31,30 @@ export default function Question({
   );
 }
 
+/** A double tap: under this, in milliseconds, the second one was not meant for what has just appeared. */
+const DOUBLE_TAP = 400;
+
 /**
- * The step after the answer. On a phone it is pinned under the thumb, above the
- * tab bar if there is one: the answers may run past the screen.
+ * The step after an answer. On a phone it is pinned under the thumb, above the
+ * tab bar if there is one: the answers may run past the screen. Not for the
+ * action of a page to read, which comes after the text: pinned, it hides it.
  */
 export function Thumb({ children, className }: { children: ReactNode; className?: string }) {
+  const shownAt = useRef(0);
+  useEffect(() => {
+    shownAt.current = performance.now();
+  }, []);
+
+  /** `detail` is 0 for a key, which never lands here by accident. */
+  function guard(event: MouseEvent) {
+    if (event.detail === 0 || performance.now() - shownAt.current > DOUBLE_TAP) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }
+
   return (
     <div
+      onClickCapture={guard}
       className={cn(
         "max-md:fixed max-md:inset-x-0 max-md:bottom-(--bar) max-md:z-30 max-md:border-t max-md:border-rule max-md:bg-white max-md:px-(--gutter) max-md:pt-3 max-md:pb-[max(0.75rem,env(safe-area-inset-bottom)-var(--bar))]",
         className

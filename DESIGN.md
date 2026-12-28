@@ -14,14 +14,17 @@ traced, and a teacher who marks in red. The interface is that book.
   green below.
 - **The character is the picture.** No emoji, no illustration, no decorative icon. Where
   another app puts an icon, this one puts a character in a practice square.
+- **Squares hold characters.** A ruling is drawn where a character is written or is about to be,
+  never as a background: behind a sentence, it crosses it out.
 - **Rulings, not boxes.** Content is separated by thin rules and white space. A frame means a
   real object of the book: a practice square, an answer to pick, a field to fill in. No card
   grids, no panels, no box around a paragraph.
 - **The ink is what is known.** A sign to learn is printed in the light grey-blue of a model to
   go over; it fills with black, a third per right answer in a row, and a red cross says it was
   missed. Use this (`signs/Ink`) for mastery rather than a percentage or a badge.
-- **The red pen only marks.** Stamps, scores, corrections, wrong answers. Never decoration,
-  never a button, never a brand accent.
+- **The red pen only marks.** Stamps, grades, what is wrong. Never decoration, never a button,
+  never a brand accent, and never the right answer: a mistake is struck out in red, and what was
+  expected stands beside it in black.
 
 What this rules out, whatever the reason: shadows, gradients, blur, glass, pastel pills and
 badges, coloured side borders, rounded corners above 4px, centred page headings, a subtitle
@@ -79,8 +82,19 @@ column, gutters, bottom padding).
 
 A review, a quiz, a mock test, a game: `isSitting()` in `src/lib/sections.ts` hides the tab bar
 and the footer on their routes. They open with a `SittingHead` instead of a `PageHead`, ask each
-question with `Question`, and end on a marked copy (see `ReviewSession`): score in red, a table of
-figures, the mistakes with their answers, one way out.
+question with `Question`, and end on a `MarkedCopy`.
+
+- One counter: the squares of the head and "4 / 17". No second gauge, no clock unless time is
+  the game.
+- After an answer, the right one is on screen, whatever the height of the phone, and what is
+  pinned under it (`Thumb`) never covers it. Try it at 390 × 664, what Safari leaves of an iPhone.
+- Everything a page has to teach is read before its button: the action of a page to read (a sign
+  to discover, an anecdote, the rules of a test) comes after the text, in the page, not in a `Thumb`.
+- The copy goes in this order: the grade, what to go over again **with its answers**, the way on, the
+  figures. Under 70 % (`TO_REDO`), the way on is to do it again. "À reprendre" always comes with a way
+  to do so: a button that starts a sitting on those very words.
+- A sitting brought to its end stamps the day: `stampDay()`, once, from the handler of the last answer.
+- Leaving loses nothing: an unfinished sitting of more than a few questions is found again as it was.
 
 ## Components
 
@@ -88,12 +102,14 @@ figures, the mistakes with their answers, one way out.
 |---|---|
 | `PageHead` | Title band of every page. `sign`: a `SignKey` (the section's word) or `{ text, readings }` (a unit's character). Family tabs come by themselves; pass `tabs` for a page's own, `null` for none. `above`: where the page sits. |
 | `SittingHead` | Band of a sitting: "Quitter", title, count, and a line of squares written in one answer at a time. |
+| `MarkedCopy` | The end of a sitting, whole: head, grade, stamp of the day, corrections (`children`), buttons, figures. |
 | `Tabs` | Views of one page: `variant="head"` at the foot of a `PageHead`, `variant="page"` (underlined) inside it. Arrow keys included; panels take `id="panel-<id>"` and `role="tabpanel"`. |
 | `ContentsRow` in a `.ruled` list | Any list of things to open: units, themes, texts, tests. Character, title, native title, `note`, `aside`; `tone` "done" (filled in), "open", "locked" (only traced, no padlock); `action` on the row to resume. |
 | `Squares` | A word to learn, in practice squares, with furigana or zhuyin; `blank` for empty ones. |
 | `Glyph` | One character in a square, as an icon. |
-| `Question`, `Thumb` | Question left, answer right; `Thumb` pins the next step under the thumb on a phone. |
+| `Question`, `Thumb` | Question left, answer right; `Thumb` pins the step after an answer under the thumb on a phone. |
 | `Choices`, `Choice` | Answers to pick. Keys 1–9 included; states idle, picked, right, wrong, rest. |
+| `signs/Pick` | One setting among a few. Round marks for one choice, square ones for several. |
 | `Tally` | Progress as squares filled in, up to 60; a gauge beyond. Print the figures beside it, and leave out `label` where they are. |
 | `Stamp`, `TopMark`, `ScoreMark`, `Tick`, `Cross` | The red pen: a day done, a faultless copy (はなまる, 甲上), a grade, a verdict. |
 | `StampCard` | One square per day, stamped. |
@@ -111,7 +127,8 @@ squared field), `.drawn` (a stroke that draws itself, `pathLength={1}`).
 Functional icons only: speaker, close, search, tick and cross, arrow where a direction is meant.
 Draw them inline (24px box, 2 to 2.6px round strokes) rather than importing an icon set.
 
-States: hover changes a colour, never a size. `:focus-visible` comes from the base style. An
+States: hover changes a colour, never a size, and never looks like the picked state (a hovered
+choice changes its border, a picked one is filled). `:focus-visible` comes from the base style. An
 answer's verdict is never colour alone. Loading keeps the final height; an empty state says what
 is missing and links to where it comes from.
 
@@ -127,6 +144,9 @@ Motion: a stamp lands (`fresh`), a mark draws itself, a colour fades. Nothing mo
   count, a rule, a reason. If there is nothing to tell, there is no sentence.
 - No exclamation marks, no "Bravo !", no English ("Streak" is "12 jours d'affilée", "flashcards"
   are "cartes", "Fun facts" are "Anecdotes"), no dashes as punctuation in the interface.
+- One word, one meaning. "Niveau" is the JLPT's or the HSK's, nothing else: a text is "facile",
+  "moyen" or "difficile". A word is "à voir", "en cours" or "acquis"; an exercise is "réussi".
+- A search matches the start of words, whole words first: "eau" is not in "bureau".
 - Plain names: Accueil, Parcours, Thèmes, Kana, Kanji, Accent, Tons, Réviser, Lecture, Jeux,
   Tests, Anecdotes, Dictionnaire, Progression.
 - Figures: "5 / 20", "92 %", "4 min", with a non-breaking space where French wants one.

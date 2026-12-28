@@ -65,7 +65,7 @@ export default function SignSheet({
           <span
             aria-hidden="true"
             lang={contentLang}
-            className="squares squares-bare *:size-(--sign) *:text-[length:calc(var(--sign)*0.8)] md:col-start-3"
+            className="squares squares-sheet max-md:border-r-0 *:size-(--sign) *:text-[length:calc(var(--sign)*0.8)] md:col-start-3"
             style={{ "--sign": `calc(var(--cell) * ${2 / (chars.length || 1)})` } as CSSProperties}
           >
             {chars.map((char, i) => (
