@@ -143,7 +143,6 @@ export const levels: ProficiencyLevel[] = [
   {
     level: 5,
     slug: "jlpt-n5",
-    color: { badge: "bg-n5", surface: "border-n5/25 bg-n5/5", text: "text-n5" },
     title: "JLPT N5",
     titleNative: "日本語能力試験 N5",
     secondaryLabel: "Kanji Kentei 10 級",
@@ -154,7 +153,6 @@ export const levels: ProficiencyLevel[] = [
   {
     level: 4,
     slug: "jlpt-n4",
-    color: { badge: "bg-n4", surface: "border-n4/25 bg-n4/5", text: "text-n4" },
     title: "JLPT N4",
     titleNative: "日本語能力試験 N4",
     secondaryLabel: "Kanji Kentei 9–8 級",
@@ -165,7 +163,6 @@ export const levels: ProficiencyLevel[] = [
   {
     level: 3,
     slug: "jlpt-n3",
-    color: { badge: "bg-n3", surface: "border-n3/25 bg-n3/5", text: "text-n3" },
     title: "JLPT N3",
     titleNative: "日本語能力試験 N3",
     secondaryLabel: "Kanji Kentei 7–5 級",
@@ -176,7 +173,6 @@ export const levels: ProficiencyLevel[] = [
   {
     level: 2,
     slug: "jlpt-n2",
-    color: { badge: "bg-n2", surface: "border-n2/25 bg-n2/5", text: "text-n2" },
     title: "JLPT N2",
     titleNative: "日本語能力試験 N2",
     secondaryLabel: "Kanji Kentei 4–3 級",

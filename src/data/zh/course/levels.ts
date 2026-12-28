@@ -1,9 +1,6 @@
 import type { ProficiencyLevel } from "@/types/course";
 
-// The HSK/TOCFL level table. It carries its own identity colour so no view has
-// to keep a parallel palette keyed by array position. The classes are written
-// out in full for the Tailwind scanner; the hues live in globals.css as
-// --color-hsk-1..4.
+// The HSK/TOCFL level table.
 //
 // comingSoon hides a level from the parcours entirely. Only levels with no units
 // may carry it: chapters 6-8 hold eight finished units, so flagging HSK 3 made
@@ -18,7 +15,6 @@ export const levels: ProficiencyLevel[] = [
     secondaryLabel: "TOCFL Niveau 1 (入門級)",
     description: "Prononciation, tons, grammaire de base et conversations essentielles pour le quotidien",
     chapterNumbers: [1, 2],
-    color: { badge: "bg-hsk-1", surface: "bg-hsk-1/10", text: "text-hsk-1" },
   },
   {
     level: 2,
@@ -28,7 +24,6 @@ export const levels: ProficiencyLevel[] = [
     secondaryLabel: "TOCFL Niveau 2 (基礎級)",
     description: "Construction de phrases, vie sociale, culture taïwanaise et grammaire intermédiaire",
     chapterNumbers: [3, 4, 5],
-    color: { badge: "bg-hsk-2", surface: "bg-hsk-2/10", text: "text-hsk-2" },
   },
   {
     level: 3,
@@ -38,7 +33,6 @@ export const levels: ProficiencyLevel[] = [
     secondaryLabel: "TOCFL Niveau 3 (進階級)",
     description: "Grammaire avancée, pratique intensive et préparation aux certifications",
     chapterNumbers: [6, 7, 8],
-    color: { badge: "bg-hsk-3", surface: "bg-hsk-3/10", text: "text-hsk-3" },
   },
   {
     level: 4,
@@ -48,7 +42,6 @@ export const levels: ProficiencyLevel[] = [
     secondaryLabel: "TOCFL Niveau 4 (高階級)",
     description: "Expression complexe, lecture avancée et discussions abstraites",
     chapterNumbers: [],
-    color: { badge: "bg-hsk-4", surface: "bg-hsk-4/10", text: "text-hsk-4" },
     comingSoon: true,
   },
 ];

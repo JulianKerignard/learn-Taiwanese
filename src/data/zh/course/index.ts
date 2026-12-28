@@ -1,5 +1,5 @@
 import type { CourseUnit, Chapter, ProficiencyLevel } from "@/types/course";
-// The level table — colours included — is declared once, in ./levels, and
+// The level table is declared once, in ./levels, and
 // re-exported by both this index and ./meta so the two can no longer drift.
 import { levels } from "./levels";
 

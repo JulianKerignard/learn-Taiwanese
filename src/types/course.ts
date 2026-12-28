@@ -74,20 +74,6 @@ export interface Chapter {
   unitIds: string[];
 }
 
-/**
- * The three surfaces a level identity is ever painted on. Written as literal
- * Tailwind classes so the scanner sees them, and built on the --color-hsk-*
- * tokens so the hue is declared once in globals.css.
- */
-export interface LevelColor {
-  /** Solid ground under white text: the level chip. */
-  badge: string;
-  /** Tinted ground for a bar or a panel. Never carries text. */
-  surface: string;
-  /** The level hue as text. Clears 4.5:1 on white. */
-  text: string;
-}
-
 export interface ProficiencyLevel {
   level: number;
   slug: string;
@@ -96,7 +82,6 @@ export interface ProficiencyLevel {
   secondaryLabel: string;
   description: string;
   chapterNumbers: number[];
-  color: LevelColor;
   comingSoon?: boolean;
 }
 
