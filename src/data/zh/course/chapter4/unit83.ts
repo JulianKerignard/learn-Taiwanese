@@ -7,7 +7,7 @@ export const unit83: CourseUnit = {
   titleNative: "科技",
   chapter: 4,
   description:
-    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprends à décrire un problème technique et découvre pourquoi Taïwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
+    "Ordinateur, téléphone, mot de passe, WiFi : les mots du numérique, et comment décrire une panne. Et pourquoi Taïwan, avec TSMC, domine l'industrie des semi-conducteurs.",
   icon: "電",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "La technologie fait partie du quotidien à Taïwan, l'un des pays les plus connectés au monde. Les mots essentiels : 電腦 (diànnǎo, ordinateur, littéralement « cerveau électrique »), 手機 (shǒujī, téléphone portable), 平板 (píngbǎn, tablette), 密碼 (mìmǎ, mot de passe), 網路 (wǎnglù, internet — terme taïwanais, en Chine on dit 網絡), WiFi, 充電 (chōngdiàn, charger la batterie).",
+            "La technologie fait partie du quotidien à Taïwan, l'un des pays les plus connectés au monde. Les mots de base : 電腦 (diànnǎo, ordinateur, littéralement « cerveau électrique »), 手機 (shǒujī, téléphone portable), 平板 (píngbǎn, tablette), 密碼 (mìmǎ, mot de passe), 網路 (wǎnglù, internet : terme taïwanais, en Chine on dit 網絡), WiFi, 充電 (chōngdiàn, charger la batterie).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit83: CourseUnit = {
           romanization: "WiFi de mìmǎ shì shénme?",
           translation: "C'est quoi le mot de passe du WiFi ?",
           content:
-            "密碼 (mìmǎ) = mot de passe (密 = secret, 碼 = code). Question indispensable au quotidien !",
+            "密碼 (mìmǎ) = mot de passe (密 = secret, 碼 = code). Tu poseras la question souvent.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taïwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taïwan, utilise toujours les termes taïwanais !",
+            "台灣的中文 vs 大陸的中文 pour la tech : 網路 (Taïwan) vs 網絡 (Chine) pour internet, 軟體 vs 軟件 pour logiciel, 記憶體 vs 內存 pour mémoire RAM, 印表機 vs 打印機 pour imprimante. À Taïwan, utilise toujours les termes taïwanais.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir décrire un problème technique est indispensable au quotidien. Les situations les plus courantes : 手機壞了 (téléphone cassé), 網路好慢 (internet lent), 忘記密碼 (mot de passe oublié), 電腦當機了 (ordinateur planté). Voici comment expliquer ton problème et demander de l'aide.",
+            "Les situations les plus courantes : 手機壞了 (téléphone cassé), 網路好慢 (internet lent), 忘記密碼 (mot de passe oublié), 電腦當機了 (ordinateur planté). Voici comment expliquer ton problème et demander de l'aide.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit83: CourseUnit = {
           romanization: "diànnǎo dāngjī le, shénme dōu bù néng zuò.",
           translation: "L'ordinateur a planté, on ne peut plus rien faire.",
           content:
-            "當機 (dāngjī) = planter/crash (terme taïwanais). 什麼都不能 = ne rien pouvoir.",
+            "當機 (dāngjī) = planter (terme taïwanais). 什麼都不能 = ne rien pouvoir.",
         },
         {
           type: "example",
@@ -124,13 +124,13 @@ export const unit83: CourseUnit = {
       ],
     },
     {
-      title: "Taïwan la tech",
+      title: "Taïwan et la tech",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Taïwan est le cœur battant de l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC — Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taïwan « le bouclier de silicium » (矽盾, xīdùn).",
+            "Taïwan domine l'industrie mondiale des semi-conducteurs. 台積電 (Táijīdiàn, TSMC : Taiwan Semiconductor Manufacturing Company) fabrique plus de 60% des puces avancées utilisées dans le monde. Sans TSMC, pas de smartphones, pas d'intelligence artificielle, pas de voitures autonomes. C'est pourquoi on appelle Taïwan « le bouclier de silicium » (矽盾, xīdùn).",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit83: CourseUnit = {
         {
           type: "text",
           content:
-            "Plusieurs marques tech mondialement connues sont taïwanaises : HTC (宏達電, Hóngdádiàn) — pionniers des smartphones, ASUS (華碩, Huáshuò) — ordinateurs et composants, Acer (宏碁, Hóngjī) — ordinateurs portables, et Foxconn (鴻海, Hónghǎi) — qui assemble les iPhones. Taïwan est aussi un géant du gaming — le taux de joueurs est parmi les plus élevés au monde.",
+            "Plusieurs marques tech mondialement connues sont taïwanaises : HTC (宏達電, Hóngdádiàn, l'un des pionniers des smartphones), ASUS (華碩, Huáshuò, ordinateurs et composants), Acer (宏碁, Hóngjī, ordinateurs portables) et Foxconn (鴻海, Hónghǎi, qui assemble les iPhones). On joue aussi beaucoup aux jeux vidéo à Taïwan. Le taux de joueurs est parmi les plus élevés au monde.",
         },
         {
           type: "example",
@@ -164,7 +164,7 @@ export const unit83: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu es passionné de tech, visite 光華商場 (Guānghuá shāngchǎng) à Taipei — c'est le paradis de l'électronique ! Plusieurs étages de boutiques vendant composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est le Akihabara taïwanais.",
+            "Si tu es passionné de tech, visite 光華商場 (Guānghuá shāngchǎng) à Taipei : plusieurs étages de boutiques qui vendent composants informatiques, accessoires pour téléphone, consoles de jeux et gadgets à prix compétitifs. C'est l'Akihabara taïwanais.",
         },
       ],
     },
@@ -212,17 +212,17 @@ export const unit83: CourseUnit = {
         native: "ASUS的，台灣品牌！很好用，而且不貴。你要不要去光華商場看看？",
         romanization: "ASUS de, Táiwān pǐnpái! hěn hǎo yòng, érqiě bú guì. nǐ yào búyào qù Guānghuá shāngchǎng kànkan?",
         french: "ASUS, une marque taïwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un œil au marché Guanghua ?",
-        note: "好用 = pratique/facile à utiliser. 光華商場 = le paradis tech de Taipei.",
+        note: "好用 = pratique, facile à utiliser. 光華商場 = le marché de l'électronique de Taipei.",
       },
     ],
   },
 
   keyPoints: [
     "電腦 = ordinateur, 手機 = téléphone, 平板 = tablette, 密碼 = mot de passe, 網路 = internet.",
-    "充電 = charger, 下載 = télécharger, 更新 = mettre à jour, 當機 = planter/crash.",
+    "充電 = charger, 下載 = télécharger, 更新 = mettre à jour, 當機 = planter.",
     "Vocabulaire taïwanais vs chinois continental : 網路/網絡, 軟體/軟件, 當機/死機.",
-    "台積電 (TSMC) produit 60%+ des puces avancées mondiales. ASUS, Acer, HTC = marques taïwanaises.",
-    "光華商場 à Taipei = le paradis de l'électronique. 打電動 = jouer aux jeux vidéo (terme taïwanais).",
+    "台積電 (TSMC) produit plus de 60% des puces avancées du monde. ASUS, Acer, HTC = marques taïwanaises.",
+    "光華商場 à Taipei = le marché de l'électronique. 打電動 = jouer aux jeux vidéo (terme taïwanais).",
   ],
 
   vocabulary: [
@@ -326,7 +326,7 @@ export const unit83: CourseUnit = {
       term: "當機",
       romanization: "dāngjī",
       reading: "ㄉㄤ ㄐㄧ",
-      french: "Planter, crash",
+      french: "Planter (ordinateur, application)",
       english: "To crash, to freeze",
       example: {
         sentence: "電腦又當機了！",
@@ -413,9 +413,9 @@ export const unit83: CourseUnit = {
       id: "unit-83-ex1",
       type: "comprehension",
       question: "Que signifie 當機 en chinois taïwanais ?",
-      correctAnswer: "Planter/crash (un ordinateur ou un programme)",
+      correctAnswer: "Planter (un ordinateur ou un programme)",
       options: [
-        "Planter/crash (un ordinateur ou un programme)",
+        "Planter (un ordinateur ou un programme)",
         "Allumer un ordinateur",
         "Éteindre un téléphone",
         "Mettre à jour un logiciel",

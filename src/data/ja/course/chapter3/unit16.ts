@@ -7,7 +7,7 @@ export const unit16: CourseUnit = {
   titleNative: "レストランで",
   chapter: 3,
   description:
-    "Passer commande pour de vrai : reconnaître les formules du personnel sans avoir à les produire, et maîtriser les cinq tournures qui suffisent au client, de l'entrée jusqu'à la caisse.",
+    "Passer commande pour de vrai : reconnaître les formules du personnel sans avoir à les produire, et savoir dire les cinq tournures qui suffisent au client, de l'entrée jusqu'à la caisse.",
   icon: "食",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Un restaurant japonais fonctionne avec deux répertoires de phrases qui ne se croisent presque jamais. Le personnel emploie le japonais commercial : des formules ultra-polies, longues, figées, que tu n'auras jamais à produire. Le client, lui, s'en sort avec cinq ou six tournures courtes. Séparer clairement les deux listes est le vrai travail de cette unité : ce que tu dois comprendre à l'oreille, et ce que tu dois savoir dire.",
+            "Un restaurant japonais fonctionne avec deux répertoires de phrases qui ne se croisent presque jamais. Le personnel emploie le japonais commercial : des formules très polies, longues, figées, que tu n'auras jamais à produire. Le client, lui, s'en sort avec cinq ou six tournures courtes. Séparer clairement les deux listes est le vrai travail de cette unité : ce que tu dois comprendre à l'oreille, et ce que tu dois savoir dire.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit16: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraîne-toi à reconnaître ces trois formules sans les traduire. En salle elles sont débitées à toute vitesse et à moitié avalées : いらっしゃいませ s'entend souvent comme un simple « asshaimasé ». Le but n'est pas de les analyser, c'est de ne pas être surpris.",
+            "Entraîne-toi à reconnaître ces trois formules sans les traduire. En salle elles sont débitées à toute vitesse et à moitié avalées : いらっしゃいませ s'entend souvent comme un simple « asshaimasé ». Inutile de les analyser : il s'agit de ne pas être surpris.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit16: CourseUnit = {
           romanization: "kore o kudasai.",
           translation: "Celui-ci, s'il vous plaît.",
           content:
-            "L'outil le plus rentable du débutant : le doigt sur la carte, sur la vitrine ou sur la photo, et これ. Personne ne trouvera cela grossier — c'est précisément ce que font les Japonais devant les répliques de plats en résine exposées à l'entrée.",
+            "L'outil le plus rentable du débutant : le doigt sur la carte, sur la vitrine ou sur la photo, et これ. Personne ne trouvera cela grossier. C'est précisément ce que font les Japonais devant les répliques de plats en résine exposées à l'entrée.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit16: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ください exige un objet devant lui : on ne dit pas ください tout seul. おねがいします se dit seul et couvre aussi les services — l'addition, un renseignement, une serviette. Devant un plat, les deux sont corrects ; dès que la demande est floue ou immatérielle, seul おねがいします fonctionne.",
+            "ください exige un objet devant lui : on ne dit pas ください tout seul. おねがいします se dit seul et couvre aussi les services : l'addition, un renseignement, une serviette. Devant un plat, les deux sont corrects ; dès que la demande est floue ou immatérielle, seul おねがいします fonctionne.",
         },
         {
           type: "example",
@@ -100,7 +100,7 @@ export const unit16: CourseUnit = {
           romanization: "okaikei onegai shimasu.",
           translation: "L'addition, s'il vous plaît.",
           content:
-            "かいけい désigne le règlement, avec le お de politesse devant. Variante tout aussi courante : すみません、おねがいします en levant légèrement la main. Interpeller le personnel à la voix est parfaitement normal au Japon, y compris dans un bon restaurant : c'est l'inverse de l'usage français, où l'on attend d'être vu.",
+            "かいけい désigne le règlement, avec le お de politesse devant. Variante tout aussi courante : すみません、おねがいします en levant légèrement la main. Interpeller le personnel à la voix est normal au Japon, y compris dans un bon restaurant : c'est l'inverse de l'usage français, où l'on attend d'être vu.",
         },
         {
           type: "warning",
@@ -132,7 +132,7 @@ export const unit16: CourseUnit = {
           romanization: "gochisousama deshita.",
           translation: "Merci pour ce repas.",
           content:
-            "ちそう désigne un régal, un festin, et でした met le tout au passé : « ç'a été un festin ». On l'adresse à celui qui a nourri — l'hôte, le cuisinier, le patron du restaurant en sortant. Dans un restaurant, il fait office de merci et d'au revoir à la fois.",
+            "ちそう désigne un régal, un festin, et でした met le tout au passé : « ç'a été un festin ». On l'adresse à celui qui a nourri : l'hôte, le cuisinier, le patron du restaurant en sortant. Dans un restaurant, il fait office de merci et d'au revoir à la fois.",
         },
         {
           type: "tip",
@@ -142,7 +142,7 @@ export const unit16: CourseUnit = {
         {
           type: "warning",
           content:
-            "N'utilise pas いただきます comme un « merci » général : hors du contexte de la nourriture ou d'une chose reçue, il ne veut rien dire. Et ce n'est jamais celui qui sert qui le prononce, toujours celui qui reçoit — si tu offres un plat, tu ne dis pas いただきます.",
+            "N'utilise pas いただきます comme un « merci » général : hors du contexte de la nourriture ou d'une chose reçue, il ne veut rien dire. Et ce n'est jamais celui qui sert qui le prononce, toujours celui qui reçoit. Si tu offres un plat, tu ne dis pas いただきます.",
         },
       ],
     },
@@ -173,7 +173,7 @@ export const unit16: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans beaucoup de boutiques de ramen ou de gyūdon, on paie AVANT de manger, à un distributeur de tickets près de la porte (しょっけん, le ticket-repas). Tu choisis sur les boutons, tu récupères le ticket, tu le poses sur le comptoir. Aucun mot n'est nécessaire : c'est le mode d'emploi le plus simple du Japon.",
+            "Dans beaucoup de boutiques de ramen ou de gyūdon, on paie avant de manger, à un distributeur de tickets près de la porte (しょっけん, le ticket-repas). Tu choisis sur les boutons, tu récupères le ticket, tu le poses sur le comptoir. Aucun mot n'est nécessaire : c'est le mode d'emploi le plus simple du Japon.",
         },
         {
           type: "warning",

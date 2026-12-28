@@ -7,7 +7,7 @@ export const unit53: CourseUnit = {
   titleNative: "活動與休閒",
   chapter: 2,
   description:
-    "Parler de ses activités quotidiennes, loisirs et passe-temps",
+    "Parler de ses activités, de ses loisirs et de ses passe-temps.",
   icon: "玩",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit53: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir parler de ses activités quotidiennes et de ses loisirs est indispensable pour créer du lien avec les Taïwanais. La routine quotidienne s'exprime avec des verbes simples, et les loisirs permettent de partager ses goûts. À Taïwan, les gens adorent demander 你平常都做什麼？(Qu'est-ce que tu fais d'habitude ?) — c'est une question très courante entre amis.",
+            "Parler de ses activités quotidiennes et de ses loisirs permet de créer du lien avec les Taïwanais. La routine quotidienne s'exprime avec des verbes simples, et les loisirs permettent de partager ses goûts. À Taïwan, les gens adorent demander 你平常都做什麼？(Qu'est-ce que tu fais d'habitude ?) : c'est une question très courante entre amis.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit53: CourseUnit = {
           romanization: "qǐchuáng, shuìjiào",
           translation: "Se lever, dormir",
           content:
-            "起床 (qǐchuáng) signifie littéralement « quitter le lit » — 起 (se lever) + 床 (lit). 睡覺 (shuìjiào) signifie « dormir ». Ces deux verbes encadrent ta journée. Exemples : 我每天七點起床 (Je me lève à 7h tous les jours), 我十一點睡覺 (Je dors à 23h).",
+            "起床 (qǐchuáng) signifie littéralement « quitter le lit » : 起 (se lever) + 床 (lit). 睡覺 (shuìjiào) signifie « dormir ». Ces deux verbes encadrent ta journée. Exemples : 我每天七點起床 (Je me lève à 7h tous les jours), 我十一點睡覺 (Je dors à 23h).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit53: CourseUnit = {
           romanization: "chī zǎocān",
           translation: "Prendre le petit-déjeuner",
           content:
-            "吃 (chī) = manger, 早餐 (zǎocān) = petit-déjeuner. Les trois repas : 早餐 (petit-déjeuner), 午餐 (wǔcān, déjeuner), 晚餐 (wǎncān, dîner). À Taïwan, le petit-déjeuner est souvent pris dans de petits restaurants spécialisés (早餐店, zǎocān diàn) — c'est une institution culturelle !",
+            "吃 (chī) = manger, 早餐 (zǎocān) = petit-déjeuner. Les trois repas : 早餐 (petit-déjeuner), 午餐 (wǔcān, déjeuner), 晚餐 (wǎncān, dîner). À Taïwan, le petit-déjeuner est souvent pris dans de petits restaurants spécialisés (早餐店, zǎocān diàn).",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit53: CourseUnit = {
           romanization: "yóuyǒng, páshān, chànggē",
           translation: "Nager, faire de la randonnée, chanter",
           content:
-            "Trois activités très populaires à Taïwan. 游泳 (yóuyǒng) = nager — Taïwan a de magnifiques plages à Kenting et sur la côte est. 爬山 (páshān) = grimper une montagne / randonner — les Taïwanais adorent la randonnée en montagne. 唱歌 (chànggē) = chanter — le KTV (karaoké) est une activité sociale majeure à Taïwan.",
+            "Trois activités très populaires à Taïwan. 游泳 (yóuyǒng) = nager : Taïwan a de magnifiques plages à Kenting et sur la côte est. 爬山 (páshān) = gravir une montagne, randonner. Les Taïwanais adorent la randonnée en montagne. 唱歌 (chànggē) = chanter. Le KTV (karaoké) est une activité sociale majeure à Taïwan.",
         },
         {
           type: "tip",
           content:
-            "Les Taïwanais sont passionnés de randonnée (爬山). Avec plus de 200 sommets dépassant les 3000 mètres, Taïwan est un paradis pour les randonneurs. Si tu dis 我喜歡爬山, tu te feras immédiatement des amis — ils voudront t'emmener sur leurs sentiers préférés !",
+            "Les Taïwanais sont passionnés de randonnée (爬山). L'île compte plus de 200 sommets dépassant les 3000 mètres. Si tu dis 我喜歡爬山, tu te feras immédiatement des amis : ils voudront t'emmener sur leurs sentiers préférés.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit53: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour exprimer ses goûts et la fréquence de ses activités, trois structures sont essentielles : 喜歡 + verbe (aimer faire), les adverbes de fréquence (每天, 常常, 有時候), et 一邊...一邊... pour décrire deux actions simultanées. Ces structures te permettront de parler naturellement de ta vie quotidienne.",
+            "Pour exprimer ses goûts et la fréquence de ses activités, on se sert de trois structures : 喜歡 + verbe (aimer faire), les adverbes de fréquence (每天, 常常, 有時候), et 一邊...一邊... pour décrire deux actions simultanées. Ces structures te permettront de parler naturellement de ta vie quotidienne.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒ xǐhuān kànshū.",
           translation: "J'aime lire.",
           content:
-            "La structure 喜歡 + verbe est simple et directe. 喜歡 (xǐhuān) = aimer. On peut aussi dire 不喜歡 (bù xǐhuān) = ne pas aimer. Exemples : 我喜歡唱歌 (j'aime chanter), 他不喜歡運動 (il n'aime pas faire du sport). Pas besoin de préposition — le verbe suit directement 喜歡.",
+            "La structure 喜歡 + verbe est simple et directe. 喜歡 (xǐhuān) = aimer. On peut aussi dire 不喜歡 (bù xǐhuān) = ne pas aimer. Exemples : 我喜歡唱歌 (j'aime chanter), 他不喜歡運動 (il n'aime pas faire du sport). Pas besoin de préposition. Le verbe suit directement 喜歡.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒ chángcháng qù páshān.",
           translation: "Je vais souvent faire de la randonnée.",
           content:
-            "常常 (chángcháng) = souvent. L'adverbe de fréquence se place toujours AVANT le verbe en chinois. Du plus fréquent au moins fréquent : 每天 (tous les jours) > 常常 (souvent) > 有時候 (parfois). Exemples : 我常常看電影 (je regarde souvent des films), 他常常去KTV (il va souvent au karaoké).",
+            "常常 (chángcháng) = souvent. L'adverbe de fréquence se place toujours **avant** le verbe en chinois. Du plus fréquent au moins fréquent : 每天 (tous les jours) > 常常 (souvent) > 有時候 (parfois). Exemples : 我常常看電影 (je regarde souvent des films), 他常常去KTV (il va souvent au karaoké).",
         },
         {
           type: "example",
@@ -119,7 +119,7 @@ export const unit53: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparons les fréquences : 我每天運動 (je fais du sport tous les jours — 100%), 我常常運動 (je fais souvent du sport — ~70%), 我有時候運動 (je fais parfois du sport — ~30%). Plus l'adverbe exprime une haute fréquence, plus il est proche du début de la phrase.",
+            "Comparons les fréquences : 我每天運動 (je fais du sport tous les jours, 100%), 我常常運動 (je fais souvent du sport, ~70%), 我有時候運動 (je fais parfois du sport, ~30%). Plus l'adverbe exprime une haute fréquence, plus il est proche du début de la phrase.",
         },
         {
           type: "tip",
@@ -135,7 +135,7 @@ export const unit53: CourseUnit = {
         {
           type: "text",
           content:
-            "Les loisirs à Taïwan reflètent un mélange unique de traditions chinoises et d'influences modernes. De la randonnée en montagne au karaoké en passant par les visites aux temples, les Taïwanais ont une vie sociale et culturelle très riche. Comprendre ces loisirs t'aidera à mieux t'intégrer et à partager des moments avec les locaux.",
+            "Les loisirs à Taïwan mêlent traditions chinoises et influences modernes. De la randonnée en montagne au karaoké en passant par les visites aux temples, les Taïwanais ont une vie sociale et culturelle très riche. Connaître ces loisirs t'aidera à mieux t'intégrer.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒmen zhōumò yìqǐ qù páshān ba!",
           translation: "Allons faire de la randonnée ensemble ce week-end !",
           content:
-            "La randonnée (爬山) est probablement le loisir numéro un à Taïwan. L'île compte plus de 200 sommets de plus de 3000 mètres. Les sentiers les plus populaires incluent le Yangmingshan (陽明山) près de Taipei, l'Elephant Mountain (象山) pour une vue sur la ville, et les sentiers de Taroko (太魯閣). Les Taïwanais randonnent en groupe et apportent toujours des snacks à partager.",
+            "La randonnée (爬山) est probablement le loisir préféré des Taïwanais. L'île compte plus de 200 sommets de plus de 3000 mètres. Les sentiers les plus populaires incluent le Yangmingshan (陽明山) près de Taipei, la montagne de l'Éléphant (象山) pour une vue sur la ville, et les sentiers de Taroko (太魯閣). Les Taïwanais randonnent en groupe et apportent toujours des snacks à partager.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit53: CourseUnit = {
           romanization: "wǒmen qù chàng KTV ba!",
           translation: "Allons chanter au karaoké !",
           content:
-            "Le KTV (karaoké) est une institution sociale à Taïwan. Contrairement au karaoké occidental dans un bar, le KTV taïwanais se fait dans des salles privées entre amis. Les chaînes comme 好樂迪 (Haoledi) et 錢櫃 (Cashbox) offrent des buffets à volonté. C'est l'activité idéale pour les anniversaires, les sorties entre amis ou les soirées entre collègues.",
+            "On va beaucoup au KTV (karaoké) à Taïwan. Contrairement au karaoké occidental dans un bar, le KTV taïwanais se fait dans des salles privées entre amis. Les chaînes comme 好樂迪 (Haoledi) et 錢櫃 (Cashbox) offrent des buffets à volonté. C'est l'activité idéale pour les anniversaires, les sorties entre amis ou les soirées entre collègues.",
         },
         {
           type: "example",
@@ -159,17 +159,17 @@ export const unit53: CourseUnit = {
           romanization: "tā měi gè zhōumò dōu qù miào lǐ bàibài.",
           translation: "Il va prier au temple chaque week-end.",
           content:
-            "Les visites aux temples (廟, miào) font partie intégrante de la vie taïwanaise. 拜拜 (bàibài) signifie prier/faire ses dévotions. Ce n'est pas uniquement religieux — beaucoup de Taïwanais y vont par tradition familiale ou pour demander la bonne fortune. Les temples sont aussi des centres communautaires animés.",
+            "Les visites aux temples (廟, miào) font partie intégrante de la vie taïwanaise. 拜拜 (bàibài) signifie prier/faire ses dévotions. Ce n'est pas uniquement religieux : beaucoup de Taïwanais y vont par tradition familiale ou pour demander la bonne fortune. Les temples sont aussi des centres communautaires animés.",
         },
         {
           type: "text",
           content:
-            "D'autres loisirs populaires à Taïwan incluent : aller aux marchés de nuit (逛夜市, guàng yèshì), boire du thé aux perles (喝珍珠奶茶, hē zhēnzhū nǎichá), jouer au basket (打籃球, dǎ lánqiú) et regarder des séries (追劇, zhuījù). Les Taïwanais aiment aussi le vélo — l'île est traversée par de magnifiques pistes cyclables, notamment le tour du lac Sun Moon (日月潭).",
+            "D'autres loisirs populaires à Taïwan incluent : aller aux marchés de nuit (逛夜市, guàng yèshì), boire du thé aux perles (喝珍珠奶茶, hē zhēnzhū nǎichá), jouer au basket (打籃球, dǎ lánqiú) et regarder des séries (追劇, zhuījù). Les Taïwanais aiment aussi le vélo. L'île est traversée par de magnifiques pistes cyclables, notamment le tour du lac Sun Moon (日月潭).",
         },
         {
           type: "tip",
           content:
-            "Pour te faire des amis à Taïwan, propose une activité ! Les phrases clés : 你週末要做什麼？(Qu'est-ce que tu fais ce week-end ?), 我們一起去好不好？(On y va ensemble, d'accord ?), 你喜歡什麼運動？(Quel sport tu aimes ?). Les Taïwanais sont très ouverts aux nouvelles amitiés et adorent partager leurs activités préférées.",
+            "Pour te faire des amis à Taïwan, propose une activité. Les phrases clés : 你週末要做什麼？(Qu'est-ce que tu fais ce week-end ?), 我們一起去好不好？(On y va ensemble, d'accord ?), 你喜歡什麼運動？(Quel sport tu aimes ?). Les Taïwanais sont très ouverts aux nouvelles amitiés et adorent partager leurs activités préférées.",
         },
       ],
     },
@@ -184,7 +184,7 @@ export const unit53: CourseUnit = {
         native: "Lucas，你週末都做什麼？",
         romanization: "Lucas, nǐ zhōumò dōu zuò shénme?",
         french: "Lucas, qu'est-ce que tu fais le week-end en général ?",
-        note: "都 ici exprime l'habitude — « en général, d'habitude ».",
+        note: "都 ici exprime l'habitude : « en général, d'habitude ».",
       },
       {
         speaker: "Lucas",
@@ -212,8 +212,8 @@ export const unit53: CourseUnit = {
         romanization:
           "zhège zhōumò wǒmen yìqǐ qù xiàngshān ba! hěn jìn, fēngjǐng yě hěn piàoliang.",
         french:
-          "Ce week-end, allons ensemble à Elephant Mountain ! C'est tout près, et le paysage est très joli.",
-        note: "吧 à la fin pour suggérer / proposer.",
+          "Ce week-end, allons ensemble à la montagne de l'Éléphant ! C'est tout près, et le paysage est très joli.",
+        note: "吧 à la fin pour suggérer, proposer.",
       },
       {
         speaker: "Lucas",
@@ -229,7 +229,7 @@ export const unit53: CourseUnit = {
           "dāngrán kěyǐ! wǒ chāo xǐhuān chànggē de. wǒmen kěyǐ yìbiān chànggē, yìbiān chī dōngxī.",
         french:
           "Bien sûr ! J'adore chanter. On peut chanter tout en mangeant.",
-        note: "超 (chāo) = super, trop — langage familier très courant à Taïwan.",
+        note: "超 (chāo) = super, trop : langage familier très courant à Taïwan.",
       },
       {
         speaker: "Lucas",
@@ -238,16 +238,16 @@ export const unit53: CourseUnit = {
           "tài hǎo le! wǒ měitiān dōu zài xué zhōngwén gē, kěyǐ liànxí yíxià.",
         french:
           "Génial ! J'apprends des chansons chinoises tous les jours, je pourrai m'entraîner un peu.",
-        note: "一下 (yíxià) = un peu — adoucit le verbe.",
+        note: "一下 (yíxià) = un peu : adoucit le verbe.",
       },
     ],
   },
 
   keyPoints: [
-    "喜歡 + verbe pour exprimer ce qu'on aime faire — 我喜歡看書 (j'aime lire)",
-    "Adverbes de fréquence : 每天 (tous les jours) > 常常 (souvent) > 有時候 (parfois) — toujours AVANT le verbe",
-    "一邊...一邊... pour deux actions simultanées — 一邊聽音樂一邊跑步 (écouter de la musique en courant)",
-    "Les loisirs populaires à Taïwan : 爬山 (randonnée), 唱KTV (karaoké), 逛夜市 (marchés de nuit)",
+    "喜歡 + verbe pour exprimer ce qu'on aime faire : 我喜歡看書 (j'aime lire).",
+    "Adverbes de fréquence : 每天 (tous les jours) > 常常 (souvent) > 有時候 (parfois), toujours avant le verbe.",
+    "一邊...一邊... pour deux actions simultanées : 一邊聽音樂一邊跑步 (écouter de la musique en courant).",
+    "Les loisirs populaires à Taïwan : 爬山 (randonnée), 唱KTV (karaoké), 逛夜市 (marchés de nuit).",
   ],
 
   vocabulary: [
@@ -399,7 +399,7 @@ export const unit53: CourseUnit = {
       term: "每天",
       romanization: "měitiān",
       reading: "ㄇㄟˇ ㄊㄧㄢ",
-      french: "Tous les jours / Chaque jour",
+      french: "Tous les jours, chaque jour",
       english: "Every day",
       example: {
         sentence: "我每天都學中文。",
@@ -484,7 +484,7 @@ export const unit53: CourseUnit = {
     {
       id: "unit-53-ex5",
       type: "comprehension",
-      question: "Quel loisir est une véritable institution sociale à Taïwan, souvent pratiqué dans des salles privées entre amis ?",
+      question: "Quel loisir très courant à Taïwan se pratique souvent dans des salles privées entre amis ?",
       correctAnswer: "Le KTV (karaoké)",
       options: [
         "Le KTV (karaoké)",
@@ -520,9 +520,9 @@ export const unit53: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la logique des caractères 上 et 下 dans 上班/下班 ?",
       correctAnswer:
-        "上 indique le début (commencer/aller) et 下 indique la fin (finir/quitter)",
+        "上 indique le début (commencer, aller) et 下 indique la fin (finir, quitter)",
       options: [
-        "上 indique le début (commencer/aller) et 下 indique la fin (finir/quitter)",
+        "上 indique le début (commencer, aller) et 下 indique la fin (finir, quitter)",
         "上 signifie monter au bureau et 下 signifie descendre du bureau",
         "上 est pour le matin et 下 est pour le soir",
         "Il n'y a pas de logique, ce sont des expressions figées",

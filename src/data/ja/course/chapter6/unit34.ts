@@ -12,7 +12,7 @@ export const unit34: CourseUnit = {
 
   sections: [
     {
-      title: "Décrocher : un script, pas une improvisation",
+      title: "Décrocher : les phrases toutes faites",
       type: "practice",
       content: [
         {
@@ -26,7 +26,7 @@ export const unit34: CourseUnit = {
           romanization: "hai, Midori-shouji de gozaimasu.",
           translation: "Société Midori, bonjour.",
           content:
-            "でございます est la version très formelle de です. Il ne rehausse ni n'abaisse personne — c'est du 丁寧語 — ce qui permet de l'employer sur le nom de sa propre entreprise sans se donner d'importance.",
+            "でございます est la version très formelle de です. Il ne rehausse ni n'abaisse personne (c'est du 丁寧語), ce qui permet de l'employer sur le nom de sa propre entreprise sans se donner d'importance.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit34: CourseUnit = {
           romanization: "shoushou omachi itadakemasu deshou ka.",
           translation: "Pourriez-vous patienter un instant ?",
           content:
-            "少々お待ちください est la formule standard, parfaitement correcte. La version interrogative en いただけますでしょうか est plus douce parce qu'elle demande au lieu d'ordonner : elle laisse à l'autre la possibilité de refuser, même si personne ne refuse jamais.",
+            "少々お待ちください est la formule standard, et elle est correcte. La version interrogative en いただけますでしょうか est plus douce parce qu'elle demande au lieu d'ordonner : elle laisse à l'autre la possibilité de refuser, même si personne ne refuse jamais.",
         },
         {
           type: "warning",
@@ -52,7 +52,7 @@ export const unit34: CourseUnit = {
         {
           type: "tip",
           content:
-            "Prends trois notes pendant que l'autre parle : 会社名 (l'entreprise), お名前 (le nom), ご用件 (l'objet de l'appel). C'est exactement ce qu'on te demandera ensuite, et c'est ce qui t'évite de faire répéter — 恐れ入りますが、もう一度お願いいたします étant tout de même préférable à une erreur de transmission.",
+            "Prends trois notes pendant que l'autre parle : 会社名 (l'entreprise), お名前 (le nom), ご用件 (l'objet de l'appel). C'est exactement ce qu'on te demandera ensuite, et c'est ce qui t'évite de faire répéter. 恐れ入りますが、もう一度お願いいたします reste préférable à une erreur de transmission.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit34: CourseUnit = {
           romanization: "Tanaka wa tadaima seki o hazushite orimasu.",
           translation: "M. Tanaka s'est absenté de son bureau.",
           content:
-            "Deux marques de la maison : le collègue perd son さん, et いる devient おる. Le français doit remettre un « M. » à la traduction, sans quoi la phrase paraît sèche — mais en japonais c'est bien l'absence de titre qui est polie.",
+            "Deux marques de la maison : le collègue perd son さん, et いる devient おる. Le français doit remettre un « M. » à la traduction, sans quoi la phrase paraît sèche, mais en japonais c'est bien l'absence de titre qui est polie.",
         },
         {
           type: "example",
@@ -97,7 +97,7 @@ export const unit34: CourseUnit = {
         {
           type: "tip",
           content:
-            "恐れ入りますが sert d'amortisseur devant n'importe quelle demande : 恐れ入りますが、お名前をもう一度お願いいたします. Place-le systématiquement avant une requête — sans ce coussin, une demande directe passe pour brutale, même formulée en 敬語 impeccable.",
+            "恐れ入りますが sert d'amortisseur devant n'importe quelle demande : 恐れ入りますが、お名前をもう一度お願いいたします. Place-le systématiquement avant une requête : sans ce coussin, une demande directe passe pour brutale, même formulée en 敬語 impeccable.",
         },
       ],
     },
@@ -108,7 +108,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Un courriel professionnel japonais n'est pas un texte libre, c'est un formulaire en six blocs, dans cet ordre : 件名 (l'objet), 宛名 (le destinataire), 挨拶 (la salutation), 本文 (le corps), 結び (la formule de clôture), 署名 (le bloc de signature). Chacun a ses formules attendues. Rien ne s'improvise, et c'est précisément ce qui rend l'exercice accessible à un étranger : il suffit de remplir les cases.",
+            "Un courriel professionnel japonais est un formulaire en six blocs, dans cet ordre : 件名 (l'objet), 宛名 (le destinataire), 挨拶 (la salutation), 本文 (le corps), 結び (la formule de clôture), 署名 (le bloc de signature). Chacun a ses formules attendues. Rien ne s'improvise, et c'est précisément ce qui rend l'exercice accessible à un étranger : il suffit de remplir les cases.",
         },
         {
           type: "example",
@@ -174,12 +174,12 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Cela explique le fonctionnement des réunions. Une 会議 japonaise valide, elle ne décide pas. L'arbitrage réel s'est joué avant, dans les couloirs et les messages, par ce qu'on appelle le 根回し — littéralement « creuser autour des racines » avant de replanter un arbre. Arriver en réunion avec une idée neuve n'impressionne personne : cela met tout le monde en difficulté, parce que personne n'a de mandat pour répondre.",
+            "Cela explique le fonctionnement des réunions. Une 会議 japonaise valide, elle ne décide pas. L'arbitrage réel s'est joué avant, dans les couloirs et les messages, par ce qu'on appelle le 根回し, littéralement « creuser autour des racines » avant de replanter un arbre. Arriver en réunion avec une idée neuve n'impressionne personne : cela met tout le monde en difficulté, parce que personne n'a de mandat pour répondre.",
         },
         {
           type: "comparison",
           content:
-            "Trois façons de dire « entendu », et elles ne sont pas interchangeables. わかりました signifie « j'ai compris » : correct entre collègues de même rang, trop plat vers un supérieur ou un client. 承知しました est du 謙譲語 — « je prends acte » — et constitue le standard professionnel. かしこまりました monte encore d'un cran et appartient au service au client : commerce, hôtellerie, restauration.",
+            "Trois façons de dire « entendu », et elles ne sont pas interchangeables. わかりました signifie « j'ai compris » : correct entre collègues de même rang, trop plat vers un supérieur ou un client. 承知しました est du 謙譲語 (« je prends acte ») et constitue le standard professionnel. かしこまりました monte encore d'un cran et appartient au service au client : commerce, hôtellerie, restauration.",
         },
         {
           type: "warning",
@@ -197,7 +197,7 @@ export const unit34: CourseUnit = {
 
   dialogue: {
     context:
-      "Yamada décroche le téléphone de son service. À l'autre bout, Satō, d'une entreprise cliente, demande son collègue Tanaka — qui n'est pas à son bureau.",
+      "Yamada décroche le téléphone de son service. À l'autre bout, Satō, d'une entreprise cliente, demande Tanaka, un collègue de Yamada, qui n'est pas à son bureau.",
     lines: [
       {
         speaker: "山田",
@@ -253,7 +253,7 @@ export const unit34: CourseUnit = {
 
   keyPoints: [
     "Au téléphone professionnel, jamais もしもし : はい、〜でございます, puis いつもお世話になっております, puis son entreprise et son nom.",
-    "Un collègue indisponible se dit sans さん et avec おる — 「田中はただいま席を外しております」 — et l'on enchaîne toujours sur une proposition : 折り返し ou ご伝言.",
+    "Un collègue indisponible se dit sans さん et avec おる (「田中はただいま席を外しております」), et l'on enchaîne toujours sur une proposition : 折り返し ou ご伝言.",
     "Le courriel professionnel est un formulaire en six blocs : 件名、宛名 (entreprise + service + nom + 様)、挨拶、本文、結び (よろしくお願いいたします)、署名.",
     "恐れ入りますが amortit toute demande, 〜ていただけますでしょうか est la requête standard, et une demande sans date butoir chiffrée reste sans réponse.",
     "報連相 : on rend compte en continu et l'on consulte avant de trancher, car la 会議 valide ce que le 根回し a déjà décidé. Vers un supérieur ou un client, 承知しました remplace わかりました.",
@@ -612,7 +612,7 @@ export const unit34: CourseUnit = {
         "たなかさまにつたえられます。",
         "たなかにおつたえください。",
       ],
-      hint: "田中 est de ta maison : ni さん, ni 様, ni 尊敬語 — et c'est toi qui agis.",
+      hint: "田中 est de ta maison : ni さん, ni 様, ni 尊敬語, et c'est toi qui agis.",
     },
   ],
 

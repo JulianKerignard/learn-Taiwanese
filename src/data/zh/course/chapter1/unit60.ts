@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit60: CourseUnit = {
   id: "unit-60",
   number: 60,
-  title: "Les adjectifs essentiels",
+  title: "Les adjectifs",
   titleNative: "基本形容詞",
   chapter: 1,
   description:
-    "Maîtriser les adjectifs fondamentaux du quotidien, la structure 很+adjectif, la négation avec 不, et les comparaisons de base avec 比",
+    "Les adjectifs du quotidien, la structure 很+adjectif, la négation avec 不, et les premières comparaisons avec 比.",
   icon: "大",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit60: CourseUnit = {
         {
           type: "text",
           content:
-            "Les adjectifs sont au cœur de la communication quotidienne. Ils permettent d'exprimer des opinions, de décrire des situations et de comparer des expériences. En chinois, les adjectifs fonctionnent comme des verbes d'état : ils n'ont pas besoin du verbe « être » (是) pour former une phrase. On dit 天氣很熱 (le temps est chaud) et non 天氣是熱. Cette particularité est essentielle à comprendre pour les francophones.",
+            "Les adjectifs permettent d'exprimer des opinions, de décrire des situations et de comparer des expériences. En chinois, les adjectifs fonctionnent comme des verbes d'état : ils n'ont pas besoin du verbe « être » (是) pour former une phrase. On dit 天氣很熱 (le temps est chaud) et non 天氣是熱.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit60: CourseUnit = {
           romanization: "kuài, màn",
           translation: "Rapide, lent",
           content:
-            "快 (kuài) et 慢 (màn) sont omniprésents à Taïwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn man lái, prenez votre temps / doucement). 慢慢來 est une expression très taïwanaise qui reflète une attitude détendue.",
+            "快 (kuài) et 慢 (màn) s'entendent partout à Taïwan. Tu entendras 快一點 (kuài yìdiǎn, plus vite !) dans la vie courante, et les chauffeurs de taxi diront parfois 慢慢來 (màn man lái, prenez votre temps / doucement). 慢慢來 est une expression très taïwanaise qui reflète une attitude détendue.",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit60: CourseUnit = {
           romanization: "yuǎn, jìn",
           translation: "Loin, proche",
           content:
-            "遠 (yuǎn, loin) et 近 (jìn, proche) sont très utiles pour se déplacer. 很遠嗎？(C'est loin ?) est une question fréquente. À Taïwan, les distances sont souvent perçues différemment qu'en France : un trajet de 30 minutes en scooter est considéré comme 不遠 (pas loin) par les Taïwanais !",
+            "遠 (yuǎn, loin) et 近 (jìn, proche) sont très utiles pour se déplacer. 很遠嗎？(C'est loin ?) est une question fréquente. À Taïwan, les distances sont souvent perçues différemment qu'en France : un trajet de 30 minutes en scooter est considéré comme 不遠 (pas loin) par les Taïwanais.",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit60: CourseUnit = {
           romanization: "guì, piányi",
           translation: "Cher, bon marché",
           content:
-            "Ces deux adjectifs sont indispensables pour faire du shopping. Au marché de nuit, tu peux demander 太貴了！(tài guì le, c'est trop cher !) pour négocier. 便宜 (piányi) est un mot de deux syllabes : attention à la prononciation, le deuxième caractère se lit « yi » au ton neutre. 便宜一點 (un peu moins cher) est la phrase magique de la négociation.",
+            "Ces deux adjectifs servent dès que tu fais des achats. Au marché de nuit, tu peux demander 太貴了！(tài guì le, c'est trop cher !) pour négocier. 便宜 (piányi) est un mot de deux syllabes : attention à la prononciation, le deuxième caractère se lit « yi » au ton neutre. 便宜一點 (un peu moins cher) est la phrase pour négocier.",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit60: CourseUnit = {
           romanization: "nán, róngyì",
           translation: "Difficile, facile",
           content:
-            "Quand on apprend le chinois, on entend souvent 中文很難 (le chinois est difficile) ! Mais les Taïwanais te répondront toujours avec encouragement : 不難！很容易！(Pas difficile ! Très facile !). 難 a aussi un sens de « désagréable » dans certains composés : 難吃 (mauvais à manger), 難看 (laid).",
+            "Quand on apprend le chinois, on entend souvent 中文很難 (le chinois est difficile). Mais les Taïwanais te répondront toujours avec encouragement : 不難！很容易！(Pas difficile ! Très facile !). 難 a aussi un sens de « désagréable » dans certains composés : 難吃 (mauvais à manger), 難看 (laid).",
         },
         {
           type: "tip",
@@ -82,7 +82,7 @@ export const unit60: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, les adjectifs se comportent comme des verbes d'état. Trois structures essentielles permettent de les utiliser au quotidien : l'affirmation avec 很, la négation avec 不, et la comparaison avec 比. Maîtriser ces trois structures te permettra d'exprimer la grande majorité de tes opinions.",
+            "En chinois, les adjectifs se comportent comme des verbes d'état. Trois structures permettent de les utiliser au quotidien : l'affirmation avec 很, la négation avec 不, et la comparaison avec 比. Avec elles, tu peux exprimer la grande majorité de tes opinions.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit60: CourseUnit = {
           romanization: "jīntiān bù lěng.",
           translation: "Aujourd'hui il ne fait pas froid.",
           content:
-            "Pour nier un adjectif, on place 不 (bù) directement devant : 不 + adjectif. Pas besoin de 很 dans la négation ! 不貴 (pas cher), 不遠 (pas loin), 不難 (pas difficile). Attention au changement de ton : devant un quatrième ton, 不 se prononce bú (deuxième ton) : 不壞 (bú huài).",
+            "Pour nier un adjectif, on place 不 (bù) directement devant : 不 + adjectif. Pas besoin de 很 dans la négation. 不貴 (pas cher), 不遠 (pas loin), 不難 (pas difficile). Attention au changement de ton : devant un quatrième ton, 不 se prononce bú (deuxième ton) : 不壞 (bú huài).",
         },
         {
           type: "example",
@@ -106,7 +106,7 @@ export const unit60: CourseUnit = {
           romanization: "fǎguó bǐ táiwān lěng.",
           translation: "La France est plus froide que Taïwan.",
           content:
-            "La comparaison de base utilise 比 (bǐ) : A + 比 + B + adjectif = A est plus [adj] que B. Cette structure est simple et très fréquente. Attention : on ne met PAS 很 après 比 ! On dit 法國比台灣冷, et non 法國比台灣很冷.",
+            "La comparaison de base utilise 比 (bǐ) : A + 比 + B + adjectif = A est plus [adj] que B. Cette structure est simple et très fréquente. Attention : on ne met pas 很 après 比. On dit 法國比台灣冷, et non 法國比台灣很冷.",
         },
         {
           type: "example",
@@ -114,7 +114,7 @@ export const unit60: CourseUnit = {
           romanization: "táiběi de dōngxi bǐ táinán guì.",
           translation: "Les choses à Taipei sont plus chères qu'à Tainan.",
           content:
-            "Voici un autre exemple de comparaison avec 比. Les Taïwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation !",
+            "Voici un autre exemple de comparaison avec 比. Les Taïwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit60: CourseUnit = {
         {
           type: "tip",
           content:
-            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit JAMAIS 台灣是熱 pour « Taïwan est chaud ». On dit 台灣很熱. Retiens la règle d'or : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
+            "Erreur classique des francophones : utiliser 是 avec un adjectif. On ne dit jamais 台灣是熱 pour « Taïwan est chaud ». On dit 台灣很熱. Retiens la règle : 是 + nom (他是學生, il est étudiant), 很 + adjectif (他很高, il est grand).",
         },
       ],
     },
@@ -143,15 +143,15 @@ export const unit60: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taïwanais sont réputés pour leur politesse et leur tendance à éviter les jugements négatifs directs. Comprendre cette nuance culturelle est essentiel pour bien communiquer, car la façon d'exprimer une opinion à Taïwan diffère considérablement de la culture française, où la franchise est valorisée.",
+            "Les Taïwanais sont réputés pour leur politesse et leur tendance à éviter les jugements négatifs directs. La façon d'exprimer une opinion y diffère beaucoup de la culture française, où la franchise est valorisée.",
         },
         {
           type: "example",
           native: "還好。",
           romanization: "hái hǎo.",
-          translation: "Ça va. / Pas mal.",
+          translation: "Ça va. Pas mal.",
           content:
-            "還好 est l'expression passe-partout des Taïwanais pour éviter de dire quelque chose de négatif. Si un plat n'est pas bon, au lieu de dire 不好吃 (pas bon), un Taïwanais dira 還好 (ça va, c'est correct). C'est un euphémisme très courant — quand un Taïwanais dit 還好, cela peut signifier « pas terrible » en réalité !",
+            "還好 est l'expression passe-partout des Taïwanais pour éviter de dire quelque chose de négatif. Si un plat n'est pas bon, au lieu de dire 不好吃 (pas bon), un Taïwanais dira 還好 (ça va, c'est correct). C'est un euphémisme très courant : quand un Taïwanais dit 還好, cela peut signifier « pas terrible » en réalité.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit60: CourseUnit = {
           romanization: "hái kěyǐ, búguò yǒu yìdiǎn guì.",
           translation: "C'est correct, mais c'est un peu cher.",
           content:
-            "Pour exprimer une critique, les Taïwanais utilisent souvent des atténuateurs : 有一點 (yǒu yìdiǎn, un peu) adoucit l'adjectif négatif. Au lieu de dire 太貴了 (trop cher — très direct), on préfère 有一點貴 (un peu cher). Cette stratégie de communication indirecte préserve l'harmonie sociale (和諧, héxié).",
+            "Pour exprimer une critique, les Taïwanais utilisent souvent des atténuateurs : 有一點 (yǒu yìdiǎn, un peu) adoucit l'adjectif négatif. Au lieu de dire 太貴了 (trop cher, très direct), on préfère 有一點貴 (un peu cher). Cette stratégie de communication indirecte préserve l'harmonie sociale (和諧, héxié).",
         },
         {
           type: "example",
@@ -167,7 +167,7 @@ export const unit60: CourseUnit = {
           romanization: "búcuò! hěn hǎochī!",
           translation: "Pas mal ! C'est délicieux !",
           content:
-            "不錯 (búcuò, pas mal / plutôt bien) est un compliment courant et sincère à Taïwan. Quand un Taïwanais dit 不錯, c'est un vrai compliment — contrairement au français où « pas mal » peut être tiède. Si quelqu'un te dit 你的中文不錯 (ton chinois est pas mal), prends-le comme un vrai encouragement !",
+            "不錯 (búcuò, pas mal / plutôt bien) est un compliment courant et sincère à Taïwan. Quand un Taïwanais dit 不錯, c'est un vrai compliment, contrairement au français où « pas mal » peut être tiède. Si quelqu'un te dit 你的中文不錯 (ton chinois est pas mal), prends-le comme un vrai encouragement.",
         },
         {
           type: "text",
@@ -192,7 +192,7 @@ export const unit60: CourseUnit = {
         native: "Sophie，你覺得台灣的天氣怎麼樣？",
         romanization: "Sophie, nǐ juéde táiwān de tiānqì zěnmeyàng?",
         french: "Sophie, comment tu trouves le temps à Taïwan ?",
-        note: "覺得 (juéde) = penser/trouver, 怎麼樣 (zěnmeyàng) = comment.",
+        note: "覺得 (juéde) = penser, trouver. 怎麼樣 (zěnmeyàng) = comment.",
       },
       {
         speaker: "Sophie",
@@ -201,7 +201,7 @@ export const unit60: CourseUnit = {
           "hěn rè! fǎguó bǐ táiwān lěng hěn duō. búguò táiwān de dōngtiān bù lěng, wǒ hěn xǐhuān.",
         french:
           "Très chaud ! La France est beaucoup plus froide que Taïwan. Mais l'hiver à Taïwan n'est pas froid, j'aime bien.",
-        note: "不過 (búguò) = mais/cependant, 冬天 (dōngtiān) = hiver.",
+        note: "不過 (búguò) = mais, cependant. 冬天 (dōngtiān) = hiver.",
       },
       {
         speaker: "小明",
@@ -216,7 +216,7 @@ export const unit60: CourseUnit = {
         romanization: "bǐ táiwān guì duō le! táiwān de chī de hěn piányi, érqiě hěn hǎochī.",
         french:
           "C'est bien plus cher qu'à Taïwan ! La nourriture à Taïwan est bon marché, et en plus c'est délicieux.",
-        note: "而且 (érqiě) = de plus/et en plus.",
+        note: "而且 (érqiě) = de plus, et en plus.",
       },
       {
         speaker: "小明",
@@ -248,17 +248,17 @@ export const unit60: CourseUnit = {
           "yǒu yìdiǎn zāng... búguò bālí hěn piàoliang, yě hěn ānquán. wǒ juéde táiwān yě hěn ānquán!",
         french:
           "Un peu sale... Mais Paris est très joli et assez sûr. Je trouve que Taïwan est aussi très sûr !",
-        note: "有一點 (yǒu yìdiǎn) = un peu — atténue l'adjectif négatif.",
+        note: "有一點 (yǒu yìdiǎn) = un peu : atténue l'adjectif négatif.",
       },
     ],
   },
 
   keyPoints: [
-    "Les adjectifs par paires d'opposés : 好/壞, 快/慢, 熱/冷, 遠/近, 貴/便宜, 難/容易, 乾淨/髒",
-    "Structure affirmative : sujet + 很 + adjectif (台灣很熱) — ne pas utiliser 是 avec les adjectifs",
-    "Négation : 不 + adjectif (不冷, 不貴) — pas besoin de 很 dans la négation",
-    "Comparaison : A + 比 + B + adjectif (法國比台灣冷) — jamais de 很 après 比",
-    "Les Taïwanais adoucissent les critiques avec 有一點 et évitent les jugements négatifs directs",
+    "Les adjectifs par paires d'opposés : 好/壞, 快/慢, 熱/冷, 遠/近, 貴/便宜, 難/容易, 乾淨/髒.",
+    "Structure affirmative : sujet + 很 + adjectif (台灣很熱). Ne pas utiliser 是 avec les adjectifs.",
+    "Négation : 不 + adjectif (不冷, 不貴). Pas besoin de 很 dans la négation.",
+    "Comparaison : A + 比 + B + adjectif (法國比台灣冷). Jamais de 很 après 比.",
+    "Les Taïwanais adoucissent les critiques avec 有一點 et évitent les jugements négatifs directs.",
   ],
 
   vocabulary: [
@@ -266,7 +266,7 @@ export const unit60: CourseUnit = {
       term: "好",
       romanization: "hǎo",
       reading: "ㄏㄠˇ",
-      french: "Bon / Bien",
+      french: "Bon, bien",
       english: "Good / Well",
       example: {
         sentence: "今天天氣很好。",
@@ -278,7 +278,7 @@ export const unit60: CourseUnit = {
       term: "壞",
       romanization: "huài",
       reading: "ㄏㄨㄞˋ",
-      french: "Mauvais / Cassé",
+      french: "Mauvais, cassé",
       english: "Bad / Broken",
       example: {
         sentence: "這個手機壞了。",
@@ -290,7 +290,7 @@ export const unit60: CourseUnit = {
       term: "快",
       romanization: "kuài",
       reading: "ㄎㄨㄞˋ",
-      french: "Rapide / Vite",
+      french: "Rapide, vite",
       english: "Fast / Quick",
       example: {
         sentence: "高鐵很快。",
@@ -350,7 +350,7 @@ export const unit60: CourseUnit = {
       term: "近",
       romanization: "jìn",
       reading: "ㄐㄧㄣˋ",
-      french: "Proche / Près",
+      french: "Proche, près",
       english: "Near / Close",
       example: {
         sentence: "學校離我家很近。",
@@ -374,7 +374,7 @@ export const unit60: CourseUnit = {
       term: "便宜",
       romanization: "piányí",
       reading: "ㄆㄧㄢˊ ㄧˊ",
-      french: "Bon marché / Pas cher",
+      french: "Bon marché, pas cher",
       english: "Cheap / Inexpensive",
       example: {
         sentence: "夜市的東西很便宜。",
@@ -434,7 +434,7 @@ export const unit60: CourseUnit = {
       term: "安全",
       romanization: "ānquán",
       reading: "ㄢ ㄑㄩㄢˊ",
-      french: "Sûr / En sécurité",
+      french: "Sûr, en sécurité",
       english: "Safe / Secure",
       example: {
         sentence: "台灣很安全。",
@@ -514,7 +514,7 @@ export const unit60: CourseUnit = {
       id: "unit-60-ex7",
       type: "comprehension",
       question:
-        "Pourquoi ne met-on PAS 很 après 比 dans une phrase comparative ?",
+        "Pourquoi ne met-on pas 很 après 比 dans une phrase comparative ?",
       correctAnswer:
         "Parce que 比 exprime déjà la comparaison et 很 est incompatible avec cette structure",
       options: [

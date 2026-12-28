@@ -7,7 +7,7 @@ export const unit09: CourseUnit = {
   titleNative: "じこしょうかい：わたしは〜です",
   chapter: 2,
   description:
-    "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
+    "La phrase de base, A は B です, et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
   icon: "私",
 
   sections: [
@@ -31,7 +31,7 @@ export const unit09: CourseUnit = {
         {
           type: "warning",
           content:
-            "La particule は se lit « wa », jamais « ha ». C'est l'erreur numéro un des débutants et elle s'entend à chaque phrase. Dans un mot ordinaire, は garde bien sa valeur « ha » : はい, はな. Mais dès qu'elle est isolée derrière un groupe nominal, donc dès qu'elle est particule, elle se prononce « wa ». Tu as déjà rencontré le phénomène figé dans こんにちは.",
+            "La particule は se lit « wa », jamais « ha ». C'est l'erreur la plus fréquente des débutants et elle s'entend à chaque phrase. Dans un mot ordinaire, は garde bien sa valeur « ha » : はい, はな. Mais dès qu'elle est isolée derrière un groupe nominal, donc dès qu'elle est particule, elle se prononce « wa ». Tu as déjà rencontré le phénomène figé dans こんにちは.",
         },
         {
           type: "text",
@@ -41,7 +41,7 @@ export const unit09: CourseUnit = {
         {
           type: "comparison",
           content:
-            "は ne signifie pas « est » et ne marque pas non plus le sujet grammatical : il désigne le thème, ce dont on parle. D'où une phrase comme わたしはコーヒーです, courante au café, qui dit mot à mot « moi, c'est un café » et signifie « moi, je prends un café ». Absurde en traduction littérale, parfaitement normale en japonais : は annonce un thème, です referme le commentaire, et personne n'a prétendu que le locuteur était un café.",
+            "は ne signifie pas « est » et ne marque pas non plus le sujet grammatical : il désigne le thème, ce dont on parle. D'où une phrase comme わたしはコーヒーです, courante au café, qui dit mot à mot « moi, c'est un café » et signifie « moi, je prends un café ». Absurde en traduction littérale, normale en japonais : は annonce un thème, です referme le commentaire, et personne n'a prétendu que le locuteur était un café.",
         },
         {
           type: "tip",
@@ -118,7 +118,7 @@ export const unit09: CourseUnit = {
           romanization: "watashi wa kaishain de wa arimasen.",
           translation: "Je ne suis pas salarié.",
           content:
-            "Registre nettement plus formel : écrits administratifs, annonces, discours, entretien d'embauche. Remarque que le は de では se prononce encore « wa » — c'est la même particule, une fois de plus. À l'oral courant, cette forme sonne raide.",
+            "Registre nettement plus formel : écrits administratifs, annonces, discours, entretien d'embauche. Remarque que le は de では se prononce encore « wa ». C'est la même particule, une fois de plus. À l'oral courant, cette forme sonne raide.",
         },
         {
           type: "comparison",
@@ -138,7 +138,7 @@ export const unit09: CourseUnit = {
       ],
     },
     {
-      title: "Se présenter réellement",
+      title: "Se présenter, et s'adresser à l'autre",
       type: "culture",
       content: [
         {
@@ -170,7 +170,7 @@ export const unit09: CourseUnit = {
         {
           type: "text",
           content:
-            "L'ordre des noms est inversé par rapport au français : le nom de famille précède le prénom. Entre adultes, et surtout au travail, on se présente par le nom de famille seul — le prénom relève de l'intimité ou de l'enfance. Un francophone qui donne spontanément son prénom au bureau crée une familiarité qu'il ne mesure pas.",
+            "L'ordre des noms est inversé par rapport au français : le nom de famille précède le prénom. Entre adultes, et surtout au travail, on se présente par le nom de famille seul. Le prénom relève de l'intimité ou de l'enfance. Un francophone qui donne spontanément son prénom au bureau crée une familiarité qu'il ne mesure pas.",
         },
         {
           type: "tip",
@@ -238,7 +238,7 @@ export const unit09: CourseUnit = {
 
   keyPoints: [
     "La particule は se prononce toujours « wa » : わたしは se dit « watashi wa ». Ailleurs, à l'intérieur d'un mot, は se lit « ha ».",
-    "A は B です : le thème d'abord, la clôture à la fin. です ne se conjugue jamais — ni personne, ni genre, ni nombre.",
+    "A は B です : le thème d'abord, la clôture à la fin. です ne se conjugue jamais : ni personne, ni genre, ni nombre.",
     "の relie deux noms dans l'ordre inverse du français : ce qui précède の précise ce qui suit (わたしのなまえ, 日本語の先生).",
     "Négation : です devient じゃないです à l'oral, ではありません en registre formel. Le reste de la phrase ne change pas.",
     "On ne dit pas あなた à son interlocuteur : on emploie son nom suivi de さん, ou rien du tout. Et jamais さん après son propre nom.",

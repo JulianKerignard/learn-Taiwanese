@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit33: CourseUnit = {
   id: "unit-33",
   number: 33,
-  title: "Pratique 1 : mises en situation à Taïwan",
+  title: "Au 7-Eleven, au marché de nuit, dans le MRT",
   titleNative: "練習一——台灣情境模擬",
   chapter: 2,
   description:
-    "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduis, remets en ordre, et produis des phrases dans trois situations concrètes de la vie quotidienne à Taïwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
+    "Pas de nouvelle grammaire : trois situations du quotidien à Taïwan, et des phrases à traduire ou à remettre dans l'ordre.",
   icon: "練",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 1 : Tu entres dans un 7-Eleven (七仔 qīzǎi en taïwanais, ou 便利商店 biànlì shāngdiàn). Tu veux acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taïwan sont habitués aux clients étrangers — mais tout se passe en mandarin.",
+            "Scénario 1 : Tu entres dans un 7-Eleven (七仔 qīzǎi en taïwanais, ou 便利商店 biànlì shāngdiàn). Tu veux acheter un bento (便當 biàndāng) et le faire réchauffer. Les employés de 7-Eleven à Taïwan sont habitués aux clients étrangers, mais tout se passe en mandarin.",
         },
         {
           type: "text",
@@ -49,7 +49,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 2 : Tu veux recharger ta carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan — la EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
+            "Scénario 2 : Tu veux recharger ta carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan. La EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
         },
         {
           type: "example",
@@ -68,7 +68,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Tu es au marché de nuit (夜市 yèshì). Les stands de street food sont partout, l'odeur de tofu puant flotte dans l'air. Tu t'arrêtes devant un stand de nouilles au bœuf.",
+            "Scénario 3 : Tu es au marché de nuit (夜市 yèshì). Les stands de cuisine sont partout, l'odeur de tofu puant flotte dans l'air. Tu t'arrêtes devant un stand de nouilles au bœuf.",
         },
         {
           type: "text",
@@ -107,7 +107,7 @@ export const unit33: CourseUnit = {
           romanization: "hǎochī!",
           translation: "C'est délicieux !",
           content:
-            "Le compliment ultime dans un marché de nuit. Le vendeur sera ravi. Variante : 很好吃！(très délicieux !)",
+            "Le plus beau compliment dans un marché de nuit. Le vendeur sera ravi. Variante : 很好吃！(délicieux !)",
         },
         {
           type: "text",

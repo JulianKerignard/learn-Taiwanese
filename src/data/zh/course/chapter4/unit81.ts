@@ -7,7 +7,7 @@ export const unit81: CourseUnit = {
   titleNative: "外表與服裝",
   chapter: 4,
   description:
-    "Décrire l'apparence physique de quelqu'un avec 他長得很..., le vocabulaire des vêtements et des couleurs, et faire du shopping aux marchés de 五分埔. Attention : commenter le physique est normal à Taïwan !",
+    "Décrire quelqu'un avec 他長得很..., les vêtements et les couleurs, et les marchés de 五分埔. À savoir : à Taïwan, commenter le physique de quelqu'un est normal.",
   icon: "穿",
 
   sections: [
@@ -55,12 +55,12 @@ export const unit81: CourseUnit = {
         {
           type: "warning",
           content:
-            "IMPORTANT culturel : à Taïwan, commenter le physique de quelqu'un n'est PAS impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand) — c'est considéré comme une observation amicale, pas une critique. Ne sois pas offensé !",
+            "À Taïwan, commenter le physique de quelqu'un n'est pas impoli comme en France. Les gens disent ouvertement 你胖了 (tu as grossi), 你瘦了 (tu as maigri), 你好高 (tu es grand). C'est considéré comme une observation amicale, pas une critique. Ne sois pas offensé.",
         },
         {
           type: "tip",
           content:
-            "高 vs 矮 vs 胖 vs 瘦 : ces quatre adjectifs sont les plus utilisés pour décrire physiquement quelqu'un. On les combine souvent : 又高又瘦 (grand et mince), 又矮又胖 (petit et gros). Le pattern 又...又... = à la fois... et...",
+            "高 vs 矮 vs 胖 vs 瘦 : ces quatre adjectifs sont les plus utilisés pour décrire physiquement quelqu'un. On les combine souvent : 又高又瘦 (grand et mince), 又矮又胖 (petit et gros). La structure 又...又... = à la fois... et...",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit81: CourseUnit = {
         {
           type: "text",
           content:
-            "Le vocabulaire des vêtements est essentiel pour le shopping. Les mots de base : 衣服 (yīfu, vêtements en général), 褲子 (kùzi, pantalon), 裙子 (qúnzi, jupe), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau/casquette). Chaque catégorie a son propre classificateur : 件 (jiàn) pour les hauts, 條 (tiáo) pour les pantalons, 雙 (shuāng) pour les chaussures.",
+            "Le vocabulaire des vêtements sert à faire des achats. Les mots de base : 衣服 (yīfu, vêtements en général), 褲子 (kùzi, pantalon), 裙子 (qúnzi, jupe), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau/casquette). Chaque catégorie a son propre classificateur : 件 (jiàn) pour les hauts, 條 (tiáo) pour les pantalons, 雙 (shuāng) pour les chaussures.",
         },
         {
           type: "example",
@@ -126,13 +126,13 @@ export const unit81: CourseUnit = {
       ],
     },
     {
-      title: "Faire du shopping de vêtements",
+      title: "Acheter des vêtements",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Quand on fait du shopping de vêtements à Taïwan, quelques phrases sont indispensables : 試穿 (shìchuān, essayer un vêtement), 合適 (héshì, convenir/aller bien), 大小 (dàxiǎo, taille). Les tailles suivent le système international : S, M, L, XL, ou les tailles asiatiques (plus petites qu'en Europe !).",
+            "Quand on achète des vêtements à Taïwan, quelques mots reviennent : 試穿 (shìchuān, essayer un vêtement), 合適 (héshì, convenir/aller bien), 大小 (dàxiǎo, taille). Les tailles suivent le système international : S, M, L, XL, ou les tailles asiatiques (plus petites qu'en Europe).",
         },
         {
           type: "example",
@@ -174,7 +174,7 @@ export const unit81: CourseUnit = {
         {
           type: "tip",
           content:
-            "À 五分埔, si tu achètes plusieurs articles chez le même vendeur, tu peux demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányi ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne !",
+            "À 五分埔, si tu achètes plusieurs articles chez le même vendeur, tu peux demander : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányi ma?, si j'en achète plus, c'est moins cher ?). La négociation est normale dans les marchés, mais pas dans les magasins de chaîne.",
         },
       ],
     },
@@ -182,7 +182,7 @@ export const unit81: CourseUnit = {
 
   dialogue: {
     context:
-      "Tu fais du shopping avec ton ami(e) 小玲 (Xiǎo Líng) au marché de 五分埔 à Taipei.",
+      "Tu fais des achats avec ton ami(e) 小玲 (Xiǎo Líng) au marché de 五分埔 à Taipei.",
     lines: [
       {
         speaker: "你",
@@ -222,7 +222,7 @@ export const unit81: CourseUnit = {
         native: "三百元。你買兩件的話，五百就好。",
         romanization: "sānbǎi yuán. nǐ mǎi liǎng jiàn de huà, wǔbǎi jiù hǎo.",
         french: "300 dollars. Si tu en achètes deux, 500 dollars ça marche.",
-        note: "的話 = si (conditionnel). 就好 = ça suffit/ça ira.",
+        note: "的話 = si (conditionnel). 就好 = ça suffit, ça ira.",
       },
     ],
   },
@@ -232,7 +232,7 @@ export const unit81: CourseUnit = {
     "Classificateurs vêtements : 件 (hauts), 條 (pantalons/jupes), 雙 (chaussures), 頂 (chapeaux).",
     "Couleurs : 紅 (rouge), 藍 (bleu), 綠 (vert), 白 (blanc), 黑 (noir), 黃 (jaune).",
     "試穿 = essayer un vêtement, 合適 = aller bien. 有沒有大一點的？ = avez-vous un peu plus grand ?",
-    "Commenter le physique est NORMAL à Taïwan — ce n'est pas considéré comme impoli.",
+    "Commenter le physique est normal à Taïwan : ce n'est pas considéré comme impoli.",
   ],
 
   vocabulary: [

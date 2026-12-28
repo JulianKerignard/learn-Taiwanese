@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit40: CourseUnit = {
   id: "unit-40",
   number: 40,
-  title: "Examen final : certification",
+  title: "Examen final",
   titleNative: "期末考試——結業認證",
   chapter: 8,
   description:
-    "Examen final renforcé couvrant l'intégralité du parcours. 25 exercices difficiles pour certifier ton niveau TOCFL Band A.",
+    "25 exercices difficiles sur tout le parcours, au niveau du TOCFL Band A.",
   icon: "畢",
 
   sections: [
@@ -18,17 +18,17 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Après 40 unités, voici ce que tu maîtrises :\n\n- ~600 mots de vocabulaire actif en caractères traditionnels\n- Les 4 tons + le ton neutre + le sandhi tonal complet\n- Le zhuyin (Bopomofo) : tu sais lire et transcrire\n- La grammaire essentielle : 了₁/了₂, 過, 會, 把, 的/得/地, 比, 太...了, 最, 更\n- 30+ classificateurs courants\n- Les connecteurs : 因為...所以, 雖然...但是, 如果...就, 不但...而且\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- Les compléments directionnels, de degré et résultatifs",
+            "Au bout du parcours, voici ce que tu connais :\n\n- ~600 mots de vocabulaire actif en caractères traditionnels\n- Les 4 tons + le ton neutre + le sandhi tonal complet\n- Le zhuyin (Bopomofo) : tu sais lire et transcrire\n- La grammaire : 了₁/了₂, 過, 會, 把, 的/得/地, 比, 太...了, 最, 更\n- 30+ classificateurs courants\n- Les connecteurs : 因為...所以, 雖然...但是, 如果...就, 不但...而且\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- Les compléments directionnels, de degré et résultatifs",
         },
         {
           type: "text",
           content:
-            "Tu sais aussi :\n\n- Lire des textes simples : menus, annonces du MRT, messages LINE, panneaux\n- Produire des phrases complètes avec structures grammaticales variées\n- Comprendre des conversations quotidiennes simples\n- Exprimer ton opinion, tes expériences, tes projets\n- Te débrouiller dans les situations de survie : transport, restaurant, shopping, santé",
+            "Tu sais aussi :\n\n- Lire des textes simples : menus, annonces du MRT, messages LINE, panneaux\n- Produire des phrases complètes avec structures grammaticales variées\n- Comprendre des conversations quotidiennes simples\n- Exprimer ton opinion, tes expériences, tes projets\n- Te débrouiller au quotidien : transport, restaurant, achats, santé",
         },
         {
           type: "text",
           content:
-            "Niveau estimé :\n\n- TOCFL Band A (Level 1-2) — 華語文能力測驗 入門基礎級\n- HSK 2-3 (équivalent approximatif)\n- CECR A1-A2 (équivalent européen)\n\nC'est le niveau de survie autonome à Taïwan. Tu peux vivre, manger, te déplacer, socialiser et apprendre par toi-même.",
+            "Niveau estimé :\n\n- TOCFL Band A (Level 1-2) : 華語文能力測驗 入門基礎級\n- HSK 2-3 (équivalent approximatif)\n- CECR A1-A2 (équivalent européen)\n\nÀ ce niveau, tu te débrouilles seul à Taïwan. Tu peux vivre, manger, te déplacer, socialiser et apprendre par toi-même.",
         },
       ],
     },
@@ -39,12 +39,12 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Objectif suivant : TOCFL Level 3 (Band B, ~2500 mots). C'est le palier de l'autonomie linguistique — tu pourras suivre des conversations complexes, lire des articles de journal, et exprimer des idées abstraites.",
+            "Objectif suivant : TOCFL Level 3 (Band B, ~2500 mots). À ce palier, tu pourras suivre des conversations complexes, lire des articles de journal, et exprimer des idées abstraites.",
         },
         {
           type: "text",
           content:
-            "Les 3 piliers pour progresser :\n\n1. Immersion : vis en chinois autant que possible. Change la langue de ton téléphone, regarde des vidéos taïwanaises, écoute de la musique mandarine.\n\n2. Étude structurée : continue avec un manuel (TOCFL officiel, 當代中文 de NTNU) ou une école de langue.\n\n3. Pratique active : parle tous les jours, même 10 minutes. Avec un ami, un échange linguistique, ou même seul en répétant des phrases.",
+            "Pour progresser :\n\n1. Immersion : vis en chinois autant que possible. Change la langue de ton téléphone, regarde des vidéos taïwanaises, écoute de la musique mandarine.\n\n2. Étude structurée : continue avec un manuel (TOCFL officiel, 當代中文 de NTNU) ou une école de langue.\n\n3. Pratique active : parle tous les jours, même 10 minutes. Avec un ami, un échange linguistique, ou même seul en répétant des phrases.",
         },
         {
           type: "text",
@@ -63,17 +63,17 @@ export const unit40: CourseUnit = {
           romanization: "nǐ zhēn de hěn bàng! jiāyóu!",
           translation: "Tu es vraiment super ! Courage !",
           content:
-            "Après 40 unités, des centaines d'exercices et du vocabulaire dans tous les domaines, tu as prouvé ta détermination.",
+            "Après tout ce parcours, des centaines d'exercices et du vocabulaire dans tous les domaines, tu as prouvé ta détermination.",
         },
         {
           type: "text",
           content:
-            "Ce parcours n'est que le début. Le mandarin est une langue infinie — mais tu as maintenant les fondations solides pour construire dessus. Chaque jour à Taïwan sera une leçon de plus.",
+            "Ce parcours n'est que le début. Il te reste beaucoup à apprendre, mais tu as maintenant des bases solides. Chaque jour à Taïwan sera une leçon de plus.",
         },
         {
           type: "text",
           content:
-            "Le meilleur professeur, c'est la rue : parle aux gens au 7-Eleven, lis les panneaux dans le MRT, écoute les annonces, commande en chinois au marché de nuit. Chaque interaction est une victoire.",
+            "Le meilleur professeur, c'est la rue : parle aux gens au 7-Eleven, lis les panneaux dans le MRT, écoute les annonces, commande en chinois au marché de nuit.",
         },
         {
           type: "example",
@@ -140,18 +140,18 @@ export const unit40: CourseUnit = {
         romanization:
           "yèshì de xiǎochī zuì hǎochī! érqiě Táiwān rén dōu hěn rèqíng. zhè bàn nián de huíyì, wǒ yí bèizi dōu bú huì wàngjì.",
         french:
-          "La street food du marché de nuit est la meilleure ! Et les Taïwanais sont tous très chaleureux. Les souvenirs de ces 6 mois, je ne les oublierai jamais.",
+          "La cuisine du marché de nuit est la meilleure ! Et les Taïwanais sont tous très chaleureux. Les souvenirs de ces 6 mois, je ne les oublierai jamais.",
         note: "最 (superlatif), 而且 (de plus), 不會 (futur négatif), 一輩子 (toute la vie).",
       },
     ],
   },
 
   keyPoints: [
-    "Après 40 unités : ~600 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taïwanaise.",
-    "Niveau atteint : TOCFL Band A (Level 1-2) / HSK 2-3 / CECR A1-A2. Survie autonome à Taïwan.",
+    "Au bout du parcours : ~600 mots, tons + sandhi, zhuyin, grammaire complète (了, 過, 會, 把, 比, 得), 30+ classificateurs, culture taïwanaise.",
+    "Niveau atteint : TOCFL Band A (Level 1-2) / HSK 2-3 / CECR A1-A2. De quoi te débrouiller à Taïwan.",
     "Prochaine étape : TOCFL Level 3 (Band B, ~2500 mots). Ressources : NTNU MTC, séries TV, podcasts taïwanais.",
-    "Les 3 piliers : immersion (vivre en chinois), étude structurée (manuels/école), pratique active (parler chaque jour).",
-    "祝你在台灣生活愉快！Le meilleur professeur est la rue. Chaque interaction est une leçon.",
+    "Trois habitudes à garder : immersion (vivre en chinois), étude structurée (manuels/école), pratique active (parler chaque jour).",
+    "祝你在台灣生活愉快！La rue est un bon professeur : chaque échange est une leçon.",
   ],
 
   vocabulary: [
@@ -159,7 +159,7 @@ export const unit40: CourseUnit = {
       term: "成功",
       romanization: "chénggōng",
       reading: "ㄔㄥˊ ㄍㄨㄥ",
-      french: "Réussir / succès",
+      french: "Réussir, succès",
       english: "To succeed / success",
       example: {
         sentence: "只要堅持，就一定會成功。",
@@ -171,7 +171,7 @@ export const unit40: CourseUnit = {
       term: "畢業",
       romanization: "bìyè",
       reading: "ㄅㄧˋ ㄧㄝˋ",
-      french: "Terminer un cursus / diplôme",
+      french: "Terminer un cursus, diplôme",
       english: "To graduate",
       example: {
         sentence: "恭喜你從這個課程畢業了！",
@@ -183,7 +183,7 @@ export const unit40: CourseUnit = {
       term: "未來",
       romanization: "wèilái",
       reading: "ㄨㄟˋ ㄌㄞˊ",
-      french: "Avenir / futur",
+      french: "Avenir, futur",
       english: "Future",
       example: {
         sentence: "未來你想做什麼？",
@@ -195,7 +195,7 @@ export const unit40: CourseUnit = {
       term: "夢想",
       romanization: "mèngxiǎng",
       reading: "ㄇㄥˋ ㄒㄧㄤˇ",
-      french: "Rêve / aspiration",
+      french: "Rêve, aspiration",
       english: "Dream / aspiration",
       example: {
         sentence: "不要放棄你的夢想。",
@@ -207,7 +207,7 @@ export const unit40: CourseUnit = {
       term: "堅持",
       romanization: "jiānchí",
       reading: "ㄐㄧㄢ ㄔˊ",
-      french: "Persévérer / tenir bon",
+      french: "Persévérer, tenir bon",
       english: "To persist / to persevere",
       example: {
         sentence: "堅持下去，你會看到結果的。",
@@ -219,7 +219,7 @@ export const unit40: CourseUnit = {
       term: "棒",
       romanization: "bàng",
       reading: "ㄅㄤˋ",
-      french: "Super / génial",
+      french: "Super, génial",
       english: "Great / awesome",
       example: {
         sentence: "你的中文真的很棒！",
@@ -231,7 +231,7 @@ export const unit40: CourseUnit = {
       term: "祝",
       romanization: "zhù",
       reading: "ㄓㄨˋ",
-      french: "Souhaiter (qqch à qqn)",
+      french: "Souhaiter (quelque chose à quelqu'un)",
       english: "To wish",
       example: {
         sentence: "祝你生日快樂！",
@@ -243,7 +243,7 @@ export const unit40: CourseUnit = {
       term: "愉快",
       romanization: "yúkuài",
       reading: "ㄩˊ ㄎㄨㄞˋ",
-      french: "Agréable / plaisant",
+      french: "Agréable, plaisant",
       english: "Pleasant / enjoyable",
       example: {
         sentence: "祝你旅途愉快！",
@@ -255,7 +255,7 @@ export const unit40: CourseUnit = {
       term: "生活",
       romanization: "shēnghuó",
       reading: "ㄕㄥ ㄏㄨㄛˊ",
-      french: "Vie / vivre",
+      french: "Vie, vivre",
       english: "Life / to live",
       example: {
         sentence: "在台灣的生活很方便。",
@@ -267,7 +267,7 @@ export const unit40: CourseUnit = {
       term: "回憶",
       romanization: "huíyì",
       reading: "ㄏㄨㄟˊ ㄧˋ",
-      french: "Souvenir / mémoire",
+      french: "Souvenir, mémoire",
       english: "Memory / to recall",
       example: {
         sentence: "這些都是美好的回憶。",

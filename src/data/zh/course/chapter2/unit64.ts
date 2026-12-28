@@ -7,7 +7,7 @@ export const unit64: CourseUnit = {
   titleNative: "打招呼與常用語",
   chapter: 2,
   description:
-    "Aller au-delà de 你好 : maîtriser les salutations du quotidien, les formules de politesse essentielles et les expressions courantes. Apprendre à utiliser 請+verbe pour les requêtes polies et 可以嗎 pour demander la permission, et découvrir comment les Taïwanais se saluent réellement.",
+    "Au-delà de 你好 : les salutations et les formules de politesse de tous les jours, 請+verbe pour une demande polie, 可以嗎 pour demander la permission, et la façon dont les Taïwanais se saluent.",
   icon: "你",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taïwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et ta relation avec l'interlocuteur, tu utiliseras des expressions très différentes. Maîtriser ces formules te permettra de paraître naturel et de créer immédiatement une bonne impression.",
+            "Tout le monde connaît 你好 (nǐ hǎo), mais dans la vie quotidienne à Taïwan, les salutations sont beaucoup plus variées et nuancées. Selon le moment de la journée, le contexte et ta relation avec l'interlocuteur, tu utiliseras des expressions très différentes. Avec ces formules, tu paraîtras naturel et tu feras tout de suite bonne impression.",
         },
         {
           type: "example",
@@ -26,13 +26,13 @@ export const unit64: CourseUnit = {
           romanization: "zǎo'ān!",
           translation: "Bonjour ! (le matin)",
           content:
-            "早安 (zǎo'ān) signifie littéralement « paix du matin ». C'est la salutation du matin, utilisée jusqu'à environ 10h-11h. À Taïwan, on entend aussi la forme raccourcie 早 (zǎo) entre collègues et amis — c'est plus décontracté. Entre proches, un simple 早！ suffit largement.",
+            "早安 (zǎo'ān) signifie littéralement « paix du matin ». C'est la salutation du matin, utilisée jusqu'à environ 10h-11h. À Taïwan, on entend aussi la forme raccourcie 早 (zǎo) entre collègues et amis : c'est plus décontracté. Entre proches, un simple 早！ suffit largement.",
         },
         {
           type: "example",
           native: "晚安！",
           romanization: "wǎn'ān!",
-          translation: "Bonne nuit ! / Bonsoir !",
+          translation: "Bonne nuit ! Bonsoir !",
           content:
             "晚安 (wǎn'ān) signifie « paix du soir ». Attention : contrairement au français « bonsoir » qui s'utilise en arrivant, 晚安 s'utilise surtout en se quittant le soir ou avant de dormir. C'est l'équivalent de « bonne nuit ». Pour dire « bonsoir » en arrivant, on utilise simplement 你好 ou le nom de la personne.",
         },
@@ -48,7 +48,7 @@ export const unit64: CourseUnit = {
           type: "example",
           native: "謝謝！—— 不客氣！",
           romanization: "xièxiè! —— bú kèqì!",
-          translation: "Merci ! —— De rien !",
+          translation: "« Merci ! » « De rien ! »",
           content:
             "謝謝 (xièxiè) est le « merci » universel en chinois. La réponse classique est 不客氣 (bú kèqì), littéralement « ne soyez pas cérémonieux ». À Taïwan, on entend aussi 不會 (bú huì, « ce n'est rien ») et 沒關係 (méi guānxì, « ça ne fait rien ») comme alternatives informelles.",
         },
@@ -56,14 +56,14 @@ export const unit64: CourseUnit = {
           type: "example",
           native: "對不起！—— 沒關係！",
           romanization: "duìbùqǐ! —— méi guānxì!",
-          translation: "Pardon ! / Désolé ! —— Ce n'est rien !",
+          translation: "« Pardon ! » « Ce n'est rien ! »",
           content:
-            "對不起 (duìbùqǐ) exprime des excuses sincères. 沒關係 (méi guānxì) est la réponse standard, signifiant « ça ne fait rien / pas de problème ». Pour quelque chose de moins grave, on peut dire 不好意思 (bù hǎoyìsi), qui est entre « pardon » et « excusez-moi » — très utilisé à Taïwan pour s'excuser légèrement ou attirer l'attention.",
+            "對不起 (duìbùqǐ) exprime des excuses sincères. 沒關係 (méi guānxì) est la réponse standard, signifiant « ça ne fait rien / pas de problème ». Pour quelque chose de moins grave, on peut dire 不好意思 (bù hǎoyìsi), qui est entre « pardon » et « excusez-moi », très utilisé à Taïwan pour s'excuser légèrement ou attirer l'attention.",
         },
         {
           type: "tip",
           content:
-            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taïwan. Les Taïwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. C'est le couteau suisse de la politesse taïwanaise. Apprends-la par cœur !",
+            "不好意思 (bù hǎoyìsi) est probablement l'expression la plus utile à Taïwan. Les Taïwanais l'utilisent constamment : pour déranger quelqu'un, demander le passage, arriver en retard, ou même juste avant de poser une question à un inconnu. Apprends-la par cœur.",
         },
       ],
     },
@@ -74,13 +74,13 @@ export const unit64: CourseUnit = {
         {
           type: "text",
           content:
-            "La politesse est fondamentale en chinois. Deux structures clés te permettront de formuler des demandes avec élégance : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Maîtriser ces formes est essentiel pour naviguer dans la vie quotidienne à Taïwan sans paraître impoli.",
+            "Deux structures servent à demander poliment : 請 (qǐng) + verbe pour les requêtes polies, et 可以嗎 (kěyǐ ma) pour demander la permission. Sans elles, tu risques de paraître impoli.",
         },
         {
           type: "example",
           native: "請坐。",
           romanization: "qǐng zuò.",
-          translation: "Veuillez vous asseoir. / Asseyez-vous, je vous en prie.",
+          translation: "Asseyez-vous, je vous en prie.",
           content:
             "請 (qǐng) placé devant un verbe rend la demande polie, comme « s'il vous plaît » ou « veuillez ». 請坐 = veuillez vous asseoir, 請進 (qǐng jìn) = veuillez entrer, 請說 (qǐng shuō) = parlez, je vous en prie. C'est la manière la plus simple de rendre une phrase respectueuse.",
         },
@@ -90,7 +90,7 @@ export const unit64: CourseUnit = {
           romanization: "qǐngwèn, xǐshǒujiān zài nǎlǐ?",
           translation: "Excusez-moi, où sont les toilettes ?",
           content:
-            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est LA formule pour commencer poliment une question à un inconnu. 請問 + ta question. Tu l'entendras et l'utiliseras des dizaines de fois par jour à Taïwan. C'est bien plus courant que 不好意思 pour introduire une question.",
+            "請問 (qǐngwèn) signifie littéralement « permettez-moi de demander ». C'est la formule pour commencer poliment une question à un inconnu. 請問 + ta question. Tu l'entendras et l'utiliseras des dizaines de fois par jour à Taïwan. C'est bien plus courant que 不好意思 pour introduire une question.",
         },
         {
           type: "example",
@@ -106,12 +106,12 @@ export const unit64: CourseUnit = {
           romanization: "kěyǐ bāng wǒ pāizhào ma?",
           translation: "Pouvez-vous me prendre en photo ?",
           content:
-            "幫 (bāng) signifie « aider ». 可以幫我...嗎？ est une formule très pratique pour demander de l'aide poliment. 可以幫我開門嗎？ (pouvez-vous m'ouvrir la porte ?), 可以幫我看一下嗎？ (pouvez-vous regarder pour moi ?). C'est une structure indispensable pour les voyageurs.",
+            "幫 (bāng) signifie « aider ». 可以幫我...嗎？ est une formule très pratique pour demander de l'aide poliment. 可以幫我開門嗎？ (pouvez-vous m'ouvrir la porte ?), 可以幫我看一下嗎？ (pouvez-vous regarder pour moi ?). C'est une structure très utile en voyage.",
         },
         {
           type: "comparison",
           content:
-            "Comparons les niveaux de politesse : 坐！ (Assieds-toi ! — direct, un peu brusque) vs 請坐 (Asseyez-vous, je vous en prie — poli) vs 你可以坐這裡 (Tu peux t'asseoir ici — neutre, informatif) vs 你可以坐這裡嗎？ (Peux-tu t'asseoir ici ? — demande de permission). Le contexte et la relation déterminent le niveau approprié.",
+            "Comparons les niveaux de politesse : 坐！ (Assieds-toi ! : direct, un peu brusque) vs 請坐 (Asseyez-vous, je vous en prie : poli) vs 你可以坐這裡 (Tu peux t'asseoir ici, neutre, informatif) vs 你可以坐這裡嗎？ (Peux-tu t'asseoir ici ? : demande de permission). Le contexte et la relation déterminent le niveau approprié.",
         },
         {
           type: "tip",
@@ -121,13 +121,13 @@ export const unit64: CourseUnit = {
       ],
     },
     {
-      title: "Comment les Taïwanais se saluent vraiment",
+      title: "Comment les Taïwanais se saluent",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "La réalité des salutations à Taïwan est très différente de ce que les manuels enseignent. Si 你好 est grammaticalement correct, les Taïwanais l'utilisent rarement entre eux dans la vie quotidienne — c'est plutôt réservé aux inconnus ou aux situations formelles. La salutation la plus authentiquement taïwanaise est une question surprenante pour les étrangers.",
+            "La réalité des salutations à Taïwan est très différente de ce que les manuels enseignent. Si 你好 est grammaticalement correct, les Taïwanais l'utilisent rarement entre eux dans la vie quotidienne : c'est plutôt réservé aux inconnus ou aux situations formelles. La salutation la plus taïwanaise est une question qui surprend les étrangers.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ chī bǎo le méi?",
           translation: "Tu as mangé ? (littéralement : tu as mangé à satiété ?)",
           content:
-            "Voici la salutation taïwanaise par excellence ! 吃飽了沒？ n'est PAS une vraie question sur ton repas — c'est l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Réponds simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
+            "C'est la salutation taïwanaise la plus typique. 吃飽了沒？ n'est pas une vraie question sur ton repas, mais l'équivalent de « Ça va ? ». Cette tradition vient d'une époque où la nourriture était rare et demander si quelqu'un avait mangé montrait qu'on se souciait de lui. Aujourd'hui, c'est une salutation chaleureuse. Réponds simplement 吃飽了 (oui, j'ai mangé) ou 還沒 (pas encore).",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit64: CourseUnit = {
           romanization: "nǐ yào qù nǎlǐ?",
           translation: "Tu vas où ?",
           content:
-            "Autre salutation courante entre voisins et connaissances. Comme 吃飽了沒, ce n'est pas une vraie question — on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzǒu, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne sois pas surpris ou offensé — c'est de la politesse !",
+            "Autre salutation courante entre voisins et connaissances. Comme avec 吃飽了沒, on n'attend pas de réponse détaillée. Un simple 出去走走 (chūqù zǒuzǒu, je vais me promener) ou 去買東西 (qù mǎi dōngxī, je vais faire des courses) suffit. Ne sois pas surpris ou offensé : c'est de la politesse.",
         },
         {
           type: "text",
@@ -156,12 +156,12 @@ export const unit64: CourseUnit = {
           romanization: "hāluó! zuìjìn zěnmeyàng?",
           translation: "Hello ! Comment ça va ces temps-ci ?",
           content:
-            "Les jeunes Taïwanais mélangent volontiers chinois et anglais dans leurs salutations. 哈囉 (hāluó, de « hello ») et 嗨 (hāi, de « hi ») sont très courants. Sur LINE (l'application de messagerie omniprésente à Taïwan), les stickers remplacent souvent les mots : un sticker de petit ours qui fait coucou vaut toutes les salutations du monde !",
+            "Les jeunes Taïwanais mélangent volontiers chinois et anglais dans leurs salutations. 哈囉 (hāluó, de « hello ») et 嗨 (hāi, de « hi ») sont très courants. Sur LINE (l'application de messagerie que tout le monde utilise à Taïwan), les stickers remplacent souvent les mots : un sticker de petit ours qui fait coucou vaut toutes les salutations du monde.",
         },
         {
           type: "tip",
           content:
-            "LINE est l'application de messagerie incontournable à Taïwan — bien plus populaire que WhatsApp ou Messenger. Les Taïwanais envoient des stickers animés pour saluer, remercier, s'excuser et exprimer toutes sortes d'émotions. Avoir LINE est presque obligatoire pour vivre à Taïwan. Les stickers « 早安 » (bonjour) sont envoyés tous les matins dans les groupes familiaux !",
+            "LINE est l'application de messagerie de Taïwan, bien plus populaire que WhatsApp ou Messenger. Les Taïwanais envoient des stickers animés pour saluer, remercier, s'excuser et exprimer toutes sortes d'émotions. Avoir LINE est presque obligatoire pour vivre à Taïwan. Les stickers « 早安 » (bonjour) sont envoyés tous les matins dans les groupes familiaux.",
         },
       ],
     },
@@ -217,7 +217,7 @@ export const unit64: CourseUnit = {
         romanization: "chén jīnglǐ hǎo! xièxiè nín, wǒ huì jiāyóu de!",
         french:
           "Bonjour Manager Chen ! Merci, je vais faire de mon mieux !",
-        note: "您 (nín) est la forme polie de 你, utilisée avec les supérieurs. 加油 = faire de son mieux / courage.",
+        note: "您 (nín) est la forme polie de 你, utilisée avec les supérieurs. 加油 = faire de son mieux, courage.",
       },
       {
         speaker: "陳經理",
@@ -233,16 +233,16 @@ export const unit64: CourseUnit = {
         romanization: "méi wèntí! Paul, qǐng gēn wǒ lái. mànmàn lái, bú yào jǐnzhāng.",
         french:
           "Pas de problème ! Paul, suis-moi s'il te plaît. Prends ton temps, ne sois pas nerveux.",
-        note: "慢慢來 = prends ton temps, vas-y doucement — expression très courante et rassurante.",
+        note: "慢慢來 = prends ton temps, vas-y doucement : expression très courante et rassurante.",
       },
     ],
   },
 
   keyPoints: [
-    "早安 (matin), 晚安 (bonne nuit) et 再見 (au revoir) — les salutations de base selon le moment",
-    "請 + verbe pour les requêtes polies — 請坐, 請問, 請進",
-    "可以 + verbe + 嗎 pour demander la permission — 我可以坐這裡嗎？",
-    "吃飽了沒？ est la salutation traditionnelle taïwanaise — ce n'est pas une vraie question sur le repas",
+    "早安 (matin), 晚安 (bonne nuit) et 再見 (au revoir) : les salutations de base selon le moment.",
+    "請 + verbe pour les requêtes polies : 請坐, 請問, 請進.",
+    "可以 + verbe + 嗎 pour demander la permission : 我可以坐這裡嗎？",
+    "吃飽了沒？ est la salutation traditionnelle taïwanaise : ce n'est pas une vraie question sur le repas.",
   ],
 
   vocabulary: [
@@ -262,7 +262,7 @@ export const unit64: CourseUnit = {
       term: "晚安",
       romanization: "wǎn'ān",
       reading: "ㄨㄢˇ ㄢ",
-      french: "Bonne nuit / Bonsoir",
+      french: "Bonne nuit, bonsoir",
       english: "Good night",
       example: {
         sentence: "晚安，明天見！",
@@ -286,19 +286,19 @@ export const unit64: CourseUnit = {
       term: "不客氣",
       romanization: "bú kèqì",
       reading: "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
-      french: "De rien / Je vous en prie",
+      french: "De rien, je vous en prie",
       english: "You're welcome",
       example: {
         sentence: "謝謝你！—— 不客氣！",
         romanization: "xièxiè nǐ! —— bú kèqì!",
-        translation: "Merci ! —— De rien !",
+        translation: "« Merci ! » « De rien ! »",
       },
     },
     {
       term: "對不起",
       romanization: "duìbùqǐ",
       reading: "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ",
-      french: "Pardon / Désolé",
+      french: "Pardon, désolé",
       english: "Sorry",
       example: {
         sentence: "對不起，我遲到了。",
@@ -310,19 +310,19 @@ export const unit64: CourseUnit = {
       term: "沒關係",
       romanization: "méi guānxì",
       reading: "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ",
-      french: "Ce n'est rien / Pas grave",
+      french: "Ce n'est rien, pas grave",
       english: "It doesn't matter / No problem",
       example: {
         sentence: "對不起！—— 沒關係！",
         romanization: "duìbùqǐ! —— méi guānxì!",
-        translation: "Pardon ! —— Ce n'est rien !",
+        translation: "« Pardon ! » « Ce n'est rien ! »",
       },
     },
     {
       term: "請",
       romanization: "qǐng",
       reading: "ㄑㄧㄥˇ",
-      french: "S'il vous plaît / Veuillez",
+      french: "S'il vous plaît, veuillez",
       english: "Please",
       example: {
         sentence: "請進！",
@@ -358,7 +358,7 @@ export const unit64: CourseUnit = {
       term: "加油",
       romanization: "jiāyóu",
       reading: "ㄐㄧㄚ ㄧㄡˊ",
-      french: "Courage ! / Allez !",
+      french: "Courage ! Allez !",
       english: "Go for it! / Keep it up!",
       example: {
         sentence: "考試加油！",
@@ -370,7 +370,7 @@ export const unit64: CourseUnit = {
       term: "辛苦了",
       romanization: "xīnkǔ le",
       reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
-      french: "Merci pour tes/vos efforts",
+      french: "Merci pour tes efforts",
       english: "Thank you for your hard work",
       example: {
         sentence: "今天辛苦了，早點休息。",
@@ -394,7 +394,7 @@ export const unit64: CourseUnit = {
       term: "小心",
       romanization: "xiǎoxīn",
       reading: "ㄒㄧㄠˇ ㄒㄧㄣ",
-      french: "Fais attention / Sois prudent",
+      french: "Fais attention, sois prudent",
       english: "Be careful",
       example: {
         sentence: "小心！地上很滑。",
@@ -411,7 +411,7 @@ export const unit64: CourseUnit = {
       example: {
         sentence: "可以幫我嗎？—— 沒問題！",
         romanization: "kěyǐ bāng wǒ ma? —— méi wèntí!",
-        translation: "Tu peux m'aider ? —— Pas de problème !",
+        translation: "« Tu peux m'aider ? » « Pas de problème ! »",
       },
     },
     {
@@ -456,9 +456,9 @@ export const unit64: CourseUnit = {
       id: "unit-64-ex3",
       type: "translate",
       question: "Que signifie 你吃飽了沒？ dans le contexte des salutations taïwanaises ?",
-      correctAnswer: "C'est une salutation qui signifie « Ça va ? » — on ne demande pas vraiment si la personne a mangé",
+      correctAnswer: "C'est une salutation qui signifie « Ça va ? » : on ne demande pas vraiment si la personne a mangé",
       options: [
-        "C'est une salutation qui signifie « Ça va ? » — on ne demande pas vraiment si la personne a mangé",
+        "C'est une salutation qui signifie « Ça va ? » : on ne demande pas vraiment si la personne a mangé",
         "C'est une invitation à aller manger ensemble",
         "C'est une question médicale sur l'appétit",
         "C'est une formule pour dire au revoir après un repas",
@@ -481,9 +481,9 @@ export const unit64: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 對不起 et 不好意思 ?",
       correctAnswer:
-        "對不起 exprime des excuses sincères, 不好意思 est plus léger — pour déranger, attirer l'attention ou s'excuser légèrement",
+        "對不起 exprime des excuses sincères ; 不好意思 est plus léger : pour déranger, attirer l'attention ou s'excuser légèrement",
       options: [
-        "對不起 exprime des excuses sincères, 不好意思 est plus léger — pour déranger, attirer l'attention ou s'excuser légèrement",
+        "對不起 exprime des excuses sincères ; 不好意思 est plus léger : pour déranger, attirer l'attention ou s'excuser légèrement",
         "Ce sont des synonymes parfaits, on peut toujours les interchanger",
         "對不起 est informel et 不好意思 est formel",
         "對不起 s'utilise uniquement à l'écrit et 不好意思 uniquement à l'oral",

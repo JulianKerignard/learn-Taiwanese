@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit28: CourseUnit = {
   id: "unit-28",
   number: 28,
-  title: "Les classificateurs, partie 3 : maîtrise",
+  title: "Trente classificateurs courants",
   titleNative: "量詞第三部分：精通",
   chapter: 6,
   description:
-    "Maîtrise plus de 30 classificateurs courants, apprends à les utiliser dans des situations réelles à Taïwan, et teste tes connaissances.",
+    "Plus de 30 classificateurs courants, dans des situations de la vie à Taïwan, puis un test.",
   icon: "量",
 
   sections: [
@@ -23,12 +23,12 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "DÉJÀ CONNUS (révision rapide) :\n\n個 (gè) — classificateur universel, personnes, objets génériques\n杯 (bēi) — boissons dans un verre/tasse : 一杯咖啡\n碗 (wǎn) — bols : 一碗麵\n瓶 (píng) — bouteilles : 一瓶水\n塊 (kuài) — morceaux, argent (dollar) : 一塊蛋糕, 五塊錢\n隻 (zhī) — animaux : 一隻貓\n輛 (liàng) — véhicules : 一輛車\n件 (jiàn) — vêtements, affaires : 一件衣服, 一件事\n張 (zhāng) — objets plats : 一張紙, 一張桌子\n條 (tiáo) — objets longs : 一條路, 一條魚\n本 (běn) — livres : 一本書\n片 (piàn) — tranches, zones : 一片麵包\n次 (cì) — fois : 一次\n位 (wèi) — personnes (poli) : 一位老師\n斤 (jīn) — unité de poids (600g) : 一斤蘋果",
+            "Déjà connus (révision rapide) :\n\n個 (gè), classificateur universel : personnes, objets génériques\n杯 (bēi), boissons dans un verre/tasse : 一杯咖啡\n碗 (wǎn), bols : 一碗麵\n瓶 (píng), bouteilles : 一瓶水\n塊 (kuài), morceaux, argent (dollar) : 一塊蛋糕, 五塊錢\n隻 (zhī), animaux : 一隻貓\n輛 (liàng), véhicules : 一輛車\n件 (jiàn), vêtements, affaires : 一件衣服, 一件事\n張 (zhāng), objets plats : 一張紙, 一張桌子\n條 (tiáo), objets longs : 一條路, 一條魚\n本 (běn), livres : 一本書\n片 (piàn), tranches, zones : 一片麵包\n次 (cì), fois : 一次\n位 (wèi), personnes (poli) : 一位老師\n斤 (jīn), unité de poids (600g) : 一斤蘋果",
         },
         {
           type: "text",
           content:
-            "NOUVEAUX classificateurs :\n\n雙 (shuāng) — paires : 一雙鞋子 (une paire de chaussures), 一雙筷子 (une paire de baguettes)\n套 (tào) — ensembles/sets : 一套西裝 (un costume), 一套軟體 (un logiciel)\n棟 (dòng) — bâtiments : 一棟大樓 (un immeuble), 那棟房子 (ce bâtiment)\n層 (céng) — étages/couches : 第三層 (3e étage), 一層蛋糕 (une couche de gâteau)\n間 (jiān) — pièces/chambres : 一間房間 (une chambre), 一間教室 (une salle de classe)",
+            "Nouveaux classificateurs :\n\n雙 (shuāng), paires : 一雙鞋子 (une paire de chaussures), 一雙筷子 (une paire de baguettes)\n套 (tào), ensembles/sets : 一套西裝 (un costume), 一套軟體 (un logiciel)\n棟 (dòng), bâtiments : 一棟大樓 (un immeuble), 那棟房子 (ce bâtiment)\n層 (céng), étages/couches : 第三層 (3e étage), 一層蛋糕 (une couche de gâteau)\n間 (jiān), pièces/chambres : 一間房間 (une chambre), 一間教室 (une salle de classe)",
         },
         {
           type: "example",
@@ -40,7 +40,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "份 (fèn) — portions/copies : 一份早餐 (un petit-déjeuner), 一份報告 (un rapport), 一份報紙 (un journal)\n頓 (dùn) — repas : 一頓飯 (un repas), 三頓飯 (trois repas par jour)\n場 (chǎng) — événements/spectacles : 一場電影 (une séance de film), 一場比賽 (un match)\n首 (shǒu) — chansons/poèmes : 一首歌 (une chanson), 一首詩 (un poème)\n封 (fēng) — lettres/emails : 一封信 (une lettre), 一封email",
+            "份 (fèn), portions/copies : 一份早餐 (un petit-déjeuner), 一份報告 (un rapport), 一份報紙 (un journal)\n頓 (dùn), repas : 一頓飯 (un repas), 三頓飯 (trois repas par jour)\n場 (chǎng), événements/spectacles : 一場電影 (une séance de film), 一場比賽 (un match)\n首 (shǒu), chansons/poèmes : 一首歌 (une chanson), 一首詩 (un poème)\n封 (fēng), lettres/emails : 一封信 (une lettre), 一封email",
         },
         {
           type: "example",
@@ -48,12 +48,12 @@ export const unit28: CourseUnit = {
           romanization: "zhè shǒu gē zhēn hǎotīng!",
           translation: "Cette chanson est vraiment belle !",
           content:
-            "首 est élégant — il s'utilise pour les œuvres lyriques (chansons, poèmes).",
+            "首 est élégant : il s'utilise pour les œuvres lyriques (chansons, poèmes).",
         },
         {
           type: "text",
           content:
-            "句 (jù) — phrases/mots : 一句話 (une phrase), 說幾句 (dire quelques mots)\n道 (dào) — plats de cuisine : 一道菜 (un plat), 三道菜 (trois plats)\n台 (tái) — machines/appareils : 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur)\n把 (bǎ) — objets avec poignée : 一把傘 (un parapluie), 一把刀 (un couteau), 一把椅子 (une chaise)\n支 (zhī) — objets longs et fins : 一支筆 (un stylo), 一支手機 (un téléphone — usage taïwanais)",
+            "句 (jù), phrases/mots : 一句話 (une phrase), 說幾句 (dire quelques mots)\n道 (dào), plats de cuisine : 一道菜 (un plat), 三道菜 (trois plats)\n台 (tái), machines/appareils : 一台電腦 (un ordinateur), 一台冷氣 (un climatiseur)\n把 (bǎ), objets avec poignée : 一把傘 (un parapluie), 一把刀 (un couteau), 一把椅子 (une chaise)\n支 (zhī), objets longs et fins : 一支筆 (un stylo), 一支手機 (un téléphone, usage taïwanais)",
         },
         {
           type: "example",
@@ -61,17 +61,17 @@ export const unit28: CourseUnit = {
           romanization: "qǐng gěi wǒ yì bǎ sǎn.",
           translation: "Donnez-moi un parapluie, s'il vous plaît.",
           content:
-            "把 pour les objets qu'on « tient en main » — parapluie, couteau, chaise (par le dossier), clé.",
+            "把 pour les objets qu'on « tient en main » : parapluie, couteau, chaise (par le dossier), clé.",
         },
         {
           type: "tip",
           content:
-            "Règle d'or : si tu ne connais pas le classificateur, utilise 個. C'est le joker universel. 一個東西 (un truc), 一個問題 (une question)... personne ne te jugera. Mieux vaut utiliser 個 que de bloquer en pleine conversation.",
+            "Si tu ne connais pas le classificateur, utilise 個 : il convient à tout. 一個東西 (un truc), 一個問題 (une question)... personne ne te jugera. Mieux vaut utiliser 個 que de bloquer en pleine conversation.",
         },
       ],
     },
     {
-      title: "Classificateurs dans la vraie vie à Taïwan",
+      title: "Les classificateurs dans la vie à Taïwan",
       type: "culture",
       content: [
         {
@@ -82,7 +82,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "Au restaurant :\n一份早餐 (yí fèn zǎocān) — un petit-déjeuner (set/combo)\n兩道菜 (liǎng dào cài) — deux plats\n一頓飯 (yí dùn fàn) — un repas\n一碗湯 (yì wǎn tāng) — un bol de soupe\n一雙筷子 (yì shuāng kuàizi) — une paire de baguettes",
+            "Au restaurant :\n一份早餐 (yí fèn zǎocān) : un petit-déjeuner (une formule)\n兩道菜 (liǎng dào cài) : deux plats\n一頓飯 (yí dùn fàn) : un repas\n一碗湯 (yì wǎn tāng) : un bol de soupe\n一雙筷子 (yì shuāng kuàizi) : une paire de baguettes",
         },
         {
           type: "example",
@@ -91,27 +91,27 @@ export const unit28: CourseUnit = {
           translation:
             "Je voudrais un egg crêpe et un lait de soja.",
           content:
-            "Petit-déjeuner taïwanais classique. 份 pour le set, 杯 pour la boisson.",
+            "Petit-déjeuner taïwanais classique. 份 pour la formule, 杯 pour la boisson.",
         },
         {
           type: "text",
           content:
-            "Au bureau :\n一封email (yì fēng email) — un email\n一份報告 (yí fèn bàogào) — un rapport\n一台電腦 (yì tái diànnǎo) — un ordinateur\n一支筆 (yì zhī bǐ) — un stylo\n一張名片 (yì zhāng míngpiàn) — une carte de visite",
+            "Au bureau :\n一封email (yì fēng email) : un email\n一份報告 (yí fèn bàogào) : un rapport\n一台電腦 (yì tái diànnǎo) : un ordinateur\n一支筆 (yì zhī bǐ) : un stylo\n一張名片 (yì zhāng míngpiàn) : une carte de visite",
         },
         {
           type: "text",
           content:
-            "En ville :\n一棟大樓 (yí dòng dàlóu) — un immeuble\n一間房間 (yì jiān fángjiān) — une chambre\n一層樓 (yì céng lóu) — un étage\n一輛公車 (yí liàng gōngchē) — un bus\n一把鑰匙 (yì bǎ yàoshi) — une clé",
+            "En ville :\n一棟大樓 (yí dòng dàlóu) : un immeuble\n一間房間 (yì jiān fángjiān) : une chambre\n一層樓 (yì céng lóu) : un étage\n一輛公車 (yí liàng gōngchē) : un bus\n一把鑰匙 (yì bǎ yàoshi) : une clé",
         },
         {
           type: "text",
           content:
-            "Dans la culture et les loisirs :\n一首歌 (yì shǒu gē) — une chanson\n一場電影 (yì chǎng diànyǐng) — un film (séance)\n一本小說 (yì běn xiǎoshuō) — un roman\n一句話 (yí jù huà) — une phrase\n一套漫畫 (yí tào mànhuà) — un set de mangas",
+            "Dans la culture et les loisirs :\n一首歌 (yì shǒu gē) : une chanson\n一場電影 (yì chǎng diànyǐng) : un film (séance)\n一本小說 (yì běn xiǎoshuō) : un roman\n一句話 (yí jù huà) : une phrase\n一套漫畫 (yí tào mànhuà) : une série de mangas",
         },
         {
           type: "tip",
           content:
-            "Astuce finale : les classificateurs sont comme les articles en français — les étrangers qui apprennent le français confondent « le/la/les » aussi. Avec la pratique et l'immersion, les bons classificateurs deviendront naturels. En attendant, 個 est ton meilleur ami.",
+            "Les classificateurs sont comme les articles en français : les étrangers qui apprennent le français confondent aussi « le/la/les ». Avec la pratique et l'immersion, les bons classificateurs te viendront tout seuls. En attendant, utilise 個.",
         },
       ],
     },
@@ -122,7 +122,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est l'heure du test ! Pour chaque nom, trouve le classificateur correct. Pense à la forme, à la catégorie, et à l'usage.",
+            "C'est l'heure du test. Pour chaque nom, trouve le classificateur correct. Pense à la forme, à la catégorie, et à l'usage.",
         },
         {
           type: "text",
@@ -132,7 +132,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "Réponses :\n1. 雙 (paire) — 一雙鞋子\n2. 首 (œuvre lyrique) — 一首歌\n3. 棟 (bâtiment) — 一棟大樓\n4. 頓 (repas) — 一頓飯\n5. 台 (machine) — 一台電腦\n6. 封 (lettre/email) — 一封信\n7. 道 (plat) — 一道菜\n8. 把 (objet avec poignée) — 一把傘\n9. 支 (objet long et fin) — 一支筆\n10. 間 (pièce) — 一間房間",
+            "Réponses :\n1. 雙 (paire) : 一雙鞋子\n2. 首 (œuvre lyrique) : 一首歌\n3. 棟 (bâtiment) : 一棟大樓\n4. 頓 (repas) : 一頓飯\n5. 台 (machine) : 一台電腦\n6. 封 (lettre/email) : 一封信\n7. 道 (plat) : 一道菜\n8. 把 (objet avec poignée) : 一把傘\n9. 支 (objet long et fin) : 一支筆\n10. 間 (pièce) : 一間房間",
         },
         {
           type: "text",
@@ -180,7 +180,7 @@ export const unit28: CourseUnit = {
         romanization: "liǎng shuāng kuàizi, yì bǎ tāngchí. zài gěi wǒ yì píng píjiǔ.",
         french:
           "Deux paires de baguettes, une cuillère. Et donnez-moi une bouteille de bière.",
-        note: "4 classificateurs en une phrase — bien joué Paul !",
+        note: "Quatre classificateurs en une phrase.",
       },
       {
         speaker: "服務生",
@@ -195,16 +195,16 @@ export const unit28: CourseUnit = {
         romanization: "duìle, kěyǐ bāng wǒ dǎbāo yí fèn ma? wǒ péngyǒu yě xiǎng chī.",
         french:
           "Au fait, pouvez-vous m'emballer une portion ? Mon ami veut aussi goûter.",
-        note: "份 pour une portion/set à emporter.",
+        note: "份 pour une portion ou une formule à emporter.",
       },
     ],
   },
 
   keyPoints: [
     "30 classificateurs couvrent 95% des situations : 個 (universel), 杯/碗/瓶 (contenants), 隻/輛/台 (animaux/véhicules/machines), 張/條/本 (formes), 件/套/份 (ensembles).",
-    "Nouveaux classificateurs essentiels : 雙 (paires), 棟 (bâtiments), 層 (étages), 間 (pièces), 頓 (repas), 場 (événements), 首 (chansons), 封 (lettres), 道 (plats), 把 (poignée), 支 (fin/long).",
-    "En cas de doute, utilise 個 — c'est le classificateur joker. Les Taïwanais le font aussi dans la conversation rapide.",
-    "Les classificateurs révèlent la façon chinoise de catégoriser le monde : par forme (張, 條, 支), par contenant (杯, 碗, 瓶), par usage (把, 台, 套).",
+    "Nouveaux classificateurs : 雙 (paires), 棟 (bâtiments), 層 (étages), 間 (pièces), 頓 (repas), 場 (événements), 首 (chansons), 封 (lettres), 道 (plats), 把 (poignée), 支 (fin/long).",
+    "En cas de doute, utilise 個 : il convient à tout. Les Taïwanais le font aussi dans la conversation rapide.",
+    "Les classificateurs montrent comment le chinois range les choses : par forme (張, 條, 支), par contenant (杯, 碗, 瓶), par usage (把, 台, 套).",
   ],
 
   vocabulary: [
@@ -224,12 +224,12 @@ export const unit28: CourseUnit = {
       term: "套",
       romanization: "tào",
       reading: "ㄊㄠˋ",
-      french: "Ensemble / set (classificateur)",
+      french: "Ensemble, série (classificateur)",
       english: "Set / suite (measure word)",
       example: {
         sentence: "他穿了一套西裝。",
         romanization: "tā chuān le yí tào xīzhuāng.",
-        translation: "Il porte un costume (set complet).",
+        translation: "Il porte un costume (l'ensemble complet).",
       },
     },
     {
@@ -248,7 +248,7 @@ export const unit28: CourseUnit = {
       term: "層",
       romanization: "céng",
       reading: "ㄘㄥˊ",
-      french: "Étage / couche (classificateur)",
+      french: "Étage, couche (classificateur)",
       english: "Floor / layer (measure word)",
       example: {
         sentence: "我住在第十層。",
@@ -260,7 +260,7 @@ export const unit28: CourseUnit = {
       term: "間",
       romanization: "jiān",
       reading: "ㄐㄧㄢ",
-      french: "Pièce / chambre (classificateur)",
+      french: "Pièce, chambre (classificateur)",
       english: "Room (measure word)",
       example: {
         sentence: "這間房間很大。",
@@ -272,12 +272,12 @@ export const unit28: CourseUnit = {
       term: "份",
       romanization: "fèn",
       reading: "ㄈㄣˋ",
-      french: "Portion / copie (classificateur)",
+      french: "Portion, copie (classificateur)",
       english: "Portion / copy (measure word)",
       example: {
         sentence: "我要一份早餐。",
         romanization: "wǒ yào yí fèn zǎocān.",
-        translation: "Je voudrais un petit-déjeuner (set).",
+        translation: "Je voudrais une formule petit-déjeuner.",
       },
     },
     {
@@ -296,7 +296,7 @@ export const unit28: CourseUnit = {
       term: "場",
       romanization: "chǎng",
       reading: "ㄔㄤˇ",
-      french: "Événement / spectacle (classificateur)",
+      french: "Événement, spectacle (classificateur)",
       english: "Event / show (measure word)",
       example: {
         sentence: "今天有一場棒球比賽。",
@@ -308,7 +308,7 @@ export const unit28: CourseUnit = {
       term: "首",
       romanization: "shǒu",
       reading: "ㄕㄡˇ",
-      french: "Chanson / poème (classificateur)",
+      french: "Chanson, poème (classificateur)",
       english: "Song / poem (measure word)",
       example: {
         sentence: "我最喜歡這首歌。",
@@ -320,7 +320,7 @@ export const unit28: CourseUnit = {
       term: "封",
       romanization: "fēng",
       reading: "ㄈㄥ",
-      french: "Lettre / email (classificateur)",
+      french: "Lettre, email (classificateur)",
       english: "Letter / email (measure word)",
       example: {
         sentence: "我收到一封信。",
@@ -356,7 +356,7 @@ export const unit28: CourseUnit = {
       term: "台",
       romanization: "tái",
       reading: "ㄊㄞˊ",
-      french: "Machine / appareil (classificateur)",
+      french: "Machine, appareil (classificateur)",
       english: "Machine / device (measure word)",
       example: {
         sentence: "公司有五十台電腦。",
@@ -438,12 +438,12 @@ export const unit28: CourseUnit = {
       type: "comprehension",
       question:
         "Quel classificateur utiliser si tu ne connais pas le bon ?",
-      correctAnswer: "個 — le classificateur universel",
+      correctAnswer: "個 : le classificateur universel",
       options: [
-        "個 — le classificateur universel",
-        "件 — pour les affaires",
-        "次 — pour les fois",
-        "位 — pour les personnes",
+        "個 : le classificateur universel",
+        "件 : pour les affaires",
+        "次 : pour les fois",
+        "位 : pour les personnes",
       ],
     },
     {

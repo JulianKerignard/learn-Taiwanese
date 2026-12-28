@@ -7,7 +7,7 @@ export const unit46: CourseUnit = {
   title: "Essayer, emporter, évoluer : てみる, ていく, てくる",
   titleNative: "〜てみる・〜ていく・〜てくる",
   description:
-    "Trois verbes ordinaires — 見る, 行く, 来る — accrochés à la forme en て deviennent des outils de grammaire. 〜てみる pour essayer et voir ce que ça donne, 〜ていく et 〜てくる pour situer une action dans l'espace puis dans le temps, et les formules de seuil 行ってきます et ただいま.",
+    "Trois verbes ordinaires (見る, 行く, 来る) accrochés à la forme en て deviennent des outils de grammaire. 〜てみる pour essayer et voir ce que ça donne, 〜ていく et 〜てくる pour situer une action dans l'espace puis dans le temps, et les formules de seuil 行ってきます et ただいま.",
   icon: "試",
 
   sections: [
@@ -140,7 +140,7 @@ export const unit46: CourseUnit = {
           type: "example",
           native: "行ってきます。— 行ってらっしゃい。気をつけてね。",
           romanization: "itte kimasu. — itte rasshai. ki o tsukete ne.",
-          translation: "J'y vais. — À tout à l'heure. Fais attention à toi.",
+          translation: "« J'y vais. » « À tout à l'heure. Fais attention à toi. »",
           content:
             "L'échange se dit tous les matins, en famille, entre colocataires, en famille d'accueil. Ne pas le dire, c'est donner l'impression de partir fâché. 気をつけて (« fais attention ») s'y ajoute souvent.",
         },
@@ -152,7 +152,7 @@ export const unit46: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu vis en famille d'accueil, prends l'habitude dès le premier jour. Aucun mot ne te fera paraître plus intégré que ces quatre formules dis spontanément, au bon moment.",
+            "Si tu vis en famille d'accueil, prends l'habitude dès le premier jour. Aucun mot ne te fera paraître plus intégré que ces quatre formules dites spontanément, au bon moment.",
         },
       ],
     },
@@ -237,7 +237,7 @@ export const unit46: CourseUnit = {
     "Dans l'espace, 〜ていく éloigne l'action du locuteur et 〜てくる la rapproche : 持っていく (emporter) / 持ってくる (apporter). Pour une personne, on emploie 連れていく / 連れてくる.",
     "〜てくる décrit aussi un aller-retour : コンビニで買ってきます (« je vais à la supérette et je reviens »). C'est l'origine de 行ってきます.",
     "Dans le temps, 〜てきた décrit un changement qui s'est développé jusqu'à maintenant (寒くなってきました), 〜ていく un changement qui va se poursuivre (増えていくでしょう).",
-    "Les formules du seuil : 行ってきます / 行ってらっしゃい au départ, ただいま / おかえりなさい au retour — à la maison comme au bureau.",
+    "Les formules du seuil : 行ってきます / 行ってらっしゃい au départ, ただいま / おかえりなさい au retour, à la maison comme au bureau.",
   ],
 
   vocabulary: [
@@ -399,7 +399,7 @@ export const unit46: CourseUnit = {
       reading: "いってきます",
       romanization: "itte kimasu",
       segments: [{ text: "行", reading: "い" }, { text: "ってきます" }],
-      french: "J'y vais (et je reviens) — formule du départ",
+      french: "J'y vais et je reviens (formule du départ)",
       english: "I'm off (and will be back)",
     },
     {
@@ -407,7 +407,7 @@ export const unit46: CourseUnit = {
       reading: "いってらっしゃい",
       romanization: "itte rasshai",
       segments: [{ text: "行", reading: "い" }, { text: "ってらっしゃい" }],
-      french: "À tout à l'heure — réponse à 行ってきます",
+      french: "À tout à l'heure (réponse à 行ってきます)",
       english: "See you later (reply to 行ってきます)",
     },
     {
@@ -421,7 +421,7 @@ export const unit46: CourseUnit = {
       term: "おかえりなさい",
       reading: "おかえりなさい",
       romanization: "okaerinasai",
-      french: "Bon retour — réponse à ただいま",
+      french: "Bon retour (réponse à ただいま)",
       english: "Welcome back",
     },
     {

@@ -18,7 +18,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Les katakana ne notent aucun son que les hiragana ne sachent noter. Même grille, même ordre a-i-u-e-o, mêmes quarante-six signes, mêmes dakuten, mêmes yōon, même sokuon. La différence n'est pas phonétique, elle est typographique : le katakana signale le statut du mot. Le rôle le plus proche en français est celui de l'italique — un changement de forme qui dit « ce mot vient d'ailleurs » ou « regardez ce mot ».",
+            "Les katakana ne notent aucun son que les hiragana ne sachent noter. Même grille, même ordre a-i-u-e-o, mêmes quarante-six signes, mêmes dakuten, mêmes yōon, même sokuon. La différence n'est pas phonétique, elle est typographique : le katakana signale le statut du mot. Le rôle le plus proche en français est celui de l'italique, un changement de forme qui dit « ce mot vient d'ailleurs » ou « regardez ce mot ».",
         },
         {
           type: "text",
@@ -36,7 +36,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton nom et ton pays s'écriront en katakana toute ta vie au Japon : sur les formulaires de banque, les registres d'hôtel, les ordonnances. C'est la première chose pratique à savoir écrire, avant même de savoir lire un menu. Un nom français est transcrit sur le son, pas sur l'orthographe — ce qui donne parfois des résultats surprenants.",
+            "Ton nom et ton pays s'écriront en katakana toute ta vie au Japon : sur les formulaires de banque, les registres d'hôtel, les ordonnances. C'est la première chose pratique à savoir écrire, avant même de savoir lire un menu. Un nom français est transcrit sur le son, pas sur l'orthographe, ce qui donne parfois des résultats surprenants.",
         },
         {
           type: "tip",
@@ -46,7 +46,7 @@ export const unit05: CourseUnit = {
         {
           type: "warning",
           content:
-            "Katakana ne veut pas dire « mot étranger » de façon automatique. Plusieurs mots parfaitement japonais s'écrivent couramment en katakana par usage : ゴミ (les déchets), メガネ (les lunettes), ダメ (« pas question »), ウソ (un mensonge). Inversement, un emprunt très ancien peut se figer en hiragana ou en kanji. Le katakana indique un statut, pas une origine garantie.",
+            "Katakana ne veut pas dire « mot étranger » de façon automatique. Plusieurs mots japonais s'écrivent couramment en katakana par usage : ゴミ (les déchets), メガネ (les lunettes), ダメ (« pas question »), ウソ (un mensonge). Inversement, un emprunt très ancien peut se figer en hiragana ou en kanji. Le katakana indique un statut, pas une origine garantie.",
         },
       ],
     },
@@ -57,7 +57,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Comme le système sonore est identique à celui des hiragana, tu connais déjà toutes les lectures de cette unité : seules les formes sont neuves. Les katakana viennent de fragments de kanji, abrégés par les moines qui annotaient les textes savants du continent — d'où leur allure anguleuse, faite de traits droits et de peu de gestes. カ est le kanji 加 amputé, チ vient de 千, ト de 止, ウ de 宇.",
+            "Comme le système sonore est identique à celui des hiragana, tu connais déjà toutes les lectures de cette unité : seules les formes sont neuves. Les katakana viennent de fragments de kanji, abrégés par les moines qui annotaient les textes savants du continent, d'où leur allure anguleuse, faite de traits droits et de peu de gestes. カ est le kanji 加 amputé, チ vient de 千, ト de 止, ウ de 宇.",
         },
         {
           type: "example",
@@ -73,7 +73,7 @@ export const unit05: CourseUnit = {
           romanization: "sa shi su se so / ta chi tsu te to / na ni nu ne no",
           translation: "sa shi sou sé so / ta chi tsou té to / na ni nou né no",
           content:
-            "Les irrégularités de lecture sont les mêmes qu'en hiragana : シ se lit shi et non « si », チ se lit chi, ツ se lit tsu. Rien de nouveau à mémoriser côté prononciation — mais attention, c'est précisément dans ces deux lignes que se cachent les formes les plus faciles à confondre.",
+            "Les irrégularités de lecture sont les mêmes qu'en hiragana : シ se lit shi et non « si », チ se lit chi, ツ se lit tsu. Rien de nouveau à mémoriser côté prononciation, mais attention, c'est précisément dans ces deux lignes que se cachent les formes les plus faciles à confondre.",
         },
         {
           type: "text",
@@ -86,7 +86,7 @@ export const unit05: CourseUnit = {
           romanization: "nooto",
           translation: "Un cahier",
           content:
-            "Trois mores : ノ, ー, ト. Le trait est un temps entier, pas un ornement. Dit en deux temps, « noto », le mot ne passe pas — d'autant que ノート vient de l'anglais notebook et que la version courte n'existe pas en japonais.",
+            "Trois mores : ノ, ー, ト. Le trait est un temps entier, pas un ornement. Dit en deux temps, « noto », le mot ne passe pas, d'autant que ノート vient de l'anglais notebook et que la version courte n'existe pas en japonais.",
         },
         {
           type: "tip",
@@ -102,12 +102,12 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "La difficulté des katakana n'est pas la lecture, elle est la discrimination visuelle. Trois paires piègent tous les apprenants, et elles piègent d'autant plus qu'elles apparaissent dans des mots très fréquents. Apprends-les comme des paires, jamais isolément : c'est le contraste qui se mémorise.",
+            "La difficulté des katakana est de les distinguer à l'œil. Trois paires piègent tous les apprenants, et elles piègent d'autant plus qu'elles apparaissent dans des mots très fréquents. Apprends-les comme des paires, jamais isolément : c'est le contraste qui se mémorise.",
         },
         {
           type: "comparison",
           content:
-            "シ contre ツ. Dans シ, les deux petits traits sont à gauche, empilés verticalement, et le trait long balaie du bas vers la droite en remontant — comme le hiragana し, qui descend puis remonte à droite. Dans ツ, les deux petits traits sont en haut, côte à côte, et le trait long descend vers la gauche — comme le hiragana つ, qui part à droite puis plonge à gauche. Rattache chaque katakana à son hiragana et la paire cesse d'être un problème.",
+            "シ contre ツ. Dans シ, les deux petits traits sont à gauche, empilés verticalement, et le trait long balaie du bas vers la droite en remontant, comme le hiragana し, qui descend puis remonte à droite. Dans ツ, les deux petits traits sont en haut, côte à côte, et le trait long descend vers la gauche, comme le hiragana つ, qui part à droite puis plonge à gauche. Rattache chaque katakana à son hiragana et la paire cesse d'être un problème.",
         },
         {
           type: "comparison",
@@ -151,7 +151,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Beaucoup de mots ont ensuite pris leur indépendance. コンビニ est l'abréviation japonaise de convenience store, et désigne une institution locale sans équivalent ailleurs. アルバイト, du mot allemand Arbeit, veut dire « petit boulot ». マンション ne désigne pas un manoir mais un immeuble en béton. Ces mots sont du japonais, pas de l'anglais : un anglophone ne les comprend pas.",
+            "Beaucoup de mots ont ensuite pris leur indépendance. コンビニ est l'abréviation japonaise de convenience store, et désigne un commerce qui n'a pas d'équivalent en France. アルバイト, du mot allemand Arbeit, veut dire « petit boulot ». マンション ne désigne pas un manoir mais un immeuble en béton. Ces mots sont du japonais, pas de l'anglais : un anglophone ne les comprend pas.",
         },
         {
           type: "warning",
@@ -212,7 +212,7 @@ export const unit05: CourseUnit = {
 
   keyPoints: [
     "Les katakana notent exactement les mêmes sons que les hiragana : rien de nouveau à prononcer, seulement des formes nouvelles à reconnaître.",
-    "Ils signalent le statut du mot — emprunt, nom propre étranger, onomatopée, emphase — un peu comme l'italique en français. La grammaire, elle, reste toujours en hiragana.",
+    "Ils signalent le statut du mot (emprunt, nom propre étranger, onomatopée, emphase), un peu comme l'italique en français. La grammaire, elle, reste toujours en hiragana.",
     "L'allongement s'écrit avec le trait ー, propre aux katakana, et il compte pour une more entière : ノート se dit en trois temps.",
     "Trois paires à surveiller : シ / ツ (petits traits à gauche ou en haut), ソ / ン (trait long vers la gauche ou vers la droite), ク / ワ (étroite ou large). Aucun mot ne commence par ン.",
     "Un mot étranger est reconstruit en syllabes consonne + voyelle : « test » devient テスト, trois mores. L'emprunt devient alors un mot japonais, avec son sens propre.",

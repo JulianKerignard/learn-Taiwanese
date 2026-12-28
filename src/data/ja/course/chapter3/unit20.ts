@@ -34,7 +34,7 @@ export const unit20: CourseUnit = {
           romanization: "asagohan wa tabemasen deshita.",
           translation: "Je n'ai pas pris de petit-déjeuner.",
           content:
-            "La négation passée s'obtient en collant でした derrière ません : 食べません → 食べませんでした. Le は sur あさごはん n'est pas un hasard : il pose le petit-déjeuner en contraste, « le petit-déjeuner, lui, je ne l'ai pas pris ». Prononce le tout d'un seul souffle, tabemasen-deshita, sans pause avant でした.",
+            "La négation passée s'obtient en collant でした derrière ません : 食べません → 食べませんでした. Le は sur あさごはん pose le petit-déjeuner en contraste, « le petit-déjeuner, lui, je ne l'ai pas pris ». Prononce le tout d'un seul souffle, tabemasen-deshita, sans pause avant でした.",
         },
         {
           type: "warning",
@@ -49,7 +49,7 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "Exercice quotidien qui marche : chaque soir, dis à voix haute cinq choses que tu as fais dans la journée, chacune avec un verbe en ました. Tu fixeras la forme bien plus vite qu'en récitant des tableaux de conjugaison.",
+            "Exercice quotidien qui marche : chaque soir, dis à voix haute cinq choses que tu as faites dans la journée, chacune avec un verbe en ました. Tu fixeras la forme bien plus vite qu'en récitant des tableaux de conjugaison.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit20: CourseUnit = {
           romanization: "kono kaban wa takakatta desu.",
           translation: "Ce sac était cher.",
           content:
-            "高い perd son い et devient 高かった ; です suit sans bouger. Si tu supprimes です tu obtiens 高かった, la version familière, parfaitement correcte entre amis. C'est la preuve que le passé est déjà dans l'adjectif : です n'est qu'une couche de politesse posée par-dessus.",
+            "高い perd son い et devient 高かった ; です suit sans bouger. Si tu supprimes です tu obtiens 高かった, la version familière, correcte entre amis. C'est la preuve que le passé est déjà dans l'adjectif : です n'est qu'une couche de politesse posée par-dessus.",
         },
         {
           type: "warning",
@@ -94,12 +94,12 @@ export const unit20: CourseUnit = {
           romanization: "kinou wa ame deshita. genki ja nakatta desu.",
           translation: "Hier il a plu. Je n'étais pas en forme.",
           content:
-            "Deuxième famille : les noms et les adjectifs en な. Là, c'est bien です qui se conjugue — でした à l'affirmatif, じゃなかったです au négatif (la variante plus formelle じゃありませんでした s'entend aussi au travail). 雨 est un nom, げんき un adjectif en な : les deux suivent le même schéma.",
+            "Deuxième famille : les noms et les adjectifs en な. Là, c'est bien です qui se conjugue : でした à l'affirmatif, じゃなかったです au négatif (la variante plus formelle じゃありませんでした s'entend aussi au travail). 雨 est un nom, げんき un adjectif en な : les deux suivent le même schéma.",
         },
         {
           type: "text",
           content:
-            "Trois schémas à garder en tête, et rien de plus. Verbe : 行きました / 行きませんでした. Adjectif en い : 高かったです / 高くなかったです. Nom ou adjectif en な : 雨でした / 雨じゃなかったです. Avant de parler, identifie la famille du mot qui termine ta phrase — c'est ce réflexe, et non la mémorisation, qui fait disparaître 「高いでした」.",
+            "Trois schémas à garder en tête, et rien de plus. Verbe : 行きました / 行きませんでした. Adjectif en い : 高かったです / 高くなかったです. Nom ou adjectif en な : 雨でした / 雨じゃなかったです. Avant de parler, identifie la famille du mot qui termine ta phrase. C'est ce réflexe, et non la mémorisation, qui fait disparaître 「高いでした」.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit20: CourseUnit = {
           romanization: "mazu, uchi de asagohan o tabemashita. sorekara, eki ni ikimashita.",
           translation: "D'abord j'ai mangé chez moi. Ensuite je suis allé à la gare.",
           content:
-            "まず annonce que le récit démarre : ton interlocuteur sait qu'une suite arrive et ne te coupera pas. それから relie deux actions dans l'ordre chronologique et reste neutre — il n'exprime ni cause ni conséquence, seulement la succession.",
+            "まず annonce que le récit démarre : ton interlocuteur sait qu'une suite arrive et ne te coupera pas. それから relie deux actions dans l'ordre chronologique et reste neutre. Il n'exprime ni cause ni conséquence, seulement la succession.",
         },
         {
           type: "example",
@@ -160,7 +160,7 @@ export const unit20: CourseUnit = {
           romanization: "kinou wa ame deshita. uchi de hon o yomimashita. amari omoshirokunakatta desu.",
           translation: "Hier il a plu. J'ai lu à la maison. Ce n'était pas très intéressant.",
           content:
-            "Les trois familles dans trois phrases : nom + でした, verbe en ました, adjectif en い au négatif passé. Remarque que le sujet n'est jamais exprimé — 読みました suffit à dire « j'ai lu », puisque sans indication contraire la phrase parle de toi.",
+            "Les trois familles dans trois phrases : nom + でした, verbe en ました, adjectif en い au négatif passé. Remarque que le sujet n'est jamais exprimé : 読みました suffit à dire « j'ai lu », puisque sans indication contraire la phrase parle de toi.",
         },
         {
           type: "tip",
@@ -175,7 +175,7 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "La suite (N4) part de deux outils qui débloquent tout le reste : la forme neutre (食べた、行った), qui remplace ました entre proches et sert à construire les subordonnées, et la forme en て, qui permet de relier deux propositions dans une seule phrase au lieu d'enchaîner des phrases courtes avec それから.",
+            "La suite (N4) part de deux outils dont tout le reste dépend : la forme neutre (食べた、行った), qui remplace ました entre proches et sert à construire les subordonnées, et la forme en て, qui permet de relier deux propositions dans une seule phrase au lieu d'enchaîner des phrases courtes avec それから.",
         },
       ],
     },
@@ -183,7 +183,7 @@ export const unit20: CourseUnit = {
 
   dialogue: {
     context:
-      "Lundi matin au bureau. Tanaka demande à Yamada comment s'est passée sa journée d'hier — la petite conversation la plus prévisible du Japon, et donc la plus utile à maîtriser.",
+      "Lundi matin au bureau. Tanaka demande à Yamada comment s'est passée sa journée d'hier : une conversation de tous les lundis.",
     lines: [
       {
         speaker: "田中",
@@ -218,7 +218,7 @@ export const unit20: CourseUnit = {
         native: "そのあとは？",
         romanization: "sono ato wa?",
         french: "Et après ?",
-        note: "Phrase suspendue avec は : on relance sans reposer une question complète. Extrêmement courant à l'oral.",
+        note: "Phrase suspendue avec は : on relance sans reposer une question complète. Très courant à l'oral.",
       },
       {
         speaker: "山田",
@@ -231,11 +231,11 @@ export const unit20: CourseUnit = {
   },
 
   keyPoints: [
-    "Verbes : ます → ました, ません → ませんでした. Le japonais n'a pas de futur — 行きます dit « je vais » comme « j'irai » — mais le passé est toujours marqué.",
+    "Verbes : ます → ました, ません → ませんでした. Le japonais n'a pas de futur (行きます dit « je vais » comme « j'irai »), mais le passé est toujours marqué.",
     "Adjectif en い : c'est lui qui porte le passé, 高かったです / 高くなかったです. 「高いでした」 n'existe pas, et いい devient よかったです.",
-    "Nom ou adjectif en な : le passé est sur です — 雨でした, げんきじゃなかったです (variante formelle じゃありませんでした).",
+    "Nom ou adjectif en な : le passé est sur です (雨でした, げんきじゃなかったです, ou plus formel じゃありませんでした).",
     "Un récit se structure : まず、それから、そのあと、さいごに ; et les repères きのう、おととい、先週、先月 se placent en tête sans particule に.",
-    "Bilan du N5 : tu sais te présenter, compter, demander un prix et l'heure, commander, te déplacer — et raconter au passé. Avec どうでしたか et 〜さんは？ tu tiens une conversation, pas seulement des phrases.",
+    "Bilan du N5 : tu sais te présenter, compter, demander un prix et l'heure, commander, te déplacer et raconter au passé. Avec どうでしたか et 〜さんは？ tu tiens une conversation, pas seulement des phrases.",
   ],
 
   vocabulary: [

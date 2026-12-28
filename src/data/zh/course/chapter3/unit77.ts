@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit77: CourseUnit = {
   id: "unit-77",
   number: 77,
-  title: "L'aspect et la durée",
+  title: "L'action en cours et la durée",
   titleNative: "動態助詞與時間表達",
   chapter: 3,
   description:
-    "Approfondis l'expression du temps en chinois : l'action en cours avec 在/正在...呢, la durée avec verbe + 了 + durée + 了, et les marqueurs temporels 快要...了 (sur le point de) et 剛/剛才 (vient de).",
+    "L'action en cours avec 在/正在...呢, la durée avec verbe + 了 + durée + 了, puis 快要...了 (sur le point de) et 剛/剛才 (venir de).",
   icon: "著",
 
   sections: [
@@ -40,19 +40,19 @@ export const unit77: CourseUnit = {
           type: "example",
           native: "你做什麼呢？",
           romanization: "nǐ zuò shénme ne?",
-          translation: "Tu fais quoi (la) ?",
+          translation: "Tu fais quoi (là) ?",
           content:
             "呢 seul en fin de phrase peut aussi indiquer une action en cours. C'est très familier et naturel.",
         },
         {
           type: "comparison",
           content:
-            "正在 + verbe + 呢 (forme complète, insistance). 在 + verbe (standard, courant). verbe + 呢 (familier, question). Les trois signifient la même chose : l'action est EN COURS au moment où on parle.",
+            "正在 + verbe + 呢 (forme complète, insistance). 在 + verbe (standard, courant). verbe + 呢 (familier, question). Les trois signifient la même chose : l'action est en cours au moment où on parle.",
         },
         {
           type: "tip",
           content:
-            "Pour la négation : 沒在 + verbe. 我沒在睡覺 (je ne suis pas en train de dormir). On NE peut PAS dire *不在睡覺 pour nier une action en cours.",
+            "Pour la négation : 沒在 + verbe. 我沒在睡覺 (je ne suis pas en train de dormir). On ne peut pas dire *不在睡覺 pour nier une action en cours.",
         },
       ],
     },
@@ -63,7 +63,7 @@ export const unit77: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, la durée se place APRÈS le verbe, pas avant comme en français. Structure clé : verbe + 了 + durée (action terminée) ou verbe + 了 + durée + 了 (action qui continue encore).",
+            "En chinois, la durée se place **après** le verbe, pas avant comme en français. Structure clé : verbe + 了 + durée (action terminée) ou verbe + 了 + durée + 了 (action qui continue encore).",
         },
         {
           type: "example",
@@ -79,7 +79,7 @@ export const unit77: CourseUnit = {
           romanization: "wǒ xué le sān ge yuè le.",
           translation: "J'apprends depuis trois mois (et je continue).",
           content:
-            "Verbe + 了 + durée + 了 : DEUX 了 = l'action continue encore. Le deuxième 了 indique un changement d'état qui perdure.",
+            "Verbe + 了 + durée + 了 : deux 了 = l'action continue encore. Le deuxième 了 indique un changement d'état qui perdure.",
         },
         {
           type: "example",
@@ -95,12 +95,12 @@ export const unit77: CourseUnit = {
           romanization: "wǒ zài Táiwān zhù le liǎng nián le.",
           translation: "J'habite à Taïwan depuis deux ans (et j'y habite toujours).",
           content:
-            "Double 了 = ça continue. C'est LA structure pour dire « depuis X temps » quand l'action est toujours en cours.",
+            "Double 了 = ça continue. C'est la structure pour dire « depuis X temps » quand l'action est toujours en cours.",
         },
         {
           type: "warning",
           content:
-            "Attention à la différence : 我學了三年中文 (j'ai étudié 3 ans, fini) vs 我學了三年了 (j'étudie depuis 3 ans, en cours). Le DEUXIÈME 了 en fin de phrase est décisif.",
+            "Attention à la différence : 我學了三年中文 (j'ai étudié 3 ans, fini) vs 我學了三年了 (j'étudie depuis 3 ans, en cours). Le deuxième 了 en fin de phrase est décisif.",
         },
       ],
     },
@@ -148,7 +148,7 @@ export const unit77: CourseUnit = {
         {
           type: "comparison",
           content:
-            "剛 = à l'INSTANT (très récent, quelques secondes/minutes). 剛才 = tout à l'heure (un peu plus loin, minutes/heures). 快要/就要 = bientôt (futur immédiat). Ligne du temps : 剛才 → 剛 → [maintenant] → 快要/就要.",
+            "剛 = à l'instant (très récent, quelques secondes/minutes). 剛才 = tout à l'heure (un peu plus loin, minutes/heures). 快要/就要 = bientôt (futur immédiat). Ligne du temps : 剛才 → 剛 → [maintenant] → 快要/就要.",
         },
         {
           type: "example",
@@ -181,7 +181,7 @@ export const unit77: CourseUnit = {
         speaker: "Julian",
         native: "你正在坐捷運嗎？",
         romanization: "nǐ zhèngzài zuò jiéyùn ma?",
-        french: "Tu es dans le métro la ?",
+        french: "Tu es dans le métro, là ?",
       },
       {
         speaker: "Ami",
@@ -205,10 +205,10 @@ export const unit77: CourseUnit = {
   },
 
   keyPoints: [
-    "正在/在 + verbe + 呢 = action en cours (les trois formes sont interchangeables à l'oral)",
-    "Verbe + 了 + durée = action terminée. Verbe + 了 + durée + 了 (double 了) = action qui CONTINUE",
-    "快要/就要 + verbe + 了 = sur le point de (futur immédiat), 剛 = vient juste de (passé immédiat)",
-    "剛 (à l'instant) vs 剛才 (tout à l'heure) : le premier est plus récent que le second",
+    "正在/在 + verbe + 呢 = action en cours (les trois formes sont interchangeables à l'oral).",
+    "Verbe + 了 + durée = action terminée. Verbe + 了 + durée + 了 (double 了) = action qui continue.",
+    "快要/就要 + verbe + 了 = sur le point de (futur immédiat), 剛 = vient juste de (passé immédiat).",
+    "剛 (à l'instant) vs 剛才 (tout à l'heure) : le premier est plus récent que le second.",
   ],
 
   vocabulary: [
@@ -353,7 +353,7 @@ export const unit77: CourseUnit = {
       example: {
         sentence: "你終於來了！",
         romanization: "nǐ zhōngyú lái le!",
-        translation: "Tu es enfin la !",
+        translation: "Tu es enfin là !",
       },
     },
   ],
@@ -425,7 +425,7 @@ export const unit77: CourseUnit = {
       options: ["剛", "剛才", "快要", "已經"],
       optionsHint: ["gāng", "gāngcái", "kuài yào", "yǐjīng"],
       optionsReading: ["ㄍㄤ", "ㄍㄤ ㄘㄞˊ", "ㄎㄨㄞˋ ㄧㄠˋ", "ㄧˇ ㄐㄧㄥ"],
-      hint: "Très récent — à l'instant même.",
+      hint: "Très récent, à l'instant même.",
     },
     {
       id: "unit-77-ex5",
@@ -488,7 +488,7 @@ export const unit77: CourseUnit = {
     {
       id: "unit-77-ex8",
       type: "translate",
-      question: "Comment dit-on « Tu es enfin la ! » ?",
+      question: "Comment dit-on « Tu es enfin là ! » ?",
       correctAnswer: "你終於來了！",
       options: [
         "你終於來了！",

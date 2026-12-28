@@ -3,32 +3,32 @@ import type { CourseUnit } from "@/types/course";
 export const unit70: CourseUnit = {
   id: "unit-70",
   number: 70,
-  title: "Checkpoint HSK 1 intermédiaire",
+  title: "Réviser le HSK 1, thème par thème",
   titleNative: "HSK一級中期檢查",
   chapter: 2,
   description:
-    "Bilan intermédiaire couvrant toute la grammaire de base, le vocabulaire thématique et les situations de communication pratique du niveau HSK 1.",
+    "La grammaire de base, le vocabulaire et les situations courantes du HSK 1, revus thème par thème.",
   icon: "檢",
 
   sections: [
     {
-      title: "Grammaire de base : récapitulatif complet",
+      title: "Grammaire de base : récapitulatif",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "是 (shì) — Relie sujet + nom. 我是學生 (je suis étudiant). JAMAIS avec un adjectif (我是高 ✗). Négation : 不是 (bú shì). Question : 你是台灣人嗎？",
+            "是 (shì) relie sujet + nom. 我是學生 (je suis étudiant). Jamais avec un adjectif (我是高 ✗). Négation : 不是 (bú shì). Question : 你是台灣人嗎？",
         },
         {
           type: "text",
           content:
-            "有 (yǒu) — Possession : 我有一隻貓 (j'ai un chat). Existence : 這裡有很多人 (il y a beaucoup de monde ici). Négation : 沒有 (méiyǒu), JAMAIS 不有.",
+            "有 (yǒu). Possession : 我有一隻貓 (j'ai un chat). Existence : 這裡有很多人 (il y a beaucoup de monde ici). Négation : 沒有 (méiyǒu), jamais 不有.",
         },
         {
           type: "text",
           content:
-            "在 (zài) — Localisation : 學校在那裡 (l'école est là-bas). 我在家 (je suis à la maison). Structure : sujet + 在 + lieu.",
+            "在 (zài). Localisation : 學校在那裡 (l'école est là-bas). 我在家 (je suis à la maison). Structure : sujet + 在 + lieu.",
         },
         {
           type: "example",
@@ -37,27 +37,27 @@ export const unit70: CourseUnit = {
           translation:
             "Il est mon professeur, il est à l'école, il a beaucoup d'élèves.",
           content:
-            "是 (identité) + 在 (localisation) + 有 (possession) — les trois piliers de la phrase chinoise de base.",
+            "是 (identité) + 在 (localisation) + 有 (possession) : les trois verbes de la phrase chinoise de base.",
         },
         {
           type: "text",
           content:
-            "很 + ADJECTIF — Pour décrire : 天氣很熱 (il fait très chaud), 她很漂亮 (elle est très belle). 很 est souvent obligatoire même sans sens intensif. Sans 很 la phrase sonne comme une comparaison.",
+            "很 + adjectif. Pour décrire : 天氣很熱 (il fait très chaud), 她很漂亮 (elle est très belle). 很 est souvent obligatoire même sans sens intensif. Sans 很 la phrase sonne comme une comparaison.",
         },
         {
           type: "text",
           content:
-            "NÉGATION — 不 (bù) pour les habitudes et le présent : 我不喜歡 (je n'aime pas). 沒 (méi) pour le passé et 有 : 我沒去 (je n'y suis pas allé), 我沒有錢 (je n'ai pas d'argent). Règle d'or : 不 + 是/想/要/會, 沒 + 有/verbe passé.",
+            "**Négation.** 不 (bù) pour les habitudes et le présent : 我不喜歡 (je n'aime pas). 沒 (méi) pour le passé et 有 : 我沒去 (je n'y suis pas allé), 我沒有錢 (je n'ai pas d'argent). La règle : 不 + 是/想/要/會, 沒 + 有/verbe passé.",
         },
         {
           type: "text",
           content:
-            "QUESTIONS — 嗎 (ma) : question oui/non en fin de phrase (你喜歡嗎？). 呢 (ne) : retourner la question (我很好，你呢？). A不A : choix direct (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment), 為什麼 (pourquoi).",
+            "**Questions.** 嗎 (ma) : question oui/non en fin de phrase (你喜歡嗎？). 呢 (ne) : retourner la question (我很好，你呢？). A不A : choix direct (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment), 為什麼 (pourquoi).",
         },
         {
           type: "tip",
           content:
-            "Vérifie ta maîtrise : peux-tu faire une phrase avec 是, une avec 有, une avec 在, et transformer chacune en question avec 嗎 ? Si oui, tu as une base solide !",
+            "Vérifie ta maîtrise : peux-tu faire une phrase avec 是, une avec 有, une avec 在, et transformer chacune en question avec 嗎 ? Si oui, tu as une base solide.",
         },
       ],
     },
@@ -68,42 +68,42 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "ANIMAUX — 貓 (māo, chat), 狗 (gǒu, chien), 魚 (yú, poisson), 鳥 (niǎo, oiseau), 兔子 (tùzi, lapin). Classificateur : 隻 (zhī) pour la plupart des animaux. 我有兩隻貓 (j'ai deux chats).",
+            "**Animaux.** 貓 (māo, chat), 狗 (gǒu, chien), 魚 (yú, poisson), 鳥 (niǎo, oiseau), 兔子 (tùzi, lapin). Classificateur : 隻 (zhī) pour la plupart des animaux. 我有兩隻貓 (j'ai deux chats).",
         },
         {
           type: "text",
           content:
-            "ÉCOLE — 學校 (xuéxiào, école), 老師 (lǎoshī, professeur), 學生 (xuéshēng, élève), 教室 (jiàoshì, salle de classe), 考試 (kǎoshì, examen), 功課 (gōngkè, devoirs), 書 (shū, livre). Classificateur : 本 (běn) pour les livres.",
+            "**École.** 學校 (xuéxiào, école), 老師 (lǎoshī, professeur), 學生 (xuéshēng, élève), 教室 (jiàoshì, salle de classe), 考試 (kǎoshì, examen), 功課 (gōngkè, devoirs), 書 (shū, livre). Classificateur : 本 (běn) pour les livres.",
         },
         {
           type: "text",
           content:
-            "MAISON — 家 (jiā, maison/famille), 房間 (fángjiān, chambre), 廚房 (chúfáng, cuisine), 廁所 (cèsuǒ, toilettes), 客廳 (kètīng, salon), 桌子 (zhuōzi, table), 椅子 (yǐzi, chaise). 我家有三個房間 (ma maison a trois chambres).",
+            "**Maison.** 家 (jiā, maison/famille), 房間 (fángjiān, chambre), 廚房 (chúfáng, cuisine), 廁所 (cèsuǒ, toilettes), 客廳 (kètīng, salon), 桌子 (zhuōzi, table), 椅子 (yǐzi, chaise). 我家有三個房間 (ma maison a trois chambres).",
         },
         {
           type: "text",
           content:
-            "VÊTEMENTS — 衣服 (yīfu, vêtements), 褲子 (kùzi, pantalon), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau), 外套 (wàitào, veste). Classificateur : 件 (jiàn) pour les vêtements du haut, 條 (tiáo) pour les pantalons.",
+            "**Vêtements.** 衣服 (yīfu, vêtements), 褲子 (kùzi, pantalon), 鞋子 (xiézi, chaussures), 帽子 (màozi, chapeau), 外套 (wàitào, veste). Classificateur : 件 (jiàn) pour les vêtements du haut, 條 (tiáo) pour les pantalons.",
         },
         {
           type: "text",
           content:
-            "NOURRITURE — 飯 (fàn, riz), 麵 (miàn, nouilles), 菜 (cài, légumes/plats), 水果 (shuǐguǒ, fruits), 肉 (ròu, viande), 雞蛋 (jīdàn, œuf), 牛奶 (niúnǎi, lait), 珍珠奶茶 (zhēnzhū nǎichá, bubble tea). 好吃 (hǎochī, délicieux).",
+            "**Nourriture.** 飯 (fàn, riz), 麵 (miàn, nouilles), 菜 (cài, légumes/plats), 水果 (shuǐguǒ, fruits), 肉 (ròu, viande), 雞蛋 (jīdàn, œuf), 牛奶 (niúnǎi, lait), 珍珠奶茶 (zhēnzhū nǎichá, bubble tea). 好吃 (hǎochī, délicieux).",
         },
         {
           type: "text",
           content:
-            "MÉTÉO — 天氣 (tiānqì, temps/météo), 熱 (rè, chaud), 冷 (lěng, froid), 下雨 (xiàyǔ, il pleut), 晴天 (qíngtiān, temps ensoleillé), 颱風 (táifēng, typhon). 今天天氣很好 (le temps est beau aujourd'hui).",
+            "**Météo.** 天氣 (tiānqì, temps/météo), 熱 (rè, chaud), 冷 (lěng, froid), 下雨 (xiàyǔ, il pleut), 晴天 (qíngtiān, temps ensoleillé), 颱風 (táifēng, typhon). 今天天氣很好 (le temps est beau aujourd'hui).",
         },
         {
           type: "text",
           content:
-            "CORPS — 頭 (tóu, tête), 眼睛 (yǎnjīng, yeux), 嘴巴 (zuǐba, bouche), 手 (shǒu, main), 腳 (jiǎo, pied), 肚子 (dùzi, ventre). 我頭很痛 (j'ai très mal à la tête). 肚子餓了 (j'ai faim, lit. le ventre a faim).",
+            "**Corps.** 頭 (tóu, tête), 眼睛 (yǎnjīng, yeux), 嘴巴 (zuǐba, bouche), 手 (shǒu, main), 腳 (jiǎo, pied), 肚子 (dùzi, ventre). 我頭很痛 (j'ai très mal à la tête). 肚子餓了 (j'ai faim, lit. le ventre a faim).",
         },
         {
           type: "tip",
           content:
-            "Astuce de révision : classe le vocabulaire par thème dans ta tête. Quand tu apprends un mot nouveau, rattache-le à sa catégorie. Cela facilite la mémorisation et le rappel.",
+            "Classe le vocabulaire par thème dans ta tête. Quand tu apprends un mot nouveau, rattache-le à sa catégorie. Cela facilite la mémorisation et le rappel.",
         },
       ],
     },
@@ -114,12 +114,12 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "SALUTATIONS — 你好 (bonjour), 早安 (bonjour matin), 晚安 (bonne nuit), 再見 (au revoir), 謝謝 (merci), 不客氣 (de rien), 對不起 (pardon), 沒關係 (pas grave). Ce sont les briques essentielles de toute interaction.",
+            "**Salutations.** 你好 (bonjour), 早安 (bonjour matin), 晚安 (bonne nuit), 再見 (au revoir), 謝謝 (merci), 不客氣 (de rien), 對不起 (pardon), 沒關係 (pas grave). Ce sont les premiers mots de tout échange.",
         },
         {
           type: "text",
           content:
-            "POSITIONS ET DIRECTIONS — 上面 (shàngmiàn, dessus), 下面 (xiàmiàn, dessous), 前面 (qiánmiàn, devant), 後面 (hòumiàn, derrière), 左邊 (zuǒbiān, à gauche), 右邊 (yòubiān, à droite), 旁邊 (pángbiān, à côté). Structure : lieu + 在 + référence + position.",
+            "**Positions et directions.** 上面 (shàngmiàn, dessus), 下面 (xiàmiàn, dessous), 前面 (qiánmiàn, devant), 後面 (hòumiàn, derrière), 左邊 (zuǒbiān, à gauche), 右邊 (yòubiān, à droite), 旁邊 (pángbiān, à côté). Structure : lieu + 在 + référence + position.",
         },
         {
           type: "example",
@@ -133,7 +133,7 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "VIE QUOTIDIENNE — 起床 (qǐchuáng, se lever), 吃早餐 (chī zǎocān, prendre le petit-déjeuner), 上班 (shàngbān, aller au travail), 下班 (xiàbān, finir le travail), 回家 (huíjiā, rentrer à la maison), 睡覺 (shuìjiào, dormir). Structure temporelle : sujet + temps + verbe.",
+            "**Vie quotidienne.** 起床 (qǐchuáng, se lever), 吃早餐 (chī zǎocān, prendre le petit-déjeuner), 上班 (shàngbān, aller au travail), 下班 (xiàbān, finir le travail), 回家 (huíjiā, rentrer à la maison), 睡覺 (shuìjiào, dormir). Structure temporelle : sujet + temps + verbe.",
         },
         {
           type: "example",
@@ -147,30 +147,30 @@ export const unit70: CourseUnit = {
         {
           type: "text",
           content:
-            "À LA SUPÉRETTE — 你好，我要這個 (bonjour, je veux celui-ci). 要不要加熱？(voulez-vous le réchauffer ?). 幫我加熱 (réchauffez-le pour moi). 一共多少錢？(combien en tout ?). 可以刷卡嗎？(puis-je payer par carte ?).",
+            "**À la supérette.** 你好，我要這個 (bonjour, je veux celui-ci). 要不要加熱？(voulez-vous le réchauffer ?). 幫我加熱 (réchauffez-le pour moi). 一共多少錢？(combien en tout ?). 可以刷卡嗎？(puis-je payer par carte ?).",
         },
         {
           type: "tip",
           content:
-            "Pour ce checkpoint, tu dois pouvoir décrire ta journée type, donner des directions, et faire un achat simple à la supérette entièrement en chinois. Entraîne-toi à voix haute !",
+            "Pour ce checkpoint, tu dois pouvoir décrire ta journée type, donner des directions, et faire un achat simple à la supérette entièrement en chinois. Entraîne-toi à voix haute.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "是 relie sujet + nom, négation 不是",
-    "有 pour la possession et l'existence, négation 沒有",
-    "在 pour la localisation, structure sujet + 在 + lieu",
-    "很 + adjectif pour décrire",
-    "不 pour la négation au présent, 沒 pour le passé et 有",
-    "嗎/呢/A不A pour les questions",
-    "Classificateurs essentiels : 個, 隻, 杯, 碗, 本, 件, 條, 張",
-    "Vocabulaire thématique : animaux, école, maison, vêtements, nourriture, météo, corps",
-    "Salutations et formules de politesse",
-    "Positions et directions avec 上/下/前/後/左/右",
-    "先...然後... pour enchaîner les actions",
-    "Commandes et achats à la supérette",
+    "是 relie sujet + nom, négation 不是.",
+    "有 pour la possession et l'existence, négation 沒有.",
+    "在 pour la localisation, structure sujet + 在 + lieu.",
+    "很 + adjectif pour décrire.",
+    "不 pour la négation au présent, 沒 pour le passé et 有.",
+    "嗎/呢/A不A pour les questions.",
+    "Classificateurs à connaître : 個, 隻, 杯, 碗, 本, 件, 條, 張.",
+    "Vocabulaire thématique : animaux, école, maison, vêtements, nourriture, météo, corps.",
+    "Salutations et formules de politesse.",
+    "Positions et directions avec 上/下/前/後/左/右.",
+    "先...然後... pour enchaîner les actions.",
+    "Commandes et achats à la supérette.",
   ],
 
   vocabulary: [],
@@ -219,7 +219,7 @@ export const unit70: CourseUnit = {
       id: "unit-70-ex4",
       type: "comprehension",
       question:
-        "小明有兩隻貓和一隻狗。貓喜歡在椅子上面睡覺，狗喜歡在桌子下面。— Les chats de Xiaoming dorment où ?",
+        "小明有兩隻貓和一隻狗。貓喜歡在椅子上面睡覺，狗喜歡在桌子下面。\n\nLes chats de Xiaoming dorment où ?",
       correctAnswer: "Sur les chaises.",
       options: [
         "Sur les chaises.",
@@ -232,7 +232,7 @@ export const unit70: CourseUnit = {
       id: "unit-70-ex5",
       type: "comprehension",
       question:
-        "今天很冷，我穿了一件外套和一條褲子。媽媽說：「你要不要戴帽子？」我說：「好，謝謝媽媽。」— Que propose la maman ?",
+        "今天很冷，我穿了一件外套和一條褲子。媽媽說：「你要不要戴帽子？」我說：「好，謝謝媽媽。」\n\nQue propose la maman ?",
       correctAnswer: "De porter un chapeau.",
       options: [
         "De porter un chapeau.",
@@ -245,7 +245,7 @@ export const unit70: CourseUnit = {
       id: "unit-70-ex6",
       type: "comprehension",
       question:
-        "我去超商買了一瓶水和一個飯糰，一共五十五塊。我用悠遊卡付錢。— Combien a-t-il payé ?",
+        "我去超商買了一瓶水和一個飯糰，一共五十五塊。我用悠遊卡付錢。\n\nCombien a-t-il payé ?",
       correctAnswer: "55 dollars.",
       options: [
         "55 dollars.",

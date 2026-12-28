@@ -7,7 +7,7 @@ export const unit49: CourseUnit = {
   titleNative: "計劃與未來",
   chapter: 5,
   description:
-    "Parler de ses projets, de ses rêves et faire des plans pour l'avenir. Apprends à utiliser 打算 pour les intentions, 希望 pour les souhaits, et la structure conditionnelle 如果...就... pour envisager des possibilités.",
+    "Parler de ses projets et de ses rêves : 打算 pour une intention, 希望 pour un souhait, 如果...就... pour une possibilité.",
   icon: "想",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour parler du futur et de ses projets en chinois, il n'y a pas de conjugaison au futur — le contexte et des mots spécifiques indiquent le futur. Les trois verbes essentiels pour exprimer des intentions et des souhaits sont : 打算 (dǎsuàn, avoir l'intention de), 希望 (xīwàng, espérer/souhaiter), et 想要 (xiǎngyào, vouloir/avoir envie de). Chacun porte une nuance différente.",
+            "Le chinois n'a pas de conjugaison au futur : c'est le contexte et quelques mots qui l'indiquent. Trois verbes expriment les intentions et les souhaits : 打算 (dǎsuàn, avoir l'intention de), 希望 (xīwàng, espérer/souhaiter), et 想要 (xiǎngyào, vouloir/avoir envie de). Chacun porte une nuance différente.",
         },
         {
           type: "text",
@@ -42,7 +42,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "希望 (xīwàng) exprime un souhait, un espoir. C'est plus subjectif que 打算 — on espère que quelque chose se réalisera, mais ce n'est pas encore un plan concret. Structure : sujet + 希望 + phrase complète (avec ou sans autre sujet).",
+            "希望 (xīwàng) exprime un souhait, un espoir. C'est plus subjectif que 打算 : on espère que quelque chose se réalisera, mais ce n'est pas encore un plan concret. Structure : sujet + 希望 + phrase complète (avec ou sans autre sujet).",
         },
         {
           type: "example",
@@ -56,7 +56,7 @@ export const unit49: CourseUnit = {
           native: "爸媽希望我找到好工作。",
           romanization: "bàmā xīwàng wǒ zhǎodào hǎo gōngzuò.",
           translation: "Mes parents espèrent que je trouve un bon travail.",
-          content: "希望 peut avoir un sujet différent dans la subordonnée (mes parents espèrent que JE...).",
+          content: "希望 peut avoir un sujet différent dans la subordonnée (mes parents espèrent que je...).",
         },
         {
           type: "comparison",
@@ -77,7 +77,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "La structure conditionnelle 如果...就... (rúguǒ...jiù...) signifie « si... alors... ». C'est l'outil fondamental pour parler de possibilités, de plans alternatifs et de conséquences. Structure : 如果 + condition，(sujet) + 就 + conséquence. 如果 peut être abrégé en 要是 (yàoshi) dans la langue parlée.",
+            "La structure conditionnelle 如果...就... (rúguǒ...jiù...) signifie « si... alors... ». Elle sert à parler de possibilités, de plans alternatifs et de conséquences. Structure : 如果 + condition，(sujet) + 就 + conséquence. 如果 peut être abrégé en 要是 (yàoshi) dans la langue parlée.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "On peut aussi utiliser 如果 sans 就, ou 就 sans 如果, quand le contexte est clair. Cependant, dans l'apprentissage, il vaut mieux utiliser la paire complète pour la clarté. Note que 就 se place toujours AVANT le verbe dans la proposition de conséquence.",
+            "On peut aussi utiliser 如果 sans 就, ou 就 sans 如果, quand le contexte est clair. Cependant, dans l'apprentissage, il vaut mieux utiliser la paire complète pour la clarté. Note que 就 se place toujours **avant** le verbe dans la proposition de conséquence.",
         },
         {
           type: "example",
@@ -122,7 +122,7 @@ export const unit49: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : en chinois, la condition (如果...) vient TOUJOURS en premier, jamais après la conséquence. On ne peut pas dire *我就不出門，如果下雨. C'est l'inverse du français où l'on peut dire « je ne sortirai pas, s'il pleut ».",
+            "Attention : en chinois, la condition (如果...) vient toujours en premier, jamais après la conséquence. On ne peut pas dire *我就不出門，如果下雨. C'est l'inverse du français où l'on peut dire « je ne sortirai pas, s'il pleut ».",
         },
       ],
     },
@@ -133,7 +133,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, la question 你以後想做什麼？(nǐ yǐhòu xiǎng zuò shénme?, que veux-tu faire plus tard ?) est posée très tôt aux enfants. L'éducation est extrêmement valorisée, et les études sont souvent perçues comme le chemin principal vers la réussite. Les parents investissent énormément dans l'éducation de leurs enfants, avec des cours du soir (補習班, bǔxíbān) très répandus.",
+            "À Taïwan, la question 你以後想做什麼？(nǐ yǐhòu xiǎng zuò shénme?, que veux-tu faire plus tard ?) est posée très tôt aux enfants. L'éducation compte beaucoup, et les études sont souvent perçues comme le chemin principal vers la réussite. Les parents investissent énormément dans l'éducation de leurs enfants, avec des cours du soir (補習班, bǔxíbān) très répandus.",
         },
         {
           type: "text",
@@ -157,7 +157,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "L'expression 加油 (jiāyóu, courage !) que nous avons vue dans l'unité précédente est omniprésente quand on parle de projets et d'avenir. Les Taïwanais s'encouragent mutuellement avec beaucoup de chaleur. Avant un examen, un entretien ou un nouveau départ, tu entendras toujours 加油！",
+            "L'expression 加油 (jiāyóu, courage !) que nous avons vue dans l'unité précédente revient sans cesse quand on parle de projets et d'avenir. Les Taïwanais s'encouragent mutuellement avec beaucoup de chaleur. Avant un examen, un entretien ou un nouveau départ, tu entendras toujours 加油！",
         },
         {
           type: "example",
@@ -169,7 +169,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Le concept de 改變 (gǎibiàn, changement) est aussi important. Taïwan elle-même est un pays en constante transformation — d'une économie agricole à un leader technologique mondial en quelques décennies. Cette culture du changement et de l'adaptation se reflète dans les conversations sur l'avenir : les Taïwanais sont souvent pragmatiques et flexibles dans leurs plans.",
+            "Le concept de 改變 (gǎibiàn, changement) est aussi important. Taïwan elle-même est un pays en constante transformation : d'une économie agricole à un leader technologique mondial en quelques décennies. Cette culture du changement et de l'adaptation se reflète dans les conversations sur l'avenir : les Taïwanais sont souvent pragmatiques et flexibles dans leurs plans.",
         },
         {
           type: "tip",
@@ -486,9 +486,9 @@ export const unit49: CourseUnit = {
       id: "unit-49-ex6",
       type: "comprehension",
       question: "Que sont les 補習班 (bǔxíbān) à Taïwan ?",
-      correctAnswer: "Des cours du soir / cours de soutien très répandus pour les étudiants",
+      correctAnswer: "Des cours du soir ou de soutien, très répandus chez les étudiants",
       options: [
-        "Des cours du soir / cours de soutien très répandus pour les étudiants",
+        "Des cours du soir ou de soutien, très répandus chez les étudiants",
         "Des restaurants où les étudiants mangent ensemble",
         "Des clubs sportifs pour les jeunes",
         "Des agences de voyage pour étudiants",

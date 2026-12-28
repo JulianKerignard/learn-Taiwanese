@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit24: CourseUnit = {
   id: "unit-24",
   number: 24,
-  title: "La météo et les saisons",
+  title: "Les saisons et le climat",
   titleNative: "天氣和季節",
   chapter: 5,
   description:
-    "Apprends les structures conditionnelles, le vocabulaire météo, et découvre le climat subtropical unique de Taïwan.",
+    "Les phrases en « si » et en « bien que », le vocabulaire de la météo, et le climat subtropical de Taïwan.",
   icon: "季",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit24: CourseUnit = {
           romanization: "suīrán hěn rè, dànshì wǒ hěn kāixīn.",
           translation: "Bien qu'il fasse très chaud, je suis très content.",
           content:
-            "雖然...但是/可是 = bien que...mais. La concession vient EN PREMIER. On peut remplacer 但是 par 可是 (plus oral).",
+            "雖然...但是/可是 = bien que...mais. La concession vient en premier. On peut remplacer 但是 par 可是 (plus oral).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit24: CourseUnit = {
           romanization: "rúguǒ xià yǔ, wǒ jiù bú qù le.",
           translation: "S'il pleut, alors je n'irai pas.",
           content:
-            "如果...就 = si...alors. 如果 introduit la condition, 就 introduit le résultat. 就 se place AVANT le verbe dans la deuxième partie.",
+            "如果...就 = si...alors. 如果 introduit la condition, 就 introduit le résultat. 就 se place **avant** le verbe dans la deuxième partie.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit24: CourseUnit = {
           romanization: "yīnwèi táifēng lái le, suǒyǐ xuéxiào fàngjià.",
           translation: "Parce qu'un typhon arrive, l'école est en vacances.",
           content:
-            "Rappel : 因為...所以 = parce que...donc. Avec un exemple météo bien taïwanais : les jours de typhon, tout ferme !",
+            "Rappel : 因為...所以 = parce que...donc. Avec un exemple météo bien taïwanais : les jours de typhon, tout ferme.",
         },
         {
           type: "comparison",
@@ -63,7 +63,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "La météo est un sujet de conversation quotidien à Taïwan, surtout pendant la saison des typhons et l'été étouffant. Voici le vocabulaire essentiel.",
+            "La météo est un sujet de conversation quotidien à Taïwan, surtout pendant la saison des typhons et l'été étouffant. Voici les mots pour en parler.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit24: CourseUnit = {
         {
           type: "warning",
           content:
-            "Les maisons et appartements taïwanais n'ont PAS de chauffage central. En hiver à Taipei (10-15°C), il peut faire plus froid à l'intérieur qu'à l'extérieur. Prépare des couvertures et un chauffage d'appoint. C'est le choc culturel numéro un des expatriés français.",
+            "Les maisons et appartements taïwanais n'ont pas de chauffage central. En hiver à Taipei (10-15°C), il peut faire plus froid à l'intérieur qu'à l'extérieur. Prépare des couvertures et un chauffage d'appoint. C'est ce qui surprend le plus les expatriés français.",
         },
         {
           type: "text",
@@ -126,7 +126,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Le parapluie (雨傘 yǔsǎn) est l'accessoire OBLIGATOIRE à Taïwan, toute l'année. Il protège de la pluie (presque quotidienne au nord) ET du soleil (les Taïwanais détestent bronzer). Tu verras des parapluies par grand soleil — c'est normal.",
+            "Le parapluie (雨傘 yǔsǎn) est l'accessoire obligatoire à Taïwan, toute l'année. Il protège de la pluie (presque quotidienne au nord) et du soleil (les Taïwanais détestent bronzer). Tu verras des parapluies par grand soleil : c'est normal.",
         },
         {
           type: "text",
@@ -145,36 +145,36 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est une île subtropicale à tropicale, et la météo est un sujet de conversation constant. Voici un guide complet du cycle annuel :\n\nPrintemps (3-5月, sānyuè dào wǔyuè) : 20-28°C, agréable mais humide. C'est la saison la plus imprévisible — un jour il fait 25°C sous le soleil, le lendemain il fait 15°C sous la pluie. Les cerisiers fleurissent à Alishan (阿里山). Conseil : garde toujours une veste légère et un parapluie.\n\nÉté (6-9月, liùyuè dào jiǔyuè) : 30-38°C avec une humidité de 80-95%. Chaleur ÉCRASANTE. Le « ressenti » (體感溫度 tǐgǎn wēndù) peut dépasser 42°C. Orages violents l'après-midi (durée 30 minutes puis soleil). La climatisation est ta meilleure amie — et ta facture d'électricité ton pire ennemie. Conseil : bois beaucoup d'eau, évite les activités extérieures entre 11h et 15h, porte des vêtements légers et respirants. Les Taïwanais évitent le soleil direct — suis leur exemple.\n\nSaison des pluies 梅雨季 (méiyǔ jì, mai-juin) : pluie continue pendant 2-3 semaines. TOUT est humide : les murs, les vêtements, les chaussures, les livres. La moisissure attaque tout ce qui n'est pas protégé. Achète un déshumidificateur (除濕機 chúshī jī) DÈS ton arrivée — c'est l'appareil électrique le plus important après la climatisation. Un bon déshumidificateur coûte 5,000-8,000 NT$ et c'est un investissement indispensable.\n\nTyphons 颱風季 (táifēng jì, juillet-octobre) : Taïwan est frappée par 3-5 typhons majeurs par an. Quand un typhon est annoncé : le gouvernement peut déclarer un 停班停課 (tíngbān tíngkè, journée sans travail ni école). Surveille le site du CWB (中央氣象署 zhōngyāng qìxiàng shǔ) ou l'app « 台灣颱風資訊 ». Stocke eau et nourriture la veille. Les rues sont désertes pendant le typhon. Le lendemain, tout reprend comme si de rien n'était — sauf les arbres arrachés et les rues inondées qu'on nettoie en un temps record.\n\nAutomne (10-11月, shíyuè dào shíyīyuè) : la MEILLEURE saison. 22-28°C, sec, ensoleillé. Le meilleur moment pour visiter. Les montagnes sont spectaculaires, la lumière est dorée, les températures sont parfaites. Si tu dois planifier un voyage à Taïwan, choisis octobre-novembre.\n\nHiver (12-2月, shí'èryuè dào èryuè) : 10-18°C au nord (Taipei), 15-22°C au sud (Kaohsiung). PAS DE CHAUFFAGE dans les maisons taïwanaises — les bâtiments ne sont pas isolés pour la chaleur, ils sont conçus pour évacuer la chaleur en été, ce qui signifie qu'ils sont glacials en hiver. Investis dans un chauffage d'appoint (電暖器 diàn nuǎnqì) et des couvertures épaisses. L'hiver taïwanais est court (2-3 mois) mais pénible pour les non-préparés.",
+            "Taïwan est une île subtropicale à tropicale, et la météo est un sujet de conversation constant. Voici l'année, saison par saison :\n\nPrintemps (3-5月, sānyuè dào wǔyuè) : 20-28°C, agréable mais humide. C'est la saison la plus imprévisible. Un jour il fait 25°C sous le soleil, le lendemain il fait 15°C sous la pluie. Les cerisiers fleurissent à Alishan (阿里山). Conseil : garde toujours une veste légère et un parapluie.\n\nÉté (6-9月, liùyuè dào jiǔyuè) : 30-38°C avec une humidité de 80-95%. Chaleur écrasante. Le « ressenti » (體感溫度 tǐgǎn wēndù) peut dépasser 42°C. Orages violents l'après-midi (durée 30 minutes puis soleil). La climatisation tourne sans arrêt, et la facture d'électricité s'en ressent. Conseil : bois beaucoup d'eau, évite les activités extérieures entre 11h et 15h, porte des vêtements légers et respirants. Les Taïwanais évitent le soleil direct : suis leur exemple.\n\nSaison des pluies 梅雨季 (méiyǔ jì, mai-juin) : pluie continue pendant 2-3 semaines. Tout est humide : les murs, les vêtements, les chaussures, les livres. La moisissure attaque tout ce qui n'est pas protégé. Achète un déshumidificateur (除濕機 chúshī jī) dès ton arrivée : c'est l'appareil électrique le plus important après la climatisation. Un bon déshumidificateur coûte 5 000 à 8 000 NT$.\n\nTyphons 颱風季 (táifēng jì, juillet-octobre) : Taïwan est frappée par 3-5 typhons majeurs par an. Quand un typhon est annoncé : le gouvernement peut déclarer un 停班停課 (tíngbān tíngkè, journée sans travail ni école). Surveille le site du CWA (中央氣象署 zhōngyāng qìxiàng shǔ) ou l'app « 台灣颱風資訊 ». Stocke eau et nourriture la veille. Les rues sont désertes pendant le typhon. Le lendemain, tout reprend comme si de rien n'était, sauf les arbres arrachés et les rues inondées qu'on nettoie en un temps record.\n\nAutomne (10-11月, shíyuè dào shíyīyuè) : la meilleure saison pour visiter. 22-28°C, sec, ensoleillé, avec une lumière dorée sur les montagnes. Si tu dois planifier un voyage à Taïwan, choisis octobre-novembre.\n\nHiver (12-2月, shí'èryuè dào èryuè) : 10-18°C au nord (Taipei), 15-22°C au sud (Kaohsiung). Pas de chauffage dans les maisons taïwanaises. Les bâtiments ne sont pas isolés : ils sont conçus pour évacuer la chaleur en été, et ils sont donc glacials en hiver. Investis dans un chauffage d'appoint (電暖器 diàn nuǎnqì) et des couvertures épaisses. L'hiver taïwanais est court (2-3 mois) mais pénible quand on n'y est pas préparé.",
         },
         {
           type: "text",
           content:
-            "Le choc thermique : la climatisation est PARTOUT en été, réglée à 24-26°C. Dehors il fait 35°C. Le passage intérieur/extérieur est brutal — un écart de 10°C en quelques secondes. Garde toujours un gilet léger ou une veste fine dans ton sac. Les Taïwanais appellent ça 冷氣病 (lěngqì bìng, la « maladie de la clim ») quand quelqu'un attrape froid à cause de ces changements brutaux de température. Bois des boissons chaudes même en été (c'est normal à Taïwan) et ne reste pas trop longtemps sous un souffle de clim direct.",
+            "Le choc thermique : la climatisation est partout en été, réglée à 24-26°C. Dehors il fait 35°C. Le passage intérieur/extérieur est brutal : un écart de 10°C en quelques secondes. Garde toujours un gilet léger ou une veste fine dans ton sac. Les Taïwanais appellent ça 冷氣病 (lěngqì bìng, la « maladie de la clim ») quand quelqu'un attrape froid à cause de ces changements brutaux de température. Bois des boissons chaudes même en été (c'est normal à Taïwan) et ne reste pas trop longtemps sous un souffle de clim direct.",
         },
         {
           type: "example",
           native: "我需要買一台除濕機",
           romanization: "wǒ xūyào mǎi yì tái chúshī jī",
-          translation: "J'ai besoin d'acheter un deshumidificateur",
-          content: "除濕機 est l'appareil indispensable pendant la saison des pluies. 台 est le classificateur pour les machines.",
+          translation: "J'ai besoin d'acheter un déshumidificateur",
+          content: "Le 除濕機 tourne sans arrêt pendant la saison des pluies. 台 est le classificateur pour les machines.",
         },
         {
           type: "example",
           native: "明天颱風假，不用上班",
           romanization: "míngtiān táifēng jià, bú yòng shàngbān",
           translation: "Demain c'est jour de typhon, pas besoin d'aller travailler",
-          content: "颱風假 (jour de typhon) est annonce la veille au soir par le gouvernement. 不用 = pas besoin de.",
+          content: "颱風假 (jour de typhon) est annoncé la veille au soir par le gouvernement. 不用 = pas besoin de.",
         },
         {
           type: "text",
           content:
-            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche : 1) Le gouvernement annonce 停班停課 (suspension du travail et de l'école) — consulte le site officiel DGBAS la veille au soir. 2) Stocke eau et nourriture pour 2-3 jours. 3) Ferme les fenêtres et colle du ruban adhésif en X. 4) Ne sors PAS pendant le typhon. 5) Après le typhon : les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
+            "Le typhon (颱風 táifēng) est l'événement météo majeur à Taïwan. Saison : juillet à octobre, 3-5 typhons significatifs par an. Quand un typhon approche :\n1) Le gouvernement annonce 停班停課 (suspension du travail et de l'école). Consulte le site officiel DGBAS la veille au soir.\n2) Stocke eau et nourriture pour 2-3 jours.\n3) Ferme les fenêtres et colle du ruban adhésif en X.\n4) Ne sors pas pendant le typhon.\n5) Après le typhon, les rues peuvent être inondées, des arbres tombés, pas de transport pendant quelques heures. Le lendemain, tout reprend comme si de rien n'était.",
         },
         {
           type: "tip",
           content:
-            "Ton kit de survie météo à Taïwan : 1) Un parapluie SOLIDE (pas un parapluie de poche — le vent les retourne) 2) Un imperméable (les Taïwanais en scooter portent un poncho) 3) Un gilet léger (pour la clim glaciale des intérieurs) 4) De la crème solaire (l'UV est INTENSE, surtout en été) 5) Un déshumidificateur pour l'appart (essentiel mars-juin)",
+            "De quoi t'équiper contre la météo taïwanaise :\n1) Un parapluie solide (pas un parapluie de poche, le vent les retourne)\n2) Un imperméable (les Taïwanais en scooter portent un poncho)\n3) Un gilet léger (pour la clim glaciale des intérieurs)\n4) De la crème solaire (l'UV est intense, surtout en été)\n5) Un déshumidificateur pour l'appartement (surtout de mars à juin)",
         },
       ],
     },
@@ -182,13 +182,13 @@ export const unit24: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul et son amie Měi planifient un weekend à Jiǔfèn (九份), un village de montagne près de Taipei.",
+      "Paul et son amie Měi planifient un week-end à Jiǔfèn (九份), un village de montagne près de Taipei.",
     lines: [
       {
         speaker: "Paul",
         native: "這個週末要不要去九份？",
         romanization: "zhège zhōumò yào bú yào qù Jiǔfèn?",
-        french: "On va à Jiufen ce weekend ?",
+        french: "On va à Jiufen ce week-end ?",
       },
       {
         speaker: "小美",
@@ -203,7 +203,7 @@ export const unit24: CourseUnit = {
         native: "那我們星期天去吧。如果下雨，就改天。",
         romanization: "nà wǒmen xīngqītiān qù ba. rúguǒ xià yǔ, jiù gǎitiān.",
         french: "Alors allons-y dimanche. S'il pleut, on repousse.",
-        note: "改天 = un autre jour / repousser.",
+        note: "改天 = un autre jour, repousser.",
       },
       {
         speaker: "小美",
@@ -229,9 +229,9 @@ export const unit24: CourseUnit = {
   },
 
   keyPoints: [
-    "雖然...但是 (bien que...mais), 如果...就 (si...alors), 因為...所以 (parce que...donc) : la condition/cause vient TOUJOURS en premier en chinois.",
-    "Vocabulaire météo essentiel : 天氣, 熱, 冷, 下雨, 颱風, 出太陽, 溫度, 度.",
-    "Le parapluie est indispensable à Taïwan : contre la pluie ET le soleil. Toujours en avoir un dans son sac.",
+    "雖然...但是 (bien que...mais), 如果...就 (si...alors), 因為...所以 (parce que...donc) : la condition/cause vient toujours en premier en chinois.",
+    "Vocabulaire de la météo : 天氣, 熱, 冷, 下雨, 颱風, 出太陽, 溫度, 度.",
+    "À Taïwan, le parapluie sert contre la pluie et contre le soleil : garde-en un dans ton sac.",
     "Pas de chauffage dans les maisons taïwanaises. En été, la clim est à 26°C partout : garde un gilet pour le choc thermique intérieur/extérieur.",
   ],
 
@@ -240,7 +240,7 @@ export const unit24: CourseUnit = {
       term: "天氣",
       romanization: "tiānqì",
       reading: "ㄊㄧㄢ ㄑㄧˋ",
-      french: "Météo / temps",
+      french: "Météo, temps",
       english: "Weather",
       example: {
         sentence: "今天天氣怎麼樣？",
@@ -360,7 +360,7 @@ export const unit24: CourseUnit = {
       term: "雖然",
       romanization: "suīrán",
       reading: "ㄙㄨㄟ ㄖㄢˊ",
-      french: "Bien que / même si",
+      french: "Bien que, même si",
       english: "Although / even though",
       example: {
         sentence: "雖然很累，但是很開心。",
@@ -384,7 +384,7 @@ export const unit24: CourseUnit = {
       term: "就",
       romanization: "jiù",
       reading: "ㄐㄧㄡˋ",
-      french: "Alors / justement",
+      french: "Alors, justement",
       english: "Then / just",
       example: {
         sentence: "你來了，我們就走吧。",
@@ -408,7 +408,7 @@ export const unit24: CourseUnit = {
       term: "帶",
       romanization: "dài",
       reading: "ㄉㄞˋ",
-      french: "Apporter / porter",
+      french: "Apporter, porter",
       english: "To bring / to carry",
       example: {
         sentence: "記得帶外套。",

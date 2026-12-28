@@ -7,7 +7,7 @@ export const unit58: CourseUnit = {
   titleNative: "家裡的房間",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire de la maison, des pièces et du mobilier, et savoir décrire où se trouvent les choses",
+    "La maison, ses pièces et ses meubles, et comment dire où se trouvent les choses.",
   icon: "房",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit58: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les noms des pièces de la maison est essentiel pour la vie quotidienne à Taïwan. Que tu cherches un appartement, que tu reçoives un ami chez toi, ou que tu décrives ton logement, ce vocabulaire te sera indispensable. En chinois, beaucoup de noms de pièces sont composés de deux caractères décrivant la fonction de la pièce, suivis de 室 (shì, pièce) ou 房 (fáng, chambre).",
+            "Le nom des pièces de la maison te servira pour chercher un appartement, recevoir un ami chez toi ou décrire ton logement. En chinois, beaucoup de noms de pièces sont composés de deux caractères décrivant la fonction de la pièce, suivis de 室 (shì, pièce) ou 房 (fáng, chambre).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit58: CourseUnit = {
           romanization: "kètīng, chúfáng, yùshì",
           translation: "Salon, cuisine, salle de bain",
           content:
-            "客廳 (kètīng) se décompose en 客 (invité) + 廳 (salle) — littéralement « la salle des invités ». 廚房 (chúfáng) vient de 廚 (cuisiner) + 房 (pièce). 浴室 (yùshì) est 浴 (se baigner) + 室 (pièce). Comprendre ces compositions aide à mémoriser le vocabulaire et à deviner le sens de nouveaux mots.",
+            "客廳 (kètīng) se décompose en 客 (invité) + 廳 (salle), littéralement « la salle des invités ». 廚房 (chúfáng) vient de 廚 (cuisiner) + 房 (pièce). 浴室 (yùshì) est 浴 (se baigner) + 室 (pièce). Comprendre ces compositions aide à mémoriser le vocabulaire et à deviner le sens de nouveaux mots.",
         },
         {
           type: "example",
@@ -42,12 +42,12 @@ export const unit58: CourseUnit = {
           romanization: "wǒ jiā yǒu sān ge fángjiān.",
           translation: "Ma maison a trois chambres.",
           content:
-            "家 (jiā) signifie à la fois « maison » et « famille » — un bel exemple de la culture chinoise où le lieu et les gens qui y vivent sont indissociables. Pour compter les pièces, on utilise le classificateur 個 (ge). À Taïwan, les annonces immobilières décrivent les appartements avec la formule X房Y廳 (X chambres, Y salons), par exemple 兩房一廳 (deux chambres, un salon).",
+            "家 (jiā) signifie à la fois « maison » et « famille », un bel exemple de la culture chinoise où le lieu et les gens qui y vivent sont indissociables. Pour compter les pièces, on utilise le classificateur 個 (ge). À Taïwan, les annonces immobilières décrivent les appartements avec la formule X房Y廳 (X chambres, Y salons), par exemple 兩房一廳 (deux chambres, un salon).",
         },
         {
           type: "tip",
           content:
-            "Les mots 門 (mén, porte) et 窗戶 (chuānghù, fenêtre) sont indispensables pour décrire une pièce. En chinois, on dit 開門 (ouvrir la porte) et 關門 (fermer la porte). À Taïwan, tu entendras souvent 請關門 (veuillez fermer la porte) dans les magasins climatisés — la climatisation est précieuse quand il fait 35°C dehors !",
+            "Les mots 門 (mén, porte) et 窗戶 (chuānghù, fenêtre) servent à décrire une pièce. En chinois, on dit 開門 (ouvrir la porte) et 關門 (fermer la porte). À Taïwan, tu entendras souvent 請關門 (veuillez fermer la porte) dans les magasins climatisés : la climatisation est précieuse quand il fait 35°C dehors.",
         },
       ],
     },
@@ -58,7 +58,7 @@ export const unit58: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour dire où se trouve quelque chose, on utilise la structure : sujet + 在 (zài) + lieu. Le verbe 在 signifie « être à / se trouver à ». On peut préciser la position avec des mots de localisation : 裡面 (lǐmiàn, à l'intérieur), 外面 (wàimiàn, à l'extérieur), 上面 (shàngmiàn, au-dessus/sur), 下面 (xiàmiàn, en dessous/sous). Ces mots se placent APRÈS le nom du lieu.",
+            "Pour dire où se trouve quelque chose, on utilise la structure : sujet + 在 (zài) + lieu. Le verbe 在 signifie « être à / se trouver à ». On peut préciser la position avec des mots de localisation : 裡面 (lǐmiàn, à l'intérieur), 外面 (wàimiàn, à l'extérieur), 上面 (shàngmiàn, au-dessus/sur), 下面 (xiàmiàn, en dessous/sous). Ces mots se placent **après** le nom du lieu.",
         },
         {
           type: "example",
@@ -74,7 +74,7 @@ export const unit58: CourseUnit = {
           romanization: "diànshì zài kètīng lǐmiàn.",
           translation: "La télévision est dans le salon.",
           content:
-            "裡面 (lǐmiàn) indique « à l'intérieur de ». On peut aussi utiliser 裡 tout seul : 客廳裡. Pour une pièce fermée, 裡面 est naturel. À Taïwan, le salon est souvent le centre de la vie familiale — c'est là qu'on regarde la télé, qu'on discute et qu'on reçoit les invités.",
+            "裡面 (lǐmiàn) indique « à l'intérieur de ». On peut aussi utiliser 裡 tout seul : 客廳裡. Pour une pièce fermée, 裡面 est naturel. À Taïwan, le salon est souvent le centre de la vie familiale : c'est là qu'on regarde la télé, qu'on discute et qu'on reçoit les invités.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit58: CourseUnit = {
           romanization: "xiézi zài mén wàimiàn.",
           translation: "Les chaussures sont à l'extérieur de la porte.",
           content:
-            "外面 (wàimiàn) signifie « à l'extérieur ». Au Taïwan, il est courant de retirer ses chaussures avant d'entrer dans une maison. On les laisse souvent devant la porte, d'où cette phrase très courante. Si tu es invité chez quelqu'un, observe si des chaussures sont alignées à l'entrée — c'est le signal qu'il faut enlever les tiennes !",
+            "外面 (wàimiàn) signifie « à l'extérieur ». À Taïwan, il est courant de retirer ses chaussures avant d'entrer dans une maison. On les laisse souvent devant la porte, d'où cette phrase très courante. Si tu es invité chez quelqu'un, observe si des chaussures sont alignées à l'entrée : c'est le signal qu'il faut enlever les tiennes.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit58: CourseUnit = {
           romanization: "shū zài zhuōzi xiàmiàn.",
           translation: "Le livre est sous la table.",
           content:
-            "下面 (xiàmiàn) signifie « en dessous ». Comme les autres mots de position, il se place après le nom de référence. On peut demander « Où est... ? » avec 在哪裡 (zài nǎlǐ) : 書在哪裡？(Où est le livre ?) — 在桌子下面 (Sous la table).",
+            "下面 (xiàmiàn) signifie « en dessous ». Comme les autres mots de position, il se place après le nom de référence. On peut demander « Où est... ? » avec 在哪裡 (zài nǎlǐ) : 書在哪裡？(Où est le livre ?). 在桌子下面 (Sous la table).",
         },
         {
           type: "comparison",
@@ -100,7 +100,7 @@ export const unit58: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour demander où se trouve quelque chose, utilise : [objet] + 在哪裡？Par exemple : 浴室在哪裡？(Où est la salle de bain ?) C'est une question extrêmement utile quand tu es chez quelqu'un ou dans un lieu public à Taïwan. La réponse suivra la structure 在 + lieu + position.",
+            "Pour demander où se trouve quelque chose, utilise : [objet] + 在哪裡？Par exemple : 浴室在哪裡？(Où est la salle de bain ?) C'est une question utile quand tu es chez quelqu'un ou dans un lieu public à Taïwan. La réponse suivra la structure 在 + lieu + position.",
         },
       ],
     },
@@ -119,7 +119,7 @@ export const unit58: CourseUnit = {
           romanization: "wǒ zhù zài wǔ lóu.",
           translation: "J'habite au cinquième étage.",
           content:
-            "樓 (lóu) signifie « étage » ou « immeuble ». Pour dire l'étage, on met le numéro devant : 一樓 (1er étage), 二樓 (2e étage), etc. Attention : à Taïwan, le rez-de-chaussée est le 一樓 (premier étage), comme aux États-Unis. Beaucoup d'immeubles n'ont pas de 4e étage (四樓) car le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ) — on passe directement du 3e au 5e !",
+            "樓 (lóu) signifie « étage » ou « immeuble ». Pour dire l'étage, on met le numéro devant : 一樓 (1er étage), 二樓 (2e étage), etc. Attention : à Taïwan, le rez-de-chaussée est le 一樓 (premier étage), comme aux États-Unis. Beaucoup d'immeubles n'ont pas de 4e étage (四樓) car le chiffre 4 (四, sì) se prononce comme « mort » (死, sǐ). On passe directement du 3e au 5e.",
         },
         {
           type: "example",
@@ -132,12 +132,12 @@ export const unit58: CourseUnit = {
         {
           type: "text",
           content:
-            "Un trait distinctif des maisons taïwanaises : on enlève toujours ses chaussures à l'entrée. La plupart des foyers ont des pantoufles (拖鞋, tuōxié) pour les invités. La cuisine est souvent petite car beaucoup de Taïwanais mangent à l'extérieur ou achètent des plats à emporter. Le balcon (陽台, yángtái) sert souvent à faire sécher le linge — les sèche-linge sont rares à Taïwan.",
+            "Un trait distinctif des maisons taïwanaises : on enlève toujours ses chaussures à l'entrée. La plupart des foyers ont des pantoufles (拖鞋, tuōxié) pour les invités. La cuisine est souvent petite car beaucoup de Taïwanais mangent à l'extérieur ou achètent des plats à emporter. Le balcon (陽台, yángtái) sert souvent à faire sécher le linge : les sèche-linge sont rares à Taïwan.",
         },
         {
           type: "tip",
           content:
-            "Si tu cherches un appartement à Taïwan, les sites les plus populaires sont 591房屋交易 et 好房網. Les loyers se disent en 月租 (yuèzū, loyer mensuel). À Taipei, un studio coûte environ 8 000 à 15 000 NT$ par mois. En dehors de Taipei, les prix sont nettement plus bas. Le vocabulaire de cette unité te sera très utile pour comprendre les annonces !",
+            "Si tu cherches un appartement à Taïwan, les sites les plus populaires sont 591房屋交易 et 好房網. Les loyers se disent en 月租 (yuèzū, loyer mensuel). À Taipei, un studio coûte environ 8 000 à 15 000 NT$ par mois. En dehors de Taipei, les prix sont nettement plus bas. Le vocabulaire de cette unité te servira à lire les annonces.",
         },
       ],
     },
@@ -205,10 +205,10 @@ export const unit58: CourseUnit = {
   },
 
   keyPoints: [
-    "Les pièces de la maison : 客廳 (salon), 廚房 (cuisine), 浴室 (salle de bain), 臥室 (chambre)",
-    "Structure de localisation : sujet + 在 + lieu + position (裡面/外面/上面/下面)",
-    "On enlève ses chaussures à l'entrée dans les foyers taïwanais",
-    "Les appartements à Taïwan sont décrits par le nombre de chambres : 兩房一廳 = deux chambres un salon",
+    "Les pièces de la maison : 客廳 (salon), 廚房 (cuisine), 浴室 (salle de bain), 臥室 (chambre).",
+    "Structure de localisation : sujet + 在 + lieu + position (裡面/外面/上面/下面).",
+    "On enlève ses chaussures à l'entrée dans les foyers taïwanais.",
+    "Les appartements à Taïwan sont décrits par le nombre de chambres : 兩房一廳 = deux chambres un salon.",
   ],
 
   vocabulary: [
@@ -216,7 +216,7 @@ export const unit58: CourseUnit = {
       term: "家",
       romanization: "jiā",
       reading: "ㄐㄧㄚ",
-      french: "Maison / Famille",
+      french: "Maison, famille",
       english: "Home / Family",
       example: {
         sentence: "我家在台北。",
@@ -228,7 +228,7 @@ export const unit58: CourseUnit = {
       term: "房間",
       romanization: "fángjiān",
       reading: "ㄈㄤˊ ㄐㄧㄢ",
-      french: "Chambre / Pièce",
+      french: "Chambre, pièce",
       english: "Room",
       example: {
         sentence: "這個房間很大。",
@@ -372,7 +372,7 @@ export const unit58: CourseUnit = {
       term: "燈",
       romanization: "dēng",
       reading: "ㄉㄥ",
-      french: "Lampe / Lumière",
+      french: "Lampe, lumière",
       english: "Lamp / Light",
       example: {
         sentence: "請開燈。",
@@ -400,12 +400,12 @@ export const unit58: CourseUnit = {
       type: "comprehension",
       question:
         "Comment dit-on « salon » en chinois, et quelle est la signification littérale ?",
-      correctAnswer: "客廳 — littéralement « salle des invités »",
+      correctAnswer: "客廳 : littéralement « salle des invités »",
       options: [
-        "客廳 — littéralement « salle des invités »",
-        "房間 — littéralement « pièce de la maison »",
-        "臥室 — littéralement « salle de repos »",
-        "廚房 — littéralement « salle de cuisine »",
+        "客廳 : littéralement « salle des invités »",
+        "房間 : littéralement « pièce de la maison »",
+        "臥室 : littéralement « salle de repos »",
+        "廚房 : littéralement « salle de cuisine »",
       ],
     },
     {

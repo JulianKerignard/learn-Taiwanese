@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit37: CourseUnit = {
   id: "unit-37",
   number: 37,
-  title: "Lecture guidée 2 : menus et annonces",
+  title: "Lire un menu, un horaire, un reçu",
   titleNative: "閱讀練習二：菜單與公告",
   chapter: 6,
   description:
-    "Lecture de documents réels de la vie à Taïwan : menus de restaurant, annonces immobilières, horaires de train et reçus de supérette.",
+    "Des documents de la vie à Taïwan : un menu de restaurant, une annonce de logement, un horaire de train et un reçu de supérette.",
   icon: "菜",
 
   sections: [
@@ -34,7 +34,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Dans les petits restaurants, tu coches ta commande sur un bon de papier (點菜單). Pas besoin de parler, il suffit de savoir lire le menu !",
+            "Dans les petits restaurants, tu coches ta commande sur un bon de papier (點菜單). Pas besoin de parler, il suffit de savoir lire le menu.",
         },
       ],
     },
@@ -54,7 +54,7 @@ export const unit37: CourseUnit = {
           romanization:
             "zhěng céng zhùjiā chūzū\n\ndìdiǎn: Xīnběi shì Bǎnqiáo qū\njiéyùn Bǎnqiáo zhàn bùxíng bā fēnzhōng\nyuè zū: yíwàn wǔqiān yuán\nèrshíwǔ píng / liǎng fáng yì tīng yí wèi\n\nshèbèi: lěngqì liǎng tái, xǐyījī, bīngxiāng, rèshuǐqì\nyājīn: liǎng ge yuè\nzuì duǎn zūqī: yì nián\n\nbù kě yǎng chǒngwù\nbù kě chōuyān\nkě kāihuǒ\n\nkàn fáng qǐng jiā LINE: board_house",
           translation:
-            "Appartement entier à louer\n\n📍 Quartier Banqiao, Nouveau Taipei\n🚇 8 minutes à pied du métro Banqiao\n💰 Loyer mensuel : 15 000 NT$\n📐 25 ping / 2 chambres, 1 salon, 1 salle de bain\n\nÉquipements : 2 climatiseurs, machine à laver, réfrigérateur, chauffe-eau\nCaution : 2 mois\nDurée minimum : 1 an\n\n❌ Pas d'animaux\n❌ Pas de tabac\n✅ Cuisine autorisée\n\nPour visiter, ajoutez LINE : board_house",
+            "Appartement entier à louer\n\n📍 Quartier Banqiao, Nouveau Taipei\n🚇 8 minutes à pied du métro Banqiao\n💰 Loyer mensuel : 15 000 NT$\n📐 25 ping, 2 chambres, 1 salon, 1 salle de bain\n\nÉquipements : 2 climatiseurs, machine à laver, réfrigérateur, chauffe-eau\nCaution : 2 mois\nDurée minimum : 1 an\n\n❌ Pas d'animaux\n❌ Pas de tabac\n✅ Cuisine autorisée\n\nPour visiter, ajoutez LINE : board_house",
           content:
             "2房1廳1衛 = 2 chambres, 1 salon, 1 salle de bain. C'est le format standard des annonces. 開伙 = cuisiner (littéralement « allumer le feu »). 押金 deux mois est le standard à Taïwan.",
         },
@@ -88,7 +88,7 @@ export const unit37: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention au système de réduction taïwanais : 折 (zhé) indique le pourcentage du prix PAYÉ, pas la réduction. 65折 = tu paies 65% du prix. C'est l'inverse du « -35% » français.",
+            "Attention au système de réduction taïwanais : 折 (zhé) indique le pourcentage du prix payé, pas la réduction. 65折 = tu paies 65% du prix. C'est l'inverse du « -35% » français.",
         },
       ],
     },
@@ -99,7 +99,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Les reçus de 7-Eleven (統一超商) et autres supérettes sont partout à Taïwan. Le reçu fait aussi office de billet de loterie (統一發票) — garde-les !",
+            "Les reçus de 7-Eleven (統一超商) et autres supérettes sont partout à Taïwan. Le reçu fait aussi office de billet de loterie (統一發票) : garde-le.",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit37: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ne jette JAMAIS tes reçus à Taïwan ! La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (~280 000€).",
+            "Ne jette jamais tes reçus à Taïwan. La 統一發票 (facture unifiée) est un billet de loterie. Le tirage a lieu tous les 2 mois. Le premier prix est de 10 millions NT$ (~280 000€).",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const unit37: CourseUnit = {
   keyPoints: [
     "Menus : 類 (catégorie), 飯類/麵類/飲料 (riz/nouilles/boissons), 加 (ajouter un supplément). Les prix sont toujours en 元 (NT$).",
     "Annonces 591 : format X房X廳X衛, 押金 (caution), 租期 (durée du bail), 可/不可 (autorisé/interdit). 坪 ≈ 3,3 m².",
-    "Documents pratiques : 車次 (n° de train), 出發/到達 (départ/arrivée), 折 = % du prix payé (pas la réduction !), 悠遊卡 (EasyCard), 統一發票 (facture-loterie).",
+    "Documents pratiques : 車次 (n° de train), 出發/到達 (départ/arrivée), 折 = % du prix payé (pas la réduction), 悠遊卡 (EasyCard), 統一發票 (facture-loterie).",
   ],
 
   vocabulary: [
@@ -144,7 +144,7 @@ export const unit37: CourseUnit = {
       term: "飯類",
       romanization: "fàn lèi",
       reading: "ㄈㄢˋ ㄌㄟˋ",
-      french: "Catégorie riz / plats de riz",
+      french: "Plats de riz",
       english: "Rice dishes (category)",
       example: {
         sentence: "飯類有滷肉飯和雞腿飯。",
@@ -182,7 +182,7 @@ export const unit37: CourseUnit = {
       term: "加",
       romanization: "jiā",
       reading: "ㄐㄧㄚ",
-      french: "Ajouter / supplément",
+      french: "Ajouter, supplément",
       english: "To add / extra",
       example: {
         sentence: "我要加一顆滷蛋。",
@@ -194,7 +194,7 @@ export const unit37: CourseUnit = {
       term: "時刻表",
       romanization: "shíkèbiǎo",
       reading: "ㄕˊ ㄎㄜˋ ㄅㄧㄠˇ",
-      french: "Horaire (de train/bus)",
+      french: "Horaire (de train, de bus)",
       english: "Timetable / schedule",
       example: {
         sentence: "高鐵時刻表在網站上可以查。",

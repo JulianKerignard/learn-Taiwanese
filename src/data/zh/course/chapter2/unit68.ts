@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit68: CourseUnit = {
   id: "unit-68",
   number: 68,
-  title: "Pratique : dialogues de survie",
+  title: "Au restaurant, dans la rue, au téléphone",
   titleNative: "生存對話練習",
   chapter: 2,
   description:
-    "Entraîne-toi à survivre en taïwanais dans trois situations incontournables : commander au restaurant, te débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
+    "Trois situations à jouer : commander au restaurant, te débrouiller dans la rue, passer un coup de fil. Pas de nouvelle grammaire.",
   icon: "話",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit68: CourseUnit = {
           romanization: "qǐngwèn, nǐmen yǒu càidān ma?",
           translation: "Excusez-moi, vous avez un menu ?",
           content:
-            "菜單 (càidān) = menu. Dans les petits restos taïwanais, le menu est souvent affiché au mur ou sur un bout de papier à cocher.",
+            "菜單 (càidān) = menu. Dans les petits restaurants taïwanais, le menu est souvent affiché au mur ou sur un bout de papier à cocher.",
         },
         {
           type: "text",
@@ -39,7 +39,7 @@ export const unit68: CourseUnit = {
           romanization: "wǒ yào yí ge chǎofàn hé yì wǎn tāng.",
           translation: "Je voudrais un riz sauté et un bol de soupe.",
           content:
-            "炒飯 (chǎofàn) = riz sauté. 湯 (tāng) = soupe. 和 (hé) = et. Dans les petits restos, on dit souvent 我要... pour commander.",
+            "炒飯 (chǎofàn) = riz sauté. 湯 (tāng) = soupe. 和 (hé) = et. Dans les petits restaurants, on dit souvent 我要... pour commander.",
         },
         {
           type: "text",
@@ -52,7 +52,7 @@ export const unit68: CourseUnit = {
           romanization: "wǒ chī sù, zhège yǒu ròu ma?",
           translation: "Je suis végétarien, est-ce que ça contient de la viande ?",
           content:
-            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taïwan est très accueillant pour les végétariens — cherche le signe 素食 (sùshí).",
+            "吃素 (chī sù) = être végétarien / manger végétarien. 肉 (ròu) = viande. Taïwan est très accueillant pour les végétariens. Cherche le signe 素食 (sùshí).",
         },
         {
           type: "text",
@@ -65,7 +65,7 @@ export const unit68: CourseUnit = {
           romanization: "mǎidān, xièxie.",
           translation: "L'addition, merci.",
           content:
-            "買單 (mǎidān) = demander l'addition / payer. Variante courante à Taïwan : 結帳 (jiézhàng). Dans les petits restos, on paie souvent directement au comptoir.",
+            "買單 (mǎidān) = demander l'addition / payer. Variante courante à Taïwan : 結帳 (jiézhàng). Dans les petits restaurants, on paie souvent directement au comptoir.",
         },
       ],
     },
@@ -94,7 +94,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Tu décides de prendre un taxi. Tu montes et indique ta destination.",
+            "Situation B : Tu décides de prendre un taxi. Tu montes et tu indiques ta destination.",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit68: CourseUnit = {
           romanization: "zhège mángguǒ zěnme mài?",
           translation: "Comment sont vendues ces mangues ?",
           content:
-            "怎麼賣 (zěnme mài) = comment est-ce vendu ? (au poids, à la pièce...). 芒果 (mángguǒ) = mangue. Les mangues de Taïwan sont célèbres — surtout en été !",
+            "怎麼賣 (zěnme mài) = comment est-ce vendu ? (au poids, à la pièce...). 芒果 (mángguǒ) = mangue. Les mangues de Taïwan sont célèbres, surtout en été.",
         },
       ],
     },
@@ -126,7 +126,7 @@ export const unit68: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 3 : Tu dois passer des appels téléphoniques — réserver une table au restaurant, appeler un ami taïwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
+            "Scénario 3 : Tu dois passer des appels téléphoniques, réserver une table au restaurant, appeler un ami taïwanais, et laisser un message vocal. Le téléphone est plus difficile que le face-à-face : pas de gestes, pas de contexte visuel.",
         },
         {
           type: "text",
@@ -175,7 +175,7 @@ export const unit68: CourseUnit = {
     "Au restaurant : 我要... (pour commander), 吃素 (végétarien), 這個有肉嗎？(ça contient de la viande ?), 買單 / 結帳 (l'addition).",
     "Dans la rue : 怎麼走？(comment y aller ?), 我要去... (je veux aller à...), 怎麼賣？(comment c'est vendu ?).",
     "Au téléphone : 喂 (allô), 我想訂位 (réserver), 好不好？(d'accord ?), 回我電話 (rappelle-moi).",
-    "Stratégie de survie : même avec un vocabulaire limité, les formules 我要... (je veux), 可以...嗎？(est-ce possible ?), 請問... (excusez-moi) et 怎麼... (comment) couvrent 80 % des situations courantes.",
+    "Même avec peu de vocabulaire, les formules 我要... (je veux), 可以...嗎？(est-ce possible ?), 請問... (excusez-moi) et 怎麼... (comment) couvrent 80 % des situations courantes.",
   ],
 
   vocabulary: [],

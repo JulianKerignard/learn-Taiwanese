@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit80: CourseUnit = {
   id: "unit-80",
   number: 80,
-  title: "Les médias et divertissement",
+  title: "Les médias et les divertissements",
   titleNative: "媒體與娛樂",
   chapter: 4,
   description:
-    "Films, séries, musique et réseaux sociaux à Taïwan. Découvre l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taïwanais, et apprends à recommander un film ou parler de tes goûts.",
+    "Films, séries, musique et réseaux sociaux à Taïwan : le KTV, les 網紅 (influenceurs), le forum PTT. Et comment recommander un film ou parler de tes goûts.",
   icon: "影",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "Le divertissement fait partie intégrante de la vie taïwanaise. Les Taïwanais adorent les 電影 (diànyǐng, films), les 電視劇 (diànshìjù, séries télévisées) et surtout le KTV — le karaoke en cabine privée, véritable institution nationale ! Les genres populaires : 喜劇 (xǐjù, comédie), 動作片 (dòngzuò piàn, film d'action), 愛情片 (àiqíng piàn, film romantique) et les dramas taïwanais (台劇, táijù).",
+            "Les Taïwanais adorent les 電影 (diànyǐng, films), les 電視劇 (diànshìjù, séries télévisées) et surtout le KTV, le karaoke en cabine privée. Les genres populaires : 喜劇 (xǐjù, comédie), 動作片 (dòngzuò piàn, film d'action), 愛情片 (àiqíng piàn, film romantique) et les dramas taïwanais (台劇, táijù).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit80: CourseUnit = {
           romanization: "wǒmen qù chàng KTV ba!",
           translation: "Allons chanter au KTV !",
           content:
-            "唱 (chàng) = chanter. Le KTV (karaoke TV) est un loisir très populaire à Taïwan — on chante en cabine privée avec des amis.",
+            "唱 (chàng) = chanter. Le KTV (karaoke TV) est un loisir très populaire à Taïwan : on chante en cabine privée avec des amis.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit80: CourseUnit = {
         {
           type: "tip",
           content:
-            "La mandopop (華語流行音樂) est née à Taïwan ! Des artistes comme 周杰倫 (Jay Chou), 五月天 (Mayday) et 蔡依林 (Jolin Tsai) sont des icônes dans tout le monde sinophone. Le KTV est LA sortie entre amis — il y a des chaînes comme 錢櫃 et 好樂迪 partout.",
+            "La mandopop (華語流行音樂) est née à Taïwan. Des artistes comme 周杰倫 (Jay Chou), 五月天 (Mayday) et 蔡依林 (Jolin Tsai) sont des icônes dans tout le monde sinophone. Le KTV est la sortie entre amis : il y a des chaînes comme 錢櫃 et 好樂迪 partout.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taïwanais sont très connectés. Les plateformes les plus populaires : YouTube台灣 (la plus utilisée pour les vidéos), Instagram (photos et stories), Facebook (encore très populaire chez les 30+), et LINE (messagerie n°1). Particularité : Twitter/X est quasi absent à Taïwan, remplacé par Threads (Meta). Les jeunes utilisent aussi Dcard (forum étudiants) et TikTok (抖音).",
+            "Les Taïwanais sont très connectés. Les plateformes les plus populaires : YouTube台灣 (la plus utilisée pour les vidéos), Instagram (photos et stories), Facebook (encore très populaire chez les 30+), et LINE (pour les messages). Particularité : Twitter/X est quasi absent à Taïwan, remplacé par Threads (Meta). Les jeunes utilisent aussi Dcard (forum étudiants) et TikTok (抖音).",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "PTT (批踢踢) est le plus grand forum en ligne de Taïwan, comparable à Reddit. Créé en 1995 à l'Université Nationale de Taïwan, il est encore extrêmement actif. Les discussions sur PTT influencent l'opinion publique, les tendances et même la politique. Les Taïwanais disent souvent « PTT上說... » (sur PTT ils disent...) comme source d'information.",
+            "PTT (批踢踢) est le plus grand forum en ligne de Taïwan, comparable à Reddit. Créé en 1995 à l'Université Nationale de Taïwan, il est encore très actif. Les discussions sur PTT influencent l'opinion publique, les tendances et même la politique. Les Taïwanais disent souvent « PTT上說... » (sur PTT ils disent...) comme source d'information.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit80: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les 網紅 (influenceurs) taïwanais sont souvent des YouTubers qui font des reviews de restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taïwanais est un excellent moyen de pratiquer ton chinois !",
+            "Les 網紅 (influenceurs) taïwanais sont souvent des YouTubers qui testent des restaurants, des vlogs de voyage ou du contenu humoristique. Les plus connus ont des millions d'abonnés. Suivre des YouTubers taïwanais est un excellent moyen de pratiquer ton chinois.",
         },
       ],
     },
@@ -127,7 +127,7 @@ export const unit80: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir recommander un film, parler de ses goûts musicaux ou demander ce que quelqu'un regarde sont des compétences sociales essentielles. Voici les phrases les plus utiles pour parler de divertissement en mandarin.",
+            "Voici les phrases les plus utiles pour recommander un film, parler de tes goûts musicaux ou demander ce que quelqu'un regarde.",
         },
         {
           type: "example",
@@ -172,7 +172,7 @@ export const unit80: CourseUnit = {
         {
           type: "comparison",
           content:
-            "好看 vs 好聽 : 好看 (hǎokàn) = agréable à REGARDER (films, séries, personnes). 好聽 (hǎotīng) = agréable à ÉCOUTER (musique, chansons, voix). Les deux suivent le pattern 好 + verbe = agréable à [action].",
+            "好看 vs 好聽 : 好看 (hǎokàn) = agréable à regarder (films, séries, personnes). 好聽 (hǎotīng) = agréable à écouter (musique, chansons, voix). Les deux suivent la structure 好 + verbe = agréable à [action].",
         },
       ],
     },
@@ -226,10 +226,10 @@ export const unit80: CourseUnit = {
 
   keyPoints: [
     "電影 = film, 音樂 = musique, 歌 = chanson, 節目 = émission. 追劇 = suivre une série.",
-    "好看 = agréable à regarder, 好聽 = agréable à écouter. Pattern : 好 + verbe.",
+    "好看 = agréable à regarder, 好聽 = agréable à écouter. Structure : 好 + verbe.",
     "Les réseaux sociaux à Taïwan : YouTube, Instagram, LINE, Facebook, PTT, Dcard. Pas de Twitter/X.",
     "網紅 = influenceur internet. 訂閱 = s'abonner. 頻道 = chaîne.",
-    "KTV (karaoke en cabine privée) est LE loisir social par excellence à Taïwan.",
+    "Le KTV (karaoké en cabine privée) est un loisir très courant à Taïwan.",
   ],
 
   vocabulary: [
@@ -369,7 +369,7 @@ export const unit80: CourseUnit = {
       term: "追劇",
       romanization: "zhuījù",
       reading: "ㄓㄨㄟ ㄐㄩˋ",
-      french: "Suivre une série, binge-watcher",
+      french: "Suivre une série, enchaîner les épisodes",
       english: "To binge-watch a drama",
       example: {
         sentence: "我最近在追劇。",
@@ -436,8 +436,8 @@ export const unit80: CourseUnit = {
       options: ["追", "看", "聽", "推薦"],
       optionsHint: ["zhuī", "kàn", "tīng", "tuījiàn"],
       optionsReading: ["ㄓㄨㄟ", "ㄎㄢˋ", "ㄊㄧㄥ", "ㄊㄨㄟ ㄐㄧㄢˋ"],
-      hint: "Le verbe qui signifie « suivre/poursuivre » une série épisode par épisode.",
-      hintReading: "Le verbe qui signifie « suivre/poursuivre » une série épisode par épisode.",
+      hint: "Le verbe qui signifie « suivre, poursuivre » une série épisode par épisode.",
+      hintReading: "Le verbe qui signifie « suivre, poursuivre » une série épisode par épisode.",
     },
     {
       id: "unit-80-ex3",

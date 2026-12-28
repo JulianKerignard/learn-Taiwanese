@@ -7,7 +7,7 @@ export const unit36: CourseUnit = {
   titleNative: "意見をやわらかく述べる",
   chapter: 6,
   description:
-    "Le japonais gradue finement la distance entre l'affirmation et la suggestion. Placer son avis au bon niveau de prudence, concéder avant d'objecter, et surtout reconnaître les trois formules qui veulent dire non.",
+    "Le japonais gradue finement la distance entre l'affirmation et la suggestion. Donner son avis avec la prudence qui convient, concéder avant d'objecter, et surtout reconnaître les trois formules qui veulent dire non.",
   icon: "思",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "Une phrase japonaise qui se termine par un simple です affirme un fait. Terminer par と思います déplace l'énoncé du côté du jugement personnel, et c'est le réflexe par défaut dès qu'on sort du factuel. La construction est mécanique : forme neutre + と + 思います. Attention au point qui fait trébucher tout le monde — un nom ou un adjectif en な doit reprendre son だ devant と : 便利だと思います, jamais 「便利と思います」. Les verbes et les adjectifs en い, eux, s'attachent tels quels.",
+            "Une phrase japonaise qui se termine par un simple です affirme un fait. Terminer par と思います déplace l'énoncé du côté du jugement personnel, et c'est le réflexe par défaut dès qu'on sort du factuel. La construction est mécanique : forme neutre + と + 思います. Attention au point qui fait trébucher tout le monde. Un nom ou un adjectif en な doit reprendre son だ devant と : 便利だと思います, jamais 「便利と思います」. Les verbes et les adjectifs en い, eux, s'attachent tels quels.",
         },
         {
           type: "example",
@@ -34,12 +34,12 @@ export const unit36: CourseUnit = {
           romanization: "Tanaka-san wa hantai da to omotte imasu.",
           translation: "M. Tanaka, lui, y est opposé.",
           content:
-            "Point de grammaire strict : 思います ne décrit que ta propre pensée à l'instant où tu parles. Pour la pensée d'un tiers, il faut la forme progressive 思っています, qui présente l'opinion comme un état durable observable de l'extérieur. 「田中さんは反対だと思います」 signifierait « je pense que Tanaka est contre » — ce qui n'est pas la même information.",
+            "Point de grammaire strict : 思います ne décrit que ta propre pensée à l'instant où tu parles. Pour la pensée d'un tiers, il faut la forme progressive 思っています, qui présente l'opinion comme un état durable observable de l'extérieur. 「田中さんは反対だと思います」 signifierait « je pense que Tanaka est contre », ce qui n'est pas la même information.",
         },
         {
           type: "warning",
           content:
-            "La négation se porte sur le contenu, pas sur le verbe 思う. Dis いい考えではないと思います (« je pense que ce n'est pas une bonne idée ») et non 「いい考えだと思いません」, qui est formellement analysable mais que personne n'emploie. Le français fait l'inverse — « je ne pense pas que » — et le calque s'entend immédiatement.",
+            "La négation se porte sur le contenu, pas sur le verbe 思う. Dis いい考えではないと思います (« je pense que ce n'est pas une bonne idée ») et non 「いい考えだと思いません」, qui est formellement analysable mais que personne n'emploie. Le français fait l'inverse (« je ne pense pas que »), et le calque s'entend immédiatement.",
         },
         {
           type: "text",
@@ -68,7 +68,7 @@ export const unit36: CourseUnit = {
           romanization: "ashita wa ame kamoshiremasen.",
           translation: "Il se peut qu'il pleuve demain.",
           content:
-            "かもしれません s'attache à la forme neutre, mais un nom ou un adjectif en な s'y accroche sans だ : 雨かもしれません、便利かもしれません. C'est l'exact opposé de と思います, qui exige le だ — deux structures voisines, deux règles contraires, et une confusion très fréquente.",
+            "かもしれません s'attache à la forme neutre, mais un nom ou un adjectif en な s'y accroche sans だ : 雨かもしれません、便利かもしれません. C'est l'exact opposé de と思います, qui exige le だ : deux structures voisines, deux règles contraires, et une confusion très fréquente.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit36: CourseUnit = {
           romanization: "mou sukoshi jikan ga hitsuyou na no de wa nai deshou ka.",
           translation: "Ne faudrait-il pas un peu plus de temps ?",
           content:
-            "La forme reine de la réunion japonaise. Grammaticalement c'est une question, en pratique c'est une affirmation : tu dis qu'il faut plus de temps, mais tu laisses à ton interlocuteur l'espace de conclure lui-même. Un nom ou un adjectif en な prend な devant のではないでしょうか. La version orale allégée est 〜んじゃないですか.",
+            "La forme qu'on entend le plus dans une réunion japonaise. Grammaticalement c'est une question, en pratique c'est une affirmation : tu dis qu'il faut plus de temps, mais tu laisses à ton interlocuteur l'espace de conclure lui-même. Un nom ou un adjectif en な prend な devant のではないでしょうか. La version orale allégée est 〜んじゃないですか.",
         },
         {
           type: "example",
@@ -97,7 +97,7 @@ export const unit36: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne confonds pas 〜わけではない et 〜わけがない. Le premier atténue : « ce n'est pas exactement que… ». Le second affirme une impossibilité et coupe court : 「できるわけがない」 signifie « il n'y a aucune chance que ce soit faisable » — le contraire d'une nuance.",
+            "Ne confonds pas 〜わけではない et 〜わけがない. Le premier atténue : « ce n'est pas exactement que… ». Le second affirme une impossibilité et coupe court : 「できるわけがない」 signifie « il n'y a aucune chance que ce soit faisable », le contraire d'une nuance.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit36: CourseUnit = {
           romanization: "tashika ni kosuto wa sagarimasu. shikashi, hinshitsu ga shinpai desu.",
           translation: "Il est vrai que les coûts baissent. Mais la qualité m'inquiète.",
           content:
-            "確かに ne signifie pas ici « certainement » : c'est une concession, « je vous accorde que ». Le は sur コスト installe précisément le contraste que la deuxième phrase va exploiter — la particule prépare l'objection avant même que しかし n'arrive.",
+            "確かに ne signifie pas ici « certainement » : c'est une concession, « je vous accorde que ». Le は sur コスト installe précisément le contraste que la deuxième phrase va exploiter : la particule prépare l'objection avant même que しかし n'arrive.",
         },
         {
           type: "text",
@@ -129,7 +129,7 @@ export const unit36: CourseUnit = {
           romanization: "kosuto wa sagaru to omou n desu kedo...",
           translation: "Les coûts devraient baisser, pourtant…",
           content:
-            "Le けど laissé en suspens est une technique à part entière : la contradiction est posée, mais la conclusion reste dans la bouche de l'autre. C'est la manière la plus fréquente de maintenir son désaccord sans le formuler, et il faut apprendre à l'entendre autant qu'à le produire.",
+            "Le けど laissé en suspens est une technique : la contradiction est posée, mais la conclusion reste dans la bouche de l'autre. C'est la manière la plus fréquente de maintenir son désaccord sans le formuler, et il faut apprendre à l'entendre autant qu'à le produire.",
         },
         {
           type: "example",
@@ -153,7 +153,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "いいえ existe, mais il ne sert presque jamais à refuser une proposition. Un refus direct met l'autre en position d'avoir eu tort de demander, ce que la conversation japonaise cherche à éviter. À la place circulent des formules dont le sens littéral est positif ou neutre et dont la fonction réelle est le refus. Le francophone doit apprendre à les entendre bien avant de savoir les produire : la faute coûteuse n'est pas de mal refuser, c'est de ne pas comprendre qu'on vient de te refuser.",
+            "いいえ existe, mais il ne sert presque jamais à refuser une proposition. Un refus direct met l'autre en position d'avoir eu tort de demander, ce que la conversation japonaise cherche à éviter. À la place circulent des formules dont le sens littéral est positif ou neutre et dont la fonction réelle est le refus. Le francophone doit apprendre à les entendre bien avant de savoir les produire : mal refuser coûte moins cher que de ne pas comprendre qu'on vient de te refuser.",
         },
         {
           type: "example",
@@ -169,12 +169,12 @@ export const unit36: CourseUnit = {
           romanization: "maemuki ni kentou sasete itadakimasu.",
           translation: "Nous allons examiner cela de manière constructive.",
           content:
-            "Décompose : 検討する à la forme causative 検討させて, plus いただきます, l'humble de もらう. La phrase demande donc la permission d'examiner — elle n'engage à rien et ne comporte aucune échéance. En contexte commercial, elle solde le plus souvent le dossier.",
+            "Décompose : 検討する à la forme causative 検討させて, plus いただきます, l'humble de もらう. La phrase demande donc la permission d'examiner. Elle n'engage à rien et ne comporte aucune échéance. En contexte commercial, elle solde le plus souvent le dossier.",
         },
         {
           type: "text",
           content:
-            "前向きに考えます fonctionne exactement de la même façon. On y ajoute 社内で相談してみます, 検討の上ご連絡いたします, ou encore 考えておきます : toutes ces formules déplacent la décision vers un futur non daté et vers une entité collective. Un accord réel, lui, se reconnaît à sa précision — une date, un nom, une étape suivante. Sans élément concret, considère que la réponse est non.",
+            "前向きに考えます fonctionne exactement de la même façon. On y ajoute 社内で相談してみます, 検討の上ご連絡いたします, ou encore 考えておきます : toutes ces formules déplacent la décision vers un futur non daté et vers une entité collective. Un accord réel, lui, se reconnaît à sa précision : une date, un nom, une étape suivante. Sans élément concret, considère que la réponse est non.",
         },
         {
           type: "warning",
@@ -184,7 +184,7 @@ export const unit36: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour vérifier sans brusquer, demande une chose concrète : いつごろお返事をいただけますでしょうか. Si la réponse reste vague, tu as ta confirmation. Et pour refuser toi-même, la formule sûre est 申し訳ありませんが、今回は見送らせていただきます — un refus clair, dit avec toutes les précautions attendues.",
+            "Pour vérifier sans brusquer, demande une chose concrète : いつごろお返事をいただけますでしょうか. Si la réponse reste vague, tu as ta confirmation. Et pour refuser toi-même, la formule sûre est 申し訳ありませんが、今回は見送らせていただきます : un refus clair, dit avec toutes les précautions attendues.",
         },
       ],
     },
@@ -220,7 +220,7 @@ export const unit36: CourseUnit = {
         native: "コストは下がると思うんですけど…。",
         romanization: "kosuto wa sagaru to omou n desu kedo...",
         french: "Les coûts baisseraient, pourtant…",
-        note: "けど suspendu : Martin maintient son point sans contredire frontalement. Une relance, pas deux — au-delà, la salle se ferme.",
+        note: "けど suspendu : Martin maintient son point sans contredire frontalement. Une relance, pas deux. Au-delà, la salle se ferme.",
       },
       {
         speaker: "部長",
@@ -241,10 +241,10 @@ export const unit36: CourseUnit = {
 
   keyPoints: [
     "〜と思います s'attache à la forme neutre, et un nom ou un adjectif en な reprend だ : 便利だと思います. Pour l'avis d'un tiers, il faut 思っています.",
-    "La négation porte sur le contenu, pas sur 思う : on dit いい考えではないと思います, jamais 「いい考えだと思いません」 — le calque du français « je ne pense pas que ».",
+    "La négation porte sur le contenu, pas sur 思う : on dit いい考えではないと思います, jamais 「いい考えだと思いません」, calque du français « je ne pense pas que ».",
     "L'échelle de prudence descend de かもしれません (possibilité) à 〜気がします (impression) puis 〜のではないでしょうか (avis présenté en question) ; 〜わけではない sert à corriger une conclusion trop forte, et ne se confond pas avec 〜わけがない.",
     "On concède avant d'objecter : 確かに…しかし… entre deux phrases, けれども ou ものの à l'intérieur d'une phrase, et un けど laissé en suspens quand on veut maintenir son point sans le formuler.",
-    "ちょっと難しいですね、検討させていただきます、前向きに考えます sont trois refus. Un accord réel comporte une date, un nom ou une étape suivante ; sans élément concret, la réponse est non — et insister une seconde fois aggrave la situation.",
+    "ちょっと難しいですね、検討させていただきます、前向きに考えます sont trois refus. Un accord réel comporte une date, un nom ou une étape suivante ; sans élément concret, la réponse est non. Insister une seconde fois aggrave la situation.",
   ],
 
   vocabulary: [
@@ -610,7 +610,7 @@ export const unit36: CourseUnit = {
         "Il est impossible que je n'aime pas cela.",
         "Je n'ai pas le droit de ne pas aimer cela.",
       ],
-      hint: "〜わけではない nie une inférence, pas un fait — et ne se confond pas avec 〜わけがない.",
+      hint: "〜わけではない nie une inférence, pas un fait, et ne se confond pas avec 〜わけがない.",
     },
     {
       id: "unit-36-ex8",

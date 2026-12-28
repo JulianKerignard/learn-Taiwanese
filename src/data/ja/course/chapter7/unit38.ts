@@ -7,7 +7,7 @@ export const unit38: CourseUnit = {
   title: "Les auxiliaires d'aspect : ておく、てしまう、てある",
   titleNative: "アスペクトの補助動詞",
   description:
-    "Trois auxiliaires en て qui ne changent pas l'action mais le regard porté sur elle : la préparer, l'achever ou la regretter, en constater le résultat. Et la paire 開いている / 開けてある, qui tombe à tous les examens.",
+    "Trois auxiliaires en て qui ne changent pas l'action mais le regard porté sur elle : la préparer, l'achever ou la regretter, en constater le résultat. Et la paire 開いている / 開けてある, qui tombe souvent aux examens.",
   icon: "済",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Le verbe おく signifie « poser ». Accolé à une forme en て, il perd son sens propre et devient un auxiliaire d'aspect : l'action est faite en vue de plus tard, et son résultat est laissé en place. Deux emplois en découlent, et ils sont plus proches qu'ils n'en ont l'air. Premier emploi : faire par anticipation, en préparation de quelque chose — 予約しておく, 調べておく, 買っておく. Second emploi : laisser tel quel, ne pas défaire ce qui est fait — 窓を開けておく, そのままにしておく.",
+            "Le verbe おく signifie « poser ». Accolé à une forme en て, il perd son sens propre et devient un auxiliaire d'aspect : l'action est faite en vue de plus tard, et son résultat est laissé en place. Deux emplois en découlent, et ils sont plus proches qu'ils n'en ont l'air. Premier emploi : faire par anticipation, en préparation de quelque chose. 予約しておく, 調べておく, 買っておく. Second emploi : laisser tel quel, ne pas défaire ce qui est fait. 窓を開けておく, そのままにしておく.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit38: CourseUnit = {
           romanization: "atsui kara, mado o akete oite kudasai.",
           translation: "Il fait chaud, laissez la fenêtre ouverte.",
           content:
-            "Ici l'action est peut-être déjà faite : ce qu'on demande, c'est de ne pas revenir dessus. 〜ておいてください est d'ailleurs la formule standard des consignes au travail — 電気を消しておいてください, 名前を書いておいてください — parce qu'elle indique à la fois quoi faire et jusqu'à quand cela doit tenir.",
+            "Ici l'action est peut-être déjà faite : ce qu'on demande, c'est de ne pas revenir dessus. 〜ておいてください est d'ailleurs la formule standard des consignes au travail (電気を消しておいてください, 名前を書いておいてください), parce qu'elle indique à la fois quoi faire et jusqu'à quand cela doit tenir.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit38: CourseUnit = {
           romanization: "resutoran wa mou yoyaku shite oita.",
           translation: "J'ai déjà réservé le restaurant.",
           content:
-            "Au passé, 〜ておいた dit « je m'en suis occupé, c'est réglé ». Entre amis, c'est la façon normale d'annoncer qu'on a pris les devants — et cela appelle en retour un ありがとう, là où 予約した serait un simple constat.",
+            "Au passé, 〜ておいた dit « je m'en suis occupé, c'est réglé ». Entre amis, c'est la façon normale d'annoncer qu'on a pris les devants, et cela appelle en retour un ありがとう, là où 予約した serait un simple constat.",
         },
         {
           type: "tip",
@@ -63,7 +63,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "しまう seul signifie « ranger, mettre de côté ». En auxiliaire, il porte l'idée qu'une action est allée jusqu'à son terme et qu'on ne revient pas dessus. De là deux valeurs qui coexistent dans la même forme : l'achèvement complet, et le regret devant l'irréversible. Le japonais ne les distingue pas grammaticalement — c'est le contexte, et lui seul, qui tranche. Un verbe volontaire avec 全部 ou もう penche vers l'achèvement ; un accident, une perte, un oubli penchent vers le regret.",
+            "しまう seul signifie « ranger, mettre de côté ». En auxiliaire, il porte l'idée qu'une action est allée jusqu'à son terme et qu'on ne revient pas dessus. De là deux valeurs qui coexistent dans la même forme : l'achèvement complet, et le regret devant l'irréversible. Le japonais ne les distingue pas grammaticalement. C'est le contexte, et lui seul, qui tranche. Un verbe volontaire avec 全部 ou もう penche vers l'achèvement ; un accident, une perte, un oubli penchent vers le regret.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit38: CourseUnit = {
           romanization: "kinou, sono hon o zenbu yonde shimatta.",
           translation: "Hier, j'ai lu tout le livre d'une traite.",
           content:
-            "Valeur d'achèvement : l'action a été menée à son terme, il ne reste rien à lire. 全部 verrouille la lecture. Sans てしまう, 「全部読んだ」 dit le même fait ; てしまう ajoute la satisfaction de la chose bouclée — ou, selon le ton, la surprise d'y être arrivé si vite.",
+            "Valeur d'achèvement : l'action a été menée à son terme, il ne reste rien à lire. 全部 verrouille la lecture. Sans てしまう, 「全部読んだ」 dit le même fait ; てしまう ajoute la satisfaction de la chose bouclée, ou, selon le ton, la surprise d'y être arrivé si vite.",
         },
         {
           type: "example",
@@ -110,7 +110,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est le point le plus discriminant de l'unité, et il repose sur une distinction que le français ne fait pas. 〜てある se construit sur un verbe transitif et décrit l'état qui résulte d'une action volontaire : quelqu'un a agi, dans un but, et le résultat est là sous tes yeux. L'auteur de l'action n'est pas nommé — il est simplement impliqué. L'objet, lui, se marque par が et non par を : 窓が開けてある.",
+            "C'est le point le plus discriminant de l'unité, et il repose sur une distinction que le français ne fait pas. 〜てある se construit sur un verbe transitif et décrit l'état qui résulte d'une action volontaire : quelqu'un a agi, dans un but, et le résultat est là sous tes yeux. L'auteur de l'action n'est pas nommé, il est simplement impliqué. L'objet, lui, se marque par が et non par を : 窓が開けてある.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit38: CourseUnit = {
           romanization: "mado ga aite iru.",
           translation: "La fenêtre est ouverte.",
           content:
-            "開く est intransitif : la fenêtre s'ouvre toute seule, grammaticalement parlant. 〜ている sur un verbe de changement d'état décrit donc le simple constat — elle est ouverte, point. Le vent, un oubli, une intention : la phrase ne dit rien de la cause et ne suppose aucun auteur.",
+            "開く est intransitif : la fenêtre s'ouvre toute seule, grammaticalement parlant. 〜ている sur un verbe de changement d'état décrit donc le simple constat. Elle est ouverte, point. Le vent, un oubli, une intention : la phrase ne dit rien de la cause et ne suppose aucun auteur.",
         },
         {
           type: "example",
@@ -126,12 +126,12 @@ export const unit38: CourseUnit = {
           romanization: "mado ga akete aru.",
           translation: "La fenêtre a été laissée ouverte.",
           content:
-            "開ける est transitif : quelqu'un a ouvert. Avec てある, la même fenêtre ouverte devient le signe d'une intention — on a aéré la pièce, on attend quelqu'un. C'est exactement la différence entre constater et interpréter, et c'est elle que testent les examens.",
+            "開ける est transitif : quelqu'un a ouvert. Avec てある, la même fenêtre ouverte devient le signe d'une intention. On a aéré la pièce, on attend quelqu'un. C'est exactement la différence entre constater et interpréter, et c'est elle que testent les examens.",
         },
         {
           type: "comparison",
           content:
-            "Les paires transitif / intransitif à maîtriser pour cette construction : 開ける / 開く, 閉める / 閉まる, つける / つく, 消す / 消える, 並べる / 並ぶ, 入れる / 入る. La forme en てある ne prend que la colonne de gauche. 「窓が開いてある」 est agrammatical, et c'est la faute la plus sanctionnée du chapitre.",
+            "Les paires transitif / intransitif à connaître pour cette construction : 開ける / 開く, 閉める / 閉まる, つける / つく, 消す / 消える, 並べる / 並ぶ, 入れる / 入る. La forme en てある ne prend que la colonne de gauche. 「窓が開いてある」 est agrammatical, et c'est la faute la plus sanctionnée du chapitre.",
         },
         {
           type: "example",
@@ -139,7 +139,7 @@ export const unit38: CourseUnit = {
           romanization: "tsukue no ue ni memo ga oite aru.",
           translation: "Un mot est posé sur le bureau.",
           content:
-            "Traduction française plate, mais le japonais dit davantage : ce mot n'est pas tombé là, on l'a posé pour toi. C'est pour cela que てある abonde dans les descriptions de lieux — une chambre d'hôtel, une salle préparée, un bureau que l'on découvre au matin.",
+            "Traduction française plate, mais le japonais dit davantage : ce mot n'est pas tombé là, on l'a posé pour toi. C'est pour cela que てある abonde dans les descriptions de lieux : une chambre d'hôtel, une salle préparée, un bureau que l'on découvre au matin.",
         },
         {
           type: "warning",
@@ -149,7 +149,7 @@ export const unit38: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ておく et てある regardent la même situation depuis deux bouts. 予約しておいた se place du côté de celui qui a agi : je m'en suis chargé. 予約してある se place du côté du résultat : c'est réservé, la question est réglée. D'où le partage des rôles dans une équipe — celui qui a fait le travail dit ておいた, celui qui vérifie demande 〜してある？.",
+            "ておく et てある regardent la même situation depuis deux bouts. 予約しておいた se place du côté de celui qui a agi : je m'en suis chargé. 予約してある se place du côté du résultat : c'est réservé, la question est réglée. D'où le partage des rôles dans une équipe : celui qui a fait le travail dit ておいた, celui qui vérifie demande 〜してある？.",
         },
       ],
     },
@@ -160,7 +160,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Une procédure en deux questions suffit à trancher dans presque tous les cas. Première question : est-ce que je parle de l'action, ou de l'état qu'elle a laissé ? Si c'est l'état, c'est てある (ou ている avec un intransitif). Deuxième question, si c'est bien l'action : est-ce que je la fais en vue de plus tard, ou est-ce que je la mène à son terme ? En vue de plus tard, ておく. Menée à son terme — ou subie, ou regrettée — てしまう.",
+            "Une procédure en deux questions suffit à trancher dans presque tous les cas. Première question : est-ce que je parle de l'action, ou de l'état qu'elle a laissé ? Si c'est l'état, c'est てある (ou ている avec un intransitif). Deuxième question, si c'est bien l'action : est-ce que je la fais en vue de plus tard, ou est-ce que je la mène à son terme ? En vue de plus tard, ておく. Menée à son terme, subie ou regrettée : てしまう.",
         },
         {
           type: "example",
@@ -169,12 +169,12 @@ export const unit38: CourseUnit = {
           translation:
             "Les préparatifs de demain sont faits. J'ai aussi imprimé les documents. Seulement, j'ai oublié d'y écrire mon nom.",
           content:
-            "Les trois auxiliaires dans trois phrases, et chacun à sa place : してある présente un état acquis, しておいた raconte une action d'anticipation, 忘れてしまった marque l'accident irréversible. Remplace-les l'un par l'autre et le passage devient incohérent — c'est le meilleur test de compréhension que tu puisses t'imposer.",
+            "Les trois auxiliaires dans trois phrases, et chacun à sa place : してある présente un état acquis, しておいた raconte une action d'anticipation, 忘れてしまった marque l'accident irréversible. Remplace-les l'un par l'autre et le passage devient incohérent. C'est le meilleur test de compréhension que tu puisses t'imposer.",
         },
         {
           type: "tip",
           content:
-            "Entraînement de reconnaissance : prends cinq phrases avec les formes pleines et prononce-les contractées — 予約しておいた → 予約しといた, 忘れてしまった → 忘れちゃった, 読んでしまった → 読んじゃった. Fais-le à voix haute jusqu'à ce que la contraction se défasse automatiquement à l'écoute. C'est l'obstacle numéro un en conversation réelle.",
+            "Entraînement de reconnaissance : prends cinq phrases avec les formes pleines et prononce-les contractées. 予約しておいた → 予約しといた, 忘れてしまった → 忘れちゃった, 読んでしまった → 読んじゃった. Fais-le à voix haute jusqu'à ce que la contraction se défasse automatiquement à l'écoute. C'est le premier obstacle en conversation réelle.",
         },
         {
           type: "text",
@@ -189,7 +189,7 @@ export const unit38: CourseUnit = {
         {
           type: "tip",
           content:
-            "Là où ces formes se ramassent en quantité : les consignes affichées et les messages de collègues. Regarde les panneaux d'un ryokan ou d'une salle de réunion — 「靴はここに置いてあります」、「エアコンはつけておいてください」 — et tu verras les trois auxiliaires travailler dans leur milieu naturel.",
+            "Là où ces formes se ramassent en quantité : les consignes affichées et les messages de collègues. Regarde les panneaux d'un ryokan ou d'une salle de réunion (「靴はここに置いてあります」、「エアコンはつけておいてください」), et tu verras les trois auxiliaires travailler dans leur milieu naturel.",
         },
       ],
     },
@@ -244,7 +244,7 @@ export const unit38: CourseUnit = {
         speaker: "先輩",
         native: "いや、窓はもう開けてある。朝、誰かが開けてくれたみたいだ。",
         romanization: "iya, mado wa mou akete aru. asa, dareka ga akete kureta mitai da.",
-        french: "Non, la fenêtre est déjà ouverte — quelqu'un l'a ouverte ce matin, apparemment.",
+        french: "Non, la fenêtre est déjà ouverte : quelqu'un l'a ouverte ce matin, apparemment.",
         note: "開けてある et non 開いている : la collègue suppose une intention, et la phrase suivante nomme l'auteur qu'elle avait déjà en tête.",
       },
     ],
@@ -252,8 +252,8 @@ export const unit38: CourseUnit = {
 
   keyPoints: [
     "〜ておく = faire par anticipation, ou laisser en l'état : 予約しておく (réserver d'avance), 窓を開けておく (laisser la fenêtre ouverte). Contractions orales とく et どく : 買っとく、読んどく.",
-    "〜てしまう porte deux valeurs qui coexistent — mener à son terme (全部読んでしまった) et subir ou regretter (財布をなくしてしまった) — et seul le contexte tranche : うっかり et つい orientent vers le regret, もう et 全部 vers l'achèvement.",
-    "Contractions de てしまう : ちゃう après une forme en て, じゃう après une forme en で — 忘れちゃった、飲んじゃった. Strictement orales : à l'écrit, てしまう.",
+    "〜てしまう porte deux valeurs qui coexistent : mener à son terme (全部読んでしまった) et subir ou regretter (財布をなくしてしまった). Seul le contexte tranche : うっかり et つい orientent vers le regret, もう et 全部 vers l'achèvement.",
+    "Contractions de てしまう : ちゃう après une forme en て, じゃう après une forme en で (忘れちゃった、飲んじゃった). Strictement orales : à l'écrit, てしまう.",
     "〜てある décrit l'état résultant d'une action volontaire, avec un verbe transitif et l'objet marqué par が : 窓が開けてある = quelqu'un l'a ouverte exprès.",
     "〜ている sur un verbe intransitif décrit un état sans intention : 窓が開いている = la fenêtre est ouverte, sans rien dire de la cause. Et 窓を開けている, avec le transitif, veut dire « il est en train de l'ouvrir ».",
   ],

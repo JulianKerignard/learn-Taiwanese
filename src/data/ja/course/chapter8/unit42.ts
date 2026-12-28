@@ -7,7 +7,7 @@ export const unit42: CourseUnit = {
   title: "Lire un texte argumenté : les connecteurs de l'écrit",
   titleNative: "書きことば：論の骨組みを読む",
   description:
-    "Les six formes en に que tout le monde confond (において、に関して、に対して、によって、として、にとって), puis les marqueurs de concession et de gradation (つつ、ながらも、にもかかわらず、どころか、ばかりか). Objectif : reconstruire la thèse, les concessions et la conclusion avant même de comprendre le lexique.",
+    "Les six formes en に qu'on confond facilement (において、に関して、に対して、によって、として、にとって), puis les marqueurs de concession et de gradation (つつ、ながらも、にもかかわらず、どころか、ばかりか). Objectif : reconstruire la thèse, les concessions et la conclusion avant même de comprendre le lexique.",
   icon: "論",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit42: CourseUnit = {
           romanization: "gendai shakai ni oite, jouhou no ryou wa zouka shitsutsu aru.",
           translation: "Dans la société contemporaine, le volume d'information ne cesse de croître.",
           content:
-            "において répond à « dans quel cadre ? » — un lieu, une époque, un domaine. C'est le で formel : à l'oral on dirait 現代社会では. Devant un nom, la forme devient における : 「日本における教育制度」. Retiens que において n'introduit jamais un moyen ni un agent, seulement une scène à l'intérieur de laquelle le fait se produit.",
+            "において répond à « dans quel cadre ? » : un lieu, une époque, un domaine. C'est le で formel : à l'oral on dirait 現代社会では. Devant un nom, la forme devient における : 「日本における教育制度」. Retiens que において n'introduit jamais un moyen ni un agent, seulement une scène à l'intérieur de laquelle le fait se produit.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit42: CourseUnit = {
           romanization: "kono mondai ni kanshite, senmonka no iken o kiita.",
           translation: "Concernant ce problème, nous avons recueilli l'avis d'experts.",
           content:
-            "に関して répond à « sur quel thème ? » : il délimite le sujet dont on parle, sans que rien ne soit dirigé vers lui. C'est la version écrite de について, et le test est immédiat — si について passe sans que la phrase perde quoi que ce soit, c'est bien に関して. Devant un nom : に関する, comme dans 「環境に関する研究」.",
+            "に関して répond à « sur quel thème ? » : il délimite le sujet dont on parle, sans que rien ne soit dirigé vers lui. C'est la version écrite de について, et le test est immédiat. Si について passe sans que la phrase perde quoi que ce soit, c'est bien に関して. Devant un nom : に関する, comme dans 「環境に関する研究」.",
         },
         {
           type: "example",
@@ -42,12 +42,12 @@ export const unit42: CourseUnit = {
           romanization: "seifu wa kono mondai ni taishite, atarashii taisaku o totta.",
           translation: "Face à ce problème, le gouvernement a pris de nouvelles mesures.",
           content:
-            "に対して répond à « vers quelle cible ? ». Quelque chose est dirigé vers le terme qu'il introduit : une action, une mesure, une attitude. D'où 「学生に対して厳しい」 — la sévérité vise les étudiants. Remplace ici に対して par に関して et la phrase devient étrange : on ne prend pas des mesures « au sujet de », on les prend « contre ».",
+            "に対して répond à « vers quelle cible ? ». Quelque chose est dirigé vers le terme qu'il introduit : une action, une mesure, une attitude. D'où 「学生に対して厳しい」 : la sévérité vise les étudiants. Remplace ici に対して par に関して et la phrase devient étrange : on ne prend pas des mesures « au sujet de », on les prend « contre ».",
         },
         {
           type: "comparison",
           content:
-            "La paire décisive : 「その事故に関して調査する」 (on enquête sur l'accident — c'est le thème de l'enquête) contre 「その事故に対して責任を取る」 (on assume face à l'accident — la responsabilité est dirigée vers lui). Le verbe tranche presque toujours. Un verbe de discours ou d'étude (述べる、調査する、質問する) appelle に関して ; un verbe d'action ou d'attitude (対策を取る、反対する、厳しい) appelle に対して.",
+            "La paire décisive : 「その事故に関して調査する」 (on enquête sur l'accident : c'est le thème de l'enquête) contre 「その事故に対して責任を取る」 (on assume face à l'accident : la responsabilité est dirigée vers lui). Le verbe tranche presque toujours. Un verbe de discours ou d'étude (述べる、調査する、質問する) appelle に関して ; un verbe d'action ou d'attitude (対策を取る、反対する、厳しい) appelle に対して.",
         },
         {
           type: "text",
@@ -71,7 +71,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "によって porte en réalité quatre valeurs distinctes, et c'est ce qui le rend difficile. Agent du passif, comme ci-dessus. Moyen ou méthode : 「話し合いによって解決する」. Cause : 「地震によって多くの家が倒れた」. Enfin variation, au sens de « selon » : 「人によって考え方が違う」. Ce n'est pas la forme qui te renseigne mais le verbe : un verbe de différence (違う、異なる、変わる) impose la lecture « selon », un passif impose l'agent, un verbe de destruction impose la cause.",
+            "によって porte quatre valeurs distinctes, et c'est ce qui le rend difficile. Agent du passif, comme ci-dessus. Moyen ou méthode : 「話し合いによって解決する」. Cause : 「地震によって多くの家が倒れた」. Enfin variation, au sens de « selon » : 「人によって考え方が違う」. C'est le verbe qui te renseigne, pas la forme : un verbe de différence (違う、異なる、変わる) impose la lecture « selon », un passif impose l'agent, un verbe de destruction impose la cause.",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit42: CourseUnit = {
           romanization: "ryuugakusei ni totte, kono seido wa wakarinikui.",
           translation: "Pour les étudiants étrangers, ce système est difficile à comprendre.",
           content:
-            "にとって répond à « du point de vue de qui ? » : il installe l'instance qui évalue. Il appelle donc obligatoirement un jugement — 難しい、大切だ、必要だ、有利だ — et jamais une action. Dès que le prédicat décrit un comportement plutôt qu'une appréciation, にとって devient impossible.",
+            "にとって répond à « du point de vue de qui ? » : il installe l'instance qui évalue. Il appelle donc obligatoirement un jugement (難しい、大切だ、必要だ、有利だ) et jamais une action. Dès que le prédicat décrit un comportement plutôt qu'une appréciation, にとって devient impossible.",
         },
         {
           type: "warning",
@@ -105,7 +105,7 @@ export const unit42: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Dernière paire à fixer : として contre にとって. 「教師として、この教科書は使いにくい」 signifie que je suis moi-même enseignant et que je l'utilise mal. 「教師にとって、この教科書は使いにくい」 signifie que, du point de vue des enseignants en général, ce manuel est peu commode — et rien ne dit que je sois enseignant. として engage le locuteur dans le rôle ; にとって se contente d'emprunter son regard.",
+            "Dernière paire à fixer : として contre にとって. 「教師として、この教科書は使いにくい」 signifie que je suis moi-même enseignant et que je l'utilise mal. 「教師にとって、この教科書は使いにくい」 signifie que, du point de vue des enseignants en général, ce manuel est peu commode, et rien ne dit que je sois enseignant. として engage le locuteur dans le rôle ; にとって se contente d'emprunter son regard.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "Les formes précédentes reliaient des éléments entre eux. Celles qui suivent font tout autre chose : elles signalent l'attitude de l'auteur envers son propre propos. Elles disent où il cède du terrain, où il retourne l'objection, où il pousse son argument plus loin. Ce sont donc les mots à repérer en premier dans un texte argumenté, avant tout travail sur le lexique — ils portent le raisonnement, pas l'information.",
+            "Les formes précédentes reliaient des éléments entre eux. Celles qui suivent font tout autre chose : elles signalent l'attitude de l'auteur envers son propre propos. Elles disent où il cède du terrain, où il retourne l'objection, où il pousse son argument plus loin. Ce sont donc les mots à repérer en premier dans un texte argumenté, avant tout travail sur le lexique : ils portent le raisonnement, pas l'information.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit42: CourseUnit = {
           romanization: "shuunyuu wa sukunai nagara mo, seikatsu wa antei shite iru.",
           translation: "Bien que les revenus soient faibles, la vie reste stable.",
           content:
-            "ながらも concède une propriété que l'auteur ne conteste pas, puis affirme le contraire de ce qu'on en attendrait. Il se rattache à un adjectif en い, à un nom, à un radical d'adjectif en な ou à une base en ます — d'où la formule figée 「残念ながら」. La différence avec le ながら de simultanéité tient au も : sans も, la lecture temporelle reprend le dessus.",
+            "ながらも concède une propriété que l'auteur ne conteste pas, puis affirme le contraire de ce qu'on en attendrait. Il se rattache à un adjectif en い, à un nom, à un radical d'adjectif en な ou à une base en ます, d'où la formule figée 「残念ながら」. La différence avec le ながら de simultanéité tient au も : sans も, la lecture temporelle reprend le dessus.",
         },
         {
           type: "example",
@@ -148,7 +148,7 @@ export const unit42: CourseUnit = {
           romanization: "kare wa ayamaru dokoro ka, kochira no sei da to iidashita.",
           translation: "Loin de s'excuser, il s'est mis à dire que c'était notre faute.",
           content:
-            "どころか rejette purement et simplement le premier terme et lui substitue quelque chose qui va dans le sens opposé, ou beaucoup plus loin. La seconde proposition porte fréquemment も : 「休むどころか、前より忙しくなった」. Le premier terme n'est donc pas nuancé, il est nié — c'est ce qui le distingue de toutes les formes de concession.",
+            "どころか rejette purement et simplement le premier terme et lui substitue quelque chose qui va dans le sens opposé, ou beaucoup plus loin. La seconde proposition porte fréquemment も : 「休むどころか、前より忙しくなった」. Le premier terme n'est donc pas nuancé, il est nié. C'est ce qui le distingue de toutes les formes de concession.",
         },
         {
           type: "example",
@@ -172,12 +172,12 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "La compréhension écrite du N2 ne récompense pas celui qui connaît le plus de mots, mais celui qui reconstruit le plus vite l'architecture du raisonnement. Adopte donc deux passages. Premier passage : dictionnaire fermé, tu ne cherches que les connecteurs, et tu réponds à trois questions — où est la thèse, où sont les concessions, où est la conclusion. Second passage seulement : le lexique, qui se laisse alors deviner parce que tu sais déjà quelle fonction chaque phrase occupe.",
+            "La compréhension écrite du N2 ne récompense pas celui qui connaît le plus de mots, mais celui qui reconstruit le plus vite l'architecture du raisonnement. Adopte donc deux passages. Premier passage, dictionnaire fermé : tu ne cherches que les connecteurs, et tu réponds à trois questions (où est la thèse, où sont les concessions, où est la conclusion). Second passage seulement : le lexique, qui se laisse alors deviner parce que tu sais déjà quelle fonction chaque phrase occupe.",
         },
         {
           type: "text",
           content:
-            "Le paragraphe argumenté japonais suit un squelette remarquablement stable. 確かに ouvre une concession que l'auteur accorde à l'adversaire. しかし ou だが la retourne. Une seconde concession peut venir se greffer avec 〜ながらも、〜つつも ou 〜にもかかわらず. Puis したがって、以上のように、つまり ou 要するに annoncent la conclusion, qui est presque toujours la dernière phrase. Cette régularité est une chance : elle rend le plan prévisible avant la lecture.",
+            "Le paragraphe argumenté japonais suit un squelette très stable. 確かに ouvre une concession que l'auteur accorde à l'adversaire. しかし ou だが la retourne. Une seconde concession peut venir se greffer avec 〜ながらも、〜つつも ou 〜にもかかわらず. Puis したがって、以上のように、つまり ou 要するに annoncent la conclusion, qui est presque toujours la dernière phrase. Cette régularité est une chance : elle rend le plan prévisible avant la lecture.",
         },
         {
           type: "example",
@@ -193,7 +193,7 @@ export const unit42: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le piège central des questions du type 「筆者の考えに合うものはどれか」 se joue presque toujours sur une concession. Une phrase ouverte par 確かに, 〜ながらも ou 〜にもかかわらず n'exprime jamais l'opinion de l'auteur : elle prépare son objection. Choisir la réponse qui reprend cette phrase, c'est attribuer à l'auteur exactement la thèse qu'il combat — l'erreur la plus coûteuse de l'épreuve, et la plus facile à éviter une fois qu'on la connaît.",
+            "Le piège central des questions du type 「筆者の考えに合うものはどれか」 se joue presque toujours sur une concession. Une phrase ouverte par 確かに, 〜ながらも ou 〜にもかかわらず n'exprime jamais l'opinion de l'auteur : elle prépare son objection. Choisir la réponse qui reprend cette phrase, c'est attribuer à l'auteur exactement la thèse qu'il combat. C'est l'erreur la plus coûteuse de l'épreuve, et la plus facile à éviter une fois qu'on la connaît.",
         },
         {
           type: "tip",
@@ -203,7 +203,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "Côté production, la règle est exactement l'inverse de celle du japonais parlé. Aucune contraction, aucune particule finale, aucun んだ. On choisit une fois pour toutes son style — である pour un devoir ou un rapport, です/ます pour une lettre — et on le tient jusqu'à la dernière phrase. Mélanger les deux au sein d'un même texte est, à l'écrit, une faute aussi visible qu'un ため口 adressé à un supérieur.",
+            "Côté production, la règle est exactement l'inverse de celle du japonais parlé. Aucune contraction, aucune particule finale, aucun んだ. On choisit une fois pour toutes son style (である pour un devoir ou un rapport, です/ます pour une lettre), et on le tient jusqu'à la dernière phrase. Mélanger les deux au sein d'un même texte est, à l'écrit, une faute aussi visible qu'un ため口 adressé à un supérieur.",
         },
       ],
     },
@@ -536,7 +536,7 @@ export const unit42: CourseUnit = {
       correctAnswer: "において",
       options: ["において", "によって", "にとって", "として"],
       optionsHint: ["ni oite", "ni yotte", "ni totte", "to shite"],
-      hint: "Il s'agit du cadre — époque et domaine — à l'intérieur duquel le fait se produit.",
+      hint: "Il s'agit du cadre (époque et domaine) à l'intérieur duquel le fait se produit.",
     },
     {
       id: "unit-42-ex5",

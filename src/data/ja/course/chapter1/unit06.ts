@@ -18,13 +18,13 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Il reste cinq lignes et deux signes isolés : ハ ヒ フ ヘ ホ, マ ミ ム メ モ, ヤ ユ ヨ, ラ リ ル レ ロ, puis ワ et ン. Avec eux le tableau des katakana est complet — quarante-six signes de base, exactement les mêmes cases que les hiragana. Tu n'apprends donc pas un second système, tu apprends un second habillage du même système. La ligne ヤ n'a que trois signes, comme en hiragana : les cases yi et ye n'existent pas en japonais moderne.",
+            "Il reste cinq lignes et deux signes isolés : ハ ヒ フ ヘ ホ, マ ミ ム メ モ, ヤ ユ ヨ, ラ リ ル レ ロ, puis ワ et ン. Avec eux le tableau des katakana est complet : quarante-six signes de base, exactement les mêmes cases que les hiragana. Tu n'apprends donc pas un second système, tu apprends un second habillage du même système. La ligne ヤ n'a que trois signes, comme en hiragana : les cases yi et ye n'existent pas en japonais moderne.",
         },
         {
           type: "example",
           native: "ハ ヒ フ ヘ ホ",
           romanization: "ha hi fu he ho",
-          translation: "ha — hi — fu — he — ho",
+          translation: "ha, hi, fu, he, ho",
           content:
             "フ n'est pas le « fou » français : la consonne se produit entre les deux lèvres, sans que les dents inférieures touchent la lèvre supérieure. Souffle comme pour éteindre une bougie. C'est un f très léger, presque un h soufflé, et c'est lui qui note tous les f étrangers.",
         },
@@ -32,7 +32,7 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "ラ リ ル レ ロ",
           romanization: "ra ri ru re ro",
-          translation: "ra — ri — rou — ré — ro",
+          translation: "ra, ri, rou, ré, ro",
           content:
             "La consonne de la ligne ラ est un simple battement de la langue contre le palais, à mi-chemin entre le r roulé, le l et le d français. Ce n'est jamais le r grasseyé de Paris. Retiens bien cette ligne : c'est elle qui reçoit tous les l étrangers, et elle apparaît dans presque tous les mots empruntés.",
         },
@@ -40,9 +40,9 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "マ ミ ム メ モ ／ ヤ ユ ヨ ／ ワ ン",
           romanization: "ma mi mu me mo / ya yu yo / wa n",
-          translation: "ma-mi-mu-me-mo — ya-yu-yo — wa — n",
+          translation: "ma-mi-mu-me-mo, ya-yu-yo, wa, n",
           content:
-            "ン est le seul signe qui ne porte pas de voyelle : c'est une more nasale à part entière, qui compte pour un temps plein. Le signe ヲ existe encore dans les tableaux mais ne sert quasiment jamais : la particule を s'écrit toujours en hiragana.",
+            "ン est le seul signe qui ne porte pas de voyelle : c'est une more nasale, qui compte pour un temps plein. Le signe ヲ existe encore dans les tableaux mais ne sert quasiment jamais : la particule を s'écrit toujours en hiragana.",
         },
         {
           type: "warning",
@@ -52,7 +52,7 @@ export const unit06: CourseUnit = {
         {
           type: "tip",
           content:
-            "Certains katakana ressemblent beaucoup à leur hiragana : ヘ et へ sont pratiquement identiques, et カ／か, セ／せ, リ／り, モ／も, ヤ／や se distinguent d'un rien. Ce n'est pas un problème : dans un texte réel c'est le contexte — nom étranger ou mot japonais — qui tranche instantanément.",
+            "Certains katakana ressemblent beaucoup à leur hiragana : ヘ et へ sont pratiquement identiques, et カ／か, セ／せ, リ／り, モ／も, ヤ／や se distinguent d'un rien. Ce n'est pas un problème : dans un texte réel c'est le contexte (nom étranger ou mot japonais) qui tranche instantanément.",
         },
       ],
     },
@@ -69,7 +69,7 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "ハ バ パ",
           romanization: "ha ba pa",
-          translation: "ha — ba — pa",
+          translation: "ha, ba, pa",
           content:
             "Un même signe, trois sons. Les deux traits sonorisent la consonne, le rond la transforme en p. C'est ce mécanisme qui donne パン (le pain), ビール (la bière), パソコン (l'ordinateur) : trois mots que tu croiseras le premier jour au Japon.",
         },
@@ -81,7 +81,7 @@ export const unit06: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ビール (biiru, la bière) et ビル (biru, l'immeuble) : la seule différence est la barre, donc une more de plus. Un francophone qui néglige la longueur des voyelles commande un immeuble. La longueur n'est pas un détail d'accent en japonais, elle distingue les mots.",
+            "ビール (biiru, la bière) et ビル (biru, l'immeuble) : la seule différence est la barre, donc une more de plus. Un francophone qui néglige la longueur des voyelles commande un immeuble. En japonais, la longueur distingue les mots.",
         },
         {
           type: "text",
@@ -92,7 +92,7 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "カフェ ／ パーティー ／ ファイル",
           romanization: "kafe / paatii / fairu",
-          translation: "le café (le lieu) — la fête — le fichier",
+          translation: "le café (le lieu), la fête, le fichier",
           content:
             "Décompose : フ + petit ェ donne fe, テ + petit ィ donne ti, フ + petit ァ donne fa. Le petit kana ne compte pas comme une more séparée, il modifie la voyelle du kana qui le précède. パーティー fait donc quatre mores : pa-a-ti-i.",
         },
@@ -110,7 +110,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Un emprunt n'est pas déformé au hasard : il passe dans une machine dont les règles sont peu nombreuses et régulières. Trois contraintes suffisent à tout expliquer. Le japonais ne dispose que d'un inventaire limité de sons ; il n'admet pas de syllabe fermée, sauf par ン et ッ ; et il découpe tout en mores de durée égale. Une fois ces trois contraintes appliquées, la forme japonaise du mot est presque toujours prévisible.",
+            "Un emprunt se déforme selon des règles régulières et peu nombreuses. Trois contraintes suffisent à tout expliquer. Le japonais ne dispose que d'un inventaire limité de sons ; il n'admet pas de syllabe fermée, sauf par ン et ッ ; et il découpe tout en mores de durée égale. Une fois ces trois contraintes appliquées, la forme japonaise du mot est presque toujours prévisible.",
         },
         {
           type: "example",
@@ -129,14 +129,14 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "ホット ／ ホテル",
           romanization: "hotto / hoteru",
-          translation: "chaud (pour une boisson) — l'hôtel",
+          translation: "chaud (pour une boisson), l'hôtel",
           content:
             "Deux mécanismes différents sur deux mots voisins. Dans hot, le t final devient ト, et la voyelle courte devant l'occlusive déclenche en plus un ッ : ホット, trois mores. Dans hotel, c'est le l qui est traité, et il passe par la ligne ラ : ホテル.",
         },
         {
           type: "text",
           content:
-            "Le l et le r étrangers tombent tous les deux dans la ligne ラ, sans distinction : light et right donnent l'un comme l'autre ライト. Cette fusion explique aussi la difficulté symétrique des Japonais quand ils apprennent le français ou l'anglais. Pour toi, c'est une bonne nouvelle : tu n'as pas à choisir, il n'y a qu'une seule ligne possible.",
+            "Le l et le r étrangers tombent tous les deux dans la ligne ラ, sans distinction : light et right donnent l'un comme l'autre ライト. Cette fusion explique aussi la difficulté symétrique des Japonais quand ils apprennent le français ou l'anglais. Toi, tu n'as pas à choisir : il n'y a qu'une seule ligne possible.",
         },
         {
           type: "tip",
@@ -157,7 +157,7 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "Les katakana sont partout : cartes de restaurant, rayons de konbini, panneaux de gare, notices, vocabulaire informatique. Pour un voyageur, savoir les lire vite est la compétence au meilleur rendement de tout le japonais débutant — bien avant les kanji. Une bonne partie de ce que tu liras sera un mot que tu connais déjà, simplement rhabillé.",
+            "Les katakana sont partout : cartes de restaurant, rayons de konbini, panneaux de gare, notices, vocabulaire informatique. Pour un voyageur, savoir les lire vite est ce qui rapporte le plus au début, bien avant les kanji. Une bonne partie de ce que tu liras sera un mot que tu connais déjà, simplement rhabillé.",
         },
         {
           type: "text",
@@ -188,7 +188,7 @@ export const unit06: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraînement concret : dans un konbini ou devant n'importe quel emballage, lis le katakana more par more à voix haute, puis seulement après essaie de reconnaître le mot d'origine. Faire l'inverse — deviner d'abord — te fait sauter des mores et installe une lecture approximative.",
+            "Entraînement concret : dans un konbini ou devant n'importe quel emballage, lis le katakana more par more à voix haute, puis seulement après essaie de reconnaître le mot d'origine. Faire l'inverse (deviner d'abord) te fait sauter des mores et installe une lecture approximative.",
         },
       ],
     },
@@ -238,7 +238,7 @@ export const unit06: CourseUnit = {
   keyPoints: [
     "Le tableau katakana est complet : ハ行, マ行, ヤ行, ラ行, ワ et ン ferment les quarante-six cases, identiques à celles des hiragana.",
     "En katakana la voyelle longue s'écrit avec la barre ー, jamais en doublant le kana : ビール fait trois mores, ビル en fait deux, et ce sont deux mots différents.",
-    "Le japonais n'a pas de syllabe fermée : seules ン et ッ peuvent fermer une more. Toute autre consonne finale reçoit une voyelle — ウ en général, オ après t et d.",
+    "Le japonais n'a pas de syllabe fermée : seules ン et ッ peuvent fermer une more. Toute autre consonne finale reçoit une voyelle : ウ en général, オ après t et d.",
     "Le l comme le r étranger passent par la ligne ラ, sans distinction : hotel donne ホテル, milk donne ミルク, light et right donnent tous deux ライト.",
     "Les emprunts longs sont tronqués, souvent à trois ou quatre mores : supermarket donne スーパー, personal computer donne パソコン.",
   ],

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit36: CourseUnit = {
   id: "unit-36",
   number: 36,
-  title: "Pratique 3 : dialogues et jeux de rôle",
+  title: "Chez le médecin, au café, chez le propriétaire",
   titleNative: "練習三：對話與角色扮演",
   chapter: 6,
   description:
-    "Mets-toi en situation : chez le médecin, en échange linguistique, ou en visite d'appartement. Construis tes phrases en chinois pour des situations réelles.",
+    "Trois situations où construire tes phrases en chinois : chez le médecin, dans un échange linguistique, en visitant un appartement.",
   icon: "演",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit36: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation : Tu as mal à la tête depuis hier et tu vas dans une clinique (診所) à Taïwan. Le médecin te pose des questions — à toi de construire tes réponses en chinois.",
+            "Situation : tu as mal à la tête depuis hier et tu vas dans une clinique (診所) à Taïwan. Le médecin te pose des questions, à toi de construire tes réponses en chinois.",
         },
         {
           type: "text",
@@ -33,7 +33,7 @@ export const unit36: CourseUnit = {
       ],
     },
     {
-      title: "Language exchange au café",
+      title: "Un échange linguistique au café",
       type: "practice",
       content: [
         {
@@ -49,7 +49,7 @@ export const unit36: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les language exchanges sont très populaires à Taïwan. On les trouve sur HelloTalk, Tandem, ou les groupes Facebook. Le format classique : 30 min en chinois, 30 min en français.",
+            "Les échanges linguistiques sont très courants à Taïwan. On les trouve sur HelloTalk, Tandem, ou les groupes Facebook. Le format classique : 30 min en chinois, 30 min en français.",
         },
       ],
     },
@@ -78,7 +78,7 @@ export const unit36: CourseUnit = {
 
   keyPoints: [
     "Chez le médecin : 從...開始 (depuis), 我沒有 + symptôme (je n'ai pas de...), 我對...過敏 (je suis allergique à...).",
-    "Language exchange : 正在 + verbe (en train de), 來 + lieu + durée + 了 (depuis...), 說得 + adv (parler + adverbe).",
+    "Échange linguistique : 正在 + verbe (en train de), 來 + lieu + durée + 了 (depuis...), 說得 + adv (parler + adverbe).",
     "Négociation : 包 (inclure), 有點貴 (un peu cher), 可以便宜一點嗎 (on peut faire moins cher ?), 想簽...的合約 (vouloir signer un contrat de...).",
   ],
 
@@ -87,7 +87,7 @@ export const unit36: CourseUnit = {
       term: "開始",
       romanization: "kāishǐ",
       reading: "ㄎㄞ ㄕˇ",
-      french: "Commencer / depuis",
+      french: "Commencer, depuis",
       english: "To begin / to start",
       example: {
         sentence: "我從昨天開始頭痛。",
@@ -111,7 +111,7 @@ export const unit36: CourseUnit = {
       term: "半年",
       romanization: "bànnián",
       reading: "ㄅㄢˋ ㄋㄧㄢˊ",
-      french: "Six mois / un semestre",
+      french: "Six mois, un semestre",
       english: "Half a year",
       example: {
         sentence: "我來台灣半年了。",

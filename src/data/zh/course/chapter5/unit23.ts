@@ -3,22 +3,22 @@ import type { CourseUnit } from "@/types/course";
 export const unit23: CourseUnit = {
   id: "unit-23",
   number: 23,
-  title: "Le travail et l'école",
+  title: "Le travail et les études",
   titleNative: "工作和學校",
   chapter: 5,
   description:
-    "Apprends les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvre la culture du travail à Taïwan.",
+    "Les verbes du besoin, du conseil et de l'obligation, les mots du bureau et des études, et la culture du travail à Taïwan.",
   icon: "工",
 
   sections: [
     {
-      title: "Verbes modaux avancés",
+      title: "Les verbes modaux",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Les verbes modaux expriment l'obligation, le besoin, l'espoir ou la nécessité. Ils se placent avant le verbe principal, exactement comme en français (je DOIS partir). Voici les quatre essentiels.",
+            "Les verbes modaux expriment l'obligation, le besoin, l'espoir ou la nécessité. Ils se placent avant le verbe principal, exactement comme en français (je dois partir). Voici les quatre principaux.",
         },
         {
           type: "example",
@@ -79,7 +79,7 @@ export const unit23: CourseUnit = {
           romanization: "lǎobǎn shuō míngtiān yào kāihuì.",
           translation: "Le patron dit qu'il faut une réunion demain.",
           content:
-            "老闆 = patron/boss. 開會 = tenir une réunion (litt. « ouvrir une réunion »).",
+            "老闆 = patron. 開會 = tenir une réunion (litt. « ouvrir une réunion »).",
         },
         {
           type: "example",
@@ -139,7 +139,7 @@ export const unit23: CourseUnit = {
           romanization: "jiāyóu! nǐ yídìng kěyǐ de.",
           translation: "Courage ! Tu peux y arriver.",
           content:
-            "加油 (litt. « ajouter de l'huile/du carburant ») est l'expression universelle d'encouragement à Taïwan. On la crie aux matchs de sport, on la dit à un ami stressé, on l'écrit dans les messages. C'est LE mot à connaître.",
+            "加油 (litt. « ajouter de l'huile/du carburant ») est l'expression universelle d'encouragement à Taïwan. On la crie aux matchs de sport, on la dit à un ami stressé, on l'écrit dans les messages.",
         },
         {
           type: "text",
@@ -162,23 +162,23 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "La culture du travail à Taïwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taïwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement — même si tu as fini ton travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taïwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observe ce que font tes collègues les premières semaines avant de prendre tes propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est UNIQUEMENT entre collègues du même niveau qui sont devenus amis. Avec un supérieur, TOUJOURS le titre. Même si ton boss dit « appelle-moi par mon prénom », les Taïwanais continueront à utiliser le titre. Suis leur exemple.\n\nLes repas au bureau : la plupart des Taïwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important — on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne sois pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
+            "La culture du travail à Taïwan est un mélange de confucianisme et de modernité. Voici ce qu'un étranger doit savoir :\n\nLes horaires : officiellement 9h-18h, mais en pratique la plupart des Taïwanais restent jusqu'à 19h-20h. 加班 (jiābān, heures sup) est la norme, pas l'exception. Partir à l'heure est perçu comme un manque d'engagement, même si tu as fini ton travail. C'est en train de changer chez les jeunes générations, mais lentement. La loi du travail taïwanaise (勞基法 láojī fǎ) a été renforcée ces dernières années, mais la culture de présentéisme reste forte. Conseil : observe ce que font tes collègues les premières semaines avant de prendre tes propres habitudes.\n\nLa hiérarchie : on appelle les gens par leur titre + nom de famille. 陳經理 (Chén jīnglǐ, Manager Chen), 林老師 (Lín lǎoshī, Professeur Lin), 王醫生 (Wáng yīshēng, Docteur Wang). Utiliser le prénom seul est uniquement entre collègues du même niveau qui sont devenus amis. Avec un supérieur, toujours le titre. Même si ton patron dit « appelle-moi par mon prénom », les Taïwanais continueront à utiliser le titre. Suis leur exemple.\n\nLes repas au bureau : la plupart des Taïwanais commandent un 便當 (biàndāng, bento) pour le déjeuner, livré au bureau. Le prix moyen est de 80-120 NT$ (2-3 euros). C'est un moment social important : on mange ensemble au bureau, souvent à son poste. Après le repas, beaucoup font une micro-sieste (午休 wǔxiū) de 10-20 minutes, la tête posée sur le bureau. Ne sois pas surpris de voir tout l'open space endormi à 13h. C'est parfaitement normal et accepté.",
         },
         {
           type: "text",
           content:
-            "加油 (jiāyóu) : littéralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile — 加油！C'est l'équivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Tu l'entendras crié dans les stades, murmuré entre collègues, écrit sur les messages LINE. C'est probablement l'expression la plus utilisée de la langue chinoise après 你好 et 謝謝.",
+            "加油 (jiāyóu) : littéralement « ajouter de l'huile », c'est l'expression d'encouragement universelle. Avant un examen, un entretien, un projet difficile : 加油！C'est l'équivalent de « courage ! » + « bonne chance ! » + « tu peux le faire ! » en un seul mot. Tu l'entendras crié dans les stades, murmuré entre collègues, écrit sur les messages LINE. C'est probablement l'expression la plus utilisée de la langue chinoise après 你好 et 謝謝.",
         },
         {
           type: "text",
           content:
-            "Autres aspects importants de la vie professionnelle taïwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages !). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échange-les avec les deux mains, lis la carte de l'autre personne avant de la ranger. Ne la mets JAMAIS dans ta poche arrière — c'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un te sert du thé, tapote doucement la table avec deux doigts pliés — c'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On te demandera si tu es marié, combien tu gagnes, ton âge — des questions considérées indiscrètes en France mais parfaitement normales à Taïwan. Ne sois pas offensé, c'est de l'intérêt sincère.",
+            "Autres aspects importants de la vie professionnelle taïwanaise :\n\n- Les 尾牙 (wěiyá, fête de fin d'année de l'entreprise) : généralement en janvier, c'est un grand banquet organisé par l'entreprise avec tirage au sort de cadeaux (parfois des voitures ou des voyages). C'est un événement social majeur.\n- Les cartes de visite (名片 míngpiàn) : échange-les avec les deux mains, lis la carte de l'autre personne avant de la ranger. Ne la mets jamais dans ta poche arrière. C'est un signe de mépris.\n- Le 茶 (chá, thé) : offrir du thé est un geste de bienvenue dans presque tous les bureaux. Si quelqu'un te sert du thé, tapote doucement la table avec deux doigts pliés. C'est un geste de remerciement discret.\n- Les conversations personnelles au bureau sont normales et même encouragées. On te demandera si tu es marié, combien tu gagnes, ton âge : des questions jugées indiscrètes en France, mais normales à Taïwan. Ne sois pas offensé, c'est de l'intérêt sincère.",
         },
         {
           type: "example",
           native: "老闆，這是我的名片",
           romanization: "lǎobǎn, zhè shì wǒ de míngpiàn",
-          translation: "Boss, voici ma carte de visite",
+          translation: "Patron, voici ma carte de visite",
           content: "Présente ta carte avec les deux mains, texte face au destinataire.",
         },
         {
@@ -191,17 +191,17 @@ export const unit23: CourseUnit = {
         {
           type: "text",
           content:
-            "Comment écrire un message LINE professionnel en chinois : commence par le nom + titre (陳經理您好), va droit au but, termine par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taïwanais utilisent LINE pour TOUT le pro — même les choses importantes qui seraient par email en France.",
+            "Comment écrire un message LINE professionnel en chinois : commence par le nom + titre (陳經理您好), va droit au but, termine par 謝謝 ou 麻煩您了. Pour les emails : 收件人 (destinataire), 主旨 (objet), 附件 (pièce jointe), 請查收 (veuillez vérifier), 如有問題請聯繫我 (n'hésitez pas à me contacter). Les Taïwanais utilisent LINE pour tout le pro, même les choses importantes qui seraient par email en France.",
         },
         {
           type: "tip",
           content:
-            "Vocabulaire de réunion : 開會 (réunion), 議程 (ordre du jour), 簡報 (présentation), 提案 (proposition), 討論 (discussion), 決定 (décision), 記錄 (compte-rendu). Expression clé en réunion : 我有一個建議 (j'ai une suggestion) — toujours formuler comme suggestion, jamais comme critique.",
+            "Vocabulaire de réunion : 開會 (réunion), 議程 (ordre du jour), 簡報 (présentation), 提案 (proposition), 討論 (discussion), 決定 (décision), 記錄 (compte-rendu). Expression clé en réunion : 我有一個建議 (j'ai une suggestion). Formule toujours une suggestion, jamais une critique.",
         },
         {
           type: "text",
           content:
-            "Le 便當 (bento) est le déjeuner standard au bureau à Taïwan. Chaque quartier a ses restaurants de 便當 qui livrent au bureau. Prix : 70-120 NT$. Le 便當 typique : un riz + une viande/poisson + 3 légumes. On commande ensemble et quelqu'un va chercher ou se fait livrer. C'est un moment social — manger seul à son bureau est triste. Beaucoup de bureaux ont aussi une 午休 (sieste de midi) de 30-60 minutes où les gens dorment littéralement sur leur bureau.",
+            "Le 便當 (bento) est le déjeuner standard au bureau à Taïwan. Chaque quartier a ses restaurants de 便當 qui livrent au bureau. Prix : 70-120 NT$. Le 便當 typique : un riz + une viande/poisson + 3 légumes. On commande ensemble et quelqu'un va chercher ou se fait livrer. C'est un moment social : manger seul à son bureau est triste. Beaucoup de bureaux ont aussi une 午休 (sieste de midi) de 30-60 minutes où les gens dorment sur leur bureau.",
         },
       ],
     },
@@ -253,15 +253,15 @@ export const unit23: CourseUnit = {
         native: "好的，我會努力的！",
         romanization: "hǎo de, wǒ huì nǔlì de!",
         french: "D'accord, je vais travailler dur !",
-        note: "努力 = travailler dur / faire des efforts.",
+        note: "努力 = travailler dur, faire des efforts.",
       },
     ],
   },
 
   keyPoints: [
-    "Quatre verbes modaux : 希望 (espérer) < 應該 (devoir/conseil) < 需要 (avoir besoin) < 必須 (obligation absolue).",
-    "Vocabulaire pro : 老闆 (patron), 同事 (collègue), 加班 (heures sup), 開會 (réunion), 報告 (rapport).",
-    "加油 est l'expression d'encouragement universelle à Taïwan. À utiliser sans modération.",
+    "Quatre verbes modaux : 希望 (espérer) < 應該 (devoir/conseil) < 需要 (avoir besoin) < 必須 (obligation).",
+    "Vocabulaire du bureau : 老闆 (patron), 同事 (collègue), 加班 (heures supplémentaires), 開會 (réunion), 報告 (rapport).",
+    "加油 est l'encouragement le plus courant à Taïwan, en toute occasion.",
     "Hiérarchie : toujours appeler par nom + titre (陳經理, 王老師). Ne jamais utiliser le prénom seul avec un supérieur.",
   ],
 
@@ -270,7 +270,7 @@ export const unit23: CourseUnit = {
       term: "老闆",
       romanization: "lǎobǎn",
       reading: "ㄌㄠˇ ㄅㄢˇ",
-      french: "Patron / boss",
+      french: "Patron",
       english: "Boss",
       example: {
         sentence: "老闆今天心情不好。",
@@ -294,7 +294,7 @@ export const unit23: CourseUnit = {
       term: "會議",
       romanization: "huìyì",
       reading: "ㄏㄨㄟˋ ㄧˋ",
-      french: "Réunion / conférence",
+      french: "Réunion, conférence",
       english: "Meeting / conference",
       example: {
         sentence: "下午兩點有會議。",
@@ -306,7 +306,7 @@ export const unit23: CourseUnit = {
       term: "報告",
       romanization: "bàogào",
       reading: "ㄅㄠˋ ㄍㄠˋ",
-      french: "Rapport / présentation",
+      french: "Rapport, présentation",
       english: "Report / presentation",
       example: {
         sentence: "我的報告還沒寫完。",
@@ -402,7 +402,7 @@ export const unit23: CourseUnit = {
       term: "希望",
       romanization: "xīwàng",
       reading: "ㄒㄧ ㄨㄤˋ",
-      french: "Espérer / espoir",
+      french: "Espérer, espoir",
       english: "To hope / hope",
       example: {
         sentence: "我希望明天天氣好。",
@@ -414,7 +414,7 @@ export const unit23: CourseUnit = {
       term: "加油",
       romanization: "jiāyóu",
       reading: "ㄐㄧㄚ ㄧㄡˊ",
-      french: "Courage ! / Vas-y !",
+      french: "Courage ! Vas-y !",
       english: "Go for it! / Keep it up!",
       example: {
         sentence: "考試加油！",
@@ -426,7 +426,7 @@ export const unit23: CourseUnit = {
       term: "努力",
       romanization: "nǔlì",
       reading: "ㄋㄨˇ ㄌㄧˋ",
-      french: "Travailler dur / faire des efforts",
+      french: "Travailler dur, faire des efforts",
       english: "To work hard / to strive",
       example: {
         sentence: "他很努力學中文。",
@@ -438,7 +438,7 @@ export const unit23: CourseUnit = {
       term: "進步",
       romanization: "jìnbù",
       reading: "ㄐㄧㄣˋ ㄅㄨˋ",
-      french: "Progresser / progrès",
+      french: "Progresser, progrès",
       english: "To progress / progress",
       example: {
         sentence: "你的中文進步很多！",
@@ -543,9 +543,9 @@ export const unit23: CourseUnit = {
       id: "unit-23-ex5",
       type: "translate",
       question: "Que signifie 加油 ?",
-      correctAnswer: "Courage ! / Vas-y !",
+      correctAnswer: "Courage ! Vas-y !",
       options: [
-        "Courage ! / Vas-y !",
+        "Courage ! Vas-y !",
         "Ajouter de l'huile",
         "Faire le plein d'essence",
         "Accélérer",

@@ -55,7 +55,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Les paires ne sont pas aléatoires : quelques moules reviennent sans cesse, et les repérer divise le travail de mémorisation par deux. Premier moule : える pour le transitif, あ段 + る pour l'intransitif — le plus souvent 〜める face à 〜まる : 始める / 始まる, 閉める / 閉まる, 止める / 止まる, 決める / 決まる, 集める / 集まる, 変える / 変わる.",
+            "Les paires ne sont pas aléatoires : quelques moules reviennent sans cesse, et les repérer divise le travail de mémorisation par deux. Premier moule : える pour le transitif, あ段 + る pour l'intransitif, le plus souvent 〜める face à 〜まる : 始める / 始まる, 閉める / 閉まる, 止める / 止まる, 決める / 決まる, 集める / 集まる, 変える / 変わる.",
         },
         {
           type: "example",
@@ -86,7 +86,7 @@ export const unit45: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Le français connaît le même phénomène, mais sur une poignée de verbes : « lever / se lever », « asseoir / s'asseoir », « tomber / faire tomber ». Le japonais en compte plusieurs centaines. La bonne nouvelle, c'est que le français se sert presque toujours du pronominal là où le japonais emploie l'intransitif : « s'ouvrir, s'éteindre, s'arrêter, se casser ». Si la traduction naturelle est pronominale, prends l'intransitif.",
+            "Le français connaît le même phénomène, mais sur une poignée de verbes : « lever / se lever », « asseoir / s'asseoir », « tomber / faire tomber ». Le japonais en compte plusieurs centaines. Le français se sert presque toujours du pronominal là où le japonais emploie l'intransitif : « s'ouvrir, s'éteindre, s'arrêter, se casser ». Si la traduction naturelle est pronominale, prends l'intransitif.",
         },
         {
           type: "tip",
@@ -102,7 +102,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Tu connais 〜ている pour l'action en cours (食べています, « je suis en train de manger »). Posé sur un intransitif de changement, il prend un tout autre sens : il décrit l'état qui résulte d'un changement déjà accompli. 窓が開いています ne veut pas dire « la fenêtre est en train de s'ouvrir » mais « la fenêtre est ouverte » — elle s'est ouverte à un moment, et elle l'est restée.",
+            "Tu connais 〜ている pour l'action en cours (食べています, « je suis en train de manger »). Posé sur un intransitif de changement, il prend un tout autre sens : il décrit l'état qui résulte d'un changement déjà accompli. 窓が開いています ne veut pas dire « la fenêtre est en train de s'ouvrir » mais « la fenêtre est ouverte ». Elle s'est ouverte à un moment, et elle l'est restée.",
         },
         {
           type: "example",
@@ -246,7 +246,7 @@ export const unit45: CourseUnit = {
   keyPoints: [
     "Le japonais a deux verbes là où le français en a un seul, éventuellement pronominal : 開ける (transitif, quelqu'un ouvre quelque chose) et 開く (intransitif, la chose s'ouvre).",
     "La particule suit le verbe : transitif → la chose prend を (ドアを開ける) ; intransitif → elle devient sujet et prend が (ドアが開く).",
-    "Trois moules : える / あ段 + る (始める / 始まる, 閉める / 閉まる) ; す / autre terminaison (消す / 消える, 出す / 出る, 落とす / 落ちる) — un verbe en す est presque toujours transitif ; et quelques paires irrégulières (入れる / 入る, つける / つく).",
+    "Trois moules : える / あ段 + る (始める / 始まる, 閉める / 閉まる) ; す / autre terminaison (消す / 消える, 出す / 出る, 落とす / 落ちる), où le verbe en す est presque toujours transitif ; et quelques paires irrégulières (入れる / 入る, つける / つく).",
     "Intransitif + ている décrit l'état résultant : 窓が開いています (« la fenêtre est ouverte »), このパソコンは壊れています (« cet ordinateur est en panne »). Transitif + ている reste une action en cours.",
     "L'intransitif sert à annoncer sans désigner de responsable (電車が遅れました). Quand la faute est la tienne, le transitif qui l'assume est plus poli : コップを割りました.",
   ],

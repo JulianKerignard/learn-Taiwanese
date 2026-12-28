@@ -55,7 +55,7 @@ export const unit07: CourseUnit = {
           romanization: "sensei",
           translation: "le professeur",
           content:
-            "Quatre mores : せ・ん・せ・い. Le ん est un temps à part entière, pas une simple nasalisation de la voyelle qui précède. Le francophone tend à produire « sen-sé » en deux temps nasalisés ; il faut au contraire poser quatre battements et laisser le ん occuper le sien.",
+            "Quatre mores : せ・ん・せ・い. Le ん est un temps entier, pas une simple nasalisation de la voyelle qui précède. Le francophone tend à produire « sen-sé » en deux temps nasalisés ; il faut au contraire poser quatre battements et laisser le ん occuper le sien.",
         },
         {
           type: "tip",
@@ -71,7 +71,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français marque un mot en frappant une syllabe plus fort et plus longtemps. Le japonais standard ne fait rien de tel : l'intensité reste plate, et c'est la hauteur de la voix qui bouge. Chaque more est simplement haute ou basse — deux niveaux, pas davantage. Un mot comporte au plus une chute de hauteur, et une fois la voix descendue elle ne remonte pas à l'intérieur du groupe. C'est ce qu'on appelle l'accent de hauteur, et il ne varie ni avec l'émotion ni avec la place du mot dans la phrase.",
+            "Le français marque un mot en frappant une syllabe plus fort et plus longtemps. Le japonais standard ne fait rien de tel : l'intensité reste plate, et c'est la hauteur de la voix qui bouge. Chaque more est simplement haute ou basse : deux niveaux, pas davantage. Un mot comporte au plus une chute de hauteur, et une fois la voix descendue elle ne remonte pas à l'intérieur du groupe. C'est ce qu'on appelle l'accent de hauteur, et il ne varie ni avec l'émotion ni avec la place du mot dans la phrase.",
         },
         {
           type: "text",
@@ -124,7 +124,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Quelques paires de mots ne se distinguent que par leur schéma de hauteur. Elles sont peu nombreuses et le contexte lève presque toujours l'ambiguïté — personne ne confond vraiment la pluie et un bonbon dans une conversation. Leur intérêt est ailleurs : elles rendent audible une différence que l'oreille francophone ne perçoit pas encore, et travailler dessus affine l'écoute pour tout le reste du vocabulaire.",
+            "Quelques paires de mots ne se distinguent que par leur schéma de hauteur. Elles sont peu nombreuses et le contexte lève presque toujours l'ambiguïté : personne ne confond vraiment la pluie et un bonbon dans une conversation. Leur intérêt est ailleurs : elles rendent audible une différence que l'oreille francophone ne perçoit pas encore, et travailler dessus affine l'écoute pour tout le reste du vocabulaire.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit07: CourseUnit = {
           romanization: "ame",
           translation: "la pluie / le bonbon",
           content:
-            "La pluie est atamadaka : A haut, me bas, la chute est immédiate. Le bonbon est heiban : a bas, ME haut, sans aucune chute — あめが garde le が haut. Deux mots identiques à l'écrit en kana, deux courbes de hauteur opposées.",
+            "La pluie est atamadaka : A haut, me bas, la chute est immédiate. Le bonbon est heiban : a bas, ME haut, sans aucune chute. あめが garde le が haut. Deux mots identiques à l'écrit en kana, deux courbes de hauteur opposées.",
         },
         {
           type: "example",
@@ -150,7 +150,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour l'entraînement à l'écoute, l'application dispose d'une page dédiée : /accent. Tu y écoutes des mots isolés et des paires minimales, et tu dois identifier où tombe la chute. Deux ou trois minutes par session valent mieux qu'une longue séance mensuelle — c'est une compétence perceptive, elle se construit par répétition courte et régulière.",
+            "Pour l'entraînement à l'écoute, l'application dispose d'une page dédiée : /accent. Tu y écoutes des mots isolés et des paires minimales, et tu dois identifier où tombe la chute. Deux ou trois minutes par session valent mieux qu'une longue séance mensuelle : c'est une compétence perceptive, elle se construit par répétition courte et régulière.",
         },
         {
           type: "warning",
@@ -160,7 +160,7 @@ export const unit07: CourseUnit = {
         {
           type: "tip",
           content:
-            "Enregistre-toi en disant あめ dans les deux schémas, puis réécoute-toi le lendemain sans regarder tes notes : si tu ne distingues pas tes deux versions, c'est la production qui manque, pas l'oreille. C'est le test le plus honnête et le plus rapide.",
+            "Enregistre-toi en disant あめ dans les deux schémas, puis réécoute-toi le lendemain sans regarder tes notes : si tu ne distingues pas tes deux versions, c'est la production qui manque, pas l'oreille. C'est le test le plus rapide.",
         },
       ],
     },

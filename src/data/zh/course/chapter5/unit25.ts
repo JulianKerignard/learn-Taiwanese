@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit25: CourseUnit = {
   id: "unit-25",
   number: 25,
-  title: "Culture et fêtes taïwanaises",
+  title: "Les fêtes et les temples",
   titleNative: "台灣文化和節日",
   chapter: 5,
   description:
-    "Apprends à exprimer la fréquence et la participation, découvre les grandes fêtes taïwanaises et l'univers des temples.",
+    "Dire la fréquence et la participation, les grandes fêtes taïwanaises, et ce qu'on fait dans les temples.",
   icon: "節",
 
   sections: [
@@ -75,7 +75,7 @@ export const unit25: CourseUnit = {
           romanization: "guònián kuàilè! gōngxǐ fācái!",
           translation: "Bonne année ! Prospérité !",
           content:
-            "過年 / 春節 (Nouvel An chinois, janvier-février) est LA fête la plus importante. Traditions : 紅包 (enveloppes rouges avec de l'argent), 年夜飯 (dîner du réveillon en famille), 放鞭炮 (pétards). Tout le pays s'arrête pendant une semaine.",
+            "過年 / 春節 (Nouvel An chinois, janvier-février) est la fête la plus importante. Traditions : 紅包 (enveloppes rouges avec de l'argent), 年夜飯 (dîner du réveillon en famille), 放鞭炮 (pétards). Tout le pays s'arrête pendant une semaine.",
         },
         {
           type: "example",
@@ -83,7 +83,7 @@ export const unit25: CourseUnit = {
           romanization: "zhōngqiū jié kuàilè! wǒmen lái kǎoròu ba!",
           translation: "Joyeuse Fête de la Lune ! On fait un BBQ !",
           content:
-            "中秋節 (Fête de la Lune, septembre) : on mange des 月餅 (gâteaux de lune), on regarde la pleine lune, et — spécialité taïwanaise — on fait un 烤肉 (barbecue) ! C'est devenu une tradition à Taïwan depuis les années 80.",
+            "中秋節 (Fête de la Lune, septembre) : on mange des 月餅 (gâteaux de lune), on regarde la pleine lune, et on fait un 烤肉 (barbecue), une spécialité taïwanaise. C'est devenu une tradition à Taïwan depuis les années 80.",
         },
         {
           type: "example",
@@ -110,14 +110,14 @@ export const unit25: CourseUnit = {
         {
           type: "text",
           content:
-            "Les fêtes taïwanaises rythment l'année. Voici les 3 incontournables expliquées en profondeur :\n\n過年 / 春節 — Nouvel An Chinois (janvier-février) :\nC'est LA fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant PAIR (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets NEUFS (va à la banque avant les fêtes pour les échanger), ne PAS ouvrir l'enveloppe devant le donneur (c'est impoli — attends d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1,600 à 6,000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). TOUT est fermé — restaurants, magasins, même les 7-Eleven ont des horaires réduits. Fais tes courses AVANT. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節 — Fête de la Lune (septembre) :\nLa fête du barbecue ! Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire géniale associant la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) — des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête — offrir des pomelos est une tradition.\n\n端午節 — Festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans — les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur — c'est comme le débat pain au chocolat vs chocolatine en France.",
+            "Les fêtes taïwanaises rythment l'année. Voici les trois principales :\n\n過年 / 春節, le Nouvel An chinois (janvier-février) :\nC'est la fête la plus importante. Toute la vie s'arrête pendant 5-7 jours.\n- 除夕 (chúxī, la veille) : le repas en famille (年夜飯 niányè fàn) est l'événement de l'année. Chaque plat a un sens symbolique : le poisson (魚 yú) symbolise 年年有餘 (niánnián yǒuyú, avoir toujours en abondance, car 魚 et 餘 se prononcent pareil), les nouilles longues (長壽麵 chángshòu miàn) symbolisent la longévité, les raviolis (水餃 shuǐjiǎo) symbolisent la richesse (leur forme rappelle les anciens lingots d'or).\n- 紅包 (hóngbāo, enveloppes rouges) : les aînés donnent de l'argent dans des enveloppes rouges aux plus jeunes et aux célibataires. Règles strictes : montant pair (jamais 4, le chiffre de la mort car 四 sì sonne comme 死 sǐ), billets neufs (va à la banque avant les fêtes pour les échanger), ne pas ouvrir l'enveloppe devant le donneur (c'est impoli, attends d'être seul). Montants typiques entre amis/collègues : 600, 800, 1200 NT$. Montants familiaux : 1 600 à 6 000 NT$ ou plus.\n- 初一 à 初五 (chūyī à chūwǔ, 1er au 5e jour) : visites familiales, temples, pétards (放鞭炮 fàng biānpào). Tout est fermé : restaurants, magasins, même les 7-Eleven ont des horaires réduits. Fais tes courses avant. Les transports longue distance sont bondés car tout le monde rentre dans sa ville natale (回老家 huí lǎojiā).\n\n中秋節, la fête de la Lune (septembre) :\nLa fête du barbecue. Oui, à Taïwan, la Fête de la Lune = BBQ entre amis. C'est une tradition typiquement taïwanaise qui date des années 1980, quand une marque de sauce BBQ a lancé une campagne publicitaire qui associait la Fête de la Lune au barbecue. Tout le monde sort ses grills devant l'immeuble, sur les trottoirs, dans les parcs. On mange des 月餅 (yuèbǐng, gâteaux de lune) : des pâtisseries rondes fourrées (haricot rouge, jaune d'œuf, taro...), on contemple la pleine lune, et on raconte la légende de 嫦娥 (Cháng'é, la déesse de la Lune qui y vit avec son lapin de jade). Les 文旦 (wéndàn, pomelos) sont aussi un symbole de cette fête. Offrir des pomelos est une tradition.\n\n端午節, le festival des bateaux-dragons (juin) :\nOn mange des 粽子 (zòngzi, boulettes de riz gluant dans des feuilles de bambou) et on regarde les courses de bateaux-dragons (龍舟比賽 lóngzhōu bǐsài). La fête commémore le poète 屈原 (Qūyuán) qui s'est noyé dans une rivière il y a plus de 2000 ans : les villageois ont jeté du riz dans l'eau pour que les poissons ne mangent pas son corps, et ont ramé leurs bateaux pour tenter de le retrouver. Les 粽子 taïwanais existent en deux styles : 北部粽 (běibù zòng, style du nord, cuit à la vapeur, riz plus ferme) et 南部粽 (nánbù zòng, style du sud, bouilli, riz plus mou). Les Taïwanais débattent passionnément de quel style est le meilleur. C'est comme le débat pain au chocolat vs chocolatine en France.",
         },
         {
           type: "example",
           native: "你喜歡吃北部粽還是南部粽？",
           romanization: "nǐ xǐhuān chī běibù zòng háishì nánbù zòng?",
           translation: "Tu préfères les zongzi du nord ou du sud ?",
-          content: "Question qui déclenche un débat passionné chez les Taïwanais. Choisis ton camp avec prudence !",
+          content: "Question qui déclenche un débat passionné chez les Taïwanais. Choisis ton camp avec prudence.",
         },
         {
           type: "example",
@@ -134,7 +134,7 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "Tabous culturels à connaître : ne JAMAIS offrir une horloge (送鐘 sòng zhōng = envoyer à la mort, même son que 送終). Ne pas offrir de parapluie (傘 sǎn = même son que 散 sàn, se séparer). Ne pas offrir de chaussures (鞋 xié = même son que 邪 xié, le mal). Ne pas planter les baguettes verticalement dans le riz (ça ressemble à de l'encens pour les morts). Ne pas offrir en nombre de 4 (四 sì = même son que 死 sǐ, mourir). Toujours offrir en nombre pair pour les occasions heureuses.",
+            "Tabous culturels à connaître : ne jamais offrir une horloge (送鐘 sòng zhōng = envoyer à la mort, même son que 送終). Ne pas offrir de parapluie (傘 sǎn = même son que 散 sàn, se séparer). Ne pas offrir de chaussures (鞋 xié = même son que 邪 xié, le mal). Ne pas planter les baguettes verticalement dans le riz (ça ressemble à de l'encens pour les morts). Ne pas offrir en nombre de 4 (四 sì = même son que 死 sǐ, mourir). Toujours offrir en nombre pair pour les occasions heureuses.",
         },
       ],
     },
@@ -163,12 +163,12 @@ export const unit25: CourseUnit = {
         {
           type: "warning",
           content:
-            "Tabous importants : ne JAMAIS planter tes baguettes verticalement dans un bol de riz — c'est un geste réservé aux offrandes pour les morts. C'est l'une des pires choses que tu puisses faire à table.",
+            "Tabous importants : ne jamais planter tes baguettes verticalement dans un bol de riz. C'est un geste réservé aux offrandes pour les morts. C'est l'une des pires choses que tu puisses faire à table.",
         },
         {
           type: "text",
           content:
-            "Les 紅包 (enveloppes rouges) contiennent de l'argent et se donnent lors du Nouvel An, des mariages et autres occasions joyeuses. Règles : le montant doit être pair (les nombres pairs sont de bon augure), et JAMAIS un montant contenant le chiffre 4 (四 sì sonne comme 死 sǐ, la mort).",
+            "Les 紅包 (enveloppes rouges) contiennent de l'argent et se donnent lors du Nouvel An, des mariages et autres occasions joyeuses. Règles : le montant doit être pair (les nombres pairs sont de bon augure), et jamais un montant contenant le chiffre 4 (四 sì sonne comme 死 sǐ, la mort).",
         },
         {
           type: "example",
@@ -233,7 +233,7 @@ export const unit25: CourseUnit = {
         native: "好期待！恭喜發財！",
         romanization: "hǎo qīdài! gōngxǐ fācái!",
         french: "J'ai tellement hâte ! Prospérité !",
-        note: "期待 = avoir hâte / attendre avec impatience.",
+        note: "期待 = avoir hâte, attendre avec impatience.",
       },
     ],
   },
@@ -250,7 +250,7 @@ export const unit25: CourseUnit = {
       term: "過年",
       romanization: "guònián",
       reading: "ㄍㄨㄛˋ ㄋㄧㄢˊ",
-      french: "Fêter le Nouvel An / Nouvel An chinois",
+      french: "Fêter le Nouvel An, Nouvel An chinois",
       english: "Chinese New Year / to celebrate New Year",
       example: {
         sentence: "你在台灣過年嗎？",
@@ -262,7 +262,7 @@ export const unit25: CourseUnit = {
       term: "中秋節",
       romanization: "zhōngqiū jié",
       reading: "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ",
-      french: "Fête de la Lune / Fête de la mi-automne",
+      french: "Fête de la Lune, fête de la mi-automne",
       english: "Mid-Autumn Festival",
       example: {
         sentence: "中秋節要吃月餅。",
@@ -274,7 +274,7 @@ export const unit25: CourseUnit = {
       term: "節日",
       romanization: "jiérì",
       reading: "ㄐㄧㄝˊ ㄖˋ",
-      french: "Fête / jour férié",
+      french: "Fête, jour férié",
       english: "Festival / holiday",
       example: {
         sentence: "台灣有很多傳統節日。",
@@ -322,7 +322,7 @@ export const unit25: CourseUnit = {
       term: "拜拜",
       romanization: "bàibài",
       reading: "ㄅㄞˋ ㄅㄞˋ",
-      french: "Prier / faire des offrandes",
+      french: "Prier, faire des offrandes",
       english: "To pray / to worship",
       example: {
         sentence: "初一要去廟裡拜拜。",
@@ -334,7 +334,7 @@ export const unit25: CourseUnit = {
       term: "每天",
       romanization: "měitiān",
       reading: "ㄇㄟˇ ㄊㄧㄢ",
-      french: "Chaque jour / tous les jours",
+      french: "Chaque jour, tous les jours",
       english: "Every day",
       example: {
         sentence: "我每天都學中文。",
@@ -370,7 +370,7 @@ export const unit25: CourseUnit = {
       term: "的時候",
       romanization: "de shíhou",
       reading: "ㄉㄜ˙ ㄕˊ ㄏㄡˋ",
-      french: "Quand / au moment de",
+      french: "Quand, au moment de",
       english: "When / at the time of",
       example: {
         sentence: "吃飯的時候不要看手機。",
@@ -382,7 +382,7 @@ export const unit25: CourseUnit = {
       term: "傳統",
       romanization: "chuántǒng",
       reading: "ㄔㄨㄢˊ ㄊㄨㄥˇ",
-      french: "Traditionnel / tradition",
+      french: "Traditionnel, tradition",
       english: "Traditional / tradition",
       example: {
         sentence: "這是台灣的傳統習俗。",
@@ -394,7 +394,7 @@ export const unit25: CourseUnit = {
       term: "習俗",
       romanization: "xísú",
       reading: "ㄒㄧˊ ㄙㄨˊ",
-      french: "Coutume / us et coutumes",
+      french: "Coutume, us et coutumes",
       english: "Custom / tradition",
       example: {
         sentence: "每個地方有不同的習俗。",
@@ -406,7 +406,7 @@ export const unit25: CourseUnit = {
       term: "慶祝",
       romanization: "qìngzhù",
       reading: "ㄑㄧㄥˋ ㄓㄨˋ",
-      french: "Célébrer / fêter",
+      french: "Célébrer, fêter",
       english: "To celebrate",
       example: {
         sentence: "我們一起慶祝生日吧！",
@@ -418,7 +418,7 @@ export const unit25: CourseUnit = {
       term: "放假",
       romanization: "fàngjià",
       reading: "ㄈㄤˋ ㄐㄧㄚˋ",
-      french: "Être en vacances / avoir congé",
+      french: "Être en vacances, avoir congé",
       english: "To have a holiday / day off",
       example: {
         sentence: "過年放假一個星期。",
@@ -492,9 +492,9 @@ export const unit25: CourseUnit = {
       id: "unit-25-ex6",
       type: "translate",
       question: "Que signifie 拜拜 dans le contexte des temples ?",
-      correctAnswer: "Prier / faire des offrandes",
+      correctAnswer: "Prier, faire des offrandes",
       options: [
-        "Prier / faire des offrandes",
+        "Prier, faire des offrandes",
         "Dire au revoir",
         "Acheter de l'encens",
         "Visiter un musée",

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit43: CourseUnit = {
   id: "unit-43",
   number: 43,
-  title: "Révision 1 : chapitres 1 et 2",
+  title: "Cinq points à retenir du HSK 1",
   titleNative: "複習一——第一、二章總複習",
   chapter: 3,
   description:
-    "Unité de révision pure. Aucun nouveau contenu : on révise les tons, la structure SVO, les classificateurs, les questions et le vocabulaire de survie des chapitres 1 et 2.",
+    "Rien de nouveau : les tons, l'ordre des mots, les classificateurs, les questions et le vocabulaire des chapitres 1 et 2.",
   icon: "複",
 
   sections: [
@@ -18,19 +18,19 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 1 — Les tons. Le mandarin a 4 tons + 1 ton neutre. Chaque ton change le sens du mot. 買 mǎi (acheter, ton 3) vs 賣 mài (vendre, ton 4). Sandhi : deux tons 3 → le premier passe en ton 2 (你好 = ni hao).",
+            "**Point 1 : les tons.** Le mandarin a 4 tons + 1 ton neutre. Chaque ton change le sens du mot. 買 mǎi (acheter, ton 3) vs 賣 mài (vendre, ton 4). Sandhi : deux tons 3 → le premier passe en ton 2 (你好 = ni hao).",
         },
         {
           type: "example",
           native: "湯 tāng / 糖 táng / 躺 tǎng / 燙 tàng",
           romanization: "tāng / táng / tǎng / tàng",
-          translation: "soupe / sucre / s'allonger / brûlant",
-          content: "Les 4 tons sur le même son — preuve que les tons sont du vocabulaire.",
+          translation: "soupe, sucre, s'allonger, brûlant",
+          content: "Les 4 tons sur le même son : preuve que les tons sont du vocabulaire.",
         },
         {
           type: "text",
           content:
-            "POINT 2 — Structure SVO. Le chinois suit un ordre rigide : Sujet + Verbe + Objet. 我吃飯 (je mange). Les marqueurs de temps se placent AVANT le verbe : 我昨天吃了飯 (j'ai mangé hier).",
+            "**Point 2 : structure SVO.** Le chinois suit un ordre rigide : Sujet + Verbe + Objet. 我吃飯 (je mange). Les marqueurs de temps se placent avant le verbe : 我昨天吃了飯 (j'ai mangé hier).",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 3 — Les classificateurs. Structure obligatoire : nombre + classificateur + nom. 個 (universel), 隻 (animaux), 張 (plat), 條 (long), 杯/碗/瓶 (contenants). En cas de doute → 個.",
+            "**Point 3 : les classificateurs.** Structure obligatoire : nombre + classificateur + nom. 個 (universel), 隻 (animaux), 張 (plat), 條 (long), 杯/碗/瓶 (contenants). En cas de doute → 個.",
         },
         {
           type: "example",
@@ -54,7 +54,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 4 — Les questions. Trois méthodes : ajouter 嗎 en fin de phrase, utiliser A不A (去不去？), ou utiliser un mot interrogatif (什麼, 哪裡, 多少, 幾). Le chinois n'a pas d'inversion sujet-verbe pour les questions.",
+            "**Point 4 : les questions.** Trois méthodes : ajouter 嗎 en fin de phrase, utiliser A不A (去不去？), ou utiliser un mot interrogatif (什麼, 哪裡, 多少, 幾). Le chinois n'a pas d'inversion sujet-verbe pour les questions.",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 5 — Survie : directions et restaurant. 我要... (je veux), 內用/外帶 (sur place/à emporter), 左/右/直走 (gauche/droite/tout droit), 好吃 (délicieux), 不好意思 (excusez-moi).",
+            "**Point 5 : directions et restaurant.** 我要... (je veux), 內用/外帶 (sur place/à emporter), 左/右/直走 (gauche/droite/tout droit), 好吃 (délicieux), 不好意思 (excusez-moi).",
         },
       ],
     },
@@ -77,7 +77,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Les exercices suivants MÉLANGENT les concepts de plusieurs unités. Chaque phrase nécessite de combiner classificateurs + questions + vocabulaire restaurant + structure SVO. C'est là que la révision prend tout son sens.",
+            "Les exercices suivants mélangent les concepts de plusieurs unités. Chaque phrase nécessite de combiner classificateurs + questions + vocabulaire restaurant + structure SVO.",
         },
         {
           type: "example",
@@ -137,16 +137,16 @@ export const unit43: CourseUnit = {
           native: "不好意思，可以說慢一點嗎？",
           romanization: "bù hǎo yìsi, kěyǐ shuō màn yìdiǎn ma?",
           translation: "Excusez-moi, pouvez-vous parler plus lentement ?",
-          content: "Phrase 5 : teste politesse + survie débutant.",
+          content: "Phrase 5 : teste la politesse et une phrase utile au débutant.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "Si tu réussis 70%+, tu es prêt pour le chapitre 3",
-    "Les classificateurs sont les plus oubliés — révise-les",
-    "Les tons se travaillent TOUS LES JOURS",
+    "À partir de 70 % de bonnes réponses, tu es prêt pour le chapitre 3.",
+    "Les classificateurs s'oublient vite : révise-les.",
+    "Les tons se travaillent tous les jours.",
   ],
 
   vocabulary: [],
@@ -194,12 +194,12 @@ export const unit43: CourseUnit = {
       id: "unit-43-ex4",
       type: "comprehension",
       question: "Quel classificateur utilise-t-on pour commander un taxi ?",
-      correctAnswer: "輛 — les véhicules utilisent 輛",
+      correctAnswer: "輛 : les véhicules utilisent 輛",
       options: [
-        "輛 — les véhicules utilisent 輛",
-        "台 — les machines utilisent 台",
-        "個 — le classificateur universel",
-        "隻 — pour les animaux",
+        "輛 : les véhicules utilisent 輛",
+        "台 : les machines utilisent 台",
+        "個 : le classificateur universel",
+        "隻 : pour les animaux",
       ],
     },
     {
@@ -236,12 +236,12 @@ export const unit43: CourseUnit = {
       id: "unit-43-ex7",
       type: "comprehension",
       question: "Comment se prononce 你好 à cause du sandhi tonal ?",
-      correctAnswer: "ni hao — le premier ton 3 passe en ton 2",
+      correctAnswer: "ni hao : le premier ton 3 passe en ton 2",
       options: [
-        "ni hao — le premier ton 3 passe en ton 2",
-        "ni hao — les deux restent ton 3",
-        "ni hao — le deuxième passe en ton 2",
-        "ni hao — les deux passent en ton 1",
+        "ni hao : le premier ton 3 passe en ton 2",
+        "ni hao : les deux restent ton 3",
+        "ni hao : le deuxième passe en ton 2",
+        "ni hao : les deux passent en ton 1",
       ],
     },
     {

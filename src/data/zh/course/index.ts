@@ -119,16 +119,16 @@ export const chapters: Chapter[] = [
   },
   {
     number: 2,
-    title: "Survivre à Taïwan",
+    title: "Se débrouiller à Taïwan",
     titleNative: "生存",
-    description: "Conversations essentielles pour le quotidien",
+    description: "Les conversations du quotidien",
     unitIds: ["unit-08", "unit-09", "unit-10", "unit-11", "unit-12", "unit-13", "unit-33", "unit-41", "unit-42", "unit-45", "unit-46", "unit-47", "unit-53", "unit-61", "unit-62", "unit-63", "unit-64", "unit-65", "unit-66", "unit-67", "unit-68", "unit-69", "unit-70", "unit-71"],
   },
   {
     number: 3,
     title: "Construire des phrases",
     titleNative: "造句",
-    description: "Grammaire essentielle et particules",
+    description: "La grammaire de base et les particules",
     unitIds: ["unit-14", "unit-15", "unit-16", "unit-34", "unit-43", "unit-17", "unit-72", "unit-73", "unit-74", "unit-75", "unit-76", "unit-77"],
   },
   {
@@ -154,7 +154,7 @@ export const chapters: Chapter[] = [
   },
   {
     number: 7,
-    title: "Maîtriser",
+    title: "Faire le bilan",
     titleNative: "精通",
     description: "Bilan et consolidation",
     unitIds: ["unit-29", "unit-30"],

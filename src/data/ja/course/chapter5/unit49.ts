@@ -7,7 +7,7 @@ export const unit49: CourseUnit = {
   title: "Même si, alors que : ても, のに, けど",
   titleNative: "逆接：〜ても・〜のに・〜けど",
   description:
-    "Trois manières d'opposer deux idées, du plus neutre au plus chargé. 〜ても pour « même si » et « peu importe », 〜のに pour « alors que », avec la surprise ou le dépit qu'il transporte, et けど / が pour l'opposition simple — et pour la phrase qu'on laisse volontairement en suspens.",
+    "Trois manières d'opposer deux idées, du plus neutre au plus chargé. 〜ても pour « même si » et « peu importe », 〜のに pour « alors que », avec la surprise ou le dépit qu'il transporte, et けど / が pour l'opposition simple ou pour la phrase qu'on laisse volontairement en suspens.",
   icon: "逆",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Prends la forme en て et ajoute も : 雨が降っても, « même s'il pleut ». Le résultat annoncé dans la seconde partie ne dépend pas de la condition : il aura lieu de toute façon. Adjectif en い : 高い → 高くても ; adjectif en な et nom : 静かでも、雨でも. Au négatif : 行かなくても, « même sans y aller » — c'est la base du なくてもいい de l'unité 22.",
+            "Prends la forme en て et ajoute も : 雨が降っても, « même s'il pleut ». Le résultat annoncé dans la seconde partie ne dépend pas de la condition : il aura lieu de toute façon. Adjectif en い : 高い → 高くても ; adjectif en な et nom : 静かでも、雨でも. Au négatif : 行かなくても, « même sans y aller ». C'est la base du なくてもいい de l'unité 22.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme neutre + のに : « alors que ». Contrairement à ても, のに ne parle pas d'une hypothèse mais d'un fait réel : la première partie est vraie, et la seconde contredit ce qu'on en attendait. Après un nom ou un adjectif en な, だ devient な : 日曜日なのに、静かなのに — la même règle que pour ので.",
+            "Forme neutre + のに : « alors que ». Contrairement à ても, のに ne parle pas d'une hypothèse mais d'un fait réel : la première partie est vraie, et la seconde contredit ce qu'on en attendait. Après un nom ou un adjectif en な, だ devient な : 日曜日なのに、静かなのに, la même règle que pour ので.",
         },
         {
           type: "example",
@@ -134,7 +134,7 @@ export const unit49: CourseUnit = {
         {
           type: "text",
           content:
-            "のに est un mot chargé. Il est parfaitement naturel quand tu parles de toi-même (早く寝たのに、眠い, « je me suis couché tôt et pourtant j'ai sommeil ») ou dans une conversation entre proches. Dirigé vers quelqu'un en face de toi, en revanche, il devient un reproche direct, et le japonais évite ce genre de confrontation ouverte.",
+            "のに est un mot chargé. Il est naturel quand tu parles de toi-même (早く寝たのに、眠い, « je me suis couché tôt et pourtant j'ai sommeil ») ou dans une conversation entre proches. Dirigé vers quelqu'un en face de toi, en revanche, il devient un reproche direct, et le japonais évite ce genre de confrontation ouverte.",
         },
         {
           type: "example",
@@ -142,7 +142,7 @@ export const unit49: CourseUnit = {
           romanization: "sanji ni kuru to itta noni...",
           translation: "Tu avais pourtant dit que tu viendrais à trois heures…",
           content:
-            "Entre amis, c'est une plainte ordinaire. Dit à un collègue ou à un client, c'est une accusation. Même à mi-voix, la phrase est parfaitement claire.",
+            "Entre amis, c'est une plainte ordinaire. Dit à un collègue ou à un client, c'est une accusation. Même à mi-voix, la phrase est claire.",
         },
         {
           type: "text",

@@ -7,7 +7,7 @@ export const unit01: CourseUnit = {
   titleNative: "中文怎麼運作？",
   chapter: 1,
   description:
-    "Découvre les bases du chinois mandarin : une langue sans conjugaison, sans alphabet, mais avec une logique imparable.",
+    "Les bases du mandarin : une langue sans conjugaison ni alphabet, où l'ordre des mots fait le sens.",
   icon: "文",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Le chinois mandarin est radicalement différent du français, mais c'est justement ce qui le rend fascinant. Oublie tout ce que tu connais de la grammaire française : pas de conjugaison, pas de genre masculin/féminin, pas de pluriel marqué. Le verbe reste toujours le même, quelle que soit la personne ou le temps.",
+            "Le mandarin n'a presque rien de commun avec la grammaire française : pas de conjugaison, pas de genre masculin ou féminin, pas de pluriel marqué. Le verbe reste toujours le même, quelle que soit la personne ou le temps.",
         },
         {
           type: "comparison",
@@ -33,7 +33,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Cette logique compositionnelle est omniprésente : 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) — un « véhicule à feu ». Une fois que tu comprends cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
+            "Chaque caractère chinois représente une syllabe et porte un sens. Le mot 電腦 (diànnǎo, ordinateur) se décompose en 電 (diàn, électricité) et 腦 (nǎo, cerveau). Un ordinateur, c'est littéralement un « cerveau électrique ». Beaucoup de mots se composent ainsi. 火車 (huǒchē, train) = 火 (feu) + 車 (véhicule) : un « véhicule à feu ». Une fois que tu comprends cette mécanique, apprendre de nouveaux mots devient un jeu de construction logique plutôt qu'un exercice de mémorisation arbitraire.",
         },
         {
           type: "example",
@@ -54,32 +54,32 @@ export const unit01: CourseUnit = {
         {
           type: "tip",
           content:
-            "Première bonne nouvelle pour les francophones : la grammaire chinoise est si simple qu'un débutant peut former des phrases correctes dès le premier jour. Il suffit de mettre les mots dans le bon ordre — pas besoin de conjuguer quoi que ce soit.",
+            "La grammaire chinoise est si simple qu'un débutant peut former des phrases correctes dès le premier jour. Il suffit de mettre les mots dans le bon ordre : pas besoin de conjuguer quoi que ce soit.",
         },
         {
           type: "tip",
           content:
-            "Deuxième bonne nouvelle : les caractères suivent une logique. Ce ne sont pas des dessins aléatoires. Les radicaux (composants récurrents) te donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus tu en apprends, plus les suivants deviennent faciles.",
+            "Les caractères ne sont pas des dessins aléatoires, ils suivent une logique : les radicaux (composants récurrents) te donnent des indices sur le sens, et les composants phonétiques sur la prononciation. Plus tu en apprends, plus les suivants deviennent faciles.",
         },
         {
           type: "text",
           content:
-            "Troisième bonne nouvelle — et elle est de taille si tu viens à Taïwan : les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si ta prononciation est approximative, même si tes tons sont bancals, les gens feront l'effort de te comprendre, t'encourageront, et se montreront souvent émus que tu fasses l'effort d'apprendre leur langue.",
+            "Les Taïwanais sont d'une patience et d'une bienveillance remarquables avec les étrangers qui tentent de parler mandarin. Même si ta prononciation est approximative, même si tes tons sont bancals, les gens feront l'effort de te comprendre, t'encourageront, et se montreront souvent émus que tu fasses l'effort d'apprendre leur langue.",
         },
         {
           type: "text",
           content:
-            "Comparaison honnête — ce qui est PLUS SIMPLE en chinois : la grammaire (pas de conjugaison, pas de genre, pas d'articles), la formation des mots (logique compositionnelle), la syntaxe de base (SVO comme en français), les questions (il suffit d'ajouter 嗎 à la fin). Ce qui est PLUS COMPLEXE : l'écriture (des milliers de caractères à mémoriser), la prononciation (les 4 tons), certains sons inexistants en français (zh, ch, sh, r, ü), et les classificateurs (des petits mots qu'on place entre un nombre et un nom).",
+            "Par rapport au français, ce qui est plus simple en chinois : la grammaire (pas de conjugaison, pas de genre, pas d'articles), la formation des mots (logique compositionnelle), la syntaxe de base (SVO comme en français), les questions (il suffit d'ajouter 嗎 à la fin). Ce qui est plus complexe : l'écriture (des milliers de caractères à mémoriser), la prononciation (les 4 tons), certains sons inexistants en français (zh, ch, sh, r, ü), et les classificateurs (des petits mots qu'on place entre un nombre et un nom).",
         },
         {
           type: "warning",
           content:
-            "Ne te laisse pas décourager par les personnes qui te répondent en anglais quand tu essaies de parler chinois. Ce n'est pas parce que ton chinois est mauvais — c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou te faciliter la vie. Insiste poliment en chinois : c'est la meilleure façon de progresser.",
+            "Ne te laisse pas décourager par les personnes qui te répondent en anglais quand tu essaies de parler chinois. Ce n'est pas parce que ton chinois est mauvais : c'est souvent parce que les Taïwanais veulent pratiquer leur anglais ou te faciliter la vie. Insiste poliment en chinois : c'est la meilleure façon de progresser.",
         },
         {
           type: "tip",
           content:
-            "Bonne nouvelle : l'ordre des mots en chinois est Sujet + Verbe + Objet, exactement comme en français ! « Je mange du riz » = 我吃飯 (wǒ chī fàn), mot pour mot : je + manger + riz.",
+            "L'ordre des mots en chinois est Sujet + Verbe + Objet, exactement comme en français. « Je mange du riz » = 我吃飯 (wǒ chī fàn), mot pour mot : je + manger + riz.",
         },
         {
           type: "example",
@@ -112,7 +112,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Un caractère chinois n'est pas un dessin aléatoire. Il est construit selon des règles précises, généralement avec un radical sémantique (qui donne un indice sur le sens) et un composant phonétique (qui donne un indice sur la prononciation). Par exemple, le caractère 媽 (mā, maman) se compose du radical 女 (nǚ, femme) — qui indique que le sens est lié à une femme — et du composant 馬 (mǎ, cheval) qui n'a rien à voir avec le sens mais indique la prononciation approximative « ma ». Cette structure radical + phonétique s'applique à environ 80% des caractères chinois.",
+            "Un caractère chinois n'est pas un dessin aléatoire. Il est construit selon des règles précises, généralement avec un radical sémantique (qui donne un indice sur le sens) et un composant phonétique (qui donne un indice sur la prononciation). Par exemple, le caractère 媽 (mā, maman) se compose du radical 女 (nǚ, femme), qui indique que le sens est lié à une femme, et du composant 馬 (mǎ, cheval), qui n'a rien à voir avec le sens mais indique la prononciation approximative « ma ». Cette structure radical + phonétique s'applique à environ 80% des caractères chinois.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit01: CourseUnit = {
           native: "清 晴 請 情",
           romanization: "qīng qíng qǐng qíng",
           translation:
-            "clair/pur, ensoleillé, s'il vous plaît, sentiment — tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(cœur)",
+            "clair, ensoleillé, s'il vous plaît, sentiment. Tous partagent le composant phonétique 青 (qīng) mais ont des radicaux différents : 氵(eau), 日(soleil), 言(parole), 忄(cœur)",
         },
         {
           type: "example",
@@ -128,7 +128,7 @@ export const unit01: CourseUnit = {
           native: "河 海 湖 洗 游 泳 淚 漢",
           romanization: "hé hǎi hú xǐ yóu yǒng lèi hàn",
           translation:
-            "rivière, mer, lac, laver, nager, nager, larmes, Han (chinois) — tous contiennent le radical de l'eau",
+            "rivière, mer, lac, laver, nager, nager, larmes, Han (chinois). Tous contiennent le radical de l'eau",
         },
         {
           type: "example",
@@ -136,7 +136,7 @@ export const unit01: CourseUnit = {
           native: "吃 喝 叫 吹 唱 嗎 呢 吧",
           romanization: "chī hē jiào chuī chàng ma ne ba",
           translation:
-            "manger, boire, crier, souffler, chanter, particule interrogative, particule, particule — tous impliquent la bouche",
+            "manger, boire, crier, souffler, chanter, particule interrogative, particule, particule. Tous impliquent la bouche",
         },
         {
           type: "text",
@@ -145,7 +145,7 @@ export const unit01: CourseUnit = {
         },
         {
           type: "example",
-          content: "Les 10 caractères les plus simples — pictogrammes ancestraux",
+          content: "Les 10 caractères les plus simples : pictogrammes ancestraux",
           native: "一 二 三 人 大 小 日 月 山 水",
           romanization: "yī èr sān rén dà xiǎo rì yuè shān shuǐ",
           translation:
@@ -154,12 +154,12 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "L'étymologie visuelle des caractères aide énormément à la mémorisation. Le caractère 木 (mù) représente un arbre. Deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité). Le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes et une crinière. 魚 (yú, poisson) montrait un poisson avec sa tête et sa queue. Connaître ces origines transforme l'apprentissage : au lieu de mémoriser des traits abstraits, tu vois des images.",
+            "L'étymologie visuelle des caractères aide à les mémoriser. Le caractère 木 (mù) représente un arbre. Deux arbres côte à côte : 林 (lín) signifie « forêt, bosquet ». Trois arbres ? 森 (sēn) signifie « forêt dense ». La femme 女 (nǚ) sous un toit 宀 donne 安 (ān, paix, sécurité). Le caractère 馬 (mǎ, cheval) était à l'origine un dessin d'un cheval avec quatre pattes et une crinière. 魚 (yú, poisson) montrait un poisson avec sa tête et sa queue. Connaître ces origines transforme l'apprentissage : au lieu de mémoriser des traits abstraits, tu vois des images.",
         },
         {
           type: "tip",
           content:
-            "Les radicaux sont des composants récurrents qui donnent un indice sur le sens. Le radical 水 (eau, souvent écrit 氵 sur le côté) apparaît dans 河 (rivière), 海 (mer), 湖 (lac), 洗 (laver). Si tu vois 氵 dans un caractère, il y a de bonnes chances que ça ait un rapport avec l'eau !",
+            "Les radicaux sont des composants récurrents qui donnent un indice sur le sens. Le radical 水 (eau, souvent écrit 氵 sur le côté) apparaît dans 河 (rivière), 海 (mer), 湖 (lac), 洗 (laver). Si tu vois 氵 dans un caractère, il y a de bonnes chances que ça ait un rapport avec l'eau.",
         },
         {
           type: "text",
@@ -185,7 +185,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Zhuyin (注音), aussi appelé Bopomofo, est LE système utilisé à Taïwan. Ce sont des symboles phonétiques propres : ㄅㄆㄇㄈ (b, p, m, f). Les enfants taïwanais apprennent le zhuyin dès la maternelle, pas le pinyin. Tous les livres pour enfants, les claviers de téléphone taïwanais et les dictionnaires locaux utilisent le zhuyin.",
+            "Le Zhuyin (注音), aussi appelé Bopomofo, est le système utilisé à Taïwan. Ce sont des symboles phonétiques propres : ㄅㄆㄇㄈ (b, p, m, f). Les enfants taïwanais apprennent le zhuyin dès la maternelle, pas le pinyin. Tous les livres pour enfants, les claviers de téléphone taïwanais et les dictionnaires locaux utilisent le zhuyin.",
         },
         {
           type: "example",
@@ -249,7 +249,7 @@ export const unit01: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : 嗎 sert uniquement pour les questions oui/non. Pour les questions avec « quoi », « où », « qui », on utilise d'autres mots interrogatifs (on verra ça à l'unité 5).",
+            "Attention : 嗎 sert uniquement pour les questions oui/non. Pour les questions avec « quoi », « où », « qui », on utilise d'autres mots interrogatifs (on verra ça à l'unité 16).",
         },
       ],
     },
@@ -318,7 +318,7 @@ export const unit01: CourseUnit = {
       term: "我",
       romanization: "wǒ",
       reading: "ㄨㄛˇ",
-      french: "Je / moi",
+      french: "Je, moi",
       english: "I / me",
       example: {
         sentence: "我喜歡台灣。",
@@ -330,7 +330,7 @@ export const unit01: CourseUnit = {
       term: "你",
       romanization: "nǐ",
       reading: "ㄋㄧˇ",
-      french: "Tu / toi",
+      french: "Tu, toi",
       english: "You",
       example: {
         sentence: "你是法國人嗎？",
@@ -342,7 +342,7 @@ export const unit01: CourseUnit = {
       term: "他",
       romanization: "tā",
       reading: "ㄊㄚ",
-      french: "Il / lui",
+      french: "Il, lui",
       english: "He / him",
       example: {
         sentence: "他是台灣人。",
@@ -366,7 +366,7 @@ export const unit01: CourseUnit = {
       term: "是",
       romanization: "shì",
       reading: "ㄕˋ",
-      french: "Être / oui",
+      french: "Être, oui",
       english: "To be / yes",
       example: {
         sentence: "我是學生。",
@@ -390,7 +390,7 @@ export const unit01: CourseUnit = {
       term: "這",
       romanization: "zhè",
       reading: "ㄓㄜˋ",
-      french: "Ceci / ce",
+      french: "Ceci, ce",
       english: "This",
       example: {
         sentence: "這是什麼？",
@@ -402,7 +402,7 @@ export const unit01: CourseUnit = {
       term: "那",
       romanization: "nà",
       reading: "ㄋㄚˋ",
-      french: "Cela / ce... là",
+      french: "Cela, ce... là",
       english: "That",
       example: {
         sentence: "那是我的。",
@@ -414,7 +414,7 @@ export const unit01: CourseUnit = {
       term: "好",
       romanization: "hǎo",
       reading: "ㄏㄠˇ",
-      french: "Bon / bien",
+      french: "Bon, bien",
       english: "Good / well",
       example: {
         sentence: "台灣很好！",
@@ -426,7 +426,7 @@ export const unit01: CourseUnit = {
       term: "人",
       romanization: "rén",
       reading: "ㄖㄣˊ",
-      french: "Personne / gens",
+      french: "Personne, gens",
       english: "Person / people",
       example: {
         sentence: "台灣人很好。",
@@ -474,7 +474,7 @@ export const unit01: CourseUnit = {
       term: "歡迎",
       romanization: "huānyíng",
       reading: "ㄏㄨㄢ ㄧㄥˊ",
-      french: "Bienvenue / accueillir",
+      french: "Bienvenue, accueillir",
       english: "Welcome",
       example: {
         sentence: "歡迎來台灣！",
@@ -605,9 +605,9 @@ export const unit01: CourseUnit = {
       id: "unit-01-ex5",
       type: "translate",
       question: "Que signifie 你好嗎 ?",
-      correctAnswer: "Comment vas-tu ? / Tu vas bien ?",
+      correctAnswer: "Comment vas-tu ? Tu vas bien ?",
       options: [
-        "Comment vas-tu ? / Tu vas bien ?",
+        "Comment vas-tu ? Tu vas bien ?",
         "Bonjour !",
         "Au revoir !",
         "Merci beaucoup !",

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit69: CourseUnit = {
   id: "unit-69",
   number: 69,
-  title: "Pratique : vocabulaire en contexte",
+  title: "Décrire, comparer, parler de sa famille",
   titleNative: "詞彙情境練習",
   chapter: 2,
   description:
-    "Réactive et croise le vocabulaire appris dans les unités précédentes : nourriture, météo, corps, vêtements, famille, adjectifs, couleurs. Pas de nouveau vocabulaire — l'objectif est d'ancrer les mots dans des situations concrètes et variées.",
+    "Le vocabulaire des unités précédentes dans de nouvelles situations : nourriture, météo, corps, vêtements, famille, adjectifs, couleurs. Aucun mot nouveau.",
   icon: "詞",
 
   sections: [
@@ -36,7 +36,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation B : Tu as mal à la tête après avoir mangé trop de stinky tofu.",
+            "Situation B : Tu as mal à la tête après avoir mangé trop de tofu puant.",
         },
         {
           type: "example",
@@ -73,7 +73,7 @@ export const unit69: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation A : Tu fais du shopping au marché de Ximending et tu cherches un vêtement précis.",
+            "Situation A : Tu es au marché de Ximending et tu cherches un vêtement précis.",
         },
         {
           type: "example",
@@ -164,7 +164,7 @@ export const unit69: CourseUnit = {
   ],
 
   keyPoints: [
-    "Mots du quotidien : croise les champs lexicaux — météo + nourriture (今天很熱，我想喝冰的), corps + nourriture (吃太多了，頭很痛), météo + vêtements (下雨了，沒帶外套).",
+    "Croise les champs lexicaux du quotidien : météo + nourriture (今天很熱，我想喝冰的), corps + nourriture (吃太多了，頭很痛), météo + vêtements (下雨了，沒帶外套).",
     "Décrire et comparer : 大一點 (un peu plus grand), 比較 + adjectif (comparaison), couleur + 的 (celui qui est de cette couleur), 穿 + couleur + 衣服 (décrire quelqu'un).",
     "Famille et relations : 叔叔 / 阿姨 (pour s'adresser aux aînés), 我家有...個人 (présenter sa famille), 先走了 (prendre congé poliment).",
     "Stratégie de mémorisation : associer les mots à des situations vécues plutôt qu'à des listes. Un mot utilisé dans trois contextes différents est trois fois mieux ancré qu'un mot révisé trois fois de la même manière.",
@@ -182,7 +182,7 @@ export const unit69: CourseUnit = {
       options: ["冰", "熱", "甜", "大"],
       optionsHint: ["bīng", "rè", "tián", "dà"],
       optionsReading: ["ㄅㄧㄥ", "ㄖㄜˋ", "ㄊㄧㄢˊ", "ㄉㄚˋ"],
-      hint: "Le caractère qui signifie « glace / glacé ».",
+      hint: "Le caractère qui signifie « glace, glacé ».",
       hintReading: "ㄅㄧㄥ",
     },
     {
@@ -326,7 +326,7 @@ export const unit69: CourseUnit = {
       options: ["外套", "帽子", "鞋子", "手機"],
       optionsHint: ["wàitào", "màozi", "xiézi", "shǒujī"],
       optionsReading: ["ㄨㄞˋ ㄊㄠˋ", "ㄇㄠˋ ˙ㄗ", "ㄒㄧㄝˊ ˙ㄗ", "ㄕㄡˇ ㄐㄧ"],
-      hint: "Le mot pour « veste / manteau ».",
+      hint: "Le mot pour « veste, manteau ».",
       hintReading: "ㄨㄞˋ ㄊㄠˋ",
     },
     {

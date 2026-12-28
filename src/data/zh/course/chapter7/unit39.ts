@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit39: CourseUnit = {
   id: "unit-39",
   number: 39,
-  title: "Simulation TOCFL : test de niveau",
+  title: "Le TOCFL : l'examen et un test blanc",
   titleNative: "TOCFL模擬測驗",
   chapter: 8,
   description:
-    "Test de simulation au format TOCFL Band A. 20 exercices couvrant écoute, lecture, grammaire et production pour évaluer ton niveau réel.",
+    "Comment se passe le TOCFL, l'examen de Taïwan, et un test blanc au format Band A : 20 exercices d'écoute, de lecture, de grammaire et de production.",
   icon: "試",
 
   sections: [
@@ -23,7 +23,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Structure du TOCFL :\n\nBand A (入門基礎級) — Débutant\n  Level 1 : ~500 mots (vocabulaire de survie)\n  Level 2 : ~1000 mots (conversations quotidiennes)\n\nBand B (進階高階級) — Intermédiaire\n  Level 3 : ~2500 mots\n  Level 4 : ~5000 mots\n\nBand C (流利精通級) — Avancé\n  Level 5 : ~8000 mots\n  Level 6 : maîtrise complète",
+            "Structure du TOCFL :\n\nBand A (入門基礎級) : débutant\n  Level 1 : ~500 mots (vocabulaire de survie)\n  Level 2 : ~1000 mots (conversations quotidiennes)\n\nBand B (進階高階級) : intermédiaire\n  Level 3 : ~2500 mots\n  Level 4 : ~5000 mots\n\nBand C (流利精通級) : avancé\n  Level 5 : ~8000 mots\n  Level 6 : maîtrise complète",
         },
         {
           type: "text",
@@ -33,7 +33,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Avec ce parcours de 40 unités, tu vises Band A Level 1-2. Tu connais environ 600 mots et les structures grammaticales essentielles — c'est suffisant pour passer le test avec confiance.",
+            "Avec ce parcours, tu vises le Band A, Level 1-2. Tu connais environ 600 mots et les principales structures grammaticales : c'est suffisant pour passer le test avec confiance.",
         },
         {
           type: "tip",
@@ -49,22 +49,22 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Stratégie n°1 : Lire toutes les options AVANT d'écouter ou de lire le texte. Savoir ce qu'on cherche permet de filtrer l'information pertinente.",
+            "**Stratégie n°1 : lire toutes les options avant d'écouter ou de lire le texte.** Savoir ce qu'on cherche permet de filtrer l'information pertinente.",
         },
         {
           type: "text",
           content:
-            "Stratégie n°2 : Éliminer les réponses impossibles. Même si tu ne comprends pas tout, tu peux souvent éliminer 1 ou 2 options clairement fausses, ce qui augmente tes chances.",
+            "**Stratégie n°2 : éliminer les réponses impossibles.** Même si tu ne comprends pas tout, tu peux souvent éliminer 1 ou 2 options clairement fausses, ce qui augmente tes chances.",
         },
         {
           type: "text",
           content:
-            "Stratégie n°3 : Les pièges courants du TOCFL Band A :\n\n- Tons similaires : 買 (mǎi, acheter) vs 賣 (mài, vendre)\n- Classificateurs erronés : 一個書 (faux) vs 一本書 (correct)\n- Confusion 了/過 : 我去了台南 (j'y suis allé) vs 我去過台南 (j'y suis déjà allé)\n- 不 vs 沒 : 不吃 (ne mange pas) vs 沒吃 (n'a pas mangé)\n- 會 vs 能 vs 可以 : nuances de capacité et permission",
+            "**Stratégie n°3 : connaître les pièges courants du TOCFL Band A.**\n\n- Tons similaires : 買 (mǎi, acheter) vs 賣 (mài, vendre)\n- Classificateurs erronés : 一個書 (faux) vs 一本書 (correct)\n- Confusion 了/過 : 我去了台南 (j'y suis allé) vs 我去過台南 (j'y suis déjà allé)\n- 不 vs 沒 : 不吃 (ne mange pas) vs 沒吃 (n'a pas mangé)\n- 會 vs 能 vs 可以 : nuances de capacité et permission",
         },
         {
           type: "text",
           content:
-            "Stratégie n°4 : Gestion du temps. Ne reste pas bloqué sur une question. Si après 30 secondes tu ne trouves pas, choisis ta meilleure option et passe à la suivante. Tu pourras revenir à la fin.",
+            "**Stratégie n°4 : gérer son temps.** Ne reste pas bloqué sur une question. Si après 30 secondes tu ne trouves pas, choisis ta meilleure option et passe à la suivante. Tu pourras revenir à la fin.",
         },
       ],
     },
@@ -75,7 +75,7 @@ export const unit39: CourseUnit = {
         {
           type: "text",
           content:
-            "Les sujets du TOCFL Band A tournent autour de la vie quotidienne — exactement ce que tu as étudié dans ce parcours :\n\n- Se présenter, parler de sa famille\n- Shopping, prix, paiement\n- Transport (MRT, bus, taxi, train)\n- Nourriture, restaurant, marché de nuit\n- Santé, hôpital, pharmacie\n- Météo, saisons, vêtements\n- Loisirs, voyages, week-end\n- Directions, lieux, orientation",
+            "Les sujets du TOCFL Band A tournent autour de la vie quotidienne, exactement ce que tu as étudié dans ce parcours :\n\n- Se présenter, parler de sa famille\n- Achats, prix, paiement\n- Transport (MRT, bus, taxi, train)\n- Nourriture, restaurant, marché de nuit\n- Santé, hôpital, pharmacie\n- Météo, saisons, vêtements\n- Loisirs, voyages, week-end\n- Directions, lieux, orientation",
         },
         {
           type: "text",
@@ -85,7 +85,7 @@ export const unit39: CourseUnit = {
         {
           type: "tip",
           content:
-            "Tu as fait 38 unités. Tu connais les tons, le zhuyin, les classificateurs, les particules aspectuelles, les connecteurs, la structure 把, et tu as une solide base culturelle taïwanaise. Tu es prêt. 加油！",
+            "Le parcours est presque fini. Tu connais les tons, le zhuyin, les classificateurs, les particules aspectuelles, les connecteurs, la structure 把, et tu as une solide base culturelle taïwanaise. Tu es prêt. 加油！",
         },
       ],
     },
@@ -93,8 +93,8 @@ export const unit39: CourseUnit = {
 
   keyPoints: [
     "Le TOCFL est le test officiel de mandarin de Taïwan. Band A (Level 1-2) correspond au niveau débutant (~500-1000 mots).",
-    "Stratégies clés : lire les options avant le texte, éliminer les réponses impossibles, ne pas rester bloqué.",
-    "Les sujets Band A couvrent la vie quotidienne : shopping, transport, nourriture, santé, directions — tout ce que tu as appris.",
+    "Stratégie : lire les options avant le texte, éliminer les réponses impossibles, ne pas rester bloqué.",
+    "Les sujets Band A couvrent la vie quotidienne : achats, transport, nourriture, santé, directions, tout ce que tu as appris.",
   ],
 
   vocabulary: [
@@ -102,7 +102,7 @@ export const unit39: CourseUnit = {
       term: "考試",
       romanization: "kǎoshì",
       reading: "ㄎㄠˇ ㄕˋ",
-      french: "Examen / test",
+      french: "Examen, test",
       english: "Exam / test",
       example: {
         sentence: "明天有考試，你準備好了嗎？",
@@ -114,7 +114,7 @@ export const unit39: CourseUnit = {
       term: "準備",
       romanization: "zhǔnbèi",
       reading: "ㄓㄨㄣˇ ㄅㄟˋ",
-      french: "Préparer / se préparer",
+      french: "Préparer, se préparer",
       english: "To prepare",
       example: {
         sentence: "我準備好了！",
@@ -126,7 +126,7 @@ export const unit39: CourseUnit = {
       term: "題目",
       romanization: "tímù",
       reading: "ㄊㄧˊ ㄇㄨˋ",
-      french: "Question / sujet (d'examen)",
+      french: "Question, sujet (d'examen)",
       english: "Question / topic",
       example: {
         sentence: "這個題目很難。",
@@ -150,7 +150,7 @@ export const unit39: CourseUnit = {
       term: "選擇",
       romanization: "xuǎnzé",
       reading: "ㄒㄩㄢˇ ㄗㄜˊ",
-      french: "Choisir / choix",
+      french: "Choisir, choix",
       english: "To choose / choice",
       example: {
         sentence: "請選擇正確的答案。",
@@ -162,7 +162,7 @@ export const unit39: CourseUnit = {
       term: "正確",
       romanization: "zhèngquè",
       reading: "ㄓㄥˋ ㄑㄩㄝˋ",
-      french: "Correct / exact",
+      french: "Correct, exact",
       english: "Correct / right",
       example: {
         sentence: "你的答案是正確的。",
@@ -174,7 +174,7 @@ export const unit39: CourseUnit = {
       term: "錯",
       romanization: "cuò",
       reading: "ㄘㄨㄛˋ",
-      french: "Faux / erreur",
+      french: "Faux, erreur",
       english: "Wrong / mistake",
       example: {
         sentence: "這個答案是錯的。",
@@ -186,7 +186,7 @@ export const unit39: CourseUnit = {
       term: "成績",
       romanization: "chéngjì",
       reading: "ㄔㄥˊ ㄐㄧˋ",
-      french: "Résultat / note",
+      french: "Résultat, note",
       english: "Score / grade",
       example: {
         sentence: "你的成績很好！",
@@ -198,7 +198,7 @@ export const unit39: CourseUnit = {
       term: "通過",
       romanization: "tōngguò",
       reading: "ㄊㄨㄥ ㄍㄨㄛˋ",
-      french: "Réussir (un examen) / passer",
+      french: "Réussir (un examen), passer",
       english: "To pass (an exam)",
       example: {
         sentence: "我通過了TOCFL考試！",
@@ -210,7 +210,7 @@ export const unit39: CourseUnit = {
       term: "及格",
       romanization: "jígé",
       reading: "ㄐㄧˊ ㄍㄜˊ",
-      french: "Avoir la moyenne / passer",
+      french: "Avoir la moyenne, passer",
       english: "To pass (reach passing grade)",
       example: {
         sentence: "六十分就及格了。",

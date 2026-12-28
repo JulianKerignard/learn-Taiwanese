@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit47: CourseUnit = {
   id: "unit-47",
   number: 47,
-  title: "Révision HSK 1 : bilan complet",
+  title: "Réviser 是, 有, 在 et les mots du quotidien",
   titleNative: "HSK一級總複習",
   chapter: 2,
   description:
-    "Révision complète de tout le vocabulaire et la grammaire du niveau HSK 1",
+    "Une révision du HSK 1 : les tons, les verbes de base, les questions, et les mots pour manger et se déplacer.",
   icon: "複",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "RAPPEL DES 4 TONS — Ton 1 (ˉ) haut et plat : 媽 (mā). Ton 2 (ˊ) montant : 麻 (má). Ton 3 (ˇ) descendant-remontant : 馬 (mǎ). Ton 4 (ˋ) descendant brusque : 罵 (mà). Ton neutre : léger et court, par exemple 嗎 (ma).",
+            "**Rappel des 4 tons.** Ton 1 (ˉ) haut et plat : 媽 (mā). Ton 2 (ˊ) montant : 麻 (má). Ton 3 (ˇ) descendant-remontant : 馬 (mǎ). Ton 4 (ˋ) descendant brusque : 罵 (mà). Ton neutre : léger et court, par exemple 嗎 (ma).",
         },
         {
           type: "text",
           content:
-            "SANDHI TONAL — Règle 1 : deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). Règle 2 : 不 (bù, ton 4) → bú devant un ton 4 (不是 → búshì). Règle 3 : 一 (yī) → yí devant ton 4, yì devant ton 1/2/3.",
+            "**Sandhi tonal.** Règle 1 : deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). Règle 2 : 不 (bù, ton 4) → bú devant un ton 4 (不是 → búshì). Règle 3 : 一 (yī) → yí devant ton 4, yì devant ton 1/2/3.",
         },
         {
           type: "example",
@@ -36,7 +36,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "PAIRES DE TONS À PRATIQUER — 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 漂亮 (4+neutre). Prononce chaque paire 5 fois en exagérant les tons.",
+            "**Paires de tons à pratiquer.** 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 漂亮 (4+neutre). Prononce chaque paire 5 fois en exagérant les tons.",
         },
         {
           type: "tip",
@@ -46,23 +46,23 @@ export const unit47: CourseUnit = {
       ],
     },
     {
-      title: "Grammaire essentielle : 是/有/在, 嗎/呢, classificateurs",
+      title: "Grammaire de base : 是/有/在, 嗎/呢, classificateurs",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "是 (shì) — Relie sujet + NOM : 我是學生 (je suis étudiant). JAMAIS avec adjectif (我是高 ✗ → 我很高 ✓). Négation : 不是 (bú shì).",
+            "是 (shì) relie sujet + nom : 我是學生 (je suis étudiant). Jamais avec adjectif (我是高 ✗ → 我很高 ✓). Négation : 不是 (bú shì).",
         },
         {
           type: "text",
           content:
-            "有 (yǒu) — Possession et existence. 我有兩個姐姐 (j'ai deux grandes sœurs). 這裡有很多人 (il y a beaucoup de monde ici). Négation : 沒有 (méiyǒu), JAMAIS 不有.",
+            "有 (yǒu) : possession et existence. 我有兩個姐姐 (j'ai deux grandes sœurs). 這裡有很多人 (il y a beaucoup de monde ici). Négation : 沒有 (méiyǒu), jamais 不有.",
         },
         {
           type: "text",
           content:
-            "在 (zài) — Indique la localisation. 捷運站在那裡 (la station de métro est là-bas). 我在台北 (je suis à Taipei). Structure : sujet + 在 + lieu.",
+            "在 (zài) indique la localisation. 捷運站在那裡 (la station de métro est là-bas). 我在台北 (je suis à Taipei). Structure : sujet + 在 + lieu.",
         },
         {
           type: "example",
@@ -76,12 +76,12 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "QUESTIONS — 嗎 (ma) : ajoute en fin de phrase pour une question oui/non (你是台灣人嗎？). 呢 (ne) : retourne la question (我很好，你呢？). A不A : forme directe (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment).",
+            "**Questions.** 嗎 (ma) : ajoute en fin de phrase pour une question oui/non (你是台灣人嗎？). 呢 (ne) : retourne la question (我很好，你呢？). A不A : forme directe (你要不要？好不好？). Mots interrogatifs : 什麼 (quoi), 誰 (qui), 哪裡 (où), 幾 (combien), 怎麼 (comment).",
         },
         {
           type: "text",
           content:
-            "CLASSIFICATEURS — Structure : nombre + classificateur + nom. Essentiels : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 本 (livres), 隻 (animaux), 輛 (véhicules), 件 (vêtements), 張 (plat/feuilles), 條 (long/fin).",
+            "**Classificateurs.** Structure : nombre + classificateur + nom. À connaître : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 本 (livres), 隻 (animaux), 輛 (véhicules), 件 (vêtements), 張 (plat/feuilles), 條 (long/fin).",
         },
         {
           type: "example",
@@ -100,23 +100,23 @@ export const unit47: CourseUnit = {
       ],
     },
     {
-      title: "Vocabulaire de survie : directions, nourriture, transport",
+      title: "Vocabulaire utile : directions, nourriture, transport",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "SE PRÉSENTER — 你好 (bonjour), 我叫... (je m'appelle...), 我是...人 (je suis [nationalité]), 謝謝 (merci), 不客氣 (de rien), 對不起 (pardon), 沒關係 (pas grave).",
+            "**Se présenter.** 你好 (bonjour), 我叫... (je m'appelle...), 我是...人 (je suis [nationalité]), 謝謝 (merci), 不客氣 (de rien), 對不起 (pardon), 沒關係 (pas grave).",
         },
         {
           type: "text",
           content:
-            "MANGER — 好吃 (délicieux), 不要辣 (pas épicé), 多少錢 (combien), 太貴了 (trop cher), 便宜一點 (un peu moins cher), 結帳 (l'addition), 外帶 (à emporter), 內用 (sur place).",
+            "**Manger.** 好吃 (délicieux), 不要辣 (pas épicé), 多少錢 (combien), 太貴了 (trop cher), 便宜一點 (un peu moins cher), 結帳 (l'addition), 外帶 (à emporter), 內用 (sur place).",
         },
         {
           type: "text",
           content:
-            "SE DÉPLACER — 捷運 (métro MRT), 公車 (bus), 火車 (train), 計程車 (taxi), 在哪裡 (où est), 左邊 (à gauche), 右邊 (à droite), 前面 (devant), 後面 (derrière).",
+            "**Se déplacer.** 捷運 (métro MRT), 公車 (bus), 火車 (train), 計程車 (taxi), 在哪裡 (où est), 左邊 (à gauche), 右邊 (à droite), 前面 (devant), 後面 (derrière).",
         },
         {
           type: "example",
@@ -140,22 +140,22 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "TEMPS ET RENDEZ-VOUS — 今天 (aujourd'hui), 明天 (demain), 昨天 (hier), 幾點 (quelle heure), 星期幾 (quel jour), 現在 (maintenant), 等一下 (attends un moment).",
+            "**Temps et rendez-vous.** 今天 (aujourd'hui), 明天 (demain), 昨天 (hier), 幾點 (quelle heure), 星期幾 (quel jour), 現在 (maintenant), 等一下 (attends un moment).",
         },
         {
           type: "tip",
           content:
-            "Si tu peux te présenter, commander à manger, demander ton chemin et fixer un rendez-vous, tu maîtrises les bases de survie HSK 1 à Taïwan. Bravo !",
+            "Si tu peux te présenter, commander à manger, demander ton chemin et fixer un rendez-vous, tu as les bases du HSK 1 pour te débrouiller à Taïwan. Bravo.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "Révision des 4 tons et du ton neutre",
-    "Maîtrise de 是/有/在",
-    "Questions avec 嗎/呢/幾",
-    "Vocabulaire de survie : directions, nourriture, transport",
+    "Révision des 4 tons et du ton neutre.",
+    "Les verbes 是/有/在.",
+    "Questions avec 嗎/呢/幾.",
+    "Vocabulaire utile : directions, nourriture, transport.",
   ],
 
   vocabulary: [],
@@ -206,7 +206,7 @@ export const unit47: CourseUnit = {
       id: "unit-47-ex4",
       type: "comprehension",
       question:
-        "小美每天早上七點起床，先喝一杯咖啡，然後坐捷運去上班。— Que fait Xiaomei après le café ?",
+        "小美每天早上七點起床，先喝一杯咖啡，然後坐捷運去上班。\n\nQue fait Xiaomei après le café ?",
       correctAnswer: "Elle prend le métro pour aller au travail.",
       options: [
         "Elle prend le métro pour aller au travail.",
@@ -219,7 +219,7 @@ export const unit47: CourseUnit = {
       id: "unit-47-ex5",
       type: "comprehension",
       question:
-        "今天是星期六，小明和朋友去夜市吃東西。他們吃了臭豆腐和滷肉飯，很好吃！— Quel jour sont-ils allés au marché de nuit ?",
+        "今天是星期六，小明和朋友去夜市吃東西。他們吃了臭豆腐和滷肉飯，很好吃！\n\nQuel jour sont-ils allés au marché de nuit ?",
       correctAnswer: "Samedi",
       options: ["Samedi", "Dimanche", "Vendredi", "Lundi"],
     },
@@ -227,7 +227,7 @@ export const unit47: CourseUnit = {
       id: "unit-47-ex6",
       type: "comprehension",
       question:
-        "我在台北住了兩個月了。我覺得台灣人很友善，食物很好吃，可是天氣太熱了。— Que pense cette personne du temps à Taïwan ?",
+        "我在台北住了兩個月了。我覺得台灣人很友善，食物很好吃，可是天氣太熱了。\n\nQue pense cette personne du temps à Taïwan ?",
       correctAnswer: "Il fait trop chaud.",
       options: [
         "Il fait trop chaud.",
@@ -271,7 +271,7 @@ export const unit47: CourseUnit = {
       options: ["的", "了", "嗎", "在"],
       optionsHint: ["de", "le", "ma", "zài"],
       optionsReading: ["ㄉㄜ˙", "ㄌㄜ˙", "ㄇㄚ", "ㄗㄞˋ"],
-      hint: "Particule de possession/description reliant Taïwan aux en-cas.",
+      hint: "Particule de possession ou de description, qui relie Taïwan aux en-cas.",
     },
 
     // --- 3 TRANSLATE exercises ---

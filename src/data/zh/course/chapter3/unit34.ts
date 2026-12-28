@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit34: CourseUnit = {
   id: "unit-34",
   number: 34,
-  title: "Pratique 2 : production de phrases",
+  title: "Raconter, comparer, relier ses phrases",
   titleNative: "練習二——造句練習",
   chapter: 3,
   description:
-    "Unité de pratique intensive centrée sur la production. Tu vas traduire et construire des phrases avec 了/過/會, les comparaisons (比/更/最), et les connecteurs (因為/所以, 可是, 先/然後). Aucune nouvelle grammaire — que de l'entraînement.",
+    "Des phrases à traduire et à construire avec 了/過/會, les comparaisons (比/更/最) et les connecteurs (因為/所以, 可是, 先/然後). Pas de nouvelle grammaire.",
   icon: "句",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Tu as appris les trois particules temporelles/aspectuelles fondamentales du mandarin : 了 (action accomplie), 過 (expérience de vie) et 會 (futur/capacité). Dans cette section, tu vas les utiliser en contexte réel. Traduis chaque phrase du français vers le chinois.",
+            "Tu as appris les trois particules de temps et d'aspect du mandarin : 了 (action accomplie), 過 (expérience de vie) et 會 (futur/capacité). Dans cette section, tu vas les utiliser en contexte réel. Traduis chaque phrase du français vers le chinois.",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit34: CourseUnit = {
         {
           type: "text",
           content:
-            "Les structures de comparaison sont essentielles pour exprimer des opinions. Rappel : A 比 B + adjectif (A est plus [adj] que B). 更 + adjectif (encore plus [adj]). 最 + adjectif (le plus [adj]). 覺得 (penser, trouver que). Mets-les en pratique.",
+            "Les structures de comparaison servent à donner son avis. Rappel : A 比 B + adjectif (A est plus [adj] que B). 更 + adjectif (encore plus [adj]). 最 + adjectif (le plus [adj]). 覺得 (penser, trouver que). Mets-les en pratique.",
         },
         {
           type: "example",
@@ -182,7 +182,7 @@ export const unit34: CourseUnit = {
           type: "example",
           native: "台灣很好玩，可是天氣太熱了。",
           romanization: "Táiwān hěn hǎowán, kěshì tiānqì tài rè le.",
-          translation: "Taïwan c'est très fun, mais le temps est trop chaud.",
+          translation: "Taïwan, c'est très amusant, mais il fait trop chaud.",
           content:
             "可是 pour l'opposition. 太...了 pour l'excès.",
         },
@@ -233,12 +233,12 @@ export const unit34: CourseUnit = {
       term: "好玩",
       romanization: "hǎowán",
       reading: "ㄏㄠˇ ㄨㄢˊ",
-      french: "Amusant, fun",
+      french: "Amusant",
       english: "Fun, amusing",
       example: {
         sentence: "夜市很好玩。",
         romanization: "yèshì hěn hǎowán.",
-        translation: "Le marché de nuit est très fun.",
+        translation: "Le marché de nuit est très amusant.",
       },
     },
     {
@@ -490,7 +490,7 @@ export const unit34: CourseUnit = {
       id: "unit-34-ex14",
       type: "fill-blank",
       question:
-        "台灣很好玩，___天氣太熱了。(Taïwan c'est fun, MAIS le temps est trop chaud.)",
+        "台灣很好玩，___天氣太熱了。(Taïwan, c'est amusant, mais le temps est trop chaud.)",
       correctAnswer: "可是",
       options: ["可是", "所以", "然後", "因為"],
       optionsHint: ["kěshì", "suǒyǐ", "ránhòu", "yīnwèi"],
@@ -501,7 +501,7 @@ export const unit34: CourseUnit = {
       id: "unit-34-ex15",
       type: "fill-blank",
       question:
-        "珍珠奶茶___好喝。(Le bubble tea est LE PLUS délicieux.)",
+        "珍珠奶茶___好喝。(Le bubble tea est le plus délicieux.)",
       correctAnswer: "最",
       options: ["最", "更", "比", "很"],
       optionsHint: ["zuì", "gèng", "bǐ", "hěn"],

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit86: CourseUnit = {
   id: "unit-86",
   number: 86,
-  title: "Pratique 4 : traduire du français",
+  title: "Traduire du français au chinois",
   titleNative: "翻譯練習——法翻中",
   chapter: 5,
   description:
-    "Exercices intensifs de traduction du français vers le chinois. Trois niveaux de difficulté : phrases simples (SVO, questions, négation), phrases intermédiaires (了/過/會, comparaisons, 把), et phrases complexes (résultatifs, passif, conjonctions avancées).",
+    "Des phrases à traduire, en trois paliers : simples (ordre des mots, questions, négation), intermédiaires (了/過/會, comparaisons, 把) et complexes (résultat, passif, conjonctions).",
   icon: "譯",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit86: CourseUnit = {
         {
           type: "text",
           content:
-            "Traduis ces phrases du français vers le chinois. Niveau 1 : structures de base — sujet + verbe + objet, questions, négation. Utilise les caractères traditionnels.",
+            "Traduis ces phrases du français vers le chinois. Niveau 1, structures de base : sujet + verbe + objet, questions, négation. Utilise les caractères traditionnels.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit86: CourseUnit = {
         {
           type: "tip",
           content:
-            "En traduction FR→ZH, la difficulté principale est l'ordre des mots. Le chinois suit strictement le schéma Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps et de lieu se placent AVANT le verbe, contrairement au français.",
+            "En traduction FR→ZH, la difficulté principale est l'ordre des mots. Le chinois suit strictement le schéma Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps et de lieu se placent **avant** le verbe, contrairement au français.",
         },
       ],
     },
@@ -55,7 +55,7 @@ export const unit86: CourseUnit = {
         {
           type: "text",
           content:
-            "Niveau 2 : structures HSK 2 — aspect (了/過/會), comparaisons (比/更/最), structure 把, connecteurs logiques. Ces phrases demandent de maîtriser plusieurs points de grammaire simultanément.",
+            "Niveau 2, structures du HSK 2 : aspect (了/過/會), comparaisons (比/更/最), structure 把, connecteurs logiques. Ces phrases combinent plusieurs points de grammaire.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit86: CourseUnit = {
         {
           type: "tip",
           content:
-            "Avec la structure 把, le verbe ne peut jamais être seul — il doit être suivi d'un complément (résultatif, directionnel, 了, etc.). On ne dit pas *把門關, mais 把門關上 ou 把門關了.",
+            "Avec la structure 把, le verbe ne peut jamais être seul : il doit être suivi d'un complément (résultatif, directionnel, 了, etc.). On ne dit pas *把門關, mais 把門關上 ou 把門關了.",
         },
       ],
     },
@@ -92,7 +92,7 @@ export const unit86: CourseUnit = {
         {
           type: "text",
           content:
-            "Niveau 3 : structures avancées — compléments résultatifs, passif (被), conjonctions complexes (不但...而且, 只要...就, 雖然...但是), expression de la durée. Ce sont les structures les plus difficiles du HSK 2.",
+            "Niveau 3, structures avancées : compléments résultatifs, passif (被), conjonctions complexes (不但...而且, 只要...就, 雖然...但是), expression de la durée. Ce sont les structures les plus difficiles du HSK 2.",
         },
         {
           type: "example",
@@ -118,14 +118,14 @@ export const unit86: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour la durée, le chinois place la durée APRÈS le verbe : 我學了兩年中文 (j'ai étudié le chinois pendant deux ans). Avec un objet, on peut aussi doubler le verbe : 我學中文學了兩年.",
+            "Pour la durée, le chinois place la durée après le verbe : 我學了兩年中文 (j'ai étudié le chinois pendant deux ans). Avec un objet, on peut aussi doubler le verbe : 我學中文學了兩年.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "L'ordre des mots chinois : Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps se placent AVANT le verbe.",
+    "L'ordre des mots chinois : Temps + Lieu + Sujet + Verbe + Objet. Les compléments de temps se placent **avant** le verbe.",
     "Avec 把, le verbe doit toujours être suivi d'un complément (résultatif, directionnel, 了).",
     "被 + agent + verbe + complément pour le passif. L'agent peut être omis si on ne sait pas qui a fait l'action.",
     "只要...就 = du moment que. 雖然...但是 = bien que. 不但...而且 = non seulement...mais aussi.",

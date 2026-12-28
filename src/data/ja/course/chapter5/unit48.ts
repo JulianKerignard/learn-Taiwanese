@@ -18,7 +18,7 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme dictionnaire + ために, ou nom + のために : « pour », « afin de ». La proposition en ために exprime un but que la personne vise par sa propre action. Le verbe devant ために est donc un verbe de volonté — une action qu'on décide de faire : 買う、行く、勉強する、貯金する.",
+            "Forme dictionnaire + ために, ou nom + のために : « pour », « afin de ». La proposition en ために exprime un but que la personne vise par sa propre action. Le verbe devant ために est donc un verbe de volonté, une action qu'on décide de faire : 買う、行く、勉強する、貯金する.",
         },
         {
           type: "example",
@@ -212,7 +212,7 @@ export const unit48: CourseUnit = {
     "〜ように : un résultat qu'on favorise sans le contrôler, après une forme potentielle, un verbe non volontaire (聞こえる、分かる) ou une forme en ない. 聞こえるように、忘れないように.",
     "Test : si le verbe du but est une action que je décide, ために ; si c'est une capacité ou un résultat espéré, ように.",
     "から met en avant la raison du locuteur ; ので présente la cause comme un fait objectif, plus doux, préféré pour s'excuser et demander. Après un nom ou un adjectif en な : 〜なので.",
-    "Ordre japonais d'une demande ou d'un refus : la raison d'abord, en ので, puis la demande — ou rien du tout : 用事があるので… suffit à refuser.",
+    "Ordre japonais d'une demande ou d'un refus : la raison d'abord, en ので, puis la demande, ou rien du tout : 用事があるので… suffit à refuser.",
   ],
 
   vocabulary: [

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit22: CourseUnit = {
   id: "unit-22",
   number: 22,
-  title: "Point d'étape 2 : chapitres 3 et 4",
+  title: "Réviser 了, 過, 會 et le vocabulaire social",
   titleNative: "複習測驗二：第三、四章",
   chapter: 4,
   description:
-    "Point d'étape : une révision couvrant les concepts complexes des chapitres 3 et 4 : particules aspectuelles, opinions, comparaisons et vocabulaire social.",
+    "Une révision des chapitres 3 et 4 : les particules, les opinions, les comparaisons et les mots de la vie sociale.",
   icon: "測",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Les trois particules aspectuelles les plus importantes du chinois. Elles ne marquent pas un « temps » comme en français, mais un « aspect » — la façon dont le locuteur perçoit l'action.",
+            "Les trois particules aspectuelles les plus importantes du chinois. Elles ne marquent pas un « temps » comme en français, mais un « aspect », la façon dont le locuteur perçoit l'action.",
         },
         {
           type: "text",
@@ -52,7 +52,7 @@ export const unit22: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Piège classique : 他走了 (il est parti — action accomplie) vs 他會走 (il partira — futur) vs 他走過這條路 (il a déjà emprunté cette route — expérience).",
+            "Piège classique : 他走了 (il est parti, action accomplie) vs 他會走 (il partira, futur) vs 他走過這條路 (il a déjà emprunté cette route, expérience).",
         },
         {
           type: "tip",
@@ -62,7 +62,7 @@ export const unit22: CourseUnit = {
       ],
     },
     {
-      title: "Révision : Exprimer des opinions",
+      title: "Révision : exprimer des opinions",
       type: "practice",
       content: [
         {
@@ -96,7 +96,7 @@ export const unit22: CourseUnit = {
           romanization: "zhè jiā bǐ nà jiā gèng piányi.",
           translation: "Ce magasin est encore moins cher que celui-là.",
           content:
-            "比 + 更 ensemble : comparaison renforcée. « Non seulement moins cher, mais ENCORE moins cher. »",
+            "比 + 更 ensemble : comparaison renforcée. « Non seulement moins cher, mais encore moins cher. »",
         },
         {
           type: "text",
@@ -111,7 +111,7 @@ export const unit22: CourseUnit = {
       ],
     },
     {
-      title: "Révision : Vocabulaire social",
+      title: "Révision : vocabulaire social",
       type: "practice",
       content: [
         {
@@ -151,7 +151,7 @@ export const unit22: CourseUnit = {
   keyPoints: [
     "了₁ = action accomplie (après le verbe), 了₂ = changement d'état (fin de phrase), 過 = expérience, 會 = futur ou capacité.",
     "覺得 + opinion, A 比 B + adj, 最 + adj = superlatif, 更 + adj = encore plus.",
-    "Vocabulaire social essentiel : logement (租, 房間), connaissance (認識, 介紹), téléphone (手機, LINE), politesse (不好意思, 面子).",
+    "Vocabulaire social : logement (租, 房間), connaissance (認識, 介紹), téléphone (手機, LINE), politesse (不好意思, 面子).",
   ],
 
   vocabulary: [],
@@ -173,12 +173,12 @@ export const unit22: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 我去了日本 et 我去過日本 ?",
       correctAnswer:
-        "去了 = je suis allé (fait accompli) / 去過 = j'y suis déjà allé (expérience)",
+        "去了 = je suis allé (fait accompli) ; 去過 = j'y suis déjà allé (expérience)",
       options: [
-        "去了 = je suis allé (fait accompli) / 去過 = j'y suis déjà allé (expérience)",
-        "去了 = futur / 去過 = passé",
+        "去了 = je suis allé (fait accompli) ; 去過 = j'y suis déjà allé (expérience)",
+        "去了 = futur ; 去過 = passé",
         "Aucune différence",
-        "去了 = expérience / 去過 = fait accompli",
+        "去了 = expérience ; 去過 = fait accompli",
       ],
     },
     {

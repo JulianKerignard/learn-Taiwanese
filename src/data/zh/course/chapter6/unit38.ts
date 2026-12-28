@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit38: CourseUnit = {
   id: "unit-38",
   number: 38,
-  title: "Grammaire avancée : 把 et les compléments",
+  title: "把 et les compléments du verbe",
   titleNative: "進階語法——把字句與補語",
   chapter: 6,
   description:
-    "Maîtrise la structure 把, les compléments directionnels, les compléments de degré avec 得, et les résultatifs courants.",
+    "La structure 把, les compléments de direction, les compléments de degré avec 得, et les compléments de résultat courants.",
   icon: "把",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "La structure 把 (bǎ) est un tournant dans l'apprentissage du chinois. Elle permet de mettre l'accent sur CE QUI ARRIVE à un objet. La structure de base est :\n\nSujet + 把 + Objet + Verbe + Résultat\n\nContrairement à la phrase SVO classique (我關門 — je ferme la porte), la phrase avec 把 insiste sur le résultat de l'action sur l'objet : 我把門關上 — je ferme la porte (sous-entendu : et elle est maintenant fermée).",
+            "La structure 把 (bǎ) met l'accent sur ce qui arrive à un objet. La structure de base est :\n\nSujet + 把 + Objet + Verbe + Résultat\n\nContrairement à la phrase SVO classique (我關門, je ferme la porte), la phrase avec 把 insiste sur le résultat de l'action sur l'objet : 我把門關上, je ferme la porte (sous-entendu, et elle est maintenant fermée).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit38: CourseUnit = {
           romanization: "bǎ mén guānshàng",
           translation: "Ferme la porte (résultat : la porte est fermée)",
           content:
-            "On agit SUR la porte. Le résultat 上 indique que la porte est dans son état final (fermée).",
+            "On agit sur la porte. Le résultat 上 indique que la porte est dans son état final (fermée).",
         },
         {
           type: "example",
@@ -55,12 +55,12 @@ export const unit38: CourseUnit = {
         {
           type: "comparison",
           content:
-            "我關門 (SVO classique) — je ferme la porte (action neutre)\n我把門關上 (structure 把) — je ferme la porte (accent sur le résultat : la porte est fermée)\n\n把 s'utilise quand on veut souligner CE QUI ARRIVE à l'objet, pas simplement l'action elle-même.",
+            "我關門 (SVO classique) : je ferme la porte (action neutre)\n我把門關上 (structure 把) : je ferme la porte (accent sur le résultat : la porte est fermée)\n\n把 s'utilise quand on veut souligner ce qui arrive à l'objet, pas simplement l'action elle-même.",
         },
         {
           type: "warning",
           content:
-            "把 est suivi d'un objet DÉFINI (connu du locuteur et de l'interlocuteur). On ne dit PAS 把一本書放在那裡 mais 把這本書放在那裡 (mets CE livre là). L'objet après 把 doit être identifiable.",
+            "把 est suivi d'un objet défini (connu du locuteur et de l'interlocuteur). On ne dit pas 把一本書放在那裡 mais 把這本書放在那裡 (mets ce livre là). L'objet après 把 doit être identifiable.",
         },
         {
           type: "tip",
@@ -76,7 +76,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Les compléments directionnels indiquent la direction d'un mouvement. Ils se forment avec un verbe de direction + 來 (vers le locuteur) ou 去 (en s'éloignant du locuteur).\n\nPattern : Verbe + direction + 來/去\n\n來 = le mouvement vient VERS toi (ici)\n去 = le mouvement s'éloigne de toi (là-bas)",
+            "Les compléments directionnels indiquent la direction d'un mouvement. Ils se forment avec un verbe de direction + 來 (vers le locuteur) ou 去 (en s'éloignant du locuteur).\n\nStructure : Verbe + direction + 來/去\n\n來 = le mouvement vient vers toi (ici)\n去 = le mouvement s'éloigne de toi (là-bas)",
         },
         {
           type: "example",
@@ -137,7 +137,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Exemples en contexte taïwanais :\n\n請進來！(qǐng jìnlái!) — Entre s'il vous plaît !\n我要出去。(wǒ yào chūqù.) — Je vais sortir.\n你先上來！(nǐ xiān shànglái!) — Monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) — Je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) — Il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) — Viens vite par ici !",
+            "Exemples en contexte taïwanais :\n\n請進來！(qǐng jìnlái!) : entre s'il vous plaît !\n我要出去。(wǒ yào chūqù.) : je vais sortir.\n你先上來！(nǐ xiān shànglái!) : monte d'abord !\n我馬上下去。(wǒ mǎshàng xiàqù.) : je descends tout de suite.\n他已經回來了。(tā yǐjīng huílái le.) : il est déjà revenu.\n你快過來！(nǐ kuài guòlái!) : viens vite par ici !",
         },
       ],
     },
@@ -148,7 +148,7 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Le complément de degré permet de décrire COMMENT une action est faite. La structure est :\n\nVerbe + 得 (de) + adjectif/description\n\nCe 得 répond à la question « comment ? » — il décrit la qualité ou l'intensité de l'action.",
+            "Le complément de degré permet de décrire comment une action est faite. La structure est :\n\nVerbe + 得 (de) + adjectif/description\n\nCe 得 répond à la question « comment ? » : il décrit la qualité ou l'intensité de l'action.",
         },
         {
           type: "example",
@@ -186,7 +186,7 @@ export const unit38: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne PAS confondre les trois de !\n\n的 (de) = possessif / descriptif : 我的書 (mon livre)\n得 (de) = complément de degré : 說得好 (bien parler)\n地 (de) = adverbe : 慢慢地走 (marcher lentement)\n\nTrois caractères différents, trois fonctions différentes, une même prononciation.",
+            "Ne pas confondre les trois de.\n\n的 (de) = possessif / descriptif : 我的書 (mon livre)\n得 (de) = complément de degré : 說得好 (bien parler)\n地 (de) = adverbe : 慢慢地走 (marcher lentement)\n\nTrois caractères différents, trois fonctions différentes, une même prononciation.",
         },
       ],
     },
@@ -203,7 +203,7 @@ export const unit38: CourseUnit = {
           type: "example",
           native: "看到 / 聽到",
           romanization: "kàndào / tīngdào",
-          translation: "Avoir vu (aperçu) / avoir entendu",
+          translation: "Avoir vu (aperçu), avoir entendu",
           content:
             "到 = atteindre. L'action a atteint son but : tu as effectivement vu/entendu quelque chose.",
         },
@@ -211,7 +211,7 @@ export const unit38: CourseUnit = {
           type: "example",
           native: "看懂 / 聽懂",
           romanization: "kàndǒng / tīngdǒng",
-          translation: "Comprendre (en regardant) / comprendre (en écoutant)",
+          translation: "Comprendre (en regardant), comprendre (en écoutant)",
           content:
             "懂 = comprendre. L'action mène à la compréhension. 我看懂了 = j'ai compris (en lisant).",
         },
@@ -219,7 +219,7 @@ export const unit38: CourseUnit = {
           type: "example",
           native: "做完 / 吃完",
           romanization: "zuòwán / chīwán",
-          translation: "Avoir fini de faire / avoir fini de manger",
+          translation: "Avoir fini de faire, avoir fini de manger",
           content:
             "完 = finir/terminer. L'action est menée à terme. 我吃完了 = j'ai fini de manger.",
         },
@@ -227,7 +227,7 @@ export const unit38: CourseUnit = {
           type: "example",
           native: "找到 / 買到",
           romanization: "zhǎodào / mǎidào",
-          translation: "Avoir trouvé / avoir réussi à acheter",
+          translation: "Avoir trouvé, avoir réussi à acheter",
           content:
             "找到 = chercher → trouver. 買到 = acheter → avoir obtenu. Le 到 indique le succès de l'action.",
         },
@@ -242,12 +242,12 @@ export const unit38: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme négative (impossibilité) : Verbe + 不 + résultatif\n\n看不懂 = ne comprends pas (en regardant) — impossible de comprendre\n聽不到 = n'arrive pas à entendre — impossible d'entendre\n找不到 = ne trouve pas — impossible de trouver\n買不到 = ne peut pas acheter — impossible d'obtenir\n\nForme positive (possibilité) : Verbe + 得 + résultatif\n\n看得懂 = peut comprendre (en regardant)\n聽得到 = peut entendre\n找得到 = peut trouver\n買得到 = peut acheter",
+            "Forme négative (impossibilité) : Verbe + 不 + résultatif\n\n看不懂 = ne comprends pas (en regardant) : impossible de comprendre\n聽不到 = n'arrive pas à entendre : impossible d'entendre\n找不到 = ne trouve pas : impossible de trouver\n買不到 = ne peut pas acheter : impossible d'obtenir\n\nForme positive (possibilité) : Verbe + 得 + résultatif\n\n看得懂 = peut comprendre (en regardant)\n聽得到 = peut entendre\n找得到 = peut trouver\n買得到 = peut acheter",
         },
         {
           type: "tip",
           content:
-            "La structure Verbe + 不/得 + résultatif est extrêmement courante au quotidien à Taïwan :\n\n你聽得懂中文嗎？(Tu comprends le chinois ?)\n這裡看得到101嗎？(On peut voir le 101 d'ici ?)\n這個字我看不懂。(Ce caractère, je ne le comprends pas.)",
+            "La structure Verbe + 不/得 + résultatif s'entend tous les jours à Taïwan :\n\n你聽得懂中文嗎？(Tu comprends le chinois ?)\n這裡看得到101嗎？(On peut voir le 101 d'ici ?)\n這個字我看不懂。(Ce caractère, je ne le comprends pas.)",
         },
       ],
     },
@@ -306,9 +306,9 @@ export const unit38: CourseUnit = {
   },
 
   keyPoints: [
-    "Structure 把 : Sujet + 把 + objet DÉFINI + verbe + résultat. Met l'accent sur ce qui arrive à l'objet.",
+    "Structure 把 : Sujet + 把 + objet défini + verbe + résultat. Met l'accent sur ce qui arrive à l'objet.",
     "Compléments directionnels : verbe + direction + 來 (vers ici) / 去 (en s'éloignant). Ex : 進來, 出去, 上來, 下去, 回來, 過去.",
-    "Complément de degré : Verbe + 得 + adjectif. Décrit COMMENT l'action est faite. Ex : 說得很好, 跑得很快.",
+    "Complément de degré : Verbe + 得 + adjectif. Décrit comment l'action est faite. Ex : 說得很好, 跑得很快.",
     "Résultatifs : suffixes indiquant le résultat de l'action. 到 (atteint), 懂 (compris), 完 (fini), 會 (maîtrisé).",
     "Possibilité avec résultatifs : Verbe + 得/不 + résultatif. 看得懂 (peut comprendre) vs 看不懂 (ne peut pas comprendre).",
   ],
@@ -330,7 +330,7 @@ export const unit38: CourseUnit = {
       term: "放",
       romanization: "fàng",
       reading: "ㄈㄤˋ",
-      french: "Poser / mettre / placer",
+      french: "Poser, mettre",
       english: "To put / to place",
       example: {
         sentence: "把東西放在這裡。",
@@ -450,7 +450,7 @@ export const unit38: CourseUnit = {
       term: "到",
       romanization: "dào",
       reading: "ㄉㄠˋ",
-      french: "Résultatif : atteindre / obtenir",
+      french: "Résultatif : atteindre, obtenir",
       english: "Resultative: to reach / to achieve",
       example: {
         sentence: "我找到鑰匙了！",
@@ -474,7 +474,7 @@ export const unit38: CourseUnit = {
       term: "完",
       romanization: "wán",
       reading: "ㄨㄢˊ",
-      french: "Finir / terminer (résultatif)",
+      french: "Finir, terminer (résultatif)",
       english: "To finish (resultative)",
       example: {
         sentence: "作業寫完了嗎？",
@@ -486,7 +486,7 @@ export const unit38: CourseUnit = {
       term: "會",
       romanization: "huì",
       reading: "ㄏㄨㄟˋ",
-      french: "Savoir faire / maîtriser (résultatif)",
+      french: "Savoir faire, maîtriser (résultatif)",
       english: "To know how to / to master (resultative)",
       example: {
         sentence: "我終於學會騎腳踏車了。",

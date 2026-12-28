@@ -279,7 +279,7 @@ export const culture: Lesson = {
       french: "Excusez-moi de partir avant vous.",
       english: "Excuse me for leaving first.",
       context:
-        "La vraie formule de départ au bureau — pas さようなら, qui sonne définitif. Elle reconnaît qu'on quitte les lieux alors que les autres travaillent encore.",
+        "La formule de départ au bureau : elle reconnaît qu'on quitte les lieux alors que les autres travaillent encore. On ne dit pas さようなら, qui sonne définitif.",
     },
     {
       native: "お疲れさまです。",
@@ -289,7 +289,7 @@ export const culture: Lesson = {
       french: "Merci pour votre travail.",
       english: "Thank you for your hard work.",
       context:
-        "La réponse à お先に失礼します, mais aussi un bonjour, un au revoir et un remerciement selon le moment. C'est le mot-outil de la vie professionnelle japonaise.",
+        "La réponse à お先に失礼します, mais aussi un bonjour, un au revoir et un remerciement selon le moment. On l'entend toute la journée dans un bureau japonais.",
     },
     {
       native: "つまらないものですが。",
@@ -333,17 +333,17 @@ export const culture: Lesson = {
       french: "Je compte sur vous. / Enchanté.",
       english: "Please treat me favourably.",
       context:
-        "Intraduisible et omniprésent. Il clôt une présentation, une demande, un courriel, un début de collaboration. Si tu ne devais retenir qu'une formule de tout ce cours, ce serait celle-là.",
+        "La formule n'a pas d'équivalent exact en français. Elle clôt une présentation, une demande, un courriel, un début de collaboration. Si tu ne devais retenir qu'une formule de tout ce cours, ce serait celle-là.",
     },
   ],
 
   culturalNotes: [
-    "La frontière entre le dehors et le dedans structure toute la vie domestique japonaise. Elle se matérialise au 玄関 (げんかん), l'entrée en contrebas où l'on quitte ses chaussures. Franchir cette marche chaussé est la faute la plus visible qu'un étranger puisse commettre. La règle s'étend bien au-delà des maisons : temples, auberges traditionnelles, certaines izakaya, cabinets médicaux, salles d'essayage. Dans le doute, regarde le sol — un changement de niveau ou de revêtement signale toujours la limite, et il y a presque toujours des chaussons à disposition.",
-    "本音 (ほんね) et 建前 (たてまえ) ne sont pas de l'hypocrisie, contrairement à ce qu'on lit souvent. Ce sont deux registres également légitimes : ce qu'on pense et ce qu'il convient de dire. Un « c'est un peu difficile » (ちょっと難しいです) est un refus ferme, formulé de manière à ne humilier personne. Un francophone qui cherche à obtenir « la vraie réponse » en insistant obtient exactement l'inverse de ce qu'il veut. Apprendre à entendre le refus dans la formule polie est plus utile que d'apprendre cent mots de plus.",
+    "La frontière entre le dehors et le dedans structure toute la vie domestique japonaise. Elle se matérialise au 玄関 (げんかん), l'entrée en contrebas où l'on quitte ses chaussures. Franchir cette marche chaussé est une faute que tout le monde remarque. La règle s'étend bien au-delà des maisons : temples, auberges traditionnelles, certaines izakaya, cabinets médicaux, salles d'essayage. Dans le doute, regarde le sol : un changement de niveau ou de revêtement signale toujours la limite, et il y a presque toujours des chaussons à disposition.",
+    "本音 (ほんね) et 建前 (たてまえ) ne sont pas de l'hypocrisie, contrairement à ce qu'on lit souvent. Ce sont deux registres également légitimes : ce qu'on pense et ce qu'il convient de dire. Un « c'est un peu difficile » (ちょっと難しいです) est un refus ferme, formulé de manière à n'humilier personne. Un francophone qui cherche à obtenir « la vraie réponse » en insistant obtient exactement l'inverse de ce qu'il veut. Apprendre à entendre le refus dans la formule polie est plus utile que d'apprendre cent mots de plus.",
     "遠慮 (えんりょ) est le réflexe de ne pas s'imposer : refuser le dernier morceau, décliner une première offre, ne pas demander de service. C'est pourquoi on te dira 遠慮しないで (« ne vous retenez pas ») pour t'autoriser explicitement à accepter. Le corollaire pratique : si l'on te propose quelque chose une seule fois, c'était peut-être de la politesse ; si on insiste, c'est sincère.",
     "Les saisons ne sont pas un décor mais une grammaire sociale. On offre des gâteaux différents selon le mois, on change la décoration d'un restaurant, on écrit une formule saisonnière en tête de lettre. 花見 au printemps, 花火 et 祭り en été, 紅葉 en automne, お正月 en hiver : ces rendez-vous rythment le calendrier collectif bien plus que les fêtes religieuses. Savoir dire de quelle saison on parle te fera entrer dans beaucoup de conversations.",
     "Le rapport aux lieux de culte est pragmatique, pas confessionnel. La plupart des Japonais se marient au sanctuaire shintō, enterrent leurs morts au temple bouddhiste et fêtent Noël sans y voir de contradiction. Au 神社 on se purifie les mains à l'eau, on s'incline deux fois, on frappe deux fois dans ses mains, on prie, on s'incline une dernière fois. À la お寺 on ne frappe pas dans ses mains. Personne ne t'en voudra d'une erreur, mais l'attention est remarquée.",
-    "Le cadeau rapporté de voyage, お土産 (おみやげ), n'est pas facultatif dès qu'on travaille au Japon. Il se ramène pour le service entier, se choisit dans une spécialité locale, et se présente emballé et divisible — d'où l'omniprésence des boîtes de gâteaux individuels dans les gares. Ce n'est pas un cadeau personnel : c'est la reconnaissance que les collègues ont travaillé pendant ton absence.",
+    "Le cadeau rapporté de voyage, お土産 (おみやげ), n'est pas facultatif dès qu'on travaille au Japon. Il se ramène pour le service entier, se choisit dans une spécialité locale, et se présente emballé et divisible, d'où l'omniprésence des boîtes de gâteaux individuels dans les gares. C'est une façon de reconnaître que les collègues ont travaillé pendant ton absence.",
   ],
 
   quiz: [

@@ -26,7 +26,7 @@ export const unit14: CourseUnit = {
           romanization: "watashi wa mainichi koohii o nomimasu.",
           translation: "Je bois du café tous les jours.",
           content:
-            "L'ordre est fixe sur un point : le verbe ferme la phrase. わたしは disparaît dès que le contexte est clair, ce qui est presque toujours le cas — un Japonais dirait simplement 毎日コーヒーを飲みます。 Répéter わたしは à chaque phrase est la marque la plus immédiate d'un débutant.",
+            "L'ordre est fixe sur un point : le verbe ferme la phrase. わたしは disparaît dès que le contexte est clair, ce qui est presque toujours le cas. Un Japonais dirait simplement 毎日コーヒーを飲みます。 Répéter わたしは à chaque phrase est la marque la plus immédiate d'un débutant.",
         },
         {
           type: "text",
@@ -49,7 +49,7 @@ export const unit14: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux réflexes francophones à couper tout de suite. Un : ne cherche pas à fabriquer « je vais manger » avec un verbe auxiliaire — 食べます le dit déjà. Deux : ne mets jamais です après un verbe en ます. ×食べますです n'existe pas ; です sert aux noms et aux adjectifs, ます se suffit à lui-même.",
+            "Deux réflexes francophones à couper tout de suite. Un : ne cherche pas à fabriquer « je vais manger » avec un verbe auxiliaire. 食べます le dit déjà. Deux : ne mets jamais です après un verbe en ます. ×食べますです n'existe pas ; です sert aux noms et aux adjectifs, ます se suffit à lui-même.",
         },
         {
           type: "tip",
@@ -101,7 +101,7 @@ export const unit14: CourseUnit = {
         {
           type: "tip",
           content:
-            "Ce classement n'est pas un exercice scolaire : la forme en て, le passé en た, le potentiel, le passif et l'impératif se construisent tous à partir de la même distinction godan / ichidan / irrégulier. Le temps investi ici est réutilisé pendant tout le reste du cours.",
+            "Ce classement sert partout : la forme en て, le passé en た, le potentiel, le passif et l'impératif se construisent tous à partir de la même distinction godan / ichidan / irrégulier. Le temps investi ici est réutilisé pendant tout le reste du cours.",
         },
       ],
     },
@@ -120,7 +120,7 @@ export const unit14: CourseUnit = {
           romanization: "ashita Toukyou e ikimasu.",
           translation: "Demain, je vais à Tokyo.",
           content:
-            "Trois choses à noter. La particule へ se prononce « e » et jamais « he » — c'est le seul kana qui change de valeur en tant que particule. Le complément de temps ouvre volontiers la phrase. Et 行きます, le mot le plus important, arrive à la fin : on écoute une phrase japonaise jusqu'au bout ou on ne l'écoute pas.",
+            "Trois choses à noter. La particule へ se prononce « e » et jamais « he » : c'est le seul kana qui change de valeur en tant que particule. Le complément de temps ouvre volontiers la phrase. Et 行きます, le mot le plus important, arrive à la fin : on écoute une phrase japonaise jusqu'au bout ou on ne l'écoute pas.",
         },
         {
           type: "text",
@@ -131,7 +131,7 @@ export const unit14: CourseUnit = {
           type: "example",
           native: "コーヒーを飲みますか。 — はい、飲みます。",
           romanization: "koohii o nomimasu ka. — hai, nomimasu.",
-          translation: "Vous prenez un café ? — Oui, volontiers.",
+          translation: "« Vous prenez un café ? » « Oui, volontiers. »",
           content:
             "La réponse courte reprend le verbe. Le japonais n'a pas d'équivalent du « oui, j'en prends » ni du do anglais : on répète 飲みます ou on répond 飲みません. はい tout seul est possible mais sec, surtout avec quelqu'un qu'on connaît peu.",
         },
@@ -143,7 +143,7 @@ export const unit14: CourseUnit = {
         {
           type: "warning",
           content:
-            "Avec un mot interrogatif (何、どこ、いつ), か reste obligatoire et le mot interrogatif ne se déplace pas : 何を飲みますか。 (littéralement « quoi boire ? »). Le francophone a le réflexe de mettre le mot de question en tête comme dans « qu'est-ce que vous buvez » — en japonais, 何 occupe simplement la place du complément qu'il remplace.",
+            "Avec un mot interrogatif (何、どこ、いつ), か reste obligatoire et le mot interrogatif ne se déplace pas : 何を飲みますか。 (littéralement « quoi boire ? »). Le francophone a le réflexe de mettre le mot de question en tête comme dans « qu'est-ce que vous buvez ». En japonais, 何 occupe simplement la place du complément qu'il remplace.",
         },
       ],
     },
@@ -159,7 +159,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Tu vas entendre ます en permanence dès l'aéroport : les annonces de train, les caissiers, les serveurs, les guichets parlent tous à cette forme, souvent avec des formules encore plus polies bâties dessus. Commencer par ます signifie qu'on peut s'adresser à n'importe qui dès le premier jour sans risquer d'être impoli — c'est exactement pour cette raison que tous les manuels japonais l'enseignent avant la forme neutre.",
+            "Tu vas entendre ます en permanence dès l'aéroport : les annonces de train, les caissiers, les serveurs, les guichets parlent tous à cette forme, souvent avec des formules encore plus polies bâties dessus. Commencer par ます signifie qu'on peut s'adresser à n'importe qui dès le premier jour sans risquer d'être impoli. C'est exactement pour cette raison que tous les manuels japonais l'enseignent avant la forme neutre.",
         },
         {
           type: "example",
@@ -172,12 +172,12 @@ export const unit14: CourseUnit = {
         {
           type: "warning",
           content:
-            "Évite あなた (« vous »). あなたは行きますか sonne froid, voire condescendant, alors que le pronom paraît neutre en français. On emploie le nom de la personne suivi de さん — 田中さんは行きますか — ou, le plus souvent, on ne dit rien du tout : le contexte suffit.",
+            "Évite あなた (« vous »). あなたは行きますか sonne froid, voire condescendant, alors que le pronom paraît neutre en français. On emploie le nom de la personne suivi de さん (田中さんは行きますか) ou, le plus souvent, on ne dit rien du tout : le contexte suffit.",
         },
         {
           type: "tip",
           content:
-            "Méthode concrète : pour chaque nouveau verbe, note trois choses sur la même fiche — la forme du dictionnaire, la forme en ます, le groupe. 飲む / 飲みます / godan. Quinze verbes traités ainsi valent mieux que cinquante appris comme des mots isolés, parce que tu pourras les conjuguer.",
+            "Pour chaque nouveau verbe, note trois choses sur la même fiche : la forme du dictionnaire, la forme en ます, le groupe. 飲む / 飲みます / godan. Quinze verbes traités ainsi valent mieux que cinquante appris comme des mots isolés, parce que tu pourras les conjuguer.",
         },
       ],
     },

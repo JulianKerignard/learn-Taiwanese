@@ -7,7 +7,7 @@ export const unit66: CourseUnit = {
   titleNative: "日常作息",
   chapter: 2,
   description:
-    "Décrire sa routine quotidienne, les actions du matin au soir. Apprendre les verbes d'activités journalières, utiliser 先...然後... pour exprimer une séquence, 每天/每個星期 pour la fréquence, et l'ordre temps + verbe en chinois.",
+    "Raconter ses journées du matin au soir, avec 先...然後... pour enchaîner, 每天/每個星期 pour la fréquence, et le temps toujours placé avant le verbe.",
   icon: "早",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit66: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour parler de sa journée en chinois, il faut connaître les verbes d'actions quotidiennes. Contrairement au français, ces verbes ne se conjuguent pas : 我起床, 你起床, 他起床 — la forme reste identique. Beaucoup de ces verbes sont composés de deux caractères qui, ensemble, décrivent l'action de manière très imagée.",
+            "Pour parler de sa journée en chinois, il faut connaître les verbes d'actions quotidiennes. Contrairement au français, ces verbes ne se conjuguent pas : 我起床, 你起床, 他起床. La forme reste identique. Beaucoup de ces verbes sont composés de deux caractères qui, ensemble, décrivent l'action de manière très imagée.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit66: CourseUnit = {
           romanization: "qǐchuáng",
           translation: "Se lever (du lit)",
           content:
-            "起 signifie « se lever, monter » et 床 signifie « lit ». Littéralement : « lever-lit » = se lever du lit. C'est le premier verbe de la journée ! On dit 我每天七點起床 (je me lève à 7h tous les jours). Note que l'heure se place AVANT le verbe en chinois.",
+            "起 signifie « se lever, monter » et 床 signifie « lit ». Littéralement : « lever-lit » = se lever du lit. C'est le premier verbe de la journée. On dit 我每天七點起床 (je me lève à 7h tous les jours). Note que l'heure se place **avant** le verbe en chinois.",
         },
         {
           type: "example",
@@ -56,14 +56,14 @@ export const unit66: CourseUnit = {
           type: "example",
           native: "洗澡、睡覺",
           romanization: "xǐzǎo, shuìjiào",
-          translation: "Prendre une douche/un bain, dormir",
+          translation: "Prendre une douche, dormir",
           content:
             "洗澡 : 洗 (laver) + 澡 (bain). 睡覺 : 睡 (dormir) + 覺 (sommeil). Ce sont les dernières actions de la journée. À Taïwan, on prend généralement sa douche le soir avant de dormir, contrairement à la France où beaucoup se douchent le matin.",
         },
         {
           type: "tip",
           content:
-            "La plupart des verbes d'action quotidienne sont des « verbes-objets » (動賓結構) : le verbe contient déjà son complément. 刷牙 = brosser + dent, 洗臉 = laver + visage, 睡覺 = dormir + sommeil. C'est pourquoi on ne peut PAS dire 刷我的牙 — le complément est déjà intégré dans le mot.",
+            "La plupart des verbes d'action quotidienne sont des « verbes-objets » (動賓結構) : le verbe contient déjà son complément. 刷牙 = brosser + dent, 洗臉 = laver + visage, 睡覺 = dormir + sommeil. C'est pourquoi on ne peut pas dire 刷我的牙 : le complément est déjà intégré dans le mot.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit66: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour décrire sa routine, il faut pouvoir exprimer l'ordre des actions (d'abord... ensuite...), leur fréquence (tous les jours, chaque semaine) et indiquer quand elles se passent. En chinois, le temps se place TOUJOURS avant le verbe. C'est une règle fondamentale qui diffère du français.",
+            "Pour décrire sa routine, il faut pouvoir exprimer l'ordre des actions (d'abord... ensuite...), leur fréquence (tous les jours, chaque semaine) et indiquer quand elles se passent. En chinois, le temps se place toujours avant le verbe. C'est l'inverse du français.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit66: CourseUnit = {
           romanization: "wǒ měitiān liù diǎn bàn qǐchuáng.",
           translation: "Je me lève à six heures et demie tous les jours.",
           content:
-            "每天 (měitiān) = tous les jours, chaque jour. L'ordre est : sujet + fréquence + heure + verbe. En chinois, les informations temporelles viennent AVANT le verbe, du plus général au plus précis : 每天 (fréquence) → 六點半 (heure précise) → 起床 (action).",
+            "每天 (měitiān) = tous les jours, chaque jour. L'ordre est : sujet + fréquence + heure + verbe. En chinois, les informations temporelles viennent **avant** le verbe, du plus général au plus précis : 每天 (fréquence) → 六點半 (heure précise) → 起床 (action).",
         },
         {
           type: "example",
@@ -106,12 +106,12 @@ export const unit66: CourseUnit = {
           romanization: "wǒ měi gè xīngqī yùndòng sān cì.",
           translation: "Je fais du sport trois fois par semaine.",
           content:
-            "每個星期 (měi gè xīngqī) = chaque semaine. 三次 (sān cì) = trois fois. Le nombre de fois se place APRÈS le verbe : 運動三次. Autres expressions utiles : 每個月 (chaque mois), 每年 (chaque année). Le classificateur 個 est nécessaire avec 星期 et 月, mais pas avec 天 et 年.",
+            "每個星期 (měi gè xīngqī) = chaque semaine. 三次 (sān cì) = trois fois. Le nombre de fois se place **après** le verbe : 運動三次. Autres expressions utiles : 每個月 (chaque mois), 每年 (chaque année). Le classificateur 個 est nécessaire avec 星期 et 月, mais pas avec 天 et 年.",
         },
         {
           type: "comparison",
           content:
-            "Comparons l'ordre des mots. En français : « Je me lève à 7h tous les jours. » → temps après le verbe. En chinois : 我每天七點起床。→ temps AVANT le verbe. C'est l'inverse ! Règle d'or : en chinois, le QUAND précède toujours le QUOI.",
+            "Comparons l'ordre des mots. En français : « Je me lève à 7h tous les jours. » → temps après le verbe. En chinois : 我每天七點起床。→ temps avant le verbe. C'est l'inverse. Retiens qu'en chinois, le quand précède toujours le quoi.",
         },
         {
           type: "tip",
@@ -143,7 +143,7 @@ export const unit66: CourseUnit = {
           romanization: "wǒmen wǎnshàng bā diǎn cái chī wǎncān.",
           translation: "Nous ne dînons qu'à 20h.",
           content:
-            "才 (cái) indique que l'action se produit plus tard que prévu, « seulement à ce moment-là ». Le dîner à Taïwan est souvent tardif — entre 19h et 21h — car beaucoup de gens font des heures supplémentaires (加班, jiābān). Les marchés de nuit (夜市, yèshì) sont aussi une option populaire pour le dîner.",
+            "才 (cái) indique que l'action se produit plus tard que prévu, « seulement à ce moment-là ». Le dîner à Taïwan est souvent tardif (entre 19h et 21h), car beaucoup de gens font des heures supplémentaires (加班, jiābān). Les marchés de nuit (夜市, yèshì) sont aussi une option populaire pour le dîner.",
         },
         {
           type: "example",
@@ -151,17 +151,17 @@ export const unit66: CourseUnit = {
           romanization: "xiàbān yǐhòu, wǒ qù yèshì chī dōngxī.",
           translation: "Après le travail, je vais au marché de nuit manger quelque chose.",
           content:
-            "Les marchés de nuit ouvrent généralement vers 17h-18h et restent animés jusqu'à minuit ou plus tard. C'est un aspect unique de la culture taïwanaise. On y mange, on y fait du shopping, on y joue à des jeux. C'est le lieu de socialisation par excellence le soir.",
+            "Les marchés de nuit ouvrent généralement vers 17h-18h et restent animés jusqu'à minuit ou plus tard. On y mange, on y fait des achats, on y joue à des jeux. C'est là qu'on se retrouve le soir.",
         },
         {
           type: "text",
           content:
-            "Le rythme taïwanais typique : lever vers 6h-7h, petit-déjeuner à l'extérieur, travail de 9h à 18h (souvent plus), pause déjeuner avec sieste au bureau (午休, wǔxiū — beaucoup de Taïwanais dorment la tête sur leur bureau !), dîner tardif, puis détente : marché de nuit, karaoké (KTV), ou simplement une promenade dans le quartier.",
+            "Le rythme taïwanais typique : lever vers 6h-7h, petit-déjeuner à l'extérieur, travail de 9h à 18h (souvent plus), pause déjeuner avec sieste au bureau (午休, wǔxiū : beaucoup de Taïwanais dorment la tête sur leur bureau), dîner tardif, puis détente : marché de nuit, karaoké (KTV), ou simplement une promenade dans le quartier.",
         },
         {
           type: "tip",
           content:
-            "Si un ami taïwanais te demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne sois pas surpris — c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. La nourriture est au cœur de la vie sociale à Taïwan.",
+            "Si un ami taïwanais te demande 你吃飽了嗎？(nǐ chī bǎo le ma?, tu as bien mangé ?), ne sois pas surpris : c'est une façon courante de dire bonjour, comparable à « ça va ? » en français. À Taïwan, la vie sociale tourne autour des repas.",
         },
       ],
     },
@@ -239,10 +239,10 @@ export const unit66: CourseUnit = {
   },
 
   keyPoints: [
-    "先...然後... pour exprimer une séquence d'actions — d'abord... puis...",
-    "每天 (tous les jours) et 每個星期 (chaque semaine) pour exprimer la fréquence",
-    "En chinois, le temps se place AVANT le verbe : 我七點起床 (je me lève à 7h), jamais après",
-    "La routine taïwanaise : petit-déjeuner dehors, sieste au bureau, dîner tardif, marchés de nuit",
+    "先...然後... (d'abord... puis...) pour exprimer une séquence d'actions.",
+    "每天 (tous les jours) et 每個星期 (chaque semaine) pour exprimer la fréquence.",
+    "En chinois, le temps se place **avant** le verbe : 我七點起床 (je me lève à 7h), jamais après.",
+    "La routine taïwanaise : petit-déjeuner dehors, sieste au bureau, dîner tardif, marchés de nuit.",
   ],
 
   vocabulary: [
@@ -322,7 +322,7 @@ export const unit66: CourseUnit = {
       term: "午休",
       romanization: "wǔxiū",
       reading: "ㄨˇ ㄒㄧㄡ",
-      french: "Pause déjeuner / sieste de midi",
+      french: "Pause déjeuner, sieste de midi",
       english: "Lunch break / noon rest",
       example: {
         sentence: "午休的時候我會睡一下。",
@@ -358,7 +358,7 @@ export const unit66: CourseUnit = {
       term: "洗澡",
       romanization: "xǐzǎo",
       reading: "ㄒㄧˇ ㄗㄠˇ",
-      french: "Prendre une douche / un bain",
+      french: "Prendre une douche, un bain",
       english: "To take a bath/shower",
       example: {
         sentence: "我晚上洗澡。",
@@ -370,7 +370,7 @@ export const unit66: CourseUnit = {
       term: "睡覺",
       romanization: "shuìjiào",
       reading: "ㄕㄨㄟˋ ㄐㄧㄠˋ",
-      french: "Dormir / se coucher",
+      french: "Dormir, se coucher",
       english: "To sleep",
       example: {
         sentence: "我十一點睡覺。",
@@ -382,7 +382,7 @@ export const unit66: CourseUnit = {
       term: "準時",
       romanization: "zhǔnshí",
       reading: "ㄓㄨㄣˇ ㄕˊ",
-      french: "Ponctuel / à l'heure",
+      french: "Ponctuel, à l'heure",
       english: "On time / punctual",
       example: {
         sentence: "他每天都很準時。",
@@ -482,10 +482,10 @@ export const unit66: CourseUnit = {
       question:
         "En chinois, où se place le mot indiquant le temps (l'heure) par rapport au verbe ?",
       correctAnswer:
-        "AVANT le verbe — ex. 我七點起床 (je me lève à 7h)",
+        "Avant le verbe : 我七點起床 (je me lève à 7h)",
       options: [
-        "AVANT le verbe — ex. 我七點起床 (je me lève à 7h)",
-        "APRÈS le verbe — ex. 我起床七點",
+        "Avant le verbe : 我七點起床 (je me lève à 7h)",
+        "Après le verbe : 我起床七點",
         "Au début de la phrase uniquement",
         "La position n'a pas d'importance en chinois",
       ],
@@ -518,9 +518,9 @@ export const unit66: CourseUnit = {
       question:
         "Pourquoi les Taïwanais prennent-ils souvent leur petit-déjeuner à l'extérieur ?",
       correctAnswer:
-        "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché — c'est une habitude culturelle",
+        "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché : c'est une habitude culturelle",
       options: [
-        "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché — c'est une habitude culturelle",
+        "Parce que les restaurants de petit-déjeuner (早餐店) sont partout, rapides et bon marché : c'est une habitude culturelle",
         "Parce qu'il est interdit de cuisiner le matin dans les appartements taïwanais",
         "Parce que les Taïwanais ne savent pas cuisiner",
         "Parce que le petit-déjeuner n'est pas un repas important à Taïwan",

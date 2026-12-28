@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit62: CourseUnit = {
   id: "unit-62",
   number: 62,
-  title: "La météo au quotidien",
+  title: "La météo",
   titleNative: "日常天氣",
   chapter: 2,
   description:
-    "Parler de la météo, comprendre les prévisions et décrire le temps qu'il fait. Apprendre les structures 今天+météo, 會+verbe pour les prédictions et 越來越 pour exprimer un changement progressif.",
+    "Parler du temps qu'il fait et comprendre les prévisions, avec 今天+météo, 會+verbe pour ce qui va arriver et 越來越 pour un changement progressif.",
   icon: "雨",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit62: CourseUnit = {
         {
           type: "text",
           content:
-            "La météo est un sujet de conversation universel, et à Taïwan encore plus qu'ailleurs. Le climat subtropical de l'île rend la météo très changeante : typhons en été, pluies abondantes au printemps, chaleur humide presque toute l'année. Maîtriser le vocabulaire météorologique est essentiel pour comprendre les conversations quotidiennes et les informations pratiques.",
+            "La météo est un sujet de conversation universel, et à Taïwan encore plus qu'ailleurs. Le climat subtropical de l'île rend la météo très changeante : typhons en été, pluies abondantes au printemps, chaleur humide presque toute l'année. Le vocabulaire de la météo sert à comprendre les conversations et les informations du jour.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit62: CourseUnit = {
           romanization: "jīntiān tiānqì hěn hǎo.",
           translation: "Aujourd'hui il fait beau.",
           content:
-            "天氣 (tiānqì) signifie « météo / temps ». C'est le mot le plus fondamental de cette leçon. La structure 今天天氣很好 est la phrase la plus courante pour dire qu'il fait beau. On peut remplacer 好 par d'autres adjectifs : 今天天氣很熱 (il fait chaud), 今天天氣很冷 (il fait froid).",
+            "天氣 (tiānqì) signifie « météo / temps ». C'est le premier mot à retenir de cette leçon. La structure 今天天氣很好 est la phrase la plus courante pour dire qu'il fait beau. On peut remplacer 好 par d'autres adjectifs : 今天天氣很熱 (il fait chaud), 今天天氣很冷 (il fait froid).",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit62: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emporte toujours un parapluie (傘, sǎn) — les averses soudaines sont fréquentes !",
+            "À Taïwan, les gens vérifient la météo quotidiennement, surtout pendant la saison des typhons (juin à octobre). L'application météo la plus utilisée est celle du CWA (中央氣象署). Emporte toujours un parapluie (傘, sǎn) : les averses soudaines sont fréquentes.",
         },
       ],
     },
@@ -66,7 +66,7 @@ export const unit62: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour parler de la météo en chinois, trois structures grammaticales sont essentielles. La première, 今天+description, permet de décrire le temps actuel. La deuxième, 會+verbe, sert à faire des prédictions. La troisième, 越來越, exprime un changement progressif — très utile pour parler de l'évolution de la météo.",
+            "Pour parler de la météo en chinois, trois structures suffisent. La première, 今天+description, permet de décrire le temps actuel. La deuxième, 會+verbe, sert à faire des prédictions. La troisième, 越來越, exprime un changement progressif.",
         },
         {
           type: "example",
@@ -74,7 +74,7 @@ export const unit62: CourseUnit = {
           romanization: "jīntiān hěn rè, wēndù sānshíwǔ dù.",
           translation: "Aujourd'hui il fait très chaud, la température est de 35 degrés.",
           content:
-            "La structure de base pour décrire la météo du jour est : 今天 + 很 + adjectif. 溫度 (wēndù) = température, 度 (dù) = degré. À Taïwan, on utilise les degrés Celsius. 35 度 en été est tout à fait normal à Taipei !",
+            "La structure de base pour décrire la météo du jour est : 今天 + 很 + adjectif. 溫度 (wēndù) = température, 度 (dù) = degré. À Taïwan, on utilise les degrés Celsius. 35 度 en été est tout à fait normal à Taipei.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit62: CourseUnit = {
           romanization: "míngtiān huì xiàyǔ.",
           translation: "Demain il va pleuvoir.",
           content:
-            "會 (huì) placé devant un verbe exprime une prédiction ou une probabilité future. C'est l'équivalent de « va » ou « il est probable que » en français. 明天會下雨 = il va pleuvoir demain. 會不會下雨？ = est-ce qu'il va pleuvoir ? Cette structure est indispensable pour parler des prévisions météo.",
+            "會 (huì) placé devant un verbe exprime une prédiction ou une probabilité future. C'est l'équivalent de « va » ou « il est probable que » en français. 明天會下雨 = il va pleuvoir demain. 會不會下雨？ = est-ce qu'il va pleuvoir ? Cette structure sert à parler des prévisions météo.",
         },
         {
           type: "example",
@@ -108,7 +108,7 @@ export const unit62: CourseUnit = {
         {
           type: "tip",
           content:
-            "越來越 peut s'appliquer à bien d'autres contextes que la météo : 中文越來越好 (ton chinois s'améliore de plus en plus), 越來越忙 (de plus en plus occupé). C'est l'une des structures les plus utiles et les plus élégantes du chinois.",
+            "越來越 peut s'appliquer à bien d'autres contextes que la météo : 中文越來越好 (ton chinois s'améliore de plus en plus), 越來越忙 (de plus en plus occupé). C'est l'une des structures les plus utiles du chinois.",
         },
       ],
     },
@@ -119,7 +119,7 @@ export const unit62: CourseUnit = {
         {
           type: "text",
           content:
-            "La météo à Taïwan est un sujet culturel majeur. L'île est frappée chaque année par plusieurs typhons (颱風, táifēng) entre juin et octobre. Quand un typhon approche, tout le pays se prépare : les supermarchés sont pris d'assaut, les bureaux et les écoles peuvent fermer. Le gouvernement annonce un « jour de typhon » (颱風假, táifēng jià) si la tempête est assez forte — un concept unique à Taïwan.",
+            "On parle beaucoup de la météo à Taïwan. L'île est frappée chaque année par plusieurs typhons (颱風, táifēng) entre juin et octobre. Quand un typhon approche, tout le pays se prépare : les supermarchés sont pris d'assaut, les bureaux et les écoles peuvent fermer. Le gouvernement annonce un « jour de typhon » (颱風假, táifēng jià) si la tempête est assez forte, un congé propre à Taïwan.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit62: CourseUnit = {
           romanization: "táifēng yào lái le, nǐ yào xiǎoxīn!",
           translation: "Un typhon arrive, fais attention !",
           content:
-            "颱風 (táifēng) est l'origine du mot « typhon » en français. Pendant la saison des typhons, cette phrase est très courante. 要來了 = va arriver. 小心 (xiǎoxīn) = faire attention. Les Taïwanais prennent les typhons au sérieux — les dégâts peuvent être considérables.",
+            "颱風 (táifēng) est l'origine du mot « typhon » en français. Pendant la saison des typhons, cette phrase est très courante. 要來了 = va arriver. 小心 (xiǎoxīn) = faire attention. Les Taïwanais prennent les typhons au sérieux : les dégâts peuvent être considérables.",
         },
         {
           type: "example",
@@ -135,17 +135,17 @@ export const unit62: CourseUnit = {
           romanization: "méiyǔ jìjié kuài dào le.",
           translation: "La saison de la pluie des prunes arrive bientôt.",
           content:
-            "梅雨 (méiyǔ) signifie littéralement « pluie des prunes » — elle arrive quand les prunes mûrissent, en mai-juin. C'est une période de pluie continue qui dure 2 à 4 semaines. Le ciel reste gris, l'humidité est extrême, et les vêtements ne sèchent jamais. Les Taïwanais utilisent des déshumidificateurs (除濕機, chúshī jī) en permanence pendant cette période.",
+            "梅雨 (méiyǔ) signifie littéralement « pluie des prunes » : elle arrive quand les prunes mûrissent, en mai-juin. C'est une période de pluie continue qui dure 2 à 4 semaines. Le ciel reste gris, l'humidité est extrême, et les vêtements ne sèchent jamais. Les Taïwanais utilisent des déshumidificateurs (除濕機, chúshī jī) en permanence pendant cette période.",
         },
         {
           type: "text",
           content:
-            "Le climat de Taïwan varie considérablement du nord au sud. Taipei, au nord, a des hivers frais et humides (environ 15°C) tandis que Kaohsiung, au sud, reste chaud toute l'année. En montagne, il peut même neiger — 合歡山 (Héhuān Shān) voit de la neige presque chaque hiver, ce qui provoque un véritable engouement chez les Taïwanais qui n'en voient que rarement.",
+            "Le climat de Taïwan varie considérablement du nord au sud. Taipei, au nord, a des hivers frais et humides (environ 15°C) tandis que Kaohsiung, au sud, reste chaud toute l'année. En montagne, il peut même neiger : 合歡山 (Héhuān Shān) voit de la neige presque chaque hiver, et les Taïwanais, qui n'en voient que rarement, s'y précipitent.",
         },
         {
           type: "tip",
           content:
-            "Quand un Taïwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Réponds 對啊，越來越熱了 (duì a, yuè lái yuè rè le — oui, il fait de plus en plus chaud) pour montrer que tu maîtrises la conversation météo !",
+            "Quand un Taïwanais dit 好熱喔 (hǎo rè ō, qu'il fait chaud !), c'est souvent une invitation à commenter la météo ensemble. C'est un excellent moyen de briser la glace. Réponds 對啊，越來越熱了 (duì a, yuè lái yuè rè le : oui, il fait de plus en plus chaud) pour montrer que tu sais parler de la météo.",
         },
       ],
     },
@@ -217,10 +217,10 @@ export const unit62: CourseUnit = {
   },
 
   keyPoints: [
-    "今天 + 很 + adjectif pour décrire la météo actuelle — 今天很熱 (il fait chaud aujourd'hui)",
-    "會 + verbe pour les prédictions — 明天會下雨 (il va pleuvoir demain), négation : 不會",
-    "越來越 + adjectif + 了 pour exprimer un changement progressif — 越來越熱了 (de plus en plus chaud)",
-    "La saison des typhons (颱風) et la pluie des prunes (梅雨) sont des phénomènes météo majeurs à Taïwan",
+    "今天 + 很 + adjectif pour décrire la météo actuelle : 今天很熱 (il fait chaud aujourd'hui).",
+    "會 + verbe pour les prédictions : 明天會下雨 (il va pleuvoir demain). Négation : 不會.",
+    "越來越 + adjectif + 了 pour exprimer un changement progressif : 越來越熱了 (de plus en plus chaud).",
+    "La saison des typhons (颱風) et la pluie des prunes (梅雨) sont des phénomènes météo majeurs à Taïwan.",
   ],
 
   vocabulary: [
@@ -228,7 +228,7 @@ export const unit62: CourseUnit = {
       term: "天氣",
       romanization: "tiānqì",
       reading: "ㄊㄧㄢ ㄑㄧˋ",
-      french: "Météo / Temps",
+      french: "Météo, temps",
       english: "Weather",
       example: {
         sentence: "今天天氣很好。",
@@ -372,7 +372,7 @@ export const unit62: CourseUnit = {
       term: "陰天",
       romanization: "yīntiān",
       reading: "ㄧㄣ ㄊㄧㄢ",
-      french: "Jour nuageux / couvert",
+      french: "Jour nuageux, couvert",
       english: "Cloudy day",
       example: {
         sentence: "今天是陰天，可能會下雨。",

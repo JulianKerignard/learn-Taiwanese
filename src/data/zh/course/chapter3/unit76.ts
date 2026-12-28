@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit76: CourseUnit = {
   id: "unit-76",
   number: 76,
-  title: "Les conjonctions avancées",
+  title: "Les conjonctions en deux parties",
   titleNative: "進階連詞",
   chapter: 3,
   description:
-    "Maîtrise les conjonctions avancées du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et conséquence (由於...所以, 既然...就, 越...越).",
+    "Un mot dans chaque moitié de la phrase : ajouter et concéder (不但...而且, 雖然...可是, 即使...也), poser une condition (只要...就, 除非...否則, 無論...都), relier la cause et la conséquence (由於...所以, 既然...就, 越...越).",
   icon: "因",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit76: CourseUnit = {
         {
           type: "text",
           content:
-            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier ton discours. Elles fonctionnent toujours en paires — la première prépare, la seconde conclut.",
+            "Les conjonctions d'addition et de concession permettent de nuancer et de complexifier ton discours. Elles fonctionnent toujours en paires : la première prépare, la seconde conclut.",
         },
         {
           type: "example",
@@ -42,12 +42,12 @@ export const unit76: CourseUnit = {
           romanization: "jíshǐ xiàyǔ, wǒ yě yào qù.",
           translation: "Même s'il pleut, j'irai quand même.",
           content:
-            "即使...也 = même si...quand même. Plus fort que 雖然 — ici la condition pourrait être hypothétique ou réelle.",
+            "即使...也 = même si...quand même. Plus fort que 雖然 : ici la condition pourrait être hypothétique ou réelle.",
         },
         {
           type: "comparison",
           content:
-            "雖然 vs 即使 : 雖然 porte sur un FAIT réel (c'est vrai que je suis fatigué, MAIS...). 即使 porte sur une HYPOTHÈSE (même si ça arrivait...). 雖然 = concession factuelle. 即使 = concession hypothétique.",
+            "雖然 vs 即使 : 雖然 porte sur un fait réel (c'est vrai que je suis fatigué, mais...). 即使 porte sur une hypothèse (même si ça arrivait...). 雖然 = concession factuelle. 即使 = concession hypothétique.",
         },
       ],
     },
@@ -58,7 +58,7 @@ export const unit76: CourseUnit = {
         {
           type: "text",
           content:
-            "Les structures conditionnelles sont essentielles pour négocier, poser des règles, ou exprimer des nuances logiques. Trois paires fondamentales couvrent la plupart des cas.",
+            "Les structures conditionnelles servent à négocier, à poser des règles ou à nuancer. Trois paires couvrent la plupart des cas.",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit76: CourseUnit = {
           romanization: "zhǐyào nǐ nǔlì, jiù huì chénggōng.",
           translation: "Tant que tu fais des efforts, tu réussiras.",
           content:
-            "只要...就 = tant que...alors. La condition est SUFFISANTE. Si la condition est remplie, le résultat suit automatiquement.",
+            "只要...就 = tant que...alors. La condition est suffisante. Si la condition est remplie, le résultat suit automatiquement.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit76: CourseUnit = {
           romanization: "wúlùn nǐ qù nǎlǐ, wǒ dōu gēn nǐ qù.",
           translation: "Peu importe où tu vas, j'irai avec toi.",
           content:
-            "無論...都 = peu importe...toujours. 無論 se combine souvent avec un mot interrogatif (哪裡, 什麼, 誰, 怎麼). Le résultat est le même dans TOUS les cas.",
+            "無論...都 = peu importe...toujours. 無論 se combine souvent avec un mot interrogatif (哪裡, 什麼, 誰, 怎麼). Le résultat est le même dans tous les cas.",
         },
         {
           type: "tip",
@@ -114,7 +114,7 @@ export const unit76: CourseUnit = {
           romanization: "jìrán nǐ lái le, jiù chī fàn zài zǒu ba.",
           translation: "Puisque tu es là, mange avant de partir.",
           content:
-            "既然...就 = puisque...alors. La cause est un FAIT CONNU des deux interlocuteurs. On en tire une conclusion logique.",
+            "既然...就 = puisque...alors. La cause est un fait connu des deux interlocuteurs. On en tire une conclusion logique.",
         },
         {
           type: "example",
@@ -187,10 +187,10 @@ export const unit76: CourseUnit = {
   },
 
   keyPoints: [
-    "不但...而且 (non seulement...mais aussi), 雖然...可是 (bien que...mais), 即使...也 (même si...quand même)",
-    "只要...就 (tant que...alors), 除非...否則 (à moins que...sinon), 無論/不管...都 (peu importe...toujours)",
-    "由於...所以 (en raison de, formel), 既然...就 (puisque, fait connu), 越...越 (plus...plus)",
-    "Les conjonctions fonctionnent en PAIRES — ne jamais utiliser la première sans la seconde",
+    "不但...而且 (non seulement...mais aussi), 雖然...可是 (bien que...mais), 即使...也 (même si...quand même).",
+    "只要...就 (tant que...alors), 除非...否則 (à moins que...sinon), 無論/不管...都 (peu importe...toujours).",
+    "由於...所以 (en raison de, formel), 既然...就 (puisque, fait connu), 越...越 (plus...plus).",
+    "Les conjonctions fonctionnent en paires : ne jamais utiliser la première sans la seconde.",
   ],
 
   vocabulary: [
@@ -349,7 +349,7 @@ export const unit76: CourseUnit = {
       options: ["雖然...可是", "不但...而且", "因為...所以", "即使...也"],
       optionsHint: ["suīrán...kěshì", "búdàn...érqiě", "yīnwèi...suǒyǐ", "jíshǐ...yě"],
       optionsReading: ["ㄙㄨㄟ ㄖㄢˊ...ㄎㄜˇ ㄕˋ", "ㄅㄨˊ ㄉㄢˋ...ㄦˊ ㄑㄧㄝˇ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄐㄧˊ ㄕˇ...ㄧㄝˇ"],
-      hint: "Concession factuelle : c'est VRAI que je suis fatigué, MAIS...",
+      hint: "Concession factuelle : c'est vrai que je suis fatigué, mais...",
     },
     {
       id: "unit-76-ex2",
@@ -379,9 +379,9 @@ export const unit76: CourseUnit = {
       id: "unit-76-ex3",
       type: "comprehension",
       question: "Quelle est la différence entre 雖然 et 即使 ?",
-      correctAnswer: "雖然 = concession sur un fait RÉEL, 即使 = concession sur une HYPOTHÈSE",
+      correctAnswer: "雖然 = concession sur un fait réel, 即使 = concession sur une hypothèse",
       options: [
-        "雖然 = concession sur un fait RÉEL, 即使 = concession sur une HYPOTHÈSE",
+        "雖然 = concession sur un fait réel, 即使 = concession sur une hypothèse",
         "Aucune différence, les deux sont synonymes",
         "雖然 est formel, 即使 est familier",
         "即使 = fait réel, 雖然 = hypothèse",
@@ -407,7 +407,7 @@ export const unit76: CourseUnit = {
       options: ["無論...都", "只要...就", "雖然...可是", "除非...否則"],
       optionsHint: ["wúlùn...dōu", "zhǐyào...jiù", "suīrán...kěshì", "chúfēi...fǒuzé"],
       optionsReading: ["ㄨˊ ㄌㄨㄣˋ...ㄉㄡ", "ㄓˇ ㄧㄠˋ...ㄐㄧㄡˋ", "ㄙㄨㄟ ㄖㄢˊ...ㄎㄜˇ ㄕˋ", "ㄔㄨˊ ㄈㄟ...ㄈㄡˇ ㄗㄜˊ"],
-      hint: "Le résultat est le même dans TOUS les cas, peu importe la condition.",
+      hint: "Le résultat est le même dans tous les cas, peu importe la condition.",
     },
     {
       id: "unit-76-ex5",
@@ -441,7 +441,7 @@ export const unit76: CourseUnit = {
       options: ["既然...就", "因為...所以", "由於...所以", "只要...就"],
       optionsHint: ["jìrán...jiù", "yīnwèi...suǒyǐ", "yóuyú...suǒyǐ", "zhǐyào...jiù"],
       optionsReading: ["ㄐㄧˋ ㄖㄢˊ...ㄐㄧㄡˋ", "ㄧㄣ ㄨㄟˋ...ㄙㄨㄛˇ ㄧˇ", "ㄧㄡˊ ㄩˊ...ㄙㄨㄛˇ ㄧˇ", "ㄓˇ ㄧㄠˋ...ㄐㄧㄡˋ"],
-      hint: "Le fait (tu es là) est déjà connu — on en tire une conclusion logique.",
+      hint: "Le fait (tu es là) est déjà connu : on en tire une conclusion logique.",
     },
     {
       id: "unit-76-ex7",

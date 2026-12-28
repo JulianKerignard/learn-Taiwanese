@@ -7,7 +7,7 @@ export const unit65: CourseUnit = {
   titleNative: "位置與地點",
   chapter: 2,
   description:
-    "Apprendre les mots de position (上面, 下面, 裡面...) et les lieux courants. Maîtriser les structures 在+lieu, 從...到... et 離...很近/很遠 pour décrire les emplacements et les distances, et découvrir le système d'adresses taïwanais avec ses 巷 et 弄.",
+    "Les mots de position (上面, 下面, 裡面...) et les lieux courants. 在+lieu, 從...到... et 離...很近/很遠 pour situer un lieu et dire s'il est loin, et les adresses taïwanaises avec leurs 巷 et leurs 弄.",
   icon: "在",
 
   sections: [
@@ -18,15 +18,15 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Les mots de position en chinois sont essentiels pour se repérer et donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Maîtriser ces mots te permettra de t'orienter à Taïwan et de comprendre les indications des passants.",
+            "Les mots de position servent à se repérer et à donner des indications. Contrairement au français qui utilise des prépositions (sur, sous, dans, devant...), le chinois utilise des mots de position composés d'un caractère de direction suivi de 面 (miàn, côté/face) ou 邊 (biān, côté). Avec eux, tu peux t'orienter à Taïwan et comprendre les indications des passants.",
         },
         {
           type: "example",
           native: "上面、下面",
           romanization: "shàngmiàn, xiàmiàn",
-          translation: "Au-dessus / dessus, en dessous / dessous",
+          translation: "Au-dessus, en dessous",
           content:
-            "上面 (shàngmiàn) = au-dessus, sur. 下面 (xiàmiàn) = en dessous, sous. Ces mots peuvent aussi se dire 上邊 (shàngbiān) et 下邊 (xiàbiān) — les deux formes sont interchangeables. 書在桌子上面 (le livre est sur la table). 貓在桌子下面 (le chat est sous la table).",
+            "上面 (shàngmiàn) = au-dessus, sur. 下面 (xiàmiàn) = en dessous, sous. Ces mots peuvent aussi se dire 上邊 (shàngbiān) et 下邊 (xiàbiān) : les deux formes sont interchangeables. 書在桌子上面 (le livre est sur la table). 貓在桌子下面 (le chat est sous la table).",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit65: CourseUnit = {
           romanization: "lǐmiàn, wàimiàn",
           translation: "À l'intérieur, à l'extérieur",
           content:
-            "裡面 (lǐmiàn) = à l'intérieur, dedans. 外面 (wàimiàn) = à l'extérieur, dehors. 他在房間裡面 (il est dans la chambre). 外面在下雨 (il pleut dehors). À Taïwan, on entend souvent 裡頭 (lǐtou) et 外頭 (wàitou) dans le langage parlé — c'est plus familier.",
+            "裡面 (lǐmiàn) = à l'intérieur, dedans. 外面 (wàimiàn) = à l'extérieur, dehors. 他在房間裡面 (il est dans la chambre). 外面在下雨 (il pleut dehors). À Taïwan, on entend souvent 裡頭 (lǐtou) et 外頭 (wàitou) dans le langage parlé : c'est plus familier.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit65: CourseUnit = {
           romanization: "qiánmiàn, hòumiàn",
           translation: "Devant, derrière",
           content:
-            "前面 (qiánmiàn) = devant, en avant. 後面 (hòumiàn) = derrière, en arrière. 銀行在超市前面 (la banque est devant le supermarché). 公園在學校後面 (le parc est derrière l'école). Ces mots sont indispensables pour comprendre les indications de direction.",
+            "前面 (qiánmiàn) = devant, en avant. 後面 (hòumiàn) = derrière, en arrière. 銀行在超市前面 (la banque est devant le supermarché). 公園在學校後面 (le parc est derrière l'école). Tu les entendras dès qu'on t'indiquera une direction.",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit65: CourseUnit = {
           romanization: "fùjìn yǒu méiyǒu yínháng?",
           translation: "Y a-t-il une banque dans les environs ?",
           content:
-            "附近 (fùjìn) = dans les environs, à proximité. C'est un mot extrêmement utile au quotidien. 這附近有沒有超市？ (y a-t-il un supermarché dans le coin ?). 附近有很多餐廳 (il y a beaucoup de restaurants dans le coin). Combiné avec 有沒有, c'est la question de base pour trouver quelque chose.",
+            "附近 (fùjìn) = dans les environs, à proximité. C'est un mot utile tous les jours. 這附近有沒有超市？ (y a-t-il un supermarché dans le coin ?). 附近有很多餐廳 (il y a beaucoup de restaurants dans le coin). Combiné avec 有沒有, c'est la question de base pour trouver quelque chose.",
         },
         {
           type: "tip",
@@ -74,7 +74,7 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois structures grammaticales sont fondamentales pour parler de lieux et de distances en chinois. 在 (zài) indique où quelque chose se trouve, 從...到... (cóng...dào...) exprime le trajet d'un point à un autre, et 離...很近/很遠 (lí...hěn jìn/hěn yuǎn) décrit la distance. Ces trois structures couvrent la majorité des situations de localisation.",
+            "Trois structures servent à parler de lieux et de distances en chinois. 在 (zài) indique où quelque chose se trouve, 從...到... (cóng...dào...) exprime le trajet d'un point à un autre, et 離...很近/很遠 (lí...hěn jìn/hěn yuǎn) décrit la distance. Ces trois structures couvrent la majorité des situations de localisation.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit65: CourseUnit = {
           romanization: "yóujú zài yínháng pángbiān.",
           translation: "La poste est à côté de la banque.",
           content:
-            "La structure de base pour la localisation est : sujet + 在 (zài) + lieu + mot de position. 在 signifie « être à / se trouver à ». 書在桌子上面 (le livre est sur la table). 他在公園裡面 (il est dans le parc). Le mot de position vient APRÈS le lieu de référence, pas avant — c'est l'inverse du français.",
+            "La structure de base pour la localisation est : sujet + 在 (zài) + lieu + mot de position. 在 signifie « être à / se trouver à ». 書在桌子上面 (le livre est sur la table). 他在公園裡面 (il est dans le parc). Le mot de position vient **après** le lieu de référence, pas avant : c'est l'inverse du français.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit65: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand tu demandes ton chemin à Taïwan, commence par 請問 et utilise ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taïwanais sont très serviables et feront souvent un effort considérable pour te guider — certains t'accompagneront même !",
+            "Quand tu demandes ton chemin à Taïwan, commence par 請問 et utilise ces structures : 請問，郵局在哪裡？ (où est la poste ?) ou 請問，從這裡到郵局怎麼走？ (comment aller d'ici à la poste ?). Les Taïwanais sont très serviables et feront souvent un effort considérable pour te guider. Certains t'accompagneront même.",
         },
       ],
     },
@@ -127,7 +127,7 @@ export const unit65: CourseUnit = {
         {
           type: "text",
           content:
-            "Le système d'adresses taïwanais peut sembler déroutant au premier abord, mais il suit une logique hiérarchique très précise. Comprendre cette logique est essentiel pour trouver son chemin, recevoir des livraisons ou prendre un taxi à Taïwan. Les adresses se lisent du plus grand au plus petit : ville, district, route, ruelle, sous-ruelle, numéro, étage.",
+            "Le système d'adresses taïwanais peut sembler déroutant au premier abord, mais il suit une logique hiérarchique très précise. Tu en auras besoin pour trouver ton chemin, recevoir des livraisons ou prendre un taxi. Les adresses se lisent du plus grand au plus petit : ville, district, route, ruelle, sous-ruelle, numéro, étage.",
         },
         {
           type: "example",
@@ -143,25 +143,25 @@ export const unit65: CourseUnit = {
           romanization: "nǐ zhù jǐ xiàng jǐ hào?",
           translation: "Tu habites quelle ruelle, quel numéro ?",
           content:
-            "Les 巷 (xiàng, ruelles) et 弄 (nòng, sous-ruelles) sont le cœur du réseau résidentiel taïwanais. Ce sont de petites allées souvent bordées de maisons et d'immeubles, avec leurs propres petites communautés. Beaucoup de restaurants cachés et de trésors locaux se trouvent dans ces ruelles — les Taïwanais disent 巷弄美食 (měishí, bonne cuisine de ruelles).",
+            "Les 巷 (xiàng, ruelles) et 弄 (nòng, sous-ruelles) sont les rues où l'on habite. Ce sont de petites allées souvent bordées de maisons et d'immeubles, avec leurs propres petites communautés. Beaucoup de restaurants cachés et de trésors locaux se trouvent dans ces ruelles : les Taïwanais disent 巷弄美食 (měishí, bonne cuisine de ruelles).",
         },
         {
           type: "text",
           content:
-            "Les adresses taïwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taïwanaise 「走」都通 sont tes meilleurs alliés.",
+            "Les adresses taïwanaises sont numérotées logiquement : les numéros impairs sont d'un côté de la rue et les pairs de l'autre. Les 巷 sont numérotées selon leur position sur la route principale : 巷10 est la première ruelle, 巷20 la suivante, etc. Ce système rend la navigation plus prévisible une fois qu'on le comprend. Google Maps et l'application taïwanaise 「走」都通 t'aideront.",
         },
         {
           type: "example",
           native: "這附近有便利商店嗎？—— 前面那個巷子裡面有一家7-11。",
           romanization: "zhè fùjìn yǒu biànlì shāngdiàn ma? —— qiánmiàn nàge xiàngzi lǐmiàn yǒu yì jiā qī-shíyī.",
-          translation: "Il y a une supérette dans le coin ? —— Dans la ruelle là-devant, il y a un 7-11.",
+          translation: "« Il y a une supérette dans le coin ? » « Dans la ruelle là-devant, il y a un 7-11. »",
           content:
-            "Les supérettes (便利商店, biànlì shāngdiàn) sont PARTOUT à Taïwan — il y en a plus de 13 000 ! 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
+            "Les supérettes (便利商店, biànlì shāngdiàn) sont partout à Taïwan : il y en a plus de 13 000. 7-Eleven (7-11) et FamilyMart (全家, quánjiā) sont les plus courants. On y trouve de la nourriture, on y paie ses factures, on y retire des colis. Ils servent souvent de point de repère pour les directions.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : quand tu prends un taxi à Taïwan, montre l'adresse écrite en chinois sur ton téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilise aussi les supérettes comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte !",
+            "Quand tu prends un taxi à Taïwan, montre l'adresse écrite en chinois sur ton téléphone. Les chauffeurs de taxi connaissent très bien les rues, mais la prononciation d'un étranger peut prêter à confusion. Utilise aussi les supérettes comme points de repère : « à côté du 7-11 » est souvent plus clair qu'une adresse exacte.",
         },
       ],
     },
@@ -184,7 +184,7 @@ export const unit65: CourseUnit = {
         romanization: "yóujú a? lí zhèlǐ bù yuǎn. nǐ wǎng qián zǒu, dàgài wǔ fēnzhōng.",
         french:
           "La poste ? Ce n'est pas loin d'ici. Marche tout droit, environ cinq minutes.",
-        note: "往前走 (wǎng qián zǒu) = marcher tout droit / avancer.",
+        note: "往前走 (wǎng qián zǒu) = marcher tout droit, avancer.",
       },
       {
         speaker: "Sophie",
@@ -232,10 +232,10 @@ export const unit65: CourseUnit = {
   },
 
   keyPoints: [
-    "Mots de position par paires : 上面/下面, 裡面/外面, 前面/後面, 旁邊/對面 — le mot de position suit le lieu de référence",
-    "在 + lieu + mot de position pour la localisation — 郵局在銀行旁邊 (la poste est à côté de la banque)",
-    "從 A 到 B pour le trajet — 從這裡到車站 (d'ici à la gare)",
-    "離 + lieu + 很近/很遠 pour la distance — 超市離這裡很近 (le supermarché est très proche d'ici)",
+    "Mots de position par paires : 上面/下面, 裡面/外面, 前面/後面, 旁邊/對面. Le mot de position suit le lieu de référence.",
+    "在 + lieu + mot de position pour la localisation : 郵局在銀行旁邊 (la poste est à côté de la banque).",
+    "從 A 到 B pour le trajet : 從這裡到車站 (d'ici à la gare).",
+    "離 + lieu + 很近/很遠 pour la distance : 超市離這裡很近 (le supermarché est très proche d'ici).",
   ],
 
   vocabulary: [
@@ -243,7 +243,7 @@ export const unit65: CourseUnit = {
       term: "上面",
       romanization: "shàngmiàn",
       reading: "ㄕㄤˋ ㄇㄧㄢˋ",
-      french: "Au-dessus / Dessus",
+      french: "Au-dessus, dessus",
       english: "Above / On top",
       example: {
         sentence: "書在桌子上面。",
@@ -255,7 +255,7 @@ export const unit65: CourseUnit = {
       term: "下面",
       romanization: "xiàmiàn",
       reading: "ㄒㄧㄚˋ ㄇㄧㄢˋ",
-      french: "En dessous / Dessous",
+      french: "En dessous, dessous",
       english: "Below / Under",
       example: {
         sentence: "貓在椅子下面。",
@@ -267,7 +267,7 @@ export const unit65: CourseUnit = {
       term: "裡面",
       romanization: "lǐmiàn",
       reading: "ㄌㄧˇ ㄇㄧㄢˋ",
-      french: "À l'intérieur / Dedans",
+      french: "À l'intérieur, dedans",
       english: "Inside",
       example: {
         sentence: "他在房間裡面。",
@@ -279,7 +279,7 @@ export const unit65: CourseUnit = {
       term: "外面",
       romanization: "wàimiàn",
       reading: "ㄨㄞˋ ㄇㄧㄢˋ",
-      french: "À l'extérieur / Dehors",
+      french: "À l'extérieur, dehors",
       english: "Outside",
       example: {
         sentence: "外面在下雨。",
@@ -291,7 +291,7 @@ export const unit65: CourseUnit = {
       term: "前面",
       romanization: "qiánmiàn",
       reading: "ㄑㄧㄢˊ ㄇㄧㄢˋ",
-      french: "Devant / En avant",
+      french: "Devant, en avant",
       english: "In front / Ahead",
       example: {
         sentence: "學校在公園前面。",
@@ -303,7 +303,7 @@ export const unit65: CourseUnit = {
       term: "後面",
       romanization: "hòumiàn",
       reading: "ㄏㄡˋ ㄇㄧㄢˋ",
-      french: "Derrière / En arrière",
+      french: "Derrière, en arrière",
       english: "Behind / In back",
       example: {
         sentence: "停車場在大樓後面。",
@@ -339,7 +339,7 @@ export const unit65: CourseUnit = {
       term: "中間",
       romanization: "zhōngjiān",
       reading: "ㄓㄨㄥ ㄐㄧㄢ",
-      french: "Au milieu / Entre",
+      french: "Au milieu, entre",
       english: "Middle / Between",
       example: {
         sentence: "公園在銀行和郵局中間。",
@@ -351,7 +351,7 @@ export const unit65: CourseUnit = {
       term: "附近",
       romanization: "fùjìn",
       reading: "ㄈㄨˋ ㄐㄧㄣˋ",
-      french: "À proximité / Dans les environs",
+      french: "À proximité, dans les environs",
       english: "Nearby / In the vicinity",
       example: {
         sentence: "附近有沒有餐廳？",
@@ -474,9 +474,9 @@ export const unit65: CourseUnit = {
       type: "comprehension",
       question: "Dans le système d'adresses taïwanais, que désigne 巷 (xiàng) ?",
       correctAnswer:
-        "Une ruelle qui part d'une route principale — un élément essentiel des adresses résidentielles",
+        "Une ruelle qui part d'une route principale et qui figure dans les adresses",
       options: [
-        "Une ruelle qui part d'une route principale — un élément essentiel des adresses résidentielles",
+        "Une ruelle qui part d'une route principale et qui figure dans les adresses",
         "Un grand boulevard avec plusieurs voies",
         "Un numéro d'étage dans un immeuble",
         "Le nom du quartier ou du district",
@@ -510,9 +510,9 @@ export const unit65: CourseUnit = {
       question:
         "Pourquoi les supérettes (便利商店) sont-elles souvent utilisées comme points de repère à Taïwan ?",
       correctAnswer:
-        "Parce qu'il y en a plus de 13 000 dans tout le pays : elles sont omniprésentes et faciles à identifier",
+        "Parce qu'il y en a plus de 13 000 dans tout le pays : on en trouve partout et on les reconnaît facilement",
       options: [
-        "Parce qu'il y en a plus de 13 000 dans tout le pays : elles sont omniprésentes et faciles à identifier",
+        "Parce qu'il y en a plus de 13 000 dans tout le pays : on en trouve partout et on les reconnaît facilement",
         "Parce qu'elles sont les seules à avoir un numéro d'adresse",
         "Parce que le gouvernement en a fait des points de repère officiels",
         "Parce qu'elles sont toutes peintes en rouge pour être visibles de loin",

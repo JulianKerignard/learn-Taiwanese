@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit42: CourseUnit = {
   id: "unit-42",
   number: 42,
-  title: "Les particules taïwanaises : parler comme un local",
+  title: "Les particules de fin de phrase",
   titleNative: "台灣語氣詞——像本地人一樣說話",
   chapter: 2,
   description:
-    "Les particules modales sont le sel du mandarin taïwanais. Sans elles, tu parles comme un robot. Avec elles, tu sonnes comme un local. Découvre 吧, 啊, 嘛, 耶, 啦 et les interjections qui rendent le mandarin de Taïwan si vivant.",
+    "吧, 啊, 嘛, 耶, 啦 : un mot à la fin de la phrase, et le ton change. Avec les interjections qu'on entend partout à Taïwan.",
   icon: "啦",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "En mandarin, les particules de fin de phrase CHANGENT le ton émotionnel de toute la phrase. Sans elles, la phrase est neutre, froide, parfois même sèche. Avec elles, la phrase devient naturelle et chaleureuse. C'est la différence entre parler comme un manuel de grammaire et parler comme un être humain. Les Taïwanais utilisent ces particules dans presque CHAQUE phrase à l'oral.",
+            "En mandarin, les particules de fin de phrase changent le ton émotionnel de toute la phrase. Sans elles, la phrase est neutre, froide, parfois même sèche. Avec elles, la phrase devient naturelle et chaleureuse. C'est la différence entre parler comme un manuel de grammaire et parler comme un être humain. Les Taïwanais utilisent ces particules dans presque chaque phrase à l'oral.",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit42: CourseUnit = {
           romanization: "nǐ zhīdào ma! dāngrán ma!",
           translation: "Tu sais bien ! Évidemment !",
           content:
-            "嘛 (ma — ton neutre, pas le 嗎 des questions) exprime l'évidence, comme « voyons, c'est logique ». 你知道嘛 = tu sais bien (sous-entendu : c'est évident). 當然嘛 = évidemment (c'est une évidence). Attention : ne pas confondre avec 嗎 (ma, ton montant) qui transforme une phrase en question.",
+            "嘛 (ma, ton neutre, pas le 嗎 des questions) exprime l'évidence, comme « voyons, c'est logique ». 你知道嘛 = tu sais bien (sous-entendu : c'est évident). 當然嘛 = évidemment (c'est une évidence). Attention : ne pas confondre avec 嗎 (ma, ton montant) qui transforme une phrase en question.",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit42: CourseUnit = {
           romanization: "tài hǎo le yē! chénggōng le yē!",
           translation: "Trop bien ! On a réussi !",
           content:
-            "耶 (yē) exprime la joie et l'excitation. C'est le « yay! » taïwanais. 太好了耶 = trop bien ! 放假了耶 = c'est les vacances ! Les jeunes Taïwanais l'utilisent beaucoup, surtout les filles. C'est un marqueur d'enthousiasme pur.",
+            "耶 (yē) exprime la joie et l'excitation. C'est le « youpi ! » taïwanais. 太好了耶 = trop bien ! 放假了耶 = c'est les vacances ! Les jeunes Taïwanais l'utilisent beaucoup, surtout les filles. C'est un marqueur d'enthousiasme pur.",
         },
         {
           type: "comparison",
@@ -68,7 +68,7 @@ export const unit42: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil pratique : commence par ajouter 啊 après tes réponses (好啊, 對啊, 是啊). C'est le changement le plus simple qui rendra ton mandarin immédiatement plus naturel. Les Taïwanais remarqueront la différence.",
+            "Commence par ajouter 啊 après tes réponses (好啊, 對啊, 是啊). C'est le moyen le plus simple de rendre ton mandarin plus naturel. Les Taïwanais remarqueront la différence.",
         },
       ],
     },
@@ -79,15 +79,15 @@ export const unit42: CourseUnit = {
         {
           type: "text",
           content:
-            "Les interjections sont les sons que les Taïwanais produisent en réaction à ce qu'on leur dit. Ce ne sont pas des mots à proprement parler — ce sont des réflexes sonores. Ils sont omniprésents dans le mandarin taïwanais et les entendre dans la bouche d'un étranger impressionne toujours les locaux.",
+            "Les interjections sont les sons que les Taïwanais produisent en réaction à ce qu'on leur dit. Plus proches du réflexe que du mot, elles reviennent sans cesse dans le mandarin taïwanais. Les entendre dans la bouche d'un étranger impressionne toujours.",
         },
         {
           type: "example",
           native: "喔",
           romanization: "ō / ó",
-          translation: "Ah d'accord / Je vois",
+          translation: "Ah d'accord, je vois",
           content:
-            "LA réaction la plus commune à Taïwan. Quelqu'un te donne une information → 喔 (je vois). C'est l'équivalent du « I see » anglais ou du « ah d'accord » français. Ton plat = compréhension neutre. Ton montant = légère surprise. Tu l'entendras 100 fois par jour.",
+            "La réaction la plus commune à Taïwan. Quelqu'un te donne une information → 喔 (je vois). C'est l'équivalent du « I see » anglais ou du « ah d'accord » français. Ton plat = compréhension neutre. Ton montant = légère surprise. Tu l'entendras 100 fois par jour.",
         },
         {
           type: "example",
@@ -109,7 +109,7 @@ export const unit42: CourseUnit = {
           type: "example",
           native: "齁",
           romanization: "hō",
-          translation: "Quand même ! / Oh là là !",
+          translation: "Quand même ! Oh là là !",
           content:
             "Reproche léger ou exagération. 齁，你怎麼這麼晚 (quand même, pourquoi tu arrives si tard). 齁，好貴 (oh là là, c'est cher). C'est spécifiquement taïwanais et très expressif.",
         },
@@ -124,23 +124,23 @@ export const unit42: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les interjections s'apprennent par l'immersion, pas par les manuels. Écoute les Taïwanais autour de toi et note les sons qu'ils font. 喔 est ta porte d'entrée : commence par le dire quand quelqu'un te donne une info. Tu sonneras instantanément plus naturel.",
+            "Les interjections s'apprennent par l'immersion, pas par les manuels. Écoute les Taïwanais autour de toi et note les sons qu'ils font. 喔 est le plus facile : commence par le dire quand quelqu'un t'apprend quelque chose. Tu sonneras tout de suite plus naturel.",
         },
       ],
     },
     {
-      title: "La particule 啦, le mot le plus taïwanais",
+      title: "La particule 啦",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Si tu ne retiens qu'une seule particule de cette unité, que ce soit 啦 (la). C'est LA particule qui définit le mandarin taïwanais. Elle n'existe quasiment pas dans le mandarin de Chine continentale. C'est elle qui donne au mandarin de Taïwan sa musicalité, sa chaleur et son côté décontracté.",
+            "Si tu ne retiens qu'une seule particule de cette unité, que ce soit 啦 (la). C'est la particule qui définit le mandarin taïwanais. Elle n'existe quasiment pas dans le mandarin de Chine continentale. C'est elle qui donne au mandarin de Taïwan sa musicalité, sa chaleur et son côté décontracté.",
         },
         {
           type: "text",
           content:
-            "啦 est une fusion de 了 et 啊. Elle adoucit la phrase, la rend familière, ajoute de l'émotion. Sans 啦, on sonne comme un étranger ou un robot. Avec 啦, on sonne comme un Taïwanais. Ce n'est pas une exagération — les Taïwanais eux-mêmes disent que 啦 est ce qui les distingue des Chinois continentaux.",
+            "啦 est une fusion de 了 et 啊. Elle adoucit la phrase, la rend familière, ajoute de l'émotion. Sans 啦, on sonne comme un étranger ou un robot. Avec 啦, on sonne comme un Taïwanais. Les Taïwanais eux-mêmes disent que 啦 est ce qui les distingue des Chinois continentaux.",
         },
         {
           type: "example",
@@ -172,7 +172,7 @@ export const unit42: CourseUnit = {
           romanization: "méiyǒu la",
           translation: "Mais non ! (modestie face à un compliment)",
           content:
-            "LA réponse aux compliments. Quelqu'un dit « ton chinois est super ! » → 沒有啦 (mais non). C'est la modestie taïwanaise en action. Accepter un compliment directement est perçu comme arrogant.",
+            "La réponse aux compliments. Quelqu'un dit « ton chinois est super ! » → 沒有啦 (mais non). C'est la modestie taïwanaise en action. Accepter un compliment directement est perçu comme arrogant.",
         },
         {
           type: "example",
@@ -193,12 +193,12 @@ export const unit42: CourseUnit = {
         {
           type: "warning",
           content:
-            "啦 est INFORMEL. Ne l'utilise pas dans un email professionnel, avec un patron, ou dans un discours formel. C'est réservé aux conversations entre amis, en famille, ou dans des contextes décontractés. En revanche, dans ces contextes, NE PAS utiliser 啦 te fera sonner distant et froid.",
+            "啦 est informel. Ne l'utilise pas dans un email professionnel, avec un patron, ou dans un discours formel. C'est réservé aux conversations entre amis, en famille, ou dans des contextes décontractés. En revanche, dans ces contextes, ne pas utiliser 啦 te fera sonner distant et froid.",
         },
         {
           type: "comparison",
           content:
-            "Sans 啦, tu parles comme un manuel. Avec 啦, tu parles comme un Taïwanais. Comparons : 不要 (non, je ne veux pas — sec) → 不要啦 (oh non, je veux pas — doux). 好 (OK — neutre) → 好啦 (oui oui, c'est bon — familier). 走 (va — ordre) → 走啦 (allez on y va — amical). La différence est la même qu'entre le « non » français et le « noon » prolongé et adouci.",
+            "Sans 啦, tu parles comme un manuel. Avec 啦, tu parles comme un Taïwanais. Comparons : 不要 (non, je ne veux pas : sec) → 不要啦 (oh non, je veux pas : doux). 好 (OK, neutre) → 好啦 (oui oui, c'est bon : familier). 走 (va, ordre) → 走啦 (allez on y va, amical). La différence est la même qu'entre le « non » français et le « noon » prolongé et adouci.",
         },
       ],
     },
@@ -206,7 +206,7 @@ export const unit42: CourseUnit = {
 
   dialogue: {
     context:
-      "Conversation entre deux amis taïwanais, 小美 et 小偉, après les cours. La conversation est bourrée de particules — c'est comme ça que les Taïwanais parlent vraiment.",
+      "Conversation entre deux amis taïwanais, 小美 et 小偉, après les cours. La conversation est bourrée de particules : c'est comme ça que les Taïwanais parlent vraiment.",
     lines: [
       {
         speaker: "小美",
@@ -255,9 +255,9 @@ export const unit42: CourseUnit = {
 
   keyPoints: [
     "吧 adoucit et suggère, 啊 ajoute de l'émotion, 嘛 exprime l'évidence, 耶 exprime la joie. Chaque particule change le ton de la phrase.",
-    "啦 est LA particule taïwanaise par excellence. Elle adoucit, familiarise et réchauffe. Sans elle, on parle comme un robot.",
-    "Les interjections (喔, 蛤, 欸, 哇) sont des réflexes sonores omniprésents. 喔 est la plus commune et la plus facile à adopter.",
-    "Les particules sont INFORMELLES. Ne les utilise pas dans des contextes formels (emails pro, discours). En contexte amical, elles sont indispensables.",
+    "啦 est la particule la plus typique de Taïwan. Elle adoucit la phrase et la rend familière.",
+    "Les interjections (喔, 蛤, 欸, 哇) reviennent sans cesse à l'oral. 喔 est la plus courante et la plus facile à adopter.",
+    "Les particules sont familières : jamais dans un email professionnel ni dans un discours, tout le temps entre amis.",
   ],
 
   vocabulary: [
@@ -277,7 +277,7 @@ export const unit42: CourseUnit = {
       term: "啊",
       romanization: "a",
       reading: "ㄚ˙",
-      french: "Particule d'exclamation / émotion",
+      french: "Particule d'exclamation, d'émotion",
       english: "Particle: exclamation / emotion",
       example: {
         sentence: "好啊，沒問題！",
@@ -301,7 +301,7 @@ export const unit42: CourseUnit = {
       term: "耶",
       romanization: "yē",
       reading: "ㄧㄝ",
-      french: "Particule de joie / excitation",
+      french: "Particule de joie, d'excitation",
       english: "Particle: yay / excitement",
       example: {
         sentence: "放假了耶！",
@@ -313,7 +313,7 @@ export const unit42: CourseUnit = {
       term: "喔",
       romanization: "ō",
       reading: "ㄛ",
-      french: "Ah d'accord / Je vois",
+      french: "Ah d'accord, je vois",
       english: "Oh, I see",
       example: {
         sentence: "喔，原來是這樣。",
@@ -449,21 +449,21 @@ export const unit42: CourseUnit = {
       type: "comprehension",
       question:
         "Quelle particule utiliserais-tu pour faire une suggestion douce, comme « on y va ? » ?",
-      correctAnswer: "吧 — 走吧",
+      correctAnswer: "吧 : 走吧",
       options: [
-        "吧 — 走吧",
-        "啊 — 走啊",
-        "嘛 — 走嘛",
-        "啦 — 走啦",
+        "吧 : 走吧",
+        "啊 : 走啊",
+        "嘛 : 走嘛",
+        "啦 : 走啦",
       ],
     },
     {
       id: "unit-42-ex2",
       type: "translate",
       question: "Que signifie 沒有啦 quand quelqu'un te fait un compliment ?",
-      correctAnswer: "Mais non ! (modestie — je refuse le compliment poliment)",
+      correctAnswer: "Mais non ! (modestie, je refuse le compliment poliment)",
       options: [
-        "Mais non ! (modestie — je refuse le compliment poliment)",
+        "Mais non ! (modestie, je refuse le compliment poliment)",
         "Je n'ai rien (je suis pauvre)",
         "Ce n'est pas vrai (tu mens)",
         "Il n'y en a plus (c'est fini)",
@@ -475,9 +475,9 @@ export const unit42: CourseUnit = {
       question:
         "Quelle est la différence entre 好, 好吧, 好啊, et 好啦 ?",
       correctAnswer:
-        "好 = neutre, 好吧 = résigné, 好啊 = enthousiaste, 好啦 = familier/un peu exaspéré",
+        "好 = neutre, 好吧 = résigné, 好啊 = enthousiaste, 好啦 = familier, un peu exaspéré",
       options: [
-        "好 = neutre, 好吧 = résigné, 好啊 = enthousiaste, 好啦 = familier/un peu exaspéré",
+        "好 = neutre, 好吧 = résigné, 好啊 = enthousiaste, 好啦 = familier, un peu exaspéré",
         "Ils sont tous identiques, juste des variantes régionales",
         "好 = formel, les autres sont tous informels sans différence",
         "好吧 = question, 好啊 = réponse, 好啦 = ordre",
@@ -498,11 +498,11 @@ export const unit42: CourseUnit = {
     {
       id: "unit-42-ex5",
       type: "comprehension",
-      question: "Pourquoi 啦 est-elle considérée comme LA particule taïwanaise ?",
+      question: "Pourquoi 啦 est-elle considérée comme la particule taïwanaise ?",
       correctAnswer:
-        "Parce qu'elle est omniprésente à Taïwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
+        "Parce qu'elle est partout à Taïwan et presque absente en Chine continentale, et qu'elle rend la phrase plus douce et plus familière",
       options: [
-        "Parce qu'elle est omniprésente à Taïwan mais quasi absente en Chine continentale, et elle adoucit/familiarise toute phrase",
+        "Parce qu'elle est partout à Taïwan et presque absente en Chine continentale, et qu'elle rend la phrase plus douce et plus familière",
         "Parce qu'elle est la plus facile à prononcer",
         "Parce qu'elle est obligatoire dans la grammaire taïwanaise",
         "Parce que c'est la seule particule qui existe à Taïwan",
@@ -522,9 +522,9 @@ export const unit42: CourseUnit = {
       id: "unit-42-ex7",
       type: "translate",
       question: "Que signifie 喔 quand quelqu'un te donne une information ?",
-      correctAnswer: "Ah d'accord / Je vois (réaction de compréhension)",
+      correctAnswer: "Ah d'accord, je vois (réaction de compréhension)",
       options: [
-        "Ah d'accord / Je vois (réaction de compréhension)",
+        "Ah d'accord, je vois (réaction de compréhension)",
         "Non, je ne suis pas d'accord",
         "Wow, c'est incroyable !",
         "Hein ? Je ne comprends pas",
@@ -533,7 +533,7 @@ export const unit42: CourseUnit = {
     {
       id: "unit-42-ex8",
       type: "comprehension",
-      question: "Dans quel contexte NE PAS utiliser les particules comme 啦, 啊, 嘛 ?",
+      question: "Dans quel contexte ne pas utiliser les particules comme 啦, 啊, 嘛 ?",
       correctAnswer: "Dans des contextes formels : emails professionnels, discours officiels, conversations avec des supérieurs",
       options: [
         "Dans des contextes formels : emails professionnels, discours officiels, conversations avec des supérieurs",
@@ -578,9 +578,9 @@ export const unit42: CourseUnit = {
       id: "unit-42-ex12",
       type: "comprehension",
       question: "Quelle émotion exprime 好吧 par rapport à 好啊 ?",
-      correctAnswer: "好吧 = résignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
+      correctAnswer: "好吧 = résignation (bon, d'accord...) ; 好啊 = enthousiasme (ouais !)",
       options: [
-        "好吧 = résignation (bon, d'accord...) / 好啊 = enthousiasme (ouais !)",
+        "好吧 = résignation (bon, d'accord...) ; 好啊 = enthousiasme (ouais !)",
         "Les deux expriment la joie",
         "好吧 = question, 好啊 = réponse",
         "好吧 = formel, 好啊 = informel",

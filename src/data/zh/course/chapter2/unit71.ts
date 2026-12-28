@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit71: CourseUnit = {
   id: "unit-71",
   number: 71,
-  title: "Révision finale HSK 1 complète",
+  title: "Examen du HSK 1",
   titleNative: "HSK一級總複習完整版",
   chapter: 2,
   description:
-    "Examen final couvrant l'intégralité du niveau HSK 1 : compréhension orale, compréhension écrite et production. Réussis ce test pour valider ton niveau et passer au HSK 2.",
+    "L'examen de fin du HSK 1 : compréhension orale, compréhension écrite et production. Réussis-le pour passer au HSK 2.",
   icon: "複",
 
   sections: [
@@ -23,7 +23,7 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "STRATÉGIE D'ÉCOUTE — 1) Identifie d'abord le SUJET (qui parle ? de quoi ?). 2) Repère les MOTS-CLÉS (verbes, noms, chiffres). 3) Déduis le CONTEXTE à partir des indices. Ne cherche pas à tout comprendre : concentre-toi sur l'essentiel.",
+            "**Stratégie d'écoute.** 1) Identifie d'abord le sujet (qui parle ? de quoi ?). 2) Repère les mots-clés (verbes, noms, chiffres). 3) Déduis le contexte à partir des indices. Ne cherche pas à tout comprendre : concentre-toi sur l'essentiel.",
         },
         {
           type: "example",
@@ -57,12 +57,12 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "Lire en chinois demande de reconnaître les caractères ET de comprendre la structure des phrases. Au niveau HSK 1, tu dois pouvoir lire de courts textes sur des sujets familiers : présentation personnelle, description d'un lieu, récit d'une journée, menu de restaurant.",
+            "Lire en chinois demande de reconnaître les caractères et de comprendre la structure des phrases. Au niveau HSK 1, tu dois pouvoir lire de courts textes sur des sujets familiers : présentation personnelle, description d'un lieu, récit d'une journée, menu de restaurant.",
         },
         {
           type: "text",
           content:
-            "STRATÉGIE DE LECTURE — 1) Repère les NOMS PROPRES et les CHIFFRES en premier. 2) Identifie les VERBES principaux (是, 有, 在, 去, 吃, 喝, 買, 要). 3) Cherche les CONNECTEURS temporels (先, 然後, 以後). 4) Déduis le sens des mots inconnus par le contexte.",
+            "**Stratégie de lecture.** 1) Repère les noms propres et les chiffres en premier. 2) Identifie les verbes principaux (是, 有, 在, 去, 吃, 喝, 買, 要). 3) Cherche les connecteurs temporels (先, 然後, 以後). 4) Déduis le sens des mots inconnus par le contexte.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit71: CourseUnit = {
           translation:
             "Je m'appelle Xiaomei, j'ai 20 ans, je suis étudiante. J'habite à Taipei, chaque jour je prends le métro pour aller à l'école. J'aime manger les en-cas taïwanais, je préfère le bubble tea et le riz au porc braisé. Le week-end, je vais souvent au marché de nuit avec mes amis.",
           content:
-            "Texte de présentation type HSK 1. Tous les éléments essentiels : identité, âge, lieu, transport, goûts, habitudes.",
+            "Texte de présentation type HSK 1. Tout y est : identité, âge, lieu, transport, goûts, habitudes.",
         },
         {
           type: "example",
@@ -96,17 +96,17 @@ export const unit71: CourseUnit = {
         {
           type: "text",
           content:
-            "La production est la compétence la plus exigeante : il ne suffit plus de reconnaître, il faut construire. Tu dois pouvoir remettre des mots dans l'ordre, traduire des phrases simples, et compléter des dialogues. Cela mobilise TOUTE ta grammaire et ton vocabulaire.",
+            "La production est la compétence la plus exigeante : il ne suffit plus de reconnaître, il faut construire. Tu dois pouvoir remettre des mots dans l'ordre, traduire des phrases simples, et compléter des dialogues. Cela mobilise toute ta grammaire et ton vocabulaire.",
         },
         {
           type: "text",
           content:
-            "ORDRE DES MOTS EN CHINOIS — Rappel fondamental : Sujet + Temps + Lieu + Comment + Verbe + Objet. Exemple : 我 (sujet) 每天 (temps) 在家 (lieu) 很開心地 (comment) 吃 (verbe) 早餐 (objet). Cet ordre est FIXE en chinois, contrairement au français.",
+            "**Ordre des mots en chinois.** Rappel : Sujet + Temps + Lieu + Comment + Verbe + Objet. Exemple : 我 (sujet) 每天 (temps) 在家 (lieu) 很開心地 (comment) 吃 (verbe) 早餐 (objet). Cet ordre est fixe en chinois, contrairement au français.",
         },
         {
           type: "text",
           content:
-            "STRUCTURES CLÉS À MAÎTRISER — 1) 是...的 pour l'identité. 2) 有...和... pour lister. 3) 在 + lieu + position pour localiser. 4) 先...然後... pour séquencer. 5) 因為...所以... pour la cause. 6) 要不要 / 好不好 pour proposer. 7) 幫我 + verbe pour demander.",
+            "**Structures à savoir.** 1) 是...的 pour l'identité. 2) 有...和... pour lister. 3) 在 + lieu + position pour localiser. 4) 先...然後... pour séquencer. 5) 因為...所以... pour la cause. 6) 要不要 / 好不好 pour proposer. 7) 幫我 + verbe pour demander.",
         },
         {
           type: "example",
@@ -115,7 +115,7 @@ export const unit71: CourseUnit = {
           translation:
             "A: Bonjour, je veux un bubble tea. B: D'accord, grand ou petit ? A: Grand, peu de sucre peu de glace. B: 60 dollars en tout.",
           content:
-            "Dialogue de commande complet. Maîtrise 要 (vouloir), 還是 (ou bien), les options (少糖少冰), et 一共...塊 (le total).",
+            "Dialogue de commande complet. À retenir : 要 (vouloir), 還是 (ou bien), les options (少糖少冰), et 一共...塊 (le total).",
         },
         {
           type: "example",
@@ -136,16 +136,16 @@ export const unit71: CourseUnit = {
   ],
 
   keyPoints: [
-    "Compréhension orale : identifier le sujet, les mots-clés et le contexte",
-    "Compréhension écrite : lire des textes courts sur des sujets familiers",
-    "Ordre des mots : Sujet + Temps + Lieu + Verbe + Objet",
-    "Maîtrise de 是/有/在 et leurs négations 不是/沒有",
-    "Questions : 嗎, 呢, A不A, mots interrogatifs",
-    "Classificateurs : 個, 隻, 杯, 碗, 本, 件, 條, 張, 把, 台",
-    "Connecteurs : 先...然後..., 因為...所以..., 還是",
-    "Vocabulaire complet HSK 1 : famille, école, nourriture, transport, météo, corps, vêtements, animaux",
-    "Situations pratiques : se présenter, commander, demander son chemin, fixer un rendez-vous",
-    "Prêt pour le HSK 2 : bases solides en grammaire et vocabulaire courant",
+    "Compréhension orale : identifier le sujet, les mots-clés et le contexte.",
+    "Compréhension écrite : lire des textes courts sur des sujets familiers.",
+    "Ordre des mots : Sujet + Temps + Lieu + Verbe + Objet.",
+    "是/有/在 et leurs négations 不是/沒有.",
+    "Questions : 嗎, 呢, A不A, mots interrogatifs.",
+    "Classificateurs : 個, 隻, 杯, 碗, 本, 件, 條, 張, 把, 台.",
+    "Connecteurs : 先...然後..., 因為...所以..., 還是.",
+    "Vocabulaire complet HSK 1 : famille, école, nourriture, transport, météo, corps, vêtements, animaux.",
+    "Situations pratiques : se présenter, commander, demander son chemin, fixer un rendez-vous.",
+    "Prêt pour le HSK 2 : bases solides en grammaire et vocabulaire courant.",
   ],
 
   vocabulary: [],
@@ -206,7 +206,7 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex5",
       type: "comprehension",
       question:
-        "我叫大衛，是法國人，今年二十五歲。我在台北學中文，已經學了六個月了。我的老師姓林，她很好。我每天上午上課，下午去圖書館看書。— David apprend le chinois depuis combien de temps ?",
+        "我叫大衛，是法國人，今年二十五歲。我在台北學中文，已經學了六個月了。我的老師姓林，她很好。我每天上午上課，下午去圖書館看書。\n\nDavid apprend le chinois depuis combien de temps ?",
       correctAnswer: "Six mois.",
       options: [
         "Six mois.",
@@ -219,7 +219,7 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex6",
       type: "comprehension",
       question:
-        "今天是媽媽的生日。爸爸買了一個蛋糕，姐姐買了一束花，我買了一本書。我們在家裡吃了很多好吃的菜，媽媽很開心。— Qu'est-ce que le narrateur a offert à sa maman ?",
+        "今天是媽媽的生日。爸爸買了一個蛋糕，姐姐買了一束花，我買了一本書。我們在家裡吃了很多好吃的菜，媽媽很開心。\n\nQu'est-ce que le narrateur a offert à sa maman ?",
       correctAnswer: "Un livre.",
       options: [
         "Un livre.",
@@ -232,7 +232,7 @@ export const unit71: CourseUnit = {
       id: "unit-71-ex7",
       type: "comprehension",
       question:
-        "小華每天早上七點半起床，八點吃早餐，然後坐公車去上班。他的公司在台北車站的旁邊。中午他去附近的餐廳吃午餐，下午六點下班回家。— Xiaohua comment va-t-il au travail ?",
+        "小華每天早上七點半起床，八點吃早餐，然後坐公車去上班。他的公司在台北車站的旁邊。中午他去附近的餐廳吃午餐，下午六點下班回家。\n\nXiaohua comment va-t-il au travail ?",
       correctAnswer: "En bus.",
       options: [
         "En bus.",
@@ -271,7 +271,7 @@ export const unit71: CourseUnit = {
         "ㄆㄤˊ ㄅㄧㄢ",
         "ㄌㄧˇ ㄇㄧㄢˋ",
       ],
-      hint: "Les objets se trouvent SUR la table, pas en dessous ni à côté.",
+      hint: "Les objets se trouvent sur la table, pas en dessous ni à côté.",
     },
     {
       id: "unit-71-ex10",

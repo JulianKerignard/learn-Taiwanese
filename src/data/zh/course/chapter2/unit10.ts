@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit10: CourseUnit = {
   id: "unit-10",
   number: 10,
-  title: "Faire du shopping",
+  title: "Faire des achats",
   titleNative: "買東西",
   chapter: 2,
   description:
-    "Négocie les prix, paie de différentes manières et découvre pourquoi les supérettes sont le centre de la vie taïwanaise.",
+    "Demander et négocier un prix, payer, et tout ce qu'on fait dans une supérette taïwanaise.",
   icon: "買",
 
   sections: [
@@ -42,7 +42,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour négocier (surtout aux marchés), voici les expressions clés : 太貴了 (tài guì le) = « trop cher ! », 便宜一點 (piányí yìdiǎn) = « un peu moins cher ».",
+            "Pour négocier (surtout aux marchés), deux expressions : 太貴了 (tài guì le) = « trop cher ! », 便宜一點 (piányí yìdiǎn) = « un peu moins cher ».",
         },
         {
           type: "example",
@@ -60,8 +60,8 @@ export const unit10: CourseUnit = {
           type: "example",
           native: "打折",
           romanization: "dǎzhé",
-          translation: "Promotion / réduction",
-          content: "打八折 = 20% de réduction (on paie 80%). Attention, la logique est inversée par rapport au français !",
+          translation: "Promotion, réduction",
+          content: "打八折 = 20% de réduction (on paie 80%). Attention, la logique est inversée par rapport au français.",
         },
         {
           type: "example",
@@ -73,27 +73,27 @@ export const unit10: CourseUnit = {
         {
           type: "tip",
           content:
-            "On ne négocie PAS dans les magasins avec prix affichés, ni dans les supérettes. La négociation est acceptable aux marchés traditionnels, marchés de nuit (pour les vêtements/accessoires, pas la nourriture) et dans certaines petites boutiques.",
+            "On ne négocie pas dans les magasins avec prix affichés, ni dans les supérettes. La négociation est acceptable aux marchés traditionnels, marchés de nuit (pour les vêtements/accessoires, pas la nourriture) et dans certaines petites boutiques.",
         },
         {
           type: "text",
           content:
-            "Le système monétaire taïwanais : la monnaie est le New Taïwan Dollar (新台幣 xīntáibì), symbole NT$ ou TWD. 1 euro équivaut à environ 35 NT$ (approximation 2026). Les prix courants pour te repérer : un repas simple dans un petit restaurant = 80-120 NT$ (2-3 euros), un bubble tea = 50-70 NT$ (1.5-2 euros), un trajet en MRT = 20-65 NT$ (0.5-2 euros), un café dans un coffee shop = 80-150 NT$ (2-4 euros), un mois de loyer pour un studio à Taipei = 8,000-15,000 NT$ (230-430 euros), une nuit en auberge de jeunesse = 500-800 NT$ (15-23 euros). Les Taïwanais disent souvent juste le nombre sans le classificateur monétaire : 這個一百二 (ça fait 120) au lieu de 這個一百二十塊. Attention au piège : 一百二 peut signifier 120 (raccourci courant, le 十 est omis) et non 102. C'est un usage oral très fréquent. Les pièces en circulation : 1, 5, 10 et 50 NT$. Les billets : 100 (rouge), 200 (vert, rare), 500 (marron), 1000 (bleu) et 2000 (violet, très rare). Le billet de 1000 NT$ est le plus courant pour les gros achats.",
+            "Le système monétaire taïwanais : la monnaie est le New Taïwan Dollar (新台幣 xīntáibì), symbole NT$ ou TWD. 1 euro équivaut à environ 35 NT$ (approximation 2026). Les prix courants pour te repérer : un repas simple dans un petit restaurant = 80-120 NT$ (2-3 euros), un bubble tea = 50-70 NT$ (1,5-2 euros), un trajet en MRT = 20-65 NT$ (0,5-2 euros), un café dans un coffee shop = 80-150 NT$ (2-4 euros), un mois de loyer pour un studio à Taipei = 8 000 à 15 000 NT$ (230-430 euros), une nuit en auberge de jeunesse = 500-800 NT$ (15-23 euros). Les Taïwanais disent souvent juste le nombre sans le classificateur monétaire : 這個一百二 (ça fait 120) au lieu de 這個一百二十塊. Attention au piège : 一百二 peut signifier 120 (raccourci courant, le 十 est omis) et non 102. C'est un usage oral très fréquent. Les pièces en circulation : 1, 5, 10 et 50 NT$. Les billets : 100 (rouge), 200 (vert, rare), 500 (marron), 1000 (bleu) et 2000 (violet, très rare). Le billet de 1000 NT$ est le plus courant pour les gros achats.",
         },
         {
           type: "text",
           content:
-            "Ordres de grandeur pour la vie quotidienne à Taïwan (2026) : un repas dans un stand de rue = 60-120 NT$ (1.5-3 euros), un bubble tea = 40-70 NT$, un trajet MRT = 20-65 NT$, un café au 星巴克 Starbucks = 120-180 NT$, un loyer studio à Taipei centre (Da'an, Zhongshan) = 10,000-18,000 NT$/mois, un loyer studio en périphérie (Banqiao, Zhonghe) = 7,000-12,000 NT$/mois, le SMIC taïwanais (基本工資 jīběn gōngzī) = environ 27,470 NT$/mois en 2026, un billet de 高鐵 (gāotiě, TGV taïwanais) Taipei vers Kaohsiung = environ 1,490 NT$, un aller simple en bus longue distance Taipei-Taichung = 250-300 NT$, une consultation médicale de base = 150-300 NT$ (la santé est très abordable à Taïwan grâce au système NHI 健保 jiànbǎo). Les billets et pièces en détail : billets de 100 (rouge, le plus courant pour les achats quotidiens), 200 (vert, assez rare — certains commerçants le regardent à deux fois), 500 (marron, courant), 1000 (bleu, c'est ce que les distributeurs ATM donnent le plus souvent — pense à faire de la monnaie car les petits commerces n'aiment pas rendre sur 1000), 2000 (violet, très rare — certains vendeurs le refusent par méconnaissance). Pièces : 1 NT$ (petite, aluminium), 5 NT$ (bronze, bord lisse), 10 NT$ (argent, la plus commune), 50 NT$ (bicolore or et argent, ressemble à la pièce de 2 euros). Astuce : les distributeurs de billets des supérettes (7-Eleven surtout) acceptent les cartes Visa et Mastercard internationales et donnent des billets de 1000 NT$.",
+            "Ordres de grandeur pour la vie quotidienne à Taïwan (2026) : un repas dans un stand de rue = 60-120 NT$ (1,5-3 euros), un bubble tea = 40-70 NT$, un trajet MRT = 20-65 NT$, un café au 星巴克 Starbucks = 120-180 NT$, un loyer studio à Taipei centre (Da'an, Zhongshan) = 10 000 à 18 000 NT$/mois, un loyer studio en périphérie (Banqiao, Zhonghe) = 7 000 à 12 000 NT$/mois, le SMIC taïwanais (基本工資 jīběn gōngzī) = environ 27 470 NT$/mois en 2026, un billet de 高鐵 (gāotiě, TGV taïwanais) Taipei vers Kaohsiung = environ 1 490 NT$, un aller simple en bus longue distance Taipei-Taichung = 250-300 NT$, une consultation médicale de base = 150-300 NT$ (la santé est très abordable à Taïwan grâce au système NHI 健保 jiànbǎo).\n\n**Les billets.** 100 (rouge, le plus courant pour les achats quotidiens), 200 (vert, assez rare : certains commerçants le regardent à deux fois), 500 (marron, courant), 1000 (bleu, celui que les distributeurs donnent le plus souvent : pense à faire de la monnaie car les petits commerces n'aiment pas rendre sur 1000), 2000 (violet, très rare : certains vendeurs le refusent par méconnaissance).\n\n**Les pièces.** 1 NT$ (petite, aluminium), 5 NT$ (bronze, bord lisse), 10 NT$ (argent, la plus commune), 50 NT$ (bicolore or et argent, ressemble à la pièce de 2 euros).\n\nLes distributeurs de billets des supérettes (7-Eleven surtout) acceptent les cartes Visa et Mastercard internationales et donnent des billets de 1000 NT$.",
         },
         {
           type: "tip",
           content:
-            "Où et quand négocier à Taïwan : OUI aux marchés de nuit (vêtements, accessoires, coques de téléphone — PAS la nourriture dont le prix est fixe), aux marchés traditionnels du matin (菜市場), aux marchés aux fleurs de Jianguo (建國花市), aux marchés aux puces et aux boutiques de jade au marché de Jianguo le week-end. NON dans les magasins avec prix affichés, les supérettes, les chaînes (Uniqlo, MUJI...), les restaurants, les supermarchés. La technique de négociation polie en 4 étapes : 1) Demande le prix : 多少錢？ 2) Fais une petite moue et dis 有點貴耶 (yǒudiǎn guì ye — c'est un peu cher...) avec un ton hésitant, pas agressif. 3) Demande : 可以算便宜一點嗎？(kěyǐ suàn piányí yìdiǎn ma? — vous pouvez faire un prix ?). Le verbe 算 (suàn, calculer) est la clé — il sous-entend « refaites le calcul en ma faveur ». 4) Si le vendeur refuse, accepte ou pose doucement l'article et pars lentement — souvent il te rappellera avec une contre-offre. Ne négocie jamais agressivement — la politesse est la clé. Un sourire et un ton amical valent toutes les techniques de négociation.",
+            "**Où négocier.** Aux marchés de nuit (vêtements, accessoires, coques de téléphone, mais pas la nourriture, dont le prix est fixe), aux marchés traditionnels du matin (菜市場), aux marchés aux fleurs de Jianguo (建國花市), aux marchés aux puces et aux boutiques de jade au marché de Jianguo le week-end.\n\n**Où ne pas négocier.** Dans les magasins avec prix affichés, les supérettes, les chaînes (Uniqlo, MUJI...), les restaurants, les supermarchés.\n\n**Comment négocier poliment.** En 4 étapes :\n1) Demande le prix : 多少錢？\n2) Fais une petite moue et dis 有點貴耶 (yǒudiǎn guì ye, c'est un peu cher...) avec un ton hésitant, pas agressif.\n3) Demande : 可以算便宜一點嗎？(kěyǐ suàn piányí yìdiǎn ma? « vous pouvez faire un prix ? »). Le verbe 算 (suàn, calculer) sous-entend « refaites le calcul en ma faveur ».\n4) Si le vendeur refuse, accepte ou pose doucement l'article et pars lentement : souvent, il te rappellera avec une contre-offre.\n\nNe négocie jamais agressivement. Un sourire et un ton amical valent toutes les techniques.",
         },
         {
           type: "text",
           content:
-            "Le marchandage à Taïwan suit des règles précises qui méritent d'être approfondies. OU marchander : marchés de nuit (pour les vêtements, accessoires, coques de téléphone — PAS pour la nourriture dont le prix est fixe), marchés traditionnels du matin (菜市場 càishìchǎng — parfaits pour les fruits et légumes frais), marchés aux fleurs de Jianguo (建國花市 Jiànguó huāshì, le week-end), Wufenpu (五分埔 Wǔfēnpǔ, le quartier textile de Taipei près de la gare de Songshan — des ruelles entières de vêtements en gros et au détail), et les marchés aux puces. JAMAIS dans les magasins avec des prix affichés (7-Eleven, Uniqlo, MUJI, restaurants, supermarchés Carrefour/PX Mart). COMMENT marchander : commence par 太貴了 (tài guì le, trop cher), puis demande 可以便宜一點嗎？(kěyǐ piányí yìdiǎn ma? — un peu moins cher ?). Le vendeur propose un prix, tu contre-proposes. L'objectif n'est pas de « gagner » mais de trouver un prix acceptable pour les deux — c'est un rituel social, pas un combat. COMBIEN réduire : en général, on obtient 10-20% de réduction maximum. Ne demande JAMAIS la moitié du prix — c'est insultant et montre que tu ne connais pas la culture. QUAND abandonner : si le vendeur dit 不行 (bùxíng, impossible) ou 已經很便宜了 (yǐjīng hěn piányí le, c'est déjà très bon marché), arrête de négocier. Insister est mal vu et tu perdras la face (丟臉 diūliǎn). L'astuce du lot : 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányí ma? — si j'en achète plusieurs, c'est moins cher ?) fonctionne souvent. Acheter 3 coques de téléphone au lieu d'une peut te faire passer de 150 à 100 NT$ pièce.",
+            "Le marchandage à Taïwan suit des règles précises.\n\n**Où marchander.** Aux marchés de nuit (pour les vêtements, accessoires, coques de téléphone, mais pas pour la nourriture, dont le prix est fixe), aux marchés traditionnels du matin (菜市場 càishìchǎng, parfaits pour les fruits et légumes frais), aux marchés aux fleurs de Jianguo (建國花市 Jiànguó huāshì, le week-end), à Wufenpu (五分埔 Wǔfēnpǔ, le quartier textile de Taipei près de la gare de Songshan : des ruelles entières de vêtements en gros et au détail), et aux marchés aux puces. Jamais dans les magasins avec des prix affichés (7-Eleven, Uniqlo, MUJI, restaurants, supermarchés Carrefour/PX Mart).\n\n**Comment marchander.** Commence par 太貴了 (tài guì le, trop cher), puis demande 可以便宜一點嗎？(kěyǐ piányí yìdiǎn ma? « un peu moins cher ? »). Le vendeur propose un prix, tu contre-proposes. L'objectif est de trouver un prix acceptable pour les deux, pas de « gagner ».\n\n**Combien obtenir.** En général, on obtient 10-20% de réduction maximum. Ne demande jamais la moitié du prix. C'est insultant et montre que tu ne connais pas la culture.\n\n**Quand abandonner.** Si le vendeur dit 不行 (bùxíng, impossible) ou 已經很便宜了 (yǐjīng hěn piányí le, c'est déjà très bon marché), arrête de négocier. Insister est mal vu et tu perdras la face (丟臉 diūliǎn).\n\n**Acheter en lot.** 買多一點可以便宜嗎？(mǎi duō yìdiǎn kěyǐ piányí ma? « si j'en achète plusieurs, c'est moins cher ? ») fonctionne souvent. Acheter 3 coques de téléphone au lieu d'une peut te faire passer de 150 à 100 NT$ pièce.",
         },
       ],
     },
@@ -116,7 +116,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est une carte rechargeable qui sert à tout : MRT, bus, supérettes, YouBike, certains restaurants. C'est l'outil indispensable du quotidien à Taïwan.",
+            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est une carte rechargeable qui sert à tout : MRT, bus, supérettes, YouBike, certains restaurants. Tu t'en serviras tous les jours.",
         },
         {
           type: "example",
@@ -133,7 +133,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand tu paies, on te donnera un reçu : 發票 (fāpiào). Rappelle-toi : c'est aussi un billet de loterie ! Le vendeur peut aussi demander : 要袋子嗎？(yào dàizi ma?) = « Vous voulez un sac ? ». Les sacs plastiques sont payants (1 à 2 NT$).",
+            "Quand tu paies, on te donnera un reçu : 發票 (fāpiào). Rappelle-toi : c'est aussi un billet de loterie. Le vendeur peut aussi demander : 要袋子嗎？(yào dàizi ma?) = « Vous voulez un sac ? ». Les sacs plastiques sont payants (1 à 2 NT$).",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan a la plus haute densité de supérettes au monde. Il y a plus de 13 000 7-Eleven et FamilyMart sur une île de 23 millions d'habitants. Un 7-Eleven tous les 200 mètres en ville. Ce ne sont pas de simples épiceries : ce sont des centres de services essentiels.",
+            "Taïwan a la plus haute densité de supérettes au monde. Il y a plus de 13 000 7-Eleven et FamilyMart sur une île de 23 millions d'habitants, soit un 7-Eleven tous les 200 mètres en ville. On y fait ses courses, mais aussi ses démarches.",
         },
         {
           type: "text",
@@ -163,7 +163,7 @@ export const unit10: CourseUnit = {
           native: "可以幫我加熱嗎？",
           romanization: "kěyǐ bāng wǒ jiārè ma?",
           translation: "Vous pouvez me réchauffer ça ?",
-          content: "加熱 (jiārè) = réchauffer. Le micro-ondes du conbini est ton meilleur ami.",
+          content: "加熱 (jiārè) = réchauffer. Il y a un micro-ondes dans chaque supérette.",
         },
         {
           type: "example",
@@ -175,29 +175,29 @@ export const unit10: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce de survie : les bentos (便當 biàndāng) des supérettes sont de bonne qualité et coûtent entre 60 et 90 NT$ (2 à 3 euros). Parfait quand tu ne sais pas quoi manger. Demande à les réchauffer (加熱) au comptoir.",
+            "Les bentos (便當 biàndāng) des supérettes sont de bonne qualité et coûtent entre 60 et 90 NT$ (2 à 3 euros). Parfait quand tu ne sais pas quoi manger. Demande à les réchauffer (加熱) au comptoir.",
         },
         {
           type: "warning",
           content:
-            "Attention : beaucoup de petits commerces et stands de marché ne prennent QUE du liquide. Les supérettes acceptent tout (cash, carte, EasyCard, LINE Pay), mais garde toujours des billets sur toi pour les petits stands.",
+            "Attention : beaucoup de petits commerces et stands de marché ne prennent que du liquide. Les supérettes acceptent tout (espèces, carte, EasyCard, LINE Pay), mais garde toujours des billets sur toi pour les petits stands.",
         },
         {
           type: "text",
           content:
-            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera la panique du débutant : 要加熱嗎？(yào jiārè ma — vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma — vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma — vous voulez un sac ? — payant, 1-2 NT$), 要統編嗎？(yào tǒngbiān ma — numéro fiscal d'entreprise ? — réponds 不用 bùyòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo — oui) ou 不用 (bùyòng — non merci). Avec ces deux mots, tu survivras à n'importe quel passage en caisse.",
+            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer : 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, un numéro fiscal d'entreprise ? Réponds 不用 bùyòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo, oui) ou 不用 (bùyòng, non merci). Ces deux mots suffisent à la caisse.",
         },
         {
           type: "example",
           native: "好，幫我加熱。不用袋子，謝謝。",
           romanization: "Hǎo, bāng wǒ jiārè. Bùyòng dàizi, xièxiè.",
           translation: "Oui, réchauffez-le. Pas besoin de sac, merci.",
-          content: "Le duo 好/不用 est ton kit de survie au comptoir du conbini.",
+          content: "好 ou 不用 : deux réponses suffisent au comptoir.",
         },
         {
           type: "text",
           content:
-            "Le café des supérettes est une bonne surprise : City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu pour 45-65 NT$ (un americano medium). Les promotions café sont PARTOUT — deuxième tasse à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.",
+            "Le café des supérettes est une bonne surprise : City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu pour 45-65 NT$ (un americano medium). Les promotions café sont partout : deuxième tasse à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.",
         },
         {
           type: "example",
@@ -209,50 +209,50 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Les supérettes (便利商店 biànlì shāngdiàn) sont le VRAI centre de la vie taïwanaise. Taïwan a la plus haute densité de supérettes au monde : plus de 13,000 pour 23 millions d'habitants, soit 1 pour environ 1,700 personnes. Les deux géants : 7-Eleven (統一超商 Tǒngyī chāoshāng, environ 6,600 magasins) et FamilyMart (全家 Quánjiā, environ 4,000 magasins). On trouve aussi Hi-Life (萊爾富) et OK Mart en moindre nombre. Ce qu'on peut y faire (et cette liste n'est PAS exhaustive) : acheter à manger (bento 便當 biàndāng, onigiri 飯糰 fàntuán, sandwichs, salades, boissons chaudes et froides), réchauffer sa nourriture gratuitement au micro-ondes du comptoir, payer ses factures d'eau, d'électricité, de gaz et de téléphone, retirer de l'argent aux distributeurs ATM (qui acceptent les cartes internationales), envoyer et recevoir des colis (寄件 jìjiàn / 取件 qǔjiàn — le système de livraison de colis aux supérettes est omniprésent à Taïwan), imprimer et scanner des documents sur la borne ibon (7-Eleven) ou FamiPort (FamilyMart), acheter des tickets de concert, de train ou de spectacle, recharger sa EasyCard (悠遊卡 Yōuyóu kǎ) au comptoir ou à la borne, payer des amendes de stationnement ou de circulation, acheter des timbres et envoyer du courrier, commander des billets de bus longue distance (客運 kèyùn), et même réserver certains services. Le 7-Eleven est ouvert 24h/24, 7j/7, 365 jours par an. C'est littéralement le couteau suisse de la vie quotidienne taïwanaise. Pour un étranger qui vient d'arriver, c'est le premier endroit à maîtriser.",
+            "Taïwan a la plus haute densité de supérettes (便利商店 biànlì shāngdiàn) au monde : plus de 13 000 pour 23 millions d'habitants, soit 1 pour environ 1 700 personnes. Les deux géants : 7-Eleven (統一超商 Tǒngyī chāoshāng, environ 6 600 magasins) et FamilyMart (全家 Quánjiā, environ 4 000 magasins). On trouve aussi Hi-Life (萊爾富) et OK Mart en moindre nombre.\n\n**Ce qu'on peut y faire.** Acheter à manger (bento 便當 biàndāng, onigiri 飯糰 fàntuán, sandwichs, salades, boissons chaudes et froides), réchauffer sa nourriture gratuitement au micro-ondes du comptoir, payer ses factures d'eau, d'électricité, de gaz et de téléphone, retirer de l'argent aux distributeurs ATM (qui acceptent les cartes internationales), envoyer et recevoir des colis (寄件 jìjiàn / 取件 qǔjiàn, un service présent partout à Taïwan), imprimer et scanner des documents sur la borne ibon (7-Eleven) ou FamiPort (FamilyMart), acheter des tickets de concert, de train ou de spectacle, recharger sa EasyCard (悠遊卡 Yōuyóu kǎ) au comptoir ou à la borne, payer des amendes de stationnement ou de circulation, acheter des timbres et envoyer du courrier, commander des billets de bus longue distance (客運 kèyùn), et même réserver certains services. Le 7-Eleven est ouvert 24h/24, 7j/7, 365 jours par an. Pour un étranger qui vient d'arriver, c'est le premier endroit à connaître.",
         },
         {
           type: "text",
           content:
-            "Les supérettes méritent un approfondissement car elles sont le cœur battant du quotidien taïwanais. Le café : City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont PARTOUT — achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit. Les colis : le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi ENVOYER des colis (寄件 jìjiàn) depuis une supérette — pratique pour envoyer des souvenirs en France. La borne multifonction : la borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes. La collecte de points : quand le caissier te demande 要集點嗎？(yào jídiǎn ma? — voulez-vous accumuler les points ?), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (bùyòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
+            "Les services des supérettes en détail.\n\n**Le café.** City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont partout. Achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.\n\n**Les colis.** Le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi envoyer des colis (寄件 jìjiàn) depuis une supérette, pratique pour envoyer des souvenirs en France.\n\n**La borne multifonction.** La borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes.\n\n**Les points.** Quand le caissier te demande 要集點嗎？(yào jídiǎn ma? « voulez-vous accumuler les points ? »), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (bùyòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
         },
         {
           type: "warning",
           content:
-            "Les pièges du shopping à Taïwan pour les étrangers : 1) Les étiquettes de prix incluent TOUJOURS les taxes — pas de mauvaise surprise à la caisse, contrairement aux États-Unis ou au Canada. Le prix affiché est le prix payé. 2) La loterie des reçus (統一發票 tǒngyī fāpiào) : GARDE tous tes reçus ! Chaque facture a un numéro unique à 8 chiffres qui participe à un tirage au sort bimestriel organisé par le gouvernement. Le gros lot : 10 millions NT$ (environ 286,000 euros). Les prix intermédiaires : 2 millions, 200,000, 40,000, 10,000, 4,000, 1,000, et 200 NT$. Vérifie tes numéros sur l'app 發票存摺 (fāpiào cúnzhé) ou sur le site officiel du Ministère des Finances. Beaucoup de Taïwanais stockent leurs factures numériquement via l'EasyCard ou l'app. 3) Les sacs plastiques sont payants dans toutes les enseignes : 1 à 5 NT$ selon la taille — amène ton propre sac (環保袋 huánbǎo dài). 4) Le retour et l'échange sont généralement faciles dans les chaînes (7 jours avec le reçu, article non ouvert) mais impossibles dans les marchés et les stands de rue — vérifie avant d'acheter.",
+            "Les pièges des achats à Taïwan pour les étrangers :\n1) Les étiquettes de prix incluent toujours les taxes, pas de mauvaise surprise à la caisse, contrairement aux États-Unis ou au Canada. Le prix affiché est le prix payé.\n2) La loterie des reçus (統一發票 tǒngyī fāpiào) : garde tous tes reçus. Chaque facture a un numéro unique à 8 chiffres qui participe à un tirage au sort bimestriel organisé par le gouvernement. Le gros lot : 10 millions NT$ (environ 286 000 euros). Les prix intermédiaires : 2 millions, 200 000, 40 000, 10 000, 4 000, 1 000 et 200 NT$. Vérifie tes numéros sur l'app 發票存摺 (fāpiào cúnzhé) ou sur le site officiel du Ministère des Finances. Beaucoup de Taïwanais stockent leurs factures numériquement via l'EasyCard ou l'app.\n3) Les sacs plastiques sont payants dans toutes les enseignes : 1 à 5 NT$ selon la taille. Amène ton propre sac (環保袋 huánbǎo dài).\n4) Le retour et l'échange sont généralement faciles dans les chaînes (7 jours avec le reçu, article non ouvert) mais impossibles dans les marchés et les stands de rue. Vérifie avant d'acheter.",
         },
       ],
     },
     {
-      title: "Shopping en ligne et loterie des reçus",
+      title: "Achats en ligne et loterie des reçus",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Le e-commerce est extrêmement développé à Taïwan. La plateforme dominante est 蝦皮 (xiāpí — Shopee), qui combine marketplace et réseau social — on y trouve absolument tout. La spécificité taïwanaise : la livraison à la supérette (超商取貨 chāoshāng qǔhuò) est le mode favori. Tu commandes en ligne, choisis le 7-Eleven ou FamilyMart le plus proche, et récupère ton colis quand ça t'arrange (les conbini sont ouverts 24h/24). Pas besoin d'être chez soi.",
+            "On achète beaucoup en ligne à Taïwan. La plateforme dominante est 蝦皮 (xiāpí, Shopee), qui combine marketplace et réseau social : on y trouve de tout. La spécificité taïwanaise : la livraison à la supérette (超商取貨 chāoshāng qǔhuò) est le mode favori. Tu commandes en ligne, tu choisis le 7-Eleven ou le FamilyMart le plus proche, et tu récupères ton colis quand ça t'arrange (les supérettes sont ouvertes 24h/24). Pas besoin d'être chez soi.",
         },
         {
           type: "text",
           content:
-            "Les autres plateformes importantes : PChome 24h est le « Amazon taïwanais » — livraison en 24 heures dans toute l'île. momo (富邦購物 Fùbāng gòuwù) offre un catalogue gigantesque avec des promotions agressives. Pour la livraison de repas : Foodpanda (熊貓 xióngmāo) et UberEats se partagent le marché. Les livreurs en scooter rose (Foodpanda) ou vert (UberEats) font partie du paysage urbain.",
+            "Les autres plateformes importantes : PChome 24h est le « Amazon taïwanais ». Livraison en 24 heures dans toute l'île. momo (富邦購物 Fùbāng gòuwù) offre un catalogue gigantesque avec des promotions agressives. Pour la livraison de repas : Foodpanda (熊貓 xióngmāo) et UberEats se partagent le marché. Les livreurs en scooter rose (Foodpanda) ou vert (UberEats) font partie du paysage urbain.",
         },
         {
           type: "example",
           native: "我在蝦皮下單了，選超商取貨。",
           romanization: "Wǒ zài xiāpí xiàdān le, xuǎn chāoshāng qǔhuò.",
           translation: "J'ai commandé sur Shopee, avec retrait à la supérette.",
-          content: "下單 = passer commande, 超商取貨 = retrait au conbini.",
+          content: "下單 = passer commande, 超商取貨 = retrait en supérette.",
         },
         {
           type: "text",
           content:
-            "Le vocabulaire du shopping en ligne : 下單 (xiàdān — passer commande), 付款 (fùkuǎn — payer), 運費 (yùnfèi — frais de livraison), 免運 (miǎn yùn — livraison gratuite, le graal de tout acheteur), 超商取貨 (chāoshāng qǔhuò — retrait au conbini), 貨到付款 (huò dào fùkuǎn — paiement à la livraison). Sur Shopee, guette les événements « double jour » (雙11, 雙12) pour des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant — 免運 est le mot magique à chercher.",
+            "Le vocabulaire des achats en ligne : 下單 (xiàdān, passer commande), 付款 (fùkuǎn, payer), 運費 (yùnfèi, frais de livraison), 免運 (miǎn yùn, livraison gratuite), 超商取貨 (chāoshāng qǔhuò, retrait en supérette), 貨到付款 (huò dào fùkuǎn, paiement à la livraison). Sur Shopee, guette les événements « double jour » (雙11, 雙12) pour des réductions massives. Les vendeurs offrent souvent la livraison gratuite au-dessus d'un certain montant : 免運 est le mot à chercher.",
         },
         {
           type: "text",
           content:
-            "Le système de reçus-loterie (統一發票 tǒngyī fāpiào) est unique au monde. Chaque reçu officiel est automatiquement un billet de loterie — système mis en place en 1951 pour lutter contre l'évasion fiscale. Le tirage a lieu tous les deux mois (les 25 des mois impairs). Chaque reçu porte un numéro à 8 chiffres. Les gains : 3 derniers chiffres = 200 NT$, les 8 chiffres complets pour les gros lots (10 millions NT$ ≈ 280,000 euros, et un prix spécial de 2 millions NT$). L'app indispensable : 發票存摺 (fāpiào cúnzhé — « carnet de reçus »), qui scanne tes reçus papier, stocke tes reçus électroniques, et vérifie automatiquement les numéros gagnants à chaque tirage.",
+            "Le système de reçus-loterie (統一發票 tǒngyī fāpiào) a été mis en place en 1951 pour lutter contre l'évasion fiscale. Chaque reçu officiel est automatiquement un billet de loterie. Le tirage a lieu tous les deux mois (les 25 des mois impairs). Chaque reçu porte un numéro à 8 chiffres. Les gains : 3 derniers chiffres = 200 NT$, les 8 chiffres complets pour les gros lots (10 millions NT$ ≈ 280 000 euros, et un prix spécial de 2 millions NT$). L'app 發票存摺 (fāpiào cúnzhé, « carnet de reçus ») scanne tes reçus papier, stocke tes reçus électroniques et vérifie automatiquement les numéros gagnants à chaque tirage.",
         },
         {
           type: "example",
@@ -264,7 +264,7 @@ export const unit10: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour éviter d'accumuler des montagnes de reçus papier : télécharge l'app 發票存摺 et configure les reçus électroniques (電子發票 diànzǐ fāpiào) — tu peux enregistrer ton EasyCard ou ton numéro de téléphone comme support. Ou donne tes reçus papier aux boîtes de collecte (發票捐贈箱) dans les supérettes — ils sont reversés à des associations caritatives.",
+            "Pour éviter d'accumuler des montagnes de reçus papier : télécharge l'app 發票存摺 et configure les reçus électroniques (電子發票 diànzǐ fāpiào). Tu peux enregistrer ton EasyCard ou ton numéro de téléphone comme support. Ou donne tes reçus papier aux boîtes de collecte (發票捐贈箱) dans les supérettes. Ils sont reversés à des associations caritatives.",
         },
       ],
     },
@@ -310,7 +310,7 @@ export const unit10: CourseUnit = {
         native: "不好意思，只收現金。",
         romanization: "bù hǎoyìsi, zhǐ shōu xiànjīn.",
         french: "Désolé, on n'accepte que le liquide.",
-        note: "只 (zhǐ) = seulement. 收 (shōu) = accepter/recevoir.",
+        note: "只 (zhǐ) = seulement. 收 (shōu) = accepter, recevoir.",
       },
     ],
   },
@@ -319,7 +319,7 @@ export const unit10: CourseUnit = {
     "多少錢？ pour demander le prix. L'unité courante est 塊 (kuài), l'officielle est 元 (yuán).",
     "太貴了 = trop cher, 便宜一點 = un peu moins cher. On négocie aux marchés, jamais en magasin.",
     "Modes de paiement : 現金 (espèces), 刷卡 (carte), 悠遊卡 (EasyCard), LINE Pay.",
-    "Les supérettes (7-Eleven, FamilyMart) sont des centres de services où l'on peut tout faire : manger, payer ses factures, envoyer des colis.",
+    "Dans les supérettes (7-Eleven, FamilyMart), on mange, on paie ses factures, on envoie des colis.",
   ],
 
   vocabulary: [
@@ -339,7 +339,7 @@ export const unit10: CourseUnit = {
       term: "塊",
       romanization: "kuài",
       reading: "ㄎㄨㄞˋ",
-      french: "Dollar (familier) / yuan",
+      french: "Dollar (familier), yuan",
       english: "Dollar (colloquial)",
       example: {
         sentence: "一百塊。",
@@ -363,7 +363,7 @@ export const unit10: CourseUnit = {
       term: "便宜",
       romanization: "piányí",
       reading: "ㄆㄧㄢˊ ㄧˊ",
-      french: "Pas cher / bon marché",
+      french: "Pas cher, bon marché",
       english: "Cheap / inexpensive",
       example: {
         sentence: "夜市的東西很便宜。",
@@ -375,7 +375,7 @@ export const unit10: CourseUnit = {
       term: "現金",
       romanization: "xiànjīn",
       reading: "ㄒㄧㄢˋ ㄐㄧㄣ",
-      french: "Espèces / liquide",
+      french: "Espèces, liquide",
       english: "Cash",
       example: {
         sentence: "只收現金。",
@@ -399,7 +399,7 @@ export const unit10: CourseUnit = {
       term: "發票",
       romanization: "fāpiào",
       reading: "ㄈㄚ ㄆㄧㄠˋ",
-      french: "Reçu / facture (loterie)",
+      french: "Reçu, facture (loterie)",
       english: "Receipt / invoice",
       example: {
         sentence: "發票給你。",
@@ -447,7 +447,7 @@ export const unit10: CourseUnit = {
       term: "要",
       romanization: "yào",
       reading: "ㄧㄠˋ",
-      french: "Vouloir / avoir besoin",
+      french: "Vouloir, avoir besoin",
       english: "To want / to need",
       example: {
         sentence: "你要什麼？",
@@ -459,7 +459,7 @@ export const unit10: CourseUnit = {
       term: "不要",
       romanization: "bú yào",
       reading: "ㄅㄨˊ ㄧㄠˋ",
-      french: "Ne pas vouloir / non merci",
+      french: "Ne pas vouloir, non merci",
       english: "Don't want / no thanks",
       example: {
         sentence: "不要袋子，謝謝。",

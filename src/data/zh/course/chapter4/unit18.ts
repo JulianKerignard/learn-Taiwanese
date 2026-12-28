@@ -7,7 +7,7 @@ export const unit18: CourseUnit = {
   titleNative: "認識新朋友",
   chapter: 4,
   description:
-    "Apprends à parler de toi en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taïwan.",
+    "Parler de toi en détail, demander à quelqu'un ce qu'il aime, et comprendre les questions personnelles qu'on pose à Taïwan.",
   icon: "友",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand on fait connaissance à Taïwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On te demandera depuis combien de temps tu es là, pourquoi tu es venu, comment tu trouves le pays. Voici les structures essentielles pour y répondre.",
+            "Quand on fait connaissance à Taïwan, les questions vont vite au-delà du simple « d'où viens-tu ? ». On te demandera depuis combien de temps tu es là, pourquoi tu es venu, comment tu trouves le pays. Voici de quoi y répondre.",
         },
         {
           type: "text",
@@ -60,7 +60,7 @@ export const unit18: CourseUnit = {
           type: "example",
           native: "台灣怎麼樣？",
           romanization: "Táiwān zěnmeyàng?",
-          translation: "C'est comment Taïwan ? / Taïwan te plaît ?",
+          translation: "C'est comment, Taïwan ? Ça te plaît ?",
           content: "Sujet + 怎麼樣 = demander une impression générale.",
         },
         {
@@ -90,13 +90,13 @@ export const unit18: CourseUnit = {
       ],
     },
     {
-      title: "Hobbies et centres d'intérêt",
+      title: "Les centres d'intérêt",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Pour parler de ses hobbies, on utilise 我的興趣是... (wǒ de xìngqù shì..., mes centres d'intérêt sont...) ou plus simplement 我喜歡... (j'aime...). Les loisirs courants ont des noms très logiques en chinois.",
+            "Pour parler de ses loisirs, on utilise 我的興趣是... (wǒ de xìngqù shì..., mes centres d'intérêt sont...) ou plus simplement 我喜歡... (j'aime...). Les loisirs courants ont des noms très logiques en chinois.",
         },
         {
           type: "text",
@@ -113,7 +113,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Activités populaires à Taïwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (pá shān, faire de la randonnée/grimper une montagne). Taïwan est un paradis pour la randonnée avec ses montagnes à plus de 3000 mètres.",
+            "Activités populaires à Taïwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (pá shān, faire de la randonnée/grimper une montagne). Les montagnes de Taïwan dépassent les 3000 mètres.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit18: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les Taïwanais adorent demander tes hobbies. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture) — mentionner la nourriture est toujours un succès, 旅行 (voyager), et 看劇 (kàn jù, regarder des séries). Si tu dis 我喜歡吃 (j'aime manger), tu es instantanément ami avec tout le monde.",
+            "Les Taïwanais adorent demander tes loisirs. Les réponses les plus populaires : 吃美食 (manger de la bonne nourriture, un succès assuré), 旅行 (voyager) et 看劇 (kàn jù, regarder des séries). Si tu dis 我喜歡吃 (j'aime manger), tu te fais des amis tout de suite.",
         },
       ],
     },
@@ -143,7 +143,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Prépare-toi : les Taïwanais posent des questions qui seraient jugées très personnelles en France. Ton âge, ton salaire, si tu as un(e) copain/copine, pourquoi tu n'es pas marié... Tout cela est considéré comme normal et amical. Ce n'est pas de l'indiscrétion, c'est de l'intérêt sincère.",
+            "Prépare-toi : les Taïwanais posent des questions qui seraient jugées très personnelles en France. Ton âge, ton salaire, si tu as un(e) copain/copine, pourquoi tu n'es pas marié... Tout cela est considéré comme normal et amical. C'est une marque d'intérêt, pas une indiscrétion.",
         },
         {
           type: "example",
@@ -167,13 +167,13 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 語言交換 (yǔyán jiāohuàn, language exchange) est un excellent moyen de faire connaissance à Taïwan. Le concept : tu pratiques le chinois avec un Taïwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
+            "Le 語言交換 (yǔyán jiāohuàn, échange linguistique) est un excellent moyen de faire connaissance à Taïwan. Le concept : tu pratiques le chinois avec un Taïwanais qui veut pratiquer le français (ou l'anglais). On se retrouve dans un café, chacun parle 30 minutes dans la langue de l'autre. C'est gratuit et très efficace.",
         },
         {
           type: "example",
           native: "我們可以做語言交換嗎？",
           romanization: "wǒmen kěyǐ zuò yǔyán jiāohuàn ma?",
-          translation: "On peut faire un language exchange ?",
+          translation: "On peut faire un échange linguistique ?",
           content: "Proposition idéale pour se faire des amis taïwanais.",
         },
         {
@@ -189,17 +189,17 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, les questions personnelles sont NORMALES et pas considérées comme indiscrètes. On te demandera ton âge (幾歲), si tu as un(e) petit(e) ami(e) (有沒有男/女朋友), combien tu gagnes (薪水多少), et pourquoi tu n'es pas marié(e). Ne sois pas offensé — c'est de la curiosité bienveillante. Réponds avec le sourire ou esquive poliment (秘密 mìmì = c'est un secret).",
+            "À Taïwan, les questions personnelles sont normales et pas considérées comme indiscrètes. On te demandera ton âge (幾歲), si tu as un(e) petit(e) ami(e) (有沒有男/女朋友), combien tu gagnes (薪水多少), et pourquoi tu n'es pas marié(e). Ne sois pas offensé : c'est de la curiosité bienveillante. Réponds avec le sourire ou esquive poliment (秘密 mìmì = c'est un secret).",
         },
         {
           type: "text",
           content:
-            "Le 語言交換 (language exchange) est LA méthode #1 pour se faire des amis à Taïwan. Comment ça marche : tu trouves un(e) Taïwanais(e) qui veut pratiquer le français (ou l'anglais), tu te retrouves dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne te laisse pas piéger dans le 'tout en anglais' — insiste sur le 50/50.",
+            "Le 語言交換 (échange linguistique) est le meilleur moyen de se faire des amis à Taïwan. Comment ça marche : tu trouves un(e) Taïwanais(e) qui veut pratiquer le français (ou l'anglais), tu te retrouves dans un café, 30 minutes en chinois puis 30 minutes en français. Où trouver : l'app HelloTalk, les groupes Facebook 'Language Exchange Taipei', les cafés-langues (世界咖啡館). Conseil : ne te laisse pas piéger dans le 'tout en anglais'. Insiste sur le 50/50.",
         },
         {
           type: "text",
           content:
-            "Inviter et être invité à Taïwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite PAIE pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, accepte gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le weekend).",
+            "Inviter et être invité à Taïwan : 我請你 (c'est ma tournée) est très courant entre amis. La personne qui invite paie pour tout le monde. Il y a ensuite une danse de politesse où l'invité essaie de payer (讓我付！) et l'hôte refuse (不用不用，我請你！). Après 2-3 refus, accepte gracieusement. Les activités sociales populaires : KTV (karaoké en salle privée, 500-800 NT$/personne pour 3h), 火鍋 (hot pot en groupe), 逛夜市 (se promener au marché de nuit), 爬山 (randonnée le week-end).",
         },
       ],
     },
@@ -252,8 +252,8 @@ export const unit18: CourseUnit = {
   keyPoints: [
     "多久了 = « depuis combien de temps » (action qui dure). 為什麼 = « pourquoi ». 怎麼樣 = « c'est comment ? ».",
     "越來越 + adj/verbe = « de plus en plus ». Structure invariable, applicable à tout adjectif.",
-    "Hobbies : 看電影, 聽音樂, 運動, 旅行, 拍照, 爬山. Structure : 我喜歡 + activité ou 我的興趣是 + activité.",
-    "Les Taïwanais posent des questions personnelles (âge, couple, salaire) sans gêne. Le language exchange (語言交換) est un excellent moyen de se faire des amis.",
+    "Loisirs : 看電影, 聽音樂, 運動, 旅行, 拍照, 爬山. Structure : 我喜歡 + activité ou 我的興趣是 + activité.",
+    "Les Taïwanais posent des questions personnelles (âge, couple, salaire) sans gêne. L'échange linguistique (語言交換) aide à se faire des amis.",
   ],
 
   vocabulary: [
@@ -338,7 +338,7 @@ export const unit18: CourseUnit = {
       example: {
         sentence: "我們做語言交換吧。",
         romanization: "wǒmen zuò yǔyán jiāohuàn ba.",
-        translation: "Faisons un language exchange.",
+        translation: "Faisons un échange linguistique.",
       },
     },
     {
@@ -429,7 +429,7 @@ export const unit18: CourseUnit = {
       term: "興趣",
       romanization: "xìngqù",
       reading: "ㄒㄧㄥˋ ㄑㄩˋ",
-      french: "Centre d'intérêt, hobby",
+      french: "Centre d'intérêt, loisir",
       english: "Interest, hobby",
       example: {
         sentence: "你的興趣是什麼？",
@@ -487,9 +487,9 @@ export const unit18: CourseUnit = {
       id: "unit-18-ex5",
       type: "translate",
       question: "Que signifie 語言交換 ?",
-      correctAnswer: "Language exchange (échange linguistique)",
+      correctAnswer: "Un échange linguistique",
       options: [
-        "Language exchange (échange linguistique)",
+        "Un échange linguistique",
         "Traduction automatique",
         "Cours de langue payant",
         "Dictionnaire bilingue",
@@ -503,8 +503,8 @@ export const unit18: CourseUnit = {
       options: ["興趣", "喜歡", "想法", "語言"],
       optionsHint: ["xìngqù", "xǐhuān", "xiǎngfǎ", "yǔyán"],
       optionsReading: ["ㄒㄧㄥˋ ㄑㄩˋ", "ㄒㄧˇ ㄏㄨㄢ", "ㄒㄧㄤˇ ㄈㄚˇ", "ㄩˇ ㄧㄢˊ"],
-      hint: "Quel mot signifie « centres d'intérêt / hobbies » ?",
-      hintReading: "Quel mot signifie « centres d'intérêt / hobbies » ?",
+      hint: "Quel mot signifie « centres d'intérêt » ?",
+      hintReading: "Quel mot signifie « centres d'intérêt » ?",
     },
   ],
 

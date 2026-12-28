@@ -26,12 +26,12 @@ export const unit31: CourseUnit = {
           romanization: "basu yori densha no hou ga hayai desu.",
           translation: "Le train est plus rapide que le bus.",
           content:
-            "Repère l'ordre : ce qui précède より est ce à quoi on compare, donc le perdant. Un francophone lit la phrase de gauche à droite et croit spontanément que バス est le sujet — c'est l'inverse. Retiens le réflexe : dès que tu vois より, le vrai sujet est plus loin, avec のほうが.",
+            "Repère l'ordre : ce qui précède より est ce à quoi on compare, donc le perdant. Un francophone lit la phrase de gauche à droite et croit spontanément que バス est le sujet. C'est l'inverse. Retiens le réflexe : dès que tu vois より, le vrai sujet est plus loin, avec のほうが.",
         },
         {
           type: "text",
           content:
-            "ほう est un nom qui signifie « le côté, la direction ». 電車のほう, c'est littéralement « le côté train ». Cela explique les liaisons : avec un nom on met の (電車のほう), avec un adjectif en な on met な (静かなほう), avec un verbe on met la forme neutre (歩くほう). Comme c'est un nom, il prend ensuite la particule qui convient — が le plus souvent, mais aussi を dans 静かなほうを選びます.",
+            "ほう est un nom qui signifie « le côté, la direction ». 電車のほう, c'est littéralement « le côté train ». Cela explique les liaisons : avec un nom on met の (電車のほう), avec un adjectif en な on met な (静かなほう), avec un verbe on met la forme neutre (歩くほう). Comme c'est un nom, il prend ensuite la particule qui convient : が le plus souvent, mais aussi を dans 静かなほうを選びます.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit31: CourseUnit = {
           romanization: "kono mise wa ano mise to onaji kurai yasui desu.",
           translation: "Ce magasin est aussi bon marché que celui-là.",
           content:
-            "Pour l'égalité : Aは Bと同じくらい〜です. Le terme de comparaison prend と (pas より), et くらい ajoute l'idée d'« à peu près » — le japonais préfère l'approximation à l'égalité stricte. 同じ se comporte comme un nom : devant un autre nom il se passe de な, on dit 同じ店 et non 「同じな店」.",
+            "Pour l'égalité : Aは Bと同じくらい〜です. Le terme de comparaison prend と (pas より), et くらい ajoute l'idée d'« à peu près ». Le japonais préfère l'approximation à l'égalité stricte. 同じ se comporte comme un nom : devant un autre nom il se passe de な, on dit 同じ店 et non 「同じな店」.",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit31: CourseUnit = {
           romanization: "kyou wa kinou hodo atsukunai desu.",
           translation: "Aujourd'hui il fait moins chaud qu'hier.",
           content:
-            "AはBほど〜ない dit « A est moins … que B », mais avec une nuance : on nie que A atteigne le niveau de B, sans se prononcer sur B. La construction est obligatoirement négative — 「昨日ほど暑いです」 n'existe pas. C'est la façon polie de rabaisser quelque chose sans le dire brutalement.",
+            "AはBほど〜ない dit « A est moins … que B », mais avec une nuance : on nie que A atteigne le niveau de B, sans se prononcer sur B. La construction est obligatoirement négative : 「昨日ほど暑いです」 n'existe pas. C'est la façon polie de rabaisser quelque chose sans le dire brutalement.",
         },
       ],
     },
@@ -79,7 +79,7 @@ export const unit31: CourseUnit = {
           romanization: "nihon ryouri no naka de, sushi ga ichiban suki desu.",
           translation: "Parmi la cuisine japonaise, c'est le sushi que je préfère.",
           content:
-            "Note le が sur すし et non は : la phrase répond à une question implicite (« lequel ? ») et désigne un élément à l'exclusion des autres. C'est exactement l'emploi de が vu avec les questions — un superlatif est une réponse exhaustive, donc が.",
+            "Note le が sur すし et non は : la phrase répond à une question implicite (« lequel ? ») et désigne un élément à l'exclusion des autres. C'est exactement l'emploi de が vu avec les questions. Un superlatif est une réponse exhaustive, donc が.",
         },
         {
           type: "example",
@@ -105,7 +105,7 @@ export const unit31: CourseUnit = {
           romanization: "kono kotoba wa zenzen wakarimasen. amari tsukaimasen kara.",
           translation: "Ce mot, je ne le comprends pas du tout. Parce qu'on ne l'emploie pas beaucoup.",
           content:
-            "全然 est le degré zéro absolu, あまり un simple « pas trop ». L'erreur du francophone est de calquer « pas du tout » en fin de phrase : 全然 se place devant le verbe, jamais après. On entend aussi 全然大丈夫 (« aucun problème ») à l'affirmatif chez les jeunes, mais c'est du registre familier — ne l'écris pas et ne l'utilise pas au travail.",
+            "全然 est le degré zéro, あまり un simple « pas trop ». L'erreur du francophone est de calquer « pas du tout » en fin de phrase : 全然 se place devant le verbe, jamais après. On entend aussi 全然大丈夫 (« aucun problème ») à l'affirmatif chez les jeunes, mais c'est du registre familier. Ne l'écris pas et ne l'utilise pas au travail.",
         },
       ],
     },
@@ -132,7 +132,7 @@ export const unit31: CourseUnit = {
           romanization: "kono kooto wa chotto takasugimasu.",
           translation: "Ce manteau est un peu trop cher.",
           content:
-            "Avec un adjectif, on retire le い final : 高い → 高すぎる. Un adjectif en な perd son な : 静か → 静かすぎる, 便利 → 便利すぎる. Le ちょっと placé devant n'annule pas l'excès, il l'adoucit — c'est la formule exacte à sortir en boutique pour signaler qu'un prix te dépasse sans vexer le vendeur.",
+            "Avec un adjectif, on retire le い final : 高い → 高すぎる. Un adjectif en な perd son な : 静か → 静かすぎる, 便利 → 便利すぎる. Le ちょっと placé devant n'annule pas l'excès, il l'adoucit. C'est la formule exacte à sortir en boutique pour signaler qu'un prix te dépasse sans vexer le vendeur.",
         },
         {
           type: "example",
@@ -140,7 +140,7 @@ export const unit31: CourseUnit = {
           romanization: "kono apuri wa tsukaiyasui desu.",
           translation: "Cette application est facile à utiliser.",
           content:
-            "使います → 使い + やすい. Le résultat est un adjectif en い complet, qui se conjugue : 使いやすかったです、使いやすくないです. On l'emploie surtout pour un objet, un outil, une route, un texte — tout ce qui facilite ou complique l'action de celui qui s'en sert.",
+            "使います → 使い + やすい. Le résultat est un adjectif en い complet, qui se conjugue : 使いやすかったです、使いやすくないです. On l'emploie surtout pour un objet, un outil, une route, un texte, tout ce qui facilite ou complique l'action de celui qui s'en sert.",
         },
         {
           type: "example",
@@ -164,30 +164,30 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "ちょっと signifie « un peu ». Mais placé en réponse à une proposition, et surtout laissé en suspens, il ne dose plus rien : il refuse. Le japonais évite le refus frontal, qui ferait perdre la face aux deux personnes à la fois — celle qui essuie le non et celle qui l'inflige. On abandonne donc la phrase en cours de route, et l'interlocuteur complète mentalement.",
+            "ちょっと signifie « un peu ». Mais placé en réponse à une proposition, et surtout laissé en suspens, il ne dose plus rien : il refuse. Le japonais évite le refus frontal, qui ferait perdre la face aux deux personnes à la fois : celle qui essuie le non et celle qui l'inflige. On abandonne donc la phrase en cours de route, et l'interlocuteur complète mentalement.",
         },
         {
           type: "example",
           native: "明日、飲みに行きませんか。— 明日はちょっと…",
           romanization: "ashita, nomi ni ikimasen ka. — ashita wa chotto...",
-          translation: "On va boire un verre demain ? — Demain, c'est un peu…",
+          translation: "« On va boire un verre demain ? » « Demain, c'est un peu… »",
           content:
             "C'est un non, sans ambiguïté aucune pour un Japonais. La suite de la phrase n'existe pas et ne doit pas être réclamée : demander どうしてですか met ton interlocuteur en difficulté. La bonne réaction est de refermer aussitôt : 「そうですか、また今度」 (« d'accord, une autre fois »).",
         },
         {
           type: "text",
           content:
-            "La même stratégie se décline selon la situation. 〜はちょっと… pour décliner une option précise (この色はちょっと…). ちょっと難しいですね pour dire qu'une demande ne passera pas. 考えておきます (« je vais y réfléchir ») et, en entreprise, 検討します signifient très souvent non — un francophone y entend une porte ouverte et relance, ce qui est perçu comme lourd.",
+            "La même stratégie se décline selon la situation. 〜はちょっと… pour décliner une option précise (この色はちょっと…). ちょっと難しいですね pour dire qu'une demande ne passera pas. 考えておきます (« je vais y réfléchir ») et, en entreprise, 検討します signifient très souvent non : un francophone y entend une porte ouverte et relance, ce qui est perçu comme lourd.",
         },
         {
           type: "comparison",
           content:
-            "「いいえ、行きません」 est parfaitement grammatical, et pourtant tu ne l'entendras presque jamais en réponse à une invitation. Le いいえ franc est réservé aux questions de fait (「学生ですか」「いいえ、会社員です」). Refuser une proposition et corriger une information ne mobilisent pas le même registre : confondre les deux est la faute de ton la plus fréquente chez les débutants.",
+            "「いいえ、行きません」 est grammatical, et pourtant tu ne l'entendras presque jamais en réponse à une invitation. Le いいえ franc est réservé aux questions de fait (「学生ですか」「いいえ、会社員です」). Refuser une proposition et corriger une information ne mobilisent pas le même registre : confondre les deux est la faute de ton la plus fréquente chez les débutants.",
         },
         {
           type: "tip",
           content:
-            "Le mécanisme joue aussi dans l'autre sens. Invite avec 〜ませんか plutôt qu'avec un impératif : la forme négative laisse d'emblée la porte de sortie ouverte, et ton interlocuteur pourra refuser sans effort. Et rappelle-toi que ちょっと garde son sens littéral ailleurs : ちょっと待ってください、ちょっとすみません — là, c'est bien « un instant ».",
+            "Le mécanisme joue aussi dans l'autre sens. Invite avec 〜ませんか plutôt qu'avec un impératif : la forme négative laisse d'emblée la porte de sortie ouverte, et ton interlocuteur pourra refuser sans effort. Et rappelle-toi que ちょっと garde son sens littéral ailleurs : dans ちょっと待ってください、ちょっとすみません, c'est bien « un instant ».",
         },
       ],
     },
@@ -237,7 +237,7 @@ export const unit31: CourseUnit = {
         native: "そうですか。じゃあ、静かなほうにしましょう。",
         romanization: "sou desu ka. jaa, shizuka na hou ni shimashou.",
         french: "Ah bon. Alors va pour le calme.",
-        note: "静かなほう : ほう est un nom, un adjectif en な le rejoint donc avec な. 〜にします sert à arrêter un choix — la phrase qu'on prononce au moment de commander ou de décider.",
+        note: "静かなほう : ほう est un nom, un adjectif en な le rejoint donc avec な. 〜にします sert à arrêter un choix : c'est la phrase qu'on prononce au moment de commander ou de décider.",
       },
     ],
   },

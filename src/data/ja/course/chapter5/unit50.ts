@@ -7,7 +7,7 @@ export const unit50: CourseUnit = {
   title: "Situer une action dans le temps : ところ, ばかり, てから",
   titleNative: "時間の表現：〜ところ・〜たばかり・〜てから",
   description:
-    "Sur le point de partir, en train de manger, tout juste arrivé : 〜ところ découpe une action en trois instants. Puis 〜たばかり pour ce qu'on ressent comme récent, 〜てから et 〜たあとで pour l'ordre des actions — et l'excuse la plus célèbre du Japon, celle du livreur de soba.",
+    "Sur le point de partir, en train de manger, tout juste arrivé : 〜ところ découpe une action en trois instants. Puis 〜たばかり pour ce qu'on ressent comme récent, 〜てから et 〜たあとで pour l'ordre des actions, et une excuse célèbre au Japon, celle du livreur de soba.",
   icon: "後",
 
   sections: [
@@ -118,7 +118,7 @@ export const unit50: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Le contraire de あとで est 前に (unité 24) : 寝る前に歯を磨きます (« je me brosse les dents avant de dormir »), 歯を磨いたあとで寝ます (« je me couche après m'être brossé les dents »). Note l'asymétrie : 前に suit la forme dictionnaire, あとで la forme en た — logique, puisque l'action de référence est à venir dans le premier cas et accomplie dans le second.",
+            "Le contraire de あとで est 前に (unité 24) : 寝る前に歯を磨きます (« je me brosse les dents avant de dormir »), 歯を磨いたあとで寝ます (« je me couche après m'être brossé les dents »). Note l'asymétrie : 前に suit la forme dictionnaire, あとで la forme en た. C'est logique, puisque l'action de référence est à venir dans le premier cas et accomplie dans le second.",
         },
       ],
     },
@@ -147,7 +147,7 @@ export const unit50: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au téléphone, si l'on t'appelle au mauvais moment, 今、ちょっと出かけるところなので、あとでかけ直してもいいですか (« je suis sur le point de sortir, je peux vous rappeler ? ») est poli et parfaitement naturel.",
+            "Au téléphone, si l'on t'appelle au mauvais moment, 今、ちょっと出かけるところなので、あとでかけ直してもいいですか (« je suis sur le point de sortir, je peux vous rappeler ? ») est poli et naturel.",
         },
       ],
     },
@@ -215,7 +215,7 @@ export const unit50: CourseUnit = {
 
   keyPoints: [
     "〜ところ situe un instant précis de l'action : forme dictionnaire + ところ (sur le point de), 〜ているところ (en plein dedans), 〜たところ (à l'instant même).",
-    "〜たばかり : « venir de », au sens subjectif — ce que le locuteur ressent comme récent, que ce soit dix minutes ou six mois. Il se comporte comme un nom : 来たばかりです、来たばかりなので.",
+    "〜たばかり : « venir de », pour ce que le locuteur ressent comme récent, que ce soit dix minutes ou six mois. Il se comporte comme un nom : 来たばかりです、来たばかりなので.",
     "〜てから insiste sur l'ordre : la première action est un préalable (手を洗ってから食べます). Il sert aussi à mesurer le temps écoulé : 日本に来てから三年になります.",
     "〜たあとで / nom + のあとで : simplement « après ». Son contraire est forme dictionnaire + 前に.",
     "今、出たところです est l'excuse proverbiale du livreur de soba (そば屋の出前). Au travail, ところ sert au contraire à annoncer précisément où l'on en est.",

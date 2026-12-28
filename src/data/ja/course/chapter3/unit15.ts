@@ -18,7 +18,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "L'heure se construit avec deux compteurs placés après le chiffre : 時 (じ) pour les heures, 分 (ふん) pour les minutes. La structure ne varie jamais : nombre + 時 + nombre + 分 + です. Il n'y a ni pluriel, ni préposition, ni sujet impersonnel — le « il » de « il est trois heures » n'existe pas en japonais.",
+            "L'heure se construit avec deux compteurs placés après le chiffre : 時 (じ) pour les heures, 分 (ふん) pour les minutes. La structure ne varie jamais : nombre + 時 + nombre + 分 + です. Il n'y a ni pluriel, ni préposition, ni sujet impersonnel. Le « il » de « il est trois heures » n'existe pas en japonais.",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois heures se lisent irrégulièrement et doivent être mémorisées telles quelles : 四時 se dit よじ (jamais しじ ni よんじ), 七時 se dit しちじ (et non ななじ), 九時 se dit くじ (et non きゅうじ). Ce ne sont pas des curiosités : ce sont des heures de la vie courante, celles des rendez-vous, des ouvertures de magasins et des trains du matin.",
+            "Trois heures se lisent irrégulièrement et doivent être mémorisées telles quelles : 四時 se dit よじ (jamais しじ ni よんじ), 七時 se dit しちじ (et non ななじ), 九時 se dit くじ (et non きゅうじ). Ce sont des heures de la vie courante, celles des rendez-vous, des ouvertures de magasins et des trains du matin.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Les minutes alternent entre deux lectures selon le chiffre qui précède. On dit ぷん après 1, 3, 4, 6, 8 et 10 — いっぷん、さんぷん、よんぷん、ろっぷん、はっぷん、じゅっぷん — et ふん après 2, 5, 7 et 9 — にふん、ごふん、ななふん、きゅうふん. L'alternance suit la consonne finale du nombre, et elle se reproduit à l'identique dans les dizaines : 二十三分 se dit にじゅうさんぷん.",
+            "Les minutes alternent entre deux lectures selon le chiffre qui précède. On dit ぷん après 1, 3, 4, 6, 8 et 10 (いっぷん、さんぷん、よんぷん、ろっぷん、はっぷん、じゅっぷん) et ふん après 2, 5, 7 et 9 (にふん、ごふん、ななふん、きゅうふん). L'alternance suit la consonne finale du nombre, et elle se reproduit à l'identique dans les dizaines : 二十三分 se dit にじゅうさんぷん.",
         },
         {
           type: "example",
@@ -57,7 +57,7 @@ export const unit15: CourseUnit = {
         {
           type: "tip",
           content:
-            "半 (はん) remplace « et demie » et se place après l'heure : 六時半 = six heures et demie. À l'inverse, 午前 (le matin) et 午後 (l'après-midi) se placent avant : 午前七時, 午後三時 — l'ordre inverse du français « sept heures du matin ». Les horaires écrits, eux, utilisent le format 24 heures : 十九時 pour 19 h.",
+            "半 (はん) remplace « et demie » et se place après l'heure : 六時半 = six heures et demie. À l'inverse, 午前 (le matin) et 午後 (l'après-midi) se placent avant : 午前七時, 午後三時. L'ordre inverse du français « sept heures du matin ». Les horaires écrits, eux, utilisent le format 24 heures : 十九時 pour 19 h.",
         },
       ],
     },
@@ -73,7 +73,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "La liste n'est pas arbitraire : elle reprend les cinq éléments chinois et deux astres. 日 le soleil, 月 la lune, 火 le feu (Mars), 水 l'eau (Mercure), 木 le bois (Jupiter), 金 le métal (Vénus), 土 la terre (Saturne). Le français vient de la même série de planètes : lundi la Lune, mardi Mars, mercredi Mercure, jeudi Jupiter, vendredi Vénus. Le parallèle s'arrête au week-end, où le français a suivi le sabbat et le jour du Seigneur, tandis que l'anglais a conservé Saturday (Saturne) et Sunday (le soleil).",
+            "La liste reprend les cinq éléments chinois et deux astres. 日 le soleil, 月 la lune, 火 le feu (Mars), 水 l'eau (Mercure), 木 le bois (Jupiter), 金 le métal (Vénus), 土 la terre (Saturne). Le français vient de la même série de planètes : lundi la Lune, mardi Mars, mercredi Mercure, jeudi Jupiter, vendredi Vénus. Le parallèle s'arrête au week-end, où le français a suivi le sabbat et le jour du Seigneur, tandis que l'anglais a conservé Saturday (Saturne) et Sunday (le soleil).",
         },
         {
           type: "example",
@@ -81,17 +81,17 @@ export const unit15: CourseUnit = {
           romanization: "kayoubi ni kimasu.",
           translation: "Je viens mardi.",
           content:
-            "Avec un jour de la semaine, に marque le moment de l'action. À l'oral rapide elle disparaît souvent (火曜日、来ます). Si tu dis 火曜日は来ます, tu fais du jour le thème de la phrase et tu sous-entendes un contraste : « mardi, oui, je viens » — sous-entendu, un autre jour non.",
+            "Avec un jour de la semaine, に marque le moment de l'action. À l'oral rapide elle disparaît souvent (火曜日、来ます). Si tu dis 火曜日は来ます, tu fais du jour le thème de la phrase et tu sous-entends un contraste : « mardi, oui, je viens », sous-entendu, un autre jour non.",
         },
         {
           type: "text",
           content:
-            "Pour demander le jour, on emploie 何曜日 (なんようび) : 今日は何曜日ですか。 — 水曜日です。 Note que 何 se lit ici なん et non なに : devant une consonne dentale comme celle de 曜日 ou de 時, c'est toujours なん.",
+            "Pour demander le jour, on emploie 何曜日 (なんようび) : 今日は何曜日ですか。 水曜日です。 Note que 何 se lit ici なん et non なに : devant une consonne dentale comme celle de 曜日 ou de 時, c'est toujours なん.",
         },
         {
           type: "tip",
           content:
-            "Mémorise la suite dans l'ordre 月火水木金土日 : c'est celle des calendriers, des horaires de bus et des panneaux d'affichage. Les horaires de train distinguent 平日 (du lundi au vendredi) et 土日 (samedi et dimanche), et les musées japonais ferment très souvent le mardi — l'affiche indique alors simplement 火曜.",
+            "Mémorise la suite dans l'ordre 月火水木金土日 : c'est celle des calendriers, des horaires de bus et des panneaux d'affichage. Les horaires de train distinguent 平日 (du lundi au vendredi) et 土日 (samedi et dimanche), et les musées japonais ferment très souvent le mardi. L'affiche indique alors simplement 火曜.",
         },
       ],
     },
@@ -102,7 +102,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Une date se dit dans l'ordre mois puis jour : nombre + 月 (がつ) + nombre + 日. Les mois sont réguliers, à trois exceptions près qui reprennent celles des heures : 四月 se lit しがつ, 七月 しちがつ, 九月 くがつ. Tu constates que 4, 7 et 9 sont les chiffres instables du japonais — un réflexe à garder pour tous les compteurs à venir.",
+            "Une date se dit dans l'ordre mois puis jour : nombre + 月 (がつ) + nombre + 日. Les mois sont réguliers, à trois exceptions près qui reprennent celles des heures : 四月 se lit しがつ, 七月 しちがつ, 九月 くがつ. Tu constates que 4, 7 et 9 sont les chiffres instables du japonais : garde ce réflexe pour tous les compteurs à venir.",
         },
         {
           type: "text",
@@ -115,7 +115,7 @@ export const unit15: CourseUnit = {
           romanization: "sangatsu mikka desu.",
           translation: "C'est le 3 mars.",
           content:
-            "Le même kanji 三 se lit さん dans le mois et みっ dans le jour. C'est la faute numéro un des débutants, qui disent ×さんがつさんにち. La date est d'ailleurs celle de 雛祭り (ひなまつり), la fête des filles : les dates rondes sont souvent des fêtes au Japon.",
+            "Le même kanji 三 se lit さん dans le mois et みっ dans le jour. C'est la faute la plus fréquente des débutants, qui disent ×さんがつさんにち. La date est d'ailleurs celle de 雛祭り (ひなまつり), la fête des filles : les dates rondes sont souvent des fêtes au Japon.",
         },
         {
           type: "text",
@@ -234,7 +234,7 @@ export const unit15: CourseUnit = {
     "L'heure se dit nombre + 時 + nombre + 分 + です, avec trois lectures irrégulières à mémoriser : 四時 よじ, 七時 しちじ, 九時 くじ.",
     "分 se lit ぷん après 1, 3, 4, 6, 8 et 10, et ふん après 2, 5, 7 et 9 : いっぷん mais にふん, さんぷん mais ごふん.",
     "午前 et 午後 se placent avant l'heure (午後三時), 半 se place après (三時半). La particule に marque l'heure précise, mais jamais あした ni 毎日.",
-    "Les sept jours suivent l'ordre 月火水木金土日 + 曜日, bâti sur les cinq éléments et deux astres — la même série de planètes que les jours français.",
+    "Les sept jours suivent l'ordre 月火水木金土日 + 曜日, bâti sur les cinq éléments et deux astres : la même série de planètes que les jours français.",
     "Les jours du mois de 1 à 10 sont irréguliers (ついたち、ふつか、みっか…), avec trois survivants au-delà : 十四日 じゅうよっか, 二十日 はつか, 二十四日 にじゅうよっか.",
   ],
 

@@ -7,7 +7,7 @@ export const unit73: CourseUnit = {
   titleNative: "趨向補語",
   chapter: 3,
   description:
-    "Apprends les compléments directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figurés (想起來 = se souvenir). Le locuteur est toujours le point de référence.",
+    "來/去 disent si le mouvement va vers celui qui parle ou s'en éloigne. Les combinaisons (走進來, 跑出去) et les sens figurés (想起來 = se souvenir).",
   icon: "來",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit73: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, le mouvement se décrit par rapport au locuteur. 來 indique un mouvement VERS le locuteur. 去 indique un mouvement LOIN du locuteur. On combine une direction (進 entrer, 出 sortir, 上 monter, 下 descendre, 回 revenir, 過 traverser) avec 來 ou 去.",
+            "En chinois, le mouvement se décrit par rapport au locuteur. 來 indique un mouvement vers le locuteur. 去 indique un mouvement loin du locuteur. On combine une direction (進 entrer, 出 sortir, 上 monter, 下 descendre, 回 revenir, 過 traverser) avec 來 ou 去.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit73: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le locuteur est TOUJOURS le point de référence. Si je suis dans la maison et que tu es dehors : 進來 (entre vers moi). Si je suis dehors et que tu es dans la maison : 出來 (sors vers moi).",
+            "Le locuteur est toujours le point de référence. Si je suis dans la maison et que tu es dehors : 進來 (entre vers moi). Si je suis dehors et que tu es dans la maison : 出來 (sors vers moi).",
         },
       ],
     },
@@ -127,7 +127,7 @@ export const unit73: CourseUnit = {
         {
           type: "warning",
           content:
-            "Quand il y a un lieu après le verbe directionnel, il se place ENTRE la direction et 來/去 : 走進教室來 (marcher pour entrer dans la salle de classe vers ici). Le lieu s'insère dans la structure.",
+            "Quand il y a un lieu après le verbe directionnel, il se place **entre** la direction et 來/去 : 走進教室來 (marcher pour entrer dans la salle de classe vers ici). Le lieu s'insère dans la structure.",
         },
       ],
     },
@@ -138,7 +138,7 @@ export const unit73: CourseUnit = {
         {
           type: "text",
           content:
-            "Beaucoup de compléments directionnels ont des sens figurés (abstraits) en plus de leur sens physique. Ces usages sont extrêmement courants dans la conversation quotidienne.",
+            "Beaucoup de compléments directionnels ont des sens figurés (abstraits) en plus de leur sens physique. Ces usages sont très courants dans la conversation quotidienne.",
         },
         {
           type: "example",
@@ -224,10 +224,10 @@ export const unit73: CourseUnit = {
   },
 
   keyPoints: [
-    "來 = mouvement vers le locuteur, 去 = mouvement loin du locuteur — le locuteur est toujours le point de référence",
-    "Structure combinée : Verbe + Direction + 來/去 (走進來 = marcher pour entrer vers ici)",
-    "起來 figuré = commencer à / se souvenir (想起來), 下去 figuré = continuer à (說下去)",
-    "Le lieu se place entre la direction et 來/去 : 走進教室來 (entrer dans la classe vers ici)",
+    "來 = mouvement vers le locuteur, 去 = mouvement loin du locuteur : le locuteur est toujours le point de référence.",
+    "Structure combinée : Verbe + Direction + 來/去 (走進來 = marcher pour entrer vers ici).",
+    "起來 figuré = commencer à / se souvenir (想起來), 下去 figuré = continuer à (說下去).",
+    "Le lieu se place entre la direction et 來/去 : 走進教室來 (entrer dans la classe vers ici).",
   ],
 
   vocabulary: [
@@ -271,7 +271,7 @@ export const unit73: CourseUnit = {
       term: "下去",
       romanization: "xià qù",
       reading: "ㄒㄧㄚˋ ㄑㄩˋ",
-      french: "descendre (loin d'ici) / continuer",
+      french: "descendre (loin d'ici), continuer",
       english: "to go down / to continue",
       example: {
         sentence: "請說下去。",
@@ -295,7 +295,7 @@ export const unit73: CourseUnit = {
       term: "過去",
       romanization: "guò qù",
       reading: "ㄍㄨㄛˋ ㄑㄩˋ",
-      french: "aller (vers là-bas) / le passé",
+      french: "aller (vers là-bas), le passé",
       english: "to go over / the past",
       example: {
         sentence: "我過去看看。",
@@ -307,7 +307,7 @@ export const unit73: CourseUnit = {
       term: "起來",
       romanization: "qǐ lái",
       reading: "ㄑㄧˇ ㄌㄞˊ",
-      french: "se lever / commencer à",
+      french: "se lever, commencer à",
       english: "to get up / to start (doing)",
       example: {
         sentence: "他笑起來了。",
@@ -355,7 +355,7 @@ export const unit73: CourseUnit = {
       term: "出來",
       romanization: "chū lái",
       reading: "ㄔㄨ ㄌㄞˊ",
-      french: "sortir (vers ici) / apparaître",
+      french: "sortir (vers ici), apparaître",
       english: "to come out",
       example: {
         sentence: "太陽出來了！",
@@ -381,35 +381,35 @@ export const unit73: CourseUnit = {
     {
       id: "unit-73-ex1",
       type: "fill-blank",
-      question: "請___！(Entrez, s'il vous plaît ! — je suis à l'intérieur)",
+      question: "請___！(Entrez, s'il vous plaît ! Je suis à l'intérieur.)",
       correctAnswer: "進來",
       options: ["進來", "進去", "出來", "出去"],
       optionsHint: ["jìn lái", "jìn qù", "chū lái", "chū qù"],
       optionsReading: ["ㄐㄧㄣˋ ㄌㄞˊ", "ㄐㄧㄣˋ ㄑㄩˋ", "ㄔㄨ ㄌㄞˊ", "ㄔㄨ ㄑㄩˋ"],
-      hint: "Le locuteur est à l'intérieur, donc le mouvement va VERS lui.",
+      hint: "Le locuteur est à l'intérieur, donc le mouvement va vers lui.",
     },
     {
       id: "unit-73-ex2",
       type: "comprehension",
       question: "Si je suis en bas et que je dis à quelqu'un de monter, je dis :",
-      correctAnswer: "上去 — monter vers là-haut (je suis en bas)",
+      correctAnswer: "上去 : monter vers là-haut (je suis en bas)",
       options: [
-        "上來 — monter vers moi (je suis en haut)",
-        "上去 — monter vers là-haut (je suis en bas)",
-        "下來 — descendre vers moi",
-        "下去 — descendre vers là-bas",
+        "上來 : monter vers moi (je suis en haut)",
+        "上去 : monter vers là-haut (je suis en bas)",
+        "下來 : descendre vers moi",
+        "下去 : descendre vers là-bas",
       ],
       optionsHint: [
-        "shàng lái — monter vers moi",
-        "shàng qù — monter vers là-haut",
-        "xià lái — descendre vers moi",
-        "xià qù — descendre vers là-bas",
+        "shàng lái : monter vers moi",
+        "shàng qù : monter vers là-haut",
+        "xià lái : descendre vers moi",
+        "xià qù : descendre vers là-bas",
       ],
       optionsReading: [
-        "ㄕㄤˋ ㄌㄞˊ — monter vers moi",
-        "ㄕㄤˋ ㄑㄩˋ — monter la-haut",
-        "ㄒㄧㄚˋ ㄌㄞˊ — descendre vers moi",
-        "ㄒㄧㄚˋ ㄑㄩˋ — descendre la-bas",
+        "ㄕㄤˋ ㄌㄞˊ : monter vers moi",
+        "ㄕㄤˋ ㄑㄩˋ : monter là-haut",
+        "ㄒㄧㄚˋ ㄌㄞˊ : descendre vers moi",
+        "ㄒㄧㄚˋ ㄑㄩˋ : descendre là-bas",
       ],
     },
     {
@@ -477,22 +477,22 @@ export const unit73: CourseUnit = {
         "Parler plus bas",
       ],
       optionsHint: [
-        "shuō xià qù — continuer",
-        "shuō xià qù — descendre",
-        "shuō xià qù — arrêter",
-        "shuō xià qù — plus bas",
+        "shuō xià qù : continuer",
+        "shuō xià qù : descendre",
+        "shuō xià qù : arrêter",
+        "shuō xià qù : plus bas",
       ],
       optionsReading: [
-        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ — continuer",
-        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ — descendre",
-        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ — arreter",
-        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ — plus bas",
+        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : continuer",
+        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : descendre",
+        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : arrêter",
+        "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : plus bas",
       ],
     },
     {
       id: "unit-73-ex7",
       type: "fill-blank",
-      question: "他走___教室___了。(Il est entré dans la salle de classe en marchant — je suis dans la classe.)",
+      question: "他走___教室___了。(Il est entré dans la salle de classe en marchant. Je suis dans la classe.)",
       correctAnswer: "進...來",
       options: ["進...來", "進...去", "出...來", "出...去"],
       optionsHint: ["jìn...lái", "jìn...qù", "chū...lái", "chū...qù"],

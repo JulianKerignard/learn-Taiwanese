@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit05: CourseUnit = {
   id: "unit-05",
   number: 5,
-  title: "Les nombres et le temps",
+  title: "Les nombres, l'heure et les jours",
   titleNative: "數字與時間",
   chapter: 1,
   description:
-    "Compte de 1 à 100, découvre les classificateurs et apprends à parler de l'heure et des jours de la semaine.",
+    "Compter de 1 à 100, dire l'heure et les jours de la semaine, et rencontrer les premiers classificateurs.",
   icon: "數",
 
   sections: [
@@ -43,7 +43,7 @@ export const unit05: CourseUnit = {
         {
           type: "tip",
           content:
-            "En Chine et à Taïwan, on compte de 1 à 10 sur une seule main ! Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que tu ne connais pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
+            "En Chine et à Taïwan, on compte de 1 à 10 sur une seule main. Chaque nombre a un geste spécifique. 6, 7, 8, 9 et 10 ont des gestes que tu ne connais pas. C'est très utile au marché pour indiquer un prix quand c'est bruyant.",
         },
       ],
     },
@@ -59,33 +59,33 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : 個 (ge) est le classificateur universel. Quand tu ne connais pas le bon classificateur, utilise 個. Les Taïwanais comprendront. C'est un peu familier, mais personne ne t'en voudra.",
+            "個 (ge) est le classificateur universel. Quand tu ne connais pas le bon classificateur, utilise 個. Les Taïwanais comprendront. C'est un peu familier, mais personne ne t'en voudra.",
         },
         {
           type: "example",
           native: "一個人 / 兩個朋友 / 三個問題",
           romanization: "yí ge rén / liǎng ge péngyǒu / sān ge wèntí",
           translation:
-            "une personne / deux amis / trois questions",
+            "une personne, deux amis, trois questions",
           content: "個 est le classificateur passe-partout. Il marche avec presque tout.",
         },
         {
           type: "example",
           native: "一杯咖啡 / 兩杯茶 / 一碗飯",
           romanization: "yì bēi kāfēi / liǎng bēi chá / yì wǎn fàn",
-          translation: "un café / deux thés / un bol de riz",
+          translation: "un café, deux thés, un bol de riz",
           content:
             "杯 (bēi) pour les boissons en verre/tasse. 碗 (wǎn) pour les bols.",
         },
         {
           type: "tip",
           content:
-            "Classificateurs essentiels pour survivre à Taïwan : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taïwanais). Avec ces cinq-là, tu couvres 80 % des situations.",
+            "Les cinq classificateurs à connaître d'abord : 個 (universel), 杯 (boissons), 碗 (bols), 瓶 (bouteilles), 塊 (morceaux, aussi pour l'argent en dollars taïwanais). Avec ces cinq-là, tu couvres 80 % des situations.",
         },
         {
           type: "warning",
           content:
-            "Il y a DEUX façons de dire « ne pas » en chinois. **不** (bù) pour le présent et le futur : 我不要 (je ne veux pas), 我不是 (je ne suis pas). **沒** (méi) pour le passé et « ne pas avoir » : 我沒有 (je n'ai pas), 我沒去 (je n'y suis pas allé). Astuce : 沒 = « pas encore fait » / 不 = « ne veut pas faire ».",
+            "Il y a deux façons de dire « ne pas » en chinois. **不** (bù) pour le présent et le futur : 我不要 (je ne veux pas), 我不是 (je ne suis pas). **沒** (méi) pour le passé et « ne pas avoir » : 我沒有 (je n'ai pas), 我沒去 (je n'y suis pas allé). Astuce : 沒 = « pas encore fait » / 不 = « ne veut pas faire ».",
         },
         {
           type: "example",
@@ -104,7 +104,7 @@ export const unit05: CourseUnit = {
         {
           type: "text",
           content:
-            "Les jours de la semaine sont d'une simplicité géniale en chinois. Lundi = 星期一 (semaine-un), mardi = 星期二 (semaine-deux)... jusqu'à samedi = 星期六 (semaine-six). Seul dimanche fait exception : 星期天 (semaine-ciel) ou 星期日 (semaine-soleil).",
+            "En chinois, les jours de la semaine sont numérotés. Lundi = 星期一 (semaine-un), mardi = 星期二 (semaine-deux)... jusqu'à samedi = 星期六 (semaine-six). Seul dimanche fait exception : 星期天 (semaine-ciel) ou 星期日 (semaine-soleil).",
         },
         {
           type: "example",
@@ -185,7 +185,7 @@ export const unit05: CourseUnit = {
   },
 
   keyPoints: [
-    "Les nombres suivent une logique parfaite : 11 = 十一, 20 = 二十, 99 = 九十九.",
+    "Les nombres suivent une logique simple : 11 = 十一, 20 = 二十, 99 = 九十九.",
     "兩 (liǎng) remplace 二 devant un classificateur : 兩個人, pas 二個人.",
     "Les classificateurs sont obligatoires entre un nombre et un nom. 個 est le passe-partout.",
     "Les jours = 星期 + chiffre. L'heure = X 點 Y 分. Le temps va du grand au petit.",
@@ -316,7 +316,7 @@ export const unit05: CourseUnit = {
       term: "星期",
       romanization: "xīngqī",
       reading: "ㄒㄧㄥ ㄑㄧ",
-      french: "Semaine / jour de la semaine",
+      french: "Semaine, jour de la semaine",
       english: "Week / day of the week",
       example: {
         sentence: "今天星期三。",
@@ -484,7 +484,7 @@ export const unit05: CourseUnit = {
     {
       id: "unit-05-ex5",
       type: "fill-blank",
-      question: "一___咖啡 (un café — en tasse)",
+      question: "一___咖啡 (un café, en tasse)",
       correctAnswer: "杯",
       options: ["杯", "個", "碗", "瓶"],
       optionsHint: ["bēi", "ge", "wǎn", "píng"],

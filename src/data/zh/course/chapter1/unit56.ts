@@ -7,7 +7,7 @@ export const unit56: CourseUnit = {
   titleNative: "動物與自然",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire des animaux courants et de la nature, les classificateurs pour les animaux, et découvrir la place des animaux dans la culture taïwanaise",
+    "Les animaux courants et la nature, les classificateurs des animaux, et la place des animaux dans la culture taïwanaise.",
   icon: "狗",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit56: CourseUnit = {
         {
           type: "text",
           content:
-            "Les animaux font partie du quotidien à Taïwan, que ce soit les chiens et chats errants dans les rues, les oiseaux dans les parcs ou les poissons dans les rivières. Le mot 動物 (dòngwù) signifie « animal » — littéralement « chose qui bouge » (動 = bouger, 物 = chose). On retrouve 物 dans beaucoup de mots composés : 植物 (zhíwù, plante), 食物 (shíwù, nourriture), 人物 (rénwù, personnage).",
+            "Les animaux font partie du quotidien à Taïwan, que ce soit les chiens et chats errants dans les rues, les oiseaux dans les parcs ou les poissons dans les rivières. Le mot 動物 (dòngwù) signifie « animal », littéralement « chose qui bouge » (動 = bouger, 物 = chose). On retrouve 物 dans beaucoup de mots composés : 植物 (zhíwù, plante), 食物 (shíwù, nourriture), 人物 (rénwù, personnage).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit56: CourseUnit = {
           romanization: "gǒu, māo, yú",
           translation: "Chien, chat, poisson",
           content:
-            "Les trois animaux domestiques les plus courants. 狗 (gǒu, chien) est l'animal de compagnie le plus populaire à Taïwan. 貓 (māo, chat) est de plus en plus tendance, surtout chez les jeunes. 魚 (yú) signifie « poisson » et est un symbole de prospérité car 魚 se prononce comme 餘 (yú, surplus) — c'est pourquoi on mange du poisson pendant le Nouvel An chinois.",
+            "Les trois animaux domestiques les plus courants. 狗 (gǒu, chien) est l'animal de compagnie le plus populaire à Taïwan. 貓 (māo, chat) est de plus en plus tendance, surtout chez les jeunes. 魚 (yú) signifie « poisson » et est un symbole de prospérité car 魚 se prononce comme 餘 (yú, surplus) : c'est pourquoi on mange du poisson pendant le Nouvel An chinois.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit56: CourseUnit = {
           romanization: "niǎo, niú, zhū, jī",
           translation: "Oiseau, bœuf, cochon, poulet",
           content:
-            "Quatre animaux très présents dans la vie quotidienne taïwanaise. 鳥 (niǎo, oiseau) — attention à la prononciation du troisième ton. 牛 (niú, bœuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au bœuf), le plat emblématique de Taïwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
+            "Quatre animaux très présents dans la vie quotidienne taïwanaise. 鳥 (niǎo, oiseau) : attention à la prononciation du troisième ton. 牛 (niú, bœuf/vache) se retrouve dans 牛肉麵 (niúròumiàn, soupe de nouilles au bœuf), le plat national de Taïwan. 豬 (zhū, cochon) est dans 豬排 (zhūpái, escalope de porc). 雞 (jī, poulet) est l'animal le plus consommé.",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit56: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour parler de la nature, quelques mots essentiels : 花 (huā, fleur), 樹 (shù, arbre), 山 (shān, montagne), 海 (hǎi, mer), 河 (hé, rivière) et 天空 (tiānkōng, ciel). Taïwan est une île montagneuse entourée par la mer, avec une nature exceptionnellement riche. Le Jade Mountain (玉山, Yùshān) culmine à 3 952 mètres, ce qui en fait le plus haut sommet d'Asie de l'Est.",
+            "Pour parler de la nature, quelques mots : 花 (huā, fleur), 樹 (shù, arbre), 山 (shān, montagne), 海 (hǎi, mer), 河 (hé, rivière) et 天空 (tiānkōng, ciel). Taïwan est une île montagneuse entourée par la mer, avec une nature très riche. Le mont Jade (玉山, Yùshān) culmine à 3 952 mètres, ce qui en fait le plus haut sommet d'Asie de l'Est.",
         },
         {
           type: "example",
@@ -55,12 +55,12 @@ export const unit56: CourseUnit = {
           romanization: "táiwān de shān hěn gāo, hǎi hěn měi.",
           translation: "Les montagnes de Taïwan sont hautes, la mer est belle.",
           content:
-            "Taïwan est souvent surnommée « Formosa » (美麗島, měilì dǎo, « belle île ») par les Portugais qui l'ont découverte au XVIe siècle. L'île offre des paysages variés : montagnes, gorges (太魯閣, Tàilǔgé), plages, forêts tropicales et sources chaudes. La nature est un thème omniprésent dans la culture taïwanaise.",
+            "Taïwan est souvent surnommée « Formosa » (美麗島, měilì dǎo, « belle île ») par les Portugais qui l'ont découverte au XVIe siècle. L'île offre des paysages variés : montagnes, gorges (太魯閣, Tàilǔgé), plages, forêts tropicales et sources chaudes. La nature revient partout dans la culture taïwanaise.",
         },
         {
           type: "tip",
           content:
-            "Pour retenir 魚 (yú, poisson), remarque que le caractère ressemble à un poisson stylisé — la partie haute est la tête, les quatre points en bas représentent la queue. C'est l'un des caractères les plus anciens et les plus pictographiques du chinois !",
+            "Pour retenir 魚 (yú, poisson), remarque que le caractère ressemble à un poisson stylisé : la partie haute est la tête, les quatre points en bas représentent la queue. C'est l'un des caractères les plus anciens et les plus pictographiques du chinois.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit56: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, on ne peut pas dire directement « un chien » ou « trois poissons ». Il faut utiliser un classificateur (量詞, liàngcí) entre le nombre et le nom. Pour les animaux, il y a principalement trois classificateurs : 隻 (zhī) pour la plupart des animaux, 條 (tiáo) pour les animaux longs et fins, et 頭 (tóu) pour les gros animaux. Le classificateur générique 個 (gè) ne s'utilise généralement PAS pour les animaux.",
+            "En chinois, on ne peut pas dire directement « un chien » ou « trois poissons ». Il faut utiliser un classificateur (量詞, liàngcí) entre le nombre et le nom. Pour les animaux, il y a principalement trois classificateurs : 隻 (zhī) pour la plupart des animaux, 條 (tiáo) pour les animaux longs et fins, et 頭 (tóu) pour les gros animaux. Le classificateur générique 個 (gè) ne s'utilise généralement pas pour les animaux.",
         },
         {
           type: "example",
@@ -79,7 +79,7 @@ export const unit56: CourseUnit = {
           romanization: "yì zhī gǒu, liǎng zhī māo, sān zhī niǎo",
           translation: "Un chien, deux chats, trois oiseaux",
           content:
-            "隻 (zhī) est le classificateur le plus courant pour les animaux. Il s'utilise pour les chiens, les chats, les oiseaux, les poulets, les insectes et la plupart des animaux de taille petite à moyenne. Attention : 隻 s'écrit différemment de 只 (zhǐ, seulement) en caractères traditionnels !",
+            "隻 (zhī) est le classificateur le plus courant pour les animaux. Il s'utilise pour les chiens, les chats, les oiseaux, les poulets, les insectes et la plupart des animaux de taille petite à moyenne. Attention : 隻 s'écrit différemment de 只 (zhǐ, seulement) en caractères traditionnels.",
         },
         {
           type: "example",
@@ -100,7 +100,7 @@ export const unit56: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Récapitulatif : 隻 (zhī) pour la plupart des animaux (chiens, chats, oiseaux, poulets, insectes) — 條 (tiáo) pour les animaux longs (poissons, serpents) — 頭 (tóu) pour les gros animaux (bœufs, cochons, éléphants). En cas de doute, 隻 est le choix le plus sûr pour les animaux courants.",
+            "Récapitulatif : 隻 (zhī) pour la plupart des animaux (chiens, chats, oiseaux, poulets, insectes), 條 (tiáo) pour les animaux longs (poissons, serpents), 頭 (tóu) pour les gros animaux (bœufs, cochons, éléphants). En cas de doute, 隻 est le choix le plus sûr pour les animaux courants.",
         },
         {
           type: "example",
@@ -108,12 +108,12 @@ export const unit56: CourseUnit = {
           romanization: "nǐ yǒu jǐ zhī māo? wǒ yǒu liǎng zhī.",
           translation: "Tu as combien de chats ? J'en ai deux.",
           content:
-            "Pour demander la quantité d'animaux, on utilise 幾 (jǐ, combien) + classificateur + nom. 幾隻貓 = combien de chats. Dans la réponse, on peut omettre le nom si le contexte est clair : 兩隻 (deux — sous-entendu « deux chats »).",
+            "Pour demander la quantité d'animaux, on utilise 幾 (jǐ, combien) + classificateur + nom. 幾隻貓 = combien de chats. Dans la réponse, on peut omettre le nom si le contexte est clair : 兩隻 (deux, sous-entendu « deux chats »).",
         },
         {
           type: "tip",
           content:
-            "Astuce mnémotechnique : 隻 contient le radical 隹 (zhuī) qui représente un oiseau à queue courte — c'est donc naturel que ce soit le classificateur pour les animaux courants. 條 contient le radical 木 (bois/arbre) lié aux choses longues. 頭 signifie littéralement « tête », comme compter les têtes de bétail.",
+            "Astuce mnémotechnique : 隻 contient le radical 隹 (zhuī) qui représente un oiseau à queue courte. C'est donc naturel que ce soit le classificateur pour les animaux courants. 條 contient le radical 木 (bois/arbre) lié aux choses longues. 頭 signifie littéralement « tête », comme compter les têtes de bétail.",
         },
       ],
     },
@@ -148,12 +148,12 @@ export const unit56: CourseUnit = {
           romanization: "táiwān yǒu hěn duō měilì de shān hé hǎi.",
           translation: "Taïwan a beaucoup de belles montagnes et mers.",
           content:
-            "La nature à Taïwan est remarquablement diverse pour une île de sa taille. On y trouve plus de 200 sommets de plus de 3 000 mètres, des gorges spectaculaires (太魯閣), des forêts de cyprès millénaires, des récifs coralliens (墾丁) et des sources chaudes volcaniques (北投). La randonnée en montagne (爬山, páshān) est le loisir préféré de beaucoup de Taïwanais.",
+            "La nature à Taïwan est très diverse pour une île de sa taille. On y trouve plus de 200 sommets de plus de 3 000 mètres, des gorges spectaculaires (太魯閣), des forêts de cyprès millénaires, des récifs coralliens (墾丁) et des sources chaudes volcaniques (北投). La randonnée en montagne (爬山, páshān) est le loisir préféré de beaucoup de Taïwanais.",
         },
         {
           type: "tip",
           content:
-            "Si tu visites Taïwan, le zoo de Taipei est un excellent endroit pour pratiquer ton vocabulaire des animaux ! L'entrée est très bon marché (60 NT$, environ 2 euros). Tu peux aussi visiter le parc national de Yangmingshan (陽明山) au nord de Taipei pour voir la nature taïwanaise de près — papillons, oiseaux et fleurs sauvages.",
+            "Si tu visites Taïwan, le zoo de Taipei est un excellent endroit pour pratiquer ton vocabulaire des animaux. L'entrée est très bon marché (60 NT$, environ 2 euros). Tu peux aussi visiter le parc national de Yangmingshan (陽明山) au nord de Taipei pour voir la nature taïwanaise de près : papillons, oiseaux et fleurs sauvages.",
         },
       ],
     },
@@ -175,7 +175,7 @@ export const unit56: CourseUnit = {
         native: "我很喜歡！你看，那裡有一隻好大的鳥！",
         romanization: "wǒ hěn xǐhuān! nǐ kàn, nàlǐ yǒu yì zhī hǎo dà de niǎo!",
         french: "J'adore ! Regarde, là-bas il y a un très grand oiseau !",
-        note: "好大的 = vraiment grand. 好 devant un adjectif = vraiment/très.",
+        note: "好大的 = vraiment grand. 好 devant un adjectif = vraiment, très.",
       },
       {
         speaker: "Mei-Ling",
@@ -210,7 +210,7 @@ export const unit56: CourseUnit = {
         native: "我家養了三隻貓！台灣人很喜歡養貓。你看那邊，有牛和豬！",
         romanization: "wǒ jiā yǎng le sān zhī māo! táiwān rén hěn xǐhuān yǎng māo. nǐ kàn nàbiān, yǒu niú hé zhū!",
         french: "Chez moi on a trois chats ! Les Taïwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des bœufs et des cochons !",
-        note: "養了 = on élève/on a (avec le résultat 了).",
+        note: "養了 = on élève, on a (avec le résultat 了).",
       },
       {
         speaker: "Lucas",
@@ -223,10 +223,10 @@ export const unit56: CourseUnit = {
   },
 
   keyPoints: [
-    "Les animaux courants : 狗 (chien), 貓 (chat), 魚 (poisson), 鳥 (oiseau), 牛 (bœuf), 豬 (cochon), 雞 (poulet), 蛇 (serpent)",
-    "Trois classificateurs pour les animaux : 隻 (la plupart), 條 (animaux longs), 頭 (gros animaux)",
-    "La nature : 花 (fleur), 樹 (arbre), 山 (montagne), 海 (mer), 河 (rivière), 天空 (ciel)",
-    "Taïwan est pionnière en Asie pour la protection animale — premier pays asiatique à interdire l'abattage en refuge",
+    "Les animaux courants : 狗 (chien), 貓 (chat), 魚 (poisson), 鳥 (oiseau), 牛 (bœuf), 豬 (cochon), 雞 (poulet), 蛇 (serpent).",
+    "Trois classificateurs pour les animaux : 隻 (la plupart), 條 (animaux longs), 頭 (gros animaux).",
+    "La nature : 花 (fleur), 樹 (arbre), 山 (montagne), 海 (mer), 河 (rivière), 天空 (ciel).",
+    "Taïwan est le premier pays d'Asie à avoir interdit l'abattage en refuge.",
   ],
 
   vocabulary: [
@@ -282,7 +282,7 @@ export const unit56: CourseUnit = {
       term: "牛",
       romanization: "niú",
       reading: "ㄋㄧㄡˊ",
-      french: "Bœuf / Vache",
+      french: "Bœuf, vache",
       english: "Cow / Ox",
       example: {
         sentence: "台灣的牛肉麵很好吃。",
@@ -294,7 +294,7 @@ export const unit56: CourseUnit = {
       term: "豬",
       romanization: "zhū",
       reading: "ㄓㄨ",
-      french: "Cochon / Porc",
+      french: "Cochon, porc",
       english: "Pig / Pork",
       example: {
         sentence: "他不吃豬肉。",
@@ -306,7 +306,7 @@ export const unit56: CourseUnit = {
       term: "雞",
       romanization: "jī",
       reading: "ㄐㄧ",
-      french: "Poulet / Coq",
+      french: "Poulet, coq",
       english: "Chicken",
       example: {
         sentence: "我想吃雞排。",
@@ -378,7 +378,7 @@ export const unit56: CourseUnit = {
       term: "河",
       romanization: "hé",
       reading: "ㄏㄜˊ",
-      french: "Rivière / Fleuve",
+      french: "Rivière, fleuve",
       english: "River",
       example: {
         sentence: "河裡有很多魚。",
@@ -461,9 +461,9 @@ export const unit56: CourseUnit = {
       question:
         "Pourquoi mange-t-on du poisson (魚) pendant le Nouvel An chinois ?",
       correctAnswer:
-        "Parce que 魚 (yú) se prononce comme 餘 (yú, surplus/abondance), ce qui symbolise la prospérité",
+        "Parce que 魚 (yú) se prononce comme 餘 (yú, surplus, abondance), ce qui symbolise la prospérité",
       options: [
-        "Parce que 魚 (yú) se prononce comme 餘 (yú, surplus/abondance), ce qui symbolise la prospérité",
+        "Parce que 魚 (yú) se prononce comme 餘 (yú, surplus, abondance), ce qui symbolise la prospérité",
         "Parce que le poisson est l'animal le moins cher au marché",
         "Parce que les Taïwanais n'aiment pas la viande pendant les fêtes",
         "Parce que le poisson est le plat préféré de l'empereur",

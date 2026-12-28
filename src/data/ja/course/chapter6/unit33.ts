@@ -18,7 +18,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Le 敬語 n'est pas « du japonais plus poli ». C'est un système qui inscrit dans le verbe la position relative des personnes dont on parle. Il se divise en trois branches. Le 丁寧語 est celui que tu pratiques depuis le début : です et ます, qui polissent la phrase entière sans dire qui est au-dessus de qui. Le 尊敬語 rehausse le sujet de l'action quand ce sujet est ton interlocuteur ou quelqu'un qu'il faut honorer. Le 謙譲語 abaisse le sujet quand ce sujet, c'est toi — ou ton camp.",
+            "Le 敬語 n'est pas « du japonais plus poli ». C'est un système qui inscrit dans le verbe la position relative des personnes dont on parle. Il se divise en trois branches. Le 丁寧語 est celui que tu pratiques depuis le début : です et ます, qui polissent la phrase entière sans dire qui est au-dessus de qui. Le 尊敬語 rehausse le sujet de l'action quand ce sujet est ton interlocuteur ou quelqu'un qu'il faut honorer. Le 謙譲語 abaisse le sujet quand ce sujet, c'est toi, ou ton camp.",
         },
         {
           type: "text",
@@ -39,7 +39,7 @@ export const unit33: CourseUnit = {
           romanization: "watashi ga koohii o itadakimashita.",
           translation: "C'est moi qui ai bu le café.",
           content:
-            "Même action, même boisson, verbe opposé : le sujet est le locuteur, donc いただく, le 謙譲語. Les deux phrases s'adressent à un interlocuteur de même niveau de politesse — seule l'identité de celui qui boit a changé.",
+            "Même action, même boisson, verbe opposé : le sujet est le locuteur, donc いただく, le 謙譲語. Les deux phrases s'adressent à un interlocuteur de même niveau de politesse : seule l'identité de celui qui boit a changé.",
         },
         {
           type: "warning",
@@ -65,7 +65,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Les verbes les plus fréquents ont des formes honorifiques irrégulières, qu'aucune règle ne permet de deviner. Bonne nouvelle : ils sont peu nombreux et ils couvrent la majorité de ce que tu entendras. Côté respect : いらっしゃる (いる、行く、来る), なさる (する), おっしゃる (言う), 召し上がる (食べる、飲む), ご覧になる (見る). Côté modestie : 参る (行く、来る), いたす (する), 申す (言う), いただく (もらう、食べる、飲む), 拝見する (見る), 伺う (聞く、訪ねる).",
+            "Les verbes les plus fréquents ont des formes honorifiques irrégulières, qu'aucune règle ne permet de deviner. Ils sont peu nombreux et ils couvrent la majorité de ce que tu entendras. Côté respect : いらっしゃる (いる、行く、来る), なさる (する), おっしゃる (言う), 召し上がる (食べる、飲む), ご覧になる (見る). Côté modestie : 参る (行く、来る), いたす (する), 申す (言う), いただく (もらう、食べる、飲む), 拝見する (見る), 伺う (聞く、訪ねる).",
         },
         {
           type: "example",
@@ -73,7 +73,7 @@ export const unit33: CourseUnit = {
           romanization: "sensei wa kyoushitsu ni irasshaimasu.",
           translation: "Le professeur est dans la salle de classe.",
           content:
-            "いらっしゃる recouvre à lui seul trois verbes : être quelque part, aller, venir. Le contexte tranche. Note la forme polie : いらっしゃいます, et non 「いらっしゃります」. Cinq verbes en 〜さる／〜ざる suivent cette irrégularité — いらっしゃる、なさる、おっしゃる、くださる、ござる — et donnent tous 〜います.",
+            "いらっしゃる recouvre à lui seul trois verbes : être quelque part, aller, venir. Le contexte tranche. Note la forme polie : いらっしゃいます, et non 「いらっしゃります」. Cinq verbes en 〜さる／〜ざる suivent cette irrégularité (いらっしゃる、なさる、おっしゃる、くださる、ござる) et donnent tous 〜います.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit33: CourseUnit = {
           romanization: "nani ni nasaimasu ka.",
           translation: "Que prendrez-vous ?",
           content:
-            "なさる est le 尊敬語 de する ; la phrase se rencontre partout où l'on te demande de choisir, au café comme au guichet. Réponse côté client : 「コーヒーにします」 — toi, tu n'as aucune raison de te rehausser.",
+            "なさる est le 尊敬語 de する ; la phrase se rencontre partout où l'on te demande de choisir, au café comme au guichet. Réponse côté client : 「コーヒーにします」. Toi, tu n'as aucune raison de te rehausser.",
         },
         {
           type: "example",
@@ -97,7 +97,7 @@ export const unit33: CourseUnit = {
           romanization: "Yamada to moushimasu. Furansu kara mairimashita.",
           translation: "Je m'appelle Yamada. Je viens de France.",
           content:
-            "Le versant modeste de la paire précédente : 申す pour 言う, 参る pour 来る. 「〜と申します」 est la formule de présentation attendue dès qu'il y a un enjeu professionnel — plus adéquate que 「〜と言います」 devant un client.",
+            "Le versant modeste de la paire précédente : 申す pour 言う, 参る pour 来る. 「〜と申します」 est la formule de présentation attendue dès qu'il y a un enjeu professionnel, plus adéquate que 「〜と言います」 devant un client.",
         },
         {
           type: "example",
@@ -137,7 +137,7 @@ export const unit33: CourseUnit = {
           romanization: "watashi ga gosetsumei itashimasu.",
           translation: "C'est moi qui vais vous l'expliquer.",
           content:
-            "Le préfixe se choisit selon l'origine du mot : お devant les mots japonais (お待ち、お送り), ご devant les mots sino-japonais, presque toujours des verbes en する — ご説明、ご案内、ご連絡、ご確認. Quelques mots sino-japonais très usés prennent お par exception — お電話、お食事、お返事 — mais la règle te fera juste dans l'immense majorité des cas.",
+            "Le préfixe se choisit selon l'origine du mot : お devant les mots japonais (お待ち、お送り), ご devant les mots sino-japonais, presque toujours des verbes en する. ご説明、ご案内、ご連絡、ご確認. Quelques mots sino-japonais très usés prennent お par exception (お電話、お食事、お返事), mais la règle te fera juste dans l'immense majorité des cas.",
         },
         {
           type: "warning",
@@ -152,7 +152,7 @@ export const unit33: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le 二重敬語 — empiler deux marques de respect sur un même verbe — est considéré comme fautif : 「お召し上がりになられる」 cumule 召し上がる, お〜になる et られる. 召し上がります suffit. Le sur-respect ne rassure personne ; il signale au contraire qu'on ne maîtrise pas le système.",
+            "Le 二重敬語 (empiler deux marques de respect sur un même verbe) est considéré comme fautif : 「お召し上がりになられる」 cumule 召し上がる, お〜になる et られる. 召し上がります suffit. Le sur-respect ne rassure personne ; il signale au contraire qu'on connaît mal le système.",
         },
         {
           type: "tip",
@@ -168,7 +168,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le principe qui gouverne tout le reste, et celui que les étrangers ratent le plus systématiquement. Le 敬語 ne classe pas les individus selon un rang absolu : il les répartit entre ウチ, le dedans, et ソト, le dehors. Ton ウチ, c'est toi, ta famille, tes collègues et ton entreprise — ton président compris. Le ソト, c'est le client, le visiteur, l'entreprise d'en face. Face à quelqu'un du ソト, tout ce qui est ウチ descend en bloc.",
+            "Voici le principe qui gouverne tout le reste, et celui que les étrangers ratent le plus systématiquement. Le 敬語 ne classe pas les individus selon un rang absolu : il les répartit entre ウチ, le dedans, et ソト, le dehors. Ton ウチ, c'est toi, ta famille, tes collègues et ton entreprise, ton président compris. Le ソト, c'est le client, le visiteur, l'entreprise d'en face. Face à quelqu'un du ソト, tout ce qui est ウチ descend en bloc.",
         },
         {
           type: "example",
@@ -186,7 +186,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "La frontière est mobile, et c'est ce qui la rend délicate. À l'intérieur de l'entreprise, entre collègues, ton chef redevient quelqu'un qu'on honore : 「部長はいらっしゃいますか」 est parfaitement normal auprès d'un camarade de bureau. C'est l'arrivée d'un interlocuteur extérieur qui déplace la ligne et fait basculer tout ton camp du côté modeste.",
+            "La frontière est mobile, et c'est ce qui la rend délicate. À l'intérieur de l'entreprise, entre collègues, ton chef redevient quelqu'un qu'on honore : 「部長はいらっしゃいますか」 est normal auprès d'un camarade de bureau. C'est l'arrivée d'un interlocuteur extérieur qui déplace la ligne et fait basculer tout ton camp du côté modeste.",
         },
         {
           type: "comparison",
@@ -196,7 +196,7 @@ export const unit33: CourseUnit = {
         {
           type: "tip",
           content:
-            "Avant de décrocher le téléphone ou d'ouvrir la bouche en réunion, fais le partage en une seconde : qui est dedans, qui est dehors. Ce tri décide de tout le reste — le titre, le さん, le verbe. Il vaut mieux le faire avant de parler qu'au milieu d'une phrase.",
+            "Avant de décrocher le téléphone ou d'ouvrir la bouche en réunion, fais le partage en une seconde : qui est dedans, qui est dehors. Ce tri décide de tout le reste : le titre, le さん, le verbe. Il vaut mieux le faire avant de parler qu'au milieu d'une phrase.",
         },
       ],
     },
@@ -225,7 +225,7 @@ export const unit33: CourseUnit = {
         native: "山田部長、佐藤様がお見えになりました。",
         romanization: "Yamada-buchou, Satou-sama ga omie ni narimashita.",
         french: "Monsieur Yamada, M. Satō est arrivé.",
-        note: "En interne, le chef reste quelqu'un qu'on honore : お見えになる est le 尊敬語 de 来る. Le titre 部長 s'emploie seul après le nom — 「山田部長さん」 n'existe pas.",
+        note: "En interne, le chef reste quelqu'un qu'on honore : お見えになる est le 尊敬語 de 来る. Le titre 部長 s'emploie seul après le nom : 「山田部長さん」 n'existe pas.",
       },
       {
         speaker: "受付",
@@ -256,7 +256,7 @@ export const unit33: CourseUnit = {
     "Le choix ne dépend pas du respect qu'on veut montrer mais de l'identité du sujet : 召し上がる si c'est lui qui boit, いただく si c'est toi.",
     "Irréguliers à connaître : いらっしゃる、なさる、おっしゃる、召し上がる、ご覧になる côté respect ; 参る、いたす、申す、いただく、拝見する、伺う côté modestie. Les verbes en 〜さる font 〜います, jamais 〜ります.",
     "Moules réguliers : お ＋ base en ます ＋ になる pour le respect, お／ご ＋ base ＋ する／いたす pour la modestie. ご devant les mots sino-japonais, お devant les mots japonais, et jamais deux marques empilées.",
-    "ウチ／ソト commande tout : devant un client, ton entreprise et ton patron basculent en modeste — 「山田はただいま参ります」, sans さん et sans titre. La frontière se redéplace dès que l'extérieur quitte la pièce.",
+    "ウチ／ソト commande tout : devant un client, ton entreprise et ton patron basculent en modeste (「山田はただいま参ります」), sans さん et sans titre. La frontière se redéplace dès que l'extérieur quitte la pièce.",
   ],
 
   vocabulary: [

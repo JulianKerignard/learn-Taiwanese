@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit82: CourseUnit = {
   id: "unit-82",
   number: 82,
-  title: "Les relations familiales",
+  title: "La famille élargie et le mariage",
   titleNative: "家庭關係",
   chapter: 4,
   description:
-    "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taïwan et les 紅包. Apprends aussi à parler de ta famille.",
+    "Un mot pour chaque membre de la famille, et pas le même du côté du père et du côté de la mère. Le mariage à Taïwan et les 紅包, et comment parler de ta famille.",
   icon: "親",
 
   sections: [
@@ -39,7 +39,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taïwanais utilisent aussi ces termes pour des non-parents ! 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
+            "Les frères et sœurs sont aussi distingués par l'âge : 哥哥 (gēge, grand frère), 姐姐 (jiějie, grande sœur), 弟弟 (dìdi, petit frère), 妹妹 (mèimei, petite sœur). Attention : les Taïwanais utilisent aussi ces termes pour des non-parents. 叔叔 (shūshu, oncle/monsieur) et 阿姨 (āyí, tante/madame) sont utilisés pour s'adresser poliment à des adultes plus âgés.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Le mariage (結婚, jiéhūn) à Taïwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. Tradition incontournable : les 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de ta relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). IMPORTANT : toujours un nombre pair, jamais avec le chiffre 4 !",
+            "Le mariage (結婚, jiéhūn) à Taïwan mélange traditions et modernité. La cérémonie (婚禮, hūnlǐ) comprend généralement un grand banquet (喜酒, xǐjiǔ) avec des dizaines de tables. La tradition veut qu'on offre des 紅包 (hóngbāo, enveloppes rouges) d'argent. Le montant dépend de ta relation avec les mariés : 1 600 NT$ (connaissance), 2 200 NT$ (ami), 3 600 NT$ (ami proche). Important : toujours un nombre pair, jamais avec le chiffre 4.",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit82: CourseUnit = {
           romanization: "nǐ de hóngbāo yào bāo duōshǎo?",
           translation: "Tu vas mettre combien dans ton enveloppe rouge ?",
           content:
-            "紅包 = enveloppe rouge. 包 = emballer/mettre dedans. Le montant est une science sociale à Taïwan !",
+            "紅包 = enveloppe rouge. 包 = emballer/mettre dedans. Le montant se choisit avec soin à Taïwan.",
         },
         {
           type: "example",
@@ -100,7 +100,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "Fait surprenant : le divorce à Taïwan est parmi les plus simples au monde. Un divorce par consentement mutuel (協議離婚, xiéyì líhūn) ne nécessite que les signatures des deux époux et de deux témoins, le tout enregistré à la mairie — pas besoin d'avocat ni de juge !",
+            "Le divorce à Taïwan est parmi les plus simples au monde. Un divorce par consentement mutuel (協議離婚, xiéyì líhūn) ne nécessite que les signatures des deux époux et de deux témoins, le tout enregistré à la mairie : pas besoin d'avocat ni de juge.",
         },
         {
           type: "tip",
@@ -116,7 +116,7 @@ export const unit82: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, parler de sa famille est une conversation courante et tout à fait normale. On te demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives — elles montrent de l'intérêt pour toi.",
+            "À Taïwan, parler de sa famille est une conversation courante et tout à fait normale. On te demandera souvent 你有幾個兄弟姐妹？ (combien de frères et sœurs tu as ?) ou même 你結婚了嗎？ (tu es marié(e) ?). Ces questions ne sont pas considérées comme intrusives : elles montrent de l'intérêt pour toi.",
         },
         {
           type: "example",
@@ -195,7 +195,7 @@ export const unit82: CourseUnit = {
         native: "對，他們都住在法國。我很想他們。",
         romanization: "duì, tāmen dōu zhù zài Fǎguó. wǒ hěn xiǎng tāmen.",
         french: "Oui, ils habitent tous en France. Ils me manquent beaucoup.",
-        note: "想 = manquer à / penser à. 我很想他們 = ils me manquent beaucoup.",
+        note: "想 = manquer à, penser à. 我很想他們 = ils me manquent beaucoup.",
       },
       {
         speaker: "朋友",
@@ -216,7 +216,7 @@ export const unit82: CourseUnit = {
   keyPoints: [
     "Côté paternel : 爺爺/奶奶 (grands-parents). Côté maternel : 外公/外婆 (外 = extérieur).",
     "Frères/sœurs par âge : 哥哥 (grand frère), 姐姐 (grande sœur), 弟弟 (petit frère), 妹妹 (petite sœur).",
-    "結婚 = se marier. 紅包 au mariage : 1 600~3 600 NT$. Toujours pair, jamais avec 4.",
+    "結婚 = se marier. 紅包 au mariage : 1 600 à 3 600 NT$. Toujours pair, jamais avec 4.",
     "Les Taïwanais utilisent les termes familiaux pour les non-parents : 叔叔, 阿姨, 大哥, 大姐.",
     "Questions sur la famille (mariage, enfants) = tout à fait normales à Taïwan.",
   ],

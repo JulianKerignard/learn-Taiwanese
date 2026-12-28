@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit84: CourseUnit = {
   id: "unit-84",
   number: 84,
-  title: "Lecture guidée 2 : articles courts",
+  title: "Lire une annonce et un avis de restaurant",
   titleNative: "閱讀練習二——短文",
   chapter: 5,
   description:
-    "Pratique la lecture avec des textes courts et réalistes du quotidien taïwanais : messages LINE, annonces d'appartement et avis de restaurant. Chaque texte est suivi de questions de compréhension pour vérifier ta compréhension.",
+    "Trois textes courts du quotidien, suivis de questions : un message LINE entre colocataires, une annonce d'appartement et un avis de restaurant.",
   icon: "篇",
 
   sections: [
@@ -34,7 +34,7 @@ export const unit84: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, il n'y a pas de poubelles dans la rue. Le camion poubelle passe dans chaque quartier à heure fixe en jouant la mélodie 'Für Elise' de Beethoven. Il faut sortir en personne pour lui donner ses sacs. C'est un vrai rituel quotidien !",
+            "À Taïwan, il n'y a pas de poubelles dans la rue. Le camion poubelle passe dans chaque quartier à heure fixe en jouant la mélodie 'Für Elise' de Beethoven. Il faut sortir en personne pour lui donner ses sacs. C'est un rituel quotidien.",
         },
       ],
     },
@@ -61,7 +61,7 @@ export const unit84: CourseUnit = {
         {
           type: "tip",
           content:
-            "591.com.tw est LE site immobilier de référence à Taïwan. Les prix des 套房 (studios) à Taipei varient de 8 000 à 20 000 NT$ selon le quartier. 包水電 est un gros avantage car l'électricité peut coûter cher en été avec la climatisation.",
+            "591.com.tw est le site immobilier de référence à Taïwan. Les prix des 套房 (studios) à Taipei varient de 8 000 à 20 000 NT$ selon le quartier. 包水電 est un gros avantage car l'électricité peut coûter cher en été avec la climatisation.",
         },
       ],
     },
@@ -88,7 +88,7 @@ export const unit84: CourseUnit = {
         {
           type: "tip",
           content:
-            "Q (prononcé comme la lettre en anglais) est un adjectif typiquement taïwanais qui décrit une texture agréablement élastique et rebondissante. On l'utilise pour les nouilles, le bubble tea (les perles de tapioca), le mochi, etc. C'est un mot que tu entendras constamment à Taïwan !",
+            "Q (prononcé comme la lettre en anglais) est un adjectif typiquement taïwanais qui décrit une texture agréablement élastique et rebondissante. On l'utilise pour les nouilles, le bubble tea (les perles de tapioca), le mochi, etc. C'est un mot que tu entendras constamment à Taïwan.",
         },
       ],
     },
@@ -98,7 +98,7 @@ export const unit84: CourseUnit = {
     "全聯 (PX Mart) est le supermarché le plus courant à Taïwan, et 垃圾車 (camion poubelle) passe à heure fixe.",
     "591.com.tw est le site immobilier de référence. 套房 = studio, 包水電 = charges incluses.",
     "Q彈 est un adjectif typiquement taïwanais pour décrire une texture élastique agréable (nouilles, tapioca).",
-    "排隊 = faire la queue, 值得 = ça vaut le coup — expressions très courantes dans les avis.",
+    "排隊 = faire la queue, 值得 = ça vaut le coup : expressions très courantes dans les avis.",
     "Lire des textes authentiques aide à reconnaître les structures grammaticales en contexte réel.",
   ],
 
@@ -241,7 +241,7 @@ export const unit84: CourseUnit = {
     {
       id: "unit-84-ex2",
       type: "comprehension",
-      question: "Pourquoi le colocataire doit-il se rappeler de l'heure du 垃圾車 ?",
+      question: "Pourquoi le colocataire doit-il se rappeler l'heure du 垃圾車 ?",
       correctAnswer: "Parce qu'à Taïwan il faut sortir donner ses poubelles au camion en personne",
       options: [
         "Parce qu'à Taïwan il faut sortir donner ses poubelles au camion en personne",

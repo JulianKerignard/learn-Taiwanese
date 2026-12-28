@@ -7,7 +7,7 @@ export const unit44: CourseUnit = {
   title: "Expressions imagées : yojijukugo et métaphores du corps",
   titleNative: "四字熟語と体の慣用句",
   description:
-    "Les locutions en quatre kanji qui traversent les discours et la presse, puis les expressions bâties sur le corps — la métaphore la plus systématique du japonais. Dernière unité du parcours : elle en fait aussi le bilan.",
+    "Les locutions en quatre kanji qui traversent les discours et la presse, puis les expressions bâties sur les parties du corps. Dernière unité du parcours : elle en fait aussi le bilan.",
   icon: "熟",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Un 四字熟語 est une locution figée de quatre kanji qui condense une proposition entière. Le japonais en recense plusieurs milliers, mais une cinquantaine seulement circulent vraiment : les autres vivent dans les dictionnaires et les concours de kanji. Grammaticalement, ce sont des noms — ils prennent です／だ, se relient par の à un autre nom, et certains acceptent に pour fonctionner comme adverbes. Leur registre est celui de l'écrit soigné et de la parole préparée : un discours, un éditorial, une réunion. Dans une conversation ordinaire, un ou deux suffisent ; au-delà, l'effet devient pédant.",
+            "Un 四字熟語 est une locution figée de quatre kanji qui condense une proposition entière. Le japonais en recense plusieurs milliers, mais une cinquantaine seulement circulent vraiment : les autres vivent dans les dictionnaires et les concours de kanji. Grammaticalement, ce sont des noms. Ils prennent です／だ, se relient par の à un autre nom, et certains acceptent に pour fonctionner comme adverbes. Leur registre est celui de l'écrit soigné et de la parole préparée : un discours, un éditorial, une réunion. Dans une conversation ordinaire, un ou deux suffisent ; au-delà, l'effet devient pédant.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit44: CourseUnit = {
           romanization: "ichigo ichie no kimochi o taisetsu ni shimasu.",
           translation: "Je tiens à cet esprit de rencontre unique.",
           content:
-            "一期一会 est né du monde du thé : chaque réunion autour d'un bol est unique et ne se reproduira jamais à l'identique. La formule s'est fixée au XIXe siècle sous la plume d'Ii Naosuke. Aujourd'hui elle sert dans les discours d'adieu, les remerciements et le vocabulaire commercial — on la construit presque toujours avec の suivi d'un nom, comme ici.",
+            "一期一会 est né du monde du thé : chaque réunion autour d'un bol est unique et ne se reproduira jamais à l'identique. La formule s'est fixée au XIXe siècle sous la plume d'Ii Naosuke. Aujourd'hui elle sert dans les discours d'adieu, les remerciements et le vocabulaire commercial : on la construit presque toujours avec の suivi d'un nom, comme ici.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit44: CourseUnit = {
           romanization: "sore wa jigou jitoku da to omoimasu.",
           translation: "Je crois qu'il ne récolte que ce qu'il a semé.",
           content:
-            "業 se lit ici ごう et désigne le karma : l'expression vient du bouddhisme, où les actes produisent mécaniquement leurs conséquences. Elle est toujours négative — on ne dit jamais 自業自得 d'une réussite méritée. Ce serait 努力の結果.",
+            "業 se lit ici ごう et désigne le karma : l'expression vient du bouddhisme, où les actes produisent mécaniquement leurs conséquences. Elle est toujours négative. On ne dit jamais 自業自得 d'une réussite méritée. Ce serait 努力の結果.",
         },
         {
           type: "warning",
@@ -63,7 +63,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître l'origine d'une locution n'est pas un supplément culturel : c'est ce qui te dit dans quelle bouche elle sonne juste. Trois de ces cinq formules viennent des textes chinois classiques ou du bouddhisme, une est un proverbe japonais, une dernière est un emprunt européen déguisé. Cette généalogie explique leur registre — solennel pour les premières, courant pour les dernières.",
+            "L'origine d'une locution te dit dans quelle bouche elle sonne juste. Trois de ces cinq formules viennent des textes chinois classiques ou du bouddhisme, une est un proverbe japonais, une dernière est un emprunt européen déguisé. Cette généalogie explique leur registre : solennel pour les premières, courant pour les dernières.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit44: CourseUnit = {
           romanization: "yotei ga kawatte mo, rinki ouhen ni taiou shite kudasai.",
           translation: "Même si le programme change, adaptez-vous aux circonstances.",
           content:
-            "Formule d'origine chinoise classique : 機 c'est le moment, 変 le changement — répondre au moment par un changement. En entreprise, 臨機応変に対応する est presque une expression toute faite, et c'est un compliment fort adressé à quelqu'un qui sait improviser sans casser les règles.",
+            "Formule d'origine chinoise classique, « répondre au moment par un changement » : 機, c'est le moment, 変, le changement. En entreprise, 臨機応変に対応する est presque une expression toute faite, et c'est un compliment fort adressé à quelqu'un qui sait improviser sans casser les règles.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Les occasions où tu les entendras sont prévisibles. Les 挨拶 de mariage, de départ à la retraite et de pot d'adieu en contiennent presque toujours une — 一期一会 y domine. Les éditoriaux et les commentaires politiques en usent pour ramasser une analyse en quatre signes. Les réunions les emploient de façon utilitaire : 臨機応変 pour cadrer une consigne souple, 一石二鳥 pour vendre une proposition.",
+            "Les occasions où tu les entendras sont prévisibles. Les 挨拶 de mariage, de départ à la retraite et de pot d'adieu en contiennent presque toujours une : 一期一会 y domine. Les éditoriaux et les commentaires politiques en usent pour ramasser une analyse en quatre signes. Les réunions les emploient de façon utilitaire : 臨機応変 pour cadrer une consigne souple, 一石二鳥 pour vendre une proposition.",
         },
         {
           type: "comparison",
@@ -94,7 +94,7 @@ export const unit44: CourseUnit = {
         {
           type: "warning",
           content:
-            "N'en fabrique jamais. La liste est fermée : quatre kanji assemblés au hasard ne produisent pas une locution, seulement une suite incompréhensible. Et méfie-toi des listes de mille 四字熟語 vendues comme du vocabulaire N2 — l'examen n'en teste qu'une poignée, celles qui vivent réellement dans la langue.",
+            "N'en fabrique jamais. La liste est fermée : quatre kanji assemblés au hasard ne produisent pas une locution, seulement une suite incompréhensible. Et méfie-toi des listes de mille 四字熟語 vendues comme du vocabulaire N2 : l'examen n'en teste qu'une poignée, celles qui vivent réellement dans la langue.",
         },
         {
           type: "tip",
@@ -110,7 +110,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais construit des centaines d'expressions figées à partir des parties du corps, et le procédé est bien plus systématique qu'en français. La règle de forme est constante : la partie du corps prend が quand l'expression décrit un état, を quand le locuteur agit. Rien ne se substitue à l'intérieur — changer la partie du corps ou la particule détruit l'expression au lieu de la modifier. Plusieurs de ces locutions n'existent d'ailleurs que dans une seule polarité.",
+            "Le japonais construit des centaines d'expressions figées à partir des parties du corps, et le procédé est bien plus systématique qu'en français. La règle de forme est constante : la partie du corps prend が quand l'expression décrit un état, を quand le locuteur agit. Rien ne se substitue à l'intérieur : changer la partie du corps ou la particule détruit l'expression au lieu de la modifier. Plusieurs de ces locutions n'existent d'ailleurs que dans une seule polarité.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit44: CourseUnit = {
           romanization: "senpai ni wa atama ga agarimasen.",
           translation: "Je suis redevable à mon aîné, je ne peux rien lui refuser.",
           content:
-            "Littéralement « ma tête ne se relève pas devant lui » : l'image est celle de la révérence qu'on ne peut pas interrompre. Elle décrit une dette morale — quelqu'un t'a aidé et tu restes en position basse. L'expression n'existe qu'au négatif : 頭が上がる ne se dit pas. La personne concernée prend に ou には.",
+            "Littéralement « ma tête ne se relève pas devant lui » : l'image est celle de la révérence qu'on ne peut pas interrompre. Elle décrit une dette morale : quelqu'un t'a aidé et tu restes en position basse. L'expression n'existe qu'au négatif : 頭が上がる ne se dit pas. La personne concernée prend に ou には.",
         },
         {
           type: "example",
@@ -134,7 +134,7 @@ export const unit44: CourseUnit = {
           romanization: "kare wa kao ga hiroi kara, kiite mimashou.",
           translation: "Il connaît beaucoup de monde, demandons-lui.",
           content:
-            "« Il a le visage large » : son visage est connu dans beaucoup de cercles. Cela dit qu'il a un réseau étendu, pas qu'il est célèbre — un inconnu du grand public peut parfaitement être 顔が広い dans son secteur. C'est un compliment neutre, très employé au travail.",
+            "« Il a le visage large » : son visage est connu dans beaucoup de cercles. Cela dit qu'il a un réseau étendu, pas qu'il est célèbre. Un inconnu du grand public peut être 顔が広い dans son secteur. C'est un compliment neutre, très employé au travail.",
         },
         {
           type: "example",
@@ -142,7 +142,7 @@ export const unit44: CourseUnit = {
           romanization: "mimi ga itai desu. ossharu toori desu.",
           translation: "Vous touchez juste. Vous avez tout à fait raison.",
           content:
-            "« J'ai mal aux oreilles » : la remarque fait mal précisément parce qu'elle est fondée. On le dit de soi, en réponse à une critique qu'on reconnaît — c'est un aveu, pas une plainte. Ne le confonds pas avec 耳にたこができる, qui décrit l'agacement d'entendre toujours la même chose.",
+            "« J'ai mal aux oreilles » : la remarque fait mal précisément parce qu'elle est fondée. On le dit de soi, en réponse à une critique qu'on reconnaît. C'est un aveu, pas une plainte. Ne le confonds pas avec 耳にたこができる, qui décrit l'agacement d'entendre toujours la même chose.",
         },
         {
           type: "example",
@@ -150,7 +150,7 @@ export const unit44: CourseUnit = {
           romanization: "ano iikata ni wa hontou ni hara ga tachimashita.",
           translation: "Cette façon de le dire m'a vraiment mis en colère.",
           content:
-            "Le ventre, siège des émotions dans la représentation japonaise du corps, « se lève ». La variante transitive 腹を立てる déplace l'accent sur le sujet qui se met en colère : 彼は腹を立てている. La cause prend に. C'est l'expression courante pour la colère — 怒る existe mais reste plus abrupt.",
+            "Le ventre, siège des émotions dans la représentation japonaise du corps, « se lève ». La variante transitive 腹を立てる déplace l'accent sur le sujet qui se met en colère : 彼は腹を立てている. La cause prend に. C'est l'expression courante pour la colère : 怒る existe mais reste plus abrupt.",
         },
         {
           type: "tip",
@@ -171,7 +171,7 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "Ce qui reste à faire est d'une autre nature : ce n'est plus l'apprentissage de structures, c'est l'accumulation de volume. Le N2 sépare ceux qui connaissent la grammaire de ceux qui ont lu et écouté assez pour la reconnaître à vitesse réelle. Le levier n'est plus le manuel mais l'exposition quotidienne — une heure de japonais réel vaut mieux que trois heures de tableaux.",
+            "Ce qui reste à faire est d'une autre nature : après l'apprentissage des structures, l'accumulation de volume. Le N2 sépare ceux qui connaissent la grammaire de ceux qui ont lu et écouté assez pour la reconnaître à vitesse réelle. Le levier n'est plus le manuel mais l'exposition quotidienne : une heure de japonais réel vaut mieux que trois heures de tableaux.",
         },
         {
           type: "example",
@@ -184,7 +184,7 @@ export const unit44: CourseUnit = {
         {
           type: "tip",
           content:
-            "Trois habitudes tiennent la route sur la durée. Une : lire trois titres de presse par jour, chronomètre en main. Deux : regarder une série japonaise avec sous-titres japonais et non français — l'écart entre ce que tu entends et ce que tu lis est précisément ta marge de progression. Trois : parler chaque semaine avec un locuteur natif, même trente minutes. La production est ce qui décroche le plus vite quand on l'abandonne.",
+            "Trois habitudes tiennent la route sur la durée. Une : lire trois titres de presse par jour, chronomètre en main. Deux : regarder une série japonaise avec sous-titres japonais et non français. L'écart entre ce que tu entends et ce que tu lis est précisément ta marge de progression. Trois : parler chaque semaine avec un locuteur natif, même trente minutes. La production est ce qui décroche le plus vite quand on l'abandonne.",
         },
         {
           type: "text",
@@ -194,7 +194,7 @@ export const unit44: CourseUnit = {
         {
           type: "tip",
           content:
-            "Et garde en tête ce que vaut réellement le N2 : c'est le niveau à partir duquel une entreprise japonaise te considère comme opérationnel. Ce n'est pas la fin du chemin — le N1 et surtout l'usage professionnel quotidien restent devant. Mais c'est le palier où le japonais cesse d'être une matière à étudier pour devenir un outil dont on se sert.",
+            "Et garde en tête ce que vaut réellement le N2 : c'est le niveau à partir duquel une entreprise japonaise te considère comme opérationnel. Ce n'est pas la fin du chemin. Le N1 et surtout l'usage professionnel quotidien restent devant. Mais c'est le palier où le japonais cesse d'être une matière à étudier pour devenir un outil dont on se sert.",
         },
       ],
     },
@@ -266,9 +266,9 @@ export const unit44: CourseUnit = {
   keyPoints: [
     "Un 四字熟語 est un nom : 十人十色です en attribut, 一期一会の〜 relié par の, 臨機応変に devant un verbe. Retiens le comportement grammatical en même temps que le sens.",
     "十人十色 se lit じゅうにんといろ (le second 十 se lit と), et 自業自得 est toujours une condamnation : jamais en face de la personne concernée.",
-    "Les expressions corporelles sont figées : la partie du corps prend が pour un état, を pour une action, et plusieurs n'existent qu'au négatif — 頭が上がらない, 手が離せない.",
+    "Les expressions corporelles sont figées : la partie du corps prend が pour un état, を pour une action, et plusieurs n'existent qu'au négatif (頭が上がらない, 手が離せない).",
     "Bilan du parcours : du N5 au N2 tu es passé des kana à la lecture de la presse, de です aux formes neutre, potentielle, passive, causative et conditionnelle, et du poli standard au 敬語.",
-    "Ce qui reste n'est plus de la grammaire mais du volume : trois titres de presse par jour, une série sous-titrée en japonais, une conversation par semaine — et des annales chronométrées pour l'examen lui-même.",
+    "Ce qui reste n'est plus de la grammaire mais du volume : trois titres de presse par jour, une série sous-titrée en japonais, une conversation par semaine, et des annales chronométrées pour l'examen lui-même.",
   ],
 
   vocabulary: [

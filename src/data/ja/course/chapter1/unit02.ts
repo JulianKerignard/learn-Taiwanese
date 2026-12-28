@@ -18,13 +18,13 @@ export const unit02: CourseUnit = {
         {
           type: "text",
           content:
-            "Le principe de l'unité 1 continue : une consonne se combine aux cinq voyelles dans l'ordre a-i-u-e-o. La consonne s donne donc さ し す せ そ. Mais la deuxième case ne se lit pas « si » : elle se lit « shi ». Ce n'est pas un caprice, c'est une évolution phonétique régulière — devant い, le s japonais s'est déplacé vers l'arrière du palais. Retiens la conséquence pratique : la more « si » n'existe pas en japonais standard.",
+            "Le principe de l'unité 1 continue : une consonne se combine aux cinq voyelles dans l'ordre a-i-u-e-o. La consonne s donne donc さ し す せ そ. Mais la deuxième case ne se lit pas « si » : elle se lit « shi ». C'est une évolution phonétique régulière : devant い, le s japonais s'est déplacé vers l'arrière du palais. Retiens la conséquence pratique : la more « si » n'existe pas en japonais standard.",
         },
         {
           type: "example",
           native: "さ し す せ そ",
           romanization: "sa shi su se so",
-          translation: "sa — shi — sou — sé — so",
+          translation: "sa, shi, sou, sé, so",
           content:
             "Quatre cases régulières et une exception au milieu. Côté tracé, し est un trait unique qui descend puis remonte vers la droite ; そ se reconnaît à son zigzag du haut. す porte une boucle suivie d'une longue queue verticale, et c'est le kana le plus souvent mal formé par les débutants.",
         },
@@ -47,7 +47,7 @@ export const unit02: CourseUnit = {
           romanization: "isu",
           translation: "La chaise",
           content:
-            "Les mêmes signes que すし dans l'autre sens : excellent exercice pour cesser de reconnaître les mots par leur silhouette. En parole réelle, す en fin de mot est souvent dévoisé — la voyelle est chuchotée et いす sonne presque « iss ». La more compte pourtant toujours pour un temps plein.",
+            "Les mêmes signes que すし dans l'autre sens : excellent exercice pour cesser de reconnaître les mots par leur silhouette. En parole réelle, す en fin de mot est souvent dévoisé. La voyelle est chuchotée et いす sonne presque « iss ». La more compte pourtant toujours pour un temps plein.",
         },
         {
           type: "tip",
@@ -69,14 +69,14 @@ export const unit02: CourseUnit = {
           type: "example",
           native: "た ち つ て と",
           romanization: "ta chi tsu te to",
-          translation: "ta — chi — tsu — té — to",
+          translation: "ta, chi, tsu, té, to",
           content:
             "ち est presque l'image en miroir de さ : c'est la confusion visuelle la plus fréquente à ce stade, compare-les côte à côte dès maintenant. つ et し sont deux traits uniques courbés, mais つ se développe horizontalement et し verticalement.",
         },
         {
           type: "text",
           content:
-            "つ mérite un paragraphe à lui seul. Le son est une affriquée : la langue bloque l'air contre la crête juste derrière les dents du haut, puis relâche en « s », et la voyelle う suit immédiatement. Le tout tient dans un seul temps. En français, on ne trouve cette attaque qu'en début de mots empruntés — « tsé-tsé », « tsar » — et jamais en syllabe isolée : d'où la difficulté.",
+            "つ mérite un paragraphe à lui seul. Le son est une affriquée : la langue bloque l'air contre la crête juste derrière les dents du haut, puis relâche en « s », et la voyelle う suit immédiatement. Le tout tient dans un seul temps. En français, on ne trouve cette attaque qu'en début de mots empruntés (« tsé-tsé », « tsar ») et jamais en syllabe isolée : d'où la difficulté.",
         },
         {
           type: "warning",
@@ -86,12 +86,12 @@ export const unit02: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Compare つき (la lune) et すき (aimé, apprécié). Si tu relâches le « t » initial, la lune devient un adjectif d'affection : deux mots courants séparés par une seule attaque de langue. C'est le test le plus honnête pour savoir si ton つ est en place.",
+            "Compare つき (la lune) et すき (aimé, apprécié). Si tu relâches le « t » initial, la lune devient un adjectif d'affection : deux mots courants séparés par une seule attaque de langue. C'est un bon test pour savoir si ton つ est en place.",
         },
         {
           type: "tip",
           content:
-            "Méthode d'entraînement : prononce le mot français « chats » suivi d'un « ou » très bref — « chats-ou » — puis retire le « cha ». Il reste « tsou ». Serre ensuite la durée jusqu'à obtenir un seul temps et défais l'arrondi des lèvres. Enregistre-toi : ton oreille se trompe, le micro non.",
+            "Méthode d'entraînement : prononce le mot français « chats » suivi d'un « ou » très bref, « chats-ou », puis retire le « cha ». Il reste « tsou ». Serre ensuite la durée jusqu'à obtenir un seul temps et défais l'arrondi des lèvres. Enregistre-toi : ton oreille se trompe, le micro non.",
         },
       ],
     },
@@ -108,7 +108,7 @@ export const unit02: CourseUnit = {
           type: "example",
           native: "な に ぬ ね の",
           romanization: "na ni nu ne no",
-          translation: "na — ni — nou — né — no",
+          translation: "na, ni, nou, né, no",
           content:
             "の est le plus simple : un seul trait, aucune barre. ね se reconnaît à son trait vertical à gauche, que ぬ ne possède pas. に est le seul de la ligne à s'ouvrir vers la droite en deux traits séparés.",
         },
@@ -123,7 +123,7 @@ export const unit02: CourseUnit = {
           romanization: "neko",
           translation: "Le chat",
           content:
-            "ね de cette unité, こ de l'unité 1. La hauteur chute après la première more : NE-ko. Le mot s'écrit aussi bien en hiragana qu'avec son kanji, et tu le verras partout — le chat est omniprésent dans la signalétique et la publicité japonaises.",
+            "ね de cette unité, こ de l'unité 1. La hauteur chute après la première more : NE-ko. Le mot s'écrit aussi bien en hiragana qu'avec son kanji, et tu le verras souvent : la signalétique et la publicité japonaises sont pleines de chats.",
         },
         {
           type: "example",
@@ -141,7 +141,7 @@ export const unit02: CourseUnit = {
       ],
     },
     {
-      title: "Lire des mots, pas des lettres",
+      title: "Lire des mots entiers",
       type: "practice",
       content: [
         {
@@ -152,7 +152,7 @@ export const unit02: CourseUnit = {
         {
           type: "tip",
           content:
-            "Chronométre-toi. Prends dix mots de l'unité et vise trois secondes par mot, puis une seconde. La lecture fluide s'obtient par la vitesse imposée, pas par la relecture attentive.",
+            "Chronomètre-toi. Prends dix mots de l'unité et vise trois secondes par mot, puis une seconde. La lecture fluide s'obtient par la vitesse imposée, pas par la relecture attentive.",
         },
         {
           type: "example",
@@ -160,7 +160,7 @@ export const unit02: CourseUnit = {
           romanization: "chikatetsu",
           translation: "Le métro",
           content:
-            "Quatre mores, quatre kana, tous vus dans les unités 1 et 2 : ち-か-て-つ. Mot indispensable dès ton premier jour à Tokyo ou Osaka, et bon test pour ton つ final. Schéma plat : rien ne redescend.",
+            "Quatre mores, quatre kana, tous vus dans les unités 1 et 2 : ち-か-て-つ. Un mot utile dès ton premier jour à Tokyo ou Osaka, et un bon test pour ton つ final. Schéma plat : rien ne redescend.",
         },
         {
           type: "example",
@@ -229,7 +229,7 @@ export const unit02: CourseUnit = {
   keyPoints: [
     "さしすせそ se lit sa-shi-su-se-so : la more « si » n'existe pas en japonais, し est toujours « shi ».",
     "たちつてと se lit ta-chi-tsu-te-to : deux cases changent de consonne, devant い et devant う.",
-    "つ vaut un temps unique, « ts » et « u » soudés — ni « tou », ni « tsou » étiré, et jamais avec les lèvres arrondies.",
+    "つ vaut un temps unique, « ts » et « u » soudés, ni « tou », ni « tsou » étiré, et jamais avec les lèvres arrondies.",
     "La ligne な est régulière à l'oreille mais piégeuse à l'œil : ね a un trait vertical à gauche, ぬ non, の n'a qu'un seul trait.",
     "す et し en fin de mot sont souvent chuchotés (いす sonne « iss ») : la voyelle s'efface, mais la more garde sa durée.",
   ],
@@ -238,7 +238,7 @@ export const unit02: CourseUnit = {
     { term: "すし", reading: "すし", romanization: "sushi", french: "Les sushis", english: "Sushi" },
     { term: "さかな", reading: "さかな", romanization: "sakana", pitch: 0, french: "Le poisson", english: "Fish" },
     { term: "した", reading: "した", romanization: "shita", french: "En bas, en dessous", english: "Below, under" },
-    { term: "そこ", reading: "そこ", romanization: "soko", pitch: 0, french: "Là (près de vous)", english: "There" },
+    { term: "そこ", reading: "そこ", romanization: "soko", pitch: 0, french: "Là (près de toi)", english: "There" },
     { term: "そと", reading: "そと", romanization: "soto", pitch: 1, french: "Dehors, l'extérieur", english: "Outside" },
     { term: "たなか", reading: "たなか", romanization: "Tanaka", french: "Tanaka (nom de famille)", english: "Tanaka (surname)" },
     { term: "たかい", reading: "たかい", romanization: "takai", pitch: 2, french: "Cher, haut", english: "Expensive, high" },
@@ -260,9 +260,9 @@ export const unit02: CourseUnit = {
       id: "unit-02-ex1",
       type: "comprehension",
       question: "Comment se lit し ?",
-      correctAnswer: "« shi » — la more « si » n'existe pas en japonais",
+      correctAnswer: "« shi » : la more « si » n'existe pas en japonais",
       options: [
-        "« shi » — la more « si » n'existe pas en japonais",
+        "« shi » : la more « si » n'existe pas en japonais",
         "« si », régulièrement, comme さ et す",
         "« chi », comme la deuxième case de la ligne た",
         "« zi », le s devenant sonore devant い",
@@ -314,7 +314,7 @@ export const unit02: CourseUnit = {
       question: "Remets les kana dans l'ordre pour écrire « le métro ».",
       correctAnswer: "ちかてつ",
       options: ["ち", "か", "て", "つ"],
-      hint: "chikatetsu — quatre mores, la dernière est un « tsu ».",
+      hint: "chikatetsu : quatre mores, la dernière est un « tsu ».",
     },
     {
       id: "unit-02-ex7",

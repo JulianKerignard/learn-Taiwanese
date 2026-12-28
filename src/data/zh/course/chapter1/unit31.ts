@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit31: CourseUnit = {
   id: "unit-31",
   number: 31,
-  title: "Le zhuyin (bopomofo), le système taïwanais",
+  title: "Le zhuyin (bopomofo)",
   titleNative: "注音符號——台灣的拼音系統",
   chapter: 1,
   description:
-    "À Taïwan, le pinyin n'existe pas dans la vie quotidienne. Le zhuyin (bopomofo) est le système phonétique officiel, utilisé sur les claviers, dans les livres pour enfants et dans l'éducation. Maîtriser le zhuyin, c'est lire comme un Taïwanais.",
+    "À Taïwan, le pinyin n'existe pas dans la vie quotidienne : la prononciation s'écrit en zhuyin (bopomofo), sur les claviers, dans les livres pour enfants et à l'école.",
   icon: "ㄅ",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, TOUT le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si tu vis à Taïwan, travailles avec des Taïwanais ou veux lire les annotations de prononciation dans les livres locaux, le zhuyin est indispensable.",
+            "À Taïwan, tout le monde utilise le zhuyin (注音符號), pas le pinyin. Le pinyin est un outil pour les étrangers et pour la Chine continentale. Si tu vis à Taïwan, travailles avec des Taïwanais ou veux lire les annotations de prononciation dans les livres locaux, il te faut le zhuyin.",
         },
         {
           type: "text",
@@ -33,12 +33,12 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Un avantage majeur du zhuyin : il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais ton cerveau fait l'association malgré toi. Le zhuyin utilise des symboles propres au mandarin — pas de confusion possible.",
+            "Un avantage majeur du zhuyin : il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais ton cerveau fait l'association malgré toi. Le zhuyin utilise des symboles propres au mandarin, pas de confusion possible.",
         },
         {
           type: "tip",
           content:
-            "Le pinyin reste utile pour communiquer avec des non-sinophones, taper sur un clavier configuré en pinyin, ou lire des ressources internationales. Ce n'est pas l'un OU l'autre — c'est l'un ET l'autre. Mais à Taïwan, le zhuyin est la vraie compétence locale.",
+            "Le pinyin reste utile pour communiquer avec des non-sinophones, taper sur un clavier configuré en pinyin, ou lire des ressources internationales. Les deux servent, mais à Taïwan, c'est le zhuyin que les gens lisent et tapent.",
         },
         {
           type: "text",
@@ -48,12 +48,12 @@ export const unit31: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Les consonnes piégeuses — Pinyin vs prononciation réelle pour un francophone : c = ts (pas « k »), q = tch (pas « k »), x = entre s et ch (pas « ks »), zh = dj rétroflexe (pas « z »), ch = tch rétroflexe (pas « ch »), sh = ch français (pas « ss »), r = entre « j » et « r » anglais, z = dz (pas « z » français), j = dj palatal (pas « j » français).",
+            "Les consonnes piégeuses. Pinyin vs prononciation réelle pour un francophone : c = ts (pas « k »), q = tch (pas « k »), x = entre s et ch (pas « ks »), zh = dj rétroflexe (pas « z »), ch = tch rétroflexe (pas « ch »), sh = ch français (pas « ss »), r = entre « j » et « r » anglais, z = dz (pas « z » français), j = dj palatal (pas « j » français).",
         },
         {
           type: "text",
           content:
-            "Les sons les plus difficiles pour un francophone : (1) Les rétroflexes zh, ch, sh, r — en français, la langue est toujours plate. Pour ces sons, il faut recourber la pointe de la langue vers le palais. (2) Le « ü » (comme dans 女 nǚ) — ce son existe en français (le « u » de « lune ») mais disparaît en pinyin après j, q, x où il s'écrit juste « u ». Donc 去 (qù, aller) se prononce « tchü » et non « tchou ». (3) Les finales « -eng » et « -ang » — « -ang » est un « an » ouvert, « -eng » est un « ong » fermé. (4) La distinction entre « -in » et « -ing » — le « -ing » a un prolongement nasal postérieur que le « -in » n'a pas.",
+            "Les sons les plus difficiles pour un francophone : (1) Les rétroflexes zh, ch, sh, r. En français, la langue est toujours plate. Pour ces sons, il faut recourber la pointe de la langue vers le palais. (2) Le « ü » (comme dans 女 nǚ) : ce son existe en français (le « u » de « lune ») mais disparaît en pinyin après j, q, x où il s'écrit juste « u ». Donc 去 (qù, aller) se prononce « tchü » et non « tchou ». (3) Les finales « -eng » et « -ang » : « -ang » est un « an » ouvert, « -eng » est un « ong » fermé. (4) La distinction entre « -in » et « -ing ». Le « -ing » a un prolongement nasal postérieur que le « -in » n'a pas.",
         },
       ],
     },
@@ -64,7 +64,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Zhuyin Fuhao (注音符號), aussi appelé Bopomofo (du nom de ses 4 premiers symboles : ㄅㄆㄇㄈ), a été créé en 1913 par la Commission pour l'Unification de la Prononciation en Chine. Chaque symbole est dérivé d'un caractère chinois ancien simplifié. Par exemple, ㄅ (b) vient de 勹 (bāo, envelopper), ㄆ (p) vient de 攵 (pū, frapper).\n\nPOURQUOI Taïwan utilise le Zhuyin et pas le Pinyin ? Trois raisons :\n1. **Identité** : Le Pinyin a été créé en 1958 par la République Populaire de Chine. Taïwan (République de Chine) a gardé le Zhuyin comme affirmation de son identité distincte.\n2. **Pédagogie** : Les enseignants taïwanais pensent que le Zhuyin évite la 'béquille' de l'alphabet latin. Avec le Pinyin, les enfants lisent les caractères comme du français. Avec le Zhuyin, ils sont forcés d'apprendre un système phonétique purement chinois.\n3. **Précision** : Le Zhuyin est plus précis que le Pinyin pour certains sons. Par exemple, le Pinyin 'x' ne correspond à aucun son français, alors que ㄒ est un symbole unique sans ambiguïté.",
+            "Le Zhuyin Fuhao (注音符號), aussi appelé Bopomofo (du nom de ses 4 premiers symboles : ㄅㄆㄇㄈ), a été créé en 1913 par la Commission pour l'Unification de la Prononciation en Chine. Chaque symbole est dérivé d'un caractère chinois ancien simplifié. Par exemple, ㄅ (b) vient de 勹 (bāo, envelopper), ㄆ (p) vient de 攵 (pū, frapper).\n\nPourquoi Taïwan utilise le Zhuyin et pas le Pinyin ? Trois raisons :\n1. **Identité** : Le Pinyin a été créé en 1958 par la République Populaire de Chine. Taïwan (République de Chine) a gardé le Zhuyin comme affirmation de son identité distincte.\n2. **Pédagogie** : Les enseignants taïwanais pensent que le Zhuyin évite la 'béquille' de l'alphabet latin. Avec le Pinyin, les enfants lisent les caractères comme du français. Avec le Zhuyin, ils sont forcés d'apprendre un système phonétique purement chinois.\n3. **Précision** : Le Zhuyin est plus précis que le Pinyin pour certains sons. Par exemple, le Pinyin 'x' ne correspond à aucun son français, alors que ㄒ est un symbole unique sans ambiguïté.",
         },
         {
           type: "text",
@@ -74,46 +74,46 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "GROUPE 1 — Les labiales (sons des lèvres) : ㄅ (b), ㄆ (p), ㄇ (m), ㄈ (f). Mnémonique : « Beau Papa Mange des Frites ». Ces sons se forment avec les lèvres, comme en français.",
+            "**Groupe 1.** Les labiales (sons des lèvres) : ㄅ (b), ㄆ (p), ㄇ (m), ㄈ (f). Mnémonique : « Beau Papa Mange des Frites ». Ces sons se forment avec les lèvres, comme en français.",
         },
         {
           type: "example",
           native: "ㄅ = b (爸), ㄆ = p (怕), ㄇ = m (媽), ㄈ = f (法)",
           romanization: "bà, pà, mā, fǎ",
-          translation: "papa, avoir peur, maman, méthode/France",
+          translation: "papa, avoir peur, maman, méthode",
           content:
-            "Les labiales : sons formés avec les lèvres. ㄅ est NON aspiré (pas de souffle), ㄆ EST aspiré (souffle fort).",
+            "Les labiales : sons formés avec les lèvres. ㄅ est non aspiré (pas de souffle), ㄆ est aspiré (souffle fort).",
         },
         {
           type: "text",
           content:
-            "GROUPE 2 — Les dentales (langue contre les dents/palais avant) : ㄉ (d), ㄊ (t), ㄋ (n), ㄌ (l). Mnémonique : « Deux Tartes Nous Livrent ». La langue touche l'arrière des dents supérieures.",
+            "**Groupe 2.** Les dentales (langue contre les dents/palais avant) : ㄉ (d), ㄊ (t), ㄋ (n), ㄌ (l). Mnémonique : « Deux Tartes Nous Livrent ». La langue touche l'arrière des dents supérieures.",
         },
         {
           type: "example",
           native: "ㄉ = d (大), ㄊ = t (他), ㄋ = n (你), ㄌ = l (來)",
           romanization: "dà, tā, nǐ, lái",
-          translation: "grand, il/elle, tu, venir",
+          translation: "grand, il, tu, venir",
           content:
             "Les dentales : langue contre le palais avant. ㄉ non aspiré, ㄊ aspiré.",
         },
         {
           type: "text",
           content:
-            "GROUPE 3 — Les vélaires (arrière de la gorge) : ㄍ (g), ㄎ (k), ㄏ (h). Mnémonique : « Grand Kangourou Hurle ». Le son vient du fond de la bouche.",
+            "**Groupe 3.** Les vélaires (arrière de la gorge) : ㄍ (g), ㄎ (k), ㄏ (h). Mnémonique : « Grand Kangourou Hurle ». Le son vient du fond de la bouche.",
         },
         {
           type: "example",
           native: "ㄍ = g (國), ㄎ = k (可), ㄏ = h (好)",
           romanization: "guó, kě, hǎo",
-          translation: "pays, pouvoir, bien/bon",
+          translation: "pays, pouvoir, bon",
           content:
             "Les vélaires : sons de gorge. ㄍ non aspiré, ㄎ aspiré, ㄏ fricatif.",
         },
         {
           type: "text",
           content:
-            "GROUPE 4 — Les palatales (langue contre le palais dur) : ㄐ (j), ㄑ (q), ㄒ (x). Mnémonique : « Joli Quartier de Xi'an ». Ces sons n'existent pas en français — la langue se place contre le palais dur.",
+            "**Groupe 4.** Les palatales (langue contre le palais dur) : ㄐ (j), ㄑ (q), ㄒ (x). Mnémonique : « Joli Quartier de Xi'an ». Ces sons n'existent pas en français. La langue se place contre le palais dur.",
         },
         {
           type: "example",
@@ -126,7 +126,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "GROUPE 5 — Les rétroflexes (langue recourbée) : ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r). Mnémonique : « Zhangjiajie, Cher Shanghai, Rien ». La pointe de la langue se recourbe vers l'arrière du palais.",
+            "**Groupe 5.** Les rétroflexes (langue recourbée) : ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r). Mnémonique : « Zhangjiajie, Cher Shanghai, Rien ». La pointe de la langue se recourbe vers l'arrière du palais.",
         },
         {
           type: "example",
@@ -139,20 +139,20 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "GROUPE 6 — Les sifflantes (langue plate, dents serrées) : ㄗ (z), ㄘ (c), ㄙ (s). Mnémonique : « Zéro Cent Sous ». La langue est plate, contre les dents du bas, le son siffle.",
+            "**Groupe 6.** Les sifflantes (langue plate, dents serrées) : ㄗ (z), ㄘ (c), ㄙ (s). Mnémonique : « Zéro Cent Sous ». La langue est plate, contre les dents du bas, le son siffle.",
         },
         {
           type: "example",
           native: "ㄗ = z (在), ㄘ = c (次), ㄙ = s (三)",
           romanization: "zài, cì, sān",
-          translation: "être à/en, fois, trois",
+          translation: "être à, fois, trois",
           content:
             "Les sifflantes : dents serrées, air qui siffle. ㄗ non aspiré, ㄘ aspiré, ㄙ fricatif.",
         },
         {
           type: "text",
           content:
-            "VOYELLES SIMPLES (6) : ㄚ (a), ㄛ (o), ㄜ (e), ㄝ (ê — rare, dans 姐), ㄞ (ai), ㄟ (ei). Ce sont les sons ouverts de base.",
+            "Voyelles simples (6) : ㄚ (a), ㄛ (o), ㄜ (e), ㄝ (ê, rare, dans 姐), ㄞ (ai), ㄟ (ei). Ce sont les sons ouverts de base.",
         },
         {
           type: "example",
@@ -160,12 +160,12 @@ export const unit31: CourseUnit = {
           romanization: "dà, duō, de, ài, měi",
           translation: "grand, beaucoup, (particule), amour, beau",
           content:
-            "Les voyelles ouvertes. ㄜ est le « e » chinois, très différent du « e » français — c'est un son du fond de la gorge.",
+            "Les voyelles ouvertes. ㄜ est le « e » chinois, très différent du « e » français : c'est un son du fond de la gorge.",
         },
         {
           type: "text",
           content:
-            "VOYELLES COMPOSÉES (6) : ㄠ (ao), ㄡ (ou), ㄢ (an), ㄣ (en), ㄤ (ang), ㄥ (eng). Ces voyelles se terminent par une nasale (n ou ng) ou une glissade.",
+            "Voyelles composées (6) : ㄠ (ao), ㄡ (ou), ㄢ (an), ㄣ (en), ㄤ (ang), ㄥ (eng). Ces voyelles se terminent par une nasale (n ou ng) ou une glissade.",
         },
         {
           type: "example",
@@ -179,7 +179,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "LES MÉDIANES ET ㄦ : ㄧ (i/yi), ㄨ (u/wu), ㄩ (ü/yu), ㄦ (er). ㄧ, ㄨ et ㄩ sont des « médianes » — elles peuvent servir de voyelle seule ou se combiner avec d'autres voyelles. ㄦ est le son « er » rétroflexe.",
+            "Les médianes et ㄦ : ㄧ (i/yi), ㄨ (u/wu), ㄩ (ü/yu), ㄦ (er). ㄧ, ㄨ et ㄩ sont des « médianes ». Elles peuvent servir de voyelle seule ou se combiner avec d'autres voyelles. ㄦ est le son « er » rétroflexe.",
         },
         {
           type: "example",
@@ -187,22 +187,22 @@ export const unit31: CourseUnit = {
           romanization: "yī, wǔ, qù, èr",
           translation: "un, cinq, aller, deux",
           content:
-            "ㄩ est le « u » arrondi français (comme dans « lune »). Seul son du mandarin qui correspond au « u » français !",
+            "ㄩ est le « u » arrondi français (comme dans « lune »). Seul son du mandarin qui correspond au « u » français.",
         },
         {
           type: "tip",
           content:
-            "Le clavier Zhuyin sur un ordinateur taïwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, active le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Tu tapes les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que TOUS les Taïwanais tapent au quotidien.\n\nAstuce : même si tu utilises le Pinyin pour taper (plus facile au début), APPRENDS le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taïwanais\n- Utiliser un ordinateur taïwanais\n- Impressionner tes amis taïwanais",
+            "Le clavier Zhuyin sur un ordinateur taïwanais est disposé ainsi (approximation) :\n\nRangée 1 : ㄅ ㄉ ˇ ˋ ㄓ ˊ ˙ ㄚ ㄞ ㄢ ㄦ\nRangée 2 : ㄆ ㄊ ㄍ ㄐ ㄔ ㄗ ㄧ ㄛ ㄟ ㄣ\nRangée 3 : ㄇ ㄋ ㄎ ㄑ ㄕ ㄘ ㄨ ㄜ ㄠ ㄤ\nRangée 4 : ㄈ ㄌ ㄏ ㄒ ㄖ ㄙ ㄩ ㄝ ㄡ ㄥ\n\nSur iPhone/Android, active le clavier Zhuyin dans Réglages → Général → Clavier → Ajouter un clavier → Chinois (Traditionnel) → Zhuyin. Tu tapes les symboles zhuyin et le téléphone propose les caractères correspondants. C'est comme ça que tous les Taïwanais tapent au quotidien.\n\nAstuce : même si tu utilises le Pinyin pour taper (plus facile au début), apprends le Zhuyin pour pouvoir :\n- Lire les annotations dans les livres pour enfants\n- Comprendre les annotations dans les dictionnaires taïwanais\n- Utiliser un ordinateur taïwanais\n- Impressionner tes amis taïwanais",
         },
         {
           type: "warning",
           content:
-            "Attention — ces sons Zhuyin n'existent PAS en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a RIEN à voir avec le 'r' français — il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune' ! C'est un des rares sons où le français aide. Les Taïwanais qui apprennent le français ont du mal avec ce son, mais VOUS l'as déjà.",
+            "Attention à ces sons du zhuyin, dont la plupart n'existent pas en français :\n- **ㄓ (zh), ㄔ (ch), ㄕ (sh), ㄖ (r)** : sons rétroflexes. La langue se courbe vers l'arrière du palais. Le 'r' chinois n'a rien à voir avec le 'r' français : il ressemble plus au 'r' anglais de 'right' mais avec la langue courbée.\n- **ㄐ (j), ㄑ (q), ㄒ (x)** : sons palataux. Le 'x' chinois (ㄒ) ressemble à un 's' très doux prononcé avec la langue contre le palais. Le 'q' (ㄑ) est un 'tch' aspiré. Le 'j' (ㄐ) est un 'dj' non aspiré.\n- **ㄗ (z), ㄘ (c), ㄙ (s)** : sons dentaux. Le 'c' chinois (ㄘ) se prononce 'ts' (comme dans 'tsé-tsé'). Le 'z' (ㄗ) est un 'dz' non aspiré.\n- **ㄩ (ü)** : le 'u' français de 'lune'. C'est un des rares sons où le français aide. Les Taïwanais qui apprennent le français ont du mal avec ce son, mais toi, tu l'as déjà.",
         },
         {
           type: "text",
           content:
-            "Tableau complet Zhuyin ↔ Pinyin :\n\nCONSONNES :\nㄅ=b, ㄆ=p, ㄇ=m, ㄈ=f\nㄉ=d, ㄊ=t, ㄋ=n, ㄌ=l\nㄍ=g, ㄎ=k, ㄏ=h\nㄐ=j, ㄑ=q, ㄒ=x\nㄓ=zh, ㄔ=ch, ㄕ=sh, ㄖ=r\nㄗ=z, ㄘ=c, ㄙ=s\n\nVOYELLES SIMPLES :\nㄚ=a, ㄛ=o, ㄜ=e, ㄝ=ê\nㄞ=ai, ㄟ=ei, ㄠ=ao, ㄡ=ou\nㄢ=an, ㄣ=en, ㄤ=ang, ㄥ=eng, ㄦ=er\n\nMÉDIANES :\nㄧ=i, ㄨ=u, ㄩ=ü\n\nTotal : 21 consonnes + 13 voyelles + 3 médianes = 37 symboles\n\nPour écrire un son complet : consonne + médiane (optionnelle) + voyelle + marque de ton\nExemple : ㄊㄞˊ = tái (Tai de Taïwan)",
+            "Tableau complet Zhuyin ↔ Pinyin :\n\nConsonnes :\nㄅ=b, ㄆ=p, ㄇ=m, ㄈ=f\nㄉ=d, ㄊ=t, ㄋ=n, ㄌ=l\nㄍ=g, ㄎ=k, ㄏ=h\nㄐ=j, ㄑ=q, ㄒ=x\nㄓ=zh, ㄔ=ch, ㄕ=sh, ㄖ=r\nㄗ=z, ㄘ=c, ㄙ=s\n\nVoyelles simples :\nㄚ=a, ㄛ=o, ㄜ=e, ㄝ=ê\nㄞ=ai, ㄟ=ei, ㄠ=ao, ㄡ=ou\nㄢ=an, ㄣ=en, ㄤ=ang, ㄥ=eng, ㄦ=er\n\nMédianes :\nㄧ=i, ㄨ=u, ㄩ=ü\n\nTotal : 21 consonnes + 13 voyelles + 3 médianes = 37 symboles\n\nPour écrire un son complet : consonne + médiane (optionnelle) + voyelle + marque de ton\nExemple : ㄊㄞˊ = tái (Tai de Taïwan)",
         },
       ],
     },
@@ -213,7 +213,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Une syllabe en zhuyin se compose de trois parties (maximum) : CONSONNE + VOYELLE/MÉDIANE + TON. Par exemple : ㄋㄧˇ = nǐ (tu). ㄋ est la consonne (n), ㄧ est la voyelle (i), et ˇ est la marque du ton 3.",
+            "Une syllabe en zhuyin se compose de trois parties (maximum) : consonne + voyelle/médiane + ton. Par exemple : ㄋㄧˇ = nǐ (tu). ㄋ est la consonne (n), ㄧ est la voyelle (i), et ˇ est la marque du ton 3.",
         },
         {
           type: "text",
@@ -223,7 +223,7 @@ export const unit31: CourseUnit = {
         {
           type: "warning",
           content:
-            "Attention : en zhuyin, le ton 1 n'a PAS de marque, contrairement au pinyin où on écrit le macron (ˉ). Si tu vois ㄇㄚ sans marque de ton, c'est mā (ton 1), pas un ton neutre.",
+            "Attention : en zhuyin, le ton 1 n'a pas de marque, contrairement au pinyin où on écrit le macron (ˉ). Si tu vois ㄇㄚ sans marque de ton, c'est mā (ton 1), pas un ton neutre.",
         },
         {
           type: "example",
@@ -239,7 +239,7 @@ export const unit31: CourseUnit = {
           romanization: "xièxie",
           translation: "Merci",
           content:
-            "ㄒ(x) + ㄧ(i) + ㄝ(e) + ˋ(ton 4) = xiè. ˙(ton léger) + ㄒ(x) + ㄧ(i) + ㄝ(e) = xie (neutre). Le point du ton léger se place AVANT la syllabe.",
+            "ㄒ(x) + ㄧ(i) + ㄝ(e) + ˋ(ton 4) = xiè. ˙(ton léger) + ㄒ(x) + ㄧ(i) + ㄝ(e) = xie (neutre). Le point du ton léger se place **avant** la syllabe.",
         },
         {
           type: "example",
@@ -252,7 +252,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Le zhuyin s'écrit VERTICALEMENT à côté des caractères chinois. Dans un texte annoté, les symboles zhuyin apparaissent en colonne à droite de chaque caractère. C'est pourquoi on parle de « lecture verticale » du zhuyin. L'ordre de lecture est : de haut en bas, consonne en haut, médiane/voyelle au milieu, ton en bas (ou à droite).",
+            "Le zhuyin s'écrit verticalement à côté des caractères chinois. Dans un texte annoté, les symboles zhuyin apparaissent en colonne à droite de chaque caractère. C'est pourquoi on parle de « lecture verticale » du zhuyin. L'ordre de lecture est : de haut en bas, consonne en haut, médiane/voyelle au milieu, ton en bas (ou à droite).",
         },
         {
           type: "example",
@@ -292,7 +292,7 @@ export const unit31: CourseUnit = {
           type: "example",
           native: "Pour taper 你 (nǐ) : S(ㄋ) → U(ㄧ) → 3(ˇ ton 3) → Espace → sélectionner 你",
           romanization: "nǐ",
-          translation: "tu/toi",
+          translation: "tu, toi",
           content:
             "S = ㄋ (n), U = ㄧ (i), 3 = ˇ (ton 3). Puis Espace pour valider la syllabe et choisir le caractère.",
         },
@@ -304,7 +304,7 @@ export const unit31: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce d'immersion : change le clavier de ton téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taïwanais tapent en zhuyin à une vitesse incroyable — ils ont commencé à 6 ans. Tu peux aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour t'entraîner sans changer ton clavier principal.",
+            "Change le clavier de ton téléphone en zhuyin pendant une semaine. Au début ce sera lent et frustrant, mais c'est la meilleure façon d'apprendre. Les Taïwanais tapent très vite en zhuyin : ils ont commencé à 6 ans. Tu peux aussi essayer l'application « Bopomofo Learning » ou « Zhuyin Keyboard Practice » pour t'entraîner sans changer ton clavier principal.",
         },
         {
           type: "text",
@@ -360,7 +360,7 @@ export const unit31: CourseUnit = {
   },
 
   keyPoints: [
-    "À Taïwan, le zhuyin (注音/ㄅㄆㄇㄈ) est le système phonétique officiel — pas le pinyin. Claviers, livres, dictionnaires : tout est en zhuyin.",
+    "À Taïwan, le zhuyin (注音/ㄅㄆㄇㄈ) est le système phonétique officiel, pas le pinyin. Claviers, livres, dictionnaires : tout est en zhuyin.",
     "Le zhuyin comprend 37 symboles : 21 consonnes et 16 voyelles. Chaque symbole = un son unique du mandarin, sans ambiguïté avec les sons français.",
     "Composition d'une syllabe : consonne + médiane/voyelle + marque de ton. Ton 1 = pas de marque, ton 2 = ˊ, ton 3 = ˇ, ton 4 = ˋ, ton léger = ˙ (devant la syllabe).",
     "Le zhuyin s'écrit verticalement à droite des caractères dans les textes annotés. L'ordre est : consonne en haut, voyelle en dessous, ton à droite ou en bas.",

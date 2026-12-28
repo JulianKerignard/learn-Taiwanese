@@ -7,7 +7,7 @@ export const unit54: CourseUnit = {
   titleNative: "旅行與假期",
   chapter: 4,
   description:
-    "Planifier un voyage, réserver un hôtel et se déplacer à Taïwan. Apprends à utiliser 先...再... pour séquencer des actions, 從A到B pour exprimer un trajet, et découvre les incontournables du voyage à Taïwan : la haute vitesse ferroviaire, les plages de Kenting et le lac du Soleil et de la Lune.",
+    "Préparer un voyage, réserver un hôtel et se déplacer à Taïwan, avec 先...再... pour l'ordre des actions et 從A到B pour un trajet. Le TGV, les plages de Kenting et le lac du Soleil et de la Lune.",
   icon: "旅",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit54: CourseUnit = {
         {
           type: "text",
           content:
-            "Voyager à Taïwan est une expérience incroyable, mais encore faut-il connaître les mots essentiels ! Le vocabulaire du voyage couvre la préparation (護照, 簽證, 機票, 行李), l'hébergement (飯店, 旅館, 訂房, 退房) et les activités sur place (景點, 導遊, 紀念品). La plupart de ces mots sont des composés logiques dont le sens se devine en analysant chaque caractère.",
+            "Le vocabulaire du voyage couvre la préparation (護照, 簽證, 機票, 行李), l'hébergement (飯店, 旅館, 訂房, 退房) et les activités sur place (景點, 導遊, 紀念品). La plupart de ces mots sont des composés logiques dont le sens se devine en analysant chaque caractère.",
         },
         {
           type: "example",
@@ -70,13 +70,13 @@ export const unit54: CourseUnit = {
       ],
     },
     {
-      title: "先...再... / 從A到B / 多久",
+      title: "先...再..., 從A到B, 多久",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "先...再... (xiān...zài...) signifie « d'abord... ensuite... ». Cette structure permet de séquencer deux actions dans le temps. Le sujet apparaît avant 先, et les deux verbes s'enchaînent logiquement. C'est indispensable pour décrire un itinéraire ou planifier des étapes.",
+            "先...再... (xiān...zài...) signifie « d'abord... ensuite... ». Cette structure permet de séquencer deux actions dans le temps. Le sujet apparaît avant 先, et les deux verbes s'enchaînent logiquement. Elle sert à décrire un itinéraire ou à planifier des étapes.",
         },
         {
           type: "example",
@@ -140,7 +140,7 @@ export const unit54: CourseUnit = {
         {
           type: "comparison",
           content:
-            "先...再... vs 從...到... : 先去花蓮，再去台東 décrit un ORDRE d'actions (d'abord Hualien, puis Taitung). 從花蓮到台東 décrit un TRAJET spatial (de Hualien à Taitung). Les deux peuvent se combiner : 先從台北到花蓮，再從花蓮到台東。",
+            "先...再... vs 從...到... : 先去花蓮，再去台東 décrit un ordre d'actions (d'abord Hualien, puis Taitung). 從花蓮到台東 décrit un trajet spatial (de Hualien à Taitung). Les deux peuvent se combiner : 先從台北到花蓮，再從花蓮到台東。",
         },
       ],
     },
@@ -151,7 +151,7 @@ export const unit54: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est une île compacte (environ 36 000 km²) mais incroyablement diverse. Grâce à un réseau de transport moderne et efficace, il est facile de voyager d'un bout à l'autre en quelques heures. Le joyau du système est le 高鐵 (gāotiě), le train à grande vitesse qui relie Taipei à Kaohsiung (左營) en seulement 1h30, à plus de 300 km/h.",
+            "Taïwan est une île compacte (environ 36 000 km²), mais très diverse. Grâce à un réseau de transport moderne et efficace, il est facile de voyager d'un bout à l'autre en quelques heures. Le plus rapide est le 高鐵 (gāotiě), le train à grande vitesse qui relie Taipei à Kaohsiung (左營) en seulement 1h30, à plus de 300 km/h.",
         },
         {
           type: "example",
@@ -182,12 +182,12 @@ export const unit54: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour se déplacer à Taïwan, on utilise le 捷運 (jiéyùn, MRT/métro) dans les grandes villes, le 公車 (gōngchē, bus), le 火車 (huǒchē, train régional), le 高鐵 (gāotiě, TGV) pour les longues distances, et le 機車 (jīchē, scooter) — le moyen de transport le plus emblématique de l'île ! La carte 悠遊卡 (Yōuyóukǎ, EasyCard) est indispensable : elle fonctionne dans les transports, les magasins et même certains restaurants.",
+            "Pour se déplacer à Taïwan, on utilise le 捷運 (jiéyùn, MRT/métro) dans les grandes villes, le 公車 (gōngchē, bus), le 火車 (huǒchē, train régional), le 高鐵 (gāotiě, TGV) pour les longues distances, et le 機車 (jīchē, scooter), que presque tout le monde conduit. La carte 悠遊卡 (Yōuyóukǎ, EasyCard) fonctionne dans les transports, les magasins et même certains restaurants.",
         },
         {
           type: "tip",
           content:
-            "Si tu voyages en train régional (火車), pense à réserver à l'avance pour les trajets populaires comme Taipei-Hualien, surtout pendant les vacances. Le site de la Taiwan Railways (台鐵, Táitiě) permet de réserver en ligne. Pour le 高鐵, tu peux acheter des billets en promotion (早鳥票, zǎoniǎo piào, billets early bird) avec jusqu'à 35% de réduction !",
+            "Si tu voyages en train régional (火車), pense à réserver à l'avance pour les trajets populaires comme Taipei-Hualien, surtout pendant les vacances. Le site de la Taiwan Railways (台鐵, Táitiě) permet de réserver en ligne. Pour le 高鐵, tu peux acheter des billets en promotion (早鳥票, zǎoniǎo piào, billets early bird) avec jusqu'à 35% de réduction.",
         },
       ],
     },
@@ -248,7 +248,7 @@ export const unit54: CourseUnit = {
         native: "好，我也要買一些紀念品回來送朋友。出發吧！",
         romanization: "hǎo, wǒ yě yào mǎi yìxiē jìniànpǐn huílái sòng péngyou. chūfā ba!",
         french: "D'accord, je veux aussi acheter des souvenirs à ramener pour les offrir aux amis. En route !",
-        note: "紀念品 = souvenirs. 回來 = revenir/ramener. 出發 = partir.",
+        note: "紀念品 = souvenirs. 回來 = revenir, ramener. 出發 = partir.",
       },
     ],
   },
@@ -257,8 +257,8 @@ export const unit54: CourseUnit = {
     "先...再... pour séquencer deux actions : 先訂房，再買機票 (d'abord réserver, puis acheter les billets).",
     "從A到B pour exprimer un trajet : 從台北到花蓮 (de Taipei à Hualien).",
     "要多久 pour demander une durée : 從這裡到那裡要多久？(d'ici à là-bas, combien de temps ?).",
-    "訂房 = réserver une chambre, 退房 = quitter la chambre (check-out).",
-    "Le 高鐵 (TGV taïwanais) relie Taipei à Kaohsiung en 1h30. La 悠遊卡 (EasyCard) est indispensable pour les transports.",
+    "訂房 = réserver une chambre, 退房 = rendre la chambre.",
+    "Le 高鐵 (TGV taïwanais) relie Taipei à Kaohsiung en 1h30. La 悠遊卡 (EasyCard) sert dans tous les transports.",
   ],
 
   vocabulary: [
@@ -338,12 +338,12 @@ export const unit54: CourseUnit = {
       term: "退房",
       romanization: "tuìfáng",
       reading: "ㄊㄨㄟˋ ㄈㄤˊ",
-      french: "Quitter la chambre (check-out)",
+      french: "Rendre la chambre",
       english: "To check out",
       example: {
         sentence: "請問幾點退房？",
         romanization: "qǐngwèn jǐ diǎn tuìfáng?",
-        translation: "Excusez-moi, à quelle heure est le check-out ?",
+        translation: "Excusez-moi, à quelle heure faut-il rendre la chambre ?",
       },
     },
     {

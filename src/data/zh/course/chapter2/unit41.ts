@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit41: CourseUnit = {
   id: "unit-41",
   number: 41,
-  title: "Les expressions réflexes du quotidien",
+  title: "Répondre, réagir, gagner du temps",
   titleNative: "日常反射表達",
   chapter: 2,
   description:
-    "Les phrases que tu diras et entendras 50 fois par jour à Taïwan. Répondre, réagir, gagner du temps et survivre en tant que débutant — tout est là.",
+    "Les phrases que tu diras et entendras 50 fois par jour à Taïwan, y compris quand tu ne comprends pas.",
   icon: "說",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces huit expressions sont les réponses automatiques que tu entendras dans CHAQUE conversation à Taïwan. Sans elles, tu ne peux pas participer à un échange, même basique. Le mandarin taïwanais est rempli de ces petites réponses qui montrent que tu écoutes et que tu suis.",
+            "Ces huit expressions sont les réponses automatiques que tu entendras dans chaque conversation à Taïwan. Sans elles, tu ne peux pas participer à un échange, même basique. Le mandarin taïwanais est rempli de ces petites réponses qui montrent que tu écoutes et que tu suis.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit41: CourseUnit = {
           romanization: "hǎo de",
           translation: "D'accord, OK",
           content:
-            "LA réponse universelle. Quand quelqu'un te demande quelque chose, quand le serveur confirme ta commande, quand ton prof te donne une instruction. 好的 passe partout. Plus poli que 好 tout seul.",
+            "La réponse universelle. Quand quelqu'un te demande quelque chose, quand le serveur confirme ta commande, quand ton prof te donne une instruction. 好的 passe partout. Plus poli que 好 tout seul.",
         },
         {
           type: "example",
@@ -40,9 +40,9 @@ export const unit41: CourseUnit = {
           type: "example",
           native: "真的嗎？",
           romanization: "zhēn de ma?",
-          translation: "C'est vrai ?! / Sérieux ?",
+          translation: "C'est vrai ? Sérieux ?",
           content:
-            "Exprime la surprise. Quelqu'un t'annonce une nouvelle → 真的嗎？ Attention à l'intonation : montante = surprise sincère, plate = doute poli. Les Taïwanais l'utilisent même quand ils ne sont pas vraiment surpris — c'est une façon de montrer de l'intérêt.",
+            "Exprime la surprise. Quelqu'un t'annonce une nouvelle → 真的嗎？ Attention à l'intonation : montante = surprise sincère, plate = doute poli. Les Taïwanais l'utilisent même quand ils ne sont pas vraiment surpris. C'est une façon de montrer de l'intérêt.",
         },
         {
           type: "example",
@@ -64,7 +64,7 @@ export const unit41: CourseUnit = {
           type: "example",
           native: "好啊",
           romanization: "hǎo a",
-          translation: "Ouais OK ! / Super !",
+          translation: "Ouais OK ! Super !",
           content:
             "Version enthousiaste de 好. « On va au marché de nuit ? » → 好啊！ La particule 啊 ajoute de l'énergie et de l'enthousiasme. Sans 啊, 好 tout seul peut sonner indifférent.",
         },
@@ -72,7 +72,7 @@ export const unit41: CourseUnit = {
           type: "example",
           native: "不用",
           romanization: "bú yòng",
-          translation: "Pas besoin / Non merci",
+          translation: "Pas besoin, non merci",
           content:
             "Plus poli que 不要 (je ne veux pas). Quand le vendeur te propose un sac plastique → 不用，謝謝. Quand quelqu'un veut te rendre un service dont tu n'as pas besoin → 不用不用. Littéralement « pas besoin d'utiliser ».",
         },
@@ -82,7 +82,7 @@ export const unit41: CourseUnit = {
           romanization: "wǒ zhīdào le",
           translation: "J'ai compris, OK",
           content:
-            "L'accusé de réception. Quelqu'un te donne une information ou une instruction → 我知道了. Le 了 est crucial : sans lui, 我知道 signifie « je sais (déjà) », ce qui peut sonner arrogant. Avec 了, ça signifie « j'ai compris (maintenant) ».",
+            "L'accusé de réception. Quelqu'un te donne une information ou une instruction → 我知道了. Le 了 compte : sans lui, 我知道 signifie « je sais (déjà) », ce qui peut sonner arrogant. Avec 了, ça signifie « j'ai compris (maintenant) ».",
         },
         {
           type: "tip",
@@ -98,7 +98,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces expressions te permettent de gagner du temps, de rester vague, et de gérer les moments où tu ne sais pas quoi dire. Les Taïwanais les utilisent constamment — elles sont le lubrifiant social de toute conversation.",
+            "Ces expressions te permettent de gagner du temps, de rester vague, et de gérer les moments où tu ne sais pas quoi dire. Les Taïwanais les utilisent constamment.",
         },
         {
           type: "example",
@@ -106,13 +106,13 @@ export const unit41: CourseUnit = {
           romanization: "děng yíxià",
           translation: "Attends un instant",
           content:
-            "Ultra fréquent. Au téléphone, au restaurant, dans la rue. 等 = attendre, 一下 = un instant. Tu l'entendras sous la forme raccourcie 等一下等一下 (attends attends) quand quelqu'un court pour attraper l'ascenseur.",
+            "On l'entend partout : au téléphone, au restaurant, dans la rue. 等 = attendre, 一下 = un instant. Tu l'entendras sous la forme raccourcie 等一下等一下 (attends attends) quand quelqu'un court pour attraper l'ascenseur.",
         },
         {
           type: "example",
           native: "我看看",
           romanization: "wǒ kànkan",
-          translation: "Laisse-moi voir / réfléchir",
+          translation: "Laisse-moi voir, laisse-moi réfléchir",
           content:
             "Quand tu as besoin de temps pour décider. « Tu veux manger quoi ? » → 我看看... La répétition du verbe 看看 rend l'action légère et décontractée. C'est aussi physique : « laisse-moi regarder ça ».",
         },
@@ -122,7 +122,7 @@ export const unit41: CourseUnit = {
           romanization: "chàbùduō",
           translation: "À peu près, presque",
           content:
-            "Les Taïwanais ADORENT ce mot. « Il est quelle heure ? » → 差不多五點 (à peu près 5h). « Tu as fini ? » → 差不多. « C'est bon ? » → 差不多. Ça permet de rester vague sans mentir. Littéralement « il manque pas beaucoup ».",
+            "Les Taïwanais adorent ce mot. « Il est quelle heure ? » → 差不多五點 (à peu près 5h). « Tu as fini ? » → 差不多. « C'est bon ? » → 差不多. Ça permet de rester vague sans mentir. Littéralement « il manque pas beaucoup ».",
         },
         {
           type: "example",
@@ -136,7 +136,7 @@ export const unit41: CourseUnit = {
           type: "example",
           native: "怎麼辦？",
           romanization: "zěnme bàn?",
-          translation: "Comment on fait ? / Qu'est-ce qu'on fait ?",
+          translation: "Comment on fait ? Qu'est-ce qu'on fait ?",
           content:
             "L'expression de la perplexité. Tu es perdu, tu as raté ton bus, tu ne trouves pas tes clés → 怎麼辦？ Les Taïwanais le disent aussi de façon rhétorique, pas forcément en attendant une vraie réponse.",
         },
@@ -154,13 +154,13 @@ export const unit41: CourseUnit = {
           romanization: "mànmàn lái",
           translation: "Prends ton temps",
           content:
-            "Expression TRÈS taïwanaise. Elle reflète la philosophie décontractée de l'île. Un ami stressé → 慢慢來 (relax, prends ton temps). Au restaurant quand tu hésites → 慢慢來. C'est l'anti-stress taïwanais par excellence.",
+            "Expression très taïwanaise. Elle reflète la philosophie décontractée de l'île. Un ami stressé → 慢慢來 (relax, prends ton temps). Au restaurant quand tu hésites → 慢慢來.",
         },
         {
           type: "example",
           native: "隨便",
           romanization: "suíbiàn",
-          translation: "Comme tu veux / n'importe quoi",
+          translation: "Comme tu veux, n'importe quoi",
           content:
             "Quand on te demande ce que tu veux manger → 隨便 (comme tu veux). Attention : ça peut aussi être négatif, comme « n'importe quoi ! » dit avec agacement. Le ton fait toute la différence.",
         },
@@ -172,13 +172,13 @@ export const unit41: CourseUnit = {
       ],
     },
     {
-      title: "Les 30 phrases de survie par catégorie",
+      title: "Trente phrases utiles, par catégorie",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "DEMANDER — Toute question à un inconnu doit commencer par 請問 (qǐngwèn). Ce n'est pas simplement « excusez-moi » — c'est une formule qui signifie littéralement « je demande poliment » et qui indique à ton interlocuteur que tu vas lui poser une question. Sans ce préambule, aborder quelqu'un directement peut sembler brusque. Utilise-la systématiquement.",
+            "**Demander.** Toute question à un inconnu doit commencer par 請問 (qǐngwèn). La formule signifie littéralement « je demande poliment » et indique à ton interlocuteur que tu vas lui poser une question. Sans ce préambule, aborder quelqu'un directement peut sembler brusque. Utilise-la systématiquement.",
         },
         {
           type: "example",
@@ -197,11 +197,11 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "REMERCIER — 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
+            "**Remercier.** 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
         },
         {
           type: "example",
-          content: "Remercier — version formelle",
+          content: "Remercier : version formelle",
           native: "非常感謝您的幫忙！",
           romanization: "Fēicháng gǎnxiè nín de bāngmáng!",
           translation: "Merci infiniment pour votre aide !",
@@ -209,16 +209,16 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "S'EXCUSER — Trois niveaux : 不好意思 (bù hǎo yìsi, gêne légère — le plus courant au quotidien), 對不起 (duìbùqǐ, vraie excuse chargée de culpabilité), 抱歉 (bàoqiàn, excuse formelle pour les contextes professionnels).",
+            "**S'excuser.** Trois niveaux : 不好意思 (bù hǎo yìsi, gêne légère : le plus courant au quotidien), 對不起 (duìbùqǐ, vraie excuse chargée de culpabilité), 抱歉 (bàoqiàn, excuse formelle pour les contextes professionnels).",
         },
         {
           type: "text",
           content:
-            "ACHETER — Au marché : 我要這個 (wǒ yào zhè ge — je veux ceci). Le prix : 多少錢？(duōshǎo qián?). Un sac : 有袋子嗎？(yǒu dàizi ma?). Trop cher : 太貴了 (tài guì le). Négocier : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? — petit rabais ?). Conclure : 好，我要 (hǎo, wǒ yào — ok, je prends).",
+            "**Acheter.** Au marché : 我要這個 (wǒ yào zhè ge, je veux ceci). Le prix : 多少錢？(duōshǎo qián?). Un sac : 有袋子嗎？(yǒu dàizi ma?). Trop cher : 太貴了 (tài guì le). Négocier : 可以便宜一點嗎？(kěyǐ piányi yìdiǎn ma? « petit rabais ? »). Conclure : 好，我要 (hǎo, wǒ yào : ok, je prends).",
         },
         {
           type: "example",
-          content: "Acheter — la transaction complète",
+          content: "Acheter : la transaction complète",
           native: "我要這個。多少錢？",
           romanization: "Wǒ yào zhè ge. Duōshǎo qián?",
           translation: "Je voudrais celui-ci. Combien ça coûte ?",
@@ -226,7 +226,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "SE DÉPLACER — 左邊 (zuǒbiān, gauche), 右邊 (yòubiān, droite), 直走 (zhí zǒu, tout droit). Pour demander : ...在哪裡？Pour un taxi : 我要去... (wǒ yào qù...) suivi de l'adresse. Montre l'adresse sur ton téléphone en dernier recours.",
+            "**Se déplacer.** 左邊 (zuǒbiān, gauche), 右邊 (yòubiān, droite), 直走 (zhí zǒu, tout droit). Pour demander : ...在哪裡？Pour un taxi : 我要去... (wǒ yào qù...) suivi de l'adresse. Montre l'adresse sur ton téléphone en dernier recours.",
         },
         {
           type: "example",
@@ -238,7 +238,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "URGENCE — 救命！(jiùmìng! — Au secours !). 請幫幫我 (qǐng bāng bāng wǒ — aidez-moi). 我需要看醫生 (wǒ xūyào kàn yīshēng — j'ai besoin d'un médecin). 請叫救護車 (qǐng jiào jiùhùchē — appelez une ambulance). Urgence médicale : 119. Police : 110. Ces numéros sont l'INVERSE de ceux de la Chine continentale.",
+            "**Urgence.** 救命！(jiùmìng! « Au secours ! »). 請幫幫我 (qǐng bāng bāng wǒ, aidez-moi). 我需要看醫生 (wǒ xūyào kàn yīshēng, j'ai besoin d'un médecin). 請叫救護車 (qǐng jiào jiùhùchē, appelez une ambulance). Urgence médicale : 119. Police : 110.",
         },
         {
           type: "example",
@@ -250,18 +250,18 @@ export const unit41: CourseUnit = {
         {
           type: "tip",
           content:
-            "La phrase MAGIQUE à Taïwan : 不好意思 (bù hǎo yìsi). Ce n'est pas vraiment une excuse — c'est un passe-partout social. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si tu ne devais retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
+            "La phrase la plus utile à Taïwan : 不好意思 (bù hǎo yìsi). C'est moins une excuse qu'un passe-partout. On l'utilise pour attirer l'attention, pour passer devant quelqu'un, pour demander quelque chose, pour s'excuser d'un retard léger. Les Taïwanais le disent probablement 20 fois par jour. Si tu ne devais retenir qu'une seule expression de toute cette unité, ce serait celle-ci.",
         },
       ],
     },
     {
-      title: "Expressions de survie pour débutant",
+      title: "Quand tu ne comprends pas",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "Tu es débutant en chinois à Taïwan. Tu ne comprends pas la moitié de ce qu'on te dit. Ces expressions sont tes bouées de sauvetage. Apprends-les par cœur AVANT même de maîtriser la grammaire — la survie d'abord.",
+            "Tu es débutant en chinois à Taïwan. Tu ne comprends pas la moitié de ce qu'on te dit. Apprends ces expressions par cœur, avant même la grammaire : elles te tireront d'affaire.",
         },
         {
           type: "example",
@@ -269,7 +269,7 @@ export const unit41: CourseUnit = {
           romanization: "tīng bù dǒng",
           translation: "Je ne comprends pas (en écoutant)",
           content:
-            "L'expression que tu utiliseras le plus au début. 聽 = écouter, 不 = pas, 懂 = comprendre. La structure V + 不 + résultat est fondamentale en chinois : elle exprime l'impossibilité d'atteindre un résultat.",
+            "L'expression que tu utiliseras le plus au début. 聽 = écouter, 不 = pas, 懂 = comprendre. La structure V + 不 + résultat exprime l'impossibilité d'atteindre un résultat.",
         },
         {
           type: "example",
@@ -293,7 +293,7 @@ export const unit41: CourseUnit = {
           romanization: "kěyǐ shuō màn yìdiǎn ma?",
           translation: "Tu peux parler plus lentement ?",
           content:
-            "Essentielle. Les Taïwanais parlent vite. Cette phrase leur signale que tu fais un effort pour comprendre — ils apprécieront et ralentiront. 慢 = lent, 一點 = un peu.",
+            "Les Taïwanais parlent vite. Cette phrase leur signale que tu fais un effort pour comprendre : ils apprécieront et ralentiront. 慢 = lent, 一點 = un peu.",
         },
         {
           type: "example",
@@ -325,7 +325,7 @@ export const unit41: CourseUnit = {
           romanization: "huānyíng guānglín",
           translation: "Bienvenue (dans un magasin)",
           content:
-            "Tu ne la diras pas, mais tu l'ENTENDRAS dans CHAQUE magasin, restaurant et boutique. Les employés la crient à chaque client qui entre. 歡迎 = bienvenue, 光臨 = honorer de sa présence. Ne réponds rien, c'est juste un rituel.",
+            "Tu ne la diras pas, mais tu l'entendras dans chaque magasin, restaurant et boutique. Les employés la crient à chaque client qui entre. 歡迎 = bienvenue, 光臨 = honorer de sa présence. Ne réponds rien, c'est juste un rituel.",
         },
         {
           type: "tip",
@@ -356,7 +356,7 @@ export const unit41: CourseUnit = {
         speaker: "小林",
         native: "象山，很近，差不多三十分鐘就到了。",
         romanization: "Xiàngshān, hěn jìn, chàbùduō sānshí fēnzhōng jiù dào le.",
-        french: "Elephant Mountain, c'est proche, on y est en environ 30 minutes.",
+        french: "La montagne de l'Éléphant, c'est proche, on y est en environ 30 minutes.",
       },
       {
         speaker: "你",
@@ -380,11 +380,11 @@ export const unit41: CourseUnit = {
   },
 
   keyPoints: [
-    "好的 (d'accord) est la réponse universelle neutre. 好啊 (ouais !) est enthousiaste. Utilise 好的 au bureau, 好啊 avec les amis.",
-    "差不多 (à peu près) est omniprésent à Taïwan. Il permet de rester vague sans mentir et reflète la culture de la nuance.",
-    "慢慢來 (prends ton temps) reflète la philosophie décontractée de Taïwan. C'est l'anti-stress par excellence.",
-    "聽不懂 et 可以說慢一點嗎 sont tes deux bouées de sauvetage en tant que débutant. Apprends-les par cœur.",
-    "我知道了 (j'ai compris) vs 我知道 (je sais) : le 了 fait toute la différence entre humilité et arrogance.",
+    "好的 (d'accord) est la réponse neutre, qui convient partout. 好啊 (ouais !) est enthousiaste. Utilise 好的 au bureau, 好啊 avec les amis.",
+    "差不多 (à peu près) s'entend partout à Taïwan. Il permet de rester vague sans mentir.",
+    "慢慢來 (prends ton temps) met l'autre à l'aise : rien ne presse.",
+    "Quand tu ne comprends pas : 聽不懂 et 可以說慢一點嗎. Apprends-les par cœur.",
+    "我知道了 (j'ai compris) vs 我知道 (je sais) : sans le 了, la réponse peut sembler arrogante.",
   ],
 
   vocabulary: [
@@ -416,7 +416,7 @@ export const unit41: CourseUnit = {
       term: "真的嗎",
       romanization: "zhēn de ma",
       reading: "ㄓㄣ ㄉㄜ˙ ㄇㄚ",
-      french: "C'est vrai ?! / Sérieux ?",
+      french: "C'est vrai ? Sérieux ?",
       english: "Really?!",
       example: {
         sentence: "真的嗎？太好了！",
@@ -464,7 +464,7 @@ export const unit41: CourseUnit = {
       term: "不用",
       romanization: "bú yòng",
       reading: "ㄅㄨˊ ㄩㄥˋ",
-      french: "Pas besoin / Non merci",
+      french: "Pas besoin, non merci",
       english: "No need",
       example: {
         sentence: "不用了，謝謝。",
@@ -657,9 +657,9 @@ export const unit41: CourseUnit = {
       question:
         "Quelle est la différence entre 我知道 et 我知道了 ?",
       correctAnswer:
-        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) — le 了 marque le changement",
+        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) : le 了 marque le changement",
       options: [
-        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) — le 了 marque le changement",
+        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) : le 了 marque le changement",
         "Ils sont identiques et interchangeables",
         "我知道了 est plus familier",
         "我知道 est pour le passé, 我知道了 pour le futur",
@@ -714,9 +714,9 @@ export const unit41: CourseUnit = {
       id: "unit-41-ex8",
       type: "comprehension",
       question: "Tu entends 歡迎光臨 en entrant dans un magasin. Que dois-tu répondre ?",
-      correctAnswer: "Rien — c'est un rituel automatique, pas une question",
+      correctAnswer: "Rien : c'est un rituel automatique, pas une question",
       options: [
-        "Rien — c'est un rituel automatique, pas une question",
+        "Rien : c'est un rituel automatique, pas une question",
         "謝謝",
         "你好",
         "好的",
@@ -750,9 +750,9 @@ export const unit41: CourseUnit = {
       id: "unit-41-ex11",
       type: "comprehension",
       question: "Ton ami te dit une information que tu trouves incroyable. Quelle est ta réaction naturelle ?",
-      correctAnswer: "真的嗎？(C'est vrai ?! / Sérieux ?)",
+      correctAnswer: "真的嗎？(C'est vrai ? Sérieux ?)",
       options: [
-        "真的嗎？(C'est vrai ?! / Sérieux ?)",
+        "真的嗎？(C'est vrai ? Sérieux ?)",
         "好的 (d'accord)",
         "沒問題 (pas de problème)",
         "算了 (laisse tomber)",

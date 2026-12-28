@@ -82,7 +82,7 @@ export const gradedTexts: GradedText[] = [
       { term: "這裡", romanization: "zhèlǐ", reading: "ㄓㄜˋ ㄌㄧˇ", french: "ici", isNew: true },
     ],
     culturalNote:
-      "Le 捷運 (jiéyùn) est le nom taïwanais du métro, aussi appelé MRT. C'est l'un des systèmes de transport les plus propres et efficaces au monde.",
+      "Le 捷運 (jiéyùn) est le nom taïwanais du métro, aussi appelé MRT. Il est propre et efficace.",
   },
 
   // ──────────────── Niveau 2 ────────────────
@@ -145,7 +145,7 @@ export const gradedTexts: GradedText[] = [
       { term: "開心", romanization: "kāixīn", reading: "ㄎㄞ ㄒㄧㄣ", french: "content, joyeux", isNew: true },
     ],
     culturalNote:
-      "Les 夜市 (yèshì) sont une institution à Taïwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique incontournable.",
+      "Les 夜市 (yèshì) font partie de la vie à Taïwan. Shilin (士林) est le plus grand marché de nuit de Taipei. On y trouve de la nourriture de rue, des jeux et des vêtements. Le 臭豆腐 (tofu puant) est un classique.",
   },
   {
     id: "take-mrt",
@@ -339,7 +339,7 @@ export const gradedTexts: GradedText[] = [
       { term: "友善", romanization: "yǒushàn", reading: "ㄧㄡˇ ㄕㄢˋ", french: "amical, bienveillant", isNew: true },
     ],
     culturalNote:
-      "Les 語言交換 (yǔyán jiāohuàn, échanges linguistiques) sont très populaires à Taïwan. Des apps comme HelloTalk ou des groupes Meetup permettent de trouver des partenaires. 九份 (Jiǔfèn) est un village de montagne célèbre qui aurait inspiré le film « Le Voyage de Chihiro » de Miyazaki.",
+      "Les 語言交換 (yǔyán jiāohuàn, échanges linguistiques) sont très populaires à Taïwan. Des applis comme HelloTalk ou des groupes Meetup permettent de trouver des partenaires. 九份 (Jiǔfèn) est un village de montagne célèbre qui aurait inspiré le film « Le Voyage de Chihiro » de Miyazaki.",
   },
 
   // ──────────────── Nouveaux textes ────────────────
@@ -389,7 +389,7 @@ export const gradedTexts: GradedText[] = [
       { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ㄇㄜ˙", french: "quoi, que", isNew: true },
     ],
     culturalNote:
-      "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), soit la plus forte densité au monde. Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
+      "Taïwan compte plus de 13 000 便利商店 (biànlì shāngdiàn), une densité parmi les plus fortes au monde. Les deux chaînes principales sont 7-Eleven (統一超商) et FamilyMart (全家). On peut y payer ses factures, récupérer des colis, imprimer des documents et même y manger sur place.",
   },
 
   // Niveau 2 — Plans du week-end
@@ -571,6 +571,6 @@ export const gradedTexts: GradedText[] = [
       { term: "烤肉", romanization: "kǎoròu", reading: "ㄎㄠˇ ㄖㄡˋ", french: "barbecue, viande grillée", isNew: true },
     ],
     culturalNote:
-      "Le barbecue de la fête de la mi-automne (中秋烤肉) est une tradition typiquement taïwanaise qui date des années 1980, popularisée par une publicité pour de la sauce barbecue. Aujourd'hui, presque toutes les familles, entreprises et groupes d'amis font un barbecue en plein air pendant le 中秋節. C'est une occasion de se retrouver, bien plus que de contempler la lune.",
+      "Le barbecue de la fête de la mi-automne (中秋烤肉) est une tradition typiquement taïwanaise qui date des années 1980, popularisée par une publicité pour de la sauce barbecue. Aujourd'hui, presque toutes les familles, entreprises et groupes d'amis font un barbecue en plein air pendant le 中秋節. On y vient pour se retrouver, plus que pour regarder la lune.",
   },
 ];

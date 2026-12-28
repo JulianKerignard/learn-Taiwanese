@@ -7,7 +7,7 @@ export const unit74: CourseUnit = {
   titleNative: "介詞",
   chapter: 3,
   description:
-    "Maîtrise les prépositions chinoises : 從...到 (de...à), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (à/pour), 為 (pour), 替 (à la place de). Les prépositions se placent toujours AVANT le verbe en chinois.",
+    "從...到 (de...à), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (à, pour), 為 (pour), 替 (à la place de). En chinois, la préposition se place toujours avant le verbe.",
   icon: "從",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit74: CourseUnit = {
         {
           type: "text",
           content:
-            "從 signifie « de/depuis » et 到 signifie « à/jusqu'à ». Ensemble, ils forment une structure très courante pour exprimer un trajet dans l'espace ou le temps. En chinois, les prépositions se placent AVANT le verbe, pas après.",
+            "從 signifie « de/depuis » et 到 signifie « à/jusqu'à ». Ensemble, ils forment une structure très courante pour exprimer un trajet dans l'espace ou le temps. En chinois, les prépositions se placent **avant** le verbe, pas après.",
         },
         {
           type: "example",
@@ -61,7 +61,7 @@ export const unit74: CourseUnit = {
         {
           type: "text",
           content:
-            "Quatre prépositions essentielles pour décrire les relations et les directions. Chacune a un usage bien précis qui ne correspond pas toujours à une seule préposition française.",
+            "Quatre prépositions pour décrire les relations et les directions. Chacune a un usage bien précis qui ne correspond pas toujours à une seule préposition française.",
         },
         {
           type: "example",
@@ -75,7 +75,7 @@ export const unit74: CourseUnit = {
           type: "example",
           native: "對他說",
           romanization: "duì tā shuō",
-          translation: "dire à/envers lui",
+          translation: "lui dire",
           content:
             "對 = envers, à (direction d'une action). 對 + personne + verbe. 老師對學生說... (Le prof dit aux élèves...)",
         },
@@ -115,9 +115,9 @@ export const unit74: CourseUnit = {
           type: "example",
           native: "給你看",
           romanization: "gěi nǐ kàn",
-          translation: "montrer à toi / te montrer",
+          translation: "te montrer",
           content:
-            "給 = à/pour (bénéficiaire direct). 給 + personne + verbe. 我給你買了禮物。 (Je t'ai acheté un cadeau.) L'action va VERS la personne.",
+            "給 = à/pour (bénéficiaire direct). 給 + personne + verbe. 我給你買了禮物。 (Je t'ai acheté un cadeau.) L'action va vers la personne.",
         },
         {
           type: "example",
@@ -138,7 +138,7 @@ export const unit74: CourseUnit = {
         {
           type: "comparison",
           content:
-            "給 = le bénéficiaire reçoit directement. 為 = c'est dans son intérêt. 替 = on agit à sa place. 我給你倒茶 (je te verse du thé — tu le reçois). 我為你擔心 (je m'inquiète pour toi — dans ton intérêt). 我替你回答 (je réponds à ta place — substitution).",
+            "給 = le bénéficiaire reçoit directement. 為 = c'est dans son intérêt. 替 = on agit à sa place. 我給你倒茶 (je te verse du thé, tu le reçois). 我為你擔心 (je m'inquiète pour toi, dans ton intérêt). 我替你回答 (je réponds à ta place, substitution).",
         },
         {
           type: "tip",
@@ -174,7 +174,7 @@ export const unit74: CourseUnit = {
         speaker: "Amie",
         native: "我那天要上班。我替你買票吧。",
         romanization: "wǒ nà tiān yào shàngbān. wǒ tì nǐ mǎi piào ba.",
-        french: "Ce jour-la je travaille. Je t'achète les billets.",
+        french: "Ce jour-là je travaille. Je t'achète les billets.",
       },
       {
         speaker: "Julian",
@@ -192,10 +192,10 @@ export const unit74: CourseUnit = {
   },
 
   keyPoints: [
-    "從...到 exprime un trajet dans l'espace (從台北到高雄) ou le temps (從早到晚)",
-    "跟 (avec, oral taïwanais), 對 (envers), 往 (direction physique), 離 (distance)",
-    "給 (bénéficiaire direct), 為 (dans l'intérêt de), 替 (à la place de) — trois nuances de « pour »",
-    "Les prépositions se placent TOUJOURS avant le verbe en chinois, jamais après",
+    "從...到 exprime un trajet dans l'espace (從台北到高雄) ou le temps (從早到晚).",
+    "跟 (avec, oral taïwanais), 對 (envers), 往 (direction physique), 離 (distance).",
+    "給 (bénéficiaire direct), 為 (dans l'intérêt de), 替 (à la place de) : trois nuances de « pour ».",
+    "Les prépositions se placent toujours avant le verbe en chinois, jamais après.",
   ],
 
   vocabulary: [
@@ -446,16 +446,16 @@ export const unit74: CourseUnit = {
       options: ["對", "給", "跟", "替"],
       optionsHint: ["duì", "gěi", "gēn", "tì"],
       optionsReading: ["ㄉㄨㄟˋ", "ㄍㄟˇ", "ㄍㄣ", "ㄊㄧˋ"],
-      hint: "Dire envers/à quelqu'un = direction de la parole.",
+      hint: "Dire à quelqu'un = direction de la parole.",
     },
     {
       id: "unit-74-ex7",
       type: "comprehension",
       question: "Où se place la préposition dans une phrase chinoise ?",
-      correctAnswer: "AVANT le verbe — les prépositions précèdent toujours le verbe en chinois",
+      correctAnswer: "Avant le verbe : en chinois, la préposition le précède toujours",
       options: [
-        "AVANT le verbe — les prépositions précèdent toujours le verbe en chinois",
-        "APRÈS le verbe — comme en français",
+        "Avant le verbe : en chinois, la préposition le précède toujours",
+        "Après le verbe, comme en français",
         "Au début de la phrase uniquement",
         "À la fin de la phrase",
       ],

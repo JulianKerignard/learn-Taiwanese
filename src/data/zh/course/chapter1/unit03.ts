@@ -3,22 +3,22 @@ import type { CourseUnit } from "@/types/course";
 export const unit03: CourseUnit = {
   id: "unit-03",
   number: 3,
-  title: "Les tons : sandhi et paires de tons",
+  title: "Enchaîner les tons",
   titleNative: "聲調——變調與聲調組合",
   chapter: 1,
   description:
-    "Pratique intensive des tone pairs et des règles de sandhi tonal. En mandarin, les tons isolés sont faciles — le vrai défi, c'est de les enchaîner.",
+    "Les paires de tons et le sandhi, c'est-à-dire les tons qui changent selon leur voisin. Un ton seul est facile : c'est l'enchaînement qui demande de l'entraînement.",
   icon: "變",
 
   sections: [
     {
-      title: "Les 20 combinaisons de tone pairs",
+      title: "Les 20 combinaisons de deux tons",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "En mandarin, la plupart des mots ont deux syllabes ou plus. Prononcer un ton isolé est relativement simple, mais les enchaîner dans un mot de deux syllabes change la donne. Ta bouche et ta gorge doivent passer d'une hauteur à une autre de manière fluide. C'est pourquoi les « tone pairs » (combinaisons de deux tons) sont l'unité fondamentale de la pratique des tons.",
+            "En mandarin, la plupart des mots ont deux syllabes ou plus. Prononcer un ton isolé est relativement simple, mais les enchaîner dans un mot de deux syllabes change la donne. Ta bouche et ta gorge doivent passer d'une hauteur à une autre de manière fluide. C'est pourquoi on travaille les tons par paires, des combinaisons de deux tons.",
         },
         {
           type: "text",
@@ -28,13 +28,13 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton 1 + Ton 1 : La voix reste haute et plate sur les deux syllabes. C'est la combinaison la plus facile — deux notes identiques.",
+            "Ton 1 + Ton 1 : La voix reste haute et plate sur les deux syllabes. C'est la combinaison la plus facile, deux notes identiques.",
         },
         {
           type: "example",
           native: "今天 / 飛機 / 星期",
           romanization: "jīntiān / fēijī / xīngqī",
-          translation: "aujourd'hui / avion / semaine",
+          translation: "aujourd'hui, avion, semaine",
           content: "Ton 1+1 : deux notes hautes et plates enchaînées.",
         },
         {
@@ -46,7 +46,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "中國 / 咖啡 / 生活",
           romanization: "zhōngguó / kāfēi / shēnghuó",
-          translation: "Chine / café / vie",
+          translation: "Chine, café, vie",
           content: "Ton 1+2 : haut plat puis montée.",
         },
         {
@@ -58,7 +58,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "工廠 / 開始 / 香港",
           romanization: "gōngchǎng / kāishǐ / xiānggǎng",
-          translation: "usine / commencer / Hong Kong",
+          translation: "usine, commencer, Hong Kong",
           content: "Ton 1+3 : haut plat puis descente-remontée.",
         },
         {
@@ -70,7 +70,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "天氣 / 工作 / 開會",
           romanization: "tiānqì / gōngzuò / kāihuì",
-          translation: "météo / travail / réunion",
+          translation: "météo, travail, réunion",
           content: "Ton 1+4 : haut plat puis chute nette.",
         },
         {
@@ -82,7 +82,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "台灣 / 明天 / 國家",
           romanization: "táiwān / míngtiān / guójiā",
-          translation: "Taïwan / demain / pays",
+          translation: "Taïwan, demain, pays",
           content: "Ton 2+1 : montée puis haut plat.",
         },
         {
@@ -94,7 +94,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "人民 / 時間 / 銀行",
           romanization: "rénmín / shíjiān / yínháng",
-          translation: "peuple / temps / banque",
+          translation: "peuple, temps, banque",
           content: "Ton 2+2 : deux montées successives.",
         },
         {
@@ -106,7 +106,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "蘋果 / 遊泳 / 男友",
           romanization: "píngguǒ / yóuyǒng / nányǒu",
-          translation: "pomme / nager / petit ami",
+          translation: "pomme, nager, petit ami",
           content: "Ton 2+3 : montée puis descente-remontée.",
         },
         {
@@ -118,43 +118,43 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "學校 / 牛肉 / 足夠",
           romanization: "xuéxiào / niúròu / zúgòu",
-          translation: "école / bœuf / suffisant",
+          translation: "école, bœuf, suffisant",
           content: "Ton 2+4 : montée puis chute.",
         },
         {
           type: "text",
           content:
-            "Ton 3 + Ton 1 : Attention, le ton 3 ici est un « half third » — la voix descend mais ne remonte pas vraiment avant d'enchaîner sur la note haute du ton 1. C'est la prononciation naturelle à Taïwan.",
+            "Ton 3 + Ton 1 : Le ton 3 est ici un demi-troisième ton. La voix descend mais ne remonte pas vraiment avant d'enchaîner sur la note haute du ton 1. C'est la prononciation naturelle à Taïwan.",
         },
         {
           type: "example",
           native: "北京 / 手機 / 美金",
           romanization: "běijīng / shǒujī / měijīn",
-          translation: "Pékin / téléphone / dollar US",
+          translation: "Pékin, téléphone, dollar US",
           content: "Ton 3+1 : demi-troisième ton puis haut plat.",
         },
         {
           type: "text",
           content:
-            "Ton 3 + Ton 2 : Même principe — le ton 3 est tronqué (half third), puis la voix monte.",
+            "Ton 3 + Ton 2 : Même principe. Le ton 3 est tronqué (demi-troisième ton), puis la voix monte.",
         },
         {
           type: "example",
           native: "法國 / 旅行 / 語言",
           romanization: "fǎguó / lǚxíng / yǔyán",
-          translation: "France / voyage / langue",
+          translation: "France, voyage, langue",
           content: "Ton 3+2 : demi-troisième ton puis montée.",
         },
         {
           type: "text",
           content:
-            "Ton 3 + Ton 3 : C'est la fameuse règle du sandhi ! Le premier ton 3 se prononce ton 2. On traite cette combinaison en détail dans la section suivante.",
+            "Ton 3 + Ton 3 : C'est la fameuse règle du sandhi. Le premier ton 3 se prononce ton 2. On traite cette combinaison en détail dans la section suivante.",
         },
         {
           type: "example",
           native: "你好 / 可以 / 洗澡",
           romanization: "nǐhǎo / kěyǐ / xǐzǎo",
-          translation: "bonjour / pouvoir / se doucher",
+          translation: "bonjour, pouvoir, se doucher",
           content:
             "Ton 3+3 (sandhi) : prononcé comme ton 2+3 → ní hǎo, ké yǐ, xí zǎo.",
         },
@@ -167,7 +167,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "請問 / 小姐 / 美麗",
           romanization: "qǐngwèn / xiǎojiě / měilì",
-          translation: "excusez-moi / mademoiselle / beau",
+          translation: "excusez-moi, mademoiselle, beau",
           content: "Ton 3+4 : demi-troisième ton puis chute brusque.",
         },
         {
@@ -179,19 +179,19 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "上班 / 客廳 / 電梯",
           romanization: "shàngbān / kètīng / diàntī",
-          translation: "aller au travail / salon / ascenseur",
+          translation: "aller au travail, salon, ascenseur",
           content: "Ton 4+1 : chute puis haut plat.",
         },
         {
           type: "text",
           content:
-            "Ton 4 + Ton 2 : La voix chute puis monte. C'est comme dire « Non ? » — une négation suivie d'une question.",
+            "Ton 4 + Ton 2 : La voix chute puis monte. C'est comme dire « Non ? » : une négation suivie d'une question.",
         },
         {
           type: "example",
           native: "大學 / 問題 / 地球",
           romanization: "dàxué / wèntí / dìqiú",
-          translation: "université / question / terre (planète)",
+          translation: "université, question, terre (planète)",
           content: "Ton 4+2 : chute puis montée.",
         },
         {
@@ -203,7 +203,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "日本 / 下雨 / 漢語",
           romanization: "rìběn / xiàyǔ / hànyǔ",
-          translation: "Japon / pleuvoir / langue chinoise",
+          translation: "Japon, pleuvoir, langue chinoise",
           content: "Ton 4+3 : chute puis descente-remontée.",
         },
         {
@@ -215,7 +215,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "再見 / 電視 / 記住",
           romanization: "zàijiàn / diànshì / jìzhù",
-          translation: "au revoir / télévision / retenir",
+          translation: "au revoir, télévision, retenir",
           content: "Ton 4+4 : deux chutes successives, son direct et net.",
         },
         {
@@ -232,18 +232,18 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Le sandhi tonal est un phénomène phonétique où un ton change en fonction du ton qui le suit. Ce n'est pas une règle qu'on « décide » d'appliquer — c'est un ajustement naturel que font tous les locuteurs natifs sans y penser. Ton objectif : comprendre les règles pour que ça devienne automatique.",
+            "Le sandhi tonal est un phénomène phonétique où un ton change en fonction du ton qui le suit. Ce n'est pas une règle qu'on « décide » d'appliquer : c'est un ajustement naturel que font tous les locuteurs natifs sans y penser. Ton objectif : comprendre les règles pour que ça devienne automatique.",
         },
         {
           type: "text",
           content:
-            "Règle 1 — Ton 3 + Ton 3 : Le premier ton 3 se prononce ton 2. Pourquoi ? Parce que deux baisses de voix consécutives sont physiquement difficiles et peu naturelles pour les cordes vocales. Le cerveau simplifie automatiquement en transformant la première descente-remontée en simple montée.",
+            "**Règle 1.** Ton 3 + ton 3 : le premier ton 3 se prononce ton 2. Pourquoi ? Parce que deux baisses de voix consécutives sont physiquement difficiles et peu naturelles pour les cordes vocales. Le cerveau simplifie automatiquement en transformant la première descente-remontée en simple montée.",
         },
         {
           type: "example",
           native: "你好",
           romanization: "nǐ hǎo → prononcé ní hǎo",
-          translation: "Bonjour — Le premier ton 3 devient ton 2.",
+          translation: "Bonjour : le premier ton 3 devient ton 2.",
           content: "Le sandhi 3+3 le plus connu. Le pinyin écrit garde nǐ, mais on prononce ní.",
         },
         {
@@ -257,7 +257,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "總統",
           romanization: "zǒng tǒng → prononcé zóng tǒng",
-          translation: "Président — très courant dans les nouvelles à Taïwan.",
+          translation: "Président (un mot courant dans les nouvelles à Taïwan)",
           content: "Le sandhi s'applique de la même façon dans tous les registres.",
         },
         {
@@ -269,20 +269,20 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "我也好",
           romanization: "wǒ yě hǎo → prononcé wó yé hǎo",
-          translation: "Moi aussi ça va — Trois tons 3 : les deux premiers passent en ton 2.",
+          translation: "Moi aussi ça va. Trois tons 3 : les deux premiers passent en ton 2.",
           content:
             "Avec trois tons 3, le découpage est [我也] + [好]. Les deux premiers deviennent ton 2.",
         },
         {
           type: "text",
           content:
-            "Règle 2 — 不 (bù) : Le caractère 不 est normalement au ton 4 (bù). Mais quand il est suivi d'un autre ton 4, il se prononce au ton 2 (bú). La raison est la même : deux chutes consécutives sont difficiles à articuler rapidement.",
+            "**Règle 2.** 不 (bù) : le caractère 不 est normalement au ton 4 (bù). Mais quand il est suivi d'un autre ton 4, il se prononce au ton 2 (bú). La raison est la même : deux chutes consécutives sont difficiles à articuler rapidement.",
         },
         {
           type: "example",
           native: "不是 / 不要 / 不對",
           romanization: "búshì / búyào / búduì",
-          translation: "ne pas être / ne pas vouloir / incorrect",
+          translation: "ne pas être, ne pas vouloir, incorrect",
           content:
             "不 + ton 4 → 不 se prononce au ton 2. Ces trois mots sont parmi les plus fréquents du mandarin.",
         },
@@ -290,14 +290,14 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "不好 / 不能 / 不多",
           romanization: "bùhǎo / bùnéng / bùduō",
-          translation: "pas bon / ne pas pouvoir / pas beaucoup",
+          translation: "pas bon, ne pas pouvoir, pas beaucoup",
           content:
             "不 + tons 1, 2 ou 3 → 不 reste au ton 4 (bù). Pas de changement.",
         },
         {
           type: "text",
           content:
-            "Règle 3 — 一 (yī) : C'est le caractère qui change le plus. Seul ou en comptant (一、二、三), il se prononce yī (ton 1). Devant un ton 4, il se prononce yí (ton 2). Devant un ton 1, 2 ou 3, il se prononce yì (ton 4).",
+            "**Règle 3.** 一 (yī) est le caractère qui change le plus. Seul ou en comptant (一、二、三), il se prononce yī (ton 1). Devant un ton 4, il se prononce yí (ton 2). Devant un ton 1, 2 ou 3, il se prononce yì (ton 4).",
         },
         {
           type: "example",
@@ -310,7 +310,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "一杯 / 一年 / 一起",
           romanization: "yì bēi / yì nián / yì qǐ",
-          translation: "un verre / un an / ensemble",
+          translation: "un verre, un an, ensemble",
           content:
             "一 + ton 1, 2 ou 3 → 一 se prononce au ton 4.",
         },
@@ -335,7 +335,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : les Taïwanais sont extrêmement patients avec les apprenants étrangers et ils devinent beaucoup par le contexte. Si tu dis mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Cependant, certaines confusions de tons créent de vrais malentendus — ou des situations hilarantes.",
+            "Les Taïwanais sont patients avec les apprenants étrangers et devinent beaucoup par le contexte. Si tu dis mǎi (acheter) au lieu de mài (vendre), dans un magasin, le contexte rend l'erreur évidente. Certaines confusions de tons créent pourtant de vrais malentendus, parfois très drôles.",
         },
         {
           type: "example",
@@ -351,30 +351,30 @@ export const unit03: CourseUnit = {
           romanization: "shuìjiào vs shuǐjiǎo",
           translation: "dormir vs raviolis (bouillis)",
           content:
-            "« Tu veux des raviolis ? » ou « Tu veux dormir ? » — La confusion est fréquente chez les débutants et fait rire tout le monde au restaurant.",
+            "« Tu veux des raviolis ? » ou « Tu veux dormir ? » : la confusion est fréquente chez les débutants et fait rire tout le monde au restaurant.",
         },
         {
           type: "example",
           native: "杯子 vs 被子",
           romanization: "bēizi vs bèizi",
-          translation: "verre / tasse vs couverture",
+          translation: "verre (ou tasse), couverture",
           content:
             "Au magasin : « Je cherche une couverture » (被子) au lieu de « Je cherche un verre » (杯子). Le vendeur t'emmène au mauvais rayon.",
         },
         {
           type: "text",
           content:
-            "Le ton 3 taïwanais est souvent un « half third » (半三聲) : la voix descend bas mais ne remonte pas vraiment. C'est une prononciation plus détendue que le ton 3 « complet » enseigné dans les manuels, où la voix fait un V complet (descente puis remontée). À Taïwan, le ton 3 sonne plus comme un ton bas plat. C'est parfaitement correct et c'est même la norme conversationnelle.",
+            "Le ton 3 taïwanais est souvent un demi-troisième ton (半三聲) : la voix descend bas mais ne remonte pas vraiment. C'est une prononciation plus détendue que le ton 3 « complet » enseigné dans les manuels, où la voix fait un V complet (descente puis remontée). À Taïwan, le ton 3 sonne plus comme un ton bas plat. C'est parfaitement correct et c'est même la norme conversationnelle.",
         },
         {
           type: "text",
           content:
-            "Quelques différences de prononciation Taïwan vs Chine continentale qui touchent les tons : à Taïwan, certains mots ont un ton différent de la norme du dictionnaire. Par exemple, 研究 se prononce souvent yánjiū (2+1) à Taïwan au lieu de yánjiū (2+1) — en réalité la différence est surtout sur des mots comme 垃圾 : lèsè à Taïwan vs lājī en Chine continentale. Le mot 和 se prononce souvent hàn à Taïwan au lieu de hé. Ces différences sont mineures mais il est bon de les connaître.",
+            "Quelques différences de prononciation Taïwan vs Chine continentale qui touchent les tons : à Taïwan, certains mots ont un ton différent de la norme du dictionnaire. 垃圾 se dit lèsè à Taïwan et lājī en Chine continentale. Le mot 和 se prononce souvent hàn à Taïwan au lieu de hé. Ces différences sont mineures mais il est bon de les connaître.",
         },
         {
           type: "tip",
           content:
-            "Conseil pratique : regarde des émissions taïwanaises (dramas, variétés) pour t'habituer aux tons taïwanais. Le mandarin de Taïwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les YouTubers taïwanais sont une excellente ressource gratuite pour entraîner ton oreille.",
+            "Regarde des émissions taïwanaises (dramas, variétés) pour t'habituer aux tons taïwanais. Le mandarin de Taïwan est légèrement plus « doux » et « chantant » que celui de Pékin. Les vidéos des YouTubers taïwanais entraînent aussi l'oreille, gratuitement.",
         },
       ],
     },
@@ -385,38 +385,38 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "L'exercice le plus efficace pour les tons est le travail sur les « minimal pairs » : des mots qui ne diffèrent que par le ton. Si tu peux distinguer et produire ces paires, tes tons sont bons.",
+            "L'exercice le plus efficace pour les tons est le travail sur les paires minimales : des mots qui ne diffèrent que par le ton. Si tu peux distinguer et produire ces paires, tes tons sont bons.",
         },
         {
           type: "example",
           native: "買 / 賣",
           romanization: "mǎi / mài",
-          translation: "acheter (ton 3) / vendre (ton 4)",
+          translation: "acheter (ton 3), vendre (ton 4)",
           content: "Minimal pair classique. La seule différence est le ton : 3 vs 4.",
         },
         {
           type: "example",
           native: "湯 / 糖 / 躺 / 燙",
           romanization: "tāng / táng / tǎng / tàng",
-          translation: "soupe / sucre / s'allonger / brûlant",
-          content: "Un quadruplet tonal — le même son avec les 4 tons.",
+          translation: "soupe, sucre, s'allonger, brûlant",
+          content: "Un quadruplet tonal : le même son avec les 4 tons.",
         },
         {
           type: "example",
           native: "書 / 熟 / 鼠 / 樹",
           romanization: "shū / shú / shǔ / shù",
-          translation: "livre / mûr (cuit) / souris / arbre",
+          translation: "livre, mûr (cuit), souris, arbre",
           content: "Autre quadruplet tonal pour s'entraîner.",
         },
         {
           type: "text",
           content:
-            "Méthode d'entraînement : 1) Écoute un mot et identifie le ton de chaque syllabe. 2) Répète le mot en exagérant les tons. 3) Enregistre-toi et compare avec l'original. 4) Pratique les minimal pairs en alternance rapide : mǎi-mài-mǎi-mài.",
+            "Méthode d'entraînement : 1) Écoute un mot et identifie le ton de chaque syllabe. 2) Répète le mot en exagérant les tons. 3) Enregistre-toi et compare avec l'original. 4) Pratique les paires minimales en alternance rapide : mǎi-mài-mǎi-mài.",
         },
         {
           type: "tip",
           content:
-            "Application concrète : quand tu apprends un nouveau mot, ne mémorise JAMAIS le son sans le ton. Le mot et son ton forment un tout indissociable. 明天 n'est pas « ming tian » mais « míngtiān » — le ton fait partie intégrante du mot, comme les lettres d'un mot français.",
+            "Application concrète : quand tu apprends un nouveau mot, ne mémorise jamais le son sans le ton. Le mot et son ton forment un tout indissociable. 明天 n'est pas « ming tian » mais « míngtiān » : le ton fait partie intégrante du mot, comme les lettres d'un mot français.",
         },
       ],
     },
@@ -468,11 +468,11 @@ export const unit03: CourseUnit = {
   },
 
   keyPoints: [
-    "Les tone pairs (combinaisons de deux tons) sont l'unité fondamentale de pratique — travaille-les 2-3 par jour.",
+    "On travaille les tons par paires (deux tons qui se suivent) : deux ou trois paires par jour.",
     "Sandhi 3+3 : le premier ton 3 se prononce ton 2 (你好 → ní hǎo). C'est automatique chez les natifs.",
     "不 (bù) → bú devant un ton 4. 一 (yī) → yí devant un ton 4, yì devant un ton 1/2/3.",
-    "Le ton 3 taïwanais est souvent un « half third » (la voix descend sans remonter), c'est normal et correct.",
-    "Ne mémorise jamais un mot sans son ton — le ton fait partie intégrante du mot comme les lettres en français.",
+    "À Taïwan, le ton 3 est souvent un demi-troisième ton (la voix descend sans remonter) : c'est normal et correct.",
+    "Ne mémorise jamais un mot sans son ton : le ton fait partie du mot, comme les lettres en français.",
   ],
 
   vocabulary: [
@@ -696,22 +696,22 @@ export const unit03: CourseUnit = {
       type: "comprehension",
       question:
         "Comment prononce-t-on 你好 en réalité à cause du sandhi ?",
-      correctAnswer: "ní hǎo — le premier ton 3 (你) devient ton 2",
+      correctAnswer: "ní hǎo : le premier ton 3 (你) devient ton 2",
       options: [
-        "ní hǎo — le premier ton 3 (你) devient ton 2",
-        "nǐ háo — le deuxième ton 3 (好) devient ton 2",
-        "nǐ hǎo — aucun changement",
-        "ní háo — les deux deviennent ton 2",
+        "ní hǎo : le premier ton 3 (你) devient ton 2",
+        "nǐ háo : le deuxième ton 3 (好) devient ton 2",
+        "nǐ hǎo : aucun changement",
+        "ní háo : les deux deviennent ton 2",
       ],
     },
     {
       id: "unit-03-ex7",
       type: "comprehension",
-      question: "Qu'est-ce que le « half third » (半三聲) taïwanais ?",
+      question: "Qu'est-ce que le demi-troisième ton (半三聲) taïwanais ?",
       correctAnswer:
-        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taïwan",
+        "Le ton 3 descend mais ne remonte pas vraiment : c'est la norme conversationnelle à Taïwan",
       options: [
-        "Le ton 3 descend mais ne remonte pas vraiment — c'est la norme conversationnelle à Taïwan",
+        "Le ton 3 descend mais ne remonte pas vraiment : c'est la norme conversationnelle à Taïwan",
         "Un ton spécial qui n'existe qu'en taïwanais (閩南語)",
         "Un ton 3 prononcé très fort",
         "Un ton 3 prononcé comme un ton 1",

@@ -3,39 +3,39 @@ import type { CourseUnit } from "@/types/course";
 export const unit87: CourseUnit = {
   id: "unit-87",
   number: 87,
-  title: "Révision grammaire HSK 2",
+  title: "Dix structures du HSK 2 et leurs pièges",
   titleNative: "HSK二級文法總複習",
   chapter: 5,
   description:
-    "Récapitulatif complet de toutes les structures grammaticales du HSK 2 : les 10 structures essentielles, les pièges courants des francophones, et des exercices croisés mélangeant toutes les structures.",
+    "Les 10 structures du HSK 2, les erreurs que font souvent les francophones, et des exercices qui mélangent le tout.",
   icon: "法",
 
   sections: [
     {
-      title: "Les 10 structures essentielles",
+      title: "Les 10 structures",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Voici les 10 structures grammaticales clés du HSK 2. Maîtrise-les toutes et tu auras une base solide pour la conversation quotidienne et la lecture de textes simples.",
+            "Voici les 10 structures grammaticales clés du HSK 2. Avec elles, tu auras une base solide pour la conversation quotidienne et la lecture de textes simples.",
         },
         {
           type: "text",
           content:
-            "1) 了₁ (accompli) — Après le verbe, indique que l'action est achevée. 我吃了飯 (j'ai mangé). 了₂ (changement d'état) — En fin de phrase, indique un nouvel état. 天氣冷了 (il fait froid maintenant). Les deux peuvent coexister : 我吃了三碗飯了 (j'ai déjà mangé trois bols).",
+            "1) 了₁ (accompli) : après le verbe, indique que l'action est achevée. 我吃了飯 (j'ai mangé). 了₂ (changement d'état) : en fin de phrase, indique un nouvel état. 天氣冷了 (il fait froid maintenant). Les deux peuvent coexister : 我吃了三碗飯了 (j'ai déjà mangé trois bols).",
         },
         {
           type: "example",
           native: "他已經走了。/ 下雨了！",
           romanization: "tā yǐjīng zǒu le. / xià yǔ le!",
-          translation: "Il est déjà parti. / Il pleut (maintenant) !",
+          translation: "Il est déjà parti. Il pleut (maintenant) !",
           content: "Premier : 了₁ accompli. Deuxième : 了₂ changement d'état.",
         },
         {
           type: "text",
           content:
-            "2) 過 (expérience) — Après le verbe, indique qu'on a fait quelque chose au moins une fois. 我去過台灣 (je suis déjà allé à Taïwan). Négation : 沒 + V + 過.",
+            "2) 過 (expérience) : après le verbe, indique qu'on a fait quelque chose au moins une fois. 我去過台灣 (je suis déjà allé à Taïwan). Négation : 沒 + V + 過.",
         },
         {
           type: "example",
@@ -47,12 +47,12 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "3) 會 (futur/capacité) — Capacité apprise : 我會游泳 (je sais nager). Futur probable : 明天會下雨 (il va pleuvoir demain). Négation : 不會.",
+            "3) 會 (futur/capacité). Capacité apprise : 我會游泳 (je sais nager). Futur probable : 明天會下雨 (il va pleuvoir demain). Négation : 不會.",
         },
         {
           type: "text",
           content:
-            "4) 比/更/最 (comparaison) — A 比 B + adj : 台北比台南大. 更 = encore plus : 高雄更熱. 最 = le plus : 台北是最大的城市. 沒有...那麼 = pas aussi...que.",
+            "4) 比/更/最 (comparaison). A 比 B + adj : 台北比台南大. 更 = encore plus : 高雄更熱. 最 = le plus : 台北是最大的城市. 沒有...那麼 = pas aussi...que.",
         },
         {
           type: "example",
@@ -64,12 +64,12 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "5) 把 (agir sur un objet) — S + 把 + objet + V + complément. Met l'accent sur le résultat de l'action sur l'objet. 把門關上 (ferme la porte). Le verbe DOIT avoir un complément.",
+            "5) 把 (agir sur un objet) : S + 把 + objet + V + complément. Met l'accent sur le résultat de l'action sur l'objet. 把門關上 (ferme la porte). Le verbe doit avoir un complément.",
         },
         {
           type: "text",
           content:
-            "6) 被 (passif) — S + 被 + (agent) + V + complément. 我的手機被偷了 (mon téléphone a été volé). Souvent pour des événements négatifs ou subis.",
+            "6) 被 (passif) : S + 被 + (agent) + V + complément. 我的手機被偷了 (mon téléphone a été volé). Souvent pour des événements négatifs ou subis.",
         },
         {
           type: "example",
@@ -81,12 +81,12 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "7) 正在...呢 (progressif) — S + 正在 + V + 呢. Indique une action en cours. 我正在吃飯呢 (je suis en train de manger). On peut omettre 正 ou 呢.",
+            "7) 正在...呢 (progressif) : S + 正在 + V + 呢. Indique une action en cours. 我正在吃飯呢 (je suis en train de manger). On peut omettre 正 ou 呢.",
         },
         {
           type: "text",
           content:
-            "8) V得/V不 + résultatif (potentiel) — Exprime la possibilité/impossibilité d'atteindre un résultat. 看得懂 (pouvoir comprendre en regardant/lisant). 聽不懂 (ne pas comprendre en écoutant). 吃得完 / 吃不完 (pouvoir / ne pas pouvoir finir de manger).",
+            "8) V得/V不 + résultatif (potentiel) exprime la possibilité/impossibilité d'atteindre un résultat. 看得懂 (pouvoir comprendre en regardant/lisant). 聽不懂 (ne pas comprendre en écoutant). 吃得完 / 吃不完 (pouvoir / ne pas pouvoir finir de manger).",
         },
         {
           type: "example",
@@ -98,12 +98,12 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "9) 從...到 / 離...很近(遠) (prépositions spatiales et temporelles) — 從台北到高雄坐高鐵一個半小時 (de Taipei à Kaohsiung en TGV, 1h30). 我家離捷運站很近 (ma maison est proche du MRT).",
+            "9) 從...到 / 離...很近(遠) (prépositions spatiales et temporelles) : 從台北到高雄坐高鐵一個半小時 (de Taipei à Kaohsiung en TGV, 1h30). 我家離捷運站很近 (ma maison est proche du MRT).",
         },
         {
           type: "text",
           content:
-            "10) Conjonctions avancées — 不但...而且 (non seulement...mais aussi). 只要...就 (du moment que...alors). 雖然...但是 (bien que...mais). 快要...了 / 剛 (sur le point de / venir de).",
+            "10) Conjonctions avancées : 不但...而且 (non seulement...mais aussi). 只要...就 (du moment que...alors). 雖然...但是 (bien que...mais). 快要...了 / 剛 (sur le point de / venir de).",
         },
         {
           type: "example",
@@ -126,52 +126,52 @@ export const unit87: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Piège 1 — Confondre 了₁ et 了₂. FAUX : *我吃飯了三碗。CORRECT : 我吃了三碗飯了。了₁ se place juste après le verbe, 了₂ en fin de phrase.",
+            "**Piège 1 : confondre 了₁ et 了₂.** Faux : *我吃飯了三碗。Correct : 我吃了三碗飯了。了₁ se place juste après le verbe, 了₂ en fin de phrase.",
         },
         {
           type: "comparison",
           content:
-            "Piège 2 — Utiliser 了 au lieu de 過 pour l'expérience. FAUX : *你去了日本嗎？(quand ?) CORRECT : 你去過日本嗎？(au moins une fois dans ta vie ?). 了 = action accomplie précise, 過 = expérience générale.",
+            "**Piège 2 : utiliser 了 au lieu de 過 pour l'expérience.** Faux : *你去了日本嗎？(quand ?) Correct : 你去過日本嗎？(au moins une fois dans ta vie ?). 了 = action accomplie précise, 過 = expérience générale.",
         },
         {
           type: "comparison",
           content:
-            "Piège 3 — Oublier le complément après 把. FAUX : *請把門關。CORRECT : 請把門關上 / 請把門關了。Le verbe dans une structure 把 ne peut pas être nu.",
+            "**Piège 3 : oublier le complément après 把.** Faux : *請把門關。Correct : 請把門關上 / 請把門關了。Le verbe dans une structure 把 ne peut pas être nu.",
         },
         {
           type: "comparison",
           content:
-            "Piège 4 — Placer le complément de temps au mauvais endroit. FAUX : *我去超市昨天。CORRECT : 我昨天去超市。Le temps se place AVANT le verbe en chinois.",
+            "**Piège 4 : placer le complément de temps au mauvais endroit.** Faux : *我去超市昨天。Correct : 我昨天去超市。Le temps se place avant le verbe en chinois.",
         },
         {
           type: "comparison",
           content:
-            "Piège 5 — Utiliser 不 au lieu de 沒 pour nier le passé. FAUX : *我昨天不去。CORRECT : 我昨天沒去。Pour nier une action passée, on utilise 沒, pas 不.",
+            "**Piège 5 : utiliser 不 au lieu de 沒 pour nier le passé.** Faux : *我昨天不去。Correct : 我昨天沒去。Pour nier une action passée, on utilise 沒, pas 不.",
         },
         {
           type: "comparison",
           content:
-            "Piège 6 — Inverser l'ordre avec 比. FAUX : *法國熱比台灣。CORRECT : 台灣比法國熱。Structure : A (le plus) + 比 + B (le moins) + adjectif.",
+            "**Piège 6 : inverser l'ordre avec 比.** Faux : *法國熱比台灣。Correct : 台灣比法國熱。Structure : A (le plus) + 比 + B (le moins) + adjectif.",
         },
         {
           type: "comparison",
           content:
-            "Piège 7 — Ajouter 很 avec 比. FAUX : *台灣比法國很熱。CORRECT : 台灣比法國熱 / 台灣比法國熱多了。On n'utilise jamais 很 avec 比.",
+            "**Piège 7 : ajouter 很 avec 比.** Faux : *台灣比法國很熱。Correct : 台灣比法國熱 / 台灣比法國熱多了。On n'utilise jamais 很 avec 比.",
         },
         {
           type: "comparison",
           content:
-            "Piège 8 — Confondre 得 résultatif et 的 descriptif. FAUX : *他跑的很快。CORRECT : 他跑得很快。得 (de) après un verbe pour décrire la manière. 的 (de) est possessif ou adjectival.",
+            "**Piège 8 : confondre 得 résultatif et 的 descriptif.** Faux : *他跑的很快。Correct : 他跑得很快。得 (de) après un verbe pour décrire la manière. 的 (de) est possessif ou adjectival.",
         },
         {
           type: "comparison",
           content:
-            "Piège 9 — Utiliser 被 pour du positif. ATTENTION : 被 est majoritairement pour le négatif/subi. Dire 我被老闆誇了 (j'ai été complimenté par le patron) est possible mais rare. Préfère la voix active pour le positif.",
+            "**Piège 9 : utiliser 被 pour du positif.** Attention : 被 est majoritairement pour le négatif/subi. Dire 我被老闆誇了 (j'ai été complimenté par le patron) est possible mais rare. Préfère la voix active pour le positif.",
         },
         {
           type: "comparison",
           content:
-            "Piège 10 — Placer la durée avant le verbe (comme en français). FAUX : *我兩年學了中文。CORRECT : 我學了兩年中文 / 我學中文學了兩年。En chinois, la durée se place APRÈS le verbe.",
+            "**Piège 10 : placer la durée avant le verbe (comme en français).** Faux : *我兩年學了中文。Correct : 我學了兩年中文 / 我學中文學了兩年。En chinois, la durée se place après le verbe.",
         },
         {
           type: "tip",
@@ -187,7 +187,7 @@ export const unit87: CourseUnit = {
         {
           type: "text",
           content:
-            "Ces exercices mélangent TOUTES les structures grammaticales vues ci-dessus dans des phrases complexes. C'est le vrai test de ta maîtrise du HSK 2 : pouvoir combiner plusieurs structures dans une seule phrase.",
+            "Ces exercices mélangent toutes les structures grammaticales vues ci-dessus dans des phrases complexes. C'est ce que demande le HSK 2 : combiner plusieurs structures dans une seule phrase.",
         },
         {
           type: "example",
@@ -216,8 +216,8 @@ export const unit87: CourseUnit = {
   keyPoints: [
     "了₁ (après le verbe) = accompli vs 了₂ (fin de phrase) = changement d'état. Ils peuvent coexister.",
     "過 = expérience (au moins une fois). Ne pas confondre avec 了 (action accomplie précise).",
-    "把 + objet + verbe + COMPLÉMENT obligatoire. Le verbe ne peut jamais être seul.",
-    "比 + adjectif : JAMAIS de 很 avec 比. La durée se place APRÈS le verbe, pas avant.",
+    "把 + objet + verbe + complément obligatoire. Le verbe ne peut jamais être seul.",
+    "比 + adjectif : jamais de 很 avec 比. La durée se place **après** le verbe, pas avant.",
     "V得/V不 + résultatif pour la possibilité : 看得懂 (comprendre), 聽不懂 (ne pas comprendre).",
   ],
 
@@ -232,8 +232,8 @@ export const unit87: CourseUnit = {
       options: ["已經", "正在", "快要", "剛"],
       optionsHint: ["yǐjīng", "zhèngzài", "kuài yào", "gāng"],
       optionsReading: ["ㄧˇ ㄐㄧㄥ", "ㄓㄥˋ ㄗㄞˋ", "ㄎㄨㄞˋ ㄧㄠˋ", "ㄍㄤ"],
-      hint: "Quel mot signifie 'déjà' et s'utilise avec 了 en fin de phrase ?",
-      hintReading: "Quel mot signifie 'déjà' et s'utilise avec 了 en fin de phrase ?",
+      hint: "Quel mot signifie « déjà » et s'utilise avec 了 en fin de phrase ?",
+      hintReading: "Quel mot signifie « déjà » et s'utilise avec 了 en fin de phrase ?",
     },
     {
       id: "unit-87-ex2",

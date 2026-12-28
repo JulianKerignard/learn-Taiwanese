@@ -7,30 +7,30 @@ export const unit19: CourseUnit = {
   titleNative: "手機和網路",
   chapter: 4,
   description:
-    "Maîtrise le vocabulaire tech du quotidien, apprends à acheter un forfait téléphone, et découvre pourquoi LINE est l'application indispensable pour vivre à Taïwan.",
+    "Le vocabulaire du téléphone et d'internet, l'achat d'un forfait, et LINE, l'application que tout le monde utilise à Taïwan.",
   icon: "機",
 
   sections: [
     {
-      title: "Vocabulaire tech du quotidien",
+      title: "Le vocabulaire du téléphone et d'internet",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Le vocabulaire technologique est omniprésent dans la vie quotidienne à Taïwan. Bonne nouvelle : beaucoup de mots tech chinois sont très logiques, construits à partir de caractères simples. 手機 (shǒujī) = main + machine = téléphone portable. 電腦 (diànnǎo) = électricité + cerveau = ordinateur.",
+            "Le vocabulaire technologique revient tous les jours à Taïwan. Beaucoup de ces mots sont très logiques, construits à partir de caractères simples. 手機 (shǒujī) = main + machine = téléphone portable. 電腦 (diànnǎo) = électricité + cerveau = ordinateur.",
         },
         {
           type: "text",
           content:
-            "Les appareils essentiels : 手機 (shǒujī, téléphone portable), 電腦 (diànnǎo, ordinateur), 網路 (wǎnglù, internet, littéralement « chemin du réseau »). WiFi se dit simplement WiFi en taïwanais courant, parfois écrit 無線網路 (wúxiàn wǎnglù, réseau sans fil).",
+            "Les appareils de tous les jours : 手機 (shǒujī, téléphone portable), 電腦 (diànnǎo, ordinateur), 網路 (wǎnglù, internet, littéralement « chemin du réseau »). WiFi se dit simplement WiFi en taïwanais courant, parfois écrit 無線網路 (wúxiàn wǎnglù, réseau sans fil).",
         },
         {
           type: "example",
           native: "WiFi的密碼是什麼？",
           romanization: "WiFi de mìmǎ shì shénme?",
           translation: "Quel est le mot de passe du WiFi ?",
-          content: "密碼 = mot de passe. Question indispensable dans les cafés.",
+          content: "密碼 = mot de passe. C'est la question à poser dans les cafés.",
         },
         {
           type: "text",
@@ -99,29 +99,29 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "流量 (liúliàng) = data/données mobiles. L'expression magique est 吃到飽 (chī dào bǎo), littéralement « manger jusqu'à satiété ». Ça signifie « illimité ». On l'utilise pour la data, les buffets, et tout ce qui est en accès libre.",
+            "流量 (liúliàng) = données mobiles. L'expression à connaître est 吃到飽 (chī dào bǎo), littéralement « manger jusqu'à satiété ». Ça signifie « illimité ». On l'utilise pour les données mobiles, les buffets, et tout ce qui est en accès libre.",
         },
         {
           type: "example",
           native: "有流量吃到飽的方案嗎？",
           romanization: "yǒu liúliàng chī dào bǎo de fāng'àn ma?",
-          translation: "Vous avez un forfait avec data illimitée ?",
+          translation: "Vous avez un forfait avec données illimitées ?",
           content: "吃到飽 = illimité. Expression très courante à Taïwan.",
         },
         {
           type: "text",
           content:
-            "Les trois grands opérateurs taïwanais : 中華電信 (Zhōnghuá Diànxìn, Chunghwa Telecom — le plus fiable), 台灣大哥大 (Táiwān Dàgēdà, Taiwan Mobile), 遠傳 (Yuǎnchuán, Far EasTone). Tous ont des comptoirs à l'aéroport.",
+            "Les trois grands opérateurs taïwanais : 中華電信 (Zhōnghuá Diànxìn, Chunghwa Telecom : le plus fiable), 台灣大哥大 (Táiwān Dàgēdà, Taiwan Mobile), 遠傳 (Yuǎnchuán, Far EasTone). Tous ont des comptoirs à l'aéroport.",
         },
         {
           type: "comparison",
           content:
-            "En France, « illimité » se dit... « illimité ». En chinois taïwanais, on dit 吃到飽 (manger jusqu'à être rassasié). Cette expression vient des restaurants buffet à volonté, très populaires à Taïwan, et s'est étendue à tout ce qui est « en accès libre ». Un forfait data illimité, un karaoké illimité, un barbecue à volonté : tout est 吃到飽.",
+            "En France, « illimité » se dit... « illimité ». En chinois taïwanais, on dit 吃到飽 (manger jusqu'à être rassasié). Cette expression vient des restaurants buffet à volonté, très populaires à Taïwan, et s'est étendue à tout ce qui est « en accès libre ». Un forfait de données illimité, un karaoké illimité, un barbecue à volonté : tout est 吃到飽.",
         },
       ],
     },
     {
-      title: "LINE, l'app qui dirige Taïwan",
+      title: "LINE, l'application que tout le monde utilise",
       type: "culture",
       content: [
         {
@@ -154,7 +154,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Les stickers LINE sont une forme d'expression à part entière. Les Taïwanais utilisent des stickers (貼圖 tiētú) au lieu de texte pour exprimer des émotions. Un sticker peut remplacer une phrase entière. Il existe des milliers de packs de stickers, gratuits ou payants, et les gens les collectionnent sérieusement.",
+            "Les Taïwanais utilisent des stickers (貼圖 tiētú) au lieu de texte pour exprimer des émotions. Un sticker peut remplacer une phrase entière. Il existe des milliers de packs de stickers, gratuits ou payants, et les gens les collectionnent sérieusement.",
         },
         {
           type: "tip",
@@ -185,7 +185,7 @@ export const unit19: CourseUnit = {
         speaker: "店員",
         native: "有，三十天的，流量吃到飽，五百塊。需要嗎？",
         romanization: "yǒu, sānshí tiān de, liúliàng chī dào bǎo, wǔbǎi kuài. xūyào ma?",
-        french: "Oui, trente jours, data illimitée, 500 NT$. Vous voulez ?",
+        french: "Oui, trente jours, données illimitées, 500 NT$. Vous voulez ?",
       },
       {
         speaker: "你",
@@ -211,9 +211,9 @@ export const unit19: CourseUnit = {
 
   keyPoints: [
     "Vocabulaire tech : 手機 (téléphone), 電腦 (ordinateur), 網路 (internet), 密碼 (mot de passe), 充電 (charger), 下載 (télécharger).",
-    "Pour souscrire un forfait : 我要辦... (je voudrais souscrire). 月租 (forfait), 預付卡 (prépayé), 流量 (data), 吃到飽 (illimité).",
+    "Pour souscrire un forfait : 我要辦... (je voudrais souscrire). 月租 (forfait), 預付卡 (prépayé), 流量 (données), 吃到飽 (illimité).",
     "Appels : 打電話 (appeler), 接 (décrocher), 掛 (raccrocher). Mais à Taïwan on préfère LINE aux appels.",
-    "LINE est indispensable à Taïwan : messages, appels, paiement, groupes. 加LINE (s'ajouter sur LINE) remplace l'échange de numéros.",
+    "Tout passe par LINE à Taïwan : messages, appels, paiement, groupes. 加LINE (s'ajouter sur LINE) remplace l'échange de numéros.",
   ],
 
   vocabulary: [
@@ -293,7 +293,7 @@ export const unit19: CourseUnit = {
       term: "傳",
       romanization: "chuán",
       reading: "ㄔㄨㄢˊ",
-      french: "Envoyer (message/fichier)",
+      french: "Envoyer (un message, un fichier)",
       english: "To send (message/file)",
       example: {
         sentence: "我傳照片給你。",
@@ -353,12 +353,12 @@ export const unit19: CourseUnit = {
       term: "流量",
       romanization: "liúliàng",
       reading: "ㄌㄧㄡˊ ㄌㄧㄤˋ",
-      french: "Data (données mobiles)",
+      french: "Données mobiles",
       english: "Data, traffic",
       example: {
         sentence: "我的流量快用完了。",
         romanization: "wǒ de liúliàng kuài yòng wán le.",
-        translation: "Ma data est presque épuisée.",
+        translation: "Mes données mobiles sont presque épuisées.",
       },
     },
     {
@@ -424,9 +424,9 @@ export const unit19: CourseUnit = {
       id: "unit-19-ex3",
       type: "comprehension",
       question: "Que signifie 吃到飽 dans le contexte d'un forfait téléphone ?",
-      correctAnswer: "Data illimitée (littéralement : manger jusqu'à satiété)",
+      correctAnswer: "Données illimitées (littéralement : manger jusqu'à satiété)",
       options: [
-        "Data illimitée (littéralement : manger jusqu'à satiété)",
+        "Données illimitées (littéralement : manger jusqu'à satiété)",
         "Forfait restaurant inclus",
         "Recharge automatique",
         "Appels gratuits vers les restaurants",

@@ -7,12 +7,12 @@ export const unit10: CourseUnit = {
   titleNative: "数字・値段・年齢",
   chapter: 2,
   description:
-    "Lire et dire n'importe quel nombre japonais, demander un prix et donner un âge — en comprenant pourquoi le japonais compte par tranches de quatre chiffres et pas de trois.",
+    "Lire et dire n'importe quel nombre japonais, demander un prix et donner un âge, et comprendre pourquoi le japonais compte par tranches de quatre chiffres et non de trois.",
   icon: "円",
 
   sections: [
     {
-      title: "De 1 à 10, puis toute la mécanique jusqu'à 99",
+      title: "Compter de 1 à 99",
       type: "theory",
       content: [
         {
@@ -31,7 +31,7 @@ export const unit10: CourseUnit = {
           romanization: "yonjuuni",
           translation: "Quarante-deux",
           content:
-            "Lis le nombre exactement comme il s'écrit : 4-10-2. La difficulté n'est pas la structure, elle est mécanique : un locuteur natif enchaîne よんじゅうに en un seul souffle, sans pause entre les blocs. Entraîne-toi à le dire d'un trait plutôt qu'à le calculer.",
+            "Lis le nombre exactement comme il s'écrit : 4-10-2. La structure est simple, la difficulté est mécanique : un locuteur natif enchaîne よんじゅうに en un seul souffle, sans pause entre les blocs. Entraîne-toi à le dire d'un trait plutôt qu'à le calculer.",
         },
         {
           type: "example",
@@ -44,7 +44,7 @@ export const unit10: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux réflexes de francophone à corriger tout de suite. Ne dis jamais いちじゅう pour 10. Et n'insère aucun mot de liaison entre les chiffres : 二十五 se dit にじゅうご, jamais にじゅう と ご — le « et » de « vingt et un » n'a pas d'équivalent.",
+            "Deux réflexes de francophone à corriger tout de suite. Ne dis jamais いちじゅう pour 10. Et n'insère aucun mot de liaison entre les chiffres : 二十五 se dit にじゅうご, jamais にじゅう と ご. Le « et » de « vingt et un » n'a pas d'équivalent.",
         },
         {
           type: "tip",
@@ -65,7 +65,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Par défaut — chiffre isolé, prix, quantités, la plupart des compteurs — on emploie よん, なな, きゅう : よんひゃく (400), ななせん (7 000), きゅうじゅう (90). C'est ce que dit une caissière, c'est ce que tu dois dire. し et しち ne disparaissent pas pour autant : ils survivent dans la récitation apprise à l'école (いち、に、さん、し、ご、ろく、しち、はち、きゅう、じゅう) et dans un noyau de mots figés, essentiellement les dates et les heures.",
+            "Par défaut (chiffre isolé, prix, quantités, la plupart des compteurs), on emploie よん, なな, きゅう : よんひゃく (400), ななせん (7 000), きゅうじゅう (90). C'est ce que dit une caissière, c'est ce que tu dois dire. し et しち ne disparaissent pas pour autant : ils survivent dans la récitation apprise à l'école (いち、に、さん、し、ご、ろく、しち、はち、きゅう、じゅう) et dans un noyau de mots figés, essentiellement les dates et les heures.",
         },
         {
           type: "example",
@@ -81,17 +81,17 @@ export const unit10: CourseUnit = {
           romanization: "yoji",
           translation: "Quatre heures",
           content:
-            "Ici ni よん ni し, mais une troisième lecture : よ. Elle n'apparaît que dans une poignée de mots — 四時 (よじ), 四人 (よにん). Personne ne la déduit d'une règle ; on l'apprend mot par mot, et ces deux-là suffisent pour commencer.",
+            "Ici ni よん ni し, mais une troisième lecture : よ. Elle n'apparaît que dans une poignée de mots : 四時 (よじ), 四人 (よにん). Personne ne la déduit d'une règle ; on l'apprend mot par mot, et ces deux-là suffisent pour commencer.",
         },
         {
           type: "warning",
           content:
-            "Dans une gare, au téléphone, à un guichet, le personnel dit systématiquement なな et jamais しち : しち et いち se confondent dès qu'il y a du bruit. Adopte le même réflexe chaque fois qu'un chiffre doit passer sans ambiguïté — numéro de chambre, montant, numéro de vol.",
+            "Dans une gare, au téléphone, à un guichet, le personnel dit systématiquement なな et jamais しち : しち et いち se confondent dès qu'il y a du bruit. Adopte le même réflexe chaque fois qu'un chiffre doit passer sans ambiguïté : numéro de chambre, montant, numéro de vol.",
         },
         {
           type: "tip",
           content:
-            "四 (し) est homophone de 死 (la mort) et 九 (く) de 苦 (la souffrance). Beaucoup d'hôpitaux japonais n'ont ni chambre 4 ni chambre 9, et les coffrets cadeaux se vendent par 3 ou par 5. Ce n'est pas seulement du folklore : c'est une des raisons pour lesquelles よん et きゅう ont pris le dessus à l'oral.",
+            "四 (し) est homophone de 死 (la mort) et 九 (く) de 苦 (la souffrance). Beaucoup d'hôpitaux japonais n'ont ni chambre 4 ni chambre 9, et les coffrets cadeaux se vendent par 3 ou par 5. C'est une des raisons pour lesquelles よん et きゅう ont pris le dessus à l'oral.",
         },
       ],
     },
@@ -102,7 +102,7 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Au-dessus de 99 apparaissent trois paliers : 百 (ひゃく, cent), 千 (せん, mille) et 万 (まん, dix mille). Les deux premiers ne surprennent personne. Le troisième change toute la mécanique : le japonais ne regroupe pas les grands nombres par tranches de trois chiffres comme le français, mais par tranches de quatre. Il n'existe aucun mot pour « cent mille » ni pour « million » — ils s'expriment en multiples de 万.",
+            "Au-dessus de 99 apparaissent trois paliers : 百 (ひゃく, cent), 千 (せん, mille) et 万 (まん, dix mille). Les deux premiers ne surprennent personne. Le troisième change toute la mécanique : le japonais ne regroupe pas les grands nombres par tranches de trois chiffres comme le français, mais par tranches de quatre. Il n'existe aucun mot pour « cent mille » ni pour « million ». Ils s'expriment en multiples de 万.",
         },
         {
           type: "example",
@@ -110,7 +110,7 @@ export const unit10: CourseUnit = {
           romanization: "ichiman en",
           translation: "Dix mille yens",
           content:
-            "Dix mille n'est pas 十千 : c'est un palier neuf, 一万, et le 一 y est obligatoire — まんえん seul ne se dit pas. Compare avec 千円 (せんえん, mille yens), qui se passe très bien de 一. C'est le billet le plus courant du pays, celui qu'on te rend au distributeur.",
+            "Dix mille n'est pas 十千 : c'est un palier neuf, 一万, et le 一 y est obligatoire. まんえん seul ne se dit pas. Compare avec 千円 (せんえん, mille yens), qui se passe très bien de 一. C'est le billet le plus courant du pays, celui qu'on te rend au distributeur.",
         },
         {
           type: "example",
@@ -133,7 +133,7 @@ export const unit10: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Sur un ticket de caisse japonais, la virgule des milliers est placée tous les trois chiffres, à l'occidentale : 12,000円. Mais on lit いちまんにせんえん — la découpe visuelle et la découpe orale ne coïncident jamais. D'où ce paradoxe qui déroute tous les débutants : les prix écrits sont faciles, les prix dits sont difficiles.",
+            "Sur un ticket de caisse japonais, la virgule des milliers est placée tous les trois chiffres, à l'occidentale : 12,000円. Mais on lit いちまんにせんえん : la découpe visuelle et la découpe orale ne coïncident jamais. D'où ce paradoxe qui déroute tous les débutants : les prix écrits sont faciles, les prix dits sont difficiles.",
         },
         {
           type: "tip",
@@ -157,7 +157,7 @@ export const unit10: CourseUnit = {
           romanization: "kore wa ikura desu ka.",
           translation: "Combien coûte ceci ?",
           content:
-            "いくら est le mot interrogatif du prix et il occupe dans la phrase la place exacte de la réponse. これ sert à désigner l'objet que tu tiens ou touches — le système これ／それ／あれ est détaillé à l'unité suivante. En boutique, montrer l'objet et dire いくらですか suffit à faire l'achat.",
+            "いくら est le mot interrogatif du prix et il occupe dans la phrase la place exacte de la réponse. これ sert à désigner l'objet que tu tiens ou touches : le système これ／それ／あれ est détaillé à l'unité suivante. En boutique, montrer l'objet et dire いくらですか suffit à faire l'achat.",
         },
         {
           type: "example",
@@ -183,7 +183,7 @@ export const unit10: CourseUnit = {
         {
           type: "warning",
           content:
-            "Demander l'âge d'un adulte est délicat au Japon comme en France, mais pour une autre raison : l'âge y détermine le registre de langue et la place dans un groupe, donc la question surgit vite entre collègues ou entre étudiants. Si tu dois la poser, dis おいくつですか — なんさい à un adulte sonne enfantin, presque impoli.",
+            "Demander l'âge d'un adulte est délicat au Japon comme en France, mais pour une autre raison : l'âge y détermine le registre de langue et la place dans un groupe, donc la question surgit vite entre collègues ou entre étudiants. Si tu dois la poser, dis おいくつですか : なんさい à un adulte sonne enfantin, presque impoli.",
         },
         {
           type: "tip",
@@ -254,12 +254,12 @@ export const unit10: CourseUnit = {
     { term: "一", reading: "いち", romanization: "ichi", segments: [{ text: "一", reading: "いち" }], french: "Un (1)", english: "One (1)" },
     { term: "二", reading: "に", romanization: "ni", segments: [{ text: "二", reading: "に" }], french: "Deux (2)", english: "Two (2)" },
     { term: "三", reading: "さん", romanization: "san", segments: [{ text: "三", reading: "さん" }], french: "Trois (3)", english: "Three (3)" },
-    { term: "四", reading: "よん", romanization: "yon", segments: [{ text: "四", reading: "よん" }], french: "Quatre (4) — aussi lu し", english: "Four (4) — also read shi" },
+    { term: "四", reading: "よん", romanization: "yon", segments: [{ text: "四", reading: "よん" }], french: "Quatre (4), aussi lu し", english: "Four (4) — also read shi" },
     { term: "五", reading: "ご", romanization: "go", segments: [{ text: "五", reading: "ご" }], french: "Cinq (5)", english: "Five (5)" },
     { term: "六", reading: "ろく", romanization: "roku", segments: [{ text: "六", reading: "ろく" }], french: "Six (6)", english: "Six (6)" },
-    { term: "七", reading: "なな", romanization: "nana", segments: [{ text: "七", reading: "なな" }], french: "Sept (7) — aussi lu しち", english: "Seven (7) — also read shichi" },
+    { term: "七", reading: "なな", romanization: "nana", segments: [{ text: "七", reading: "なな" }], french: "Sept (7), aussi lu しち", english: "Seven (7) — also read shichi" },
     { term: "八", reading: "はち", romanization: "hachi", segments: [{ text: "八", reading: "はち" }], french: "Huit (8)", english: "Eight (8)" },
-    { term: "九", reading: "きゅう", romanization: "kyuu", segments: [{ text: "九", reading: "きゅう" }], french: "Neuf (9) — aussi lu く", english: "Nine (9) — also read ku" },
+    { term: "九", reading: "きゅう", romanization: "kyuu", segments: [{ text: "九", reading: "きゅう" }], french: "Neuf (9), aussi lu く", english: "Nine (9) — also read ku" },
     { term: "十", reading: "じゅう", romanization: "juu", segments: [{ text: "十", reading: "じゅう" }], french: "Dix (10)", english: "Ten (10)" },
     { term: "百", reading: "ひゃく", romanization: "hyaku", segments: [{ text: "百", reading: "ひゃく" }], french: "Cent (100)", english: "Hundred (100)" },
     { term: "千", reading: "せん", romanization: "sen", segments: [{ text: "千", reading: "せん" }], french: "Mille (1 000)", english: "Thousand (1,000)" },

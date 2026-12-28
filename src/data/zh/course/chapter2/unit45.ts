@@ -7,7 +7,7 @@ export const unit45: CourseUnit = {
   titleNative: "家人與親友",
   chapter: 2,
   description:
-    "Parler de sa famille, des liens familiaux et des proches. Apprendre les termes de parenté, utiliser 有/沒有 pour exprimer la possession et 幾個 pour poser des questions de quantité.",
+    "Parler de sa famille et de ses proches : les termes de parenté, 有/沒有 pour dire ce qu'on a, et 幾個 pour demander combien.",
   icon: "家",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "La famille est au cœur de la culture taïwanaise. Savoir nommer les membres de sa famille est fondamental dans toute conversation. En chinois, les termes familiaux sont très précis : on distingue le frère aîné du frère cadet, la sœur aînée de la sœur cadette. Cette précision reflète l'importance de la hiérarchie familiale dans la culture chinoise.",
+            "À Taïwan, on parle très vite de sa famille dans une conversation. En chinois, les termes familiaux sont très précis : on distingue le frère aîné du frère cadet, la sœur aînée de la sœur cadette. Cette précision reflète l'importance de la hiérarchie familiale dans la culture chinoise.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit45: CourseUnit = {
           romanization: "gēge, jiějie, dìdi, mèimei",
           translation: "Grand frère, grande sœur, petit frère, petite sœur",
           content:
-            "En chinois, on ne dit jamais simplement « frère » ou « sœur ». On DOIT préciser si la personne est plus âgée ou plus jeune que soi. 哥哥 = frère aîné, 弟弟 = frère cadet, 姐姐 = sœur aînée, 妹妹 = sœur cadette. C'est une distinction obligatoire, pas optionnelle.",
+            "En chinois, on ne dit jamais simplement « frère » ou « sœur ». On doit préciser si la personne est plus âgée ou plus jeune que soi. 哥哥 = frère aîné, 弟弟 = frère cadet, 姐姐 = sœur aînée, 妹妹 = sœur cadette. C'est une distinction obligatoire, pas optionnelle.",
         },
         {
           type: "example",
@@ -42,13 +42,13 @@ export const unit45: CourseUnit = {
           romanization: "érzi, nǚ'ér",
           translation: "Fils, fille",
           content:
-            "兒子 désigne le fils et 女兒 désigne la fille. Attention à la prononciation de 女 (nǚ) avec le troisième ton — c'est un son difficile pour les francophones. À Taïwan, on entend aussi 小孩 (xiǎohái) pour dire « enfant » de manière générale.",
+            "兒子 désigne le fils et 女兒 désigne la fille. Attention à la prononciation de 女 (nǚ) avec le troisième ton : c'est un son difficile pour les francophones. À Taïwan, on entend aussi 小孩 (xiǎohái) pour dire « enfant » de manière générale.",
         },
         {
           type: "example",
           native: "先生、太太",
           romanization: "xiānshēng, tàitai",
-          translation: "Mari / Monsieur, épouse / Madame",
+          translation: "Mari, épouse",
           content:
             "先生 a deux sens : « monsieur » (forme de politesse) et « mari ». 太太 signifie « épouse » ou « madame ». En contexte familial : 我先生 = mon mari, 我太太 = ma femme. À Taïwan, les jeunes couples utilisent aussi 老公 (lǎogōng) et 老婆 (lǎopó), plus affectueux.",
         },
@@ -66,7 +66,7 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour exprimer la possession en chinois, on utilise 有 (yǒu = avoir) et sa négation 沒有 (méiyǒu = ne pas avoir). Contrairement au français, il n'y a pas de conjugaison : 我有, 你有, 他有 — le verbe ne change jamais. C'est l'un des aspects les plus simples de la grammaire chinoise.",
+            "Pour exprimer la possession en chinois, on utilise 有 (yǒu = avoir) et sa négation 沒有 (méiyǒu = ne pas avoir). Contrairement au français, il n'y a pas de conjugaison : 我有, 你有, 他有. Le verbe ne change jamais. C'est l'un des aspects les plus simples de la grammaire chinoise.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit45: CourseUnit = {
           romanization: "wǒ méiyǒu mèimei.",
           translation: "Je n'ai pas de petite sœur.",
           content:
-            "La négation de 有 est TOUJOURS 沒有, jamais 不有. C'est une exception importante : la plupart des verbes se nient avec 不, mais 有 se nie exclusivement avec 沒. Retiens : 沒有 = ne pas avoir, toujours.",
+            "La négation de 有 est toujours 沒有, jamais 不有. C'est une exception importante : la plupart des verbes se nient avec 不, mais 有 se nie exclusivement avec 沒. Retiens : 沒有 = ne pas avoir, toujours.",
         },
         {
           type: "example",
@@ -108,18 +108,18 @@ export const unit45: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand un Taïwanais te demande 你有幾個兄弟姐妹？, tu peux répondre simplement : 我有一個姐姐 (j'ai une grande sœur) ou 我是獨生子/獨生女 (je suis fils/fille unique). Les Taïwanais adorent parler de la famille — c'est un sujet de conversation très courant.",
+            "Quand un Taïwanais te demande 你有幾個兄弟姐妹？, tu peux répondre simplement : 我有一個姐姐 (j'ai une grande sœur) ou 我是獨生子/獨生女 (je suis fils/fille unique). Les Taïwanais adorent parler de la famille. C'est un sujet de conversation très courant.",
         },
       ],
     },
     {
-      title: "La famille à Taïwan, une valeur centrale",
+      title: "La famille à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "À Taïwan, la famille n'est pas juste un lien biologique — c'est le pilier de la société. Les Taïwanais ont des liens familiaux beaucoup plus serrés que dans la plupart des pays occidentaux. Il est courant de vivre avec ses parents jusqu'au mariage, et même après. Les grands-parents participent activement à l'éducation des enfants.",
+            "Les Taïwanais ont des liens familiaux beaucoup plus serrés que dans la plupart des pays occidentaux. Il est courant de vivre avec ses parents jusqu'au mariage, et même après. Les grands-parents participent activement à l'éducation des enfants.",
         },
         {
           type: "example",
@@ -127,7 +127,7 @@ export const unit45: CourseUnit = {
           romanization: "wǒmen quánjiā yìqǐ zhù.",
           translation: "Toute notre famille vit ensemble.",
           content:
-            "Les familles multigénérationnelles sont encore très courantes à Taïwan. 全家 (quánjiā) signifie « toute la famille ». Vivre avec ses parents n'est pas un signe de dépendance mais de piété filiale (孝順, xiàoshùn), une valeur fondamentale de la culture chinoise.",
+            "Les familles multigénérationnelles sont encore très courantes à Taïwan. 全家 (quánjiā) signifie « toute la famille ». Vivre avec ses parents n'est pas un signe de dépendance mais de piété filiale (孝順, xiàoshùn), une valeur centrale de la culture chinoise.",
         },
         {
           type: "example",
@@ -140,12 +140,12 @@ export const unit45: CourseUnit = {
         {
           type: "text",
           content:
-            "Les relations entre amis sont aussi très valorisées à Taïwan. 朋友 (péngyǒu, ami), 同學 (tóngxué, camarade de classe) et 老師 (lǎoshī, professeur) sont des relations sociales importantes. Le professeur est particulièrement respecté — on dit 一日為師，終身為父 (un jour votre professeur, toujours votre père).",
+            "Les relations entre amis sont aussi très valorisées à Taïwan. 朋友 (péngyǒu, ami), 同學 (tóngxué, camarade de classe) et 老師 (lǎoshī, professeur) sont des relations sociales importantes. Le professeur est particulièrement respecté : on dit 一日為師，終身為父 (un jour votre professeur, toujours votre père).",
         },
         {
           type: "tip",
           content:
-            "Quand tu rencontres un Taïwanais, ne sois pas surpris si on te pose des questions sur ta famille dès les premières minutes. « Tu as des frères et sœurs ? », « Tes parents font quoi ? » — ce n'est pas indiscret, c'est une manière de montrer de l'intérêt et de créer du lien.",
+            "Quand tu rencontres un Taïwanais, ne sois pas surpris si on te pose des questions sur ta famille dès les premières minutes. « Tu as des frères et sœurs ? », « Tes parents font quoi ? » : ce n'est pas indiscret, c'est une manière de montrer de l'intérêt et de créer du lien.",
         },
       ],
     },
@@ -203,7 +203,7 @@ export const unit45: CourseUnit = {
         native: "對，他們住在巴黎。我很想他們。",
         romanization: "duì, tāmen zhù zài bālí. wǒ hěn xiǎng tāmen.",
         french: "Oui, ils habitent à Paris. Ils me manquent beaucoup.",
-        note: "想 (xiǎng) ici signifie « penser à / manquer ».",
+        note: "想 (xiǎng) ici signifie « penser à, manquer ».",
       },
       {
         speaker: "小明",
@@ -218,10 +218,10 @@ export const unit45: CourseUnit = {
   },
 
   keyPoints: [
-    "有/沒有 pour exprimer la possession — 有 se nie toujours avec 沒, jamais avec 不",
-    "Termes familiaux en chinois : distinction obligatoire entre aîné (哥哥/姐姐) et cadet (弟弟/妹妹)",
-    "幾個 pour demander combien (petites quantités) — structure : 幾 + classificateur + nom",
-    "La famille est une valeur centrale à Taïwan — sujet de conversation courant et important",
+    "有/沒有 pour exprimer la possession : 有 se nie toujours avec 沒, jamais avec 不.",
+    "Termes familiaux en chinois : distinction obligatoire entre aîné (哥哥/姐姐) et cadet (弟弟/妹妹).",
+    "幾個 pour demander combien (petites quantités). Structure : 幾 + classificateur + nom.",
+    "La famille compte beaucoup à Taïwan : c'est un sujet de conversation courant.",
   ],
 
   vocabulary: [
@@ -325,7 +325,7 @@ export const unit45: CourseUnit = {
       term: "先生",
       romanization: "xiānshēng",
       reading: "ㄒㄧㄢ ㄕㄥ",
-      french: "Mari / Monsieur",
+      french: "Mari, monsieur",
       english: "Husband / Mr.",
       example: {
         sentence: "我先生是法國人。",
@@ -337,7 +337,7 @@ export const unit45: CourseUnit = {
       term: "太太",
       romanization: "tàitai",
       reading: "ㄊㄞˋ ㄊㄞ˙",
-      french: "Épouse / Madame",
+      french: "Épouse, madame",
       english: "Wife / Mrs.",
       example: {
         sentence: "他太太是台灣人。",
@@ -397,7 +397,7 @@ export const unit45: CourseUnit = {
       term: "學生",
       romanization: "xuéshēng",
       reading: "ㄒㄩㄝˊ ㄕㄥ",
-      french: "Étudiant / Élève",
+      french: "Étudiant, élève",
       english: "Student",
       example: {
         sentence: "我是大學生。",
@@ -496,9 +496,9 @@ export const unit45: CourseUnit = {
       question:
         "Pourquoi un Taïwanais pourrait-il appeler un ami plus âgé 哥 ou 姐 ?",
       correctAnswer:
-        "C'est une marque de respect et de proximité — on utilise les termes familiaux même en dehors de la famille",
+        "C'est une marque de respect et de proximité : on utilise les termes familiaux même en dehors de la famille",
       options: [
-        "C'est une marque de respect et de proximité — on utilise les termes familiaux même en dehors de la famille",
+        "C'est une marque de respect et de proximité : on utilise les termes familiaux même en dehors de la famille",
         "Parce qu'il ne connaît pas son vrai nom",
         "C'est une erreur courante des Taïwanais",
         "Parce que tout le monde est considéré comme de la famille légalement",

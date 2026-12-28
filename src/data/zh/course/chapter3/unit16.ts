@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit16: CourseUnit = {
   id: "unit-16",
   number: 16,
-  title: "過 et 會 : expérience et futur",
+  title: "過 et 會 : l'expérience et le futur",
   titleNative: "過和會——經驗與未來",
   chapter: 3,
   description:
-    "Après avoir maîtrisé 了 (action accomplie), distingue maintenant 過 (expérience de vie) et 會 (futur/capacité). Apprends à choisir la bonne particule selon ton intention.",
+    "Après 了 (action accomplie), 過 pour une expérience vécue et 會 pour le futur ou une capacité. Comment choisir la bonne particule.",
   icon: "過",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "過 (guò) placé après le verbe indique une EXPÉRIENCE : le fait d'avoir vécu quelque chose au moins une fois dans sa vie. Ce n'est pas un moment précis, c'est un vécu général. 過 répond à la question : « as-tu déjà fait ça ? »",
+            "過 (guò) placé après le verbe indique une expérience : le fait d'avoir vécu quelque chose au moins une fois dans sa vie. Ce n'est pas un moment précis, c'est un vécu général. 過 répond à la question : « as-tu déjà fait ça ? »",
         },
         {
           type: "text",
           content:
-            "Structure : Sujet + Verbe + 過 + (Complément). Le placement est identique à 了 — juste après le verbe. Mais le sens est radicalement différent.",
+            "Structure : Sujet + Verbe + 過 + (Complément). Le placement est identique à 了 : juste après le verbe. Mais le sens est radicalement différent.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "La différence cruciale entre 了 et 過 réside dans la perspective. 了 pointe vers un événement SPÉCIFIQUE et son résultat. 過 pointe vers une EXPÉRIENCE GÉNÉRALE, indépendante du moment précis.",
+            "La différence entre 了 et 過 tient au point de vue. 了 pointe vers un événement spécifique et son résultat. 過 pointe vers une expérience générale, indépendante du moment précis.",
         },
         {
           type: "example",
@@ -95,7 +95,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "Négation de 過 : 沒(有) + Verbe + 過 = « n'avoir jamais fait ». Contrairement à 了 qui disparaît avec 沒, 過 RESTE dans la phrase négative.",
+            "Négation de 過 : 沒(有) + Verbe + 過 = « n'avoir jamais fait ». Contrairement à 了 qui disparaît avec 沒, 過 reste dans la phrase négative.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit16: CourseUnit = {
           romanization: "wǒ méi chī guò chòudòufu",
           translation: "Je n'ai jamais mangé de tofu puant",
           content:
-            "沒 + verbe + 過 : le 過 reste ! Compare : 我沒吃 (je n'ai pas mangé) vs 我沒吃過 (je n'ai JAMAIS mangé).",
+            "沒 + verbe + 過 : le 過 reste. Compare : 我沒吃 (je n'ai pas mangé) vs 我沒吃過 (je n'ai jamais mangé).",
         },
         {
           type: "tip",
@@ -119,25 +119,25 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "會 (huì) est un mot multifonction essentiel. Il se place AVANT le verbe (contrairement à 了 et 過 qui sont après). Il a trois usages majeurs qu'il faut savoir distinguer par le contexte.",
+            "會 (huì) sert à plusieurs choses. Il se place **avant** le verbe (contrairement à 了 et 過 qui sont après). Il a trois usages majeurs qu'il faut savoir distinguer par le contexte.",
         },
         {
           type: "text",
           content:
-            "USAGE 1 : FUTUR PROBABLE. 會 indique qu'une action va probablement se produire. C'est la façon la plus courante d'exprimer le futur en chinois.",
+            "Usage 1 : futur probable. 會 indique qu'une action va probablement se produire. C'est la façon la plus courante d'exprimer le futur en chinois.",
         },
         {
           type: "example",
           native: "我會去",
           romanization: "wǒ huì qù",
-          translation: "J'irai / Je vais y aller",
+          translation: "J'irai",
           content: "會 + verbe = action future. Intention ou prédiction.",
         },
         {
           type: "example",
           native: "明天會下雨",
           romanization: "míngtiān huì xiàyǔ",
-          translation: "Il pleuvra demain / Il va pleuvoir demain",
+          translation: "Il va pleuvoir demain",
           content: "會 pour une prédiction météo. Aucun sujet humain nécessaire.",
         },
         {
@@ -150,7 +150,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "USAGE 2 : CAPACITÉ ACQUISE. 會 indique qu'on a appris à faire quelque chose, qu'on possède une compétence. C'est l'équivalent de « savoir (faire) » en français.",
+            "Usage 2 : capacité acquise. 會 indique qu'on a appris à faire quelque chose, qu'on possède une compétence. C'est l'équivalent de « savoir (faire) » en français.",
         },
         {
           type: "example",
@@ -177,20 +177,20 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "USAGE 3 : POSSIBILITÉ. 會 exprime qu'une chose est possible, plausible. Souvent dans les questions.",
+            "Usage 3 : possibilité. 會 exprime qu'une chose est possible, plausible. Souvent dans les questions.",
         },
         {
           type: "example",
           native: "他會來嗎？",
           romanization: "tā huì lái ma?",
-          translation: "Est-ce qu'il viendra ? / C'est possible qu'il vienne ?",
+          translation: "Est-ce qu'il viendra ?",
           content:
-            "Selon le contexte, cette phrase peut exprimer le futur OU la possibilité. Le sens se comprend par la situation.",
+            "Selon le contexte, cette phrase peut exprimer le futur ou la possibilité. Le sens se comprend par la situation.",
         },
         {
           type: "text",
           content:
-            "Comment distinguer les 3 usages ? Le CONTEXTE est roi. 我會游泳 (capacité : je sais nager). 我明天會去游泳 (futur : j'irai nager demain). La présence d'un marqueur temporel (明天, 下個月...) oriente vers le futur. L'absence de marqueur temporel avec un verbe de compétence oriente vers la capacité.",
+            "Comment distinguer les 3 usages ? Regarde le contexte. 我會游泳 (capacité : je sais nager). 我明天會去游泳 (futur : j'irai nager demain). La présence d'un marqueur temporel (明天, 下個月...) oriente vers le futur. L'absence de marqueur temporel avec un verbe de compétence oriente vers la capacité.",
         },
         {
           type: "text",
@@ -214,18 +214,18 @@ export const unit16: CourseUnit = {
       ],
     },
     {
-      title: "了 vs 過 vs 會 : le grand tableau",
+      title: "了, 過 ou 會 : le tableau",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Voici le moment de synthèse. Avec 了 (unité 15), 過, et 會, tu disposes des trois outils aspectuels et temporels fondamentaux du chinois. Chacun répond à une question différente et s'utilise dans un contexte précis.",
+            "Avec 了 (unité 42), 過 et 會, tu as les trois outils du chinois pour le temps et l'aspect. Chacun répond à une question différente et s'utilise dans un contexte précis.",
         },
         {
           type: "comparison",
           content:
-            "LE GRAND TABLEAU :\n\n• 我吃了 = j'ai mangé (action terminée, moment précis)\n• 我吃過 = j'ai déjà mangé ça (expérience de vie)\n• 我會吃 = je mangerai / je sais manger\n\n• 我沒吃 = je n'ai pas mangé (négation spécifique)\n• 我沒吃過 = je n'ai jamais mangé ça (négation d'expérience)\n• 我不會吃 = je ne mangerai pas / je ne sais pas manger\n\n• 我去了台北 = je suis allé à Taipei (voyage spécifique)\n• 我去過台北 = je suis déjà allé à Taipei (dans ma vie)\n• 我會去台北 = j'irai à Taipei (futur)",
+            "Le grand tableau :\n\n• 我吃了 = j'ai mangé (action terminée, moment précis)\n• 我吃過 = j'ai déjà mangé ça (expérience de vie)\n• 我會吃 = je mangerai / je sais manger\n\n• 我沒吃 = je n'ai pas mangé (négation spécifique)\n• 我沒吃過 = je n'ai jamais mangé ça (négation d'expérience)\n• 我不會吃 = je ne mangerai pas / je ne sais pas manger\n\n• 我去了台北 = je suis allé à Taipei (voyage spécifique)\n• 我去過台北 = je suis déjà allé à Taipei (dans ma vie)\n• 我會去台北 = j'irai à Taipei (futur)",
         },
         {
           type: "tip",
@@ -271,7 +271,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "因為...所以... (yīnwèi...suǒyǐ...) = parce que...donc... C'est la structure cause-conséquence. En chinois, on exprime souvent les DEUX parties (cause ET conséquence), alors qu'en français on n'en met généralement qu'une.",
+            "因為...所以... (yīnwèi...suǒyǐ...) = parce que...donc... C'est la structure cause-conséquence. En chinois, on exprime souvent les deux parties (cause et conséquence), alors qu'en français on n'en met généralement qu'une.",
         },
         {
           type: "example",
@@ -303,7 +303,7 @@ export const unit16: CourseUnit = {
         {
           type: "text",
           content:
-            "然後 (ránhòu) = ensuite, et puis. Connecteur de séquence temporelle, indispensable pour raconter une suite d'événements.",
+            "然後 (ránhòu) = ensuite, et puis. Connecteur de séquence temporelle, qui sert à raconter une suite d'événements.",
         },
         {
           type: "example",
@@ -420,7 +420,7 @@ export const unit16: CourseUnit = {
       term: "會",
       romanization: "huì",
       reading: "ㄏㄨㄟˋ",
-      french: "Savoir (capacité) / aller (futur)",
+      french: "Savoir (capacité), aller (futur)",
       english: "Can (ability) / will (future)",
       example: {
         sentence: "我會說中文。",

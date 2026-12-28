@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit14: CourseUnit = {
   id: "unit-14",
   number: 14,
-  title: "Exprimer ses goûts et opinions",
+  title: "Exprimer ses goûts et ses opinions",
   titleNative: "表達喜好和意見",
   chapter: 3,
   description:
-    "Apprends à dire ce que tu aimes, ce que tu penses, et à comparer les choses entre elles. Découvre aussi pourquoi les Taïwanais préfèrent la communication indirecte.",
+    "Dire ce que tu aimes, ce que tu penses, et comparer. Et pourquoi les Taïwanais préfèrent dire les choses indirectement.",
   icon: "喜",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, exprimer ses goûts et opinions utilise des structures très simples. Trois verbes clés couvrent l'essentiel : 喜歡 (aimer), 想 (vouloir/penser), et 覺得 (penser/trouver). Contrairement au français, il n'y a aucune conjugaison : la structure reste identique quelle que soit la personne.",
+            "En chinois, exprimer ses goûts et opinions utilise des structures très simples. Trois verbes suffisent le plus souvent : 喜歡 (aimer), 想 (vouloir/penser), et 覺得 (penser/trouver). Contrairement au français, il n'y a aucune conjugaison : la structure reste identique quelle que soit la personne.",
         },
         {
           type: "text",
@@ -144,17 +144,17 @@ export const unit14: CourseUnit = {
         {
           type: "tip",
           content:
-            "Attention : dans la structure avec 比, on ne met PAS 很 devant l'adjectif. On dit 台北比高雄大, jamais *台北比高雄很大. 很 et 比 sont incompatibles.",
+            "Attention : dans la structure avec 比, on ne met pas 很 devant l'adjectif. On dit 台北比高雄大, jamais *台北比高雄很大. 很 et 比 sont incompatibles.",
         },
         {
           type: "text",
           content:
-            "Le chinois a un système de comparaison d'une simplicité élégante. Là où le français change la forme de l'adjectif (grand, plus grand, le plus grand), le chinois garde l'adjectif identique et ajoute un mot devant : 比 (bǐ, plus que), 更 (gèng, encore plus), 最 (zuì, le plus). La structure est toujours : A + 比 + B + adjectif. JAMAIS de 很 avec 比 — c'est l'erreur numéro 1 des débutants. On ne dit PAS 台北比高雄很大, on dit 台北比高雄大. Pourquoi ? Parce que 很 est un marqueur neutre de liaison entre sujet et adjectif (台北很大 = Taipei est grand). Quand 比 est présent, c'est LUI qui fait la liaison comparative — 很 devient redondant et grammaticalement incorrect. C'est comme si en français on disait « plus très grand » — ça ne fonctionne pas.",
+            "Comparer est simple en chinois. Là où le français change la forme de l'adjectif (grand, plus grand, le plus grand), le chinois garde l'adjectif identique et ajoute un mot devant : 比 (bǐ, plus que), 更 (gèng, encore plus), 最 (zuì, le plus). La structure est toujours : A + 比 + B + adjectif. Jamais de 很 avec 比, l'erreur la plus courante des débutants : on ne dit pas 台北比高雄很大, on dit 台北比高雄大. Pourquoi ? Parce que 很 est un marqueur neutre de liaison entre sujet et adjectif (台北很大 = Taipei est grand). Quand 比 est présent, c'est lui qui fait la liaison comparative : 很 devient redondant et grammaticalement incorrect. C'est comme si en français on disait « plus très grand ». Ça ne fonctionne pas.",
         },
         {
           type: "text",
           content:
-            "Il existe aussi des structures plus nuancées pour exprimer des différences de degré. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) après l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas être binaire dans ses comparaisons — exactement comme les Taïwanais qui préfèrent la nuance à l'affirmation tranchée.",
+            "Il existe aussi des structures plus nuancées pour exprimer des différences de degré. Pour dire « un peu plus que », on ajoute 一點 (yìdiǎn) après l'adjectif : 台北比高雄大一點 (Taipei est un peu plus grand que Kaohsiung). Pour dire « beaucoup plus que », on utilise 多了 (duō le) ou 得多 (de duō) : 台北比高雄大多了 (Taipei est beaucoup plus grand que Kaohsiung). Ces nuances permettent de ne pas être binaire dans ses comparaisons, exactement comme les Taïwanais qui préfèrent la nuance à l'affirmation tranchée.",
         },
         {
           type: "example",
@@ -173,7 +173,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour la forme négative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise PAS 不比 pour une simple négation de comparaison. 不比 existe mais a un sens différent et plus avancé (« n'est pas forcément plus... que »). Au niveau débutant, tiens-toi à 沒有.",
+            "Pour la forme négative de la comparaison, on utilise 沒有 (méiyǒu) au lieu de 比. La structure est : A 沒有 B + adjectif = A n'est pas aussi [adjectif] que B. Par exemple : 高雄沒有台北大 (Kaohsiung n'est pas aussi grand que Taipei). Attention : on n'utilise pas 不比 pour une simple négation de comparaison. 不比 existe mais a un sens différent et plus avancé (« n'est pas forcément plus... que »). Au niveau débutant, tiens-toi à 沒有.",
         },
         {
           type: "example",
@@ -196,7 +196,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "還好 (háihǎo) est l'expression miracle. Littéralement « encore bon », elle signifie « bof, ça va, pas mal ». C'est LA réponse non-engageante par excellence. Un Taïwanais à qui on demande son avis utilisera souvent 還好 pour ne froisser personne.",
+            "還好 (háihǎo) veut dire littéralement « encore bon », c'est-à-dire « bof, ça va, pas mal ». C'est la réponse qui n'engage à rien. Un Taïwanais à qui on demande son avis utilisera souvent 還好 pour ne froisser personne.",
         },
         {
           type: "example",
@@ -220,7 +220,7 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Dire « non » directement est souvent évité. Au lieu de 不行 (bùxíng, « c'est pas possible »), on préfèrera 可能不行 (kěnéng bùxíng, « c'est peut-être pas possible »), ou encore 我再想想 (wǒ zài xiǎngxiǎng, « je vais y réfléchir ») — qui signifie souvent « non » de façon polie.",
+            "Dire « non » directement est souvent évité. Au lieu de 不行 (bùxíng, « c'est pas possible »), on préférera 可能不行 (kěnéng bùxíng, « c'est peut-être pas possible »), ou encore 我再想想 (wǒ zài xiǎngxiǎng, « je vais y réfléchir »), qui signifie souvent « non » de façon polie.",
         },
         {
           type: "comparison",
@@ -230,12 +230,12 @@ export const unit14: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taïwanais évitent la confrontation directe. Quand quelqu'un demande ton avis et que tu n'aimes pas quelque chose, tu ne dis JAMAIS 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Tu dis 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on te propose quelque chose que tu ne veux pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprendre à refuser poliment est une compétence sociale ESSENTIELLE à Taïwan. Si tu es trop direct, les Taïwanais seront gênés — pas fâchés, mais gênés. Et ils éviteront de te reproposer quoi que ce soit.",
+            "Les Taïwanais évitent la confrontation directe. Quand quelqu'un demande ton avis et que tu n'aimes pas quelque chose, tu ne dis jamais 不好 (bù hǎo, pas bon) ou 難吃 (nánchī, pas bon/dégoûtant). Tu dis 還好 (háihǎo, bof/ça va), 不錯 (búcuò, pas mal, même si c'est moyen), ou 我覺得還可以 (wǒ juéde hái kěyǐ, je pense que c'est ok). C'est la même chose quand on te propose quelque chose que tu ne veux pas : au lieu de 不要 (bú yào, non), on dit 我再想想 (wǒ zài xiǎngxiǎng, laissez-moi réfléchir) ou 下次吧 (xià cì ba, la prochaine fois). Apprends à refuser poliment. Si tu es trop direct, les Taïwanais seront gênés, pas fâchés, mais gênés. Et ils éviteront de te reproposer quoi que ce soit.",
         },
         {
           type: "text",
           content:
-            "Voici un guide pratique des expressions pour exprimer des opinions négatives de manière appropriée à Taïwan, classées de la plus neutre à la plus négative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ça va » — la réponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ça peut aller » — légèrement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ça ordinaire » — un cran en-dessous, honnête sans être blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitué » — parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que MOI je n'y suis pas habitué. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ça ne me convient peut-être pas » — blâme SOI-MÊME plutôt que la chose. Très taïwanais.\n\nDans tous les cas, la stratégie est la même : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitué » ou « pas adapté », plutôt que de dire que la chose est mauvaise. C'est une gymnastique mentale pour un Français, mais elle deviendra naturelle avec le temps.",
+            "Voici comment donner un avis négatif à Taïwan, de la formule la plus neutre à la plus négative (mais toujours polie) :\n\n- 還好 (háihǎo) : « bof, ça va », la réponse la plus neutre possible. Universelle.\n- 還可以 (hái kěyǐ) : « ça peut aller », légèrement positif mais sans enthousiasme.\n- 我覺得普通 (wǒ juéde pǔtōng) : « je trouve ça ordinaire », un cran en dessous, honnête sans être blessant.\n- 不太習慣 (bú tài xíguàn) : « je ne suis pas trop habitué », parfait pour rejeter un plat sans critiquer. « Ce n'est pas mauvais, c'est juste que moi je n'y suis pas habitué. »\n- 可能不太適合我 (kěnéng bú tài shìhé wǒ) : « ça ne me convient peut-être pas », blâme soi-même plutôt que la chose. Très taïwanais.\n\nDans tous les cas, la stratégie est la même : ne jamais attaquer directement la chose ou la personne. Toujours se positionner comme celui qui n'est « pas habitué » ou « pas adapté », plutôt que de dire que la chose est mauvaise. C'est une gymnastique pour un Français, mais elle devient naturelle avec le temps.",
         },
         {
           type: "example",
@@ -254,7 +254,7 @@ export const unit14: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil pratique : quand on te demande 怎麼樣？ (c'est comment ?), commence par 不錯 (pas mal / plutôt bien). C'est poli, positif, et parfaitement adapté à la culture. Tu peux ensuite préciser avec 可是... (mais...) si tu as une critique.",
+            "Quand on te demande 怎麼樣？ (c'est comment ?), commence par 不錯 (pas mal / plutôt bien). C'est poli, positif, et parfaitement adapté à la culture. Tu peux ensuite préciser avec 可是... (mais...) si tu as une critique.",
         },
       ],
     },
@@ -551,7 +551,7 @@ export const unit14: CourseUnit = {
       options: ["覺得", "喜歡", "想", "比"],
       optionsHint: ["juéde", "xǐhuān", "xiǎng", "bǐ"],
       optionsReading: ["ㄐㄩㄝˊ ㄉㄜ", "ㄒㄧˇ ㄏㄨㄢ", "ㄒㄧㄤˇ", "ㄅㄧˇ"],
-      hint: "Quel mot signifie « trouver que / penser que » ?",
+      hint: "Quel mot signifie « trouver que, penser que » ?",
     },
     {
       id: "unit-14-ex2",
@@ -566,9 +566,9 @@ export const unit14: CourseUnit = {
       id: "unit-14-ex3",
       type: "comprehension",
       question: "Un ami taïwanais te dit 還好 quand tu demandes son avis sur un restaurant. Que veut-il dire ?",
-      correctAnswer: "C'est moyen / ça va (réponse neutre et polie)",
+      correctAnswer: "C'est moyen, ça va (réponse neutre et polie)",
       options: [
-        "C'est moyen / ça va (réponse neutre et polie)",
+        "C'est moyen, ça va (réponse neutre et polie)",
         "C'est excellent, j'adore",
         "C'est terrible, je déteste",
         "Il ne comprend pas la question",

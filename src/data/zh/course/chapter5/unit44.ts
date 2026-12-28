@@ -3,22 +3,22 @@ import type { CourseUnit } from "@/types/course";
 export const unit44: CourseUnit = {
   id: "unit-44",
   number: 44,
-  title: "Révision 2 : chapitres 3 et 4",
+  title: "Réviser les deux 了, la comparaison, la politesse",
   titleNative: "複習二——第三、四章總複習",
   chapter: 5,
   description:
-    "Unité de révision pure. On révise la grammaire des chapitres 3 et 4 : 了₁, 了₂, 過, 會, les comparaisons (比/更/最), la face (面子) et la politesse.",
+    "La grammaire des chapitres 3 et 4 : 了₁, 了₂, 過, 會, les comparaisons (比/更/最), la face (面子) et la politesse.",
   icon: "複",
 
   sections: [
     {
-      title: "Rappel grammaire chapitres 3-4",
+      title: "Rappel de grammaire, chapitres 3 et 4",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "POINT 1 — 了₁ (accompli). Se place APRÈS le verbe, avant le complément. Marque l'accomplissement, PAS le passé. Interdit avec les habitudes, 是, et la négation 沒. 我吃了飯 (j'ai mangé). 沒吃 (je n'ai pas mangé, sans 了).",
+            "**Point 1 : 了₁ (accompli).** Se place après le verbe, avant le complément. Marque l'accomplissement, pas le passé. Interdit avec les habitudes, 是, et la négation 沒. 我吃了飯 (j'ai mangé). 沒吃 (je n'ai pas mangé, sans 了).",
         },
         {
           type: "example",
@@ -30,27 +30,27 @@ export const unit44: CourseUnit = {
         {
           type: "text",
           content:
-            "POINT 2 — 了₂ (changement de situation). Se place en FIN de phrase. Marque un changement : quelque chose qui n'était pas le cas avant l'est maintenant. 我不吃了 (je ne mange plus — changement). 天氣冷了 (le temps est devenu froid).",
+            "**Point 2 : 了₂ (changement de situation).** Se place en fin de phrase. Marque un changement : quelque chose qui n'était pas le cas avant l'est maintenant. 我不吃了 (je ne mange plus, changement). 天氣冷了 (le temps est devenu froid).",
         },
         {
           type: "text",
           content:
-            "POINT 3 — 過 (expérience). « Avoir déjà fait qqch dans sa vie ». 我吃過臭豆腐 (j'ai déjà mangé du tofu puant). Négation : 沒...過 (我沒去過日本, je ne suis jamais allé au Japon).",
+            "**Point 3 : 過 (expérience).** « Avoir déjà fait quelque chose dans sa vie ». 我吃過臭豆腐 (j'ai déjà mangé du tofu puant). Négation : 沒...過 (我沒去過日本, je ne suis jamais allé au Japon).",
         },
         {
           type: "text",
           content:
-            "POINT 4 — 會 (futur/capacité). 我明天會去 (j'irai demain). 我會說中文 (je sais parler chinois). Négation : 不會.",
+            "**Point 4 : 會 (futur/capacité).** 我明天會去 (j'irai demain). 我會說中文 (je sais parler chinois). Négation : 不會.",
         },
         {
           type: "text",
           content:
-            "POINT 5 — Comparaisons. 比 (plus que) : A 比 B + adjectif. 更 (encore plus). 最 (le plus). 台北比台中大 (Taipei est plus grand que Taichung). 台北最大 (Taipei est le plus grand).",
+            "**Point 5 : comparaisons.** 比 (plus que) : A 比 B + adjectif. 更 (encore plus). 最 (le plus). 台北比台中大 (Taipei est plus grand que Taichung). 台北最大 (Taipei est le plus grand).",
         },
         {
           type: "text",
           content:
-            "POINT 6 — Politesse et face (面子). 不好意思 (gêne légère), 對不起 (vraie excuse), 抱歉 (formel). Registre formel : 您, 請問. Refus indirect : 可能不行, 我再想想, 下次吧 = non poli.",
+            "**Point 6 : politesse et face (面子).** 不好意思 (gêne légère), 對不起 (vraie excuse), 抱歉 (formel). Registre formel : 您, 請問. Refus indirect : 可能不行, 我再想想, 下次吧 = non poli.",
         },
         {
           type: "example",
@@ -142,10 +142,10 @@ export const unit44: CourseUnit = {
   ],
 
   keyPoints: [
-    "了₁ (accompli) vs 了₂ (changement) : même caractère, positions et sens différents",
-    "過 pour les expériences de vie, 會 pour le futur et les capacités",
-    "比/更/最 pour comparer — ne pas ajouter de 很 dans A 比 B + adjectif",
-    "La politesse est un système : 不好意思 (léger) < 對不起 (sérieux) < 抱歉 (formel)",
+    "了₁ (accompli) vs 了₂ (changement) : même caractère, positions et sens différents.",
+    "過 pour les expériences de vie, 會 pour le futur et les capacités.",
+    "比/更/最 pour comparer : ne pas ajouter de 很 dans A 比 B + adjectif.",
+    "La politesse est un système : 不好意思 (léger) < 對不起 (sérieux) < 抱歉 (formel).",
   ],
 
   vocabulary: [],
@@ -211,9 +211,9 @@ export const unit44: CourseUnit = {
       id: "unit-44-ex6",
       type: "comprehension",
       question: "Un Taïwanais te dit « 可能不行 ». Que veut-il dire ?",
-      correctAnswer: "C'est un refus poli — il dit non sans le dire directement",
+      correctAnswer: "C'est un refus poli : il dit non sans le dire directement",
       options: [
-        "C'est un refus poli — il dit non sans le dire directement",
+        "C'est un refus poli : il dit non sans le dire directement",
         "Il hésite vraiment et va peut-être accepter",
         "Il demande si c'est possible",
         "Il dit que c'est impossible pour tout le monde",

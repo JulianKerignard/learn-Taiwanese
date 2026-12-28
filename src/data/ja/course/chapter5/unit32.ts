@@ -7,7 +7,7 @@ export const unit32: CourseUnit = {
   title: "Tout ce qui précède le nom : les relatives",
   titleNative: "名詞を修飾する文",
   description:
-    "昨日買った本 = « le livre que j'ai acheté hier ». Le japonais place la proposition relative avant le nom, sans pronom relatif : c'est le renversement qui bloque la lecture, et l'unité qui la débloque. Puis 〜とき、〜あいだ et les nominalisateurs こと et の.",
+    "昨日買った本 = « le livre que j'ai acheté hier ». Le japonais place la proposition relative avant le nom, sans pronom relatif : c'est ce renversement qui gêne la lecture au début. Puis 〜とき、〜あいだ et les nominalisateurs こと et の.",
   icon: "修",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français accroche la relative derrière le nom et la relie par un pronom : « le livre que j'ai acheté hier ». Le japonais fait exactement l'inverse et se passe du pronom : la proposition entière se pose devant le nom, comme un adjectif, et rien ne vient signaler la jointure. 昨日買った本, mot à mot « hier-acheté-livre ». Il n'existe ni que, ni qui, ni où, ni dont — c'est le sens seul qui indique quel rôle le nom joue dans la proposition qui le précède.",
+            "Le français accroche la relative derrière le nom et la relie par un pronom : « le livre que j'ai acheté hier ». Le japonais fait exactement l'inverse et se passe du pronom : la proposition entière se pose devant le nom, comme un adjectif, et rien ne vient signaler la jointure. 昨日買った本, mot à mot « hier-acheté-livre ». Il n'existe ni que, ni qui, ni où, ni dont : c'est le sens seul qui indique quel rôle le nom joue dans la proposition qui le précède.",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "Quand la proposition qui précède le nom contient son propre sujet, ce sujet prend が. Jamais は. La raison est structurelle : は ne marque pas le sujet, il pose le thème de la phrase entière, et une proposition enfermée dans un groupe nominal n'a pas de thème à poser. Dans une relative courte, が peut d'ailleurs être remplacé par の — 母が作った料理 et 母の作った料理 sont tous les deux corrects, le second sonnant un peu plus écrit.",
+            "Quand la proposition qui précède le nom contient son propre sujet, ce sujet prend が. Jamais は. La raison est structurelle : は ne marque pas le sujet, il pose le thème de la phrase entière, et une proposition enfermée dans un groupe nominal n'a pas de thème à poser. Dans une relative courte, が peut d'ailleurs être remplacé par の : 母が作った料理 et 母の作った料理 sont tous les deux corrects, le second sonnant un peu plus écrit.",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "Entraîne-toi sur des groupes nominaux isolés avant d'attaquer des phrases : わたしが住んでいる町、父が撮った写真、日本語で書いた手紙. Dix minutes par jour sur ce type de blocs valent mieux qu'une heure de traduction linéaire — c'est le réflexe de remontée qu'on installe, pas du vocabulaire.",
+            "Entraîne-toi sur des groupes nominaux isolés avant d'attaquer des phrases : わたしが住んでいる町、父が撮った写真、日本語で書いた手紙. Dix minutes par jour sur ce type de blocs valent mieux qu'une heure de traduction linéaire. C'est le réflexe de remontée qu'on installe, pas du vocabulaire.",
         },
       ],
     },
@@ -110,7 +110,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "とき est un nom : il signifie « le moment ». Ce qui explique tout le reste — 「日本へ行くとき」 n'est rien d'autre qu'un déterminant posé devant ce nom, exactement comme 買った本. La règle de forme est donc la même : forme neutre devant とき, jamais ます. Avec un nom on intercale の (子どものとき), avec un adjectif en な on garde な (元気なとき), avec un adjectif en い on ne change rien (忙しいとき).",
+            "とき est un nom : il signifie « le moment ». Ce qui explique tout le reste : 「日本へ行くとき」 n'est rien d'autre qu'un déterminant posé devant ce nom, exactement comme 買った本. La règle de forme est donc la même : forme neutre devant とき, jamais ます. Avec un nom on intercale の (子どものとき), avec un adjectif en な on garde な (元気なとき), avec un adjectif en い on ne change rien (忙しいとき).",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit32: CourseUnit = {
           romanization: "nihon e iku toki, kuukou de kono hon o kaimashita.",
           translation: "Quand je suis parti au Japon, j'ai acheté ce livre à l'aéroport.",
           content:
-            "行くとき, au non-passé : au moment de l'achat, le voyage n'était pas accompli. L'achat a donc eu lieu avant l'arrivée — ici, à l'aéroport de départ. Le temps de とき ne se calcule pas par rapport à maintenant, mais par rapport à l'action de la phrase principale.",
+            "行くとき, au non-passé : au moment de l'achat, le voyage n'était pas accompli. L'achat a donc eu lieu avant l'arrivée : ici, à l'aéroport de départ. Le temps de とき ne se calcule pas par rapport à maintenant, mais par rapport à l'action de la phrase principale.",
         },
         {
           type: "example",
@@ -139,7 +139,7 @@ export const unit32: CourseUnit = {
           romanization: "natsuyasumi no aida ni, Kyouto e ikimashita.",
           translation: "Pendant les vacances d'été, je suis allé à Kyoto.",
           content:
-            "あいだに : le voyage occupe un moment des vacances, pas la totalité. Avec あいだ sans に — 夏休みのあいだ、ずっと勉強しました — l'action couvrirait tout l'intervalle. Réflexe : action ponctuelle → あいだに ; action continue → あいだ.",
+            "あいだに : le voyage occupe un moment des vacances, pas la totalité. Avec あいだ sans に (夏休みのあいだ、ずっと勉強しました), l'action couvrirait tout l'intervalle. Réflexe : action ponctuelle → あいだに ; action continue → あいだ.",
         },
         {
           type: "warning",
@@ -155,7 +155,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "Dernière application du même mécanisme. Pour qu'une proposition devienne sujet ou complément — « lire des livres », « le fait que… » — on la termine par こと ou par の, deux noms vides posés derrière la forme neutre. 日本語を勉強すること, littéralement « la chose d'étudier le japonais ». La proposition entière se comporte alors comme un nom et reçoit が, を ou は.",
+            "Dernière application du même mécanisme. Pour qu'une proposition devienne sujet ou complément (« lire des livres », « le fait que… »), on la termine par こと ou par の, deux noms vides posés derrière la forme neutre. 日本語を勉強すること, littéralement « la chose d'étudier le japonais ». La proposition entière se comporte alors comme un nom et reçoit が, を ou は.",
         },
         {
           type: "example",
@@ -168,7 +168,7 @@ export const unit32: CourseUnit = {
         {
           type: "text",
           content:
-            "Le partage entre les deux est assez net. の s'impose pour un événement concret, perçu ou simultané, notamment après les verbes de perception : 見る、聞く、手伝う. こと s'impose pour une notion abstraite ou générale, et dans les tournures figées : 〜ことができる, 趣味は〜こと. Après です, seul こと est possible : 「趣味は本を読むことです」 — 「読むのです」 signifie tout autre chose, c'est une explication.",
+            "Le partage entre les deux est assez net. の s'impose pour un événement concret, perçu ou simultané, notamment après les verbes de perception : 見る、聞く、手伝う. こと s'impose pour une notion abstraite ou générale, et dans les tournures figées : 〜ことができる, 趣味は〜こと. Après です, seul こと est possible : 「趣味は本を読むことです」. 「読むのです」 signifie tout autre chose, c'est une explication.",
         },
         {
           type: "example",
@@ -176,7 +176,7 @@ export const unit32: CourseUnit = {
           romanization: "tomodachi ga utau no o kikimashita.",
           translation: "J'ai entendu mon ami chanter.",
           content:
-            "Verbe de perception, donc の obligatoire — 「歌うことを聞きました」 est faux. Et remarque le sujet interne 友だちが : le が des relatives, encore une fois, parce que la proposition est enchâssée.",
+            "Verbe de perception, donc の obligatoire : 「歌うことを聞きました」 est faux. Et remarque le sujet interne 友だちが : le が des relatives, encore une fois, parce que la proposition est enchâssée.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit32: CourseUnit = {
         {
           type: "tip",
           content:
-            "C'est ici que la lecture de textes réels devient possible. Une phrase de journal n'est presque jamais compliquée : c'est un empilement de déterminants devant un nom, terminé par un verbe. Trouve le nom-tête, remonte vers la gauche, isole chaque forme neutre — la longueur cesse d'être un obstacle.",
+            "C'est ici que la lecture de textes réels devient possible. Une phrase de journal n'est presque jamais compliquée : c'est un empilement de déterminants devant un nom, terminé par un verbe. Trouve le nom-tête, remonte vers la gauche, isole chaque forme neutre : la longueur cesse d'être un obstacle.",
         },
       ],
     },
@@ -238,7 +238,7 @@ export const unit32: CourseUnit = {
         native: "名前を書いたかばんが一つあります。これですか。",
         romanization: "namae o kaita kaban ga hitotsu arimasu. kore desu ka.",
         french: "Nous avons un sac sur lequel un nom est écrit. C'est celui-ci ?",
-        note: "名前を書いたかばん : ici かばん n'est ni le sujet ni l'objet de 書く, c'est le support. Aucun marqueur ne le dit — seul le sens permet de le comprendre.",
+        note: "名前を書いたかばん : ici かばん n'est ni le sujet ni l'objet de 書く, c'est le support. Aucun marqueur ne le dit : seul le sens permet de le comprendre.",
       },
       {
         speaker: "客",

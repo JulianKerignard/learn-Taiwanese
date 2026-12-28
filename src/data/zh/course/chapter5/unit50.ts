@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit50: CourseUnit = {
   id: "unit-50",
   number: 50,
-  title: "Révision HSK 2 : bilan complet",
+  title: "Réviser 把, les conditions et les projets",
   titleNative: "HSK二級總複習",
   chapter: 5,
   description:
-    "Révision complète de la grammaire et du vocabulaire du niveau HSK 2",
+    "Une révision du HSK 2 : les particules, les émotions et les opinions, la condition, les projets et la durée.",
   icon: "複",
 
   sections: [
@@ -18,21 +18,21 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "了 — DEUX FONCTIONS DISTINCTES. 1) 了 verbal (action accomplie) : placé juste après le verbe. 我吃了飯 (j'ai mangé). 2) 了 de changement d'état : placé en fin de phrase. 他生氣了 (il s'est mis en colère). Ces deux 了 peuvent coexister : 我吃了三碗飯了 (j'ai déjà mangé trois bols de riz — action accomplie + nouvel état).",
+            "了 : deux fonctions distinctes. 1) 了 verbal (action accomplie) : placé juste après le verbe. 我吃了飯 (j'ai mangé). 2) 了 de changement d'état : placé en fin de phrase. 他生氣了 (il s'est mis en colère). Ces deux 了 peuvent coexister : 我吃了三碗飯了 (j'ai déjà mangé trois bols de riz, action accomplie + nouvel état).",
         },
         {
           type: "example",
           native: "我昨天買了一本書。/ 天氣變冷了。",
           romanization: "wǒ zuótiān mǎi le yì běn shū. / tiānqì biàn lěng le.",
           translation:
-            "J'ai acheté un livre hier. / Le temps est devenu froid.",
+            "J'ai acheté un livre hier. Le temps est devenu froid.",
           content:
             "Premier 了 : action accomplie (après le verbe). Deuxième 了 : changement d'état (fin de phrase).",
         },
         {
           type: "text",
           content:
-            "過 (guò) — L'EXPÉRIENCE. Indique qu'on a fait quelque chose au moins une fois. Structure : sujet + verbe + 過 + objet. 我去過台灣 (je suis déjà allé à Taïwan). Négation : 沒 + verbe + 過. 我沒去過日本 (je ne suis jamais allé au Japon).",
+            "過 (guò) : l'expérience. Indique qu'on a fait quelque chose au moins une fois. Structure : sujet + verbe + 過 + objet. 我去過台灣 (je suis déjà allé à Taïwan). Négation : 沒 + verbe + 過. 我沒去過日本 (je ne suis jamais allé au Japon).",
         },
         {
           type: "example",
@@ -46,7 +46,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "會 (huì) — DEUX SENS. 1) Capacité apprise : 我會說中文 (je sais parler chinois). 2) Futur probable : 明天會下雨 (il va pleuvoir demain). Négation : 不會. 我不會游泳 (je ne sais pas nager) / 明天不會下雨 (il ne pleuvra pas demain).",
+            "會 (huì) : deux sens. 1) Capacité apprise : 我會說中文 (je sais parler chinois). 2) Futur probable : 明天會下雨 (il va pleuvoir demain). Négation : 不會. 我不會游泳 (je ne sais pas nager) / 明天不會下雨 (il ne pleuvra pas demain).",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "把 (bǎ) — STRUCTURE DE DISPOSITION. Sujet + 把 + objet + verbe + complément. Met l'accent sur ce qu'on fait à l'objet. 請你把門關上 (ferme la porte, s'il te plaît). Le verbe doit avoir un complément après (résultat, direction, 了, etc.).",
+            "把 (bǎ) : structure de disposition. Sujet + 把 + objet + verbe + complément. Met l'accent sur ce qu'on fait à l'objet. 請你把門關上 (ferme la porte, s'il te plaît). Le verbe doit avoir un complément après (résultat, direction, 了, etc.).",
         },
         {
           type: "example",
@@ -84,12 +84,12 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "ÉMOTIONS — 高興 (content), 難過 (triste), 生氣 (en colère), 緊張 (nerveux), 興奮 (excité), 擔心 (inquiet), 無聊 (ennuyé), 開心 (joyeux). Structure : 我很 + émotion ou 我覺得很 + émotion.",
+            "**Émotions.** 高興 (content), 難過 (triste), 生氣 (en colère), 緊張 (nerveux), 興奮 (excité), 擔心 (inquiet), 無聊 (ennuyé), 開心 (joyeux). Structure : 我很 + émotion ou 我覺得很 + émotion.",
         },
         {
           type: "text",
           content:
-            "EXPRIMER UN AVIS — 覺得 (juéde, trouver/penser que) : 我覺得台灣很美 (je trouve que Taïwan est beau). 讓 (ràng, faire que) : 這件事讓我很開心 (cette chose me rend heureux). 對...有興趣 (s'intéresser à).",
+            "**Exprimer un avis.** 覺得 (juéde, trouver/penser que) : 我覺得台灣很美 (je trouve que Taïwan est beau). 讓 (ràng, faire que) : 這件事讓我很開心 (cette chose me rend heureux). 對...有興趣 (s'intéresser à).",
         },
         {
           type: "example",
@@ -104,7 +104,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "COMPARAISONS — 比 (bǐ) : A + 比 + B + adjectif. 台北比台南大 (Taipei est plus grand que Tainan). 跟...一樣 : A + 跟 + B + 一樣 + adjectif. 他跟我一樣高 (il est aussi grand que moi). 沒有...那麼 : A + 沒有 + B + 那麼 + adj. 今天沒有昨天那麼熱 (aujourd'hui il ne fait pas aussi chaud qu'hier).",
+            "**Comparaisons.** 比 (bǐ) : A + 比 + B + adjectif. 台北比台南大 (Taipei est plus grand que Tainan). 跟...一樣 : A + 跟 + B + 一樣 + adjectif. 他跟我一樣高 (il est aussi grand que moi). 沒有...那麼 : A + 沒有 + B + 那麼 + adj. 今天沒有昨天那麼熱 (aujourd'hui il ne fait pas aussi chaud qu'hier).",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "VOCABULAIRE SOCIAL — 幫忙 (aider), 介紹 (présenter quelqu'un), 邀請 (inviter), 同意 (être d'accord), 拒絕 (refuser), 感謝 (remercier), 道歉 (s'excuser). Ces mots permettent de gérer les interactions sociales courantes.",
+            "**Vocabulaire social.** 幫忙 (aider), 介紹 (présenter quelqu'un), 邀請 (inviter), 同意 (être d'accord), 拒絕 (refuser), 感謝 (remercier), 道歉 (s'excuser). Ces mots permettent de gérer les interactions sociales courantes.",
         },
         {
           type: "tip",
@@ -128,13 +128,13 @@ export const unit50: CourseUnit = {
       ],
     },
     {
-      title: "Expressions avancées : conditions, projets, durée",
+      title: "Conditions, projets, durée",
       type: "practice",
       content: [
         {
           type: "text",
           content:
-            "如果...就... (rúguǒ...jiù...) — CONDITION. Si... alors... Structure : 如果 + condition, 主語 + 就 + résultat. 如果明天下雨，我就不去了 (s'il pleut demain, je n'irai pas). 就 peut être omis à l'oral mais renforce le lien logique.",
+            "如果...就... (rúguǒ...jiù...) : condition. Si... alors... Structure : 如果 + condition, 主語 + 就 + résultat. 如果明天下雨，我就不去了 (s'il pleut demain, je n'irai pas). 就 peut être omis à l'oral mais renforce le lien logique.",
         },
         {
           type: "example",
@@ -147,7 +147,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "PROJETS ET INTENTIONS — 打算 (dǎsuàn, avoir l'intention de) : plan concret. 希望 (xīwàng, espérer) : souhait. 想要 (xiǎngyào, vouloir/avoir envie de) : désir. Du plus vague au plus concret : 想 → 想要 → 打算 → 決定.",
+            "**Projets et intentions.** 打算 (dǎsuàn, avoir l'intention de) : plan concret. 希望 (xīwàng, espérer) : souhait. 想要 (xiǎngyào, vouloir/avoir envie de) : désir. Du plus vague au plus concret : 想 → 想要 → 打算 → 決定.",
         },
         {
           type: "example",
@@ -162,7 +162,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "DURÉE — Verbe + durée : 我學了兩年中文 (j'ai étudié le chinois pendant deux ans). Verbe + 了 + durée + 了 : action qui continue. 我學了兩年中文了 (j'étudie le chinois depuis deux ans — et ça continue). 從...到... : de... à... 從早上到晚上 (du matin au soir).",
+            "**Durée.** Verbe + durée : 我學了兩年中文 (j'ai étudié le chinois pendant deux ans). Verbe + 了 + durée + 了 : action qui continue. 我學了兩年中文了 (j'étudie le chinois depuis deux ans, et ça continue). 從...到... : de... à... 從早上到晚上 (du matin au soir).",
         },
         {
           type: "example",
@@ -177,7 +177,7 @@ export const unit50: CourseUnit = {
         {
           type: "text",
           content:
-            "CONNECTEURS LOGIQUES — 因為...所以... (parce que... donc...), 雖然...但是... (bien que... mais...), 不但...而且... (non seulement... mais aussi...). Ces structures donnent de la fluidité et de la nuance à ton expression.",
+            "**Connecteurs logiques.** 因為...所以... (parce que... donc...), 雖然...但是... (bien que... mais...), 不但...而且... (non seulement... mais aussi...). Ces structures donnent de la fluidité et de la nuance à ton expression.",
         },
         {
           type: "example",
@@ -191,17 +191,17 @@ export const unit50: CourseUnit = {
         {
           type: "tip",
           content:
-            "Félicitations ! Si tu maîtrises les structures 了/過/會, les comparaisons avec 比, les conditions avec 如果...就..., et les connecteurs logiques, tu as atteint le niveau HSK 2 / TOCFL Niveau 2. Tu peux mener des conversations substantielles en chinois.",
+            "Félicitations. Si tu sais utiliser les structures 了/過/會, les comparaisons avec 比, les conditions avec 如果...就..., et les connecteurs logiques, tu as atteint le niveau HSK 2 / TOCFL Niveau 2. Tu peux mener des conversations substantielles en chinois.",
         },
       ],
     },
   ],
 
   keyPoints: [
-    "Maîtrise de 了 (action + état)",
-    "過/會 pour l'expérience et le futur",
-    "Expression des émotions et opinions",
-    "如果...就... pour les conditions",
+    "Les deux 了 (action + état).",
+    "過/會 pour l'expérience et le futur.",
+    "Expression des émotions et opinions.",
+    "如果...就... pour les conditions.",
   ],
 
   vocabulary: [],
@@ -255,7 +255,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex4",
       type: "comprehension",
       question:
-        "小華在台灣住了一年了。她覺得台灣人很友善，食物很好吃。她打算再住一年，因為她還想學更多中文。— Pourquoi Xiaohua veut-elle rester un an de plus ?",
+        "小華在台灣住了一年了。她覺得台灣人很友善，食物很好吃。她打算再住一年，因為她還想學更多中文。\n\nPourquoi Xiaohua veut-elle rester un an de plus ?",
       correctAnswer: "Parce qu'elle veut apprendre encore plus de chinois.",
       options: [
         "Parce qu'elle veut apprendre encore plus de chinois.",
@@ -268,7 +268,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex5",
       type: "comprehension",
       question:
-        "昨天我和朋友去了夜市。我吃了臭豆腐，他吃了蚵仔煎。他覺得蚵仔煎比臭豆腐好吃，可是我不同意。— Sur quoi les deux amis ne sont-ils pas d'accord ?",
+        "昨天我和朋友去了夜市。我吃了臭豆腐，他吃了蚵仔煎。他覺得蚵仔煎比臭豆腐好吃，可是我不同意。\n\nSur quoi les deux amis ne sont-ils pas d'accord ?",
       correctAnswer: "Sur quel plat est le meilleur entre le tofu puant et l'omelette aux huîtres.",
       options: [
         "Sur quel plat est le meilleur entre le tofu puant et l'omelette aux huîtres.",
@@ -281,11 +281,11 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex6",
       type: "comprehension",
       question:
-        "雖然今天下雨了，但是小明還是騎腳踏車去上班了。他的同事都覺得他很厲害。— Pourquoi les collègues trouvent-ils Xiaoming impressionnant ?",
+        "雖然今天下雨了，但是小明還是騎腳踏車去上班了。他的同事都覺得他很厲害。\n\nPourquoi les collègues trouvent-ils Xiaoming impressionnant ?",
       correctAnswer:
-        "Parce qu'il est allé au travail en vélo malgré la pluie.",
+        "Parce qu'il est allé au travail à vélo malgré la pluie.",
       options: [
-        "Parce qu'il est allé au travail en vélo malgré la pluie.",
+        "Parce qu'il est allé au travail à vélo malgré la pluie.",
         "Parce qu'il est arrivé en avance au travail.",
         "Parce qu'il a pris le métro sous la pluie.",
         "Parce qu'il a prêté son parapluie à tout le monde.",

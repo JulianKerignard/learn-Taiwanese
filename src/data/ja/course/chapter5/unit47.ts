@@ -87,7 +87,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "Même opposition, appliquée à une décision. Forme dictionnaire (ou en ない) + ことにする : « décider de », la décision est la mienne. Forme dictionnaire + ことになる : « il a été décidé que », la décision vient d'ailleurs — l'entreprise, l'école, les circonstances.",
+            "Même opposition, appliquée à une décision. Forme dictionnaire (ou en ない) + ことにする : « décider de », la décision est la mienne. Forme dictionnaire + ことになる : « il a été décidé que », la décision vient d'ailleurs (l'entreprise, l'école, les circonstances).",
         },
         {
           type: "example",

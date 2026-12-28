@@ -9,7 +9,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La culture du travail à Taïwan est un mélange fascinant d'influence japonaise (rigueur, respect de la hiérarchie, heures supplémentaires) et de pragmatisme chinois. Les horaires officiels sont généralement de 9h à 18h, mais dans la pratique, beaucoup de Taïwanais restent bien au-delà — pas toujours parce qu'ils ont du travail, mais parce que partir avant le patron est mal vu dans certaines entreprises. Le concept de 加班 (jiābān, heures supplémentaires) est omniprésent. Certaines entreprises le considèrent comme normal et ne le paient pas (illégalement), d'autres le compensent correctement. La loi du travail taïwanaise (勞基法, Láojī Fǎ) protège théoriquement les salariés, mais son application varie considérablement d'une entreprise à l'autre.",
+          "La culture du travail à Taïwan mêle l'influence japonaise (rigueur, respect de la hiérarchie, heures supplémentaires) et le pragmatisme chinois. Les horaires officiels sont généralement de 9h à 18h, mais dans la pratique, beaucoup de Taïwanais restent bien au-delà, pas toujours parce qu'ils ont du travail, mais parce que partir avant le patron est mal vu dans certaines entreprises. Le 加班 (jiābān, heures supplémentaires) est très répandu. Certaines entreprises le considèrent comme normal et ne le paient pas (illégalement), d'autres le compensent correctement. La loi du travail taïwanaise (勞基法, Láojī Fǎ) protège théoriquement les salariés, mais son application varie beaucoup d'une entreprise à l'autre.",
       },
       {
         type: "text",
@@ -19,7 +19,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le 便當 (biàndāng, boîte-repas/bento) est au cœur de la pause déjeuner taïwanaise. Plutôt que de sortir au restaurant, beaucoup de Taïwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide — 20-30 minutes maximum — et la sieste de midi (午休, wǔxiū) est une institution. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. Ce n'est pas de la paresse — c'est culturellement accepté et même encouragé pour la productivité.",
+          "La pause déjeuner taïwanaise, c'est le 便當 (biàndāng, boîte-repas/bento). Plutôt que de sortir au restaurant, beaucoup de Taïwanais commandent un 便當 livré au bureau ou descendent au rez-de-chaussée en acheter un pour 60-100 NT$. Le repas est rapide (20-30 minutes maximum), et la sieste de midi (午休, wǔxiū) est de règle. Dans beaucoup d'entreprises, les lumières s'éteignent à 12h30 et tout le monde dort la tête sur le bureau pendant 30-60 minutes. C'est accepté, et même encouragé pour la productivité.",
       },
       {
         type: "example",
@@ -37,7 +37,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "L'expression 加油 (jiāyóu, littéralement « ajouter du carburant ») est omniprésente au travail. C'est un encouragement universel — « courage ! », « allez ! », « tu peux le faire ! ». Tu l'entendras constamment : avant un examen, un projet difficile, ou simplement pour remonter le moral d'un collègue. Adopte-la, les Taïwanais adoreront.",
+          "L'expression 加油 (jiāyóu, littéralement « ajouter du carburant ») s'entend tout le temps au travail. C'est un encouragement universel : « courage ! », « allez ! », « tu peux le faire ! ». On la dit avant un examen, un projet difficile, ou simplement pour remonter le moral d'un collègue. Adopte-la, les Taïwanais adoreront.",
       },
     ],
   },
@@ -48,12 +48,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "LINE n'est pas seulement une application sociale à Taïwan — c'est un outil professionnel de premier plan. Beaucoup d'entreprises utilisent des groupes LINE pour la communication interne, les notifications urgentes, et même les demandes de congé. Ton patron t'écrira sur LINE le soir et le weekend. Les frontières entre vie professionnelle et personnelle sont floues à Taïwan, et LINE en est le principal vecteur. Astuce : crée un compte LINE séparé pour le travail si tu veux préserver ta santé mentale, ou au minimum désactive les notifications des groupes pro en dehors des heures de bureau.",
+          "À Taïwan, LINE est aussi un outil de travail. Beaucoup d'entreprises utilisent des groupes LINE pour la communication interne, les notifications urgentes, et même les demandes de congé. Ton patron t'écrira sur LINE le soir et le week-end. Les frontières entre vie professionnelle et personnelle sont floues à Taïwan, et LINE y est pour beaucoup. Crée un compte LINE séparé pour le travail si tu veux préserver ta santé mentale, ou au minimum désactive les notifications des groupes pro en dehors des heures de bureau.",
       },
       {
         type: "text",
         content:
-          "Pour les emails professionnels en chinois, la structure est similaire au français mais avec des formules de politesse spécifiques. On commence par le titre de la personne suivi de son nom : 王經理您好 (Wáng jīnglǐ nín hǎo, « Bonjour Manager Wang »). Le corps du mail est direct et factuel. On termine par 謝謝 (xièxiè), 感謝 (gǎnxiè, « merci/reconnaissant »), ou 敬祝 順心 (jìng zhù shùnxīn, l'équivalent de « cordialement »). Les Taïwanais répondent généralement rapidement aux emails — si tu n'as pas de réponse en 24h, un rappel poli par LINE est acceptable.",
+          "Pour les emails professionnels en chinois, la structure est similaire au français mais avec des formules de politesse spécifiques. On commence par le titre de la personne suivi de son nom : 王經理您好 (Wáng jīnglǐ nín hǎo, « Bonjour Manager Wang »). Le corps du mail est direct et factuel. On termine par 謝謝 (xièxiè), 感謝 (gǎnxiè, « merci/reconnaissant »), ou 敬祝 順心 (jìng zhù shùnxīn, l'équivalent de « cordialement »). Les Taïwanais répondent généralement rapidement aux emails : si tu n'as pas de réponse en 24h, un rappel poli par LINE est acceptable.",
       },
       {
         type: "example",
@@ -67,7 +67,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "En réunion (開會, kāihuì), le vocabulaire de base est indispensable. La réunion commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taïwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kàn kàn, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
+          "Une réunion (開會, kāihuì) commence souvent par un tour de table informel, puis le 主管 (zhǔguǎn, responsable) présente l'ordre du jour. Les expressions utiles : 我的看法是... (wǒ de kànfǎ shì..., « mon avis est... »), 我同意 (wǒ tóngyì, « je suis d'accord »), 我有一個問題 (wǒ yǒu yí ge wèntí, « j'ai une question »). Attention : en réunion, les Taïwanais évitent la confrontation directe. Si tout le monde dit 再考慮看看 (zài kǎolǜ kàn kàn, « on va y réfléchir »), cela signifie souvent que l'idée est rejetée poliment.",
       },
       {
         type: "example",
@@ -80,7 +80,7 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Les titres professionnels sont importants à Taïwan. Utilise-les systématiquement : 老闆 (lǎobǎn, patron), 經理 (jīnglǐ, manager), 主任 (zhǔrèn, directeur de département), 老師 (lǎoshī, professeur — utilisé aussi pour tout expert ou mentor). En cas de doute, 先生 (xiānshēng, monsieur) ou 小姐 (xiǎojiě, mademoiselle) fonctionnent toujours.",
+          "Les titres professionnels sont importants à Taïwan. Utilise-les systématiquement : 老闆 (lǎobǎn, patron), 經理 (jīnglǐ, manager), 主任 (zhǔrèn, directeur de département), 老師 (lǎoshī, professeur : utilisé aussi pour tout expert ou mentor). En cas de doute, 先生 (xiānshēng, monsieur) ou 小姐 (xiǎojiě, mademoiselle) fonctionnent toujours.",
       },
     ],
   },
@@ -91,12 +91,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le vocabulaire de bureau en chinois est logique et compositionnel, comme souvent en mandarin. 辦公室 (bàngōngshì, bureau/lieu de travail) se décompose en 辦公 (bàngōng, travailler) + 室 (shì, pièce). 會議室 (huìyì shì, salle de réunion) = 會議 (huìyì, réunion) + 室 (pièce). 電腦 (diànnǎo, ordinateur) = 電 (diàn, électricité) + 腦 (nǎo, cerveau). Une fois que tu comprends les composants, le vocabulaire professionnel se construit presque tout seul.",
+          "Le vocabulaire de bureau se compose de mots plus simples, comme souvent en mandarin. 辦公室 (bàngōngshì, bureau/lieu de travail) se décompose en 辦公 (bàngōng, travailler) + 室 (shì, pièce). 會議室 (huìyì shì, salle de réunion) = 會議 (huìyì, réunion) + 室 (pièce). 電腦 (diànnǎo, ordinateur) = 電 (diàn, électricité) + 腦 (nǎo, cerveau). Une fois que tu comprends les composants, le vocabulaire professionnel se construit presque tout seul.",
       },
       {
         type: "text",
         content:
-          "Les expressions quotidiennes au bureau : 上班 (shàngbān, aller au travail / être au travail) et 下班 (xiàbān, quitter le travail) sont les deux expressions les plus fréquentes. 你幾點下班？ (Nǐ jǐ diǎn xiàbān? — Tu finis à quelle heure ?) est une question que tu entendras tous les jours. 請假 (qǐngjià, demander un congé) est essentielle — en taïwanais : 事假 (shìjià, congé personnel), 病假 (bìngjià, arrêt maladie), 年假 (niánjià, congé annuel). 辛苦了 (xīnkǔ le, « tu as travaillé dur ») est un compliment-encouragement utilisé constamment entre collègues, surtout en fin de journée.",
+          "Les expressions quotidiennes au bureau : 上班 (shàngbān, aller au travail / être au travail) et 下班 (xiàbān, quitter le travail) sont les deux expressions les plus fréquentes. 你幾點下班？ (Nǐ jǐ diǎn xiàbān? « Tu finis à quelle heure ? ») est une question que tu entendras tous les jours. 請假 (qǐngjià, demander un congé) se précise selon le motif : 事假 (shìjià, congé personnel), 病假 (bìngjià, arrêt maladie), 年假 (niánjià, congé annuel). 辛苦了 (xīnkǔ le, « tu as travaillé dur ») est un compliment et un encouragement, très courant entre collègues, surtout en fin de journée.",
       },
       {
         type: "example",
@@ -116,17 +116,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le matériel de bureau a aussi ses mots spécifiques : 印表機 (yìnbiǎo jī, imprimante — notez que c'est le terme taïwanais, en Chine on dit 打印機), 影印機 (yǐngyìn jī, photocopieuse), 會議室 (huìyì shì, salle de réunion), 茶水間 (cháshuǐ jiān, coin café/thé — littéralement « pièce eau-thé »). La 茶水間 est un lieu social crucial dans les bureaux taïwanais : c'est là qu'on discute, qu'on apprend les rumeurs, et qu'on tisse des liens avec ses collègues.",
+          "Le matériel de bureau a aussi ses mots spécifiques : 印表機 (yìnbiǎo jī, imprimante : note que c'est le terme taïwanais, en Chine on dit 打印機), 影印機 (yǐngyìn jī, photocopieuse), 會議室 (huìyì shì, salle de réunion), 茶水間 (cháshuǐ jiān, coin café/thé : littéralement « pièce eau-thé »). La 茶水間 est l'endroit où l'on discute, où l'on apprend les rumeurs et où l'on fait connaissance avec ses collègues.",
       },
       {
         type: "tip",
         content:
-          "L'expression 進步 (jìnbù, progrès/progresser) est très valorisée au travail à Taïwan. Si ton patron te dit 你最近進步很多 (nǐ zuìjìn jìnbù hěn duō, « tu as beaucoup progressé récemment »), c'est un compliment majeur. Utilise-la aussi pour encourager tes collègues — c'est toujours bien reçu.",
+          "L'expression 進步 (jìnbù, progrès/progresser) est très valorisée au travail à Taïwan. Si ton patron te dit 你最近進步很多 (nǐ zuìjìn jìnbù hěn duō, « tu as beaucoup progressé récemment »), c'est un vrai compliment. Utilise-la aussi pour encourager tes collègues : c'est toujours bien reçu.",
       },
       {
         type: "warning",
         content:
-          "Ne parle jamais de ton salaire (薪水, xīnshuǐ) ouvertement avec tes collègues à Taïwan. C'est considéré comme extrêmement indélicat, encore plus qu'en France. Certains contrats incluent même une clause de confidentialité salariale. Si quelqu'un te demande combien tu gagnes, la réponse standard est 還好 (hái hǎo, « ça va ») ou 普通 (pǔtōng, « normal »).",
+          "Ne parle jamais de ton salaire (薪水, xīnshuǐ) ouvertement avec tes collègues à Taïwan. C'est considéré comme très indélicat, encore plus qu'en France. Certains contrats incluent même une clause de confidentialité salariale. Si quelqu'un te demande combien tu gagnes, la réponse standard est 還好 (hái hǎo, « ça va ») ou 普通 (pǔtōng, « normal »).",
       },
     ],
   },
@@ -148,7 +148,7 @@ const workLesson: Lesson = {
       term: "工作",
       romanization: "gōngzuò",
       reading: "ㄍㄨㄥ ㄗㄨㄛˋ",
-      french: "Travail / Travailler",
+      french: "Travail, travailler",
       english: "Work / To work",
       example: {
         sentence: "你在哪裡工作？",
@@ -160,7 +160,7 @@ const workLesson: Lesson = {
       term: "老闆",
       romanization: "lǎobǎn",
       reading: "ㄌㄠˇ ㄅㄢˇ",
-      french: "Patron / Boss",
+      french: "Patron",
       english: "Boss",
       example: {
         sentence: "老闆今天不在。",
@@ -244,7 +244,7 @@ const workLesson: Lesson = {
       term: "報告",
       romanization: "bàogào",
       reading: "ㄅㄠˋ ㄍㄠˋ",
-      french: "Rapport / Présentation",
+      french: "Rapport, présentation",
       english: "Report / Presentation",
       example: {
         sentence: "報告寫好了嗎？",
@@ -268,7 +268,7 @@ const workLesson: Lesson = {
       term: "放假",
       romanization: "fàngjià",
       reading: "ㄈㄤˋ ㄐㄧㄚˋ",
-      french: "Vacances / Avoir congé",
+      french: "Vacances, avoir congé",
       english: "Holiday / To have a day off",
       example: {
         sentence: "明天放假！",
@@ -280,7 +280,7 @@ const workLesson: Lesson = {
       term: "請假",
       romanization: "qǐngjià",
       reading: "ㄑㄧㄥˇ ㄐㄧㄚˋ",
-      french: "Prendre congé / Demander un jour",
+      french: "Prendre congé, demander un jour",
       english: "To ask for leave",
       example: {
         sentence: "我想請兩天假。",
@@ -292,7 +292,7 @@ const workLesson: Lesson = {
       term: "努力",
       romanization: "nǔlì",
       reading: "ㄋㄨˇ ㄌㄧˋ",
-      french: "Faire des efforts / Travailler dur",
+      french: "Faire des efforts, travailler dur",
       english: "To work hard / To make effort",
       example: {
         sentence: "他工作很努力。",
@@ -304,7 +304,7 @@ const workLesson: Lesson = {
       term: "加油",
       romanization: "jiāyóu",
       reading: "ㄐㄧㄚ ㄧㄡˊ",
-      french: "Courage ! / Allez !",
+      french: "Courage ! Allez !",
       english: "Go for it! / Keep it up!",
       example: {
         sentence: "明天考試，加油！",
@@ -316,7 +316,7 @@ const workLesson: Lesson = {
       term: "進步",
       romanization: "jìnbù",
       reading: "ㄐㄧㄣˋ ㄅㄨˋ",
-      french: "Progresser / Progrès",
+      french: "Progresser, progrès",
       english: "Progress / To improve",
       example: {
         sentence: "你的中文進步很多！",
@@ -345,10 +345,10 @@ const workLesson: Lesson = {
       native: "辛苦了！",
       romanization: "Xīnkǔ le!",
       reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
-      french: "Bon travail ! / Tu as bien bossé !",
+      french: "Bon travail !",
       english: "Good job! / You've worked hard!",
       context:
-        "Expression universelle d'encouragement entre collègues. Utilise-la souvent.",
+        "L'encouragement entre collègues. Utilise-le souvent.",
     },
     {
       native: "下班了！走吧！",
@@ -380,11 +380,11 @@ const workLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "La sieste de midi (午休, wǔxiū) est une tradition dans les entreprises taïwanaises. Les lumières s'éteignent, tout le monde dort la tête sur le bureau pendant 30-60 minutes. C'est culturellement normal et même encouragé.",
-    "Le 便當 (biàndāng, bento/boîte-repas) est le déjeuner standard au bureau. Livré ou acheté au rez-de-chaussée, il coûte 60-100 NT$ et contient du riz, de la viande, des légumes. C'est rapide, économique et pratique.",
-    "辛苦了 (xīnkǔ le) est probablement l'expression la plus utile au travail à Taïwan. Elle signifie « tu as travaillé dur / merci pour tes efforts ». Dis-la à tes collègues en partant le soir, après un projet difficile, ou quand quelqu'un te rend service.",
-    "L'expression 加油 (jiāyóu, littéralement « ajouter de l'huile/carburant ») est l'encouragement universel taïwanais. On l'utilise au travail, au sport, aux examens, dans la vie quotidienne. C'est le « courage ! » ou « allez ! » taïwanais.",
-    "LINE est utilisé comme outil de communication professionnelle. Ton patron et tes collègues te contacteront par LINE, y compris le soir et le weekend. Les frontières entre vie pro et perso sont plus floues qu'en France.",
+    "La sieste de midi (午休, wǔxiū) est une tradition dans les entreprises taïwanaises. Les lumières s'éteignent, tout le monde dort la tête sur le bureau pendant 30-60 minutes. C'est normal, et même encouragé.",
+    "Le 便當 (biàndāng, bento/boîte-repas) est le déjeuner standard au bureau. Livré ou acheté au rez-de-chaussée, il coûte 60-100 NT$ et contient du riz, de la viande, des légumes. C'est rapide et pas cher.",
+    "L'expression 辛苦了 (xīnkǔ le) sert tous les jours au travail à Taïwan. Elle signifie « tu as travaillé dur », « merci pour tes efforts ». Dis-la à tes collègues en partant le soir, après un projet difficile, ou quand quelqu'un te rend service.",
+    "L'expression 加油 (jiāyóu, littéralement « ajouter de l'huile/carburant ») est l'encouragement qu'on entend partout à Taïwan : au travail, au sport, aux examens, dans la vie quotidienne. C'est le « courage ! » ou « allez ! » taïwanais.",
+    "LINE est utilisé comme outil de communication professionnelle. Ton patron et tes collègues te contacteront par LINE, y compris le soir et le week-end. Les frontières entre vie professionnelle et vie privée sont plus floues qu'en France.",
   ],
   quiz: [
     {
@@ -402,7 +402,7 @@ const workLesson: Lesson = {
     {
       id: "work-q2",
       type: "french-to-term",
-      question: "Patron / Boss",
+      question: "Patron",
       correctAnswer: "老闆",
       options: ["老闆", "老師", "同事", "經理"],
     },
@@ -410,9 +410,9 @@ const workLesson: Lesson = {
       id: "work-q3",
       type: "term-to-french",
       question: "辛苦了",
-      correctAnswer: "Bon travail ! / Tu as bien bossé !",
+      correctAnswer: "Bon travail !",
       options: [
-        "Bon travail ! / Tu as bien bossé !",
+        "Bon travail !",
         "Courage !",
         "Au revoir !",
         "Merci beaucoup !",
@@ -436,9 +436,9 @@ const workLesson: Lesson = {
       id: "work-q6",
       type: "term-to-french",
       question: "加油",
-      correctAnswer: "Courage ! / Allez !",
+      correctAnswer: "Courage ! Allez !",
       options: [
-        "Courage ! / Allez !",
+        "Courage ! Allez !",
         "Heures supplémentaires",
         "Travailler dur",
         "Progresser",

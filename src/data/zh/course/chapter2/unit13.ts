@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit13: CourseUnit = {
   id: "unit-13",
   number: 13,
-  title: "Point d'étape 1 : chapitres 1 et 2",
+  title: "Réviser dix structures et vingt classificateurs",
   titleNative: "檢查站一——第一、二章複習",
   chapter: 2,
   description:
-    "Récapitulatif complet de la grammaire, des tons et des classificateurs des unités 1 à 12. Exercices intensifs de révision pour consolider les acquis.",
+    "Dix structures de base, les règles des tons et vingt classificateurs, réunis et suivis d'exercices.",
   icon: "檢",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici un tableau récapitulatif de TOUS les patterns grammaticaux vus dans les unités 1 à 12. Si un pattern te semble flou, retourne à l'unité correspondante pour le retravailler en profondeur.",
+            "Toutes les structures vues dans les unités 1 à 21, en un tableau. Si l'une d'elles te semble floue, retourne à l'unité correspondante.",
         },
         {
           type: "text",
           content:
-            "1. ORDRE SVO (Sujet-Verbe-Objet) — Le mandarin suit le même ordre de base que le français. 我喝茶 (wǒ hē chá — je bois du thé). Vu dans l'unité 1.",
+            "1. **Ordre SVO (Sujet-Verbe-Objet).** Le mandarin suit le même ordre de base que le français. 我喝茶 (wǒ hē chá, je bois du thé). Vu dans l'unité 1.",
         },
         {
           type: "example",
@@ -35,36 +35,36 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "2. 是 (shì) — Le verbe « être ». Il relie un sujet à un nom, jamais à un adjectif. 我是學生 (je suis étudiant) ✓. 我是高 ✗ (on dit 我很高). Vu dans l'unité 1.",
+            "2. 是 (shì) : le verbe « être ». Il relie un sujet à un nom, jamais à un adjectif. 我是學生 (je suis étudiant) ✓. 我是高 ✗ (on dit 我很高). Vu dans l'unité 5.",
         },
         {
           type: "example",
           native: "她是老師。",
           romanization: "tā shì lǎoshī.",
           translation: "Elle est professeur.",
-          content: "是 relie sujet + nom. Ne s'utilise PAS avec les adjectifs.",
+          content: "是 relie sujet + nom. Ne s'utilise pas avec les adjectifs.",
         },
         {
           type: "text",
           content:
-            "3. LA NÉGATION — 不 (bù) pour le présent/futur et les habitudes. 沒 (méi) pour le passé et 有 (avoir). 我不喝酒 (je ne bois pas d'alcool). 我沒去 (je n'y suis pas allé). Vu dans les unités 3-4.",
+            "3. **La négation.** 不 (bù) pour le présent/futur et les habitudes. 沒 (méi) pour le passé et 有 (avoir). 我不喝酒 (je ne bois pas d'alcool). 我沒去 (je n'y suis pas allé). Vu dans l'unité 6.",
         },
         {
           type: "example",
           native: "我不喝酒。/ 我沒有錢。",
           romanization: "wǒ bù hē jiǔ. / wǒ méiyǒu qián.",
-          translation: "Je ne bois pas d'alcool. / Je n'ai pas d'argent.",
+          translation: "Je ne bois pas d'alcool. Je n'ai pas d'argent.",
           content: "不 pour les habitudes/volontés. 沒 pour le passé et 有.",
         },
         {
           type: "text",
           content:
-            "4. QUESTIONS avec 嗎 — Ajoute 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taïwanais ?). Vu dans l'unité 4.",
+            "4. **Questions avec 嗎.** Ajoute 嗎 (ma) à la fin d'une phrase affirmative pour en faire une question oui/non. 你是台灣人嗎？(Tu es taïwanais ?). Vu dans l'unité 1.",
         },
         {
           type: "text",
           content:
-            "5. QUESTIONS A不A — Alternative à 嗎 : répète le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taïwanais ?). Plus direct que 嗎, très courant à l'oral à Taïwan. Vu dans l'unité 4.",
+            "5. **Questions A不A.** Alternative à 嗎 : répète le verbe avec 不 au milieu. 你是不是台灣人？(Tu es ou tu n'es pas taïwanais ?). Plus direct que 嗎, très courant à l'oral à Taïwan. Vu dans l'unité 16.",
         },
         {
           type: "example",
@@ -76,12 +76,12 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "6. 的 (de) — Particule de possession et de modification. 我的書 (mon livre). 漂亮的女生 (une jolie fille). C'est le mot le plus fréquent du mandarin. Vu dans l'unité 5.",
+            "6. 的 (de) : particule de possession et de modification. 我的書 (mon livre). 漂亮的女生 (une jolie fille). C'est le mot le plus fréquent du mandarin. Vu dans l'unité 5.",
         },
         {
           type: "text",
           content:
-            "7. 很 + ADJECTIF — En mandarin, les adjectifs fonctionnent comme des verbes. On ne dit pas « je suis grand » (我是高 ✗) mais « je très grand » (我很高 ✓). 很 perd souvent son sens de « très » et sert juste de lien. Vu dans l'unité 7.",
+            "7. 很 + adjectif : en mandarin, les adjectifs fonctionnent comme des verbes. On ne dit pas « je suis grand » (我是高 ✗) mais « je très grand » (我很高 ✓). 很 perd souvent son sens de « très » et sert juste de lien. Vu dans l'unité 9.",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "8. 太...了 — « Trop... ». Exprime l'excès. 太貴了 (trop cher), 太好了 (trop bien / super). Peut être positif ou négatif selon le contexte. Vu dans l'unité 8.",
+            "8. 太...了 : « Trop... ». Exprime l'excès. 太貴了 (trop cher), 太好了 (trop bien / super). Peut être positif ou négatif selon le contexte. Vu dans l'unité 9.",
         },
         {
           type: "example",
@@ -105,17 +105,17 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "9. 呢 (ne) — Particule de question informelle. « Et toi ? » = 你呢？Sert à retourner une question ou à demander « et... ? ». Vu dans l'unité 9.",
+            "9. 呢 (ne) : particule de question informelle. « Et toi ? » = 你呢？Sert à retourner une question ou à demander « et... ? ». Vu dans l'unité 5.",
         },
         {
           type: "text",
           content:
-            "10. LES CLASSIFICATEURS — nombre + classificateur + nom. 個 (général), 隻 (animaux), 輛 (véhicules), 件 (vêtements), 張 (plat), 條 (long), 本 (livres), 杯 (tasses), 碗 (bols), 瓶 (bouteilles), 次 (fois), 位 (personnes-poli). Vu dans les unités 5-6.",
+            "10. **Les classificateurs.** Nombre + classificateur + nom. 個 (général), 隻 (animaux), 輛 (véhicules), 件 (vêtements), 張 (plat), 條 (long), 本 (livres), 杯 (tasses), 碗 (bols), 瓶 (bouteilles), 次 (fois), 位 (personnes, poli). Vu dans les unités 6 et 7.",
         },
         {
           type: "tip",
           content:
-            "Si un de ces patterns te semble encore flou, retourne à l'unité correspondante. Ce checkpoint ne remplace pas l'apprentissage — il sert à identifier tes lacunes et à les combler.",
+            "Si une de ces structures te semble encore floue, retourne à l'unité correspondante. Ce checkpoint ne remplace pas l'apprentissage : il sert à identifier tes lacunes et à les combler.",
         },
       ],
     },
@@ -136,47 +136,47 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Exercice de reconnaissance — Identifie les tons de ces 10 mots vus dans les unités précédentes :",
+            "Exercice de reconnaissance : identifie les tons de ces 10 mots vus dans les unités précédentes :",
         },
         {
           type: "example",
           native: "台灣",
           romanization: "táiwān",
-          translation: "Taïwan — Ton 2 + Ton 1",
+          translation: "Taïwan : ton 2 + ton 1",
           content: "台 (ton 2, montant) + 灣 (ton 1, haut plat).",
         },
         {
           type: "example",
           native: "謝謝",
           romanization: "xièxiè",
-          translation: "Merci — Ton 4 + Ton 4 (léger)",
+          translation: "Merci : ton 4 + ton 4 (léger)",
           content: "兩 tons 4 : deux chutes successives.",
         },
         {
           type: "example",
           native: "學生",
           romanization: "xuéshēng",
-          translation: "Étudiant — Ton 2 + Ton 1",
+          translation: "Étudiant : ton 2 + ton 1",
           content: "學 monte (ton 2), 生 haut plat (ton 1).",
         },
         {
           type: "example",
           native: "老師",
           romanization: "lǎoshī",
-          translation: "Professeur — Ton 3 + Ton 1",
-          content: "老 descend-remonte (ton 3, half-third devant ton 1), 師 haut plat (ton 1).",
+          translation: "Professeur : ton 3 + ton 1",
+          content: "老 descend-remonte (ton 3, demi-troisième ton devant ton 1), 師 haut plat (ton 1).",
         },
         {
           type: "example",
           native: "漂亮",
           romanization: "piàoliang",
-          translation: "Joli — Ton 4 + Ton neutre",
+          translation: "Joli : ton 4 + ton neutre",
           content: "漂 chute (ton 4), 亮 léger (ton neutre).",
         },
         {
           type: "text",
           content:
-            "Tone pairs avec le vocabulaire déjà appris — Pratique ces enchaînements : 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 重要 (4+4), 漂亮 (4+neutre).",
+            "Paires de tons avec le vocabulaire déjà appris. Pratique ces enchaînements : 今天 (1+1), 中文 (1+2), 老師 (3+1), 學生 (2+1), 可以 (3+3 → sandhi), 不要 (4+4 → sandhi), 喜歡 (3+1), 準備 (3+4), 重要 (4+4), 漂亮 (4+neutre).",
         },
         {
           type: "tip",
@@ -192,27 +192,27 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici les 20 classificateurs vus dans les unités 1 à 12. Pour chacun, rappelle-toi la catégorie d'objets et au moins 2 exemples.",
+            "Voici les 20 classificateurs vus dans les unités 1 à 21. Pour chacun, rappelle-toi la catégorie d'objets et au moins 2 exemples.",
         },
         {
           type: "text",
           content:
-            "Classificateurs de base : 個 (gè, universel) — 位 (wèi, personnes-poli) — 隻 (zhī, animaux) — 輛 (liàng, véhicules) — 件 (jiàn, vêtements/affaires) — 張 (zhāng, plat) — 條 (tiáo, long) — 本 (běn, livres) — 片 (piàn, tranches) — 瓶 (píng, bouteilles).",
+            "Classificateurs de base : 個 (gè, universel), 位 (wèi, personnes, poli), 隻 (zhī, animaux), 輛 (liàng, véhicules), 件 (jiàn, vêtements/affaires), 張 (zhāng, plat), 條 (tiáo, long), 本 (běn, livres), 片 (piàn, tranches), 瓶 (píng, bouteilles).",
         },
         {
           type: "text",
           content:
-            "Classificateurs de contenants : 杯 (bēi, verres/tasses) — 碗 (wǎn, bols) — 盤 (pán, assiettes) — 包 (bāo, paquets/sacs).",
+            "Classificateurs de contenants : 杯 (bēi, verres/tasses), 碗 (wǎn, bols), 盤 (pán, assiettes), 包 (bāo, paquets/sacs).",
         },
         {
           type: "text",
           content:
-            "Classificateurs de mesure : 次 (cì, fois) — 斤 (jīn, unité de poids ≈ 600g) — 雙 (shuāng, paires) — 台 (tái, machines).",
+            "Classificateurs de mesure : 次 (cì, fois), 斤 (jīn, unité de poids ≈ 600g), 雙 (shuāng, paires), 台 (tái, machines).",
         },
         {
           type: "text",
           content:
-            "Classificateurs de contexte : 塊 (kuài, dollars familier / morceaux) — 種 (zhǒng, types/sortes).",
+            "Classificateurs de contexte : 塊 (kuài, dollars en langage familier / morceaux). 種 (zhǒng, types/sortes).",
         },
         {
           type: "text",
@@ -239,9 +239,9 @@ export const unit13: CourseUnit = {
   ],
 
   keyPoints: [
-    "Les 10 patterns grammaticaux fondamentaux : SVO, 是, 不/沒, 嗎, A不A, 的, 很+adj, 太...了, 呢, classificateurs.",
+    "Les 10 structures de base : SVO, 是, 不/沒, 嗎, A不A, 的, 很+adj, 太...了, 呢, classificateurs.",
     "Les 3 règles de sandhi : 3+3→2+3, 不+4→bú+4, 一 change selon le ton suivant.",
-    "20 classificateurs essentiels couvrent la quasi-totalité des situations quotidiennes à Taïwan.",
+    "20 classificateurs couvrent presque toutes les situations du quotidien à Taïwan.",
   ],
 
   vocabulary: [],
@@ -264,9 +264,9 @@ export const unit13: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 不 et 沒 ?",
       correctAnswer:
-        "不 pour le présent/futur et les habitudes, 沒 pour le passé et avec 有",
+        "不 pour le présent, le futur et les habitudes, 沒 pour le passé et avec 有",
       options: [
-        "不 pour le présent/futur et les habitudes, 沒 pour le passé et avec 有",
+        "不 pour le présent, le futur et les habitudes, 沒 pour le passé et avec 有",
         "Ils sont interchangeables",
         "不 est formel, 沒 est informel",
         "不 pour les verbes, 沒 pour les noms",
@@ -312,12 +312,12 @@ export const unit13: CourseUnit = {
       type: "comprehension",
       question:
         "Comment se prononce 不要 (bùyào) à cause du sandhi ?",
-      correctAnswer: "búyào — 不 passe au ton 2 devant le ton 4 de 要",
+      correctAnswer: "búyào : 不 passe au ton 2 devant le ton 4 de 要",
       options: [
-        "búyào — 不 passe au ton 2 devant le ton 4 de 要",
-        "bùyào — aucun changement",
-        "bǔyào — 不 passe au ton 3",
-        "būyào — 不 passe au ton 1",
+        "búyào : 不 passe au ton 2 devant le ton 4 de 要",
+        "bùyào : aucun changement",
+        "bǔyào : 不 passe au ton 3",
+        "būyào : 不 passe au ton 1",
       ],
     },
     {
@@ -332,10 +332,10 @@ export const unit13: CourseUnit = {
       id: "unit-13-ex8",
       type: "fill-blank",
       question:
-        "一___計程車 / 一___貓 / 一___衣服 (un taxi / un chat / un vêtement)",
+        "一___計程車 / 一___貓 / 一___衣服 (un taxi, un chat, un vêtement)",
       correctAnswer: "輛 / 隻 / 件",
       options: ["輛 / 隻 / 件", "台 / 個 / 條", "個 / 條 / 張", "輛 / 件 / 隻"],
-      hint: "Véhicule / animal / vêtement.",
+      hint: "Véhicule, animal, vêtement.",
     },
     {
       id: "unit-13-ex9",
@@ -370,12 +370,12 @@ export const unit13: CourseUnit = {
       type: "comprehension",
       question:
         "Quel classificateur utiliser pour commander un bubble tea ?",
-      correctAnswer: "杯 (bēi) — classificateur pour les boissons en verre/gobelet",
+      correctAnswer: "杯 (bēi) : classificateur pour les boissons, en verre ou en gobelet",
       options: [
-        "杯 (bēi) — classificateur pour les boissons en verre/gobelet",
-        "瓶 (píng) — classificateur pour les bouteilles",
-        "碗 (wǎn) — classificateur pour les bols",
-        "個 (gè) — classificateur universel",
+        "杯 (bēi) : classificateur pour les boissons, en verre ou en gobelet",
+        "瓶 (píng) : classificateur pour les bouteilles",
+        "碗 (wǎn) : classificateur pour les bols",
+        "個 (gè) : classificateur universel",
       ],
     },
     {
@@ -383,10 +383,10 @@ export const unit13: CourseUnit = {
       type: "comprehension",
       question:
         "Quand 一 (yī) se prononce-t-il au ton 2 (yí) ?",
-      correctAnswer: "Devant un ton 4 — par exemple 一個 (yí gè)",
+      correctAnswer: "Devant un ton 4, par exemple 一個 (yí gè)",
       options: [
-        "Devant un ton 4 — par exemple 一個 (yí gè)",
-        "Devant un ton 1 — par exemple 一杯",
+        "Devant un ton 4, par exemple 一個 (yí gè)",
+        "Devant un ton 1, par exemple 一杯",
         "Quand il est seul",
         "Devant un ton 3",
       ],

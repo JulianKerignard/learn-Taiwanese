@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit55: CourseUnit = {
   id: "unit-55",
   number: 55,
-  title: "Le corps et la santé",
+  title: "Décrire ses symptômes",
   titleNative: "身體與健康",
   chapter: 5,
   description:
-    "Vocabulaire du corps humain, décrire des symptômes et consulter un médecin. Apprends à utiliser 哪裡不舒服 pour demander ce qui ne va pas, 多久了 pour la durée d'un état, et 應該 pour donner des conseils. Découvre le système de santé taïwanais, reconnu comme l'un des meilleurs au monde.",
+    "Décrire des symptômes et consulter un médecin : 哪裡不舒服 pour demander ce qui ne va pas, 多久了 pour la durée, 應該 pour un conseil. Et le système de santé taïwanais.",
   icon: "健",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les parties du corps en chinois est essentiel, surtout si tu dois consulter un médecin à Taïwan. La plupart des mots désignant des parties du corps sont des mots simples ou des composés très logiques. Pour décrire un symptôme, on utilise souvent la partie du corps + 痛 (tòng, avoir mal) ou + 不舒服 (bù shūfu, ne pas être à l'aise).",
+            "Les parties du corps te serviront surtout si tu dois consulter un médecin à Taïwan. La plupart des mots désignant des parties du corps sont des mots simples ou des composés très logiques. Pour décrire un symptôme, on utilise souvent la partie du corps + 痛 (tòng, avoir mal) ou + 不舒服 (bù shūfu, ne pas être à l'aise).",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit55: CourseUnit = {
           type: "example",
           native: "我的眼睛不舒服。",
           romanization: "wǒ de yǎnjīng bù shūfu.",
-          translation: "Mes yeux ne sont pas bien / J'ai un problème aux yeux.",
+          translation: "J'ai un problème aux yeux.",
           content: "眼睛 (yǎnjīng) = yeux. 不舒服 = pas à l'aise, inconfortable.",
         },
         {
@@ -58,18 +58,18 @@ export const unit55: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour décrire une douleur, tu peux préciser l'intensité : 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 很痛 (hěn tòng, très mal), 痛死了 (tòng sǐ le, mal à en mourir — expression courante et exagérée). Le médecin te demandera souvent de noter ta douleur de 1 à 10.",
+            "Pour décrire une douleur, tu peux préciser l'intensité : 有一點痛 (yǒu yìdiǎn tòng, un peu mal), 很痛 (hěn tòng, très mal), 痛死了 (tòng sǐ le, mal à en mourir : expression courante et exagérée). Le médecin te demandera souvent de noter ta douleur de 1 à 10.",
         },
       ],
     },
     {
-      title: "哪裡不舒服 / 多久了 / 應該 + verbe",
+      title: "哪裡不舒服, 多久了, 應該 + verbe",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "哪裡不舒服？(nǎlǐ bù shūfu?) est LA question clé que le médecin te posera. Littéralement « où pas confortable ? », elle signifie « qu'est-ce qui ne va pas ? » ou « où avez-vous mal ? ». La réponse suit la structure : partie du corps + symptôme.",
+            "哪裡不舒服？(nǎlǐ bù shūfu?) est la question que le médecin te posera. Littéralement « où pas confortable ? », elle signifie « qu'est-ce qui ne va pas ? » ou « où avez-vous mal ? ». La réponse suit la structure : partie du corps + symptôme.",
         },
         {
           type: "example",
@@ -133,7 +133,7 @@ export const unit55: CourseUnit = {
         {
           type: "comparison",
           content:
-            "應該 vs 要 vs 必須 : 你應該休息 = tu DEVRAIS te reposer (conseil). 你要休息 = tu DOIS te reposer (obligation modérée). 你必須休息 = tu DOIS ABSOLUMENT te reposer (obligation forte). Du plus doux au plus fort : 應該 < 要 < 必須.",
+            "應該 vs 要 vs 必須 : 你應該休息 = tu devrais te reposer (conseil). 你要休息 = tu dois te reposer (obligation modérée). 你必須休息 = tu dois absolument te reposer (obligation forte). Du plus doux au plus fort : 應該 < 要 < 必須.",
         },
       ],
     },
@@ -151,7 +151,7 @@ export const unit55: CourseUnit = {
           native: "你有健保卡嗎？",
           romanization: "nǐ yǒu jiànbǎo kǎ ma?",
           translation: "Tu as ta carte d'assurance maladie ?",
-          content: "健保卡 (jiànbǎo kǎ) = carte NHI. Indispensable pour consulter à Taïwan.",
+          content: "健保卡 (jiànbǎo kǎ) = carte NHI. On te la demande à chaque consultation.",
         },
         {
           type: "text",
@@ -168,7 +168,7 @@ export const unit55: CourseUnit = {
         {
           type: "text",
           content:
-            "Les 藥局 (yàojú, pharmacies) sont omniprésentes à Taïwan. On peut y acheter des médicaments sans ordonnance (成藥, chéngyào), mais de nombreux médicaments sont directement fournis par le médecin après la consultation à la 診所, inclus dans le prix de la visite. Le pharmacien (藥師, yàoshī) peut aussi te conseiller pour des problèmes mineurs.",
+            "Les 藥局 (yàojú, pharmacies) sont partout à Taïwan. On peut y acheter des médicaments sans ordonnance (成藥, chéngyào), mais de nombreux médicaments sont directement fournis par le médecin après la consultation à la 診所, inclus dans le prix de la visite. Le pharmacien (藥師, yàoshī) peut aussi te conseiller pour des problèmes mineurs.",
         },
         {
           type: "example",
@@ -180,7 +180,7 @@ export const unit55: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu es étranger à Taïwan et que tu n'as pas de carte 健保, tu peux quand même consulter dans une 診所 ou un 醫院 — tu paieras simplement le tarif complet (自費, zìfèi). Une consultation en 診所 coûte environ 300-600 NT$ (8-16 €), médicaments inclus. C'est remarquablement abordable comparé à la France !",
+            "Si tu es étranger à Taïwan et que tu n'as pas de carte 健保, tu peux quand même consulter dans une 診所 ou un 醫院 : tu paieras simplement le tarif complet (自費, zìfèi). Une consultation en 診所 coûte environ 300-600 NT$ (8-16 €), médicaments inclus. C'est très abordable comparé à la France.",
         },
       ],
     },
@@ -428,7 +428,7 @@ export const unit55: CourseUnit = {
       term: "打針",
       romanization: "dǎ zhēn",
       reading: "ㄉㄚˇ ㄓㄣ",
-      french: "Faire une piqûre / injection",
+      french: "Faire une piqûre, injection",
       english: "To get an injection",
       example: {
         sentence: "小朋友最怕打針了。",
@@ -443,9 +443,9 @@ export const unit55: CourseUnit = {
       id: "unit-55-ex1",
       type: "comprehension",
       question: "Que signifie la question 你哪裡不舒服？",
-      correctAnswer: "Où avez-vous mal ? / Qu'est-ce qui ne va pas ?",
+      correctAnswer: "Où avez-vous mal ? Qu'est-ce qui ne va pas ?",
       options: [
-        "Où avez-vous mal ? / Qu'est-ce qui ne va pas ?",
+        "Où avez-vous mal ? Qu'est-ce qui ne va pas ?",
         "Où habitez-vous ?",
         "Depuis quand êtes-vous malade ?",
         "Quel médicament prenez-vous ?",
@@ -459,8 +459,8 @@ export const unit55: CourseUnit = {
       options: ["應該", "可以", "想要", "必須"],
       optionsHint: ["yīnggāi", "kěyǐ", "xiǎngyào", "bìxū"],
       optionsReading: ["ㄧㄥ ㄍㄞ", "ㄎㄜˇ ㄧˇ", "ㄒㄧㄤˇ ㄧㄠˋ", "ㄅㄧˋ ㄒㄩ"],
-      hint: "Quel mot exprime un conseil, une recommandation (devoir/il faudrait) ?",
-      hintReading: "Quel mot exprime un conseil, une recommandation (devoir/il faudrait) ?",
+      hint: "Quel mot exprime un conseil, une recommandation (il faudrait) ?",
+      hintReading: "Quel mot exprime un conseil, une recommandation (il faudrait) ?",
     },
     {
       id: "unit-55-ex3",

@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit30: CourseUnit = {
   id: "unit-30",
   number: 30,
-  title: "Examen final",
+  title: "Examen : tons, classificateurs, particules",
   titleNative: "期末考試",
   chapter: 7,
   description:
-    "Examen final couvrant l'ensemble du parcours : tons, classificateurs, particules aspectuelles, grammaire et vocabulaire. Prêt pour le TOCFL Level 1 !",
+    "Un examen sur les tons, les classificateurs, les particules, la grammaire et le vocabulaire. De quoi te situer avant le TOCFL Level 1.",
   icon: "考",
 
   sections: [
@@ -18,17 +18,17 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Félicitations ! Tu arrives à la fin du parcours. Avant l'examen, prenons un moment pour mesurer le chemin parcouru.",
+            "Félicitations. Tu arrives à la fin du parcours. Avant l'examen, prenons un moment pour mesurer le chemin parcouru.",
         },
         {
           type: "text",
           content:
-            "En 30 unités, tu as appris :\n\n- ~500 mots de vocabulaire en caractères traditionnels\n- Les 4 tons + le ton neutre, le sandhi tonal, et les erreurs à éviter\n- 30+ classificateurs (de 個 à 把)\n- Les particules aspectuelles : 了 (accompli/changement), 過 (expérience), 會 (futur/capacité)\n- Les structures comparatives : 比, 最, 更, 跟...一樣\n- Les connecteurs logiques : 因為...所以, 雖然...但是, 如果...就\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- La négation : 不 (présent/futur) vs 沒 (passé)\n- Les questions : 嗎, A不A, mots interrogatifs",
+            "Depuis le début du parcours, tu as appris :\n\n- ~500 mots de vocabulaire en caractères traditionnels\n- Les 4 tons + le ton neutre, le sandhi tonal, et les erreurs à éviter\n- 30+ classificateurs (de 個 à 把)\n- Les particules aspectuelles : 了 (accompli/changement), 過 (expérience), 會 (futur/capacité)\n- Les structures comparatives : 比, 最, 更, 跟...一樣\n- Les connecteurs logiques : 因為...所以, 雖然...但是, 如果...就\n- Les verbes modaux : 想, 要, 可以, 應該, 需要, 必須\n- La négation : 不 (présent/futur) vs 沒 (passé)\n- Les questions : 嗎, A不A, mots interrogatifs",
         },
         {
           type: "text",
           content:
-            "Tu as aussi découvert la culture taïwanaise :\n\n- Le marché de nuit (夜市) et la street food\n- Le système de transport (MRT, YouBike, bus)\n- Les fêtes (過年, 中秋節, 端午節)\n- Les temples et la religion populaire\n- La face (面子) et les codes sociaux\n- Le taïwanais (台語) et ses expressions\n- La politesse et les registres de langue\n- LINE comme outil social incontournable",
+            "Tu as aussi découvert la culture taïwanaise :\n\n- Le marché de nuit (夜市) et la cuisine de rue\n- Le système de transport (MRT, YouBike, bus)\n- Les fêtes (過年, 中秋節, 端午節)\n- Les temples et la religion populaire\n- La face (面子) et les codes sociaux\n- Le taïwanais (台語) et ses expressions\n- La politesse et les registres de langue\n- LINE, que tout le monde utilise",
         },
         {
           type: "text",
@@ -38,7 +38,7 @@ export const unit30: CourseUnit = {
         {
           type: "tip",
           content:
-            "500 mots peuvent sembler peu, mais c'est le seuil de survie. Avec ces 500 mots et les structures grammaticales que tu connais, tu peux exprimer ~80% de ce que tu veux dire au quotidien à Taïwan.",
+            "500 mots peuvent sembler peu, mais ils suffisent pour se débrouiller. Avec eux et les structures grammaticales que tu connais, tu peux exprimer ~80% de ce que tu veux dire au quotidien à Taïwan.",
         },
       ],
     },
@@ -59,17 +59,17 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Applications indispensables :\n\n- Pleco : dictionnaire + flashcards + OCR (scanne les menus !). Gratuit.\n- Anki : répétition espacée. Télécharge un deck TOCFL.\n- HelloTalk : échange avec des Taïwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taïwanais : immersion culturelle passive.",
+            "Applications :\n\n- Pleco : dictionnaire + cartes mémoire + OCR (scanne les menus). Gratuit.\n- Anki : répétition espacée. Télécharge un paquet TOCFL.\n- HelloTalk : échange avec des Taïwanais qui apprennent le français.\n- Skritter : pour apprendre l'écriture des caractères.\n- 小紅書 / Instagram taïwanais : immersion culturelle passive.",
         },
         {
           type: "text",
           content:
-            "L'immersion est le meilleur professeur :\n\n- Parle avec les gens au 7-Eleven, au marché de nuit, dans le MRT\n- Regarde des dramas taïwanais sur Netflix (sous-titres chinois !)\n- Écoute des podcasts : ChinesePod, Mandarin Corner\n- Lis les menus, les panneaux, les publicités dans la rue\n- Ne reste pas dans la bulle francophone/anglophone",
+            "Pour progresser en immersion :\n\n- Parle avec les gens au 7-Eleven, au marché de nuit, dans le MRT\n- Regarde des dramas taïwanais sur Netflix (sous-titres chinois)\n- Écoute des podcasts : ChinesePod, Mandarin Corner\n- Lis les menus, les panneaux, les publicités dans la rue\n- Ne reste pas dans la bulle francophone/anglophone",
         },
         {
           type: "tip",
           content:
-            "Le secret des polyglottes : ne pas avoir peur de parler mal. Chaque erreur est un pas vers la maîtrise. Les Taïwanais sont parmi les personnes les plus encourageantes au monde — ils applaudiront tes efforts.",
+            "N'aie pas peur de mal parler : tes erreurs te font progresser, et les Taïwanais applaudiront tes efforts.",
         },
       ],
     },
@@ -80,13 +80,13 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "Quelques expressions d'encouragement pour la route. Apprends-les par cœur — elles te serviront tous les jours.",
+            "Quelques expressions d'encouragement pour la route. Apprends-les par cœur : elles te serviront tous les jours.",
         },
         {
           type: "example",
           native: "加油！",
           romanization: "jiāyóu!",
-          translation: "Courage ! / Vas-y !",
+          translation: "Courage ! Vas-y !",
           content:
             "L'expression la plus utilisée à Taïwan pour encourager quelqu'un. Littéralement « ajoute de l'huile » (comme mettre de l'essence). Tu l'entendras au stade, à l'école, au travail, partout.",
         },
@@ -96,14 +96,14 @@ export const unit30: CourseUnit = {
           romanization: "nǐ kěyǐ de!",
           translation: "Tu peux le faire !",
           content:
-            "Expression de confiance. Le 的 en fin de phrase ajoute de l'assurance : ce n'est pas « tu peux peut-être », c'est « tu PEUX, c'est sûr ».",
+            "Expression de confiance. Le 的 en fin de phrase ajoute de l'assurance : « tu peux, c'est sûr », et non « tu peux peut-être ».",
         },
         {
           type: "example",
           native: "不要放棄！",
           romanization: "bú yào fàngqì!",
           translation: "N'abandonne pas !",
-          content: "放棄 = abandonner. 不要 = ne fais pas. Simple et puissant.",
+          content: "放棄 = abandonner. 不要 = ne fais pas.",
         },
         {
           type: "example",
@@ -111,17 +111,17 @@ export const unit30: CourseUnit = {
           romanization: "mànmàn lái, bú yào jí.",
           translation: "Prends ton temps, ne te presse pas.",
           content:
-            "Expression très taïwanaise. Les Taïwanais valorisent la patience et le calme. 慢慢來 (lentement, lentement) est une philosophie de vie.",
+            "Expression très taïwanaise. Les Taïwanais valorisent la patience et le calme, et 慢慢來 (lentement, lentement) s'entend partout.",
         },
         {
           type: "text",
           content:
-            "Tu es prêt pour Taïwan. Tu as les mots, les structures, la culture. Le reste viendra avec l'immersion, la pratique et le temps.\n\n台灣歡迎你！(Táiwān huānyíng nǐ!) — Taïwan t'attend !",
+            "Tu es prêt pour Taïwan. Tu as les mots, les structures, la culture. Le reste viendra avec l'immersion, la pratique et le temps.\n\n台灣歡迎你！(Táiwān huānyíng nǐ!) : Taïwan t'attend !",
         },
         {
           type: "tip",
           content:
-            "Dernier conseil : relis ce parcours dans 3 mois. Tu seras surpris de tout ce que tu comprends maintenant — et de tout ce que tu as progressé depuis.",
+            "Dernier conseil : relis ce parcours dans 3 mois. Tu seras surpris de tout ce que tu comprends maintenant, et de tout ce que tu as progressé depuis.",
         },
       ],
     },
@@ -129,7 +129,7 @@ export const unit30: CourseUnit = {
 
   dialogue: {
     context:
-      "Paul retrouve son ami 小偉 au café après 3 mois à Taïwan. Conversation fluide utilisant les patterns de tout le parcours.",
+      "Paul retrouve son ami 小偉 au café après 3 mois à Taïwan. Conversation fluide avec les structures de tout le parcours.",
     lines: [
       {
         speaker: "小偉",
@@ -188,11 +188,11 @@ export const unit30: CourseUnit = {
   },
 
   keyPoints: [
-    "En 30 unités : ~500 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire fondamentale, culture taïwanaise.",
-    "Niveau atteint : TOCFL Band A1-A2, suffisant pour survivre et communiquer au quotidien à Taïwan.",
+    "Depuis le début du parcours : ~500 mots, 30+ classificateurs, les 4 tons + sandhi, grammaire de base, culture taïwanaise.",
+    "Niveau atteint : TOCFL Band A1-A2, suffisant pour te débrouiller et communiquer au quotidien à Taïwan.",
     "Prochaine étape : TOCFL Level 2 (~1000 mots). Écoles recommandées : NTNU MTC, NTU ICLP. Apps : Pleco, Anki, HelloTalk.",
-    "L'immersion est le meilleur professeur : parler avec les gens, regarder des dramas, écouter des podcasts, lire dans la rue.",
-    "加油！你可以的！慢慢來，不要急。— Courage ! Tu peux le faire ! Prends ton temps.",
+    "Pour progresser en immersion : parler avec les gens, regarder des dramas, écouter des podcasts, lire dans la rue.",
+    "加油！你可以的！慢慢來，不要急。 (Courage ! Tu peux le faire ! Prends ton temps.)",
   ],
 
   vocabulary: [
@@ -200,7 +200,7 @@ export const unit30: CourseUnit = {
       term: "成功",
       romanization: "chénggōng",
       reading: "ㄔㄥˊ ㄍㄨㄥ",
-      french: "Réussir / succès",
+      french: "Réussir, succès",
       english: "To succeed / success",
       example: {
         sentence: "你一定會成功的！",
@@ -212,7 +212,7 @@ export const unit30: CourseUnit = {
       term: "畢業",
       romanization: "bìyè",
       reading: "ㄅㄧˋ ㄧㄝˋ",
-      french: "Obtenir son diplôme / terminer",
+      french: "Obtenir son diplôme, terminer",
       english: "To graduate",
       example: {
         sentence: "我從這個課程畢業了！",
@@ -224,7 +224,7 @@ export const unit30: CourseUnit = {
       term: "未來",
       romanization: "wèilái",
       reading: "ㄨㄟˋ ㄌㄞˊ",
-      french: "Avenir / futur",
+      french: "Avenir, futur",
       english: "Future",
       example: {
         sentence: "未來我想住在台灣。",
@@ -236,7 +236,7 @@ export const unit30: CourseUnit = {
       term: "目標",
       romanization: "mùbiāo",
       reading: "ㄇㄨˋ ㄅㄧㄠ",
-      french: "Objectif / but",
+      french: "Objectif, but",
       english: "Goal / objective",
       example: {
         sentence: "我的目標是通過TOCFL。",
@@ -248,7 +248,7 @@ export const unit30: CourseUnit = {
       term: "夢想",
       romanization: "mèngxiǎng",
       reading: "ㄇㄥˋ ㄒㄧㄤˇ",
-      french: "Rêve / aspiration",
+      french: "Rêve, aspiration",
       english: "Dream / aspiration",
       example: {
         sentence: "我的夢想是環遊世界。",
@@ -260,7 +260,7 @@ export const unit30: CourseUnit = {
       term: "堅持",
       romanization: "jiānchí",
       reading: "ㄐㄧㄢ ㄔˊ",
-      french: "Persévérer / tenir bon",
+      french: "Persévérer, tenir bon",
       english: "To persist / to persevere",
       example: {
         sentence: "學中文要堅持。",
@@ -272,7 +272,7 @@ export const unit30: CourseUnit = {
       term: "加油",
       romanization: "jiāyóu",
       reading: "ㄐㄧㄚ ㄧㄡˊ",
-      french: "Courage ! / Vas-y !",
+      french: "Courage ! Vas-y !",
       english: "Go for it! / Keep it up!",
       example: {
         sentence: "考試加油！",
@@ -284,7 +284,7 @@ export const unit30: CourseUnit = {
       term: "能力",
       romanization: "nénglì",
       reading: "ㄋㄥˊ ㄌㄧˋ",
-      french: "Capacité / compétence",
+      french: "Capacité, compétence",
       english: "Ability / capability",
       example: {
         sentence: "你有學語言的能力。",
@@ -308,7 +308,7 @@ export const unit30: CourseUnit = {
       term: "回憶",
       romanization: "huíyì",
       reading: "ㄏㄨㄟˊ ㄧˋ",
-      french: "Souvenir / se souvenir",
+      french: "Souvenir, se souvenir",
       english: "Memory / to recall",
       example: {
         sentence: "在台灣的回憶很美好。",
@@ -324,10 +324,10 @@ export const unit30: CourseUnit = {
       type: "comprehension",
       question:
         "Dans 媽媽 (māma), quel phénomène tonal se produit sur la 2e syllabe ?",
-      correctAnswer: "Ton neutre (輕聲) — la 2e syllabe perd son ton",
+      correctAnswer: "Ton neutre (輕聲) : la 2e syllabe perd son ton",
       options: [
-        "Ton neutre (輕聲) — la 2e syllabe perd son ton",
-        "Sandhi tonal — ton 1 devient ton 2",
+        "Ton neutre (輕聲) : la 2e syllabe perd son ton",
+        "Sandhi tonal : ton 1 devient ton 2",
         "La 2e syllabe garde le ton 1",
         "Les deux syllabes deviennent ton 3",
       ],

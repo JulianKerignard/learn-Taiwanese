@@ -3,23 +3,23 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "Le MRT de Taipei, ton meilleur ami",
+    title: "Le MRT de Taipei",
     type: "theory",
     content: [
       {
         type: "text",
         content:
-          "Le MRT de Taipei (捷運 jiéyùn) est le système de transport le plus pratique, fiable et propre que tu utiliseras à Taïwan. Inauguré en 1996, il transporte aujourd'hui plus de 2 millions de passagers par jour. C'est le premier réflexe de tout résident : pour aller au travail, retrouver des amis, faire du shopping ou explorer la ville, le MRT est la colonne vertébrale de la mobilité à Taipei. Contrairement à beaucoup de métros dans le monde, celui de Taipei est remarquablement silencieux, climatisé, et les trains arrivent avec une ponctualité quasi-suisse. Les stations sont propres, bien éclairées, et la signalisation est bilingue (chinois et anglais). Pour un francophone fraîchement débarqué, c'est un soulagement immense : tu peux te repérer facilement grâce aux noms en anglais et aux codes couleur des lignes.",
+          "Le MRT de Taipei (捷運 jiéyùn) est le système de transport le plus pratique, fiable et propre que tu utiliseras à Taïwan. Inauguré en 1996, il transporte aujourd'hui plus de 2 millions de passagers par jour. Les habitants le prennent pour aller au travail, retrouver des amis, faire des achats ou explorer la ville. Contrairement à beaucoup de métros dans le monde, il est silencieux, climatisé, et les trains sont à l'heure. Les stations sont propres, bien éclairées, et la signalisation est bilingue (chinois et anglais). Tu peux te repérer facilement grâce aux noms en anglais et aux codes couleur des lignes.",
       },
       {
         type: "text",
         content:
-          "Le réseau compte 6 lignes principales, chacune identifiée par une couleur. Comprendre ces lignes est essentiel pour naviguer efficacement dans Taipei et sa banlieue. Chaque ligne a ses particularités, ses stations emblématiques, et ses correspondances stratégiques. Prends le temps de télécharger l'app officielle 'Taipei Metro' ou de sauvegarder la carte du réseau sur ton téléphone — tu la consulteras quotidiennement pendant tes premières semaines.",
+          "Le réseau compte 6 lignes principales, chacune identifiée par une couleur. Chaque ligne a ses stations connues et ses correspondances utiles. Prends le temps de télécharger l'app officielle 'Taipei Metro' ou de sauvegarder la carte du réseau sur ton téléphone : tu la consulteras quotidiennement pendant tes premières semaines.",
       },
       {
         type: "text",
         content:
-          "La ligne rouge (淡水信義線 Danshuǐ Xìnyì Xiàn) est probablement celle que tu emprunteras le plus souvent. Elle traverse Taipei du nord au sud, de Tamsui (淡水), le quartier côtier célèbre pour ses couchers de soleil et sa promenade, jusqu'à Xiangshan (象山) au sud, la station la plus proche de Taipei 101. En chemin, elle passe par des stations incontournables : Shilin (士林) pour le marché de nuit le plus célèbre de Taipei, Jiantan (劍潭) juste à côté, Yuanshan (圓山) pour le Grand Hôtel et le temple de Confucius, Zhongshan (中山) le quartier branché avec ses cafés et boutiques, et bien sûr Taipei Main Station (台北車站), le hub central où se croisent plusieurs lignes.",
+          "La ligne rouge (淡水信義線 Danshuǐ Xìnyì Xiàn) est probablement celle que tu emprunteras le plus souvent. Elle traverse Taipei du nord au sud, de Tamsui (淡水), le quartier côtier célèbre pour ses couchers de soleil et sa promenade, jusqu'à Xiangshan (象山) au sud, la station la plus proche de Taipei 101. En chemin, elle dessert Shilin (士林) pour le marché de nuit le plus célèbre de Taipei, Jiantan (劍潭) juste à côté, Yuanshan (圓山) pour le Grand Hôtel et le temple de Confucius, Zhongshan (中山) le quartier branché avec ses cafés et boutiques, et bien sûr Taipei Main Station (台北車站), le hub central où se croisent plusieurs lignes.",
       },
       {
         type: "example",
@@ -31,12 +31,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La ligne bleue (板南線 Bǎnnán Xiàn) est la ligne est-ouest par excellence. Elle relie Yongning (永寧) à l'ouest jusqu'à Nangang Exhibition Center (南港展覽館) à l'est, en passant par Banqiao (板橋), un quartier résidentiel très vivant de New Taipei City, Taipei Main Station, Zhongxiao Fuxing (忠孝復興) — le cœur du quartier commercial de l'est —, et Sun Yat-sen Memorial Hall (國父紀念館). C'est la ligne idéale pour le shopping : les stations Zhongxiao Dunhua et Zhongxiao Fuxing sont entourées de centres commerciaux, boutiques et restaurants.",
+          "La ligne bleue (板南線 Bǎnnán Xiàn) traverse la ville d'ouest en est. Elle relie Yongning (永寧) à l'ouest jusqu'à Nangang Exhibition Center (南港展覽館) à l'est, en passant par Banqiao (板橋), un quartier résidentiel très vivant de New Taipei City, Taipei Main Station, Zhongxiao Fuxing (忠孝復興), au cœur du quartier commercial de l'est, et Sun Yat-sen Memorial Hall (國父紀念館). C'est la ligne des achats : les stations Zhongxiao Dunhua et Zhongxiao Fuxing sont entourées de centres commerciaux, boutiques et restaurants.",
       },
       {
         type: "text",
         content:
-          "La ligne verte (松山新店線 Sōngshān Xīndiàn Xiàn) va de Songshan (松山) au nord-est, où se trouve le célèbre temple de Ciyou et le marché de nuit de Raohe, jusqu'à Xindian (新店) au sud, porte d'entrée vers les sentiers de randonnée et les rivières de la banlieue sud. Elle passe par Xiaonanmen (小南門), Chiang Kai-shek Memorial Hall (中正紀念堂) — un arrêt incontournable pour tout visiteur —, et Guting (古亭), un quartier universitaire animé.",
+          "La ligne verte (松山新店線 Sōngshān Xīndiàn Xiàn) va de Songshan (松山) au nord-est, où se trouve le célèbre temple de Ciyou et le marché de nuit de Raohe, jusqu'à Xindian (新店) au sud, porte d'entrée vers les sentiers de randonnée et les rivières de la banlieue sud. Elle passe par Xiaonanmen (小南門), Chiang Kai-shek Memorial Hall (中正紀念堂), l'arrêt que tous les visiteurs font, et Guting (古亭), un quartier universitaire animé.",
       },
       {
         type: "example",
@@ -59,7 +59,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La ligne marron (文湖線 Wénhú Xiàn) est unique : c'est une ligne aérienne automatisée (sans conducteur) qui offre des vues imprenables sur la ville. Elle dessert le quartier de Neihu (內湖), le pôle technologique de Taipei où se concentrent les entreprises du secteur tech, ainsi que l'aéroport domestique de Songshan (松山機場). Si tu travailles dans la tech à Taipei, tu la prendras probablement tous les jours. Attention, les rames sont plus petites que sur les autres lignes, et elle peut être bondée aux heures de pointe.",
+          "La ligne marron (文湖線 Wénhú Xiàn) est une ligne aérienne automatisée (sans conducteur), d'où l'on voit la ville de haut. Elle dessert le quartier de Neihu (內湖), le pôle technologique de Taipei où se concentrent les entreprises du secteur tech, ainsi que l'aéroport domestique de Songshan (松山機場). Si tu travailles dans la tech à Taipei, tu la prendras probablement tous les jours. Attention, les rames sont plus petites que sur les autres lignes, et elle peut être bondée aux heures de pointe.",
       },
       {
         type: "example",
@@ -73,22 +73,22 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Il est STRICTEMENT INTERDIT de manger, boire ou mâcher du chewing-gum dans le MRT, y compris sur les quais et dans les couloirs de correspondance. L'amende va de 1,500 à 7,500 NT$ (environ 45 à 225 euros). Les contrôleurs en civil sont réguliers et sans pitié. Même une bouteille d'eau ouverte peut te valoir une amende. Attends d'être sorti de la station pour boire.",
+          "Il est strictement interdit de manger, boire ou mâcher du chewing-gum dans le MRT, y compris sur les quais et dans les couloirs de correspondance. L'amende va de 1 500 à 7 500 NT$ (environ 45 à 225 euros). Les contrôleurs en civil sont réguliers et sans pitié. Même une bouteille d'eau ouverte peut te valoir une amende. Attends d'être sorti de la station pour boire.",
       },
       {
         type: "warning",
         content:
-          "Les places réservées 博愛座 (bó'ài zuò) sont les sièges de couleur différente (généralement bleu foncé ou rose) situés près des portes. Ils sont destinés aux personnes âgées, femmes enceintes, personnes handicapées et voyageurs avec de jeunes enfants. À Taïwan, la pression sociale est TRÈS forte sur ce sujet : même si le wagon est vide, s'asseoir sur un siège 博愛座 quand on est jeune et en bonne santé peut provoquer des regards désapprobateurs, voire des remarques directes. Préfère toujours les sièges normaux.",
+          "Les places réservées 博愛座 (bó'ài zuò) sont les sièges de couleur différente (généralement bleu foncé ou rose) situés près des portes. Ils sont destinés aux personnes âgées, femmes enceintes, personnes handicapées et voyageurs avec de jeunes enfants. À Taïwan, la pression sociale est très forte sur ce sujet : même si le wagon est vide, s'asseoir sur un siège 博愛座 quand on est jeune et en bonne santé peut provoquer des regards désapprobateurs, voire des remarques directes. Préfère toujours les sièges normaux.",
       },
       {
         type: "warning",
         content:
-          "Les sorties de station sont numérotées (出口1, 出口2, etc.) et chaque sortie débouche à un endroit différent, parfois à plusieurs centaines de mètres de distance. TOUJOURS vérifier le numéro de sortie avant de monter les escaliers. L'app Google Maps t'indiquera généralement quelle sortie prendre. Les panneaux dans la station listent les lieux accessibles depuis chaque sortie.",
+          "Les sorties de station sont numérotées (出口1, 出口2, etc.) et chaque sortie débouche à un endroit différent, parfois à plusieurs centaines de mètres de distance. Toujours vérifier le numéro de sortie avant de monter les escaliers. L'app Google Maps t'indiquera généralement quelle sortie prendre. Les panneaux dans la station listent les lieux accessibles depuis chaque sortie.",
       },
       {
         type: "tip",
         content:
-          "Le MRT fonctionne d'environ 6h00 du matin à minuit. La fréquence est de 2 à 3 minutes en heure de pointe (7h-9h et 17h-19h), et de 5 à 8 minutes en heures creuses. Le dernier train varie selon la ligne et la direction — vérifie l'horaire du dernier train si tu sors tard. Un bon réflexe : l'app Taipei Metro affiche les horaires en temps réel.",
+          "Le MRT fonctionne d'environ 6h00 du matin à minuit. La fréquence est de 2 à 3 minutes en heure de pointe (7h-9h et 17h-19h), et de 5 à 8 minutes en heures creuses. Le dernier train varie selon la ligne et la direction. Vérifie l'horaire du dernier train si tu sors tard. Un bon réflexe : l'app Taipei Metro affiche les horaires en temps réel.",
       },
       {
         type: "tip",
@@ -113,13 +113,13 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Bus, taxi et HSR",
+    title: "Bus, taxi et TGV",
     type: "theory",
     content: [
       {
         type: "text",
         content:
-          "Le bus (公車 gōngchē) est le complément indispensable du MRT. Là où le métro ne va pas, le bus prend le relais. Taipei et New Taipei City disposent d'un réseau de bus extrêmement dense avec des centaines de lignes. Le problème pour un débutant : le système de paiement est déroutant. Contrairement au MRT où tu bipes en entrant et en sortant, les bus ont deux systèmes différents selon la ligne. Certains fonctionnent en 上車付費 (shàngchē fùfèi, paiement en montant), d'autres en 下車付費 (xiàchē fùfèi, paiement en descendant), et certains en les deux ! Un panneau lumineux à l'avant du bus indique lequel s'applique. La règle d'or : bipe ton EasyCard en montant ET en descendant, comme ça tu ne te tromperas jamais. Le système calculera automatiquement le bon montant.",
+          "Le bus (公車 gōngchē) complète le MRT : là où le métro ne va pas, le bus prend le relais. Taipei et New Taipei City disposent d'un réseau de bus très dense, avec des centaines de lignes. Le problème pour un débutant : le système de paiement est déroutant. Contrairement au MRT où tu bipes en entrant et en sortant, les bus ont deux systèmes différents selon la ligne. Certains fonctionnent en 上車付費 (shàngchē fùfèi, paiement en montant), d'autres en 下車付費 (xiàchē fùfèi, paiement en descendant), et certains en les deux. Un panneau lumineux à l'avant du bus indique lequel s'applique. Le plus simple : bipe ton EasyCard en montant et en descendant, et tu ne te tromperas jamais. Le système calculera automatiquement le bon montant.",
       },
       {
         type: "example",
@@ -131,17 +131,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Pour arrêter un bus, il faut lever la main quand tu le vois arriver à ton arrêt. Ce n'est pas comme en France où le bus s'arrête automatiquement s'il y a quelqu'un à l'arrêt — ici, si tu ne fais pas signe, le chauffeur peut passer sans s'arrêter. Pour descendre, appuie sur le bouton de sonnette (下車鈴 xiàchē líng) AVANT ton arrêt. L'annonce en chinois et parfois en anglais te prévient du prochain arrêt, mais l'app '台北等公車' (Bus Tracker Taipei) est ta meilleure alliée : elle affiche la position des bus en temps réel, les temps d'attente estimés, et les itinéraires détaillés.",
+          "Pour arrêter un bus, il faut lever la main quand tu le vois arriver à ton arrêt. Ce n'est pas comme en France où le bus s'arrête automatiquement s'il y a quelqu'un à l'arrêt : ici, si tu ne fais pas signe, le chauffeur peut passer sans s'arrêter. Pour descendre, appuie sur le bouton de sonnette (下車鈴 xiàchē líng) avant ton arrêt. L'annonce en chinois et parfois en anglais te prévient du prochain arrêt, mais l'app '台北等公車' (Bus Tracker Taipei) affiche la position des bus en temps réel, les temps d'attente estimés, et les itinéraires détaillés.",
       },
       {
         type: "tip",
         content:
-          "L'app '台北等公車' (Taipei Bus Tracker) est indispensable. Elle fonctionne en chinois mais l'interface est intuitive. Elle montre en temps réel où se trouvent les bus, combien de temps il reste avant le prochain passage, et même le nombre de places disponibles sur certaines lignes. Google Maps intègre aussi les horaires de bus taïwanais et fonctionne très bien pour planifier des trajets multi-modaux.",
+          "L'app '台北等公車' (Taipei Bus Tracker) fonctionne en chinois, mais l'interface est intuitive. Elle montre en temps réel où se trouvent les bus, combien de temps il reste avant le prochain passage, et même le nombre de places disponibles sur certaines lignes. Google Maps intègre aussi les horaires de bus taïwanais et fonctionne très bien pour planifier des trajets multimodaux.",
       },
       {
         type: "text",
         content:
-          "Le taxi (計程車 jìchéngchē) à Taïwan est facilement reconnaissable : ils sont tous jaunes. Le compteur (跳表 tiàobiǎo) démarre à 70 NT$ (environ 2 euros) pour les 1.25 premiers kilomètres, puis augmente de 5 NT$ tous les 200 mètres ou toutes les 80 secondes d'attente. La nuit (23h-6h), un supplément de 20 NT$ s'applique au tarif de départ. Le pourboire n'existe PAS à Taïwan — ne laisse jamais de pourboire au chauffeur de taxi, cela pourrait même le mettre mal à l'aise. La grande majorité des chauffeurs ne parlent pas anglais. L'astuce numéro un : aie l'adresse de ta destination écrite en caractères chinois sur ton téléphone et montre-la au chauffeur. N'essaie pas de prononcer l'adresse, même si ton chinois progresse — les noms de rues et de quartiers ont des prononciations subtiles que les chauffeurs ne comprendront pas avec un accent étranger.",
+          "Le taxi (計程車 jìchéngchē) à Taïwan est facilement reconnaissable : ils sont tous jaunes. Le compteur (跳表 tiàobiǎo) démarre à 70 NT$ (environ 2 euros) pour les 1,25 premiers kilomètres, puis augmente de 5 NT$ tous les 200 mètres ou toutes les 80 secondes d'attente. La nuit (23h-6h), un supplément de 20 NT$ s'applique au tarif de départ. Le pourboire n'existe pas à Taïwan : ne laisse jamais de pourboire au chauffeur de taxi, cela pourrait même le mettre mal à l'aise. La grande majorité des chauffeurs ne parlent pas anglais. Aie donc l'adresse de ta destination écrite en caractères chinois sur ton téléphone et montre-la au chauffeur. N'essaie pas de prononcer l'adresse, même si ton chinois progresse. Les noms de rues et de quartiers ont des prononciations subtiles que les chauffeurs ne comprendront pas avec un accent étranger.",
       },
       {
         type: "example",
@@ -160,7 +160,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Pour les taxis, tu peux aussi utiliser des apps. LINE TAXI est très populaire (intégré à l'app LINE que tout le monde utilise à Taïwan), et Uber fonctionne aussi, bien que les voitures soient en réalité des taxis affiliés. L'avantage des apps : le prix est calculé à l'avance, tu n'as pas besoin de communiquer l'adresse oralement, et tu peux payer par carte. Appelle le chauffeur 師傅 (shīfù, littéralement 'maître') — c'est le terme respectueux standard.",
+          "Pour les taxis, tu peux aussi utiliser des apps. LINE Taxi est très populaire (intégré à l'app LINE que tout le monde utilise à Taïwan), et Uber fonctionne aussi, bien que les voitures soient en réalité des taxis affiliés. L'avantage des apps : le prix est calculé à l'avance, tu n'as pas besoin de communiquer l'adresse oralement, et tu peux payer par carte. Appelle le chauffeur 師傅 (shīfù, littéralement 'maître'). C'est le terme respectueux standard.",
       },
       {
         type: "text",
@@ -177,12 +177,12 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "Le HSR propose des réductions 'early bird' (早鳥票 zǎoniǎo piào) allant de 10% à 35% si tu réserves 5 à 28 jours à l'avance. Réserve sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi disponibles aux distributeurs automatiques dans les gares ou aux guichets. Un billet Taipei-Kaohsiung coûte environ 1,490 NT$ en tarif plein (classe standard), soit environ 45 euros.",
+          "Le HSR propose des réductions 'early bird' (早鳥票 zǎoniǎo piào) allant de 10% à 35% si tu réserves 5 à 28 jours à l'avance. Réserve sur l'app officielle 'THSR' ou le site web (en anglais disponible). Les billets sont aussi disponibles aux distributeurs automatiques dans les gares ou aux guichets. Un billet Taipei-Kaohsiung coûte environ 1 490 NT$ en tarif plein (classe standard), soit environ 45 euros.",
       },
       {
         type: "text",
         content:
-          "Le train régional (台鐵 Táitiě, abrégé de 台灣鐵路 Táiwān Tiělù) est le réseau ferroviaire classique qui fait le tour complet de l'île. Plus lent que le HSR mais beaucoup moins cher, il est surtout indispensable pour la côte est — Yilan (宜蘭), Hualien (花蓮), Taitung (台東) — où le HSR ne passe pas. Il existe plusieurs types de trains avec des vitesses et des prix différents : le Tze-Chiang Express (自強號) est le plus rapide et confortable, le Chu-Kuang Express (莒光號) est intermédiaire, et le Local Train (區間車) s'arrête à toutes les gares. Pour visiter les gorges de Taroko depuis Taipei, c'est le Tze-Chiang Express vers Hualien qu'il te faut — environ 2h30 de trajet pour un paysage magnifique le long de la côte.",
+          "Le train régional (台鐵 Táitiě, abrégé de 台灣鐵路 Táiwān Tiělù) est le réseau ferroviaire classique qui fait le tour complet de l'île. Plus lent que le HSR mais beaucoup moins cher, il sert surtout sur la côte est (Yilan 宜蘭, Hualien 花蓮, Taitung 台東), où le HSR ne passe pas. Il existe plusieurs types de trains avec des vitesses et des prix différents : le Tze-Chiang Express (自強號) est le plus rapide et confortable, le Chu-Kuang Express (莒光號) est intermédiaire, et le Local Train (區間車) s'arrête à toutes les gares. Pour visiter les gorges de Taroko depuis Taipei, c'est le Tze-Chiang Express vers Hualien qu'il te faut, environ 2h30 de trajet pour un paysage magnifique le long de la côte.",
       },
       {
         type: "example",
@@ -195,18 +195,18 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "La EasyCard et YouBike",
+    title: "L'EasyCard et YouBike",
     type: "culture",
     content: [
       {
         type: "text",
         content:
-          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est bien plus qu'une simple carte de transport — c'est un véritable portefeuille électronique qui t'accompagnera partout à Taïwan. Lancée en 2002 initialement pour le MRT, elle a progressivement étendu ses usages jusqu'à devenir un outil quasi-indispensable de la vie quotidienne. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les supérettes (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
+          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est une carte de transport qui sert aussi de portefeuille électronique. Lancée en 2002 pour le MRT, elle a peu à peu étendu ses usages. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les supérettes (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
       },
       {
         type: "text",
         content:
-          "Ou acheter ton EasyCard ? Plusieurs options s'offrent à toi. La plus simple : dans n'importe quelle station de MRT, aux distributeurs automatiques ou au guichet de service. Le coût est de 100 NT$ non remboursables pour la carte standard (ce n'est pas un dépôt, c'est le prix de la carte elle-même). Tu peux aussi l'acheter dans n'importe quel 7-Eleven ou FamilyMart — ils ont souvent des éditions limitées avec des designs mignons (personnages de dessins animés, collaborations spéciales) qui sont de vrais objets de collection. À l'aéroport de Taoyuan, des stands de vente de EasyCard t'attendent à la sortie des douanes. Conseil : achète ton EasyCard dès ton arrivée à l'aéroport et charge-la immédiatement avec au moins 500 NT$.",
+          "Où acheter ton EasyCard ? Le plus simple : dans n'importe quelle station de MRT, aux distributeurs automatiques ou au guichet de service. Le coût est de 100 NT$ non remboursables pour la carte standard (ce n'est pas un dépôt, c'est le prix de la carte elle-même). Tu peux aussi l'acheter dans n'importe quel 7-Eleven ou FamilyMart. Ils ont souvent des éditions limitées avec des designs mignons (personnages de dessins animés, collaborations spéciales) qui sont de vrais objets de collection. À l'aéroport de Taoyuan, des stands d'EasyCard t'attendent à la sortie des douanes. Conseil : achète ton EasyCard dès ton arrivée à l'aéroport et charge-la immédiatement avec au moins 500 NT$.",
       },
       {
         type: "example",
@@ -219,7 +219,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Recharger (加值 jiāzhí) ton EasyCard est facile et peut se faire à de nombreux endroits : les machines de recharge dans les stations de MRT (elles acceptent les billets de 100 à 1000 NT$), les caisses des supérettes (dis simplement '加值' suivi du montant), et certains distributeurs automatiques dans les gares. Le montant minimum de recharge est généralement de 100 NT$, et le solde maximum est de 10,000 NT$. Petite astuce : quand tu passes ta carte au portique du MRT, le solde restant s'affiche à l'écran. Si tu vois un solde bas, recharge avant ton prochain trajet pour éviter d'être bloqué au portique de sortie.",
+          "Recharger (加值 jiāzhí) ton EasyCard est facile et peut se faire à de nombreux endroits : les machines de recharge dans les stations de MRT (elles acceptent les billets de 100 à 1000 NT$), les caisses des supérettes (dis simplement '加值' suivi du montant), et certains distributeurs automatiques dans les gares. Le montant minimum de recharge est généralement de 100 NT$, et le solde maximum est de 10 000 NT$. Quand tu passes ta carte au portique du MRT, le solde restant s'affiche à l'écran. Si tu vois un solde bas, recharge avant ton prochain trajet pour éviter d'être bloqué au portique de sortie.",
       },
       {
         type: "example",
@@ -236,7 +236,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "YouBike (微笑單車 wēixiào dānchē, littéralement 'vélo sourire') est le système de vélo en libre-service de Taipei, et c'est l'un des mieux conçus au monde. Avec plus de 13,000 vélos répartis dans plus de 1,200 stations à travers Taipei et New Taipei City, tu trouveras une station YouBike pratiquement à chaque coin de rue. Le système est passé à la version YouBike 2.0 en 2020, avec des stations plus compactes et un système de déverrouillage par QR code. Pour t'inscrire, tu as besoin de ton EasyCard et d'un numéro de téléphone taïwanais. L'inscription se fait sur le site web ou l'app YouBike, ou directement à une borne de station.",
+          "YouBike (微笑單車 wēixiào dānchē, littéralement 'vélo sourire') est le système de vélo en libre-service de Taipei. Avec plus de 13 000 vélos répartis dans plus de 1 200 stations à travers Taipei et New Taipei City, tu trouveras une station YouBike pratiquement à chaque coin de rue. Le système est passé à la version YouBike 2.0 en 2020, avec des stations plus compactes et un système de déverrouillage par QR code. Pour t'inscrire, tu as besoin de ton EasyCard et d'un numéro de téléphone taïwanais. L'inscription se fait sur le site web ou l'app YouBike, ou directement à une borne de station.",
       },
       {
         type: "example",
@@ -248,7 +248,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les tarifs de YouBike sont extrêmement compétitifs : les 30 premières minutes coûtent 5 NT$ (environ 0,15 euro), puis 10 NT$ par tranche de 30 minutes supplémentaires. Pour les trajets courts en ville — aller au marché, rejoindre une station de MRT éloignée, se balader le long de la rivière — c'est imbattable. Beaucoup de Taipeiens combinent MRT + YouBike pour leur trajet quotidien : MRT pour la partie longue, YouBike pour le 'dernier kilomètre' entre la station et la destination. Attention : remets toujours le vélo à une station officielle, sinon des frais supplémentaires s'appliquent.",
+          "YouBike coûte très peu : les 30 premières minutes coûtent 5 NT$ (environ 0,15 euro), puis 10 NT$ par tranche de 30 minutes supplémentaires. C'est imbattable pour les trajets courts en ville : aller au marché, rejoindre une station de MRT éloignée, se balader le long de la rivière. Beaucoup de Taipeiens combinent MRT + YouBike pour leur trajet quotidien : MRT pour la partie longue, YouBike pour le 'dernier kilomètre' entre la station et la destination. Attention : remets toujours le vélo à une station officielle, sinon des frais supplémentaires s'appliquent.",
       },
       {
         type: "example",
@@ -261,33 +261,33 @@ const sections: CourseSection[] = [
       {
         type: "tip",
         content:
-          "L'app 'YouBike 微笑單車' montre en temps réel le nombre de vélos disponibles et de places vides à chaque station. Indispensable pour éviter de marcher jusqu'à une station vide ou de ne pas pouvoir rendre ton vélo à une station pleine. Télécharger cette app est un des premiers réflexes à avoir en arrivant à Taipei.",
+          "L'app 'YouBike 微笑單車' montre en temps réel le nombre de vélos disponibles et de places vides à chaque station. Elle t'évite de marcher jusqu'à une station vide, ou de ne pas pouvoir rendre ton vélo à une station pleine. Télécharge-la dès ton arrivée à Taipei.",
       },
       {
         type: "tip",
         content:
-          "Google Maps fonctionne parfaitement à Taïwan et affiche les noms des lieux en chinois. C'est ton outil numéro un pour la navigation. Cependant, pour les bus, l'app locale '台北等公車' est plus précise sur les horaires en temps réel. Pour le MRT, l'app officielle 'Taipei Metro' inclut un calculateur de trajet et les horaires du premier/dernier train. Prends l'habitude de sauvegarder tes adresses fréquentes en chinois dans Google Maps (domicile, travail, école de langue) — cela facilitera énormément tes déplacements en taxi.",
+          "Google Maps fonctionne parfaitement à Taïwan et affiche les noms des lieux en chinois. Pour les bus, l'app locale '台北等公車' est plus précise sur les horaires en temps réel. Pour le MRT, l'app officielle 'Taipei Metro' inclut un calculateur de trajet et les horaires du premier/dernier train. Prends l'habitude de sauvegarder tes adresses fréquentes en chinois dans Google Maps (domicile, travail, école de langue) : cela facilitera tes déplacements en taxi.",
       },
     ],
   },
   {
-    title: "Le scooter, roi de Taïwan",
+    title: "Le scooter",
     type: "culture",
     content: [
       {
         type: "text",
         content:
-          "Si tu n'as jamais été à Taïwan, prépare-toi à un choc visuel : les scooters sont PARTOUT. Avec environ 14 millions de scooters enregistrés pour 23 millions d'habitants, Taïwan a l'une des densités de deux-roues motorisés les plus élevées au monde. À Taipei, aux heures de pointe, les intersections se transforment en véritables marées de scooters qui démarrent en peloton au feu vert. C'est impressionnant, un peu effrayant au début, et finalement fascinant. Le scooter n'est pas juste un moyen de transport à Taïwan — c'est un mode de vie. Les Taïwanais font tout en scooter : aller au travail, faire les courses (avec des sacs accrochés partout), transporter des objets improbables (meubles, caisses de fruits, animaux de compagnie), et même emmener toute la famille (oui, tu verras régulièrement un couple avec un enfant à l'avant et un autre à l'arrière).",
+          "À Taïwan, les scooters sont partout. Avec environ 14 millions de scooters enregistrés pour 23 millions d'habitants, l'île a l'une des densités de deux-roues motorisés les plus élevées au monde. À Taipei, aux heures de pointe, les intersections se remplissent de scooters qui démarrent en peloton au feu vert. C'est impressionnant, et un peu effrayant au début. Les Taïwanais font tout en scooter : aller au travail, faire les courses (avec des sacs accrochés partout), transporter des objets improbables (meubles, caisses de fruits, animaux de compagnie), et même emmener toute la famille (oui, tu verras régulièrement un couple avec un enfant à l'avant et un autre à l'arrière).",
       },
       {
         type: "text",
         content:
-          "Pour conduire un scooter à Taïwan en tant qu'étranger, la situation est un peu complexe. Le permis international (Convention de Geneve ou de Vienne) n'est PAS directement valable pour les scooters à Taïwan. Tu as besoin soit d'un permis taïwanais (ce qui nécessite de passer l'examen), soit d'une traduction assermentée de ton permis français validée par le bureau de représentation de France à Taïwan (Institut Français de Taipei). Cette traduction est ensuite présentée à l'office des transports (監理站 jiānlǐ zhàn) pour obtenir un permis local temporaire. Le processus prend quelques jours et coûte environ 500-600 NT$. Attention : le permis B français (voiture) ne donne droit qu'aux scooters de moins de 50cc à Taïwan. Pour un scooter de 125cc (le standard taïwanais), il faut le permis moto.",
+          "Pour conduire un scooter à Taïwan en tant qu'étranger, la situation est un peu complexe. Le permis international (Convention de Genève ou de Vienne) n'est pas directement valable pour les scooters à Taïwan. Tu as besoin soit d'un permis taïwanais (ce qui nécessite de passer l'examen), soit d'une traduction assermentée de ton permis français validée par le bureau de représentation de France à Taïwan (Institut Français de Taipei). Cette traduction est ensuite présentée à l'office des transports (監理站 jiānlǐ zhàn) pour obtenir un permis local temporaire. Le processus prend quelques jours et coûte environ 500-600 NT$. Attention : le permis B français (voiture) ne donne droit qu'aux scooters de moins de 50cc à Taïwan. Pour un scooter de 125cc (le standard taïwanais), il faut le permis moto.",
       },
       {
         type: "text",
         content:
-          "Si tu ne souhaites pas passer par ces démarches administratives, ou si tu es là pour une courte période, les scooters en libre-service sont une excellente alternative. GoShare (by Gogoro) et iRent proposent des scooters électriques en libre-service dans les grandes villes. L'inscription se fait via l'app avec un permis valide (international accepté pour GoShare). Le prix est d'environ 2,5 NT$ par minute, soit environ 150 NT$ pour une heure. Pour une location à plus long terme, des boutiques de location privées proposent des scooters 125cc à partir de 2,000-3,000 NT$ par mois. Elles se trouvent facilement autour des gares et dans les quartiers étudiants.",
+          "Si tu ne souhaites pas passer par ces démarches administratives, ou si tu es là pour une courte période, prends plutôt un scooter en libre-service. GoShare (by Gogoro) et iRent proposent des scooters électriques en libre-service dans les grandes villes. L'inscription se fait via l'app avec un permis valide (international accepté pour GoShare). Le prix est d'environ 2,5 NT$ par minute, soit environ 150 NT$ pour une heure. Pour une location à plus long terme, des boutiques de location privées proposent des scooters 125cc à partir de 2 000 à 3 000 NT$ par mois. Elles se trouvent facilement autour des gares et dans les quartiers étudiants.",
       },
       {
         type: "example",
@@ -300,7 +300,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les règles de circulation pour les scooters à Taïwan ont leurs particularités. Le casque est OBLIGATOIRE (amende de 500 NT$). Mais la règle la plus déroutante pour un Européen est le virage à gauche en deux temps, appelé 兩段式左轉 (liǎng duàn shì zuǒ zhuǎn) ou 'hook turn'. Sur les grands boulevards (routes à plus de 3 voies), les scooters n'ont PAS le droit de tourner à gauche directement. Ils doivent : 1) Rester dans la voie de droite et avancer jusqu'au coin de l'intersection, 2) S'arrêter, pivoter de 90 degrés vers la gauche, 3) Attendre le feu vert de la perpendiculaire, et 4) Repartir tout droit. C'est contre-intuitif mais cela évite que les scooters traversent plusieurs voies de circulation dense. Des panneaux et des marquages au sol indiquent les intersections où ce système s'applique.",
+          "Les règles de circulation pour les scooters à Taïwan ont leurs particularités. Le casque est obligatoire (amende de 500 NT$). Mais la règle la plus déroutante pour un Européen est le virage à gauche en deux temps, appelé 兩段式左轉 (liǎng duàn shì zuǒ zhuǎn) ou 'hook turn'. Sur les grands boulevards (routes à plus de 3 voies), les scooters n'ont pas le droit de tourner à gauche directement. Ils doivent :\n1) Rester dans la voie de droite et avancer jusqu'au coin de l'intersection.\n2) S'arrêter, pivoter de 90 degrés vers la gauche.\n3) Attendre le feu vert de la perpendiculaire.\n4) Repartir tout droit.\n\nC'est contre-intuitif, mais cela évite que les scooters traversent plusieurs voies de circulation dense. Des panneaux et des marquages au sol indiquent les intersections où ce système s'applique.",
       },
       {
         type: "example",
@@ -313,12 +313,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "La conduite à Taïwan peut sembler chaotique pour un Européen. Les scooters se faufilent entre les voitures, les piétons traversent parfois sans regarder, et les taxis changent de voie brusquement. Le plus grand danger : les angles morts. Les camions et les bus ne voient pas les scooters à côté d'eux. Règle d'or : ne reste JAMAIS à côté d'un gros véhicule, surtout dans un virage. Reste derrière ou passe vite devant.",
+          "La conduite à Taïwan peut sembler chaotique pour un Européen. Les scooters se faufilent entre les voitures, les piétons traversent parfois sans regarder, et les taxis changent de voie brusquement. Le plus grand danger : les angles morts. Les camions et les bus ne voient pas les scooters à côté d'eux. Une règle : ne reste jamais à côté d'un gros véhicule, surtout dans un virage. Reste derrière ou passe vite devant.",
       },
       {
         type: "warning",
         content:
-          "La pluie à Taïwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter extrêmement dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taïwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant — tu en trouveras dans toutes les supérettes pour 100-200 NT$. Si la pluie est forte, prends le MRT.",
+          "La pluie à Taïwan (surtout pendant la saison des pluies de mai à juin et pendant les typhons) rend la conduite en scooter très dangereuse. Les marquages au sol, les plaques d'égout et les rails de tramway deviennent des patinoires. Beaucoup de résidents taïwanais portent des ponchos imperméables (雨衣 yǔyī) en conduisant : tu en trouveras dans toutes les supérettes pour 100-200 NT$. Si la pluie est forte, prends le MRT.",
       },
       {
         type: "example",
@@ -330,12 +330,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Les scooters électriques (Gogoro et autres) sont de plus en plus fréquents et ils sont quasi-silencieux. Ne compte pas sur ton ouïe pour détecter un scooter qui approche — regarde toujours des deux côtés avant de traverser une rue, même dans une petite ruelle. Les scooters à Taïwan roulent aussi dans les ruelles (巷子 xiàngzi) où il n'y a souvent pas de trottoir.",
+          "Les scooters électriques (Gogoro et autres) sont de plus en plus fréquents et ils sont quasi-silencieux. Ne compte pas sur ton ouïe pour détecter un scooter qui approche. Regarde toujours des deux côtés avant de traverser une rue, même dans une petite ruelle. Les scooters à Taïwan roulent aussi dans les ruelles (巷子 xiàngzi) où il n'y a souvent pas de trottoir.",
       },
       {
         type: "tip",
         content:
-          "Si tu n'es pas à l'aise avec le scooter, ne force pas. Le MRT + bus + YouBike + taxi couvre 95% des besoins de déplacement à Taipei et dans les grandes villes. Le scooter est surtout indispensable dans les zones rurales et les petites villes de province où les transports en commun sont rares. Pour explorer la côte est (Hualien, Taitung), louer un scooter est presque une nécessité.",
+          "Si tu n'es pas à l'aise avec le scooter, ne force pas. Le MRT + bus + YouBike + taxi couvre 95% des besoins de déplacement à Taipei et dans les grandes villes. Le scooter sert surtout dans les zones rurales et les petites villes de province où les transports en commun sont rares. Pour explorer la côte est (Hualien, Taitung), louer un scooter est presque une nécessité.",
       },
     ],
   },
@@ -347,7 +347,7 @@ const transportLesson: Lesson = {
   title: "Se déplacer",
   titleNative: "交通",
   description:
-    "Maîtrise le vocabulaire du MRT, bus, taxi et train pour te déplacer facilement à Taïwan.",
+    "Apprends le vocabulaire du MRT, du bus, du taxi et du train pour te déplacer à Taïwan.",
   icon: "車",
   category: "daily",
   order: 4,
@@ -357,7 +357,7 @@ const transportLesson: Lesson = {
       term: "捷運",
       romanization: "jiéyùn",
       reading: "ㄐㄧㄝˊ ㄩㄣˋ",
-      french: "MRT / Métro",
+      french: "Métro (MRT)",
       english: "MRT / Metro",
       example: {
         sentence: "我要坐捷運去台北101。",
@@ -395,7 +395,7 @@ const transportLesson: Lesson = {
       term: "高鐵",
       romanization: "gāotiě",
       reading: "ㄍㄠ ㄊㄧㄝˇ",
-      french: "TGV / Train à grande vitesse",
+      french: "TGV, train à grande vitesse",
       english: "High-speed rail (HSR)",
     },
     {
@@ -421,7 +421,7 @@ const transportLesson: Lesson = {
       term: "站",
       romanization: "zhàn",
       reading: "ㄓㄢˋ",
-      french: "Station / Arrêt",
+      french: "Station, arrêt",
       english: "Station / Stop",
     },
     {
@@ -466,7 +466,7 @@ const transportLesson: Lesson = {
         "ㄑㄧㄥˇ ㄨㄣˋ ㄉㄠˋ ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ ㄗㄣˇ ㄇㄜ˙ ㄗㄡˇ",
       french: "Comment aller à la gare de Taipei ?",
       english: "How do I get to Taipei Main Station?",
-      context: "台北車站 est le hub de transport principal de Taipei.",
+      context: "台北車站 est le principal nœud de transport de Taipei.",
     },
     {
       native: "我要買一張悠遊卡。",
@@ -528,18 +528,18 @@ const transportLesson: Lesson = {
     },
   ],
   culturalNotes: [
-    "Le MRT de Taipei (捷運) est l'un des systèmes de métro les plus propres au monde. Il est interdit de manger, boire ou mâcher du chewing-gum dans le MRT (amende de 1500 à 7500 NT$).",
-    "La 悠遊卡 (EasyCard) est indispensable : elle fonctionne dans le MRT, les bus, les YouBike, les trains locaux, et même dans les 7-Eleven et FamilyMart pour payer.",
-    "Le 高鐵 (Taiwan High Speed Rail) relie Taipei à Kaohsiung en seulement 1h30. Réserve à l'avance pour obtenir des réductions (early bird).",
-    "Les taxis à Taïwan sont jaunes. Ils utilisent le compteur (跳表 tiàobiǎo). On peut aussi utiliser des apps comme LINE TAXI ou Uber.",
+    "Le MRT de Taipei (捷運) est très propre : il est interdit d'y manger, d'y boire ou d'y mâcher du chewing-gum (amende de 1 500 à 7 500 NT$).",
+    "La 悠遊卡 (EasyCard) sert partout : dans le MRT, les bus, les YouBike, les trains locaux, et même pour payer dans les 7-Eleven et les FamilyMart.",
+    "Le 高鐵 (Taiwan High Speed Rail) relie Taipei à Kaohsiung en 1h30. Réserve à l'avance pour obtenir des réductions (tarif « early bird »).",
+    "Les taxis à Taïwan sont jaunes. Ils utilisent le compteur (跳表 tiàobiǎo). On peut aussi utiliser des applis comme LINE Taxi ou Uber.",
   ],
   quiz: [
     {
       id: "transport-q1",
       type: "term-to-french",
       question: "捷運",
-      correctAnswer: "MRT / Métro",
-      options: ["Bus", "MRT / Métro", "Taxi", "Train"],
+      correctAnswer: "Métro (MRT)",
+      options: ["Bus", "Métro (MRT)", "Taxi", "Train"],
     },
     {
       id: "transport-q2",
@@ -559,10 +559,10 @@ const transportLesson: Lesson = {
       id: "transport-q4",
       type: "term-to-french",
       question: "高鐵",
-      correctAnswer: "TGV / Train à grande vitesse",
+      correctAnswer: "TGV, train à grande vitesse",
       options: [
         "Bus express",
-        "TGV / Train à grande vitesse",
+        "TGV, train à grande vitesse",
         "Avion",
         "Ferry",
       ],

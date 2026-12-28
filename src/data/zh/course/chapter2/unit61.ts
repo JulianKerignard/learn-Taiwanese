@@ -7,7 +7,7 @@ export const unit61: CourseUnit = {
   titleNative: "食物與飲料",
   chapter: 2,
   description:
-    "Apprendre le vocabulaire des aliments et boissons, commander avec 要/想要, exprimer les quantités, et découvrir la culture culinaire taïwanaise au quotidien",
+    "Les aliments et les boissons, commander avec 要/想要, dire les quantités, et comment on mange au quotidien à Taïwan.",
   icon: "飯",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "La nourriture est au cœur de la culture taïwanaise. Au-delà des restaurants, les Taïwanais achètent énormément dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, supérettes) et les marchés traditionnels. Connaître le vocabulaire des aliments de base permet non seulement de commander, mais aussi de comprendre les conversations quotidiennes autour de la table — car à Taïwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
+            "Les Taïwanais ne mangent pas qu'au restaurant : ils achètent beaucoup dans les 早餐店 (zǎocāndiàn, boutiques de petit-déjeuner), les 便利商店 (biànlì shāngdiàn, supérettes) et les marchés traditionnels. Le vocabulaire des aliments de base permet de commander, mais aussi de comprendre les conversations autour de la table. À Taïwan, la question « 你吃了嗎？ » (Tu as mangé ?) est une forme de salutation courante.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit61: CourseUnit = {
           romanization: "mǐfàn, miànbāo",
           translation: "Riz, pain",
           content:
-            "米飯 (mǐfàn) est l'aliment de base à Taïwan — la plupart des repas incluent du riz. 飯 seul peut aussi signifier « repas » : 吃飯 (chīfàn) signifie littéralement « manger du riz » mais veut dire « prendre un repas ». 麵包 (miànbāo, pain) est omniprésent dans les boulangeries taïwanaises (麵包店), qui proposent des pains souvent sucrés et moelleux, très différents du pain français !",
+            "米飯 (mǐfàn) est l'aliment de base à Taïwan : la plupart des repas incluent du riz. 飯 seul peut aussi signifier « repas » : 吃飯 (chīfàn) signifie littéralement « manger du riz » mais veut dire « prendre un repas ». 麵包 (miànbāo, pain) : les boulangeries taïwanaises (麵包店) sont partout et proposent des pains souvent sucrés et moelleux, très différents du pain français.",
         },
         {
           type: "example",
@@ -42,7 +42,7 @@ export const unit61: CourseUnit = {
           romanization: "shuǐguǒ, shūcài, ròu",
           translation: "Fruits, légumes, viande",
           content:
-            "Taïwan est le paradis des fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, omniprésents dans la cuisine taïwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (bœuf), 雞肉 (poulet).",
+            "Taïwan est réputée pour ses fruits tropicaux : mangues (芒果), ananas (鳳梨), fruits du dragon (火龍果)... Le mot 水果 (shuǐguǒ, littéralement « fruit d'eau ») désigne les fruits en général. 蔬菜 (shūcài) désigne les légumes, très présents dans la cuisine taïwanaise. 肉 (ròu) signifie « viande » en général, et on précise le type : 豬肉 (porc), 牛肉 (bœuf), 雞肉 (poulet).",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit61: CourseUnit = {
           romanization: "guǒzhī, tāng",
           translation: "Jus de fruits, soupe",
           content:
-            "果汁 (guǒzhī) désigne le jus de fruits. À Taïwan, les stands de jus frais sont partout — les 果汁攤 proposent des combinaisons de fruits pressés à la minute. 湯 (tāng, soupe) accompagne la majorité des repas taïwanais. Les soupes sont légères et servies en accompagnement, pas en entrée comme en France.",
+            "果汁 (guǒzhī) désigne le jus de fruits. À Taïwan, les stands de jus frais sont partout : les 果汁攤 proposent des combinaisons de fruits pressés à la minute. 湯 (tāng, soupe) accompagne la majorité des repas taïwanais. Les soupes sont légères et servies en accompagnement, pas en entrée comme en France.",
         },
         {
           type: "example",
@@ -58,12 +58,12 @@ export const unit61: CourseUnit = {
           romanization: "táng, yán",
           translation: "Sucre, sel",
           content:
-            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements fondamentaux. Dans les stands de boissons à Taïwan, on te demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Connaître ces termes est indispensable pour commander un bubble tea !",
+            "糖 (táng, sucre) et 鹽 (yán, sel) sont les deux assaisonnements de base. Dans les stands de boissons à Taïwan, on te demandera souvent le niveau de sucre : 全糖 (quán táng, 100% sucre), 半糖 (bàn táng, 50%), 少糖 (shǎo táng, peu de sucre), 無糖 (wú táng, sans sucre). Il faut connaître ces termes pour commander un bubble tea.",
         },
         {
           type: "tip",
           content:
-            "Les trois repas de la journée sont : 早餐 (zǎocān, petit-déjeuner), 午餐 (wǔcān, déjeuner) et 晚餐 (wǎncān, dîner). Le caractère 餐 (cān) signifie « repas ». Les Taïwanais ajoutent souvent 點心 (diǎnxīn, en-cas/goûter) entre les repas — ce mot désigne aussi les dim sum en cantonais !",
+            "Les trois repas de la journée sont : 早餐 (zǎocān, petit-déjeuner), 午餐 (wǔcān, déjeuner) et 晚餐 (wǎncān, dîner). Le caractère 餐 (cān) signifie « repas ». Les Taïwanais ajoutent souvent 點心 (diǎnxīn, en-cas/goûter) entre les repas : ce mot désigne aussi les dim sum en cantonais.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit61: CourseUnit = {
         {
           type: "text",
           content:
-            "Savoir commander de la nourriture est une compétence essentielle à Taïwan, que ce soit dans une 早餐店, un marché de nuit ou une supérette. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
+            "À Taïwan, tu commanderas à manger tous les jours : dans une 早餐店, un marché de nuit ou une supérette. Deux structures clés : 要/想要 pour exprimer ce que l'on veut, et les mots de quantité 一點/很多 pour préciser combien.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit61: CourseUnit = {
           romanization: "wǒ yào yì bēi kāfēi.",
           translation: "Je veux un café.",
           content:
-            "要 (yào) est le verbe le plus direct pour commander : « je veux ». Dans un contexte de commande, c'est parfaitement poli — pas besoin de s'excuser ou de tourner autour du pot. La structure est simple : 我要 + quantité + classificateur + nom. 杯 (bēi) est le classificateur pour les boissons (tasses, verres).",
+            "要 (yào) est le verbe le plus direct pour commander : « je veux ». Dans un contexte de commande, c'est parfaitement poli, pas besoin de s'excuser ou de tourner autour du pot. La structure est simple : 我要 + quantité + classificateur + nom. 杯 (bēi) est le classificateur pour les boissons (tasses, verres).",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit61: CourseUnit = {
           romanization: "wǒ xiǎng yào chī dànbǐng.",
           translation: "Je voudrais manger un dànbǐng (crêpe aux œufs).",
           content:
-            "想要 (xiǎng yào) est légèrement plus poli que 要 seul — il exprime un souhait plutôt qu'une demande directe. 想要 + verbe + objet : 我想要吃... (je voudrais manger...), 我想要喝... (je voudrais boire...). En pratique, les deux formes sont acceptables pour commander.",
+            "想要 (xiǎng yào) est légèrement plus poli que 要 seul : il exprime un souhait plutôt qu'une demande directe. 想要 + verbe + objet : 我想要吃... (je voudrais manger...), 我想要喝... (je voudrais boire...). En pratique, les deux formes sont acceptables pour commander.",
         },
         {
           type: "example",
@@ -119,12 +119,12 @@ export const unit61: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Récapitulatif : 要 (vouloir — direct, pour commander) vs 想要 (aimerais — un peu plus doux). Pour la quantité : 一點 (un peu) vs 很多 (beaucoup) vs 多一點 (un peu plus) vs 少一點 (un peu moins). Ces mots de quantité sont utilisables partout, pas seulement pour la nourriture.",
+            "Récapitulatif : 要 (vouloir, direct, pour commander) vs 想要 (aimerais, un peu plus doux). Pour la quantité : 一點 (un peu) vs 很多 (beaucoup) vs 多一點 (un peu plus) vs 少一點 (un peu moins). Ces mots de quantité sont utilisables partout, pas seulement pour la nourriture.",
         },
         {
           type: "tip",
           content:
-            "Astuce pratique : dans une 早餐店, la commande type est ultra-simple. Tu dis : 我要 + plat. Par exemple : 我要一個蛋餅 (je veux un dànbǐng), 我要一杯奶茶 (je veux un thé au lait). Pas de « s'il vous plaît » obligatoire — c'est direct et normal. Le vendeur te demandera peut-être 內用還是外帶？(Manger ici ou à emporter ?).",
+            "Dans une 早餐店, la commande type est très simple. Tu dis : 我要 + plat. Par exemple : 我要一個蛋餅 (je veux un dànbǐng), 我要一杯奶茶 (je veux un thé au lait). Pas de « s'il vous plaît » obligatoire. C'est direct et normal. Le vendeur te demandera peut-être 內用還是外帶？(Manger ici ou à emporter ?).",
         },
       ],
     },
@@ -143,7 +143,7 @@ export const unit61: CourseUnit = {
           romanization: "wǒ měitiān dōu qù zǎocāndiàn chī zǎocān.",
           translation: "Tous les jours je vais manger mon petit-déjeuner à la boutique de petit-déjeuner.",
           content:
-            "Les 早餐店 sont une institution taïwanaise unique. Ce sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux œufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
+            "Les 早餐店 sont de petites boutiques de quartier qui ouvrent dès 5-6h du matin et servent des petits-déjeuners variés : 蛋餅 (crêpe aux œufs), 三明治 (sandwich), 蘿蔔糕 (gâteau de navet), 飯糰 (boule de riz). Le tout accompagné de 豆漿 (lait de soja) ou de 奶茶 (thé au lait). Les prix sont très bas : un petit-déjeuner complet coûte souvent moins de 60 NT$ (environ 2 euros).",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit61: CourseUnit = {
           romanization: "biànlì shāngdiàn shénme dōu yǒu.",
           translation: "La supérette a de tout.",
           content:
-            "Taïwan possède la plus haute densité de supérettes au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les supérettes sont ouvertes 24h/24 et sont de véritables lieux de vie où on mange, paie ses factures et retire de l'argent.",
+            "Taïwan possède la plus haute densité de supérettes au monde (7-Eleven, FamilyMart, Hi-Life, OK Mart). On y trouve des repas complets : 便當 (biàndāng, boîte-repas), 飯糰, sandwichs, soupes, et même des plats chauds comme des 茶葉蛋 (cháyèdàn, œufs au thé). Les supérettes sont ouvertes 24h/24 : on y mange, on y paie ses factures, on y retire de l'argent.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit61: CourseUnit = {
           romanization: "wǎncān wǒmen qù yèshì chī ba!",
           translation: "Pour le dîner, allons manger au marché de nuit !",
           content:
-            "Les marchés de nuit (夜市, yèshì) sont l'expérience culinaire taïwanaise par excellence. Chaque ville a ses marchés emblématiques. On y trouve des 小吃 (xiǎochī, petits plats/snacks) de toutes sortes : 臭豆腐 (chòu dòufu, tofu puant), 鹹酥雞 (xiánsūjī, poulet frit assaisonné), 蚵仔煎 (ézǎijiān, omelette aux huîtres). Le budget moyen pour un repas complet au marché de nuit est de 100-200 NT$.",
+            "Les marchés de nuit (夜市, yèshì) sont le meilleur endroit pour goûter la cuisine taïwanaise, et chaque ville a les siens. On y trouve des 小吃 (xiǎochī, petits plats/snacks) de toutes sortes : 臭豆腐 (chòu dòufu, tofu puant), 鹹酥雞 (xiánsūjī, poulet frit assaisonné), 蚵仔煎 (ézǎijiān, omelette aux huîtres). Le budget moyen pour un repas complet au marché de nuit est de 100-200 NT$.",
         },
         {
           type: "text",
@@ -169,7 +169,7 @@ export const unit61: CourseUnit = {
         {
           type: "tip",
           content:
-            "Quand tu arrives à Taïwan, voici les trois premières expériences culinaires à vivre : 1) Le petit-déjeuner dans une 早餐店 locale (commande un 蛋餅 et un 豆漿), 2) Un repas au marché de nuit (essaie au moins 3-4 stands différents), 3) Un bubble tea dans un stand de boissons (commence par un 珍珠奶茶, zhēnzhū nǎichá). Budget total : moins de 300 NT$ (environ 9 euros) pour les trois !",
+            "Quand tu arrives à Taïwan, voici les trois premières expériences culinaires à vivre : 1) Le petit-déjeuner dans une 早餐店 locale (commande un 蛋餅 et un 豆漿), 2) Un repas au marché de nuit (essaie au moins 3-4 stands différents), 3) Un bubble tea dans un stand de boissons (commence par un 珍珠奶茶, zhēnzhū nǎichá). Budget total : moins de 300 NT$ (environ 9 euros) pour les trois.",
         },
       ],
     },
@@ -207,7 +207,7 @@ export const unit61: CourseUnit = {
         native: "我想要吃蛋餅。可以加蛋嗎？",
         romanization: "wǒ xiǎng yào chī dànbǐng. kěyǐ jiā dàn ma?",
         french: "Je voudrais un dànbǐng. On peut ajouter un œuf ?",
-        note: "加蛋 (jiā dàn) = ajouter un œuf — très courant dans les 早餐店.",
+        note: "加蛋 (jiā dàn) = ajouter un œuf, très courant dans les 早餐店.",
       },
       {
         speaker: "老闆娘",
@@ -221,7 +221,7 @@ export const unit61: CourseUnit = {
         native: "我要一杯奶茶。糖少一點，可以嗎？",
         romanization: "wǒ yào yì bēi nǎichá. táng shǎo yìdiǎn, kěyǐ ma?",
         french: "Je veux un thé au lait. Avec un peu moins de sucre, c'est possible ?",
-        note: "少一點 (shǎo yìdiǎn) = un peu moins — utile pour personnaliser sa commande.",
+        note: "少一點 (shǎo yìdiǎn) = un peu moins, utile pour personnaliser sa commande.",
       },
       {
         speaker: "老闆娘",
@@ -258,11 +258,11 @@ export const unit61: CourseUnit = {
   },
 
   keyPoints: [
-    "Les aliments de base : 米飯 (riz), 麵包 (pain), 雞蛋 (œuf), 肉 (viande), 水果 (fruits), 蔬菜 (légumes)",
-    "Commander avec 要 (direct) ou 想要 (plus poli) : 我要一杯咖啡, 我想要吃蛋餅",
-    "Exprimer la quantité : 一點 (un peu), 很多 (beaucoup), 多一點 (un peu plus), 少一點 (un peu moins)",
-    "Les trois repas : 早餐 (petit-déjeuner), 午餐 (déjeuner), 晚餐 (dîner), plus 點心 (en-cas)",
-    "La culture culinaire taïwanaise : 早餐店, supérettes 24h, marchés de nuit, repas partagés",
+    "Les aliments de base : 米飯 (riz), 麵包 (pain), 雞蛋 (œuf), 肉 (viande), 水果 (fruits), 蔬菜 (légumes).",
+    "Commander avec 要 (direct) ou 想要 (plus poli) : 我要一杯咖啡, 我想要吃蛋餅.",
+    "Exprimer la quantité : 一點 (un peu), 很多 (beaucoup), 多一點 (un peu plus), 少一點 (un peu moins).",
+    "Les trois repas : 早餐 (petit-déjeuner), 午餐 (déjeuner), 晚餐 (dîner), plus 點心 (en-cas).",
+    "La culture culinaire taïwanaise : 早餐店, supérettes 24h, marchés de nuit, repas partagés.",
   ],
 
   vocabulary: [
@@ -312,6 +312,18 @@ export const unit61: CourseUnit = {
         sentence: "你要加牛奶嗎？",
         romanization: "nǐ yào jiā niúnǎi ma?",
         translation: "Tu veux ajouter du lait ?",
+      },
+    },
+    {
+      term: "茶",
+      romanization: "chá",
+      reading: "ㄔㄚˊ",
+      french: "Thé",
+      english: "Tea",
+      example: {
+        sentence: "你想喝茶嗎？",
+        romanization: "nǐ xiǎng hē chá ma?",
+        translation: "Tu veux boire du thé ?",
       },
     },
     {
@@ -438,7 +450,7 @@ export const unit61: CourseUnit = {
       term: "點心",
       romanization: "diǎnxīn",
       reading: "ㄉㄧㄢˇ ㄒㄧㄣ",
-      french: "En-cas / Goûter",
+      french: "En-cas, goûter",
       english: "Snack / Dim sum",
       example: {
         sentence: "下午我要吃點心。",

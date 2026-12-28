@@ -91,7 +91,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N5",
     secondaryLabel: "Kanji Kentei 10 級",
     description:
-      "Lire les deux syllabaires, environ 800 mots et 100 kanji. Comprendre des phrases simples du quotidien.",
+      "Le premier niveau du JLPT, l'examen officiel de japonais : lire les deux syllabaires, environ 800 mots et 100 kanji, et comprendre des phrases simples du quotidien.",
     chapterNumbers: [1, 2, 3],
   },
   {
@@ -101,7 +101,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N4",
     secondaryLabel: "Kanji Kentei 9–8 級",
     description:
-      "Environ 1 500 mots et 300 kanji. Tenir une conversation quotidienne et lire des textes courts.",
+      "Le deuxième niveau du JLPT : environ 1 500 mots et 300 kanji, pour tenir une conversation quotidienne et lire des textes courts.",
     chapterNumbers: [4, 5],
   },
   {
@@ -111,7 +111,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N3",
     secondaryLabel: "Kanji Kentei 7–5 級",
     description:
-      "Le palier charnière : environ 3 700 mots et 650 kanji, registres poli et familier maîtrisés.",
+      "Le troisième niveau du JLPT : environ 3 700 mots et 650 kanji, le registre poli et le registre familier.",
     chapterNumbers: [6, 7],
   },
   {
@@ -120,7 +120,7 @@ export const levels: ProficiencyLevel[] = [
     title: "JLPT N2",
     titleNative: "日本語能力試験 N2",
     secondaryLabel: "Kanji Kentei 4–3 級",
-    description: "Japonais de travail : presse, réunions, nuances de politesse (敬語).",
+    description: "Le quatrième niveau du JLPT : le japonais du travail, la presse, les réunions et les nuances de politesse (敬語).",
     chapterNumbers: [8],
   },
 ];
@@ -134,7 +134,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Hiragana : les voyelles et la ligne か",
     titleNative: "ひらがな：あ行とか行",
     description:
-      "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
+      "Les dix premiers hiragana, et le principe de tous les kana : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
     icon: "あ",
     requiredScore: 0.6,
     prerequisites: [],
@@ -167,7 +167,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     id: "unit-04",
     number: 4,
     chapter: 1,
-    title: "Les sons dérivés : dakuten, yōon, sokuon et voyelles longues",
+    title: "Les sons dérivés : が, きゃ, っ et les voyelles longues",
     titleNative: "だくてん・ようおん・そくおん・ちょうおん",
     description:
       "Quatre mécanismes qui, à partir des kana déjà connus, doublent le nombre de sons disponibles. À la fin de cette unité tu sauras lire n'importe quel mot écrit en hiragana et compter ses mores correctement.",
@@ -230,7 +230,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Se présenter : です, は et の",
     titleNative: "じこしょうかい：わたしは〜です",
     description:
-      "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
+      "La phrase de base, A は B です, et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
     icon: "私",
     requiredScore: 0.6,
     prerequisites: ["unit-08"],
@@ -242,7 +242,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les nombres, les prix et l'âge",
     titleNative: "数字・値段・年齢",
     description:
-      "Lire et dire n'importe quel nombre japonais, demander un prix et donner un âge — en comprenant pourquoi le japonais compte par tranches de quatre chiffres et pas de trois.",
+      "Lire et dire n'importe quel nombre japonais, demander un prix et donner un âge, et comprendre pourquoi le japonais compte par tranches de quatre chiffres et non de trois.",
     icon: "円",
     requiredScore: 0.6,
     prerequisites: ["unit-09"],
@@ -314,7 +314,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Commander au restaurant",
     titleNative: "レストランで",
     description:
-      "Passer commande pour de vrai : reconnaître les formules du personnel sans avoir à les produire, et maîtriser les cinq tournures qui suffisent au client, de l'entrée jusqu'à la caisse.",
+      "Passer commande pour de vrai : reconnaître les formules du personnel sans avoir à les produire, et savoir dire les cinq tournures qui suffisent au client, de l'entrée jusqu'à la caisse.",
     icon: "食",
     requiredScore: 0.6,
     prerequisites: ["unit-15"],
@@ -374,7 +374,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "La forme en て : relier les verbes",
     titleNative: "て形：動作をつなぐ",
     description:
-      "La charnière de toute la grammaire japonaise. Fabriquer la forme en て groupe par groupe, puis s'en servir immédiatement pour enchaîner des actions, demander quelque chose avec てください et décrire ce qui est en cours avec ています.",
+      "La forme en て, dont dépend une bonne partie de la grammaire : la fabriquer groupe par groupe, puis s'en servir immédiatement pour enchaîner des actions, demander quelque chose avec てください et décrire ce qui est en cours avec ています.",
     icon: "て",
     requiredScore: 0.6,
     prerequisites: ["unit-20"],
@@ -410,7 +410,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "La forme dictionnaire et dire ce qu'on sait faire",
     titleNative: "辞書形とできること",
     description:
-      "La forme neutre non passée, celle que listent les dictionnaires et sur laquelle se greffe la moitié de la grammaire N4. Puis les deux manières d'exprimer une capacité — ことができる et la forme potentielle — avec le passage de を à が, et pour finir 〜前に et 〜たことがある.",
+      "La forme neutre non passée, celle que listent les dictionnaires et sur laquelle se greffe la moitié de la grammaire N4. Puis les deux manières d'exprimer une capacité (ことができる et la forme potentielle), avec le passage de を à が, et pour finir 〜前に et 〜たことがある.",
     icon: "辞",
     requiredScore: 0.6,
     prerequisites: ["unit-23"],
@@ -422,7 +422,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Vouloir et projeter : たい, ほしい, つもり",
     titleNative: "希望と意志：〜たい・ほしい・つもり",
     description:
-      "Dire ce qu'on veut faire, ce qu'on veut avoir, et ce qu'on a l'intention de faire — avec la contrainte que le japonais ne laisse pas parler du désir d'autrui comme du sien.",
+      "Dire ce qu'on veut faire, ce qu'on veut avoir et ce qu'on a l'intention de faire, sachant que le japonais ne parle pas du désir d'autrui comme du sien.",
     icon: "望",
     requiredScore: 0.6,
     prerequisites: ["unit-24"],
@@ -446,7 +446,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Le style neutre : parler sans です ni ます",
     titleNative: "普通形（常体）",
     description:
-      "Les quatre cases de la forme simple — verbes, adjectifs en い, adjectifs en な, noms — et la règle qui la rend obligatoire même dans une phrase polie : toute proposition enchâssée passe au neutre.",
+      "Les quatre cases de la forme simple (verbes, adjectifs en い, adjectifs en な, noms) et la règle qui la rend obligatoire même dans une phrase polie : toute proposition enchâssée passe au neutre.",
     icon: "常",
     requiredScore: 0.6,
     prerequisites: ["unit-26"],
@@ -482,7 +482,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Le causatif : faire faire, laisser faire",
     titleNative: "使役形：〜せる・〜させる",
     description:
-      "Une seule forme, させる, pour deux sens opposés que seul le contexte sépare. La particule qui les départage, le causatif-passif de la contrainte subie, et le させてください qui structure toute la vie de bureau.",
+      "Une seule forme, させる, pour deux sens opposés que seul le contexte sépare. La particule qui les départage, le causatif-passif de la contrainte subie, et le させてください qu'on emploie sans cesse au bureau.",
     icon: "使",
     requiredScore: 0.6,
     prerequisites: ["unit-29"],
@@ -506,7 +506,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Tout ce qui précède le nom : les relatives",
     titleNative: "名詞を修飾する文",
     description:
-      "昨日買った本 = « le livre que j'ai acheté hier ». Le japonais place la proposition relative avant le nom, sans pronom relatif : c'est le renversement qui bloque la lecture, et l'unité qui la débloque. Puis 〜とき、〜あいだ et les nominalisateurs こと et の.",
+      "昨日買った本 = « le livre que j'ai acheté hier ». Le japonais place la proposition relative avant le nom, sans pronom relatif : c'est ce renversement qui gêne la lecture au début. Puis 〜とき、〜あいだ et les nominalisateurs こと et の.",
     icon: "修",
     requiredScore: 0.6,
     prerequisites: ["unit-31"],
@@ -530,7 +530,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Essayer, emporter, évoluer : てみる, ていく, てくる",
     titleNative: "〜てみる・〜ていく・〜てくる",
     description:
-      "Trois verbes ordinaires — 見る, 行く, 来る — accrochés à la forme en て deviennent des outils de grammaire. 〜てみる pour essayer et voir ce que ça donne, 〜ていく et 〜てくる pour situer une action dans l'espace puis dans le temps, et les formules de seuil 行ってきます et ただいま.",
+      "Trois verbes ordinaires (見る, 行く, 来る) accrochés à la forme en て deviennent des outils de grammaire. 〜てみる pour essayer et voir ce que ça donne, 〜ていく et 〜てくる pour situer une action dans l'espace puis dans le temps, et les formules de seuil 行ってきます et ただいま.",
     icon: "試",
     requiredScore: 0.6,
     prerequisites: ["unit-45"],
@@ -566,7 +566,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Même si, alors que : ても, のに, けど",
     titleNative: "逆接：〜ても・〜のに・〜けど",
     description:
-      "Trois manières d'opposer deux idées, du plus neutre au plus chargé. 〜ても pour « même si » et « peu importe », 〜のに pour « alors que », avec la surprise ou le dépit qu'il transporte, et けど / が pour l'opposition simple — et pour la phrase qu'on laisse volontairement en suspens.",
+      "Trois manières d'opposer deux idées, du plus neutre au plus chargé. 〜ても pour « même si » et « peu importe », 〜のに pour « alors que », avec la surprise ou le dépit qu'il transporte, et けど / が pour l'opposition simple ou pour la phrase qu'on laisse volontairement en suspens.",
     icon: "逆",
     requiredScore: 0.6,
     prerequisites: ["unit-48"],
@@ -578,7 +578,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Situer une action dans le temps : ところ, ばかり, てから",
     titleNative: "時間の表現：〜ところ・〜たばかり・〜てから",
     description:
-      "Sur le point de partir, en train de manger, tout juste arrivé : 〜ところ découpe une action en trois instants. Puis 〜たばかり pour ce qu'on ressent comme récent, 〜てから et 〜たあとで pour l'ordre des actions — et l'excuse la plus célèbre du Japon, celle du livreur de soba.",
+      "Sur le point de partir, en train de manger, tout juste arrivé : 〜ところ découpe une action en trois instants. Puis 〜たばかり pour ce qu'on ressent comme récent, 〜てから et 〜たあとで pour l'ordre des actions, et une excuse célèbre au Japon, celle du livreur de soba.",
     icon: "後",
     requiredScore: 0.6,
     prerequisites: ["unit-49"],
@@ -590,7 +590,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Énumérer et conseiller : たり, し, ほうがいい",
     titleNative: "例示と助言：〜たり〜たり・〜し・〜ほうがいい",
     description:
-      "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
+      "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller ou déconseiller avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
     icon: "例",
     requiredScore: 0.6,
     prerequisites: ["unit-50"],
@@ -638,7 +638,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Santé et démarches administratives",
     titleNative: "病院と役所",
     description:
-      "Deux guichets où l'à-peu-près coûte cher : le cabinet médical et la mairie. Décrire un symptôme avec le bon verbe, comprendre une posologie, et demander quelque chose à un professionnel au niveau de politesse qu'il attend.",
+      "Deux guichets où l'à-peu-près coûte cher : le cabinet médical et la mairie. Décrire un symptôme avec le bon verbe, comprendre une posologie, et demander quelque chose à un professionnel avec la politesse qu'il attend.",
     icon: "診",
     requiredScore: 0.6,
     prerequisites: ["unit-34"],
@@ -650,7 +650,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Exprimer une opinion nuancée",
     titleNative: "意見をやわらかく述べる",
     description:
-      "Le japonais gradue finement la distance entre l'affirmation et la suggestion. Placer son avis au bon niveau de prudence, concéder avant d'objecter, et surtout reconnaître les trois formules qui veulent dire non.",
+      "Le japonais gradue finement la distance entre l'affirmation et la suggestion. Donner son avis avec la prudence qui convient, concéder avant d'objecter, et surtout reconnaître les trois formules qui veulent dire non.",
     icon: "思",
     requiredScore: 0.6,
     prerequisites: ["unit-35"],
@@ -674,7 +674,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les auxiliaires d'aspect : ておく、てしまう、てある",
     titleNative: "アスペクトの補助動詞",
     description:
-      "Trois auxiliaires en て qui ne changent pas l'action mais le regard porté sur elle : la préparer, l'achever ou la regretter, en constater le résultat. Et la paire 開いている / 開けてある, qui tombe à tous les examens.",
+      "Trois auxiliaires en て qui ne changent pas l'action mais le regard porté sur elle : la préparer, l'achever ou la regretter, en constater le résultat. Et la paire 開いている / 開けてある, qui tombe souvent aux examens.",
     icon: "済",
     requiredScore: 0.6,
     prerequisites: ["unit-37"],
@@ -698,7 +698,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les onomatopées : dire le son, le geste et l'état",
     titleNative: "オノマトペ：擬音語と擬態語",
     description:
-      "擬音語 et 擬態語 : plusieurs milliers de mots qui n'ont aucun équivalent en français et sans lesquels on ne peut ni décrire une douleur chez le médecin ni un plat au restaurant. C'est ce qui sépare un japonais correct d'un japonais naturel.",
+      "擬音語 et 擬態語 : plusieurs milliers de mots, souvent sans équivalent en français, qu'on emploie pour décrire une douleur chez le médecin comme un plat au restaurant.",
     icon: "音",
     requiredScore: 0.6,
     prerequisites: ["unit-39"],
@@ -710,7 +710,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Le japonais tel qu'on le parle entre proches",
     titleNative: "話しことば：縮約形と終助詞",
     description:
-      "Les contractions (てる、とく、ちゃう、なきゃ、んだ) et les particules finales (よ、ね、な、さ、っけ) : le registre qu'on entend partout et qu'aucun manuel n'écrit. À comprendre d'abord, à employer ensuite — et seulement avec les bonnes personnes.",
+      "Les contractions (てる、とく、ちゃう、なきゃ、んだ) et les particules finales (よ、ね、な、さ、っけ) : le registre qu'on entend partout et que les manuels montrent peu. À comprendre d'abord, à employer ensuite, et seulement avec les bonnes personnes.",
     icon: "話",
     requiredScore: 0.6,
     prerequisites: ["unit-40"],
@@ -722,7 +722,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Lire un texte argumenté : les connecteurs de l'écrit",
     titleNative: "書きことば：論の骨組みを読む",
     description:
-      "Les six formes en に que tout le monde confond (において、に関して、に対して、によって、として、にとって), puis les marqueurs de concession et de gradation (つつ、ながらも、にもかかわらず、どころか、ばかりか). Objectif : reconstruire la thèse, les concessions et la conclusion avant même de comprendre le lexique.",
+      "Les six formes en に qu'on confond facilement (において、に関して、に対して、によって、として、にとって), puis les marqueurs de concession et de gradation (つつ、ながらも、にもかかわらず、どころか、ばかりか). Objectif : reconstruire la thèse, les concessions et la conclusion avant même de comprendre le lexique.",
     icon: "論",
     requiredScore: 0.6,
     prerequisites: ["unit-41"],
@@ -734,7 +734,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Presse et documents officiels",
     titleNative: "新聞と公文書を読む",
     description:
-      "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
+      "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. Objectif : trouver l'information sans avoir tout compris.",
     icon: "報",
     requiredScore: 0.6,
     prerequisites: ["unit-42"],
@@ -746,7 +746,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Expressions imagées : yojijukugo et métaphores du corps",
     titleNative: "四字熟語と体の慣用句",
     description:
-      "Les locutions en quatre kanji qui traversent les discours et la presse, puis les expressions bâties sur le corps — la métaphore la plus systématique du japonais. Dernière unité du parcours : elle en fait aussi le bilan.",
+      "Les locutions en quatre kanji qui traversent les discours et la presse, puis les expressions bâties sur les parties du corps. Dernière unité du parcours : elle en fait aussi le bilan.",
     icon: "熟",
     requiredScore: 0.6,
     prerequisites: ["unit-43"],

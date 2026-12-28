@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit06: CourseUnit = {
   id: "unit-06",
   number: 6,
-  title: "Les classificateurs, partie 2",
+  title: "Les classificateurs",
   titleNative: "量詞——第二部分",
   chapter: 1,
   description:
-    "Les classificateurs en détail : plus de 15 mots de mesure, rangés par catégorie. Comprends la logique derrière chaque classificateur et utilise-les naturellement.",
+    "Les mots de mesure, entre le nombre et le nom : plus de 15, rangés par catégorie, avec la logique de chacun.",
   icon: "個",
 
   sections: [
@@ -23,32 +23,32 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "La bonne nouvelle : la plupart des classificateurs suivent une LOGIQUE visuelle. Si tu visualises la forme de l'objet, tu peux souvent deviner le bon classificateur. Les choses longues et fines utilisent 條. Les choses plates utilisent 張. Les animaux utilisent 隻. Les machines utilisent 台. Ce n'est pas arbitraire — c'est un système de classification par la forme et la nature.",
+            "La plupart des classificateurs suivent une logique visuelle. Si tu visualises la forme de l'objet, tu peux souvent deviner le bon classificateur. Les choses longues et fines utilisent 條. Les choses plates utilisent 張. Les animaux utilisent 隻. Les machines utilisent 台. C'est un système de classification par la forme et la nature.",
         },
         {
           type: "example",
           native: "一條河 / 一條魚 / 一條路 / 一條褲子",
           romanization: "yì tiáo hé / yì tiáo yú / yì tiáo lù / yì tiáo kùzi",
-          translation: "une rivière / un poisson / une route / un pantalon",
+          translation: "une rivière, un poisson, une route, un pantalon",
           content:
-            "條 (tiáo) : pour tout ce qui est LONG et FIN. Une rivière, un poisson, une route, un pantalon — tous ces objets ont une forme allongée.",
+            "條 (tiáo) : pour tout ce qui est long et fin. Une rivière, un poisson, une route, un pantalon. Tous ces objets ont une forme allongée.",
         },
         {
           type: "example",
           native: "一張紙 / 一張桌子 / 一張票 / 一張床",
           romanization:
             "yì zhāng zhǐ / yì zhāng zhuōzi / yì zhāng piào / yì zhāng chuáng",
-          translation: "une feuille / une table / un billet / un lit",
+          translation: "une feuille, une table, un billet, un lit",
           content:
-            "張 (zhāng) : pour tout ce qui est PLAT et qui a une SURFACE. Papier, table, billet, lit — tous ont une surface plate dominante.",
+            "張 (zhāng) : pour tout ce qui est plat et qui a une surface. Papier, table, billet, lit. Tous ont une surface plate dominante.",
         },
         {
           type: "example",
           native: "一隻狗 / 一隻貓 / 一隻鳥",
           romanization: "yì zhī gǒu / yì zhī māo / yì zhī niǎo",
-          translation: "un chien / un chat / un oiseau",
+          translation: "un chien, un chat, un oiseau",
           content:
-            "隻 (zhī) : pour les ANIMAUX en général (surtout les petits et moyens). C'est le classificateur animal par défaut.",
+            "隻 (zhī) : pour les animaux en général (surtout les petits et moyens). C'est le classificateur animal par défaut.",
         },
         {
           type: "tip",
@@ -58,7 +58,7 @@ export const unit06: CourseUnit = {
       ],
     },
     {
-      title: "Les 15 classificateurs essentiels",
+      title: "Quinze classificateurs à connaître",
       type: "theory",
       content: [
         {
@@ -69,128 +69,128 @@ export const unit06: CourseUnit = {
         {
           type: "text",
           content:
-            "CATÉGORIE 1 — Personnes. Deux classificateurs : 個 (gè, général) et 位 (wèi, formel/poli). 個 est le classificateur par défaut pour les personnes dans un contexte informel. 位 marque le respect — on l'utilise pour les clients, les professeurs, les personnes âgées.",
+            "**Catégorie 1 : personnes.** Deux classificateurs : 個 (gè, général) et 位 (wèi, formel/poli). 個 est le classificateur par défaut pour les personnes dans un contexte informel. 位 marque le respect : on l'utilise pour les clients, les professeurs, les personnes âgées.",
         },
         {
           type: "example",
           native: "一個朋友 / 一個人",
           romanization: "yí gè péngyǒu / yí gè rén",
-          translation: "un ami / une personne",
+          translation: "un ami, une personne",
           content: "個 (gè) : classificateur informel et universel pour les personnes.",
         },
         {
           type: "example",
           native: "一位老師 / 三位客人",
           romanization: "yí wèi lǎoshī / sān wèi kèrén",
-          translation: "un professeur / trois invités",
+          translation: "un professeur, trois invités",
           content:
-            "位 (wèi) : classificateur poli. Au restaurant : 幾位？(jǐ wèi? — combien de personnes ?).",
+            "位 (wèi) : classificateur poli. Au restaurant : 幾位？(jǐ wèi? « combien de personnes ? »).",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 2 — Animaux. Le classificateur principal est 隻 (zhī). Il couvre la grande majorité des animaux : chiens, chats, oiseaux, insectes, poissons (quand on parle de l'animal vivant).",
+            "**Catégorie 2 : animaux.** Le classificateur principal est 隻 (zhī). Il couvre la grande majorité des animaux : chiens, chats, oiseaux, insectes, poissons (quand on parle de l'animal vivant).",
         },
         {
           type: "example",
           native: "一隻狗 / 兩隻貓 / 一隻蝴蝶",
           romanization: "yì zhī gǒu / liǎng zhī māo / yì zhī húdié",
-          translation: "un chien / deux chats / un papillon",
+          translation: "un chien, deux chats, un papillon",
           content:
             "隻 (zhī) : classificateur animal par défaut. Note : pour les grands animaux comme les chevaux ou les vaches, on utilise parfois 匹 (pǐ) ou 頭 (tóu).",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 3 — Véhicules. Le classificateur est 輛 (liàng). Il s'utilise pour tout ce qui a des roues : voitures, bus, vélos, motos, taxis.",
+            "**Catégorie 3 : véhicules.** Le classificateur est 輛 (liàng). Il s'utilise pour tout ce qui a des roues : voitures, bus, vélos, motos, taxis.",
         },
         {
           type: "example",
           native: "一輛車 / 一輛計程車 / 一輛腳踏車",
           romanization: "yí liàng chē / yí liàng jìchéngchē / yí liàng jiǎotàchē",
-          translation: "une voiture / un taxi / un vélo",
+          translation: "une voiture, un taxi, un vélo",
           content:
             "輛 (liàng) : pour tous les véhicules. À Taïwan, le taxi s'appelle 計程車 (pas 出租車 comme en Chine continentale).",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 4 — Vêtements et affaires. Le classificateur est 件 (jiàn). Il couvre les vêtements du haut (chemise, veste, manteau) et aussi les « affaires » ou « choses » abstraites (une affaire, un événement).",
+            "**Catégorie 4 : vêtements et affaires.** Le classificateur est 件 (jiàn). Il couvre les vêtements du haut (chemise, veste, manteau) et aussi les « affaires » ou « choses » abstraites (une affaire, un événement).",
         },
         {
           type: "example",
           native: "一件衣服 / 一件外套 / 一件事",
           romanization: "yí jiàn yīfú / yí jiàn wàitào / yí jiàn shì",
-          translation: "un vêtement / un manteau / une affaire (chose)",
+          translation: "un vêtement, un manteau, une affaire (chose)",
           content:
             "件 (jiàn) : vêtements du haut + affaires/choses abstraites. « C'est une petite chose » = 這是一件小事。",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 5 — Choses plates (surfaces). 張 (zhāng) — déjà vu en détail. Papier, tables, billets, lits, cartes, photos.",
+            "**Catégorie 5 : choses plates (surfaces).** Le classificateur 張 (zhāng), déjà vu en détail : papier, tables, billets, lits, cartes, photos.",
         },
         {
           type: "example",
           native: "一張照片 / 一張地圖 / 一張信用卡",
           romanization: "yì zhāng zhàopiàn / yì zhāng dìtú / yì zhāng xìnyòngkǎ",
-          translation: "une photo / une carte (géo) / une carte de crédit",
+          translation: "une photo, une carte (géo), une carte de crédit",
           content: "張 (zhāng) : tout ce qui a une surface plate. Très fréquent au quotidien.",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 6 — Choses longues. 條 (tiáo) — déjà vu. Rivières, routes, poissons, pantalons, écharpes, nouvelles (une nouvelle = 一條新聞).",
+            "**Catégorie 6 : choses longues.** Le classificateur 條 (tiáo), déjà vu : rivières, routes, poissons, pantalons, écharpes, nouvelles (une nouvelle = 一條新聞).",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 7 — Livres et documents reliés. 本 (běn). Pour tout ce qui est relié : livres, cahiers, magazines, dictionnaires, passeports.",
+            "**Catégorie 7 : livres et documents reliés.** 本 (běn). Pour tout ce qui est relié : livres, cahiers, magazines, dictionnaires, passeports.",
         },
         {
           type: "example",
           native: "一本書 / 一本雜誌 / 一本護照",
           romanization: "yì běn shū / yì běn zázhì / yì běn hùzhào",
-          translation: "un livre / un magazine / un passeport",
+          translation: "un livre, un magazine, un passeport",
           content:
-            "本 (běn) : pour les documents reliés. Le passeport aussi — il a une couverture et des pages.",
+            "本 (běn) : pour les documents reliés. Le passeport aussi. Il a une couverture et des pages.",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 8 — Tranches et morceaux. 片 (piàn). Pour les choses en tranches, en morceaux plats, ou les étendues : une tranche de pain, un paysage, un CD.",
+            "**Catégorie 8 : tranches et morceaux.** 片 (piàn). Pour les choses en tranches, en morceaux plats, ou les étendues : une tranche de pain, un paysage, un CD.",
         },
         {
           type: "example",
           native: "一片麵包 / 一片風景 / 一片葉子",
           romanization: "yí piàn miànbāo / yí piàn fēngjǐng / yí piàn yèzi",
-          translation: "une tranche de pain / un paysage / une feuille (d'arbre)",
+          translation: "une tranche de pain, un paysage, une feuille (d'arbre)",
           content:
             "片 (piàn) : tranches, morceaux plats, étendues. 一片風景 évoque une « étendue » de paysage.",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 9 — Bouteilles. 瓶 (píng). Spécifique aux contenants en forme de bouteille : eau, bière, vin, sauce soja.",
+            "**Catégorie 9 : bouteilles.** 瓶 (píng). Spécifique aux contenants en forme de bouteille : eau, bière, vin, sauce soja.",
         },
         {
           type: "example",
           native: "一瓶水 / 一瓶啤酒 / 兩瓶可樂",
           romanization: "yì píng shuǐ / yì píng píjiǔ / liǎng píng kělè",
-          translation: "une bouteille d'eau / une bière / deux cocas",
+          translation: "une bouteille d'eau, une bière, deux cocas",
           content:
             "瓶 (píng) : pour les bouteilles. Au dépanneur (便利商店) : 我要一瓶水。",
         },
         {
           type: "text",
           content:
-            "CATÉGORIE 10 — Fois / occurrences. 次 (cì). Pour compter les occurrences d'une action : une fois, la première fois, combien de fois.",
+            "**Catégorie 10 : fois / occurrences.** 次 (cì). Pour compter les occurrences d'une action : une fois, la première fois, combien de fois.",
         },
         {
           type: "example",
           native: "一次 / 第一次 / 很多次",
           romanization: "yí cì / dì yī cì / hěn duō cì",
-          translation: "une fois / la première fois / beaucoup de fois",
+          translation: "une fois, la première fois, beaucoup de fois",
           content:
             "次 (cì) : pour les occurrences. 這是我第一次來台灣 = C'est la première fois que je viens à Taïwan.",
         },
@@ -205,34 +205,34 @@ export const unit06: CourseUnit = {
           romanization:
             "yì bēi kāfēi / yì wǎn miàn / yì pán chǎofàn / yì shuāng kuàizi",
           translation:
-            "un café / un bol de nouilles / un plat de riz frit / une paire de baguettes",
+            "un café, un bol de nouilles, un plat de riz frit, une paire de baguettes",
           content:
             "Classificateurs de contenants : 杯 (verre/tasse), 碗 (bol), 盤 (assiette/plat), 雙 (paire).",
         },
         {
           type: "warning",
           content:
-            "La structure est TOUJOURS : nombre + classificateur + nom. Jamais nombre + nom directement. 三本書 (trois livres) ✓. 三書 ✗. C'est une erreur que font tous les débutants francophones — en français on dit « trois livres » sans classificateur.",
+            "La structure est toujours : nombre + classificateur + nom. Jamais nombre + nom directement. 三本書 (trois livres) ✓. 三書 ✗. C'est une erreur que font tous les débutants francophones : en français on dit « trois livres » sans classificateur.",
         },
       ],
     },
     {
-      title: "Classificateurs dans la vie à Taïwan",
+      title: "Les classificateurs dans la vie à Taïwan",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Au restaurant à Taïwan, tu utiliseras des classificateurs à chaque commande. Le serveur te demandera 幾位？(jǐ wèi? — combien de personnes ?) et tu commanderas avec les bons classificateurs de contenants.",
+            "Au restaurant à Taïwan, tu utiliseras des classificateurs à chaque commande. Le serveur te demandera 幾位？(jǐ wèi? « combien de personnes ? ») et tu commanderas avec les bons classificateurs de contenants.",
         },
         {
           type: "example",
           native: "一碗滷肉飯 / 一杯珍珠奶茶 / 一盤水餃",
           romanization: "yì wǎn lǔròufàn / yì bēi zhēnzhū nǎichá / yì pán shuǐjiǎo",
           translation:
-            "un bol de riz au porc braisé / un bubble tea / une assiette de raviolis",
+            "un bol de riz au porc braisé, un bubble tea, une assiette de raviolis",
           content:
-            "Les trois classiques de la street food taïwanaise avec leurs classificateurs : 碗 (bol), 杯 (verre), 盤 (assiette).",
+            "Les trois classiques de la cuisine de rue taïwanaise avec leurs classificateurs : 碗 (bol), 杯 (verre), 盤 (assiette).",
         },
         {
           type: "text",
@@ -245,7 +245,7 @@ export const unit06: CourseUnit = {
           romanization: "zhège píngguǒ yì jīn duōshǎo qián?",
           translation: "Combien coûte un jin (600g) de ces pommes ?",
           content:
-            "Au marché, on achète au poids avec 斤 (jīn). C'est l'unité standard à Taïwan — pas le kilogramme.",
+            "Au marché, on achète au poids avec 斤 (jīn). C'est l'unité standard à Taïwan, pas le kilogramme.",
         },
         {
           type: "text",
@@ -256,14 +256,14 @@ export const unit06: CourseUnit = {
           type: "example",
           native: "一台電腦 / 一台冷氣 / 一台手機",
           romanization: "yì tái diànnǎo / yì tái lěngqì / yì tái shǒujī",
-          translation: "un ordinateur / un climatiseur / un téléphone",
+          translation: "un ordinateur, un climatiseur, un téléphone",
           content:
             "台 (tái) : classificateur taïwanais pour les machines et appareils électroniques.",
         },
         {
           type: "tip",
           content:
-            "Quand tu ne connais pas le bon classificateur, utilise 個 (gè). C'est le classificateur universel. Les Taïwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français — pas élégant mais fonctionnel. Avec le temps, tu remplaceras les 個 par les classificateurs corrects.",
+            "Quand tu ne connais pas le bon classificateur, utilise 個 (gè). C'est le classificateur universel. Les Taïwanais comprendront toujours, même si ce n'est pas le plus précis. C'est comme dire « un truc de... » en français, pas élégant mais fonctionnel. Avec le temps, tu remplaceras les 個 par les classificateurs corrects.",
         },
       ],
     },
@@ -301,14 +301,14 @@ export const unit06: CourseUnit = {
           native: "請給我一___水。",
           romanization: "qǐng gěi wǒ yì ___ shuǐ.",
           translation:
-            "S'il vous plaît, donnez-moi un verre/une bouteille d'eau. → 杯 ou 瓶",
+            "S'il vous plaît, donnez-moi un verre ou une bouteille d'eau. → 杯 ou 瓶",
           content:
-            "Ça dépend du contenant ! Au restaurant → 杯 (verre). Au dépanneur → 瓶 (bouteille).",
+            "Ça dépend du contenant. Au restaurant → 杯 (verre). Au dépanneur → 瓶 (bouteille).",
         },
         {
           type: "tip",
           content:
-            "Piège courant : 一件衣服 (un vêtement, 件) mais 一條褲子 (un pantalon, 條). Pourquoi ? Le pantalon a des jambes longues (forme allongée → 條), alors que la chemise est un « article » vestimentaire (件). La logique n'est pas toujours intuitive — certains classificateurs doivent simplement être mémorisés avec le nom.",
+            "Piège courant : 一件衣服 (un vêtement, 件) mais 一條褲子 (un pantalon, 條). Pourquoi ? Le pantalon a des jambes longues (forme allongée → 條), alors que la chemise est un « article » vestimentaire (件). La logique n'est pas toujours intuitive : certains classificateurs doivent simplement être mémorisés avec le nom.",
         },
       ],
     },
@@ -336,7 +336,7 @@ export const unit06: CourseUnit = {
         romanization: "liǎng píng niúnǎi, yì píng guǒzhī. háiyǒu, wǒ yào yì bāo mǐ.",
         french:
           "Deux bouteilles de lait, une bouteille de jus. Et aussi, je veux un paquet de riz.",
-        note: "包 (bāo) est le classificateur pour les paquets/sacs.",
+        note: "包 (bāo) est le classificateur pour les paquets et les sacs.",
       },
       {
         speaker: "Employé",
@@ -364,10 +364,10 @@ export const unit06: CourseUnit = {
   },
 
   keyPoints: [
-    "Les classificateurs catégorisent les objets par leur FORME ou NATURE — ce n'est pas arbitraire.",
+    "Les classificateurs rangent les objets par forme ou par nature.",
     "Structure obligatoire : nombre + classificateur + nom. Jamais nombre + nom directement.",
     "條 = long/fin, 張 = plat, 隻 = animaux, 輛 = véhicules, 件 = vêtements/affaires, 本 = livres.",
-    "En cas de doute, utilise 個 — c'est le classificateur universel, toujours compris.",
+    "En cas de doute, utilise 個 : c'est le classificateur universel, toujours compris.",
     "À Taïwan : 斤 (jīn ≈ 600g) au marché, 台 (tái) pour les machines, 杯 pour le bubble tea.",
   ],
 
@@ -602,9 +602,9 @@ export const unit06: CourseUnit = {
       question:
         "Pourquoi utilise-t-on 條 pour un pantalon et un poisson ?",
       correctAnswer:
-        "Parce que les deux ont une forme allongée — 條 est pour les choses longues et fines",
+        "Parce que les deux ont une forme allongée : 條 est pour les choses longues et fines",
       options: [
-        "Parce que les deux ont une forme allongée — 條 est pour les choses longues et fines",
+        "Parce que les deux ont une forme allongée : 條 est pour les choses longues et fines",
         "Parce qu'ils sont de la même couleur",
         "C'est une règle arbitraire sans logique",
         "Parce qu'on les achète au même endroit",
@@ -615,9 +615,9 @@ export const unit06: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 個 et 位 pour les personnes ?",
       correctAnswer:
-        "個 est informel/général, 位 est poli/formel (pour clients, professeurs, etc.)",
+        "個 est général, 位 est poli (pour des clients, des professeurs, etc.)",
       options: [
-        "個 est informel/général, 位 est poli/formel (pour clients, professeurs, etc.)",
+        "個 est général, 位 est poli (pour des clients, des professeurs, etc.)",
         "個 est pour les femmes, 位 pour les hommes",
         "Ils sont interchangeables",
         "個 est pour les enfants, 位 pour les adultes",

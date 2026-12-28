@@ -7,7 +7,7 @@ export const unit51: CourseUnit = {
   title: "Énumérer et conseiller : たり, し, ほうがいい",
   titleNative: "例示と助言：〜たり〜たり・〜し・〜ほうがいい",
   description:
-    "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
+    "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller ou déconseiller avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
   icon: "例",
 
   sections: [

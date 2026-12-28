@@ -7,7 +7,7 @@ export const unit07: CourseUnit = {
   titleNative: "問問題",
   chapter: 1,
   description:
-    "Maîtrise les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taïwan.",
+    "Les mots interrogatifs et les trois façons de poser une question en chinois.",
   icon: "問",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, les mots interrogatifs se placent exactement là où irait la réponse dans la phrase. Pas d'inversion, pas de changement d'ordre. Si la réponse est « Taipei », le mot interrogatif 哪裡 (où) prend la place de « Taipei ». C'est d'une logique redoutable.",
+            "En chinois, les mots interrogatifs se placent exactement là où irait la réponse dans la phrase. Pas d'inversion, pas de changement d'ordre. Si la réponse est « Taipei », le mot interrogatif 哪裡 (où) prend la place de « Taipei ».",
         },
         {
           type: "example",
@@ -31,7 +31,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Les sept mots interrogatifs essentiels : 什麼 (shénme, quoi), 哪裡 (nǎlǐ, où), 誰 (shéi, qui), 怎麼 (zěnme, comment), 為什麼 (wèishénme, pourquoi), 幾 (jǐ, combien — petit nombre), 多少 (duōshǎo, combien — grand nombre ou prix).",
+            "Les sept mots interrogatifs : 什麼 (shénme, quoi), 哪裡 (nǎlǐ, où), 誰 (shéi, qui), 怎麼 (zěnme, comment), 為什麼 (wèishénme, pourquoi), 幾 (jǐ, combien, pour un petit nombre), 多少 (duōshǎo, combien, pour un grand nombre ou un prix).",
         },
         {
           type: "example",
@@ -40,27 +40,27 @@ export const unit07: CourseUnit = {
             "shéi? shénme? nǎlǐ? zěnme? wèishénme? jǐ ge? duōshǎo qián?",
           translation:
             "Qui ? Quoi ? Où ? Comment ? Pourquoi ? Combien (pièces) ? Combien (argent) ?",
-          content: "Les sept mots interrogatifs fondamentaux.",
+          content: "Les sept mots interrogatifs.",
         },
         {
           type: "tip",
           content:
-            "幾 vs 多少 : utilise 幾 quand tu attends un petit nombre (幾個人？ combien de personnes ? — probablement moins de 10). Utilise 多少 pour les prix ou les grands nombres (多少錢？combien ça coûte ?). En cas de doute, 多少 marche partout.",
+            "幾 vs 多少 : utilise 幾 quand tu attends un petit nombre (幾個人？ « combien de personnes ? », probablement moins de 10). Utilise 多少 pour les prix ou les grands nombres (多少錢？combien ça coûte ?). En cas de doute, 多少 marche partout.",
         },
         {
           type: "tip",
           content:
-            "**呢** (ne) est une particule magique pour retourner une question. Après avoir répondu, ajoute 呢 pour demander « et toi ? » : — 我很好，你呢？(Je vais bien, et toi ?) — 我是法國人，你呢？(Je suis français, et toi ?). 呢 peut aussi exprimer « où est... ? » : 我的手機呢？(Où est mon téléphone ?)",
+            "**呢** (ne) sert à retourner une question. Après avoir répondu, ajoute 呢 pour demander « et toi ? » : 我很好，你呢？(Je vais bien, et toi ?), 我是法國人，你呢？(Je suis français, et toi ?). 呢 peut aussi exprimer « où est... ? » : 我的手機呢？(Où est mon téléphone ?)",
         },
         {
           type: "text",
           content:
-            "POURQUOI le chinois ne fait pas d'inversion sujet-verbe pour les questions ? Parce que le chinois utilise un système BEAUCOUP plus simple et logique. Le mot interrogatif se met EXACTEMENT là où irait la réponse dans la phrase. C'est comme un trou à remplir :\n\n你叫什麼名字？ (Tu t'appelles QUEL nom ?) → 我叫 Julian (Je m'appelle Julian)\n你住在哪裡？ (Tu habites OÙ ?) → 我住在台北 (J'habite à Taipei)\n你幾歲？ (Tu as COMBIEN d'années ?) → 我二十五歲 (J'ai 25 ans)\n\nTu vois ? La structure de la phrase ne change JAMAIS entre la question et la réponse. Seul le mot interrogatif est remplacé par la réponse. C'est d'une logique implacable comparé au français où on inverse le sujet, on ajoute 'est-ce que', on change l'intonation... Le chinois est plus simple — une fois que tu as compris ce principe, tu peux poser N'IMPORTE quelle question.",
+            "Pourquoi le chinois ne fait pas d'inversion sujet-verbe pour les questions ? Parce que le mot interrogatif se met exactement là où irait la réponse dans la phrase. C'est comme un trou à remplir :\n\n你叫什麼名字？ (Tu t'appelles quel nom ?) → 我叫 Julian (Je m'appelle Julian)\n你住在哪裡？ (Tu habites où ?) → 我住在台北 (J'habite à Taipei)\n你幾歲？ (Tu as combien d'années ?) → 我二十五歲 (J'ai 25 ans)\n\nTu vois ? La structure de la phrase ne change jamais entre la question et la réponse. Seul le mot interrogatif est remplacé par la réponse. En français, on inverse le sujet, on ajoute 'est-ce que', on change l'intonation... Le chinois est plus simple : une fois que tu as compris ce principe, tu peux poser n'importe quelle question.",
         },
         {
           type: "comparison",
           content:
-            "Comparons la MÊME question en français et en chinois :\nFrançais : 'Où habites-tu ?' → inversion sujet-verbe, le 'où' est au début\nChinois : '你住在哪裡？' (toi habiter à OÙ ?) → pas d'inversion, le 'où' est là où serait la réponse\n\nFrançais : 'Qu'est-ce que tu manges ?' → construction complexe avec 'est-ce que'\nChinois : '你吃什麼？' (toi manger QUOI ?) → 3 mots, structure identique à 'tu manges du riz'\n\nFrançais : 'Combien ça coûte ?' → 'combien' au début, verbe modifié\nChinois : '這個多少錢？' (ceci COMBIEN argent ?) → question = réponse avec un trou",
+            "Comparons la même question en français et en chinois :\nFrançais : 'Où habites-tu ?' → inversion sujet-verbe, le 'où' est au début\nChinois : '你住在哪裡？' (toi habiter à où ?) → pas d'inversion, le 'où' est là où serait la réponse\n\nFrançais : 'Qu'est-ce que tu manges ?' → construction complexe avec 'est-ce que'\nChinois : '你吃什麼？' (toi manger quoi ?) → 3 mots, structure identique à 'tu manges du riz'\n\nFrançais : 'Combien ça coûte ?' → 'combien' au début, verbe modifié\nChinois : '這個多少錢？' (ceci combien argent ?) → question = réponse avec un trou",
         },
       ],
     },
@@ -113,7 +113,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 — Avec 嗎 (la plus simple, pour les débutants)** :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 — Avec A不A (plus naturelle à l'oral)** :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taïwan.\n\n**Version 3 — Avec un mot interrogatif (pas applicable ici)** :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taïwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilise 嗎 en cas de doute.",
+            "Prenons la question 'Est-ce que tu aimes le bubble tea ?' en 3 versions :\n\n**Version 1 (la plus simple, pour les débutants).** Avec 嗎 :\n你喜歡珍珠奶茶嗎？ → Tu ajoutes 嗎 à la fin d'une phrase affirmative. C'est tout.\n\n**Version 2 (plus naturelle à l'oral).** Avec A不A :\n你喜不喜歡珍珠奶茶？ → Tu répètes le verbe en version positive+négative. Plus typique de Taïwan.\n\n**Version 3 (pas applicable ici).** Avec un mot interrogatif :\nOn ne peut pas utiliser cette version pour une question oui/non. Elle sert pour les questions ouvertes : 你喜歡什麼飲料？(Quelle boisson tu aimes ?)\n\nLaquelle utiliser au quotidien ? À Taïwan, la version A不A est la plus naturelle à l'oral. La version 嗎 est plus neutre et passe-partout. Utilise 嗎 en cas de doute.",
         },
       ],
     },
@@ -124,7 +124,7 @@ export const unit07: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois questions qui te sauveront la vie à Taïwan au quotidien. Apprends-les par cœur avant même de comprendre chaque caractère. La survie d'abord, la grammaire ensuite.",
+            "Trois questions utiles tous les jours à Taïwan. Apprends-les par cœur avant même de comprendre chaque caractère.",
         },
         {
           type: "example",
@@ -132,7 +132,7 @@ export const unit07: CourseUnit = {
           romanization: "duōshǎo qián?",
           translation: "Combien ça coûte ?",
           content:
-            "LA question la plus utile. Au marché de nuit, dans les boutiques, partout.",
+            "La question la plus utile. Au marché de nuit, dans les boutiques, partout.",
         },
         {
           type: "example",
@@ -153,12 +153,12 @@ export const unit07: CourseUnit = {
         {
           type: "tip",
           content:
-            "Au marché de nuit, pointe un plat du doigt et dis 這個多少錢？(zhège duōshǎo qián? — ça coûte combien ?). Le vendeur te répondra avec un nombre. Si c'est trop rapide, montre ton téléphone et demande-lui de taper le prix.",
+            "Au marché de nuit, pointe un plat du doigt et dis 這個多少錢？(zhège duōshǎo qián? « ça coûte combien ? »). Le vendeur te répondra avec un nombre. Si c'est trop rapide, montre ton téléphone et demande-lui de taper le prix.",
         },
         {
           type: "text",
           content:
-            "Autre question utile : 可以嗎？(kěyǐ ma? — c'est possible ? / je peux ?). Tu peux pointer quelque chose et ajouter 可以嗎？ pour demander la permission. C'est poli et passe-partout.",
+            "Autre question utile : 可以嗎？(kěyǐ ma? « c'est possible ? / je peux ? »). Tu peux pointer quelque chose et ajouter 可以嗎？ pour demander la permission. C'est poli et passe-partout.",
         },
         {
           type: "text",
@@ -170,17 +170,17 @@ export const unit07: CourseUnit = {
           content: "太...了 (tài...le) = trop...",
           native: "太好了！太貴了！太辣了！",
           romanization: "tài hǎo le! tài guì le! tài là le!",
-          translation: "Super ! / Trop cher ! / Trop épicé !",
+          translation: "Super ! Trop cher ! Trop épicé !",
         },
         {
           type: "text",
           content:
-            "Prépare-toi — voici les 10 questions que les Taïwanais te poseront le plus souvent. Apprends les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taïwan ?\n3. 你為什麼來台灣？ → Pourquoi Taïwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on te le demande PENDANT que tu parles chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taïwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taïwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taïwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir Unit 04 — c'est normal ici)",
+            "Prépare-toi : voici les 10 questions que les Taïwanais te poseront le plus souvent. Apprends les réponses par cœur :\n\n1. 你從哪裡來？ → D'où viens-tu ?\n2. 你來台灣多久了？ → Depuis combien de temps es-tu à Taïwan ?\n3. 你為什麼來台灣？ → Pourquoi Taïwan ?\n4. 你會說中文嗎？ → Tu parles chinois ? (on te le demande pendant que tu parles chinois)\n5. 你喜歡台灣嗎？ → Tu aimes Taïwan ? (la seule réponse acceptable est oui)\n6. 你習慣了嗎？ → Tu t'es habitué ?\n7. 你吃得慣嗎？ → Tu t'habitues à la nourriture ?\n8. 台灣很熱吧？ → Il fait chaud à Taïwan, non ?\n9. 你有沒有男/女朋友？ → T'as un(e) petit(e) ami(e) ? (pas indiscret à Taïwan)\n10. 你幾歲？ → Quel âge as-tu ? (voir l'unité 5 : la question est normale ici)",
         },
         {
           type: "tip",
           content:
-            "Les 10 questions de survie à poser au quotidien à Taïwan :\n\n1. 這個多少錢？ → Combien ça coûte ?\n2. 廁所在哪裡？ → Où sont les toilettes ?\n3. 這是什麼？ → C'est quoi ?\n4. 怎麼去？ → Comment y aller ?\n5. 有沒有 WiFi？ → Y a-t-il du WiFi ?\n6. 可以刷卡嗎？ → Je peux payer par carte ?\n7. 幾點開？/ 幾點關？ → Ça ouvre/ferme à quelle heure ?\n8. 最近的捷運站在哪裡？ → Où est la station de MRT la plus proche ?\n9. 你推薦什麼？ → Tu recommandes quoi ?\n10. 可以幫我嗎？ → Tu peux m'aider ?",
+            "Les 10 questions à savoir poser au quotidien à Taïwan :\n\n1. 這個多少錢？ → Combien ça coûte ?\n2. 廁所在哪裡？ → Où sont les toilettes ?\n3. 這是什麼？ → C'est quoi ?\n4. 怎麼去？ → Comment y aller ?\n5. 有沒有 WiFi？ → Y a-t-il du WiFi ?\n6. 可以刷卡嗎？ → Je peux payer par carte ?\n7. 幾點開？/ 幾點關？ → Ça ouvre/ferme à quelle heure ?\n8. 最近的捷運站在哪裡？ → Où est la station de MRT la plus proche ?\n9. 你推薦什麼？ → Tu recommandes quoi ?\n10. 可以幫我嗎？ → Tu peux m'aider ?",
         },
       ],
     },
@@ -234,7 +234,7 @@ export const unit07: CourseUnit = {
     "Les mots interrogatifs se placent là où irait la réponse, sans changer l'ordre de la phrase.",
     "Trois façons de questionner : 嗎 (oui/non), A 不 A (choix), mot interrogatif (question ouverte).",
     "幾 pour les petits nombres, 多少 pour les prix et grands nombres.",
-    "Questions de survie : 多少錢？(combien ?), 廁所在哪裡？(toilettes ?), 怎麼去？(comment y aller ?).",
+    "Questions utiles : 多少錢？(combien ?), 廁所在哪裡？(toilettes ?), 怎麼去？(comment y aller ?).",
   ],
 
   vocabulary: [
@@ -242,7 +242,7 @@ export const unit07: CourseUnit = {
       term: "什麼",
       romanization: "shénme",
       reading: "ㄕㄣˊ ㄇㄜ˙",
-      french: "Quoi / quel",
+      french: "Quoi, quel",
       english: "What",
       example: {
         sentence: "你要吃什麼？",
@@ -314,7 +314,7 @@ export const unit07: CourseUnit = {
       term: "多少",
       romanization: "duōshǎo",
       reading: "ㄉㄨㄛ ㄕㄠˇ",
-      french: "Combien (prix / grand nombre)",
+      french: "Combien (prix, grand nombre)",
       english: "How much / how many",
       example: {
         sentence: "這個多少錢？",
@@ -350,7 +350,7 @@ export const unit07: CourseUnit = {
       term: "在",
       romanization: "zài",
       reading: "ㄗㄞˋ",
-      french: "Se trouver / être (lieu)",
+      french: "Se trouver, être (lieu)",
       english: "At / to be (location)",
       example: {
         sentence: "我在台北。",

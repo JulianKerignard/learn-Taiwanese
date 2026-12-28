@@ -26,7 +26,7 @@ export const unit23: CourseUnit = {
           romanization: "rokujou no wan kee, yachin nanaman en.",
           translation: "Un 1K de six tatami, 70 000 yens de loyer.",
           content:
-            "畳 se lit たたみ quand il désigne l'objet, mais じょう quand il compte : 六畳 = ろくじょう. C'est un compteur, au même titre que 人 ou 本. Six tatami font environ dix mètres carrés — retiens la règle de trois : un 畳 vaut à peu près 1,6 m².",
+            "畳 se lit たたみ quand il désigne l'objet, mais じょう quand il compte : 六畳 = ろくじょう. C'est un compteur, au même titre que 人 ou 本. Six tatami font environ dix mètres carrés. Retiens la règle de trois : un 畳 vaut à peu près 1,6 m².",
         },
         {
           type: "text",
@@ -39,7 +39,7 @@ export const unit23: CourseUnit = {
           romanization: "ni eru dii kee no manshon, eki kara toho happun.",
           translation: "Un 2LDK en immeuble, à huit minutes à pied de la gare.",
           content:
-            "Deux chambres, plus un séjour-cuisine commun : c'est le format familial standard au Japon. Note que la surface totale n'est pas toujours indiquée en 畳 dans ce cas — les annonces passent au 平米 (へいべい), le mètre carré, dès que le logement dépasse une pièce.",
+            "Deux chambres, plus un séjour-cuisine commun : c'est le format familial standard au Japon. Note que la surface totale n'est pas toujours indiquée en 畳 dans ce cas. Les annonces passent au 平米 (へいべい), le mètre carré, dès que le logement dépasse une pièce.",
         },
         {
           type: "warning",
@@ -68,7 +68,7 @@ export const unit23: CourseUnit = {
           romanization: "uchi kara eki made, toho gofun desu.",
           translation: "De chez moi à la gare, il y a cinq minutes à pied.",
           content:
-            "Aucun verbe de déplacement : です suffit, parce que la phrase énonce une mesure et non une action. 徒歩 (とほ) appartient au registre écrit — c'est le mot des annonces et des panneaux. À l'oral on dit plutôt 歩いて五分.",
+            "Aucun verbe de déplacement : です suffit, parce que la phrase énonce une mesure et non une action. 徒歩 (とほ) appartient au registre écrit. C'est le mot des annonces et des panneaux. À l'oral on dit plutôt 歩いて五分.",
         },
         {
           type: "text",
@@ -110,12 +110,12 @@ export const unit23: CourseUnit = {
           romanization: "ongaku o kikinagara, heya o souji shimasu.",
           translation: "Je fais le ménage en écoutant de la musique.",
           content:
-            "La phrase parle du ménage, pas de la musique : c'est そうじします qui est le verbe principal. Inverser les deux (「そうじしながら音楽を聞きます」) reste grammatical mais change le propos — on parlerait alors de l'écoute. Décide d'abord ce que tu veux annoncer, mets le reste en ながら.",
+            "La phrase parle du ménage, pas de la musique : c'est そうじします qui est le verbe principal. Inverser les deux (「そうじしながら音楽を聞きます」) reste grammatical mais change le propos. On parlerait alors de l'écoute. Décide d'abord ce que tu veux annoncer, mets le reste en ながら.",
         },
         {
           type: "warning",
           content:
-            "ながら exige un seul et même sujet pour les deux actions. 「妻が料理しながら、私は部屋をそうじします」 est faux : deux personnes différentes agissent. Pour deux sujets distincts, le japonais utilise 〜間に, une autre construction. C'est l'erreur numéro un du francophone, parce que « pendant que » en français accepte n'importe quel sujet.",
+            "ながら exige un seul et même sujet pour les deux actions. 「妻が料理しながら、私は部屋をそうじします」 est faux : deux personnes différentes agissent. Pour deux sujets distincts, le japonais utilise 〜間に, une autre construction. C'est l'erreur la plus fréquente du francophone, parce que « pendant que » en français accepte n'importe quel sujet.",
         },
         {
           type: "comparison",
@@ -657,7 +657,7 @@ export const unit23: CourseUnit = {
         "uchi kara eki kara, toho sanpun desu.",
         "uchi ni eki made, toho sanpun desu.",
       ],
-      hint: "から se pose sur le départ, まで sur l'arrivée — et l'ordre des deux compte.",
+      hint: "から se pose sur le départ, まで sur l'arrivée, et l'ordre des deux compte.",
     },
   ],
 

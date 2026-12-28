@@ -7,7 +7,7 @@ export const unit75: CourseUnit = {
   titleNative: "被動句與使役句",
   chapter: 3,
   description:
-    "Apprends la voix passive avec 被 (souvent négative), les constructions causatives avec 讓 (laisser/permettre) et 叫 (ordonner/faire faire), et approfondis la structure 把 avec des cas complexes.",
+    "Le passif avec 被 (souvent négatif), le causatif avec 讓 (laisser, permettre) et 叫 (ordonner, faire faire), et des cas plus complexes de la structure 把.",
   icon: "被",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit75: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, la voix passive utilise 被. Structure : Sujet + 被 + (agent) + Verbe + complément. Point crucial : le passif en chinois implique souvent quelque chose de NÉGATIF ou d'indésirable. On l'utilise rarement pour des choses positives.",
+            "En chinois, la voix passive utilise 被. Structure : Sujet + 被 + (agent) + Verbe + complément. Attention : le passif en chinois implique souvent quelque chose de négatif ou d'indésirable. On l'utilise rarement pour des choses positives.",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit75: CourseUnit = {
         {
           type: "warning",
           content:
-            "En chinois, on n'utilise PAS 被 pour des choses positives comme en français. On ne dit pas *我被老師誇了 (j'ai été félicité). On préfère la voix active : 老師誇我了. Le passif est réserve aux situations désagréables ou indésirables.",
+            "En chinois, on n'utilise pas 被 pour des choses positives comme en français. On ne dit pas *我被老師誇了 (j'ai été félicité). On préfère la voix active : 老師誇我了. Le passif est réservé aux situations désagréables ou indésirables.",
         },
         {
           type: "tip",
@@ -105,13 +105,13 @@ export const unit75: CourseUnit = {
       ],
     },
     {
-      title: "把 approfondi",
+      title: "Plus loin avec 把",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Révision approfondie de 把. Structure : Sujet + 把 + objet + verbe + complément. 把 « prend » l'objet et le place AVANT le verbe pour montrer ce qu'on en fait. Règles : l'objet doit être défini, et le verbe doit avoir un complément.",
+            "Révision approfondie de 把. Structure : Sujet + 把 + objet + verbe + complément. 把 « prend » l'objet et le place **avant** le verbe pour montrer ce qu'on en fait. Règles : l'objet doit être défini, et le verbe doit avoir un complément.",
         },
         {
           type: "example",
@@ -140,7 +140,7 @@ export const unit75: CourseUnit = {
         {
           type: "warning",
           content:
-            "On ne peut PAS utiliser 把 sans complément après le verbe. *把門關 est incorrect. Il faut 把門關好/把門關上/把門關了. Le verbe seul ne suffit pas avec 把.",
+            "On ne peut pas utiliser 把 sans complément après le verbe. *把門關 est incorrect. Il faut 把門關好/把門關上/把門關了. Le verbe seul ne suffit pas avec 把.",
         },
         {
           type: "example",
@@ -148,12 +148,12 @@ export const unit75: CourseUnit = {
           romanization: "nǐ bǎ gōngkè xiě wán le ma?",
           translation: "Tu as fini d'écrire tes devoirs ?",
           content:
-            "把 + objet (功課) + verbe (寫) + complément de résultat (完 = terminer) + 了. Question courante des parents taïwanais !",
+            "把 + objet (功課) + verbe (寫) + complément de résultat (完 = terminer) + 了. Question courante des parents taïwanais.",
         },
         {
           type: "tip",
           content:
-            "把 s'utilise quand on veut insister sur CE QU'ON FAIT de l'objet. Si on dit juste 我關門了, c'est neutre. Mais 我把門關好了 insiste sur le fait que la porte est BIEN fermée.",
+            "把 s'utilise quand on veut insister sur ce qu'on fait de l'objet. Si on dit juste 我關門了, c'est neutre. Mais 我把門關好了 insiste sur le fait que la porte est bien fermée.",
         },
       ],
     },
@@ -202,9 +202,9 @@ export const unit75: CourseUnit = {
   },
 
   keyPoints: [
-    "被 exprime le passif et implique souvent un événement NÉGATIF : 被偷 (être volé), 被罵 (être grondé)",
-    "讓 = permettre/laisser (doux), 叫 = demander/ordonner (directif) — deux niveaux de causatif",
-    "把 déplace l'objet défini avant le verbe : 把 + objet + verbe + COMPLÉMENT (obligatoire)",
+    "被 exprime le passif et implique souvent un événement négatif : 被偷 (être volé), 被罵 (être grondé).",
+    "讓 = permettre/laisser (doux), 叫 = demander/ordonner (directif) : deux niveaux de causatif.",
+    "把 déplace l'objet défini avant le verbe : 把 + objet + verbe + complément (obligatoire).",
     "Le verbe après 被 ou 把 doit toujours avoir un complément (de résultat, de lieu, 了, etc.)",
   ],
 
@@ -237,7 +237,7 @@ export const unit75: CourseUnit = {
       term: "叫",
       romanization: "jiào",
       reading: "ㄐㄧㄠˋ",
-      french: "demander/ordonner de, appeler",
+      french: "ordonner de, appeler",
       english: "to ask/order to, to call",
       example: {
         sentence: "他叫我等一下。",
@@ -364,7 +364,7 @@ export const unit75: CourseUnit = {
       options: ["被", "把", "讓", "給"],
       optionsHint: ["bèi", "bǎ", "ràng", "gěi"],
       optionsReading: ["ㄅㄟˋ", "ㄅㄚˇ", "ㄖㄤˋ", "ㄍㄟˇ"],
-      hint: "Voix passive — quelque chose de négatif est arrivé.",
+      hint: "Voix passive : quelque chose de négatif est arrivé.",
     },
     {
       id: "unit-75-ex2",
@@ -394,9 +394,9 @@ export const unit75: CourseUnit = {
       id: "unit-75-ex3",
       type: "comprehension",
       question: "Pourquoi le passif 被 est-il souvent négatif en chinois ?",
-      correctAnswer: "En chinois, le passif implique que le sujet SUBIT quelque chose, ce qui est généralement désagréable",
+      correctAnswer: "En chinois, le passif implique que le sujet subit quelque chose, ce qui est généralement désagréable",
       options: [
-        "En chinois, le passif implique que le sujet SUBIT quelque chose, ce qui est généralement désagréable",
+        "En chinois, le passif implique que le sujet subit quelque chose, ce qui est généralement désagréable",
         "C'est une règle arbitraire sans explication",
         "被 signifie littéralement « malheur »",
         "Le passif est toujours négatif dans toutes les langues",
@@ -422,7 +422,7 @@ export const unit75: CourseUnit = {
       options: ["叫", "讓", "被", "使"],
       optionsHint: ["jiào", "ràng", "bèi", "shǐ"],
       optionsReading: ["ㄐㄧㄠˋ", "ㄖㄤˋ", "ㄅㄟˋ", "ㄕˇ"],
-      hint: "Le patron a l'autorité pour demander/ordonner.",
+      hint: "Le patron a l'autorité pour ordonner.",
     },
     {
       id: "unit-75-ex5",
@@ -452,9 +452,9 @@ export const unit75: CourseUnit = {
       id: "unit-75-ex6",
       type: "comprehension",
       question: "Quelle est la différence entre 讓 et 叫 dans une construction causative ?",
-      correctAnswer: "讓 = permettre/laisser (doux), 叫 = demander/ordonner (plus directif)",
+      correctAnswer: "讓 = permettre, laisser (doux) ; 叫 = demander, ordonner (plus directif)",
       options: [
-        "讓 = permettre/laisser (doux), 叫 = demander/ordonner (plus directif)",
+        "讓 = permettre, laisser (doux) ; 叫 = demander, ordonner (plus directif)",
         "Aucune différence, les deux sont synonymes",
         "讓 est formel, 叫 est familier",
         "叫 = permettre, 讓 = ordonner",

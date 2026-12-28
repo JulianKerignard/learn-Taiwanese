@@ -7,7 +7,7 @@ export const unit48: CourseUnit = {
   titleNative: "情感與感受",
   chapter: 5,
   description:
-    "Exprimer ses émotions, comprendre les sentiments et réagir avec empathie. Apprends à utiliser 覺得 pour exprimer un ressenti, 讓 pour décrire ce qui cause une émotion, et découvre comment les Taïwanais expriment (ou retiennent) leurs émotions au quotidien.",
+    "Dire ce qu'on ressent et réagir à ce que ressent l'autre : 覺得 pour un sentiment, 讓 pour ce qui le cause. Et comment les Taïwanais montrent (ou retiennent) leurs émotions.",
   icon: "心",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "Les émotions sont au cœur de la communication. En chinois, la plupart des adjectifs émotionnels fonctionnent comme des verbes d'état : on ne dit pas « je suis content » avec 是, mais directement 我很高興 (wǒ hěn gāoxìng). Le 很 ici n'a pas vraiment le sens de « très » — c'est un marqueur grammatical nécessaire devant un adjectif prédicatif isolé.",
+            "En chinois, la plupart des adjectifs émotionnels fonctionnent comme des verbes d'état : on ne dit pas « je suis content » avec 是, mais directement 我很高興 (wǒ hěn gāoxìng). Le 很 ici n'a pas vraiment le sens de « très ». C'est un marqueur grammatical nécessaire devant un adjectif prédicatif isolé.",
         },
         {
           type: "example",
@@ -74,7 +74,7 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "覺得 (juéde) signifie « ressentir, trouver que, avoir l'impression que ». C'est le verbe clé pour exprimer un ressenti subjectif. La structure est : sujet + 覺得 + [phrase / adjectif]. C'est plus nuancé que de simplement dire 我很高興 — cela ajoute une dimension subjective, personnelle.",
+            "覺得 (juéde) signifie « ressentir, trouver que, avoir l'impression que ». C'est le verbe clé pour exprimer un ressenti subjectif. La structure est : sujet + 覺得 + [phrase / adjectif]. C'est plus nuancé que de simplement dire 我很高興. Cela ajoute une dimension subjective, personnelle.",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit48: CourseUnit = {
           type: "example",
           native: "你覺得怎麼樣？",
           romanization: "nǐ juéde zěnmeyàng?",
-          translation: "Comment tu te sens ? / Qu'est-ce que tu en penses ?",
+          translation: "Comment tu te sens ? Qu'est-ce que tu en penses ?",
           content: "Question courante pour demander l'avis ou le ressenti de quelqu'un.",
         },
         {
@@ -126,7 +126,7 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour expliquer la cause d'une émotion, on utilise 因為...所以... (yīnwèi...suǒyǐ..., parce que... donc...). Cette structure, déjà vue dans les unités précédentes, est essentielle pour articuler émotion et raison : 因為 + [cause]，所以 + [conséquence émotionnelle].",
+            "Pour expliquer la cause d'une émotion, on utilise 因為...所以... (yīnwèi...suǒyǐ..., parce que... donc...). Cette structure, déjà vue dans les unités précédentes, relie l'émotion à sa raison : 因為 + [cause]，所以 + [conséquence émotionnelle].",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit48: CourseUnit = {
         {
           type: "comparison",
           content:
-            "覺得 vs 讓 : 我覺得很開心 = JE me sens content (le sujet ressent). 這讓我很開心 = CELA me rend content (une cause extérieure provoque le sentiment). La différence est le point de vue : interne (覺得) vs externe/causatif (讓).",
+            "覺得 vs 讓 : 我覺得很開心 = je me sens content (le sujet ressent). 這讓我很開心 = cela me rend content (une cause extérieure provoque le sentiment). La différence est le point de vue : interne (覺得) vs externe/causatif (讓).",
         },
       ],
     },
@@ -156,18 +156,18 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "La culture taïwanaise, influencée par le confucianisme, valorise la retenue émotionnelle (含蓄, hánxù). Exprimer ses émotions de manière trop directe ou intense en public peut être perçu comme déplacé. Cela ne signifie pas que les Taïwanais ne ressentent pas profondément — ils expriment simplement leurs émotions différemment.",
+            "La culture taïwanaise, influencée par le confucianisme, valorise la retenue émotionnelle (含蓄, hánxù). Exprimer ses émotions de manière trop directe ou intense en public peut être perçu comme déplacé. Cela ne signifie pas que les Taïwanais ne ressentent pas profondément : ils expriment simplement leurs émotions différemment.",
         },
         {
           type: "text",
           content:
-            "Par exemple, au lieu de dire directement 我愛你 (wǒ ài nǐ, je t'aime) — qui reste rare entre parents et enfants à Taïwan — un parent montrera son amour en demandant 你吃了嗎？(tu as mangé ?) ou en préparant un repas élaboré. L'amour s'exprime par les actes, pas toujours par les mots.",
+            "Par exemple, au lieu de dire directement 我愛你 (wǒ ài nǐ, je t'aime), qui reste rare entre parents et enfants à Taïwan, un parent montrera son amour en demandant 你吃了嗎？(tu as mangé ?) ou en préparant un repas élaboré. L'amour s'exprime par les actes, pas toujours par les mots.",
         },
         {
           type: "example",
           native: "你辛苦了。",
           romanization: "nǐ xīnkǔ le.",
-          translation: "Tu as travaillé dur. (= Bon travail / Je reconnais tes efforts.)",
+          translation: "Tu as travaillé dur. (= Bon travail, je reconnais tes efforts.)",
           content: "Expression d'empathie très courante à Taïwan. Reconnaît les efforts de l'autre.",
         },
         {
@@ -187,12 +187,12 @@ export const unit48: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour consoler quelqu'un à Taïwan, on utilise souvent des phrases comme 別難過 (bié nánguò, ne sois pas triste), 會好的 (huì hǎo de, ça va s'arranger), ou 我了解你的感覺 (wǒ liǎojiě nǐ de gǎnjué, je comprends ce que tu ressens). L'empathie se montre aussi par la présence silencieuse — être là sans forcément parler est très valorisé.",
+            "Pour consoler quelqu'un à Taïwan, on utilise souvent des phrases comme 別難過 (bié nánguò, ne sois pas triste), 會好的 (huì hǎo de, ça va s'arranger), ou 我了解你的感覺 (wǒ liǎojiě nǐ de gǎnjué, je comprends ce que tu ressens). L'empathie se montre aussi par la présence silencieuse : être là sans forcément parler est très valorisé.",
         },
         {
           type: "text",
           content:
-            "Les jeunes Taïwanais utilisent beaucoup les réseaux sociaux et LINE (l'application de messagerie dominante) pour exprimer leurs émotions à travers des stickers (貼圖, tiētú). Ces petites images animées remplacent souvent les mots et permettent d'exprimer des émotions complexes de manière indirecte et légère — une forme moderne de la retenue culturelle.",
+            "Les jeunes Taïwanais utilisent beaucoup les réseaux sociaux et LINE (l'application de messagerie dominante) pour exprimer leurs émotions à travers des stickers (貼圖, tiētú). Ces petites images animées remplacent souvent les mots et permettent d'exprimer des émotions complexes de manière indirecte et légère, une forme moderne de la retenue culturelle.",
         },
         {
           type: "tip",
@@ -245,7 +245,7 @@ export const unit48: CourseUnit = {
         native: "謝謝你，你的話讓我覺得好多了。",
         romanization: "xièxie nǐ, nǐ de huà ràng wǒ juéde hǎo duō le.",
         french: "Merci, tes paroles me font me sentir beaucoup mieux.",
-        note: "讓 + 覺得 combinés : tes paroles CAUSENT que je RESSENS mieux.",
+        note: "讓 + 覺得 combinés : tes paroles font que je me sens mieux.",
       },
       {
         speaker: "你",

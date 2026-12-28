@@ -7,7 +7,7 @@ export const unit24: CourseUnit = {
   titleNative: "辞書形とできること",
   chapter: 4,
   description:
-    "La forme neutre non passée, celle que listent les dictionnaires et sur laquelle se greffe la moitié de la grammaire N4. Puis les deux manières d'exprimer une capacité — ことができる et la forme potentielle — avec le passage de を à が, et pour finir 〜前に et 〜たことがある.",
+    "La forme neutre non passée, celle que listent les dictionnaires et sur laquelle se greffe la moitié de la grammaire N4. Puis les deux manières d'exprimer une capacité (ことができる et la forme potentielle), avec le passage de を à が, et pour finir 〜前に et 〜たことがある.",
   icon: "辞",
 
   sections: [
@@ -23,7 +23,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "On l'obtient à partir de la base en ます, c'est-à-dire du verbe une fois ます retiré. Groupe 2 (一段) : on ajoute simplement る — 食べます → 食べる, 見ます → 見る, 起きます → 起きる. Groupe 1 (五段) : la base se termine toujours par une more de la ligne い, qu'on remplace par la more correspondante de la ligne う — 書きます → 書く, 飲みます → 飲む, 話します → 話す, 待ちます → 待つ, 買います → 買う, 泳ぎます → 泳ぐ. Deux irréguliers, toujours les mêmes : します → する et 来ます (きます) → 来る (くる).",
+            "On l'obtient à partir de la base en ます, c'est-à-dire du verbe une fois ます retiré. Groupe 2 (一段) : on ajoute simplement る. 食べます → 食べる, 見ます → 見る, 起きます → 起きる. Groupe 1 (五段) : la base se termine toujours par une more de la ligne い, qu'on remplace par la more correspondante de la ligne う. 書きます → 書く, 飲みます → 飲む, 話します → 話す, 待ちます → 待つ, 買います → 買う, 泳ぎます → 泳ぐ. Deux irréguliers, toujours les mêmes : します → する et 来ます (きます) → 来る (くる).",
         },
         {
           type: "example",
@@ -44,12 +44,12 @@ export const unit24: CourseUnit = {
           romanization: "mimasu → miru / kirimasu → kiru",
           translation: "regarder / couper",
           content:
-            "Deux bases qui se terminent par une more de la ligne い, deux groupes différents. La règle fiable ne fonctionne que dans un sens : si la base en ます se termine par une more de la ligne え (食べ, 教え, 見せ), le verbe est du groupe 2, sans exception. Si elle se termine par une more de la ligne い, l'ambiguïté demeure — il faut avoir appris le groupe avec le verbe.",
+            "Deux bases qui se terminent par une more de la ligne い, deux groupes différents. La règle fiable ne fonctionne que dans un sens : si la base en ます se termine par une more de la ligne え (食べ, 教え, 見せ), le verbe est du groupe 2, sans exception. Si elle se termine par une more de la ligne い, l'ambiguïté demeure. Il faut avoir appris le groupe avec le verbe.",
         },
         {
           type: "tip",
           content:
-            "La forme dictionnaire est aussi la forme familière du présent : 「行く？」 entre amis vaut 「行きますか」. C'est pratique mais dangereux au bureau : employée seule devant un supérieur ou un client, elle sonne brutale. Tant que tu n'es pas certain du registre, garde ます pour parler et réserve la forme dictionnaire à l'intérieur des constructions ci-dessous, où elle est obligatoire et parfaitement polie.",
+            "La forme dictionnaire est aussi la forme familière du présent : 「行く？」 entre amis vaut 「行きますか」. C'est pratique mais dangereux au bureau : employée seule devant un supérieur ou un client, elle sonne brutale. Tant que tu n'es pas certain du registre, garde ます pour parler et réserve la forme dictionnaire à l'intérieur des constructions ci-dessous, où elle est obligatoire et polie.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Première façon de dire ce qu'on sait ou peut faire : forme dictionnaire + ことができます. こと transforme le verbe en nom — 泳ぐ (nager) devient 泳ぐこと (le fait de nager) — et できます signifie « est possible ». Littéralement : « le fait de nager m'est possible ». La particule devant できます est obligatoirement が, jamais を.",
+            "Première façon de dire ce qu'on sait ou peut faire : forme dictionnaire + ことができます. こと transforme le verbe en nom : 泳ぐ (nager) devient 泳ぐこと (le fait de nager). できます signifie « est possible ». Littéralement : « le fait de nager m'est possible ». La particule devant できます est obligatoirement が, jamais を.",
         },
         {
           type: "example",
@@ -81,7 +81,7 @@ export const unit24: CourseUnit = {
           romanization: "koko de shashin o toru koto ga dekimasu.",
           translation: "Ici, il est permis de prendre des photos.",
           content:
-            "ことができる ne dit pas seulement la compétence personnelle : il couvre aussi la possibilité matérielle et l'autorisation. C'est pour cette raison qu'on le lit sur les panneaux, dans les règlements de copropriété et dans les notices — partout où une institution énonce ce qui est possible.",
+            "ことができる ne dit pas seulement la compétence personnelle : il couvre aussi la possibilité matérielle et l'autorisation. C'est pour cette raison qu'on le lit sur les panneaux, dans les règlements de copropriété et dans les notices : partout où une institution énonce ce qui est possible.",
         },
         {
           type: "warning",
@@ -102,7 +102,7 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "La potentielle se fabrique directement sur le verbe, sans passer par こと. Groupe 2 : on retire る et on ajoute られる — 食べる → 食べられる, 見る → 見られる. Groupe 1 : la more finale passe de la ligne う à la ligne え, puis on ajoute る — 書く → 書ける, 飲む → 飲める, 話す → 話せる, 買う → 買える, 待つ → 待てる, 帰る → 帰れる. Irréguliers : する → できる et 来る (くる) → 来られる (こられる).",
+            "La potentielle se fabrique directement sur le verbe, sans passer par こと. Groupe 2 : on retire る et on ajoute られる. 食べる → 食べられる, 見る → 見られる. Groupe 1 : la more finale passe de la ligne う à la ligne え, puis on ajoute る. 書く → 書ける, 飲む → 飲める, 話す → 話せる, 買う → 買える, 待つ → 待てる, 帰る → 帰れる. Irréguliers : する → できる et 来る (くる) → 来られる (こられる).",
         },
         {
           type: "text",
@@ -115,7 +115,7 @@ export const unit24: CourseUnit = {
           romanization: "nihongo ga hanasemasu.",
           translation: "Je parle japonais.",
           content:
-            "Le point central de l'unité : l'objet passe de を à が. 日本語を話します devient 日本語が話せます. Le japonais traite la capacité comme un état et non comme une action — on ne dit plus « je fais X », mais « X m'est faisable », et c'est donc X qui devient le sujet grammatical de la phrase.",
+            "Le point central de l'unité : l'objet passe de を à が. 日本語を話します devient 日本語が話せます. Le japonais traite la capacité comme un état et non comme une action : on ne dit plus « je fais X », mais « X m'est faisable », et c'est donc X qui devient le sujet grammatical de la phrase.",
         },
         {
           type: "warning",
@@ -128,12 +128,12 @@ export const unit24: CourseUnit = {
           romanization: "rokuji made ni kaeremasu ka.",
           translation: "Pouvez-vous être rentré avant six heures ?",
           content:
-            "帰る appartient au groupe 1 malgré son る final : sa potentielle est 帰れます. 「帰られます」 existe en japonais, mais comme forme honorifique ou passive, pas comme potentielle — c'est exactement le genre de contresens que produit une mauvaise identification du groupe.",
+            "帰る appartient au groupe 1 malgré son る final : sa potentielle est 帰れます. 「帰られます」 existe en japonais, mais comme forme honorifique ou passive, pas comme potentielle. C'est exactement le genre de contresens que produit une mauvaise identification du groupe.",
         },
         {
           type: "warning",
           content:
-            "Tu entendras 食べれる, 見れる, 来れる : c'est le ら抜き言葉, la potentielle du groupe 2 amputée de son ら. Le phénomène est massif à l'oral, en particulier chez les moins de quarante ans, et il a une logique — il distingue la potentielle du passif, que 食べられる confond. Il reste néanmoins tenu pour incorrect à l'écrit et dans un cadre professionnel. Comprends-le, ne l'écris pas.",
+            "Tu entendras 食べれる, 見れる, 来れる : c'est le ら抜き言葉, la potentielle du groupe 2 amputée de son ら. Le phénomène est massif à l'oral, en particulier chez les moins de quarante ans, et il a une logique. Il distingue la potentielle du passif, que 食べられる confond. Il reste néanmoins tenu pour incorrect à l'écrit et dans un cadre professionnel. Comprends-le, ne l'écris pas.",
         },
         {
           type: "comparison",
@@ -162,12 +162,12 @@ export const unit24: CourseUnit = {
         {
           type: "text",
           content:
-            "Avec un nom, on intercale の : 食事の前に (avant le repas), 契約の前に (avant de signer). Avec une durée, rien du tout : 三年前に日本に来ました (je suis venu au Japon il y a trois ans). Trois constructions voisines, trois raccords différents — c'est le détail qui fait perdre des points en examen.",
+            "Avec un nom, on intercale の : 食事の前に (avant le repas), 契約の前に (avant de signer). Avec une durée, rien du tout : 三年前に日本に来ました (je suis venu au Japon il y a trois ans). Trois constructions voisines, trois raccords différents. C'est le détail qui fait perdre des points en examen.",
         },
         {
           type: "text",
           content:
-            "Pour dire qu'on a déjà fait quelque chose au moins une fois dans sa vie, on utilise 〜たことがあります. Il faut d'abord la forme neutre passée, qui se déduit de la forme en て : on remplace て par た et で par だ — 食べて → 食べた, 行って → 行った, 飲んで → 飲んだ, 登って → 登った. On ajoute ensuite ことがあります.",
+            "Pour dire qu'on a déjà fait quelque chose au moins une fois dans sa vie, on utilise 〜たことがあります. Il faut d'abord la forme neutre passée, qui se déduit de la forme en て : on remplace て par た et で par だ. 食べて → 食べた, 行って → 行った, 飲んで → 飲んだ, 登って → 登った. On ajoute ensuite ことがあります.",
         },
         {
           type: "example",
@@ -193,7 +193,7 @@ export const unit24: CourseUnit = {
 
   dialogue: {
     context:
-      "Pause déjeuner au bureau. Kimura et Yamada échangent sur ce qu'ils savent faire en dehors du travail — la conversation la plus banale du monde, et celle qui mobilise toute la grammaire de l'unité.",
+      "Pause déjeuner au bureau. Kimura et Yamada échangent sur ce qu'ils savent faire en dehors du travail : une conversation banale, qui emploie toute la grammaire de l'unité.",
     lines: [
       {
         speaker: "木村",
@@ -221,7 +221,7 @@ export const unit24: CourseUnit = {
         native: "いいえ、まだ下手です。でも、簡単な曲は弾けます。",
         romanization: "iie, mada heta desu. demo, kantan na kyoku wa hikemasu.",
         french: "Non, je suis encore mauvais. Mais je peux jouer les morceaux simples.",
-        note: "弾けます est la potentielle de 弾く : groupe 1, く passe à け puis る, d'où 弾ける. Le は de 曲は marque le contraste — « ceux-là oui, les autres non ».",
+        note: "弾けます est la potentielle de 弾く : groupe 1, く passe à け puis る, d'où 弾ける. Le は de 曲は marque le contraste : « ceux-là oui, les autres non ».",
       },
       {
         speaker: "木村",
@@ -242,28 +242,28 @@ export const unit24: CourseUnit = {
         native: "はい。泳ぐことができます。毎週プールに行きます。",
         romanization: "hai. oyogu koto ga dekimasu. maishuu puuru ni ikimasu.",
         french: "Oui. Je sais nager. Je vais à la piscine toutes les semaines.",
-        note: "泳ぐことができます est un peu formel dans une conversation de cantine ; 泳げます passerait mieux. Les deux sont corrects — c'est une question de registre, pas de grammaire.",
+        note: "泳ぐことができます est un peu formel dans une conversation de cantine ; 泳げます passerait mieux. Les deux sont corrects : c'est une question de registre, pas de grammaire.",
       },
       {
         speaker: "山田",
         native: "私は泳げません。海に入ったことがありません。",
         romanization: "watashi wa oyogemasen. umi ni haitta koto ga arimasen.",
         french: "Moi je ne sais pas nager. Je ne suis jamais entré dans la mer.",
-        note: "泳げません = potentielle négative de 泳ぐ. 入ったことがありません dit une absence totale d'expérience, sans aucune indication de date — c'est précisément l'emploi de la construction.",
+        note: "泳げません = potentielle négative de 泳ぐ. 入ったことがありません dit une absence totale d'expérience, sans aucune indication de date : c'est précisément l'emploi de la construction.",
       },
       {
         speaker: "木村",
         native: "今度、教えますよ。でも、泳ぐ前に、必ず準備運動をしましょう。",
         romanization: "kondo, oshiemasu yo. demo, oyogu mae ni, kanarazu junbi undou o shimashou.",
         french: "Je vous montrerai un de ces jours. Mais avant de nager, on fait toujours les échauffements.",
-        note: "泳ぐ前に : forme dictionnaire obligatoire devant 前に. Le 準備運動 collectif au bord du bassin n'est pas une formule de politesse, c'est une règle appliquée dans toutes les piscines japonaises.",
+        note: "泳ぐ前に : forme dictionnaire obligatoire devant 前に. Le 準備運動 collectif au bord du bassin est une règle appliquée dans toutes les piscines japonaises.",
       },
     ],
   },
 
   keyPoints: [
     "Forme dictionnaire depuis la base en ます : groupe 2, on ajoute る (食べます → 食べる) ; groupe 1, la more finale passe de la ligne い à la ligne う (書きます → 書く) ; irréguliers する et 来る.",
-    "Une base en ます terminée par une more de la ligne え signale toujours le groupe 2 ; terminée par une more de la ligne い, elle ne prouve rien — 見る est du groupe 2, 切る du groupe 1.",
+    "Une base en ます terminée par une more de la ligne え signale toujours le groupe 2 ; terminée par une more de la ligne い, elle ne prouve rien. 見る est du groupe 2, 切る du groupe 1.",
     "ことができます se pose sur la forme dictionnaire et exige が devant できます, tout en laissant le を du verbe interne : ピアノを弾くことができます. Registre écrit, panneaux, règlements.",
     "Potentielle : groupe 2, る → られる ; groupe 1, ligne う → ligne え + る ; する → できる, 来る → 来られる. Le verbe obtenu se conjugue ensuite comme un groupe 2.",
     "Avec la potentielle, l'objet passe de を à が (日本語を話します → 日本語が話せます). Et devant 前に le verbe reste toujours à la forme dictionnaire, alors que 〜たことがある exige la forme passée et refuse toute date précise.",

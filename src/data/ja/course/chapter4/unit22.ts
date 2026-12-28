@@ -12,7 +12,7 @@ export const unit22: CourseUnit = {
 
   sections: [
     {
-      title: "La forme en ない, deuxième pilier après て",
+      title: "La forme en ない",
       type: "grammar",
       content: [
         {
@@ -28,7 +28,7 @@ export const unit22: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le seul vrai piège de la formation : les verbes dont le stem se termine en い n'ont pas de あ correspondant utilisable, et passent par わ. 吸います → 吸わない、払います → 払わない、使います → 使わない、会います → 会わない. Jamais 「吸あない」. C'est une trace d'un ancien son w, disparu partout sauf ici — et cette famille de verbes est très nombreuse.",
+            "Le seul vrai piège de la formation : les verbes dont le stem se termine en い n'ont pas de あ correspondant utilisable, et passent par わ. 吸います → 吸わない、払います → 払わない、使います → 使わない、会います → 会わない. Jamais 「吸あない」. C'est une trace d'un ancien son w, disparu partout sauf ici, et cette famille de verbes est très nombreuse.",
         },
         {
           type: "example",
@@ -36,7 +36,7 @@ export const unit22: CourseUnit = {
           romanization: "shimasu → shinai / kimasu → konai",
           translation: "faire ; venir",
           content:
-            "Les deux irréguliers, comme pour la forme en て. Attention à la lecture de 来ない : きない serait faux, on dit こない. Le kanji ne bouge pas, seule la lecture change — c'est ce qui rend ce verbe désagréable à l'écrit et il faut le mémoriser tel quel.",
+            "Les deux irréguliers, comme pour la forme en て. Attention à la lecture de 来ない : きない serait faux, on dit こない. Le kanji ne bouge pas, seule la lecture change. C'est ce qui rend ce verbe désagréable à l'écrit et il faut le mémoriser tel quel.",
         },
         {
           type: "text",
@@ -57,7 +57,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme en て + もいいです donne la permission : « on peut, c'est autorisé ». En question, てもいいですか est la façon normale et polie de demander une autorisation à un commerçant, un employé, un hôte. Le も est le même que dans 私も (« moi aussi ») : littéralement « même en faisant cela, c'est bien » — c'est-à-dire « même dans ce cas de figure, pas de problème ».",
+            "Forme en て + もいいです donne la permission : « on peut, c'est autorisé ». En question, てもいいですか est la façon normale et polie de demander une autorisation à un commerçant, un employé, un hôte. Le も est le même que dans 私も (« moi aussi ») : littéralement « même en faisant cela, c'est bien ». C'est-à-dire « même dans ce cas de figure, pas de problème ».",
         },
         {
           type: "example",
@@ -70,7 +70,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Forme en て + はいけません donne l'interdiction : « c'est interdit ». C'est une formule forte, celle d'un règlement ou d'une autorité — un panneau, un professeur, un parent, un gardien d'immeuble. Un adulte ne l'emploie pas pour interdire quelque chose à un autre adulte de même rang : ce serait extrêmement sec.",
+            "Forme en て + はいけません donne l'interdiction : « c'est interdit ». C'est une formule forte, celle d'un règlement ou d'une autorité : un panneau, un professeur, un parent, un gardien d'immeuble. Un adulte ne l'emploie pas pour interdire quelque chose à un autre adulte de même rang : ce serait très sec.",
         },
         {
           type: "example",
@@ -117,7 +117,7 @@ export const unit22: CourseUnit = {
         {
           type: "warning",
           content:
-            "C'est ici que le francophone se trompe presque à coup sûr. なければなりません est une double négation qui se traduit par une affirmation. En lisant 靴を脱がなければなりません, le réflexe est de comprendre « il ne faut pas enlever ses chaussures » — le sens exact est l'inverse : « il faut enlever ses chaussures ». Prends l'habitude de repérer le bloc なければなりません d'un seul tenant, sans essayer de traduire ses morceaux.",
+            "C'est ici que le francophone se trompe presque à coup sûr. なければなりません est une double négation qui se traduit par une affirmation. En lisant 靴を脱がなければなりません, le réflexe est de comprendre « il ne faut pas enlever ses chaussures ». Le sens exact est l'inverse : « il faut enlever ses chaussures ». Prends l'habitude de repérer le bloc なければなりません d'un seul tenant, sans essayer de traduire ses morceaux.",
         },
         {
           type: "example",
@@ -146,12 +146,12 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Le Japon affiche ses règles partout, et rarement avec les formes que tu viens d'apprendre : les panneaux préfèrent des noms compacts. 禁煙 (interdiction de fumer), 立入禁止 (accès interdit), 使用禁止 (hors service). Le kanji 禁 signale à lui seul l'interdiction — savoir le reconnaître t'évite bien des maladresses même sans lire le reste.",
+            "Le Japon affiche ses règles partout, et rarement avec les formes que tu viens d'apprendre : les panneaux préfèrent des noms compacts. 禁煙 (interdiction de fumer), 立入禁止 (accès interdit), 使用禁止 (hors service). Le kanji 禁 signale à lui seul l'interdiction : savoir le reconnaître t'évite bien des maladresses même sans lire le reste.",
         },
         {
           type: "text",
           content:
-            "La formule la plus courante sur les panneaux polis n'est ni てはいけません ni ないでください, mais ご遠慮ください, littéralement « veuillez vous abstenir ». 車内での通話はご遠慮ください s'entend dans tous les trains : « merci de ne pas téléphoner à bord ». C'est une interdiction réelle, formulée comme une demande de retenue — un condensé de la manière japonaise de poser une règle.",
+            "La formule la plus courante sur les panneaux polis n'est ni てはいけません ni ないでください, mais ご遠慮ください, littéralement « veuillez vous abstenir ». 車内での通話はご遠慮ください s'entend dans tous les trains : « merci de ne pas téléphoner à bord ». C'est une interdiction réelle, formulée comme une demande de retenue, un condensé de la manière japonaise de poser une règle.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit22: CourseUnit = {
           romanization: "koko de kutsu o nuide kudasai.",
           translation: "Enlevez vos chaussures ici, s'il vous plaît.",
           content:
-            "La règle la plus absolue du pays, et la plus facile à enfreindre par distraction. Le sol de l'entrée est en contrebas : la marche matérialise la frontière entre l'extérieur sale et l'intérieur propre. Elle vaut dans les maisons, les ryokan, beaucoup de temples, certains restaurants, les cabines d'essayage et une partie des écoles et des cliniques.",
+            "Une règle sans exception, et facile à enfreindre par distraction. Le sol de l'entrée est en contrebas : la marche matérialise la frontière entre l'extérieur sale et l'intérieur propre. Elle vaut dans les maisons, les ryokan, beaucoup de temples, certains restaurants, les cabines d'essayage et une partie des écoles et des cliniques.",
         },
         {
           type: "text",
@@ -177,14 +177,14 @@ export const unit22: CourseUnit = {
 
   dialogue: {
     context:
-      "Visite d'un petit appartement à Tokyo. L'agent immobilier fait le tour du logement et énonce le règlement de l'immeuble — le moment où toutes les formes de cette unité tombent en rafale.",
+      "Visite d'un petit appartement à Tokyo. L'agent immobilier fait le tour du logement et énonce le règlement de l'immeuble : toutes les formes de cette unité y passent.",
     lines: [
       {
         speaker: "不動産屋",
         native: "どうぞ、入ってください。あ、ここで靴を脱がなければなりません。",
         romanization: "douzo, haitte kudasai. a, koko de kutsu o nuganakereba narimasen.",
         french: "Entrez, je vous en prie. Ah, il faut enlever ses chaussures ici.",
-        note: "脱ぎます → 脱がない → 脱がなければなりません. Ce n'est pas une politesse mais une règle absolue, y compris pour visiter un logement vide.",
+        note: "脱ぎます → 脱がない → 脱がなければなりません. C'est une règle, même pour visiter un logement vide.",
       },
       {
         speaker: "ジュリー",
@@ -240,7 +240,7 @@ export const unit22: CourseUnit = {
         native: "はい。でも、十一時のあとは静かにしなければなりません。となりに人がいますから。",
         romanization: "hai. demo, juuichiji no ato wa shizuka ni shinakereba narimasen. tonari ni hito ga imasu kara.",
         french: "Oui. Mais après onze heures, il faut rester silencieux : il y a quelqu'un à côté.",
-        note: "静かにします = « faire en sorte d'être calme » : un adjectif en な suivi de に puis de する devient une action. La forme obligative suit la règle, しない → しなければなりません.",
+        note: "静かにします = « faire en sorte d'être calme » : un adjectif en な suivi de に puis de する devient une action. La forme d'obligation suit la règle, しない → しなければなりません.",
       },
       {
         speaker: "ジュリー",
@@ -253,9 +253,9 @@ export const unit22: CourseUnit = {
   },
 
   keyPoints: [
-    "Forme en ない : deuxième groupe, ます tombe et ない s'ajoute (食べない) ; premier groupe, le kana devant ます passe de la ligne い à la ligne あ (書かない) — sauf les verbes en い, qui passent par わ (払わない). Irréguliers : しない et 来ない (こない).",
+    "Forme en ない : deuxième groupe, ます tombe et ない s'ajoute (食べない) ; premier groupe, le kana devant ます passe de la ligne い à la ligne あ (書かない), sauf les verbes en い, qui passent par わ (払わない). Irréguliers : しない et 来ない (こない).",
     "Le carré à mémoriser : てもいいです (permis) contre てはいけません (interdit), なくてもいいです (facultatif) contre なければなりません (obligatoire).",
-    "なければなりません est une double négation qui se traduit par une affirmation : 靴を脱がなければなりません = « il FAUT enlever ses chaussures », et non le contraire.",
+    "なければなりません est une double négation qui se traduit par une affirmation : 靴を脱がなければなりません = « il faut enlever ses chaussures », et non le contraire.",
     "Dans la conversation, préfère ないといけません pour l'obligation et ないでください pour demander à quelqu'un de s'abstenir ; てはいけません est la formule des règlements et de l'autorité.",
     "Sur le terrain, le kanji 禁 signale l'interdiction (禁煙、立入禁止) et ご遠慮ください formule poliment une interdiction réelle. Devant un doute, demande avec 〜てもいいですか plutôt que d'agir puis de t'excuser.",
   ],

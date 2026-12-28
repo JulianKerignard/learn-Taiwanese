@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit51: CourseUnit = {
   id: "unit-51",
   number: 51,
-  title: "Point d'étape : prononciation et grammaire de base",
+  title: "Réviser les tons et les premières phrases",
   titleNative: "基礎檢查站",
   chapter: 1,
   description:
-    "Vérifie ta maîtrise des tons, de la prononciation, des nombres, des classificateurs et des premières structures grammaticales.",
+    "Une révision des tons, de la prononciation, des nombres, des classificateurs et des premières structures.",
   icon: "檢",
 
   sections: [
@@ -24,8 +24,8 @@ export const unit51: CourseUnit = {
           type: "example",
           native: "媽 麻 馬 罵 嗎",
           romanization: "mā má mǎ mà ma",
-          translation: "mère / chanvre / cheval / gronder / (particule)",
-          content: "Les 5 prononciations de « ma » — un classique pour vérifier ta maîtrise des tons.",
+          translation: "mère, chanvre, cheval, gronder, particule de question",
+          content: "Les 5 prononciations de « ma », pour vérifier tes tons.",
         },
         {
           type: "tip",
@@ -35,7 +35,7 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "Le pinyin est ton outil de lecture principal pour l'instant. À Taïwan, le zhuyin (ㄅㄆㄇ) est le système officiel — tu le verras partout dans les livres pour enfants et les menus avec prononciation.",
+            "Le pinyin est ton outil de lecture principal pour l'instant. À Taïwan, le zhuyin (ㄅㄆㄇ) est le système officiel : tu le verras partout dans les livres pour enfants et les menus avec prononciation.",
         },
       ],
     },
@@ -46,12 +46,12 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici les structures grammaticales essentielles vues jusqu'ici :",
+            "Les structures grammaticales vues jusqu'ici :",
         },
         {
           type: "text",
           content:
-            "1. ORDRE SVO — Le mandarin suit l'ordre Sujet-Verbe-Objet comme le français. 我喝水 (je bois de l'eau).",
+            "1. **Ordre SVO.** Le mandarin suit l'ordre Sujet-Verbe-Objet comme le français. 我喝水 (je bois de l'eau).",
         },
         {
           type: "example",
@@ -63,12 +63,12 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "2. 是 (shì) — Le verbe « être ». Relie un sujet à un nom. 我是法國人 (je suis français). ATTENTION : ne s'utilise PAS avec les adjectifs (on dit 我很高, pas 我是高).",
+            "2. 是 (shì) : le verbe « être ». Relie un sujet à un nom. 我是法國人 (je suis français). Attention : ne s'utilise pas avec les adjectifs (on dit 我很高, pas 我是高).",
         },
         {
           type: "text",
           content:
-            "3. 不 (bù) — La négation. Se place avant le verbe. 我不喝咖啡 (je ne bois pas de café). Devant un 4e ton, 不 se prononce bú (sandhi).",
+            "3. 不 (bù) : la négation. Se place avant le verbe. 我不喝咖啡 (je ne bois pas de café). Devant un 4e ton, 不 se prononce bú (sandhi).",
         },
         {
           type: "example",
@@ -80,12 +80,12 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "4. 有/沒有 — Avoir/ne pas avoir. 你有沒有護照？(Tu as un passeport ?). 沒有 est la seule négation de 有 (on ne dit jamais 不有).",
+            "4. 有/沒有 : avoir/ne pas avoir. 你有沒有護照？(Tu as un passeport ?). 沒有 est la seule négation de 有 (on ne dit jamais 不有).",
         },
         {
           type: "text",
           content:
-            "5. NOMBRES — Le système est logique : 十一 (11 = dix-un), 二十三 (23 = deux-dix-trois), 一百 (100). Les classificateurs se placent entre le nombre et le nom : 三個人 (3 personnes).",
+            "5. **Nombres.** Le système est logique : 十一 (11 = dix-un), 二十三 (23 = deux-dix-trois), 一百 (100). Les classificateurs se placent entre le nombre et le nom : 三個人 (3 personnes).",
         },
         {
           type: "example",
@@ -97,12 +97,12 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "6. QUESTIONS — Trois façons de poser une question : 嗎 (particule finale), A不A (verbe+不+verbe), et les mots interrogatifs (什麼, 哪裡, 誰, 幾, 怎麼).",
+            "6. **Questions.** Trois façons de poser une question : 嗎 (particule finale), A不A (verbe+不+verbe), et les mots interrogatifs (什麼, 哪裡, 誰, 幾, 怎麼).",
         },
       ],
     },
     {
-      title: "Récapitulatif : classificateurs essentiels",
+      title: "Récapitulatif : classificateurs",
       type: "practice",
       content: [
         {
@@ -113,12 +113,12 @@ export const unit51: CourseUnit = {
         {
           type: "text",
           content:
-            "個 (gè) — universel, passe-partout. 一個人 (une personne). En cas de doute, utilise 個.\n杯 (bēi) — boissons. 一杯茶 (une tasse de thé).\n碗 (wǎn) — bols. 一碗麵 (un bol de nouilles).\n本 (běn) — livres. 三本書 (trois livres).\n張 (zhāng) — objets plats. 一張票 (un billet).\n位 (wèi) — personnes (poli). 兩位客人 (deux invités).",
+            "個 (gè) : universel, passe-partout. 一個人 (une personne). En cas de doute, utilise 個.\n杯 (bēi) : boissons. 一杯茶 (une tasse de thé).\n碗 (wǎn) : bols. 一碗麵 (un bol de nouilles).\n本 (běn) : livres. 三本書 (trois livres).\n張 (zhāng) : objets plats. 一張票 (un billet).\n位 (wèi) : personnes (poli). 兩位客人 (deux invités).",
         },
         {
           type: "warning",
           content:
-            "Erreur fréquente : ne jamais dire *一人 (sans classificateur). Toujours 一個人. Le classificateur est OBLIGATOIRE, même si en français on ne l'utilise pas.",
+            "Erreur fréquente : ne jamais dire *一人 (sans classificateur). Toujours 一個人. Le classificateur est obligatoire, même si en français on ne l'utilise pas.",
         },
         {
           type: "tip",
@@ -275,12 +275,12 @@ export const unit51: CourseUnit = {
   ],
 
   keyPoints: [
-    "Les 4 tons + ton neutre et le sandhi tonal (3e+3e → 2e+3e)",
-    "Structure SVO et verbe 是 (être) vs adjectifs avec 很",
-    "Négation : 不 (général) vs 沒 (pour 有 et le passé)",
-    "Classificateurs obligatoires : 個, 杯, 碗, 本, 張, 位",
-    "Questions : 嗎, A不A, mots interrogatifs (什麼/哪裡/幾/誰)",
-    "Nombres logiques : 十一(11), 二十(20), 一百(100)",
+    "Les 4 tons + ton neutre et le sandhi tonal (3e+3e → 2e+3e).",
+    "Structure SVO et verbe 是 (être) vs adjectifs avec 很.",
+    "Négation : 不 (général) vs 沒 (pour 有 et le passé).",
+    "Classificateurs obligatoires : 個, 杯, 碗, 本, 張, 位.",
+    "Questions : 嗎, A不A, mots interrogatifs (什麼/哪裡/幾/誰).",
+    "Nombres logiques : 十一(11), 二十(20), 一百(100).",
   ],
 
   requiredScore: 0.7,

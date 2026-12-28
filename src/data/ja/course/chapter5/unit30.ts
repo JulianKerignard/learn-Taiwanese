@@ -7,7 +7,7 @@ export const unit30: CourseUnit = {
   titleNative: "使役形：〜せる・〜させる",
   chapter: 5,
   description:
-    "Une seule forme, させる, pour deux sens opposés que seul le contexte sépare. La particule qui les départage, le causatif-passif de la contrainte subie, et le させてください qui structure toute la vie de bureau.",
+    "Une seule forme, させる, pour deux sens opposés que seul le contexte sépare. La particule qui les départage, le causatif-passif de la contrainte subie, et le させてください qu'on emploie sans cesse au bureau.",
   icon: "使",
 
   sections: [
@@ -39,7 +39,7 @@ export const unit30: CourseUnit = {
           romanization: "buchou wa watashi o oosaka ni shucchou sasemashita.",
           translation: "Le chef m'a envoyé en déplacement à Osaka.",
           content:
-            "出張する n'a pas de complément d'objet : la personne envoyée prend donc を. Note au passage que le français dispose d'un verbe unique (« envoyer ») là où le japonais compose : décision + verbe d'action. C'est pour cela que le causatif est si productif — il fabrique des dizaines de verbes que le japonais n'a pas en propre.",
+            "出張する n'a pas de complément d'objet : la personne envoyée prend donc を. Note au passage que le français dispose d'un verbe unique (« envoyer ») là où le japonais compose : décision + verbe d'action. C'est pour cela que le causatif est si productif. Il fabrique des dizaines de verbes que le japonais n'a pas en propre.",
         },
         {
           type: "tip",
@@ -55,7 +55,7 @@ export const unit30: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est ici que se joue la correction de tes phrases, et la règle est mécanique. Si le verbe est intransitif — 行く、帰る、走る、泳ぐ、休む、泣く、参加する — la personne à qui l'on fait faire prend を. Si le verbe est transitif — 食べる、持つ、書く、掃除する — elle prend に, tout simplement parce que を est déjà occupé par l'objet. Avant de construire la phrase, pose-toi une seule question : ce verbe a-t-il un complément d'objet ? La particule en découle.",
+            "C'est ici que se joue la correction de tes phrases, et la règle est mécanique. Si le verbe est intransitif (行く、帰る、走る、泳ぐ、休む、泣く、参加する), la personne à qui l'on fait faire prend を. Si le verbe est transitif (食べる、持つ、書く、掃除する), elle prend に, parce que を est déjà occupé par l'objet. Avant de construire la phrase, pose-toi une seule question : ce verbe a-t-il un complément d'objet ? La particule en découle.",
         },
         {
           type: "example",
@@ -63,7 +63,7 @@ export const unit30: CourseUnit = {
           romanization: "sensei wa kodomotachi o puuru de oyogasemashita.",
           translation: "Le professeur a fait nager les enfants à la piscine.",
           content:
-            "泳ぐ ne prend jamais de complément d'objet : la place de を est libre, les enfants la prennent. Remarque que で reste le で de lieu habituel — le causatif ne modifie aucune des autres particules de la phrase, il ne touche qu'à celle de la personne.",
+            "泳ぐ ne prend jamais de complément d'objet : la place de を est libre, les enfants la prennent. Remarque que で reste le で de lieu habituel : le causatif ne modifie aucune des autres particules de la phrase, il ne touche qu'à celle de la personne.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit30: CourseUnit = {
           romanization: "buchou wa watashi ni omoi nimotsu o motasemashita.",
           translation: "Le chef m'a fait porter les bagages lourds.",
           content:
-            "持つ est transitif : 荷物を occupe la place de を, donc 私 bascule sur に. Compare avec l'exemple précédent — même structure, même intention, particule différente, et la seule variable est la transitivité du verbe.",
+            "持つ est transitif : 荷物を occupe la place de を, donc 私 bascule sur に. Compare avec l'exemple précédent : même structure, même intention, particule différente, et la seule variable est la transitivité du verbe.",
         },
         {
           type: "warning",
@@ -105,7 +105,7 @@ export const unit30: CourseUnit = {
           romanization: "buchou wa Tanaka-san ni zangyou sasemashita.",
           translation: "Le chef a fait faire des heures supplémentaires à Tanaka.",
           content:
-            "Personne ne demande à rester tard : la hiérarchie et le contenu de l'action imposent la lecture « contrainte ». Aucun mot ne le dit explicitement, et c'est bien le point — un Japonais entend ici une plainte à peine voilée sur le chef.",
+            "Personne ne demande à rester tard : la hiérarchie et le contenu de l'action imposent la lecture « contrainte ». Aucun mot ne le dit explicitement, et c'est bien le point : un Japonais entend ici une plainte à peine voilée sur le chef.",
         },
         {
           type: "example",
@@ -147,7 +147,7 @@ export const unit30: CourseUnit = {
           romanization: "kinou buchou ni nijikan mo matasaremashita.",
           translation: "Hier, le chef m'a fait attendre deux bonnes heures.",
           content:
-            "L'agent de la contrainte prend に, comme au passif. Le も de 二時間も n'est pas décoratif : il souligne l'excès, et il accompagne presque systématiquement させられる. Sans lui la phrase reste correcte mais perd le grief, qui est pourtant la raison d'être de la forme.",
+            "L'agent de la contrainte prend に, comme au passif. Le も de 二時間も souligne l'excès, et il accompagne presque systématiquement させられる. Sans lui la phrase reste correcte mais perd le grief, qui est pourtant la raison d'être de la forme.",
         },
         {
           type: "warning",
@@ -160,7 +160,7 @@ export const unit30: CourseUnit = {
           romanization: "kodomo no toki, mainichi yasai o tabesaseraremashita.",
           translation: "Enfant, on me forçait à manger des légumes tous les jours.",
           content:
-            "食べる est un ichidan : pas de contraction, 食べさせられる tel quel. La forme est toujours négative — personne ne dit 「おいしいケーキを食べさせられました」 pour se réjouir. Si l'expérience a été agréable, on emploie 〜させてもらいました.",
+            "食べる est un ichidan : pas de contraction, 食べさせられる tel quel. La forme est toujours négative. Personne ne dit 「おいしいケーキを食べさせられました」 pour se réjouir. Si l'expérience a été agréable, on emploie 〜させてもらいました.",
         },
         {
           type: "text",
@@ -178,7 +178,7 @@ export const unit30: CourseUnit = {
         {
           type: "tip",
           content:
-            "〜させていただきます (« je vais me permettre de… ») est omniprésent en entreprise, y compris là où le français n'annoncerait rien : 説明させていただきます avant une présentation, 参加させていただきます pour accepter une invitation. Elle ne demande pas vraiment la permission : elle signale que tu agis avec l'accord tacite de l'autre.",
+            "〜させていただきます (« je vais me permettre de… ») revient partout en entreprise, y compris là où le français n'annoncerait rien : 説明させていただきます avant une présentation, 参加させていただきます pour accepter une invitation. Elle ne demande pas vraiment la permission : elle signale que tu agis avec l'accord tacite de l'autre.",
         },
       ],
     },
@@ -257,7 +257,7 @@ export const unit30: CourseUnit = {
     "Une seule forme pour deux sens opposés, « faire faire » et « laisser faire » : c'est la hiérarchie et le caractère désirable de l'action qui tranchent. 〜させてくれる et 〜させてあげる signalent explicitement la permission.",
     "Particules : verbe intransitif → la personne prend を (先生は学生を走らせました) ; verbe transitif → elle prend に, car を est déjà pris par l'objet (母は私に野菜を食べさせました). Jamais deux を dans une même proposition.",
     "Le causatif-passif させられる exprime la contrainte subie et toujours mal vécue : 残業させられました. Les godan contractent 〜せられる en 〜される (待たせられる → 待たされる), sauf ceux en す : 話させられる.",
-    "〜させてください et 〜させていただけませんか demandent la permission de faire soi-même : 説明させてください、早く帰らせていただけませんか. Et n'adresse jamais un causatif à un supérieur — emploie 〜ていただく.",
+    "〜させてください et 〜させていただけませんか demandent la permission de faire soi-même : 説明させてください、早く帰らせていただけませんか. Et n'adresse jamais un causatif à un supérieur : emploie 〜ていただく.",
   ],
 
   vocabulary: [

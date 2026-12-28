@@ -26,7 +26,7 @@ export const unit28: CourseUnit = {
           romanization: "kono botan o osu to, kippu ga demasu.",
           translation: "Si on appuie sur ce bouton, le billet sort.",
           content:
-            "Le distributeur n’a pas le choix : appuyer produit le billet, cent fois sur cent. C’est très exactement l’emploi de と. Traduire par « quand » est souvent plus juste que par « si » — il n’y a aucune incertitude sur la réalisation.",
+            "Le distributeur n’a pas le choix : appuyer produit le billet, cent fois sur cent. C’est très exactement l’emploi de と. Traduire par « quand » est souvent plus juste que par « si » : il n’y a aucune incertitude sur la réalisation.",
         },
         {
           type: "example",
@@ -34,12 +34,12 @@ export const unit28: CourseUnit = {
           romanization: "haru ni naru to, sakura ga sakimasu.",
           translation: "Quand le printemps arrive, les cerisiers fleurissent.",
           content:
-            "Vérité générale, valable chaque année : と est le seul des quatre qui exprime cette régularité naturelle. Note qu’avec と, la seconde partie est presque toujours une constatation, un fait — jamais un projet, jamais une décision.",
+            "Vérité générale, valable chaque année : と est le seul des quatre qui exprime cette régularité naturelle. Note qu’avec と, la seconde partie est presque toujours une constatation, un fait, jamais un projet, jamais une décision.",
         },
         {
           type: "warning",
           content:
-            "La contrainte à mémoriser en priorité : la seconde partie d’une phrase en と ne peut être ni un ordre, ni une demande, ni une invitation, ni une intention. 「駅に着くと、電話してください」 est faux. 「安いと、買いましょう」 est faux. Dès que tu veux demander, proposer ou décider quelque chose, と est éliminé d’office — il te reste ば, たら ou なら.",
+            "La contrainte à mémoriser en priorité : la seconde partie d’une phrase en と ne peut être ni un ordre, ni une demande, ni une invitation, ni une intention. 「駅に着くと、電話してください」 est faux. 「安いと、買いましょう」 est faux. Dès que tu veux demander, proposer ou décider quelque chose, と est éliminé d’office. Il te reste ば, たら ou なら.",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit28: CourseUnit = {
           romanization: "kono michi o massugu iku to, migi ni eki ga arimasu.",
           translation: "Si vous suivez cette rue tout droit, la gare est sur votre droite.",
           content:
-            "Indiquer un chemin est l’usage le plus rentable de と au quotidien : l’itinéraire est invariable, donc と s’impose. Écoute-le dans la bouche des Japonais dès que tu demandes ta route — 曲がると、渡ると、出ると reviennent en boucle.",
+            "Indiquer un chemin est l’usage le plus rentable de と au quotidien : l’itinéraire est invariable, donc と s’impose. Écoute-le dans la bouche des Japonais dès que tu demandes ta route : 曲がると、渡ると、出ると reviennent en boucle.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit28: CourseUnit = {
           romanization: "mado o akeru to, umi ga mieta.",
           translation: "En ouvrant la fenêtre, j’ai vu la mer.",
           content:
-            "Emploi au passé, très fréquent en récit : と marque alors la découverte. La première partie reste au non-passé même quand toute la phrase est au passé — 「開けたと」 n’existe pas. Retiens cette rigidité : devant と, le verbe ne se conjugue jamais au passé.",
+            "Emploi au passé, très fréquent en récit : と marque alors la découverte. La première partie reste au non-passé même quand toute la phrase est au passé : 「開けたと」 n’existe pas. Retiens cette rigidité : devant と, le verbe ne se conjugue jamais au passé.",
         },
       ],
     },
@@ -66,7 +66,7 @@ export const unit28: CourseUnit = {
         {
           type: "text",
           content:
-            "ば demande un vrai travail de formation. Verbes du premier groupe : la dernière more passe en -e et l’on ajoute ば — 行く devient 行けば, 買う devient 買えば, 話す devient 話せば. Deuxième groupe : る devient れば — 食べれば, 見れば. Irréguliers : する devient すれば, 来る devient 来れば（くれば）. Adjectifs en い : い devient ければ — 安ければ, よければ. Négation : ない devient なければ — 行かなければ. Noms et adjectifs en な prennent ならば, presque toujours abrégé en なら.",
+            "ば demande un vrai travail de formation. Verbes du premier groupe : la dernière more passe en -e et l’on ajoute ば. 行く devient 行けば, 買う devient 買えば, 話す devient 話せば. Deuxième groupe : る devient れば. 食べれば, 見れば. Irréguliers : する devient すれば, 来る devient 来れば（くれば）. Adjectifs en い : い devient ければ. 安ければ, よければ. Négation : ない devient なければ. 行かなければ. Noms et adjectifs en な prennent ならば, presque toujours abrégé en なら.",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit28: CourseUnit = {
         {
           type: "warning",
           content:
-            "Restriction propre à ば : quand la première partie est un verbe d’action et que le sujet est le même dans les deux parties, la seconde ne peut pas être une demande ni un ordre. 「京都へ行けば、写真を撮ってください」 est bancal. En revanche, si la condition est un état — un adjectif, ある、いる、わかる — la demande redevient possible : 「安ければ、買ってください」 passe très bien.",
+            "Restriction propre à ば : quand la première partie est un verbe d’action et que le sujet est le même dans les deux parties, la seconde ne peut pas être une demande ni un ordre. 「京都へ行けば、写真を撮ってください」 est bancal. En revanche, si la condition est un état (un adjectif, ある、いる、わかる), la demande redevient possible : 「安ければ、買ってください」 passe très bien.",
         },
         {
           type: "example",
@@ -105,18 +105,18 @@ export const unit28: CourseUnit = {
       ],
     },
     {
-      title: "たら, la condition ponctuelle, reine de l’oral",
+      title: "たら, la condition ponctuelle, la plus courante à l’oral",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "たら est la forme la plus facile à fabriquer : prends le passé neutre et ajoute ら. 行った devient 行ったら, 食べた devient 食べたら, 高かった devient 高かったら, 学生だった devient 学生だったら, ない devient なかったら. Si tu sais faire le passé neutre — l’unité précédente — tu sais déjà faire たら pour tous les mots du japonais, sans une seule exception.",
+            "たら est la forme la plus facile à fabriquer : prends le passé neutre et ajoute ら. 行った devient 行ったら, 食べた devient 食べたら, 高かった devient 高かったら, 学生だった devient 学生だったら, ない devient なかったら. Si tu sais faire le passé neutre (l’unité précédente), tu sais déjà faire たら pour tous les mots du japonais, sans une seule exception.",
         },
         {
           type: "text",
           content:
-            "たら couvre deux valeurs que le français sépare mal. Première valeur, temporelle : « une fois que », pour un événement unique et attendu. Seconde valeur, conditionnelle : « si jamais », pour un cas ponctuel. Dans les deux cas il s’agit d’un moment précis, pas d’une règle générale — c’est ce qui l’oppose à と et à ば.",
+            "たら couvre deux valeurs que le français sépare mal. Première valeur, temporelle : « une fois que », pour un événement unique et attendu. Seconde valeur, conditionnelle : « si jamais », pour un cas ponctuel. Dans les deux cas il s’agit d’un moment précis, pas d’une règle générale : c’est ce qui l’oppose à と et à ば.",
         },
         {
           type: "example",
@@ -124,7 +124,7 @@ export const unit28: CourseUnit = {
           romanization: "eki ni tsuitara, denwa shite kudasai.",
           translation: "Quand vous serez arrivé à la gare, appelez-moi.",
           content:
-            "Le ら ne veut pas dire qu’on doute de l’arrivée : elle est certaine, il s’agit seulement de la situer dans le temps. Et surtout, la seconde partie est une demande — impossible avec と, douteux avec ば, parfaitement naturel avec たら. C’est la raison pour laquelle たら domine la conversation.",
+            "Le ら ne veut pas dire qu’on doute de l’arrivée : elle est certaine, il s’agit seulement de la situer dans le temps. Et surtout, la seconde partie est une demande. Impossible avec と, douteux avec ば, naturel avec たら. C’est la raison pour laquelle たら domine la conversation.",
         },
         {
           type: "comparison",
@@ -137,7 +137,7 @@ export const unit28: CourseUnit = {
           romanization: "komattara, itsudemo renraku shite kudasai.",
           translation: "Si vous avez un problème, contactez-moi à tout moment.",
           content:
-            "Formule de politesse extrêmement fréquente, et bon révélateur du domaine de たら : événement ponctuel, incertain, suivi d’une demande. Aucun des trois autres conditionnels ne peut occuper cette place.",
+            "Formule de politesse très fréquente, et bon révélateur du domaine de たら : événement ponctuel, incertain, suivi d’une demande. Aucun des trois autres conditionnels ne peut occuper cette place.",
         },
         {
           type: "tip",
@@ -159,14 +159,14 @@ export const unit28: CourseUnit = {
           type: "example",
           native: "— 週末、京都へ行きます。— 京都なら、新幹線が便利ですよ。",
           romanization: "— shuumatsu, Kyouto e ikimasu. — Kyouto nara, shinkansen ga benri desu yo.",
-          translation: "— Ce week-end, je vais à Kyoto. — Pour Kyoto, le Shinkansen est pratique.",
+          translation: "« Ce week-end, je vais à Kyoto. » « Pour Kyoto, le Shinkansen est pratique. »",
           content:
             "京都 vient d’être prononcé par l’autre : なら s’y accroche pour cadrer la réponse. On ne peut pas ouvrir une conversation par 「京都なら…」, exactement comme on ne dit pas « alors ça » sans que « ça » ait été mentionné. C’est un conditionnel de dialogue, pas de logique.",
         },
         {
           type: "comparison",
           content:
-            "La paire minimale décisive du N4. 「京都へ行くなら、新幹線を予約したほうがいいです」 : la réservation se fait AVANT le départ. 「京都へ行ったら、お寺を見ます」 : la visite des temples se fait APRÈS l’arrivée. Avec なら, la conséquence peut précéder la condition dans le temps ; avec たら, jamais. Aucun autre couple de conditionnels japonais n’a cette différence-là.",
+            "La paire minimale décisive du N4. 「京都へ行くなら、新幹線を予約したほうがいいです」 : la réservation se fait avant le départ. 「京都へ行ったら、お寺を見ます」 : la visite des temples se fait après l’arrivée. Avec なら, la conséquence peut précéder la condition dans le temps ; avec たら, jamais. Aucun autre couple de conditionnels japonais n’a cette différence-là.",
         },
         {
           type: "example",
@@ -184,7 +184,7 @@ export const unit28: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux réflexes de francophone à surveiller. Le premier : traduire mécaniquement « si » par と, parce que c’est la forme la plus simple à fabriquer — c’est justement celle qui a le domaine le plus étroit. Le second : conjuguer le verbe devant と au passé, par contamination du français « si j’avais » — devant と, le verbe reste toujours au non-passé.",
+            "Deux réflexes de francophone à surveiller. Le premier : traduire mécaniquement « si » par と, parce que c’est la forme la plus simple à fabriquer. C’est justement celle qui a le domaine le plus étroit. Le second : conjuguer le verbe devant と au passé, par contamination du français « si j’avais ». Devant と, le verbe reste toujours au non-passé.",
         },
       ],
     },
@@ -250,7 +250,7 @@ export const unit28: CourseUnit = {
     "と interdit toute suite en ordre, demande, invitation ou intention : dès que tu veux demander ou décider quelque chose, と est éliminé.",
     "ば = hypothèse générale ou conseil, souvent avec un résultat souhaité (早く予約すれば安くなる). Sa forme négative なければ sert à construire l’obligation.",
     "たら = passé neutre + ら, sans aucune exception. Condition ponctuelle ou « une fois que », et le seul conditionnel qui accepte librement une demande ensuite (着いたら電話してください).",
-    "なら reprend ce que l’interlocuteur vient de dire (「京都なら…」) et permet à la conséquence de précéder la condition dans le temps — 行くなら予約する (avant) contre 行ったら見る (après).",
+    "なら reprend ce que l’interlocuteur vient de dire (「京都なら…」) et permet à la conséquence de précéder la condition dans le temps : 行くなら予約する (avant) contre 行ったら見る (après).",
   ],
 
   vocabulary: [

@@ -31,12 +31,12 @@ export const unit11: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Deux personnes attablées, un menu. Le menu que je tiens : これ pour moi, それ pour l'autre. Le menu qu'il tient : それ pour moi, これ pour lui. Le menu resté sur le comptoir, loin de nous deux : あれ pour l'un comme pour l'autre. Un même objet porte donc deux noms différents selon qui parle — c'est un système relatif, jamais une échelle de distances.",
+            "Deux personnes attablées, un menu. Le menu que je tiens : これ pour moi, それ pour l'autre. Le menu qu'il tient : それ pour moi, これ pour lui. Le menu resté sur le comptoir, loin de nous deux : あれ pour l'un comme pour l'autre. Un même objet porte donc deux noms différents selon qui parle. C'est un système relatif, jamais une échelle de distances.",
         },
         {
           type: "warning",
           content:
-            "Erreur classique du francophone : traduire mécaniquement « ça » par これ. Si l'objet est dans les mains de ton interlocuteur, これ est faux, même s'il est à trente centimètres de toi : il faut それ. Inversement, ne réserve pas あれ à ce qui est très loin — あれ est simplement « hors de nos deux sphères ».",
+            "Erreur classique du francophone : traduire mécaniquement « ça » par これ. Si l'objet est dans les mains de ton interlocuteur, これ est faux, même s'il est à trente centimètres de toi : il faut それ. Inversement, ne réserve pas あれ à ce qui est très loin : あれ est simplement « hors de nos deux sphères ».",
         },
         {
           type: "text",
@@ -73,7 +73,7 @@ export const unit11: CourseUnit = {
           romanization: "kono hon wa takai desu.",
           translation: "Ce livre-ci est cher.",
           content:
-            "Ici on nomme l'objet : この se soude à 本 et l'ensemble この本 devient le sujet. La règle est purement mécanique — この, その et あの ne peuvent pas terminer un groupe, il leur faut toujours un nom à droite.",
+            "Ici on nomme l'objet : この se soude à 本 et l'ensemble この本 devient le sujet. La règle est purement mécanique : この, その et あの ne peuvent pas terminer un groupe, il leur faut toujours un nom à droite.",
         },
         {
           type: "warning",
@@ -83,12 +83,12 @@ export const unit11: CourseUnit = {
         {
           type: "comparison",
           content:
-            "これは私のかばんです (Ceci est mon sac) et このかばんは私のです (Ce sac est le mien) décrivent la même scène mais ne répondent pas à la même question. Le premier identifie l'objet — il répond à « qu'est-ce que c'est ? ». Le second, où l'objet est déjà nommé, en attribue la propriété — il répond à « à qui est-ce ? ».",
+            "これは私のかばんです (Ceci est mon sac) et このかばんは私のです (Ce sac est le mien) décrivent la même scène mais ne répondent pas à la même question. Le premier identifie l'objet : il répond à « qu'est-ce que c'est ? ». Le second, où l'objet est déjà nommé, en attribue la propriété. Il répond à « à qui est-ce ? ».",
         },
         {
           type: "text",
           content:
-            "La même famille couvre les lieux et les directions : ここ・そこ・あそこ (ici, là, là-bas) et こちら・そちら・あちら (par ici, par là — plus polis, ils servent aussi à dire « celui-ci » avec déférence). Retiens la seule irrégularité de tout le tableau : la série des lieux donne あそこ, jamais あこ.",
+            "La même famille couvre les lieux et les directions : ここ・そこ・あそこ (ici, là, là-bas) et こちら・そちら・あちら (par ici, par là : plus polis, ils servent aussi à dire « celui-ci » avec déférence). Retiens la seule irrégularité de tout le tableau : la série des lieux donne あそこ, jamais あこ.",
         },
         {
           type: "tip",
@@ -125,7 +125,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La question d'identification de base est これは何ですか。 Sa réponse renverse naturellement le démonstratif : ce qui est これ pour toi est それ pour ton interlocuteur, il répondra donc それは…です。 Ce basculement surprend au début ; il est en réalité la preuve que le système des sphères est bien compris de part et d'autre.",
+            "La question d'identification de base est これは何ですか。 Sa réponse renverse naturellement le démonstratif : ce qui est これ pour toi est それ pour ton interlocuteur, il répondra donc それは…です。 Ce basculement surprend au début ; il est la preuve que le système des sphères est bien compris de part et d'autre.",
         },
         {
           type: "example",
@@ -149,7 +149,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "Le personnel de vente n'emploie presque jamais これ・それ・あれ pour parler des articles : il dit こちら・そちら・あちら. Ce n'est pas une question de distance mais de registre — こちら est la forme déférente. « こちらは千二百円です » est ce que tu entendras. De ton côté, répondre これ est parfaitement normal : le client n'a pas à se hausser au même niveau de politesse.",
+            "Le personnel de vente n'emploie presque jamais これ・それ・あれ pour parler des articles : il dit こちら・そちら・あちら. Ce n'est pas une question de distance mais de registre : こちら est la forme déférente. « こちらは千二百円です » est ce que tu entendras. De ton côté, répondre これ est normal : le client n'a pas à se hausser au même niveau de politesse.",
         },
         {
           type: "example",
@@ -172,12 +172,12 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "あれ a une seconde vie comme interjection : « あれ？ » prononcé avec une intonation montante signifie « tiens ? », « ah bon ? » — l'objet cherché n'est pas là, la carte ne passe pas, la porte est fermée. Tu l'entendras plusieurs fois par jour, et il ne s'agit pas du démonstratif.",
+            "あれ a une seconde vie comme interjection : « あれ？ » prononcé avec une intonation montante signifie « tiens ? » ou « ah bon ? » : quand l'objet cherché n'est pas là, que la carte ne passe pas ou que la porte est fermée. Tu l'entendras plusieurs fois par jour, et il ne s'agit pas du démonstratif.",
         },
         {
           type: "tip",
           content:
-            "En konbini, écoute la structure « こちらは〜円になります ». Ce になります à la place de です est du langage commercial standardisé ; il n'est pas incorrect, mais ne l'imite pas — en tant que client, dis です.",
+            "En konbini, écoute la structure « こちらは〜円になります ». Ce になります à la place de です est du langage commercial standardisé ; il n'est pas incorrect, mais ne l'imite pas. En tant que client, dis です.",
         },
       ],
     },
@@ -248,12 +248,12 @@ export const unit11: CourseUnit = {
   ],
 
   vocabulary: [
-    { term: "これ", reading: "これ", romanization: "kore", french: "Ceci (dans ma sphère)", english: "This (near me)" },
-    { term: "それ", reading: "それ", romanization: "sore", french: "Cela (dans votre sphère)", english: "That (near you)" },
-    { term: "あれ", reading: "あれ", romanization: "are", french: "Cela là-bas (hors de nos deux sphères)", english: "That over there" },
+    { term: "これ", reading: "これ", romanization: "kore", french: "Ceci (près de moi)", english: "This (near me)" },
+    { term: "それ", reading: "それ", romanization: "sore", french: "Cela (près de toi)", english: "That (near you)" },
+    { term: "あれ", reading: "あれ", romanization: "are", french: "Cela là-bas (loin de nous deux)", english: "That over there" },
     { term: "どれ", reading: "どれ", romanization: "dore", pitch: 1, french: "Lequel ? (parmi trois ou plus)", english: "Which one?" },
     { term: "この", reading: "この", romanization: "kono", french: "Ce...-ci (+ nom obligatoire)", english: "This (+ noun)" },
-    { term: "その", reading: "その", romanization: "sono", french: "Ce...-là, près de vous (+ nom obligatoire)", english: "That (+ noun, near you)" },
+    { term: "その", reading: "その", romanization: "sono", french: "Ce...-là, près de toi (+ nom obligatoire)", english: "That (+ noun, near you)" },
     { term: "あの", reading: "あの", romanization: "ano", french: "Ce...-là-bas (+ nom obligatoire)", english: "That (+ noun, over there)" },
     { term: "どの", reading: "どの", romanization: "dono", french: "Quel... ? (+ nom obligatoire)", english: "Which (+ noun)" },
     { term: "何", reading: "なに", romanization: "nani", segments: [{ text: "何", reading: "なに" }], pitch: 1, french: "Quoi ? (se lit なん devant です)", english: "What?" },
@@ -322,7 +322,7 @@ export const unit11: CourseUnit = {
     {
       id: "unit-11-ex7",
       type: "translate",
-      question: "Traduis : « Qu'est-ce que c'est ? » — l'objet est dans tes mains.",
+      question: "Traduis : « Qu'est-ce que c'est ? » (l'objet est dans tes mains)",
       correctAnswer: "これは何ですか。",
       options: ["これは何ですか。", "それは何ですか。", "あれは何ですか。", "どれですか。"],
       optionsHint: ["objet dans ma sphère", "objet chez l'interlocuteur", "objet hors des deux sphères", "lequel est-ce ?"],

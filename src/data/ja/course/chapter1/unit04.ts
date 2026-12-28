@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit04: CourseUnit = {
   id: "unit-04",
   number: 4,
-  title: "Les sons dérivés : dakuten, yōon, sokuon et voyelles longues",
+  title: "Les sons dérivés : が, きゃ, っ et les voyelles longues",
   titleNative: "だくてん・ようおん・そくおん・ちょうおん",
   chapter: 1,
   description:
@@ -18,7 +18,7 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Les cinquante hiragana de base ne couvrent pas tous les sons du japonais : il manque les consonnes sonores. Plutôt que de créer de nouvelles formes, l'écriture japonaise ajoute deux petits traits en haut à droite du kana — le dakuten ゛. Le signe garde sa forme, seule la consonne change : elle passe de sourde à sonore. Tu n'as donc rien de nouveau à mémoriser visuellement, seulement une règle à appliquer.",
+            "Les cinquante hiragana de base ne couvrent pas tous les sons du japonais : il manque les consonnes sonores. Plutôt que de créer de nouvelles formes, l'écriture japonaise ajoute deux petits traits en haut à droite du kana, le dakuten ゛. Le signe garde sa forme, seule la consonne change : elle passe de sourde à sonore. Tu n'as donc rien de nouveau à mémoriser visuellement, seulement une règle à appliquer.",
         },
         {
           type: "example",
@@ -31,12 +31,12 @@ export const unit04: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le cercle ゜ n'existe QUE sur la ligne は. Il n'y a pas de か゜ ni de さ゜. Et ne confonds pas les deux marques à la lecture rapide : ば (ba) et ぱ (pa) ne se distinguent que par deux traits contre un cercle, dans un coin de caractère souvent minuscule à l'écran.",
+            "Le cercle ゜ n'existe que sur la ligne は. Il n'y a pas de か゜ ni de さ゜. Et ne confonds pas les deux marques à la lecture rapide : ば (ba) et ぱ (pa) ne se distinguent que par deux traits contre un cercle, dans un coin de caractère souvent minuscule à l'écran.",
         },
         {
           type: "text",
           content:
-            "Deux paires posent un problème particulier. じ et ぢ se prononcent exactement pareil (ji), ず et づ également (zu). La distinction existait en japonais ancien, elle s'est perdue. L'orthographe moderne a tranché : on écrit じ et ず par défaut, et ぢ / づ ne survivent que dans deux cas — la répétition d'une syllabe (つづく, ちぢむ) et certains composés où le mot d'origine commençait par ち ou つ (はなぢ, saignement de nez, de はな + ち).",
+            "Deux paires posent un problème particulier. じ et ぢ se prononcent exactement pareil (ji), ず et づ également (zu). La distinction existait en japonais ancien, elle s'est perdue. L'orthographe moderne a tranché. On écrit じ et ず par défaut, et ぢ / づ ne survivent que dans deux cas : la répétition d'une syllabe (つづく, ちぢむ) et certains composés où le mot d'origine commençait par ち ou つ (はなぢ, saignement de nez, de はな + ち).",
         },
         {
           type: "example",
@@ -54,7 +54,7 @@ export const unit04: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'apprends pas les kana sonores comme une nouvelle liste. Reprends ton tableau et relis chaque ligne deux fois : か き く け こ, puis が ぎ ぐ げ ご. Le geste d'écriture est identique, seuls les deux traits finaux s'ajoutent — c'est une demi-heure de travail, pas une semaine.",
+            "N'apprends pas les kana sonores comme une nouvelle liste. Reprends ton tableau et relis chaque ligne deux fois : か き く け こ, puis が ぎ ぐ げ ご. Le geste d'écriture est identique, seuls les deux traits finaux s'ajoutent. C'est une demi-heure de travail, pas une semaine.",
         },
       ],
     },
@@ -71,19 +71,19 @@ export const unit04: CourseUnit = {
           type: "example",
           native: "きゃ きゅ きょ",
           romanization: "kya kyu kyo",
-          translation: "kya — kyu — kyo",
+          translation: "kya, kyu, kyo",
           content:
             "Ce n'est pas « ki-ya » en deux temps, mais un seul temps, une seule more. Le petit kana est écrit à peu près à la moitié de la taille normale, dans le bas de la case en écriture horizontale. しゃ se lit sha (pas « si-ya »), ちゃ se lit cha, じゃ se lit ja.",
         },
         {
           type: "text",
           content:
-            "Voici le point le plus important de l'unité, et celui que les francophones ratent le plus longtemps : le petit kana ne compte PAS pour une more séparée. きょう (aujourd'hui) fait deux mores, きょ et う, exactement la même durée que きく ou ここ. Prononcé en trois temps, « ki-yo-ou », le mot devient méconnaissable — et il existe justement un autre mot, きよう, qui fait trois mores.",
+            "Voici le point le plus important de l'unité, et celui que les francophones ratent le plus longtemps : le petit kana ne compte pas pour une more séparée. きょう (aujourd'hui) fait deux mores, きょ et う, exactement la même durée que きく ou ここ. Prononcé en trois temps, « ki-yo-ou », le mot devient méconnaissable, et il existe justement un autre mot, きよう, qui fait trois mores.",
         },
         {
           type: "comparison",
           content:
-            "La paire de référence : びょういん (l'hôpital) fait quatre mores — びょ + う + い + ん. びよういん (le salon de coiffure) en fait cinq — び + よ + う + い + ん. La différence tient à la taille d'un seul caractère à l'écrit, et à un temps de plus à l'oral. Se tromper t'envoie chez le coiffeur au lieu des urgences.",
+            "La paire de référence oppose deux mots. びょういん (l'hôpital) fait quatre mores : びょ + う + い + ん. びよういん (le salon de coiffure) en fait cinq : び + よ + う + い + ん. La différence tient à la taille d'un seul caractère à l'écrit, et à un temps de plus à l'oral. Se tromper t'envoie chez le coiffeur au lieu des urgences.",
         },
         {
           type: "warning",
@@ -130,7 +130,7 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "Une nuance utile : le « silence » n'est vraiment un silence que devant une occlusive, k, t ou p. Devant une sifflante, il devient un sifflement tenu — dans ざっし (magazine), on entend un « sss » prolongé plutôt qu'un blanc. Dans les deux cas la durée est la même : une more pleine.",
+            "Une nuance utile : le « silence » n'est vraiment un silence que devant une occlusive, k, t ou p. Devant une sifflante, il devient un sifflement tenu. Dans ざっし (magazine), on entend un « sss » prolongé plutôt qu'un blanc. Dans les deux cas la durée est la même : une more pleine.",
         },
         {
           type: "comparison",
@@ -143,7 +143,7 @@ export const unit04: CourseUnit = {
           romanization: "gakkou",
           translation: "L'école",
           content:
-            "Quatre mores : が + っ + こ + う. Note que deux de ces quatre temps ne correspondent à aucun son propre — un silence et un allongement. C'est exactement ce qui rend le mot difficile à dire pour un francophone, qui aura tendance à le sortir en deux temps, « gako ».",
+            "Quatre mores : が + っ + こ + う. Note que deux de ces quatre temps ne correspondent à aucun son propre : un silence et un allongement. C'est exactement ce qui rend le mot difficile à dire pour un francophone, qui aura tendance à le sortir en deux temps, « gako ».",
         },
         {
           type: "tip",
@@ -167,7 +167,7 @@ export const unit04: CourseUnit = {
           romanization: "sensei",
           translation: "Le professeur",
           content:
-            "Quatre mores : せ + ん + せ + い. Le ん compte pour une more pleine à lui seul, et la séquence えい se réalise dans la pratique comme un « é » long — à Tokyo on entend « sensê » plutôt que « sen-sé-i ». L'accent chute après la troisième more.",
+            "Quatre mores : せ + ん + せ + い. Le ん compte pour une more pleine à lui seul, et la séquence えい se réalise dans la pratique comme un « é » long : à Tokyo on entend « sensê » plutôt que « sen-sé-i ». L'accent chute après la troisième more.",
         },
         {
           type: "comparison",
@@ -177,7 +177,7 @@ export const unit04: CourseUnit = {
         {
           type: "text",
           content:
-            "L'orthographe des voyelles longues suit deux conventions qu'il faut connaître. Le « o » long s'écrit presque toujours おう : きょう, とうきょう, がっこう. Une petite liste fermée d'exceptions historiques s'écrit おお : おおきい (grand), おおい (nombreux), とおい (loin), おおさか (Osaka). Le « e » long s'écrit えい dans l'immense majorité des cas — せんせい, えいが (le film) — et ええ ne sert que dans de rares mots comme おねえさん (la grande sœur).",
+            "L'orthographe des voyelles longues suit deux conventions qu'il faut connaître. Le « o » long s'écrit presque toujours おう : きょう, とうきょう, がっこう. Une petite liste fermée d'exceptions historiques s'écrit おお : おおきい (grand), おおい (nombreux), とおい (loin), おおさか (Osaka). Le « e » long s'écrit えい dans l'immense majorité des cas, comme せんせい ou えいが (le film), et ええ ne sert que dans de rares mots comme おねえさん (la grande sœur).",
         },
         {
           type: "warning",
@@ -230,7 +230,7 @@ export const unit04: CourseUnit = {
   keyPoints: [
     "Le dakuten ゛ sonorise la consonne : か→が, さ→ざ, た→だ, は→ば. Le handakuten ゜ n'existe que sur la ligne は et donne ぱ ぴ ぷ ぺ ぽ.",
     "じ et ぢ se prononcent pareil, ず et づ aussi : écris じ et ず par défaut, ぢ et づ ne servent que dans quelques mots comme つづく.",
-    "Le petit ゃ ゅ ょ ne compte pas pour une more : きょう fait deux mores, きよう en fait trois — et ce sont deux mots différents.",
+    "Le petit ゃ ゅ ょ ne compte pas pour une more : きょう fait deux mores, きよう en fait trois, et ce sont deux mots différents.",
     "Le っ n'est pas un son mais une more de silence qui redouble la consonne suivante : きて (viens) et きって (le timbre).",
     "Une voyelle longue vaut deux mores et change le mot : おじさん (l'oncle) contre おじいさん (le grand-père). Le « o » long s'écrit おう, sauf une courte liste d'exceptions en おお.",
   ],

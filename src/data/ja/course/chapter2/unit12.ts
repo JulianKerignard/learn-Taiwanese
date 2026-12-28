@@ -18,7 +18,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français dit « il y a » pour tout : il y a une table, il y a un chat, il y a quelqu'un. Le japonais, lui, tranche. あります couvre les objets, les bâtiments, les plantes, les événements et les notions abstraites. います couvre les personnes et les animaux, c'est-à-dire tout ce qui se déplace de sa propre volonté. Le choix n'est pas une nuance de style : c'est l'un des tout premiers réflexes qu'un Japonais repère chez un étranger.",
+            "Le français dit « il y a » pour tout : il y a une table, il y a un chat, il y a quelqu'un. Le japonais, lui, tranche. あります couvre les objets, les bâtiments, les plantes, les événements et les notions abstraites. います couvre les personnes et les animaux, c'est-à-dire tout ce qui se déplace de sa propre volonté. C'est l'un des tout premiers réflexes qu'un Japonais repère chez un étranger.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit12: CourseUnit = {
           romanization: "deguchi no tonari ni toire ga arimasu.",
           translation: "Il y a des toilettes à côté de la sortie.",
           content:
-            "Des toilettes ne se déplacent pas seules : あります. Observe surtout l'ordre des blocs — le lieu d'abord, la chose ensuite, le verbe tout à la fin. Le japonais va du cadre vers le détail, exactement à l'inverse du français qui annonce la chose puis la situe.",
+            "Des toilettes ne se déplacent pas seules : あります. Observe surtout l'ordre des blocs : le lieu d'abord, la chose ensuite, le verbe tout à la fin. Le japonais va du cadre vers le détail, exactement à l'inverse du français qui annonce la chose puis la situe.",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Le squelette est fixe : [lieu] に [chose] が あります / います. に étiquette le lieu, が désigne ce dont on affirme l'existence, le verbe ferme la phrase. Comme toutes les particules japonaises, に et が se placent APRÈS le mot qu'elles marquent. C'est l'inverse mécanique de « à », « dans », « sur », qui précèdent en français.",
+            "Le squelette est fixe : [lieu] に [chose] が あります / います. に étiquette le lieu, が désigne ce dont on affirme l'existence, le verbe ferme la phrase. Comme toutes les particules japonaises, に et が se placent **après** le mot qu'elles marquent. C'est l'inverse mécanique de « à », « dans », « sur », qui précèdent en français.",
         },
         {
           type: "example",
@@ -128,7 +128,7 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "なか mérite une attention particulière. Il traduit « dans » quand le contenant est délimité ou fermé : 駅の 中 (dans la gare), かばんの 中 (dans le sac). Pour un lieu envisagé simplement comme une destination, に suffit — 駅に います signifie « je suis à la gare ». Ajouter 中 insiste sur l'intérieur par opposition à l'extérieur.",
+            "なか mérite une attention particulière. Il traduit « dans » quand le contenant est délimité ou fermé : 駅の 中 (dans la gare), かばんの 中 (dans le sac). Pour un lieu envisagé simplement comme une destination, に suffit : 駅に います signifie « je suis à la gare ». Ajouter 中 insiste sur l'intérieur par opposition à l'extérieur.",
         },
         {
           type: "warning",
@@ -141,7 +141,7 @@ export const unit12: CourseUnit = {
           romanization: "neko wa teeburu no shita ni imasu.",
           translation: "Le chat est sous la table.",
           content:
-            "テーブル est un emprunt, d'où le katakana. Le chat est le thème — on parle de lui — donc は, et sa position est l'information neuve. Et parce que c'est un animal : います, jamais あります.",
+            "テーブル est un emprunt, d'où le katakana. Le chat est le thème (on parle de lui) : donc は, et sa position est l'information neuve. Et parce que c'est un animal : います, jamais あります.",
         },
         {
           type: "tip",
@@ -183,7 +183,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Version polie : こちら, そちら, あちら, どちら. Le personnel des gares, des hôtels et des grands magasins n'emploie pratiquement qu'elle — こちらです (c'est par ici), どちらですか. Tu l'entendras plus souvent que ここ, apprends au moins à la reconnaître.",
+            "Version polie : こちら, そちら, あちら, どちら. Le personnel des gares, des hôtels et des grands magasins n'emploie pratiquement qu'elle : こちらです (c'est par ici), どちらですか. Tu l'entendras plus souvent que ここ, apprends au moins à la reconnaître.",
         },
         {
           type: "text",
@@ -238,7 +238,7 @@ export const unit12: CourseUnit = {
         native: "そうですね。じゃ、こちらへ どうぞ。",
         romanization: "sou desu ne. ja, kochira e douzo.",
         french: "En effet. Par ici, je vous en prie.",
-        note: "こちら est la version polie de ここ, omniprésente chez le personnel japonais. La particule へ se prononce « e », jamais « he ».",
+        note: "こちら est la version polie de ここ, celle que le personnel emploie partout. La particule へ se prononce « e », jamais « he ».",
       },
     ],
   },
@@ -248,7 +248,7 @@ export const unit12: CourseUnit = {
     "La structure de base est [lieu] に [chose] が あります : に étiquette l'endroit, が désigne la chose dont on affirme l'existence, le verbe ferme la phrase.",
     "うえ, した, なか, そと, まえ, うしろ, となり, ちかく sont des noms, pas des prépositions : on les accroche au repère avec の, puis on ajoute に (駅の 前に).",
     "ここ / そこ / あそこ / どこ reprennent le découpage de これ / それ / あれ / どれ : chez moi, chez toi, loin des deux, inconnu.",
-    "Négation sur le verbe : ありません, いません — et が cède presque toujours la place à は dans une phrase négative.",
+    "Négation sur le verbe : ありません, いません. が cède presque toujours la place à は dans une phrase négative.",
   ],
 
   vocabulary: [
@@ -263,7 +263,7 @@ export const unit12: CourseUnit = {
     { term: "となり", reading: "となり", romanization: "tonari", french: "À côté (contigu, mitoyen)", english: "Next to, adjacent" },
     { term: "近く", reading: "ちかく", romanization: "chikaku", segments: [{ text: "近", reading: "ちか" }, { text: "く" }], french: "Les environs, près de", english: "Nearby, vicinity" },
     { term: "ここ", reading: "ここ", romanization: "koko", pitch: 0, french: "Ici (près de moi)", english: "Here" },
-    { term: "そこ", reading: "そこ", romanization: "soko", french: "Là (près de vous)", english: "There, by you" },
+    { term: "そこ", reading: "そこ", romanization: "soko", french: "Là (près de toi)", english: "There, by you" },
     { term: "あそこ", reading: "あそこ", romanization: "asoko", french: "Là-bas (loin de nous deux)", english: "Over there" },
     { term: "どこ", reading: "どこ", romanization: "doko", pitch: 1, french: "Où", english: "Where" },
     { term: "ねこ", reading: "ねこ", romanization: "neko", pitch: 1, french: "Le chat", english: "Cat" },

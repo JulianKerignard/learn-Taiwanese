@@ -484,6 +484,14 @@ for (const meta of allUnitMetas) {
   }
 }
 
+// Two units under one title cannot be told apart in the table of contents.
+const unitTitles = new Map();
+for (const { id, title } of allUnits) {
+  const key = title.trim().toLowerCase();
+  if (unitTitles.has(key)) err("meta", `${id} et ${unitTitles.get(key)} portent le même titre : « ${title} »`);
+  else unitTitles.set(key, id);
+}
+
 if (JSON.stringify(metaChapters) !== JSON.stringify(chapters)) {
   err("meta", "les chapitres de meta.ts divergent de ceux de index.ts");
 }

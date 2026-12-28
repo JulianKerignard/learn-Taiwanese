@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit35: CourseUnit = {
   id: "unit-35",
   number: 35,
-  title: "Lecture guidée 1 : textes du quotidien",
+  title: "Lire un message, une annonce, un courriel",
   titleNative: "閱讀練習一：日常文本",
   chapter: 4,
   description:
-    "Lecture guidée de textes authentiques simplifiés : messages LINE, annonces de colocation, posts Instagram et emails professionnels.",
+    "Quatre textes du quotidien, simplifiés et commentés : un message LINE, une annonce de colocation, un post Instagram et un courriel professionnel.",
   icon: "讀",
 
   sections: [
@@ -81,7 +81,7 @@ export const unit35: CourseUnit = {
           romanization:
             "jīntiān hé péngyǒu yìqǐ qù le Dànshuǐ! tiānqì hěn hǎo, wǒmen xiān chī le āgěi, ránhòu qù le Yúrén Mǎtóu kàn xīyáng. chāo piàoliang de! #Dànshuǐ #Táiwān shēnghuó #hǎo kāixīn",
           translation:
-            "Aujourd'hui je suis allé à Tamsui avec des amis ! Il faisait beau, on a d'abord mangé du agei, puis on est allés au Fisherman's Wharf voir le coucher de soleil. Trop beau ! 🌅 #Tamsui #VieATaiwan #TropContent",
+            "Aujourd'hui je suis allé à Tamsui avec des amis ! Il faisait beau, on a d'abord mangé de l'agei, puis on est allés au Fisherman's Wharf voir le coucher de soleil. Trop beau ! 🌅 #Tamsui #VieATaiwan #TropContent",
           content:
             "先...然後 (d'abord... ensuite) structure la chronologie. 超 = super/trop (langage familier très courant). 阿給 (āgěi) est une spécialité de Tamsui : du tofu farci de nouilles de verre.",
         },
@@ -93,7 +93,7 @@ export const unit35: CourseUnit = {
       ],
     },
     {
-      title: "Email d'absence au travail",
+      title: "Courriel d'absence au travail",
       type: "practice",
       content: [
         {
@@ -255,10 +255,10 @@ export const unit35: CourseUnit = {
     {
       id: "unit-35-ex6",
       type: "comprehension",
-      question: "Dans le post Instagram, qu'ont-ils fait EN PREMIER à Tamsui ?",
-      correctAnswer: "Ils ont mangé du agei (先吃了阿給)",
+      question: "Dans le post Instagram, qu'ont-ils fait en premier à Tamsui ?",
+      correctAnswer: "Ils ont mangé de l'agei (先吃了阿給)",
       options: [
-        "Ils ont mangé du agei (先吃了阿給)",
+        "Ils ont mangé de l'agei (先吃了阿給)",
         "Ils ont regardé le coucher de soleil",
         "Ils sont allés au Fisherman's Wharf",
         "Ils ont pris des photos",
@@ -269,9 +269,9 @@ export const unit35: CourseUnit = {
       type: "comprehension",
       question:
         "Dans le post Instagram, que signifie 超漂亮的 ?",
-      correctAnswer: "Trop beau / super beau (超 = super, langage familier)",
+      correctAnswer: "Trop beau, super beau (超 = super, langage familier)",
       options: [
-        "Trop beau / super beau (超 = super, langage familier)",
+        "Trop beau, super beau (超 = super, langage familier)",
         "Pas très joli",
         "Un peu beau",
         "Extrêmement laid",

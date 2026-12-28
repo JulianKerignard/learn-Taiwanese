@@ -7,7 +7,7 @@ export const unit72: CourseUnit = {
   titleNative: "結果補語",
   chapter: 3,
   description:
-    "Découvre les compléments de résultat : comment le chinois exprime non seulement l'action, mais son résultat. 看到 (voir → apercevoir), 聽懂 (écouter → comprendre), 找到 (chercher → trouver). Puis les formes potentielles V得/V不 pour dire si on PEUT obtenir le résultat.",
+    "En chinois, un verbe dit l'action, et un second mot son résultat : 看到 (voir → apercevoir), 聽懂 (écouter → comprendre), 找到 (chercher → trouver). Puis V得/V不, pour dire si on peut y arriver.",
   icon: "完",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit72: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, un verbe seul ne dit pas si l'action a réussi. 看 signifie « regarder », mais pas « avoir vu ». Pour exprimer le résultat de l'action, on ajoute un complément de résultat directement après le verbe. C'est un concept fondamental qui n'existe pas en français.",
+            "En chinois, un verbe seul ne dit pas si l'action a réussi. 看 signifie « regarder », mais pas « avoir vu ». Pour exprimer le résultat de l'action, on ajoute un complément de résultat directement après le verbe. Le français n'a pas d'équivalent.",
         },
         {
           type: "example",
@@ -50,7 +50,7 @@ export const unit72: CourseUnit = {
           romanization: "zhǎo dào",
           translation: "trouver (chercher + atteindre)",
           content:
-            "找 (chercher) + 到 (atteindre) = avoir trouvé. En chinois, « chercher » et « trouver » sont deux mots différents — 找 vs 找到.",
+            "找 (chercher) + 到 (atteindre) = avoir trouvé. En chinois, « chercher » et « trouver » sont deux mots différents : 找 vs 找到.",
         },
         {
           type: "example",
@@ -71,7 +71,7 @@ export const unit72: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le complément de résultat dit SI l'action a réussi, pas juste qu'elle a eu lieu. 我找了 = j'ai cherché (peut-être sans succès). 我找到了 = j'ai trouvé (succès confirmé).",
+            "Le complément de résultat dit si l'action a réussi, pas juste qu'elle a eu lieu. 我找了 = j'ai cherché (peut-être sans succès). 我找到了 = j'ai trouvé (succès confirmé).",
         },
       ],
     },
@@ -82,7 +82,7 @@ export const unit72: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour exprimer si on PEUT ou NE PEUT PAS obtenir le résultat d'une action, on insère 得 (peut) ou 不 (ne peut pas) entre le verbe et le complément. C'est DIFFÉRENT de 可以/能 — ici on parle de la capacité intrinsèque liée au résultat, pas de la permission.",
+            "Pour exprimer si on peut ou ne peut pas obtenir le résultat d'une action, on insère 得 (peut) ou 不 (ne peut pas) entre le verbe et le complément. C'est différent de 可以/能 : ici on parle de la capacité intrinsèque liée au résultat, pas de la permission.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit72: CourseUnit = {
           romanization: "tīng de dǒng vs tīng bù dǒng",
           translation: "peut comprendre vs ne peut pas comprendre",
           content:
-            "聽得懂 = on peut comprendre (la langue, le dialecte). 聽不懂 = on ne comprend pas. Phrase de survie à Taïwan !",
+            "聽得懂 = on peut comprendre (la langue, le dialecte). 聽不懂 = on ne comprend pas. Phrase très utile à Taïwan.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit72: CourseUnit = {
         {
           type: "tip",
           content:
-            "La forme négative V不 est BEAUCOUP plus courante que la forme positive V得 dans la conversation quotidienne. On dit plus souvent « je ne comprends pas » (聽不懂) que « je comprends » (聽得懂).",
+            "La forme négative V不 est beaucoup plus courante que la forme positive V得 dans la conversation quotidienne. On dit plus souvent « je ne comprends pas » (聽不懂) que « je comprends » (聽得懂).",
         },
       ],
     },
@@ -135,7 +135,7 @@ export const unit72: CourseUnit = {
           romanization: "bù hǎo yìsi, wǒ tīng bù dǒng, kěyǐ shuō màn yìdiǎn ma?",
           translation: "Excusez-moi, je ne comprends pas, pouvez-vous parler plus lentement ?",
           content:
-            "Au restaurant ou dans un magasin, 聽不懂 est ton meilleur ami. Les Taïwanais parleront alors plus lentement ou utiliseront des gestes.",
+            "Au restaurant ou dans un magasin, dis 聽不懂. Les Taïwanais parleront alors plus lentement ou utiliseront des gestes.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit72: CourseUnit = {
           romanization: "wǒ zhǎo bú dào gōngchē zhàn.",
           translation: "Je ne trouve pas l'arrêt de bus.",
           content:
-            "找不到 — quand tu cherches quelque chose sans succès. Très utile pour demander de l'aide dans la rue.",
+            "找不到 : quand tu cherches quelque chose sans succès. Très utile pour demander de l'aide dans la rue.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit72: CourseUnit = {
           romanization: "nà ge yǎnchànghuì de piào mǎi bú dào le.",
           translation: "Les billets de ce concert, on ne peut plus les acheter.",
           content:
-            "買不到 — quand un produit est en rupture de stock ou sold out. Fréquent pour les concerts et spectacles populaires à Taïwan.",
+            "買不到 : quand un produit est en rupture de stock. Fréquent pour les concerts et spectacles populaires à Taïwan.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit72: CourseUnit = {
           romanization: "nǐ kàn de dào nà ge zhāopái ma?",
           translation: "Tu arrives à voir cette enseigne ?",
           content:
-            "看得到 en question — pour demander si quelqu'un peut voir quelque chose au loin.",
+            "看得到 en question, pour demander si quelqu'un peut voir quelque chose au loin.",
         },
         {
           type: "example",
@@ -216,10 +216,10 @@ export const unit72: CourseUnit = {
   },
 
   keyPoints: [
-    "Le complément de résultat (V+R) indique si l'action a atteint son résultat : 找到 = chercher et trouver, 找 seul = juste chercher",
-    "La forme potentielle V得R / V不R exprime si le résultat est possible ou non : 看得到 (peut voir) vs 看不到 (ne peut pas voir)",
-    "V得/V不 est différent de 能/可以 — il porte sur la possibilité du résultat, pas sur la permission",
-    "聽不懂 et 看不懂 sont les phrases de survie les plus utiles pour un débutant à Taïwan",
+    "Le complément de résultat (V+R) indique si l'action a atteint son résultat : 找到 = chercher et trouver, 找 seul = juste chercher.",
+    "La forme potentielle V得R / V不R exprime si le résultat est possible ou non : 看得到 (peut voir) vs 看不到 (ne peut pas voir).",
+    "V得/V不 est différent de 能/可以 : il porte sur la possibilité du résultat, pas sur la permission.",
+    "聽不懂 et 看不懂 sont les deux phrases les plus utiles à un débutant à Taïwan.",
   ],
 
   vocabulary: [
@@ -520,12 +520,12 @@ export const unit72: CourseUnit = {
     {
       id: "unit-72-ex7",
       type: "fill-blank",
-      question: "中文你學___了嗎？(Tu as appris/maîtrises le chinois ?)",
+      question: "中文你學___了嗎？(As-tu réussi à apprendre le chinois ?)",
       correctAnswer: "會",
       options: ["會", "完", "到", "好"],
       optionsHint: ["huì", "wán", "dào", "hǎo"],
       optionsReading: ["ㄏㄨㄟˋ", "ㄨㄢˊ", "ㄉㄠˋ", "ㄏㄠˇ"],
-      hint: "Le résultat est la maîtrise, savoir faire.",
+      hint: "Le résultat : on sait le faire.",
     },
     {
       id: "unit-72-ex8",

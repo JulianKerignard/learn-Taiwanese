@@ -7,7 +7,7 @@ export const unit46: CourseUnit = {
   titleNative: "日期與約會",
   chapter: 2,
   description:
-    "Exprimer les dates, les jours de la semaine et prendre des rendez-vous. Apprendre à utiliser 幾月幾號, 星期幾 et les expressions de temps comme 早上, 下午, 晚上.",
+    "Donner une date, un jour, et prendre rendez-vous, avec 幾月幾號, 星期幾 et les moments de la journée : 早上, 下午, 晚上.",
   icon: "日",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit46: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, les dates suivent un ordre logique du plus grand au plus petit : année → mois → jour. C'est l'inverse du français. Pour dire une date, on utilise 年 (nián, année), 月 (yuè, mois) et 號 (hào, jour du mois — à l'oral) ou 日 (rì, jour — à l'écrit). Les mois sont simplement numérotés : janvier = 一月, février = 二月, etc.",
+            "En chinois, les dates suivent un ordre logique du plus grand au plus petit : année → mois → jour. C'est l'inverse du français. Pour dire une date, on utilise 年 (nián, année), 月 (yuè, mois) et 號 (hào, jour du mois : à l'oral) ou 日 (rì, jour : à l'écrit). Les mois sont simplement numérotés : janvier = 一月, février = 二月, etc.",
         },
         {
           type: "example",
@@ -66,7 +66,7 @@ export const unit46: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, le temps se place AVANT le verbe, jamais après. C'est une règle fondamentale. En français, on dit « je pars demain ». En chinois, c'est « je demain pars » : 我明天走. L'ordre est : sujet + temps + verbe. Les trois moments de la journée les plus utiles sont 早上 (matin), 下午 (après-midi) et 晚上 (soir).",
+            "En chinois, le temps se place **avant** le verbe, jamais après. En français, on dit « je pars demain ». En chinois, c'est « je demain pars » : 我明天走. L'ordre est : sujet + temps + verbe. Les trois moments de la journée les plus utiles sont 早上 (matin), 下午 (après-midi) et 晚上 (soir).",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit46: CourseUnit = {
           romanization: "nǐ míngtiān zǎoshang yǒu méiyǒu kòng?",
           translation: "Tu es libre demain matin ?",
           content:
-            "有空 (yǒu kòng) = avoir du temps libre, être disponible. 有沒有空 = est-ce que tu es libre. C'est LA question pour proposer un rendez-vous à Taïwan. On peut aussi dire 你有時間嗎？ (tu as le temps ?) mais 有沒有空 est plus naturel.",
+            "有空 (yǒu kòng) = avoir du temps libre, être disponible. 有沒有空 = est-ce que tu es libre. C'est la question pour proposer un rendez-vous à Taïwan. On peut aussi dire 你有時間嗎？ (tu as le temps ?) mais 有沒有空 est plus naturel.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit46: CourseUnit = {
         {
           type: "comparison",
           content:
-            "已經 vs 還沒 — deux opposés indispensables : 我已經吃了 (j'ai déjà mangé) vs 我還沒吃 (je n'ai pas encore mangé). 他已經來了 (il est déjà arrivé) vs 他還沒來 (il n'est pas encore arrivé). Attention : 已經 s'utilise avec 了, et 還沒 s'utilise SANS 了.",
+            "已經 vs 還沒, deux opposés : 我已經吃了 (j'ai déjà mangé) vs 我還沒吃 (je n'ai pas encore mangé). 他已經來了 (il est déjà arrivé) vs 他還沒來 (il n'est pas encore arrivé). Attention : 已經 s'utilise avec 了, et 還沒 s'utilise sans 了.",
         },
         {
           type: "tip",
@@ -127,7 +127,7 @@ export const unit46: CourseUnit = {
           romanization: "bù hǎo yìsi, wǒ huì wǎn yìdiǎn dào.",
           translation: "Désolé, j'arriverai un peu en retard.",
           content:
-            "不好意思 (bù hǎo yìsi) est l'expression de politesse la plus courante à Taïwan — plus fréquente que 對不起 (duìbùqǐ). Elle signifie « je suis gêné / désolé » et s'utilise pour les petits retards, les dérangements, les demandes polies.",
+            "不好意思 (bù hǎo yìsi) est l'expression de politesse la plus courante à Taïwan, plus fréquente que 對不起 (duìbùqǐ). Elle signifie « je suis gêné / désolé » et s'utilise pour les petits retards, les dérangements, les demandes polies.",
         },
         {
           type: "example",
@@ -135,17 +135,17 @@ export const unit46: CourseUnit = {
           romanization: "jīntiān wǎnshàng yào bú yào yìqǐ chīfàn?",
           translation: "Ce soir, on mange ensemble ?",
           content:
-            "要不要 (yào bú yào) = tu veux ou tu veux pas — c'est la façon la plus courante de proposer quelque chose à Taïwan. 一起 (yìqǐ) = ensemble. Manger ensemble (吃飯) est l'activité sociale numéro un à Taïwan — plus que boire un verre.",
+            "要不要 (yào bú yào) = tu veux ou tu veux pas : c'est la façon la plus courante de proposer quelque chose à Taïwan. 一起 (yìqǐ) = ensemble. À Taïwan, on se retrouve pour manger (吃飯) plus que pour boire un verre.",
         },
         {
           type: "text",
           content:
-            "Les Taïwanais adorent planifier des sorties autour de la nourriture. « On se retrouve pour manger » est l'invitation la plus courante. Les repas sont des moments de partage importants, souvent en groupe. Si un Taïwanais t'invite à manger, c'est un signe d'amitié sincère — accepte !",
+            "Les Taïwanais adorent planifier des sorties autour de la nourriture. « On se retrouve pour manger » est l'invitation la plus courante. Les repas sont des moments de partage importants, souvent en groupe. Si un Taïwanais t'invite à manger, c'est un signe d'amitié sincère : accepte.",
         },
         {
           type: "tip",
           content:
-            "Quand un Taïwanais dit 改天再約 (gǎitiān zài yuē, « on se voit une autre fois »), c'est parfois une politesse qui ne mène pas toujours à un vrai rendez-vous — un peu comme le « on se fait un truc bientôt » français. Si tu veux vraiment te voir, propose une date précise : 那我們約禮拜六？",
+            "Quand un Taïwanais dit 改天再約 (gǎitiān zài yuē, « on se voit une autre fois »), c'est parfois une politesse qui ne mène pas toujours à un vrai rendez-vous, un peu comme le « on se fait un truc bientôt » français. Si tu veux vraiment te voir, propose une date précise : 那我們約禮拜六？",
         },
       ],
     },
@@ -224,10 +224,10 @@ export const unit46: CourseUnit = {
   },
 
   keyPoints: [
-    "幾月幾號 pour demander la date — les mois sont numérotés (一月 à 十二月), les jours utilisent 號 à l'oral",
-    "星期幾 pour les jours de la semaine — numérotés de 星期一 (lundi) à 星期六 (samedi), exception : 星期天 (dimanche)",
-    "Expressions de temps 早上/下午/晚上 — le temps se place AVANT le verbe en chinois",
-    "已經 (déjà) et 還沒 (pas encore) — deux opposés essentiels pour parler du temps",
+    "幾月幾號 pour demander la date : les mois sont numérotés (一月 à 十二月), les jours utilisent 號 à l'oral.",
+    "星期幾 pour les jours de la semaine, numérotés de 星期一 (lundi) à 星期六 (samedi). Exception : 星期天 (dimanche).",
+    "Expressions de temps 早上/下午/晚上 : le temps se place **avant** le verbe en chinois.",
+    "已經 (déjà) et 還沒 (pas encore) : deux opposés pour parler du temps.",
   ],
 
   vocabulary: [
@@ -271,7 +271,7 @@ export const unit46: CourseUnit = {
       term: "星期",
       romanization: "xīngqī",
       reading: "ㄒㄧㄥ ㄑㄧ",
-      french: "Semaine / Jour de la semaine",
+      french: "Semaine, jour de la semaine",
       english: "Week / Day of the week",
       example: {
         sentence: "這個星期你忙嗎？",
@@ -319,7 +319,7 @@ export const unit46: CourseUnit = {
       term: "約",
       romanization: "yuē",
       reading: "ㄩㄝ",
-      french: "Prendre rendez-vous / Inviter",
+      french: "Prendre rendez-vous, inviter",
       english: "To make an appointment / To invite",
       example: {
         sentence: "我們約明天見面。",
@@ -331,7 +331,7 @@ export const unit46: CourseUnit = {
       term: "時間",
       romanization: "shíjiān",
       reading: "ㄕˊ ㄐㄧㄢ",
-      french: "Temps / Heure",
+      french: "Temps, heure",
       english: "Time",
       example: {
         sentence: "你有時間嗎？",
@@ -467,9 +467,9 @@ export const unit46: CourseUnit = {
       question:
         "Quel est l'ordre correct des éléments de temps dans une phrase chinoise ?",
       correctAnswer:
-        "Du plus général au plus précis : jour → moment de la journée → heure, et toujours AVANT le verbe",
+        "Du plus général au plus précis : jour → moment de la journée → heure, et toujours avant le verbe",
       options: [
-        "Du plus général au plus précis : jour → moment de la journée → heure, et toujours AVANT le verbe",
+        "Du plus général au plus précis : jour → moment de la journée → heure, et toujours avant le verbe",
         "Du plus précis au plus général : heure → moment → jour, après le verbe",
         "L'ordre n'a pas d'importance en chinois",
         "Le temps se place toujours en fin de phrase",
@@ -508,9 +508,9 @@ export const unit46: CourseUnit = {
       question:
         "Que signifie 改天再約 dans une conversation entre Taïwanais ?",
       correctAnswer:
-        "C'est une politesse qui signifie « on se voit une autre fois » — mais ce n'est pas toujours un vrai engagement",
+        "C'est une politesse qui signifie « on se voit une autre fois », mais ce n'est pas toujours un vrai engagement",
       options: [
-        "C'est une politesse qui signifie « on se voit une autre fois » — mais ce n'est pas toujours un vrai engagement",
+        "C'est une politesse qui signifie « on se voit une autre fois », mais ce n'est pas toujours un vrai engagement",
         "C'est un refus catégorique de se revoir",
         "C'est une promesse ferme de se voir la semaine prochaine",
         "C'est une expression qui signifie « au revoir pour toujours »",

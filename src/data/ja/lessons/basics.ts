@@ -6,7 +6,7 @@ export const basics: Lesson = {
   title: "Les bases",
   titleNative: "きほんのことば",
   description:
-    "La boîte à outils minimale : dire qu'on n'a pas compris, demander de répéter, exprimer un goût, poser une question. Une quinzaine de mots qui débloquent tout le reste.",
+    "Le minimum pour se faire comprendre : dire qu'on n'a pas compris, demander de répéter, exprimer un goût, poser une question. Une quinzaine de mots qui servent dans toutes les situations.",
   icon: "基",
   category: "basics",
   order: 1,
@@ -341,7 +341,7 @@ export const basics: Lesson = {
       french: "Encore une fois, s'il vous plaît.",
       english: "One more time, please.",
       context:
-        "La phrase la plus rentable de tout le japonais débutant. Personne ne s'en offusque jamais.",
+        "La phrase la plus utile quand on débute. Personne ne s'en offusque.",
     },
     {
       native: "もっとゆっくりお願いします。",
@@ -472,10 +472,10 @@ export const basics: Lesson = {
 
   culturalNotes: [
     "Le japonais n'a pas un registre poli et un registre familier, il en a plusieurs, et le choix se fait sur la relation, pas sur l'humeur. En voyage, la forme en です／ます suffit partout : elle est neutre-polie, jamais froide, jamais familière. Tu l'entendras chez le commerçant comme au guichet de la gare, et personne ne trouvera étrange qu'un étranger l'utilise avec tout le monde.",
-    "僕 et 私 désignent tous deux la première personne, mais ils ne se valent pas socialement. 私 (わたし) est neutre et fonctionne pour tout le monde, dans tous les contextes. 僕 est masculin et détendu : parfait entre amis, à éviter dans un entretien ou face à un fonctionnaire. Le japonais permet surtout de ne pas se désigner du tout — dans une conversation réelle, le pronom disparaît dès que le contexte est clair.",
+    "僕 et 私 désignent tous deux la première personne, mais ils ne se valent pas socialement. 私 (わたし) est neutre et fonctionne pour tout le monde, dans tous les contextes. 僕 est masculin et détendu : à sa place entre amis, à éviter dans un entretien ou face à un fonctionnaire. Le japonais permet surtout de ne pas se désigner du tout. Dans une conversation réelle, le pronom disparaît dès que le contexte est clair.",
     "Un silence n'est pas un malaise. Les conversations japonaises tolèrent des pauses qui paraîtraient interminables en France, et combler ce vide en parlant plus fort ou plus vite est contre-productif. Si ton interlocuteur se tait après ta question, il réfléchit, ou il cherche comment te répondre simplement. Laisse venir.",
     "Le rōmaji est une béquille de première semaine. Il permet de prononcer avant de savoir lire, mais il installe des réflexes français tenaces : on lit « u » comme un « ou » arrondi, « e » comme un « è », et on perd la notion de more. Dès que les kana sont acquis, coupe le rōmaji dans les réglages de l'application et n'y reviens plus.",
-    "すみません n'est pas seulement « pardon ». C'est le mot-outil universel : il attire l'attention d'un serveur, s'excuse d'un pied écrasé, remercie d'un service rendu et ouvre une demande de renseignement. ごめんなさい, lui, est une vraie excuse pour une vraie faute — et ne s'emploie pas pour appeler quelqu'un.",
+    "すみません dit bien d'autres choses que « pardon » : il attire l'attention d'un serveur, s'excuse d'un pied écrasé, remercie d'un service rendu et ouvre une demande de renseignement. ごめんなさい, lui, est une vraie excuse pour une vraie faute, et ne s'emploie pas pour appeler quelqu'un.",
   ],
 
   quiz: [

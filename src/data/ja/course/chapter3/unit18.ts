@@ -18,7 +18,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois mots couvrent l'essentiel des déplacements urbains. 電車 (でんしゃ) désigne le train, celui qui circule en surface ou sur viaduc : c'est le mode par défaut dans toutes les grandes villes. 地下鉄 (ちかてつ) est le métro, littéralement « le fer sous terre ». バス complète le maillage là où le rail ne va pas — à Kyoto, ville sans métro dense, le bus est même le moyen principal. Ces trois mots ne sont pas interchangeables : dire バス pour un train fera répéter la question.",
+            "Trois mots couvrent l'essentiel des déplacements urbains. 電車 (でんしゃ) désigne le train, celui qui circule en surface ou sur viaduc : c'est le mode par défaut dans toutes les grandes villes. 地下鉄 (ちかてつ) est le métro, littéralement « le fer sous terre ». バス complète le maillage là où le rail ne va pas : à Kyoto, ville sans métro dense, le bus est même le moyen principal. Ces trois mots ne sont pas interchangeables : dire バス pour un train fera répéter la question.",
         },
         {
           type: "example",
@@ -31,12 +31,12 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "La vraie difficulté n'est pas le vocabulaire, c'est la structure du réseau. Trois familles d'opérateurs coexistent : JR (l'ancien réseau national), les 私鉄 (compagnies privées : Tokyu, Keio, Hankyu, Kintetsu…) et le métro municipal. Chacune vend ses propres titres de transport et possède ses propres portillons. Deux lignes peuvent porter le nom de la même station tout en étant, physiquement, deux bâtiments séparés à cinq minutes de marche.",
+            "La difficulté tient à la structure du réseau plus qu'au vocabulaire. Trois familles d'opérateurs coexistent : JR (l'ancien réseau national), les 私鉄 (compagnies privées : Tokyu, Keio, Hankyu, Kintetsu…) et le métro municipal. Chacune vend ses propres titres de transport et possède ses propres portillons. Deux lignes peuvent porter le nom de la même station tout en étant, physiquement, deux bâtiments séparés à cinq minutes de marche.",
         },
         {
           type: "warning",
           content:
-            "Le réflexe francophone est de raisonner comme à Paris : un ticket, un réseau, des correspondances gratuites. Au Japon, passer d'une ligne JR à une ligne de métro veut dire sortir par un 改札 (portillon), en franchir un autre, et payer un second trajet. Ce n'est pas une erreur de ta part : c'est le fonctionnement normal, et il faut le budgéter.",
+            "Le réflexe francophone est de raisonner comme à Paris : un ticket, un réseau, des correspondances gratuites. Au Japon, passer d'une ligne JR à une ligne de métro veut dire sortir par un 改札 (portillon), en franchir un autre, et payer un second trajet. C'est le fonctionnement normal, et il faut le budgéter.",
         },
         {
           type: "tip",
@@ -57,7 +57,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "La structure de base tient en trois éléments : [lieu] へ 行きます. La destination vient en premier, la particule へ la marque comme direction, et le verbe ferme la phrase — le japonais place toujours le verbe à la fin. Aucune préposition avant le lieu, aucun article : le mot nu, puis la particule qui dit son rôle.",
+            "La structure de base tient en trois éléments : [lieu] へ 行きます. La destination vient en premier, la particule へ la marque comme direction, et le verbe ferme la phrase : le japonais place toujours le verbe à la fin. Aucune préposition avant le lieu, aucun article : le mot nu, puis la particule qui dit son rôle.",
         },
         {
           type: "example",
@@ -70,7 +70,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Le moyen de transport, lui, est marqué par で : 電車で、バスで、地下鉄で、自転車で、タクシーで. C'est la même particule que celle des instruments (はしで食べます, manger avec des baguettes) — le japonais traite le train comme un outil qui sert à se déplacer. On place normalement le moyen avant la destination, mais l'ordre des deux groupes est libre tant que le verbe reste à la fin.",
+            "Le moyen de transport, lui, est marqué par で : 電車で、バスで、地下鉄で、自転車で、タクシーで. C'est la même particule que celle des instruments (はしで食べます, manger avec des baguettes) : le japonais traite le train comme un outil qui sert à se déplacer. On place normalement le moyen avant la destination, mais l'ordre des deux groupes est libre tant que le verbe reste à la fin.",
         },
         {
           type: "example",
@@ -83,7 +83,7 @@ export const unit18: CourseUnit = {
         {
           type: "warning",
           content:
-            "Aller à pied ne prend pas で. On dit 歩いて行きます (« j'y vais en marchant ») ou tout simplement 歩きます. Les formes calquées du français — 足で行きます, « avec les pieds » — sont incompréhensibles, et 歩くで n'existe pas : で ne se colle jamais à un verbe.",
+            "Aller à pied ne prend pas で. On dit 歩いて行きます (« j'y vais en marchant ») ou tout simplement 歩きます. Les formes calquées du français (足で行きます, « avec les pieds ») sont incompréhensibles, et 歩くで n'existe pas : で ne se colle jamais à un verbe.",
         },
         {
           type: "comparison",
@@ -93,7 +93,7 @@ export const unit18: CourseUnit = {
         {
           type: "tip",
           content:
-            "La phrase la plus rentable pour un voyageur perdu : [lieu] へ行きたいです — « je voudrais aller à… ». Elle te dispense de comprendre la réponse mot à mot : l'employé enchaînera avec un nom de ligne, un numéro de quai et éventuellement un 乗り換え, et ces trois informations suffisent.",
+            "La phrase la plus utile à un voyageur perdu : [lieu] へ行きたいです, « je voudrais aller à… ». Elle te dispense de comprendre la réponse mot à mot : l'employé enchaînera avec un nom de ligne, un numéro de quai et éventuellement un 乗り換え, et ces trois informations suffisent.",
         },
       ],
     },
@@ -136,7 +136,7 @@ export const unit18: CourseUnit = {
           romanization: "Shinjuku de norikae desu.",
           translation: "Le changement se fait à Shinjuku.",
           content:
-            "乗り換え est un nom, formé sur le verbe 乗り換えます (changer de train). Note le で : ce n'est plus le で du moyen, c'est celui du lieu où se déroule une action. Même particule, deux emplois — c'est le contexte, jamais la forme, qui tranche.",
+            "乗り換え est un nom, formé sur le verbe 乗り換えます (changer de train). Note le で : ce n'est plus le で du moyen, c'est celui du lieu où se déroule une action. Même particule, deux emplois. C'est le contexte, jamais la forme, qui tranche.",
         },
         {
           type: "tip",
@@ -157,17 +157,17 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "On fait la queue. Des marques au sol indiquent l'emplacement des portes, et les gens s'y alignent en deux files, en laissant descendre avant de monter. Dans le train, le silence est la règle : téléphone en マナーモード (mode silencieux), aucune conversation téléphonique, voix basse. Ce n'est pas de la timidité, c'est un espace partagé où l'on s'efface — et ce qui trahit un étranger, c'est presque toujours le volume sonore.",
+            "On fait la queue. Des marques au sol indiquent l'emplacement des portes, et les gens s'y alignent en deux files, en laissant descendre avant de monter. Dans le train, le silence est la règle : téléphone en マナーモード (mode silencieux), aucune conversation téléphonique, voix basse. C'est un espace partagé où l'on s'efface, et ce qui trahit un étranger est presque toujours le volume sonore.",
         },
         {
           type: "text",
           content:
-            "Aux heures de pointe, certaines rames comportent une voiture réservée aux femmes, 女性専用車. Elle est signalée en rose sur le quai, sur la porte et au sol, avec la plage horaire d'application — souvent le matin en semaine seulement. Un homme qui y monte par inadvertance se le fera signaler, poliment mais fermement. Lis le marquage au sol avant de te placer dans la file.",
+            "Aux heures de pointe, certaines rames comportent une voiture réservée aux femmes, 女性専用車. Elle est signalée en rose sur le quai, sur la porte et au sol, avec la plage horaire d'application, souvent le matin en semaine seulement. Un homme qui y monte par inadvertance se le fera signaler, poliment mais fermement. Lis le marquage au sol avant de te placer dans la file.",
         },
         {
           type: "warning",
           content:
-            "Dans les nœuds comme 新宿, 渋谷 ou 梅田, plusieurs opérateurs partagent le même nom de station. Suivre un panneau « sortie » sans regarder le logo de la compagnie mène régulièrement au mauvais 改札. Repère d'abord le sigle de ta ligne — JR en vert, chaque compagnie privée et chaque ligne de métro ayant sa couleur et sa lettre — puis suis cette couleur, pas le mot « sortie ».",
+            "Dans les nœuds comme 新宿, 渋谷 ou 梅田, plusieurs opérateurs partagent le même nom de station. Suivre un panneau « sortie » sans regarder le logo de la compagnie mène régulièrement au mauvais 改札. Repère d'abord le sigle de ta ligne (JR en vert, chaque compagnie privée et chaque ligne de métro ayant sa couleur et sa lettre), puis suis cette couleur, pas le mot « sortie ».",
         },
         {
           type: "tip",

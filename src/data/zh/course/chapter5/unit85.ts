@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit85: CourseUnit = {
   id: "unit-85",
   number: 85,
-  title: "Pratique 3 : dialogues avancés",
+  title: "Inviter, refuser, négocier",
   titleNative: "進階對話練習",
   chapter: 5,
   description:
-    "Huit situations de jeu de rôle couvrant la vie sociale, pratique et professionnelle à Taïwan. Pratique des dialogues réalistes pour inviter, refuser, complimenter, négocier, commander et te présenter au travail.",
+    "Huit situations à jouer, entre amis, en ville et au travail : inviter, refuser, complimenter, négocier, commander et te présenter au bureau.",
   icon: "談",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 1 — Inviter un ami taïwanais à dîner. Tu veux inviter ton ami 阿明 à manger ensemble ce week-end. En chinois, on utilise souvent 請你吃飯 (je t'invite à manger) pour montrer que c'est toi qui paies.",
+            "**Situation 1 : inviter un ami taïwanais à dîner.** Tu veux inviter ton ami 阿明 à manger ensemble ce week-end. En chinois, on utilise souvent 請你吃飯 (je t'invite à manger) pour montrer que c'est toi qui paies.",
         },
         {
           type: "example",
@@ -26,14 +26,14 @@ export const unit85: CourseUnit = {
           romanization:
             "āmíng, zhè ge zhōumò nǐ yǒu kòng ma? wǒ xiǎng qǐng nǐ chī fàn, shàng cì nǐ bāng le wǒ hěn duō máng, wǒ xiǎng xièxie nǐ. nǐ xiǎng chī shénme? rìběn liàolǐ háishì huǒguō?",
           translation:
-            "Aming, tu es libre ce week-end ? Je voudrais t'inviter à manger, la dernière fois tu m'as beaucoup aidé, je veux te remercier. Tu veux manger quoi ? Japonais ou hotpot ?",
+            "Aming, tu es libre ce week-end ? Je voudrais t'inviter à manger, la dernière fois tu m'as beaucoup aidé, je veux te remercier. Tu veux manger quoi ? Japonais ou hot pot ?",
           content:
             "請你吃飯 = je t'invite à manger (= je paie). 幫忙 = aider. A還是B = choix entre A ou B.",
         },
         {
           type: "text",
           content:
-            "Situation 2 — Refuser poliment une invitation. Quelqu'un t'invite mais tu ne peux pas y aller. En chinois, on ne refuse jamais directement. On donne toujours une raison et on propose une alternative.",
+            "**Situation 2 : refuser poliment une invitation.** Quelqu'un t'invite mais tu ne peux pas y aller. En chinois, on ne refuse jamais directement. On donne toujours une raison et on propose une alternative.",
         },
         {
           type: "example",
@@ -43,12 +43,12 @@ export const unit85: CourseUnit = {
           translation:
             "Merci beaucoup pour l'invitation ! Mais ce week-end j'ai déjà quelque chose, un ami vient de France, je dois l'emmener visiter Jiufen. La semaine prochaine, ça marche ? C'est moi qui invite !",
           content:
-            "不過 = mais (plus doux que 可是). 已經...了 = déjà. 帶...去...玩 = emmener qqn visiter.",
+            "不過 = mais (plus doux que 可是). 已經...了 = déjà. 帶...去...玩 = emmener quelqu'un visiter.",
         },
         {
           type: "text",
           content:
-            "Situation 3 — Faire un compliment sur la cuisine. Tu es invité à manger chez un ami taïwanais. Il est très important de complimenter la cuisine, c'est une marque de politesse essentielle.",
+            "**Situation 3 : faire un compliment sur la cuisine.** Tu es invité à manger chez un ami taïwanais. Complimenter la cuisine est une marque de politesse attendue.",
         },
         {
           type: "example",
@@ -58,7 +58,7 @@ export const unit85: CourseUnit = {
           translation:
             "Waouh, ce que tu as cuisiné est vraiment trop bon ! Ce plat de luroufan, c'est toi qui l'as fait ? C'est encore meilleur que ce qu'on achète dehors ! Tu as dû y passer beaucoup de temps. Tu peux m'apprendre à le faire ?",
           content:
-            "太...了 = trop (superlatif). 比...還... = encore plus que. 花時間 = passer du temps. 教 = enseigner/apprendre à qqn.",
+            "太...了 = trop (superlatif). 比...還... = encore plus que. 花時間 = passer du temps. 教 = enseigner/apprendre à quelqu'un.",
         },
       ],
     },
@@ -69,7 +69,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 4 — Appeler le propriétaire car la climatisation est cassée. La clim est vitale à Taïwan en été. Savoir expliquer un problème technique en chinois est crucial.",
+            "**Situation 4 : appeler le propriétaire car la climatisation est cassée.** La clim est vitale à Taïwan en été : il faut savoir expliquer la panne en chinois.",
         },
         {
           type: "example",
@@ -84,7 +84,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 5 — Demander une réduction au marché de nuit. Au 夜市, les prix sont souvent négociables, surtout pour les vêtements et accessoires. Les taïwanais adorent négocier avec le sourire.",
+            "**Situation 5 : demander une réduction au marché de nuit.** Au 夜市, les prix sont souvent négociables, surtout pour les vêtements et accessoires. Les Taïwanais adorent négocier avec le sourire.",
         },
         {
           type: "example",
@@ -99,7 +99,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 6 — Commander un bubble tea personnalisé. À Taïwan, commander un 珍珠奶茶 est un art. Il faut choisir le sucre, la glace, et les toppings.",
+            "**Situation 6 : commander un bubble tea personnalisé.** À Taïwan, tu choisis tout dans un 珍珠奶茶 : le sucre, la glace et les garnitures.",
         },
         {
           type: "example",
@@ -120,7 +120,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 7 — Se présenter au bureau le premier jour. La première impression est très importante dans la culture professionnelle taïwanaise. Sois humble et enthousiaste.",
+            "**Situation 7 : se présenter au bureau le premier jour.** La première impression est très importante dans la culture professionnelle taïwanaise. Sois humble et enthousiaste.",
         },
         {
           type: "example",
@@ -135,7 +135,7 @@ export const unit85: CourseUnit = {
         {
           type: "text",
           content:
-            "Situation 8 — Demander un congé au patron. À Taïwan, on demande un congé de manière très polie et on donne toujours une raison claire.",
+            "**Situation 8 : demander un congé au patron.** À Taïwan, on demande un congé de manière très polie et on donne toujours une raison claire.",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit85: CourseUnit = {
           translation:
             "Bonjour chef, je voudrais vous demander un congé. Mercredi prochain j'ai besoin d'un jour de congé parce que je dois aller m'occuper de mon titre de séjour. Je finirai d'abord le travail en cours, et je ferai la passation avec Xiao Chen. Désolé de vous déranger, merci chef.",
           content:
-            "請假 = demander un congé. 居留證 = titre de séjour (ARC). 交接 = passation/transition. 把...做完 = finir qqch (structure 把).",
+            "請假 = demander un congé. 居留證 = titre de séjour (ARC). 交接 = passation/transition. 把...做完 = finir quelque chose (structure 把).",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const unit85: CourseUnit = {
   keyPoints: [
     "請你吃飯 = inviter à manger (= payer le repas). C'est une manière courante de remercier quelqu'un à Taïwan.",
     "Pour refuser poliment : donner une raison + proposer une alternative. Ne jamais dire non directement.",
-    "半糖少冰 = mi-sucré, peu de glace. La formule indispensable pour commander un bubble tea.",
+    "半糖少冰 = mi-sucré, peu de glace. C'est la formule pour commander un bubble tea.",
     "多多指教 et 多多關照 sont les formules de politesse standard pour se présenter dans un contexte professionnel.",
     "請假 = demander un congé. La structure 把 est très utile pour parler d'actions sur des objets concrets.",
   ],

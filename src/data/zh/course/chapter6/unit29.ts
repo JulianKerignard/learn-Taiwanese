@@ -3,22 +3,22 @@ import type { CourseUnit } from "@/types/course";
 export const unit29: CourseUnit = {
   id: "unit-29",
   number: 29,
-  title: "Bilan et prochaines étapes",
+  title: "Bilan, ressources et mots de taïwanais",
   titleNative: "總複習和下一步",
   chapter: 7,
   description:
-    "Révise toute la grammaire apprise en 20 unités, découvre les ressources pour continuer, et apprends les expressions taïwanaises (台語) les plus courantes.",
+    "La grammaire du parcours revue en une fois, des ressources pour continuer, et les expressions taïwanaises (台語) les plus courantes.",
   icon: "步",
 
   sections: [
     {
-      title: "Révision de la grammaire complète",
+      title: "Révision de toute la grammaire",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "En 20 unités, tu as appris les structures fondamentales du chinois mandarin. Voici un récapitulatif des 10 patterns les plus importants. Avec ces structures, tu peux exprimer environ 80% de ce que tu veux dire au quotidien.",
+            "Tu connais maintenant les structures de base du chinois mandarin. Voici un récapitulatif des 10 structures les plus importantes. Avec ces structures, tu peux exprimer environ 80% de ce que tu veux dire au quotidien.",
         },
         {
           type: "text",
@@ -54,12 +54,12 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Ton apprentissage ne fait que commencer. Voici les meilleures ressources pour continuer à progresser depuis Taïwan ou depuis la France.",
+            "Voici des ressources pour continuer à progresser depuis Taïwan ou depuis la France.",
         },
         {
           type: "text",
           content:
-            "Applications indispensables :\n- Pleco : LE dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, flashcards, et OCR (scanne un caractère avec ta caméra).\n- Anki : flashcards avec répétition espacée. Télécharge un deck TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taïwanais qui apprennent le français.",
+            "Applications :\n- Pleco : le dictionnaire chinois-anglais-français. Gratuit, avec écriture manuscrite, cartes mémoire et OCR (scanne un caractère avec ta caméra).\n- Anki : cartes mémoire à répétition espacée. Télécharge un paquet TOCFL ou HSK.\n- HelloTalk : échange linguistique avec des Taïwanais qui apprennent le français.",
         },
         {
           type: "text",
@@ -83,7 +83,7 @@ export const unit29: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil numéro un : parle. Parle avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taïwanais sont parmi les personnes les plus patientes et bienveillantes du monde avec les apprenants de chinois. Fais des erreurs, ils t'encourageront.",
+            "Parle avec les gens dans la rue, au marché de nuit, au 7-Eleven. Les Taïwanais sont patients et bienveillants avec ceux qui apprennent le chinois. Fais des erreurs, ils t'encourageront.",
         },
       ],
     },
@@ -118,7 +118,7 @@ export const unit29: CourseUnit = {
           romanization: "zhège hó-khang de, kuài qù mǎi!",
           translation: "C'est une bonne affaire, va vite acheter !",
           content:
-            "好康 (hó-khang en taïwanais) = bonne affaire / bon plan. Utilisé pour les promotions, les bons deals. Tu le verras sur les publicités et dans les groupes Facebook.",
+            "好康 (hó-khang en taïwanais) = bonne affaire / bon plan. Utilisé pour les promotions. Tu le verras sur les publicités et dans les groupes Facebook.",
         },
         {
           type: "example",
@@ -170,7 +170,7 @@ export const unit29: CourseUnit = {
           "nǎlǐ nǎlǐ, hái yào jìxù nǔlì. wǒ de mùbiāo shì míngnián tōngguò TOCFL èr jí.",
         french:
           "Mais non (modestie), je dois continuer à travailler. Mon objectif est de passer le TOCFL 2 l'année prochaine.",
-        note: "哪裡哪裡 = refuser un compliment (cf. unité 16).",
+        note: "哪裡哪裡 = refuser un compliment.",
       },
       {
         speaker: "小偉",
@@ -192,11 +192,11 @@ export const unit29: CourseUnit = {
   },
 
   keyPoints: [
-    "Les 10 structures essentielles : SVO, 的, 了/過/會, 比/最/更, 因為/所以, 雖然/但是, 如果/就, 不/沒, 嗎/A不A, verbes modaux.",
-    "Ressources clés : Pleco (dictionnaire), Anki (flashcards), HelloTalk (échange). Objectif : TOCFL niveau 2 (1000 mots).",
-    "Le taïwanais (台語) est omniprésent : 讚 (super), 歹勢 (pardon), 好康 (bon plan), 衝啊 (fonce).",
-    "Le meilleur conseil : parler avec les gens. Les Taïwanais sont patients et encourageants avec les apprenants.",
-    "Après ces 20 unités, tu as les bases pour survivre, communiquer et commencer à t'intégrer à Taïwan.",
+    "Les 10 structures de base : SVO, 的, 了/過/會, 比/最/更, 因為/所以, 雖然/但是, 如果/就, 不/沒, 嗎/A不A, verbes modaux.",
+    "Ressources : Pleco (dictionnaire), Anki (cartes mémoire), HelloTalk (échange). Objectif : TOCFL niveau 2 (1000 mots).",
+    "Le taïwanais (台語) s'entend partout : 讚 (super), 歹勢 (pardon), 好康 (bon plan), 衝啊 (fonce).",
+    "Parle avec les gens : les Taïwanais sont patients avec les apprenants et les encouragent.",
+    "Tu as maintenant les bases pour te débrouiller, communiquer et commencer à t'intégrer à Taïwan.",
   ],
 
   vocabulary: [
@@ -204,7 +204,7 @@ export const unit29: CourseUnit = {
       term: "進步",
       romanization: "jìnbù",
       reading: "ㄐㄧㄣˋ ㄅㄨˋ",
-      french: "Progresser / progrès",
+      french: "Progresser, progrès",
       english: "To progress / progress",
       example: {
         sentence: "你的中文進步很多。",
@@ -228,7 +228,7 @@ export const unit29: CourseUnit = {
       term: "練習",
       romanization: "liànxí",
       reading: "ㄌㄧㄢˋ ㄒㄧˊ",
-      french: "Pratiquer / s'entraîner",
+      french: "Pratiquer, s'entraîner",
       english: "To practice",
       example: {
         sentence: "多練習就會進步。",
@@ -252,7 +252,7 @@ export const unit29: CourseUnit = {
       term: "目標",
       romanization: "mùbiāo",
       reading: "ㄇㄨˋ ㄅㄧㄠ",
-      french: "Objectif / but",
+      french: "Objectif, but",
       english: "Goal / objective",
       example: {
         sentence: "我的目標是學好中文。",
@@ -264,7 +264,7 @@ export const unit29: CourseUnit = {
       term: "加油",
       romanization: "jiāyóu",
       reading: "ㄐㄧㄚ ㄧㄡˊ",
-      french: "Courage ! / Vas-y !",
+      french: "Courage ! Vas-y !",
       english: "Go for it! / Keep it up!",
       example: {
         sentence: "不要放棄，加油！",
@@ -276,7 +276,7 @@ export const unit29: CourseUnit = {
       term: "讚",
       romanization: "zàn",
       reading: "ㄗㄢˋ",
-      french: "Super / génial (taïwanais)",
+      french: "Super, génial (taïwanais)",
       english: "Awesome / great (Taiwanese)",
       example: {
         sentence: "這個地方超讚！",
@@ -288,7 +288,7 @@ export const unit29: CourseUnit = {
       term: "歹勢",
       romanization: "dǎisè",
       reading: "ㄉㄞˇ ㄙㄜˋ",
-      french: "Pardon / désolé (taïwanais)",
+      french: "Pardon, désolé (taïwanais)",
       english: "Sorry (Taiwanese)",
       example: {
         sentence: "歹勢，我來晚了。",
@@ -300,7 +300,7 @@ export const unit29: CourseUnit = {
       term: "好康",
       romanization: "hǎokāng",
       reading: "ㄏㄠˇ ㄎㄤ",
-      french: "Bonne affaire / bon plan (taïwanais)",
+      french: "Bonne affaire, bon plan (taïwanais)",
       english: "Good deal / bargain (Taiwanese)",
       example: {
         sentence: "這個好康不能錯過。",
@@ -312,7 +312,7 @@ export const unit29: CourseUnit = {
       term: "機會",
       romanization: "jīhuì",
       reading: "ㄐㄧ ㄏㄨㄟˋ",
-      french: "Occasion / opportunité",
+      french: "Occasion, opportunité",
       english: "Opportunity / chance",
       example: {
         sentence: "這是一個很好的機會。",
@@ -324,7 +324,7 @@ export const unit29: CourseUnit = {
       term: "未來",
       romanization: "wèilái",
       reading: "ㄨㄟˋ ㄌㄞˊ",
-      french: "Avenir / futur",
+      french: "Avenir, futur",
       english: "Future",
       example: {
         sentence: "你未來想做什麼？",
@@ -336,7 +336,7 @@ export const unit29: CourseUnit = {
       term: "計畫",
       romanization: "jìhuà",
       reading: "ㄐㄧˋ ㄏㄨㄚˋ",
-      french: "Plan / projet",
+      french: "Plan, projet",
       english: "Plan / project",
       example: {
         sentence: "你有什麼計畫？",
@@ -348,7 +348,7 @@ export const unit29: CourseUnit = {
       term: "堅持",
       romanization: "jiānchí",
       reading: "ㄐㄧㄢ ㄔˊ",
-      french: "Persévérer / tenir bon",
+      french: "Persévérer, tenir bon",
       english: "To persist / to persevere",
       example: {
         sentence: "學語言要堅持。",
@@ -372,7 +372,7 @@ export const unit29: CourseUnit = {
       term: "成長",
       romanization: "chéngzhǎng",
       reading: "ㄔㄥˊ ㄓㄤˇ",
-      french: "Grandir / mûrir",
+      french: "Grandir, mûrir",
       english: "To grow / growth",
       example: {
         sentence: "在台灣的經驗讓我成長很多。",
@@ -396,9 +396,9 @@ export const unit29: CourseUnit = {
       id: "unit-29-ex2",
       type: "translate",
       question: "Que signifie le mot taïwanais 讚 ?",
-      correctAnswer: "Super / génial",
+      correctAnswer: "Super, génial",
       options: [
-        "Super / génial",
+        "Super, génial",
         "Merci",
         "Pardon",
         "Allons-y",
@@ -444,7 +444,7 @@ export const unit29: CourseUnit = {
       id: "unit-29-ex6",
       type: "comprehension",
       question:
-        "Parmi ces applications, laquelle est un dictionnaire chinois indispensable ?",
+        "Parmi ces applications, laquelle est un dictionnaire chinois ?",
       correctAnswer: "Pleco",
       options: ["Pleco", "Duolingo", "Instagram", "WeChat"],
     },

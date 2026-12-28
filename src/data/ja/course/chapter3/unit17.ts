@@ -26,7 +26,7 @@ export const unit17: CourseUnit = {
           romanization: "kore wa ikura desu ka.",
           translation: "Combien coûte ceci ?",
           content:
-            "は pose l'objet montré comme thème : « ceci, c'est combien ». Montrer du doigt en même temps est parfaitement normal en boutique. Si tu ne peux pas désigner l'objet, remplace これ par son nom : このシャツはいくらですか。",
+            "は pose l'objet montré comme thème : « ceci, c'est combien ». Montrer du doigt en même temps est normal en boutique. Si tu ne peux pas désigner l'objet, remplace これ par son nom : このシャツはいくらですか。",
         },
         {
           type: "example",
@@ -44,12 +44,12 @@ export const unit17: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les montants sont annoncés très vite et souvent avec になります : 千二百円になります。 Si tu n'attrapes pas le chiffre, もういちどおねがいします (encore une fois, s'il vous plaît) est la bonne réponse — et de toute façon le total s'affiche en gros sur l'écran de la caisse.",
+            "Les montants sont annoncés très vite et souvent avec になります : 千二百円になります。 Si tu n'attrapes pas le chiffre, もういちどおねがいします (encore une fois, s'il vous plaît) est la bonne réponse, et de toute façon le total s'affiche en gros sur l'écran de la caisse.",
         },
       ],
     },
     {
-      title: "Le compteur, une obligation absolue",
+      title: "Le compteur est obligatoire",
       type: "grammar",
       content: [
         {
@@ -60,7 +60,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "La série générique est celle en つ : ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ. Elle s'arrête à neuf, puis vient とお (dix) et au-delà on passe à d'autres compteurs. Elle convient à presque tous les objets inanimés dont tu ignores le compteur exact. Stratégie de débutant : utilise つ partout jusqu'à neuf — c'est vague mais jamais fautif.",
+            "La série générique est celle en つ : ひとつ、ふたつ、みっつ、よっつ、いつつ、むっつ、ななつ、やっつ、ここのつ. Elle s'arrête à neuf, puis vient とお (dix) et au-delà on passe à d'autres compteurs. Elle convient à presque tous les objets inanimés dont tu ignores le compteur exact. Stratégie de débutant : utilise つ partout jusqu'à neuf. C'est vague mais jamais fautif.",
         },
         {
           type: "example",
@@ -86,12 +86,12 @@ export const unit17: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ビールを二本 et ビールを二つ s'entendent tous les deux. 本 compte des bouteilles, つ compte des « unités » de façon vague : le second est moins précis mais reste correct. L'inverse n'est pas vrai — dire 二枚 pour des bouteilles est une faute nette, parce que le compteur contredit la forme de l'objet.",
+            "ビールを二本 et ビールを二つ s'entendent tous les deux. 本 compte des bouteilles, つ compte des « unités » de façon vague : le second est moins précis mais reste correct. L'inverse n'est pas vrai. Dire 二枚 pour des bouteilles est une faute nette, parce que le compteur contredit la forme de l'objet.",
         },
         {
           type: "warning",
           content:
-            "Les petits nombres ont des lectures irrégulières qu'il faut apprendre telles quelles : ひとつ et ふたつ ne se déduisent pas de いち et に, 一人 se lit ひとり et 二人 ふたり (jamais いちにん), et le compteur déforme la consonne — 一本 いっぽん、三本 さんぼん、一個 いっこ.",
+            "Les petits nombres ont des lectures irrégulières, à apprendre telles quelles. ひとつ et ふたつ ne se déduisent pas de いち et に, 一人 se lit ひとり et 二人 ふたり (jamais いちにん), et le compteur déforme la consonne : 一本 いっぽん、三本 さんぼん、一個 いっこ.",
         },
       ],
     },
@@ -128,7 +128,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "〜はありますか est la question passe-partout du magasin : 「Sサイズはありますか」「トイレはありますか」. La réponse du personnel sera はい、あります ou, en registre commercial, ございます — même verbe, version ultra-polie. En cas de rupture : すみません、ありません ou 売り切れです (épuisé).",
+            "〜はありますか est la question passe-partout du magasin : 「Sサイズはありますか」「トイレはありますか」. La réponse du personnel sera はい、あります ou, en registre commercial, ございます : même verbe, version très polie. En cas de rupture : すみません、ありません ou 売り切れです (épuisé).",
         },
         {
           type: "tip",
@@ -149,7 +149,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "À la caisse, un petit plateau est posé devant toi : on y dépose ses billets et ses pièces au lieu de les tendre dans la main. La monnaie t'est souvent rendue de la même façon, comptée à voix haute devant toi. Le geste évite les pièces qui tombent, rend le comptage vérifiable, et maintient une distance polie — le tendre directement en main n'est pas une faute grave, mais cela se remarque.",
+            "À la caisse, un petit plateau est posé devant toi : on y dépose ses billets et ses pièces au lieu de les tendre dans la main. La monnaie t'est souvent rendue de la même façon, comptée à voix haute devant toi. Le geste évite les pièces qui tombent, rend le comptage vérifiable, et maintient une distance polie : le tendre directement en main n'est pas une faute grave, mais cela se remarque.",
         },
         {
           type: "text",
@@ -159,7 +159,7 @@ export const unit17: CourseUnit = {
         {
           type: "text",
           content:
-            "L'emballage est systématique et rapide : articles fragiles enveloppés, produits chauds et froids séparés, adhésif posé sur le sac. On te demandera 袋はいりますか (ふくろはいりますか, voulez-vous un sac ?) — les sacs plastique sont payants depuis 2020, quelques yens pièce. Autre question fréquente au konbini : おはしはおつけしますか (faut-il joindre des baguettes ?).",
+            "L'emballage est systématique et rapide : articles fragiles enveloppés, produits chauds et froids séparés, adhésif posé sur le sac. On te demandera 袋はいりますか (ふくろはいりますか, voulez-vous un sac ?). Les sacs plastique sont payants depuis 2020, quelques yens pièce. Autre question fréquente au konbini : おはしはおつけしますか (faut-il joindre des baguettes ?).",
         },
         {
           type: "warning",
@@ -224,7 +224,7 @@ export const unit17: CourseUnit = {
   keyPoints: [
     "いくらですか demande un prix ; どのくらい ne s'emploie jamais pour de l'argent, seulement pour les durées et les distances.",
     "Un nombre ne se colle jamais à un nom : le compteur est obligatoire. つ (générique, jusqu'à 9), 個 (petits objets), 枚 (objets plats), 本 (objets longs), 人 (personnes).",
-    "Ordre des mots : objet + を + nombre + verbe — これを二つください, jamais le nombre devant le nom.",
+    "Ordre des mots : objet + を + nombre + verbe. On dit これを二つください, jamais le nombre devant le nom.",
     "高い signifie à la fois « cher » et « haut » ; pour la taille d'une personne on dit 背が高い. の remplace le nom connu : もっと大きいのはありますか。",
     "Prix fixes, argent posé sur le plateau de la caisse, sac payant, et deux étiquettes à distinguer : 税込 (taxe comprise) et 税抜 (hors taxe).",
   ],

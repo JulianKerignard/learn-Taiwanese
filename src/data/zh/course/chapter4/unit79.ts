@@ -7,7 +7,7 @@ export const unit79: CourseUnit = {
   titleNative: "環境與自然",
   chapter: 4,
   description:
-    "Découvre la nature spectaculaire de Taïwan — ses montagnes, ses mers et ses parcs nationaux. Apprends le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taïwan.",
+    "Les montagnes, les mers et les parcs nationaux de Taïwan. Le vocabulaire de l'environnement et du recyclage, et des animaux comme l'ours noir de Taïwan.",
   icon: "山",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est une île montagneuse : environ 70% du territoire est couvert de montagnes ! On y trouve plus de 200 sommets dépassant les 3 000 mètres, dont le 玉山 (Yùshān, mont Jade), le plus haut sommet d'Asie de l'Est (3 952 m). L'île est aussi entourée par la mer (海, hǎi), traversée par des rivières (河, hé) et couverte de forêts luxuriantes (森林, sēnlín).",
+            "Taïwan est une île montagneuse : environ 70% du territoire est couvert de montagnes. On y trouve plus de 200 sommets dépassant les 3 000 mètres, dont le 玉山 (Yùshān, mont Jade), le plus haut sommet d'Asie de l'Est (3 952 m). L'île est aussi entourée par la mer (海, hǎi), traversée par des rivières (河, hé) et couverte de forêts luxuriantes (森林, sēnlín).",
         },
         {
           type: "example",
@@ -47,7 +47,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Les grands parcs nationaux de Taïwan : 太魯閣 (Tàilǔgé, Taroko) — gorges spectaculaires de marbre. 陽明山 (Yángmíngshān) — sources chaudes et volcans au nord de Taipei. 墾丁 (Kěndīng, Kenting) — plages tropicales et récifs coralliens au sud. 玉山 (Yùshān) — le plus haut sommet, randonnée mythique.",
+            "Les grands parcs nationaux de Taïwan : 太魯閣 (Tàilǔgé, Taroko), gorges spectaculaires de marbre. 陽明山 (Yángmíngshān) : sources chaudes et volcans au nord de Taipei. 墾丁 (Kěndīng, Kenting) : plages tropicales et récifs coralliens au sud. 玉山 (Yùshān) : le plus haut sommet, randonnée mythique.",
         },
         {
           type: "example",
@@ -60,7 +60,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les Taïwanais adorent la randonnée (爬山). C'est une activité du week-end très populaire. Même les personnes âgées grimpent les sentiers à 5h du matin ! Le vocabulaire nature est très courant dans les conversations.",
+            "Les Taïwanais adorent la randonnée (爬山). C'est une activité du week-end très populaire. Même les personnes âgées grimpent les sentiers à 5h du matin. Le vocabulaire nature est très courant dans les conversations.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est un champion du recyclage en Asie ! Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lājī fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven — tout le monde sort avec ses sacs !",
+            "Taïwan est un champion du recyclage en Asie. Le taux de recyclage dépasse 55%, parmi les meilleurs au monde. Le système de 垃圾分類 (lājī fēnlèi, tri des déchets) est strict : on sépare les déchets en général (一般垃圾), recyclables (回收) et déchets alimentaires (廚餘). Les camions poubelle passent dans les rues en jouant la mélodie de « Für Elise » de Beethoven. Tout le monde sort avec ses sacs.",
         },
         {
           type: "example",
@@ -108,7 +108,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Depuis 2018, Taïwan interdit les sacs plastiques gratuits dans les magasins. Apporte ton propre sac ! Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taïwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
+            "Depuis 2018, Taïwan interdit les sacs plastiques gratuits dans les magasins. Apporte ton propre sac. Et depuis 2019, les pailles en plastique sont interdites dans les restaurants. Les Taïwanais utilisent souvent des pailles en métal ou en bambou réutilisables.",
         },
       ],
     },
@@ -140,7 +140,7 @@ export const unit79: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan est surnommé « Butterfly Kingdom » (蝴蝶王國) — on y trouve plus de 400 espèces de papillons (蝴蝶, húdié). C'est aussi le pays des oiseaux : plus de 670 espèces (鳥, niǎo) ont été observées. La mer autour de Taïwan est riche en poissons (魚, yú), et la pêche est une activité importante.",
+            "Taïwan est surnommé « le royaume des papillons » (蝴蝶王國) : on y trouve plus de 400 espèces de papillons (蝴蝶, húdié). C'est aussi le pays des oiseaux : plus de 670 espèces (鳥, niǎo) ont été observées. La mer autour de Taïwan est riche en poissons (魚, yú), et la pêche est une activité importante.",
         },
         {
           type: "example",
@@ -161,7 +161,7 @@ export const unit79: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu aimes la nature, ne manque pas les sources chaudes naturelles (溫泉, wēnquán) de Taïwan ! On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taïwanais.",
+            "Si tu aimes la nature, ne manque pas les sources chaudes naturelles (溫泉, wēnquán) de Taïwan. On en trouve partout : 北投 (Běitóu) à Taipei, 知本 (Zhīběn) à Taitung, 礁溪 (Jiāoxī) à Yilan... C'est l'activité hivernale préférée des Taïwanais.",
         },
       ],
     },
@@ -216,9 +216,9 @@ export const unit79: CourseUnit = {
   keyPoints: [
     "Taïwan est composé à 70% de montagnes. 山 = montagne, 海 = mer, 河 = rivière, 森林 = forêt.",
     "環保 = écologie, 回收 = recyclage, 垃圾分類 = tri des déchets. Taïwan recycle à plus de 55%.",
-    "Le 台灣黑熊 (ours noir) est l'animal symbole. Taïwan = 蝴蝶王國 (Butterfly Kingdom).",
+    "Le 台灣黑熊 (ours noir) est l'animal symbole. On surnomme Taïwan 蝴蝶王國 (le royaume des papillons).",
     "Parcs nationaux majeurs : 太魯閣, 陽明山, 墾丁, 玉山.",
-    "Les camions poubelle jouent « Für Elise » ! On doit sortir ses sacs quand ils passent.",
+    "Les camions poubelle jouent « Für Elise ». On doit sortir ses sacs quand ils passent.",
   ],
 
   vocabulary: [

@@ -7,12 +7,12 @@ export const unit35: CourseUnit = {
   titleNative: "病院と役所",
   chapter: 6,
   description:
-    "Deux guichets où l'à-peu-près coûte cher : le cabinet médical et la mairie. Décrire un symptôme avec le bon verbe, comprendre une posologie, et demander quelque chose à un professionnel au niveau de politesse qu'il attend.",
+    "Deux guichets où l'à-peu-près coûte cher : le cabinet médical et la mairie. Décrire un symptôme avec le bon verbe, comprendre une posologie, et demander quelque chose à un professionnel avec la politesse qu'il attend.",
   icon: "診",
 
   sections: [
     {
-      title: "Nommer un symptôme : trois constructions, pas une",
+      title: "Nommer un symptôme : trois constructions",
       type: "theory",
       content: [
         {
@@ -26,7 +26,7 @@ export const unit35: CourseUnit = {
           romanization: "atama ga itai desu.",
           translation: "J'ai mal à la tête.",
           content:
-            "Note qu'aucun pronom personnel n'apparaît : sans indication contraire, la phrase parle de toi. Change simplement le nom pour changer de zone — のどが痛いです、お腹が痛いです、背中が痛いです. La structure ne bouge jamais.",
+            "Note qu'aucun pronom personnel n'apparaît : sans indication contraire, la phrase parle de toi. Change simplement le nom pour changer de zone : のどが痛いです、お腹が痛いです、背中が痛いです. La structure ne bouge jamais.",
         },
         {
           type: "text",
@@ -52,7 +52,7 @@ export const unit35: CourseUnit = {
         {
           type: "warning",
           content:
-            "「私は熱です」 est faux et s'entend très souvent. La fièvre est quelque chose que l'on a, jamais quelque chose que l'on est : 熱があります. De même, ouvrir la consultation par 「病気です」 annonce une maladie déclarée alors que le médecin attend des symptômes — commence par ce que tu ressens, il posera le diagnostic.",
+            "「私は熱です」 est faux et s'entend très souvent. La fièvre est quelque chose que l'on a, jamais quelque chose que l'on est : 熱があります. De même, ouvrir la consultation par 「病気です」 annonce une maladie déclarée alors que le médecin attend des symptômes. Commence par ce que tu ressens, il posera le diagnostic.",
         },
         {
           type: "tip",
@@ -118,12 +118,12 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "〜てください n'est pas la traduction de « s'il vous plaît » : c'est une consigne. Le médecin te dit 口を開けてください, le guichetier te dit ここに記入してください — dans ce sens, tout va bien. Adressée par toi à un professionnel que tu ne connais pas, la même forme sonne comme un ordre poliment emballé. L'échelle réelle monte ainsi : 〜て、〜てください、〜てくれませんか、〜てもらえませんか、〜ていただけませんか、〜ていただけないでしょうか.",
+            "〜てください n'est pas la traduction de « s'il vous plaît » : c'est une consigne. Le médecin te dit 口を開けてください, le guichetier te dit ここに記入してください. Dans ce sens, tout va bien. Adressée par toi à un professionnel que tu ne connais pas, la même forme sonne comme un ordre poliment emballé. L'échelle réelle monte ainsi : 〜て、〜てください、〜てくれませんか、〜てもらえませんか、〜ていただけませんか、〜ていただけないでしょうか.",
         },
         {
           type: "text",
           content:
-            "Le mécanisme mérite d'être décomposé, parce qu'il se réutilise partout. いただく est l'équivalent humble de もらう : tu t'abaisses, donc tu rehausses l'autre. Le potentiel いただける ne demande plus l'acte mais la possibilité de l'acte, ce qui laisse une porte de sortie. Enfin la tournure négative interrogative ませんか présuppose que la réponse puisse être non. Trois couches, trois pas de recul : c'est cette accumulation, et non un mot magique, qui produit la politesse.",
+            "Le mécanisme mérite d'être décomposé, parce qu'il se réutilise partout. いただく est l'équivalent humble de もらう : tu t'abaisses, donc tu rehausses l'autre. Le potentiel いただける ne demande plus l'acte mais la possibilité de l'acte, ce qui laisse une porte de sortie. Enfin la tournure négative interrogative ませんか présuppose que la réponse puisse être non. Trois couches, trois pas de recul : c'est cette accumulation, et non un mot en particulier, qui produit la politesse.",
         },
         {
           type: "example",
@@ -165,7 +165,7 @@ export const unit35: CourseUnit = {
         {
           type: "text",
           content:
-            "Le sceau reste une réalité administrative. La signature manuscrite est de plus en plus acceptée, mais beaucoup de formulaires attendent encore un 認印, sceau ordinaire acheté en papeterie. Les actes importants — achat immobilier, prêt, création d'entreprise — exigent un 実印, sceau déclaré à la mairie lors du 印鑑登録, dont on obtient un certificat officiel. Un étranger qui s'installe fait fabriquer son sceau dès la première semaine, en katakana ou en kanji.",
+            "Le sceau reste une réalité administrative. La signature manuscrite est de plus en plus acceptée, mais beaucoup de formulaires attendent encore un 認印, sceau ordinaire acheté en papeterie. Les actes importants (achat immobilier, prêt, création d'entreprise) exigent un 実印, sceau déclaré à la mairie lors du 印鑑登録, dont on obtient un certificat officiel. Un étranger qui s'installe fait fabriquer son sceau dès la première semaine, en katakana ou en kanji.",
         },
         {
           type: "example",
@@ -183,7 +183,7 @@ export const unit35: CourseUnit = {
         {
           type: "tip",
           content:
-            "Chez un médecin de quartier, on ne prend pas rendez-vous : on se présente, on tend son 保険証 à l'accueil, on remplit un 問診票 et on attend son tour. Dans un grand hôpital, en revanche, se présenter sans lettre de recommandation (紹介状) coûte plusieurs milliers de yens de supplément — le système pousse volontairement les cas simples vers les petites structures.",
+            "Chez un médecin de quartier, on ne prend pas rendez-vous : on se présente, on tend son 保険証 à l'accueil, on remplit un 問診票 et on attend son tour. Dans un grand hôpital, en revanche, se présenter sans lettre de recommandation (紹介状) coûte plusieurs milliers de yens de supplément : le système pousse volontairement les cas simples vers les petites structures.",
         },
         {
           type: "warning",
@@ -254,7 +254,7 @@ export const unit35: CourseUnit = {
     "La partie du corps est le sujet : 頭が痛いです, jamais avec を. L'adjectif 痛い remplace à lui seul le verbe français « avoir mal ».",
     "Un symptôme, un verbe : 痛い pour une douleur localisée, ある ou 出る pour ce qui se mesure (熱があります、せきが出ます), する pour les sensations diffuses (めまいがします、吐き気がします).",
     "Une syllabe sépare deux sens opposés : 降りそうです décrit ce que tu vois, 降るそうです rapporte ce qu'on t'a dit. みたいです reste le registre prudent du patient.",
-    "〜ていただけませんか empile trois adoucisseurs — humble いただく, potentiel いただける, question négative. C'est le niveau attendu vers un médecin ou un guichetier ; 〜てください est la forme qu'eux emploient envers toi.",
+    "〜ていただけませんか empile trois adoucisseurs : humble いただく, potentiel いただける, question négative. C'est la politesse attendue envers un médecin ou un guichetier ; 〜てください est la forme qu'eux emploient envers toi.",
     "Au guichet : 保険証、在留カード、印鑑. L'assurance maladie est obligatoire dès trois mois de résidence, le patient paie 30 %, et une pièce manquante arrête net la démarche.",
   ],
 

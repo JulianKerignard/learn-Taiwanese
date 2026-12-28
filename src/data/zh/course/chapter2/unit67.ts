@@ -7,7 +7,7 @@ export const unit67: CourseUnit = {
   titleNative: "在便利商店",
   chapter: 2,
   description:
-    "Faire ses achats dans une supérette taïwanaise. Apprendre le vocabulaire des produits et services, utiliser 要不要 pour les offres, 幫我 pour les demandes, et 多少 + classificateur pour poser des questions sur les quantités et les prix.",
+    "Faire ses achats dans une supérette taïwanaise : les produits et les services, 要不要 pour proposer, 幫我 pour demander, et 多少 + classificateur pour les quantités et les prix.",
   icon: "店",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "Les supérettes (便利商店, biànlì shāngdiàn) sont absolument partout à Taïwan — il y en a plus de 13 000 sur l'île ! 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. Ce ne sont pas de simples épiceries : on peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Connaître le vocabulaire de la supérette est essentiel pour la vie quotidienne à Taïwan.",
+            "Les supérettes (便利商店, biànlì shāngdiàn) sont partout à Taïwan : il y en a plus de 13 000 sur l'île. 7-Eleven (統一超商) et FamilyMart (全家) dominent le marché. On peut y payer ses factures, imprimer des documents, recevoir des colis, manger chaud, et même y prendre un café de qualité. Le vocabulaire de la supérette te servira tous les jours.",
         },
         {
           type: "example",
@@ -32,9 +32,9 @@ export const unit67: CourseUnit = {
           type: "example",
           native: "結帳、發票",
           romanization: "jiézhàng, fāpiào",
-          translation: "Payer / régler, reçu / facture",
+          translation: "Payer, reçu",
           content:
-            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taïwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle ! Les Taïwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On te demandera souvent 發票要不要？(tu veux le reçu ?).",
+            "結帳 : 結 (conclure) + 帳 (compte) = régler la note. 發票 : le fameux reçu uniforme taïwanais (統一發票). Chaque reçu porte un numéro qui participe à une loterie bimestrielle. Les Taïwanais gardent précieusement leurs 發票 car ils peuvent gagner de l'argent. On te demandera souvent 發票要不要？(tu veux le reçu ?).",
         },
         {
           type: "example",
@@ -50,20 +50,20 @@ export const unit67: CourseUnit = {
           romanization: "guāndōng zhǔ, cháyè dàn",
           translation: "Oden (pot-au-feu japonais), œuf au thé",
           content:
-            "Les deux stars de la supérette taïwanaise ! 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices — leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
+            "Les deux stars de la supérette taïwanaise. 關東煮 est un bouillon avec des ingrédients variés (radis, tofu, saucisses). 茶葉蛋 sont des œufs durs mijotés dans du thé noir, de la sauce soja et des épices. Leur odeur caractéristique embaume chaque 7-Eleven. On en trouve à l'entrée du magasin, dans une marmite.",
         },
         {
           type: "example",
           native: "飲料、零食",
           romanization: "yǐnliào, língshí",
-          translation: "Boissons, snacks / en-cas",
+          translation: "Boissons, snacks",
           content:
             "飲料 : 飲 (boire) + 料 (ingrédient) = boisson. 零食 : 零 (petit, menus) + 食 (nourriture) = grignotage, snack. Les rayons boissons des supérettes taïwanaises sont immenses : thé vert, thé au lait, jus de fruits, café glacé... Le choix est impressionnant et les nouveautés apparaissent chaque semaine.",
         },
         {
           type: "tip",
           content:
-            "En entrant dans une supérette à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre — un simple sourire ou un hochement de tête suffit.",
+            "En entrant dans une supérette à Taïwan, tu entendras toujours 歡迎光臨 (huānyíng guānglín, bienvenue !). En partant, on te dira 謝謝光臨 (xièxie guānglín, merci de votre visite). Pas besoin de répondre : un simple sourire ou un hochement de tête suffit.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "À la supérette, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Maîtriser ces trois formes te permettra de gérer toute interaction au comptoir.",
+            "À la supérette, trois structures grammaticales reviennent constamment : 要不要 pour proposer quelque chose, 幫我 pour demander un service, et 多少 + classificateur pour les questions de quantité et de prix. Elles suffisent pour tous les échanges au comptoir.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit67: CourseUnit = {
           romanization: "yào bùyào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Les programmes de fidélité sont omniprésents dans les supérettes taïwanaises. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Toutes les supérettes taïwanaises ont leur programme de fidélité. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bùyòng, xièxie, non merci).",
         },
         {
           type: "example",
@@ -106,7 +106,7 @@ export const unit67: CourseUnit = {
           romanization: "zhège duōshǎo qián?",
           translation: "Combien ça coûte ?",
           content:
-            "多少 (duōshǎo) = combien. 錢 (qián) = argent. C'est LA question indispensable pour faire des achats. 多少 s'utilise pour les grandes quantités ou les prix (contrairement à 幾 qui est pour les petites quantités). On peut aussi demander : 一共多少錢？(yígòng duōshǎo qián?, combien au total ?).",
+            "多少 (duōshǎo) = combien. 錢 (qián) = argent. C'est la question à connaître pour faire des achats. 多少 s'utilise pour les grandes quantités ou les prix (contrairement à 幾 qui est pour les petites quantités). On peut aussi demander : 一共多少錢？(yígòng duōshǎo qián?, combien au total ?).",
         },
         {
           type: "example",
@@ -119,12 +119,12 @@ export const unit67: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparons 幾 et 多少 : 你要幾個？(combien tu en veux ? — petite quantité, avec classificateur obligatoire) vs 這個多少錢？(combien ça coûte ? — pour le prix, sans classificateur). 幾 attend un chiffre petit (1-10), 多少 n'a pas de limite.",
+            "Comparons 幾 et 多少 : 你要幾個？(combien tu en veux ? : petite quantité, avec classificateur obligatoire) vs 這個多少錢？(combien ça coûte ? : pour le prix, sans classificateur). 幾 attend un chiffre petit (1-10), 多少 n'a pas de limite.",
         },
         {
           type: "tip",
           content:
-            "À la supérette, le caissier parle vite ! Voici les phrases que tu entendras le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Prépare tes réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
+            "À la supérette, le caissier parle vite. Voici les phrases que tu entendras le plus souvent : 要不要加熱？(réchauffer ?), 要不要袋子？(un sac ?), 要不要集點？(accumuler des points ?), 發票給你 (fāpiào gěi nǐ, voici votre reçu). Prépare tes réponses : 要 (oui), 不用 (pas besoin), 謝謝 (merci).",
         },
       ],
     },
@@ -135,7 +135,7 @@ export const unit67: CourseUnit = {
         {
           type: "text",
           content:
-            "La supérette taïwanaise est bien plus qu'un simple magasin — c'est un véritable centre de services et un pilier de la vie quotidienne. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde !), il y a littéralement une supérette à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
+            "La supérette taïwanaise est à la fois un magasin et un centre de services. Avec plus de 13 000 points de vente pour 23 millions d'habitants (la plus haute densité au monde), il y en a une à chaque coin de rue. Certains Taïwanais y passent plusieurs fois par jour.",
         },
         {
           type: "example",
@@ -143,7 +143,7 @@ export const unit67: CourseUnit = {
           romanization: "wǒ yào zài chāoshāng jiǎo shuǐdiàn fèi.",
           translation: "Je vais payer mes factures d'eau et d'électricité à la supérette.",
           content:
-            "繳 (jiǎo) = payer (une facture). 水電費 : 水 (eau) + 電 (électricité) + 費 (frais). On peut payer presque toutes ses factures à la supérette : eau, électricité, gaz, téléphone, amendes, impôts locaux... Il suffit d'apporter le code-barres de la facture et de payer au comptoir. Plus besoin d'aller à la banque !",
+            "繳 (jiǎo) = payer (une facture). 水電費 : 水 (eau) + 電 (électricité) + 費 (frais). On peut payer presque toutes ses factures à la supérette : eau, électricité, gaz, téléphone, amendes, impôts locaux... Il suffit d'apporter le code-barres de la facture et de payer au comptoir. Plus besoin d'aller à la banque.",
         },
         {
           type: "example",
@@ -151,7 +151,7 @@ export const unit67: CourseUnit = {
           romanization: "wǒ de bāoguǒ dào le, wǒ qù chāoshāng qǔjiàn.",
           translation: "Mon colis est arrivé, je vais le récupérer à la supérette.",
           content:
-            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand tu commandes en ligne, tu peux choisir de te faire livrer à la supérette la plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si tu n'es pas chez toi la journée — et c'est gratuit ou presque !",
+            "取件 : 取 (prendre, récupérer) + 件 (article, pièce). À Taïwan, quand tu commandes en ligne, tu peux choisir de te faire livrer à la supérette la plus proche. C'est le système 超商取貨 (chāoshāng qǔhuò). Très pratique si tu n'es pas chez toi la journée, et c'est gratuit ou presque.",
         },
         {
           type: "example",
@@ -169,7 +169,7 @@ export const unit67: CourseUnit = {
         {
           type: "tip",
           content:
-            "Astuce de local : les promotions sont très fréquentes dans les supérettes taïwanaises. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achètes-en un, reçois-en un gratuit. Regarde les affiches près des rayons boissons — il y a presque toujours une promo !",
+            "Les promotions sont très fréquentes dans les supérettes taïwanaises. 第二件六折 (dì èr jiàn liù zhé) signifie « le deuxième article à 60% du prix » (soit -40%). 買一送一 (mǎi yī sòng yī) = achètes-en un, reçois-en un gratuit. Regarde les affiches près des rayons boissons : il y a presque toujours une promotion.",
         },
       ],
     },
@@ -240,10 +240,10 @@ export const unit67: CourseUnit = {
   },
 
   keyPoints: [
-    "要不要 + nom/verbe pour proposer quelque chose — répondre 要 (oui) ou 不用 (pas besoin)",
-    "幫我 + verbe pour demander poliment un service — 請幫我加熱 (réchauffez-moi ça s'il vous plaît)",
-    "多少錢 pour demander le prix, 幾 + classificateur pour les petites quantités",
-    "La supérette à Taïwan est un centre multiservices : repas, colis, factures, impression, café",
+    "要不要 + nom/verbe pour proposer quelque chose : répondre 要 (oui) ou 不用 (pas besoin).",
+    "幫我 + verbe pour demander poliment un service : 請幫我加熱 (réchauffez-moi ça s'il vous plaît).",
+    "多少錢 pour demander le prix, 幾 + classificateur pour les petites quantités.",
+    "La supérette à Taïwan est un centre multiservices : repas, colis, factures, impression, café.",
   ],
 
   vocabulary: [
@@ -263,7 +263,7 @@ export const unit67: CourseUnit = {
       term: "結帳",
       romanization: "jiézhàng",
       reading: "ㄐㄧㄝˊ ㄓㄤˋ",
-      french: "Payer / régler",
+      french: "Payer, régler",
       english: "To check out / pay",
       example: {
         sentence: "我要結帳。",
@@ -275,7 +275,7 @@ export const unit67: CourseUnit = {
       term: "發票",
       romanization: "fāpiào",
       reading: "ㄈㄚ ㄆㄧㄠˋ",
-      french: "Reçu / facture (avec loterie)",
+      french: "Reçu, facture (avec loterie)",
       english: "Receipt / invoice",
       example: {
         sentence: "發票要不要？",
@@ -347,7 +347,7 @@ export const unit67: CourseUnit = {
       term: "零食",
       romanization: "língshí",
       reading: "ㄌㄧㄥˊ ㄕˊ",
-      french: "Snacks / en-cas",
+      french: "Snacks, en-cas",
       english: "Snacks",
       example: {
         sentence: "不要吃太多零食。",
@@ -359,7 +359,7 @@ export const unit67: CourseUnit = {
       term: "衛生紙",
       romanization: "wèishēngzhǐ",
       reading: "ㄨㄟˋ ㄕㄥ ㄓˇ",
-      french: "Papier toilette / mouchoirs",
+      french: "Papier toilette, mouchoirs",
       english: "Tissue paper / toilet paper",
       example: {
         sentence: "我需要買衛生紙。",
@@ -383,7 +383,7 @@ export const unit67: CourseUnit = {
       term: "影印",
       romanization: "yǐnyìn",
       reading: "ㄧㄥˇ ㄧㄣˋ",
-      french: "Photocopier / imprimer",
+      french: "Photocopier, imprimer",
       english: "To photocopy / print",
       example: {
         sentence: "我要在超商影印文件。",
@@ -483,9 +483,9 @@ export const unit67: CourseUnit = {
       question:
         "Pourquoi les Taïwanais gardent-ils précieusement leurs 發票 (reçus) ?",
       correctAnswer:
-        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle — on peut gagner de l'argent",
+        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle : on peut gagner de l'argent",
       options: [
-        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle — on peut gagner de l'argent",
+        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle : on peut gagner de l'argent",
         "Parce que c'est obligatoire pour déclarer ses impôts",
         "Parce qu'on peut les échanger contre des points de fidélité",
         "Parce qu'il faut les montrer à la sortie du magasin",
@@ -517,7 +517,7 @@ export const unit67: CourseUnit = {
       id: "unit-67-ex8",
       type: "comprehension",
       question:
-        "Lequel de ces services ne peut PAS être fait dans une supérette taïwanaise ?",
+        "Lequel de ces services ne peut pas être fait dans une supérette taïwanaise ?",
       correctAnswer: "Voir un médecin",
       options: [
         "Voir un médecin",

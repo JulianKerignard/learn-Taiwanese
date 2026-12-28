@@ -23,7 +23,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Conséquence directe : l'ordre des blocs est souple, puisque le rôle est marqué sur le mot et non par sa place. わたしは あした とうきょうに 行きます et あした わたしは とうきょうに 行きます disent la même chose. Une seule contrainte est absolue : le verbe ferme la phrase. Tant qu'il n'est pas prononcé, on ne sait pas ce qui se passe — d'où l'écoute très différente qu'exige le japonais, où l'on retient les compléments avant de connaître l'action.",
+            "Conséquence directe : l'ordre des blocs est souple, puisque le rôle est marqué sur le mot et non par sa place. わたしは あした とうきょうに 行きます et あした わたしは とうきょうに 行きます disent la même chose. Une seule contrainte est absolue : le verbe ferme la phrase. Tant qu'il n'est pas prononcé, on ne sait pas ce qui se passe, d'où l'écoute très différente qu'exige le japonais, où l'on retient les compléments avant de connaître l'action.",
         },
         {
           type: "example",
@@ -36,7 +36,7 @@ export const unit13: CourseUnit = {
         {
           type: "warning",
           content:
-            "L'erreur du débutant francophone n'est pas de choisir la mauvaise particule, c'est de l'oublier. « とうきょう 行きます » est agrammatical. Il est vrai qu'à l'oral rapide, entre proches, certaines particules s'effacent — mais un apprenant doit toutes les prononcer : c'est précisément ce qui rend sa phrase compréhensible.",
+            "Le débutant francophone oublie la particule plus souvent qu'il ne se trompe. « とうきょう 行きます » est agrammatical. Il est vrai qu'à l'oral rapide, entre proches, certaines particules s'effacent, mais un apprenant doit toutes les prononcer : c'est précisément ce qui rend sa phrase compréhensible.",
         },
         {
           type: "tip",
@@ -73,12 +73,12 @@ export const unit13: CourseUnit = {
         {
           type: "comparison",
           content:
-            "ねこが います / ねこは そこに います. La première phrase signale une existence neuve : « il y a un chat », tu viens de le remarquer. La seconde parle d'un chat déjà en question et donne sa position : « le chat, il est là ». Mots identiques, statut de l'information inversé — c'est cela que は et が encodent.",
+            "ねこが います / ねこは そこに います. La première phrase signale une existence neuve : « il y a un chat », tu viens de le remarquer. La seconde parle d'un chat déjà en question et donne sa position : « le chat, il est là ». Mots identiques, statut de l'information inversé. C'est cela que は et が encodent.",
         },
         {
           type: "text",
           content:
-            "Trois repères pratiques règlent la majorité des cas au niveau débutant. Un : ce qui est neuf entre dans la conversation avec が, puis passe à は dès la phrase suivante, une fois connu. Deux : は marque volontiers un contraste implicite — コーヒーは 飲みます sous-entend « le café oui, autre chose non ». Trois : les phrases d'existence, de description soudaine et les propositions subordonnées préfèrent が.",
+            "Trois repères pratiques règlent la majorité des cas au niveau débutant. Un : ce qui est neuf entre dans la conversation avec が, puis passe à は dès la phrase suivante, une fois connu. Deux : は marque volontiers un contraste implicite. コーヒーは 飲みます sous-entend « le café oui, autre chose non ». Trois : les phrases d'existence, de description soudaine et les propositions subordonnées préfèrent が.",
         },
         {
           type: "warning",
@@ -120,7 +120,7 @@ export const unit13: CourseUnit = {
           romanization: "sanji ni eki de aimashou.",
           translation: "Retrouvons-nous à la gare à 3 heures.",
           content:
-            "Deux emplois différents dans une phrase de cinq mots : に pour l'heure précise, で pour le lieu où se passe la rencontre. Note que les heures et les jours de la semaine prennent に, mais que きょう, あした, まいにち n'en prennent aucune — les repères de temps relatifs se passent de particule.",
+            "Deux emplois différents dans une phrase de cinq mots : に pour l'heure précise, で pour le lieu où se passe la rencontre. Note que les heures et les jours de la semaine prennent に, mais que きょう, あした, まいにち n'en prennent aucune. Les repères de temps relatifs se passent de particule.",
         },
         {
           type: "text",
@@ -135,7 +135,7 @@ export const unit13: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les verbes de mouvement distinguent le but et le trajet : こうえんに 行く (aller au parc) mais こうえんを あるく (marcher dans le parc, le traverser). Ce を de parcours surprend les francophones, il est pourtant parfaitement régulier — il apparaît avec あるく, わたる, とおる.",
+            "Les verbes de mouvement distinguent le but et le trajet : こうえんに 行く (aller au parc) mais こうえんを あるく (marcher dans le parc, le traverser). Ce を de parcours surprend les francophones, il est pourtant régulier. Il apparaît avec あるく, わたる, とおる.",
         },
       ],
     },
@@ -159,7 +159,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "も signifie « aussi », et son fonctionnement est mécanique : il REMPLACE は, が et を, il ne s'y ajoute jamais. わたしは 行きます devient わたしも 行きます. En revanche il se combine avec に, で et と : とうきょうにも 行きます (je vais aussi à Tokyo), ともだちとも 行きます.",
+            "も signifie « aussi », et son fonctionnement est mécanique : il remplace は, が et を, il ne s'y ajoute jamais. わたしは 行きます devient わたしも 行きます. En revanche il se combine avec に, で et と : とうきょうにも 行きます (je vais aussi à Tokyo), ともだちとも 行きます.",
         },
         {
           type: "example",
@@ -167,12 +167,12 @@ export const unit13: CourseUnit = {
           romanization: "watashi mo eiga o mimasu.",
           translation: "Moi aussi, je regarde le film.",
           content:
-            "わたしはも est une faute que tous les débutants commettent une fois : も prend la place de は, comme un remplaçant. Attention aussi au sens exact — ici c'est moi qui viens en plus des autres. Pour dire « je regarde aussi un film », en plus d'autre chose, il faudrait déplacer la particule : えいがも 見ます.",
+            "わたしはも est une faute que tous les débutants commettent une fois : も prend la place de は, comme un remplaçant. Attention aussi au sens exact : ici c'est moi qui viens en plus des autres. Pour dire « je regarde aussi un film », en plus d'autre chose, il faudrait déplacer la particule : えいがも 見ます.",
         },
         {
           type: "text",
           content:
-            "の relie deux noms : le déterminant à gauche, le déterminé à droite. ともだちの ほん signifie le livre de l'ami. L'ordre est l'inverse du français et il est constant — 日本語の せんせい (le professeur de japonais), 駅の まえ (le devant de la gare), わたしの かばん. On peut enchaîner plusieurs の : ともだちの おかあさんの くるま, la voiture de la mère de mon ami.",
+            "の relie deux noms : le déterminant à gauche, le déterminé à droite. ともだちの ほん signifie le livre de l'ami. L'ordre est l'inverse du français et il est constant : 日本語の せんせい (le professeur de japonais), 駅の まえ (le devant de la gare), わたしの かばん. On peut enchaîner plusieurs の : ともだちの おかあさんの くるま, la voiture de la mère de mon ami.",
         },
         {
           type: "tip",
@@ -232,9 +232,9 @@ export const unit13: CourseUnit = {
   },
 
   keyPoints: [
-    "Une particule se place APRÈS le mot qu'elle marque : とうきょうに = « à Tokyo ». Elle fonctionne comme une étiquette collée derrière, pas comme une préposition placée devant.",
+    "Une particule se place **après** le mot qu'elle marque : とうきょうに = « à Tokyo ». Elle fonctionne comme une étiquette collée derrière, pas comme une préposition placée devant.",
     "は pose le thème (« quant à… »), が identifie ou apporte l'information neuve : une question en だれが reçoit une réponse en が, un sujet déjà connu prend は.",
-    "を marque l'objet direct, に le point d'arrivée et l'heure précise, で le moyen et le lieu de l'action, へ la direction — et へ se prononce « e ».",
+    "を marque l'objet direct, に le point d'arrivée et l'heure précise, で le moyen et le lieu de l'action, へ la direction (へ se prononce « e »).",
     "と signifie « avec » devant une personne et « et » entre deux noms ; から … まで encadre un trajet ou une durée.",
     "も remplace は, が et を au lieu de s'y ajouter (わたしも, jamais わたしはも), mais se combine avec に, で et と.",
     "の relie deux noms dans l'ordre inverse du français : 駅の まえ, le devant de la gare.",

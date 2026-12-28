@@ -18,7 +18,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais écrit formel n'est pas du japonais oral transcrit : c'est un autre système, avec ses formes verbales, ses conjonctions et son vocabulaire. Le japonais distingue deux styles, et un texte en choisit un seul. Le 敬体 (keitai), c'est です・ます : lettres, courriels, manuels scolaires, brochures adressées à un lecteur identifié. Le 常体 (joutai), c'est だ・である : articles de presse, mémoires universitaires, rapports d'entreprise, comptes rendus — tous les textes où l'auteur expose des faits sans s'adresser à quelqu'un en particulier.",
+            "Le japonais écrit formel est un autre système que l'oral, avec ses formes verbales, ses conjonctions et son vocabulaire. Le japonais distingue deux styles, et un texte en choisit un seul. Le 敬体 (keitai), c'est です・ます : lettres, courriels, manuels scolaires, brochures adressées à un lecteur identifié. Le 常体 (joutai), c'est だ・である : articles de presse, mémoires universitaires, rapports d'entreprise, comptes rendus, et tous les textes où l'auteur expose des faits sans s'adresser à quelqu'un en particulier.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit37: CourseUnit = {
           romanization: "nihon no jinkou wa genshou shite iru.",
           translation: "La population du Japon diminue.",
           content:
-            "Le verbe reste à la forme neutre : 減少している, et non 減少しています. Ce n'est pas de la familiarité — c'est la neutralité. Note aussi que l'écrit n'abrège jamais ている en てる : 「減少してる」 appartient exclusivement à l'oral.",
+            "Le verbe reste à la forme neutre : 減少している, et non 減少しています. Ce n'est pas familier, mais neutre. Note aussi que l'écrit n'abrège jamais ている en てる : 「減少してる」 appartient exclusivement à l'oral.",
         },
         {
           type: "example",
@@ -65,7 +65,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Un texte japonais formel articule ses idées avec un jeu de conjonctions fermé, six mots pour l'essentiel. Chacune a un double oral que tu connais déjà, et l'employer à l'écrit trahit immédiatement le niveau. Ces mots ouvrent la phrase et sont suivis d'une virgule 、 — jamais placés au milieu comme le « mais » français.",
+            "Un texte japonais formel articule ses idées avec un jeu de conjonctions fermé, six mots pour l'essentiel. Chacune a un double oral que tu connais déjà, et l'employer à l'écrit trahit immédiatement le niveau. Ces mots ouvrent la phrase et sont suivis d'une virgule 、, jamais placés au milieu comme le « mais » français.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit37: CourseUnit = {
           translation:
             "Le tarif est élevé. Par ailleurs, les démarches sont compliquées. Qui plus est, cela prend du temps.",
           content:
-            "また ajoute un élément de même rang, à plat, comme un deuxième point d'une liste : c'est le それに de l'oral. さらに ajoute en renchérissant — l'argument suivant pèse plus lourd que le précédent. Les confondre n'est pas une faute de grammaire, mais fait perdre la hiérarchie que tu voulais donner.",
+            "また ajoute un élément de même rang, à plat, comme un deuxième point d'une liste : c'est le それに de l'oral. さらに ajoute en renchérissant : l'argument suivant pèse plus lourd que le précédent. Les confondre n'est pas une faute de grammaire, mais fait perdre la hiérarchie que tu voulais donner.",
         },
         {
           type: "example",
@@ -121,7 +121,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "La deuxième différence entre les deux registres est lexicale, et elle est massive. Le japonais dispose souvent de deux mots pour une même idée : un mot natif (和語), court, en hiragana ou avec un kanji suivi d'okurigana, et un composé sino-japonais (漢語), en deux kanji, auquel on ajoute する pour en faire un verbe. Le natif domine l'oral, le sino-japonais domine l'écrit formel. Ce n'est pas une question de politesse : c'est une question de densité et de précision.",
+            "La deuxième différence entre les deux registres est lexicale, et elle est massive. Le japonais dispose souvent de deux mots pour une même idée : un mot natif (和語), court, en hiragana ou avec un kanji suivi d'okurigana, et un composé sino-japonais (漢語), en deux kanji, auquel on ajoute する pour en faire un verbe. Le natif domine l'oral, le sino-japonais domine l'écrit formel. Ce choix tient à la densité et à la précision, pas à la politesse.",
         },
         {
           type: "example",
@@ -174,7 +174,7 @@ export const unit37: CourseUnit = {
           translation:
             "Ces dernières années, la population des régions diminue. À l'inverse, celle de Tokyo continue d'augmenter. Par conséquent, on estime que l'écart entre les territoires va encore se creuser.",
           content:
-            "Trois phrases, deux connecteurs, et la structure est donnée : constat, contraste, conclusion. Un lecteur qui n'aurait reconnu que 一方 et したがって saurait déjà que le texte oppose deux zones et en tire une conséquence — sans avoir lu 地域 ni 考えられる.",
+            "Trois phrases, deux connecteurs, et la structure est donnée : constat, contraste, conclusion. Un lecteur qui n'aurait reconnu que 一方 et したがって saurait déjà que le texte oppose deux zones et en tire une conséquence, sans avoir lu 地域 ni 考えられる.",
         },
         {
           type: "text",
@@ -194,7 +194,7 @@ export const unit37: CourseUnit = {
         {
           type: "text",
           content:
-            "Exercice de production, à faire une fois par semaine : prends un message que tu as écrit à un ami japonais et réécris-le en style である. Tu devras remplacer les contractions, changer でも en しかし, transformer les verbes courants en composés sino-japonais et supprimer les particules finales ね et よ. Le texte obtenu sera plus court que l'original — c'est le signe que tu as réussi.",
+            "Exercice de production, à faire une fois par semaine : prends un message que tu as écrit à un ami japonais et réécris-le en style である. Tu devras remplacer les contractions, changer でも en しかし, transformer les verbes courants en composés sino-japonais et supprimer les particules finales ね et よ. Le texte obtenu sera plus court que l'original : c'est le signe que tu as réussi.",
         },
       ],
     },
@@ -257,11 +257,11 @@ export const unit37: CourseUnit = {
   },
 
   keyPoints: [
-    "Un texte formel — mémoire, rapport, article de presse — s'écrit en である体 : 減少している、問題である、ではない. です・ます est réservé aux textes adressés à un lecteur (lettre, courriel, brochure).",
+    "Un texte formel (mémoire, rapport, article de presse) s'écrit en である体 : 減少している、問題である、ではない. です・ます est réservé aux textes adressés à un lecteur (lettre, courriel, brochure).",
     "On ne mélange jamais les deux styles dans un même texte : le style se décide à la première phrase et se tient jusqu'au point final.",
     "Six connecteurs suffisent à l'écrit, chacun avec son double oral : しかし (でも), したがって (だから), また (それに), さらに qui renchérit, 一方 qui met deux éléments en balance, なお qui ajoute une remarque secondaire.",
     "À l'écrit, le composé sino-japonais en 〜する remplace le verbe courant : 増加する pour 増える, 到着する pour 着く, 購入する pour 買う. Employé à l'oral, il rend le propos raide et administratif.",
-    "Pour lire vite, repère d'abord les connecteurs : ils donnent le squelette du texte — constat, contraste, conclusion — avant que tu aies compris chaque mot.",
+    "Pour lire vite, repère d'abord les connecteurs : ils donnent le squelette du texte (constat, contraste, conclusion) avant que tu aies compris chaque mot.",
   ],
 
   vocabulary: [
@@ -497,7 +497,7 @@ export const unit37: CourseUnit = {
       correctAnswer: "しかし",
       options: ["しかし", "でも", "だから", "それに"],
       optionsHint: ["shikashi", "demo", "dakara", "sore ni"],
-      hint: "Le mot juste veut dire « cependant » — et il doit appartenir à la langue écrite.",
+      hint: "Le mot juste veut dire « cependant », et il doit appartenir à la langue écrite.",
     },
     {
       id: "unit-37-ex3",
@@ -537,7 +537,7 @@ export const unit37: CourseUnit = {
       question: "Remets les éléments dans l'ordre : « Cependant, la cause n'est toujours pas connue. »",
       correctAnswer: "しかし、原因はまだ分かっていない。",
       options: ["しかし", "原因", "は", "まだ", "分かって", "いない"],
-      hint: "Le connecteur ouvre la phrase, le verbe la ferme — et l'écrit n'abrège pas ていない.",
+      hint: "Le connecteur ouvre la phrase, le verbe la ferme, et l'écrit n'abrège pas ていない.",
     },
     {
       id: "unit-37-ex7",

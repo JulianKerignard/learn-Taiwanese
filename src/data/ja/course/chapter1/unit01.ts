@@ -7,7 +7,7 @@ export const unit01: CourseUnit = {
   titleNative: "ひらがな：あ行とか行",
   chapter: 1,
   description:
-    "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
+    "Les dix premiers hiragana, et le principe de tous les kana : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
   icon: "あ",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais s'écrit avec trois systèmes mélangés dans la même phrase. Les hiragana (ひらがな) notent la grammaire et les mots japonais. Les katakana (カタカナ) notent les mots venus de l'étranger. Les kanji (漢字) sont les caractères empruntés au chinois, qui portent le sens des mots pleins. Cela paraît beaucoup — en pratique les hiragana suffisent à tout écrire, et c'est par eux qu'on commence.",
+            "Le japonais s'écrit avec trois systèmes mélangés dans la même phrase. Les hiragana (ひらがな) notent la grammaire et les mots japonais. Les katakana (カタカナ) notent les mots venus de l'étranger. Les kanji (漢字) sont les caractères empruntés au chinois, qui portent le sens des mots pleins. Cela paraît beaucoup : en pratique les hiragana suffisent à tout écrire, et c'est par eux qu'on commence.",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit01: CourseUnit = {
           romanization: "watashi wa Furansu kara kimashita.",
           translation: "Je viens de France.",
           content:
-            "Une seule phrase, les trois écritures : わたしは et から来ました en hiragana, フランス en katakana parce que c'est un nom étranger, 来 en kanji. Tu n'as rien à comprendre ici — juste à voir que le mélange est la norme, pas l'exception.",
+            "Une seule phrase, les trois écritures : わたしは et から来ました en hiragana, フランス en katakana parce que c'est un nom étranger, 来 en kanji. Tu n'as rien à comprendre ici : juste à voir que le mélange est la norme, pas l'exception.",
         },
         {
           type: "text",
@@ -47,15 +47,15 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Tout le système repose sur cinq voyelles, toujours prononcées de la même façon, sans exception et sans liaison. C'est une bonne nouvelle pour un francophone : il n'y a pas de piège de prononciation comme en anglais.",
+            "Tout le système repose sur cinq voyelles, toujours prononcées de la même façon, sans exception et sans liaison. Il n'y a donc pas de piège de prononciation comme en anglais.",
         },
         {
           type: "example",
           native: "あ い う え お",
           romanization: "a i u e o",
-          translation: "a — i — ou — é — o",
+          translation: "a, i, ou, é, o",
           content:
-            "あ = « a » de patte. い = « i » de lit. う = « ou » de loup, mais sans arrondir les lèvres — c'est un « ou » relâché, presque neutre. え = « é » de été, jamais « è ». お = « o » de sotte, jamais « ô ».",
+            "あ = « a » de patte. い = « i » de lit. う = « ou » de loup, mais sans arrondir les lèvres : c'est un « ou » relâché, presque neutre. え = « é » de été, jamais « è ». お = « o » de sotte, jamais « ô ».",
         },
         {
           type: "warning",
@@ -79,15 +79,15 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "Passé les voyelles, tous les autres hiragana suivent la même logique : une consonne combinée à une des cinq voyelles, dans l'ordre a-i-u-e-o. La ligne か donne か き く け こ, soit ka-ki-ku-ke-ko. Ce schéma se répète pour chaque consonne — apprendre les kana revient donc à apprendre un tableau, pas une liste.",
+            "Passé les voyelles, tous les autres hiragana suivent la même logique : une consonne combinée à une des cinq voyelles, dans l'ordre a-i-u-e-o. La ligne か donne か き く け こ, soit ka-ki-ku-ke-ko. Ce schéma se répète pour chaque consonne : apprendre les kana revient donc à apprendre un tableau, pas une liste.",
         },
         {
           type: "example",
           native: "か き く け こ",
           romanization: "ka ki ku ke ko",
-          translation: "ka — ki — kou — ké — ko",
+          translation: "ka, ki, kou, ké, ko",
           content:
-            "Le k japonais est plus léger qu'en français, sans souffle marqué. Note la forme : か et こ partagent un même geste d'attaque, き et く sont les plus faciles à confondre au début — き a trois traits horizontaux, く n'en a aucun.",
+            "Le k japonais est plus léger qu'en français, sans souffle marqué. Note la forme : か et こ partagent un même geste d'attaque, き et く sont les plus faciles à confondre au début. き a trois traits horizontaux, く n'en a aucun.",
         },
         {
           type: "example",
@@ -119,7 +119,7 @@ export const unit01: CourseUnit = {
         {
           type: "text",
           content:
-            "L'ordre des traits n'est pas décoratif : il donne à la forme son équilibre et il conditionne la lecture de l'écriture cursive. Trois règles couvrent presque tous les cas — de haut en bas, de gauche à droite, l'horizontale avant la verticale qui la croise.",
+            "L'ordre des traits n'est pas décoratif : il donne à la forme son équilibre et il conditionne la lecture de l'écriture cursive. Trois règles couvrent presque tous les cas : de haut en bas, de gauche à droite, l'horizontale avant la verticale qui la croise.",
         },
         {
           type: "tip",
@@ -172,7 +172,7 @@ export const unit01: CourseUnit = {
     "Cinq voyelles invariables : あ a, い i, う ou (lèvres plates), え é, お o. Jamais de liaison, jamais de « è » ni de « ô ».",
     "Les lignes se construisent consonne + voyelle dans l'ordre a-i-u-e-o : か き く け こ = ka ki ku ke ko.",
     "Allonger une voyelle change le mot : いえ (maison) et いいえ (non) ne sont pas le même mot.",
-    "き et く sont les deux formes les plus faciles à confondre — き porte des traits horizontaux, く n'en a aucun.",
+    "き et く sont les deux formes les plus faciles à confondre : き porte des traits horizontaux, く n'en a aucun.",
   ],
 
   vocabulary: [

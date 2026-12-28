@@ -7,7 +7,7 @@ export const unit27: CourseUnit = {
   titleNative: "說說你的一天",
   chapter: 5,
   description:
-    "Apprends à raconter une séquence d'événements en combinant les particules d'aspect (了, 過, 會) et les connecteurs temporels. Découvre la salutation culturelle 你吃了嗎？ et maîtrise l'aspect progressif avec 正在.",
+    "Raconter des événements dans l'ordre, avec les particules (了, 過, 會) et les mots de liaison. La salutation 你吃了嗎？, et 正在 pour une action en cours.",
   icon: "天",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour raconter sa journée, il ne suffit pas de lister des actions — il faut les enchaîner de manière fluide. Le chinois utilise des marqueurs temporels et des connecteurs de séquence pour structurer un récit. Comme vu dans les unités précédentes, 了 marque l'accomplissement d'une action (unité 15), 過 l'expérience (unité 16), et 了₂ le changement de situation (unité 21). Cette unité se concentre sur COMMENT les combiner dans un récit cohérent.",
+            "Pour raconter sa journée, il ne suffit pas de lister des actions : il faut les enchaîner de manière fluide. Le chinois utilise des marqueurs temporels et des connecteurs de séquence pour structurer un récit. Tu sais déjà que 了 marque l'accomplissement d'une action (unité 42), 過 l'expérience (unité 43), et 了₂ le changement de situation (unité 56). Cette unité se concentre sur comment les combiner dans un récit cohérent.",
         },
         {
           type: "text",
@@ -35,7 +35,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Les marqueurs de temps de la journée structurent le récit par moments : 早上 (zǎoshang, le matin), 中午 (zhōngwǔ, midi), 下午 (xiàwǔ, l'après-midi), 晚上 (wǎnshang, le soir). En chinois, ces marqueurs se placent AVANT le verbe, souvent en tête de phrase ou juste après le sujet.",
+            "Les marqueurs de temps de la journée structurent le récit par moments : 早上 (zǎoshang, le matin), 中午 (zhōngwǔ, midi), 下午 (xiàwǔ, l'après-midi), 晚上 (wǎnshang, le soir). En chinois, ces marqueurs se placent **avant** le verbe, souvent en tête de phrase ou juste après le sujet.",
         },
         {
           type: "example",
@@ -96,12 +96,12 @@ export const unit27: CourseUnit = {
         {
           type: "warning",
           content:
-            "正在 / 在 ne s'utilise PAS avec les verbes d'état comme 是, 喜歡, 知道. On ne dit pas *我正在喜歡. Comme pour 了, seules les actions dynamiques acceptent l'aspect progressif.",
+            "正在 / 在 ne s'utilise pas avec les verbes d'état comme 是, 喜歡, 知道. On ne dit pas *我正在喜歡. Comme pour 了, seules les actions dynamiques acceptent l'aspect progressif.",
         },
       ],
     },
     {
-      title: "La salutation secrète : 你吃了嗎？",
+      title: "Une salutation : 你吃了嗎？",
       type: "culture",
       content: [
         {
@@ -113,7 +113,7 @@ export const unit27: CourseUnit = {
           type: "example",
           native: "嘿，你吃了嗎？",
           romanization: "hēi, nǐ chī le ma?",
-          translation: "Hey, tu as mangé ? (= Ça va ?)",
+          translation: "Hé, tu as mangé ? (= Ça va ?)",
           content: "Salutation quotidienne, pas une vraie question sur le repas.",
         },
         {
@@ -129,13 +129,13 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "La journée typique d'un Taïwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-déjeuner, omniprésent à chaque coin de rue. On y achète un 蛋餅 (dàn bǐng, crêpe aux œufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le déjeuner, c'est souvent un 便當 (biàndāng, bento/boîte repas) acheté dans un des innombrables petits restaurants.",
+            "La journée typique d'un Taïwanais commence souvent au 早餐店 (zǎocāndiàn), le petit magasin de petit-déjeuner, à chaque coin de rue. On y achète un 蛋餅 (dàn bǐng, crêpe aux œufs) ou un 三明治 (sānmíngzhì, sandwich) avec un 豆漿 (doujiāng, lait de soja). Le déjeuner, c'est souvent un 便當 (biàndāng, bento/boîte repas) acheté dans un des innombrables petits restaurants.",
         },
         {
           type: "example",
           native: "我早上去早餐店買了蛋餅，然後去上班。",
           romanization: "wǒ zǎoshang qù zǎocāndiàn mǎi le dàn bǐng, ránhòu qù shàngbān.",
-          translation: "Ce matin je suis allé au petit-dej acheter une crêpe aux œufs, puis je suis allé travailler.",
+          translation: "Ce matin je suis allé acheter une crêpe aux œufs à la boutique de petit-déjeuner, puis je suis allé travailler.",
           content: "Structure typique pour raconter sa matinée.",
         },
         {
@@ -146,7 +146,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour raconter une histoire fluide en chinois, tu as besoin de connecteurs qui structurent le temps. Voici les essentiels au-delà de 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure est très utile pour décrire le multitache quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles — on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois — et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taïwan depuis 2 ans — et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taïwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours SANS EXCEPTION.",
+            "Pour raconter une histoire fluide en chinois, tu as besoin de connecteurs qui structurent le temps. Voici ceux qui complètent 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure sert à décrire le multitâche quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles : on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois, et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taïwan depuis 2 ans, et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taïwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours sans exception.",
         },
         {
           type: "example",
@@ -172,7 +172,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est PAS une vraie question sur la nourriture — c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taïwanais l'utilisent moins, mais tu l'entendras quand même régulièrement. Si on te le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne réponds pas par un exposé détaillé de ton menu — souris et dis 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation révèle quelque chose de profond sur la culture taïwanaise : l'importance de la nourriture comme lien social. À Taïwan, manger ensemble est l'activité sociale par excellence. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui t'invite à déjeuner te fait un honneur. Un ami qui partage son plat te montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) — ne détaille pas ton itinéraire, dis juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) — réponds simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) — réponds 還不錯 (hái búcuò, pas mal).",
+            "La salutation 你吃了嗎？ (nǐ chī le ma?, tu as mangé ?) est l'une des particularités les plus connues de la culture chinoise. Ce n'est pas une vraie question sur la nourriture : c'est l'équivalent de « ça va ? ». Elle vient d'une époque où les famines étaient courantes et manger était un privilège. Demander si quelqu'un avait mangé, c'était s'assurer qu'il allait bien, qu'il avait de quoi survivre.\n\nAujourd'hui c'est resté comme salutation, surtout entre voisins, collègues et personnes âgées. Les jeunes Taïwanais l'utilisent moins, mais tu l'entendras quand même régulièrement. Si on te le demande, la réponse standard est 吃了 (chī le, j'ai mangé) même si ce n'est pas vrai. Ne réponds pas par un exposé détaillé de ton menu : souris et dis 吃了，你呢？(chī le, nǐ ne?, j'ai mangé, et toi ?).\n\nCette salutation montre l'importance de la nourriture comme lien social. À Taïwan, on se voit surtout pour manger. On ne dit pas « on se voit ? » mais 要不要一起吃飯？(yào bú yào yìqǐ chīfàn?, on mange ensemble ?). Les relations se construisent et se maintiennent autour de la table. Un collègue qui t'invite à déjeuner te fait un honneur. Un ami qui partage son plat te montre son affection.\n\nAutres salutations courantes qui ne sont pas de vraies questions :\n- 去哪裡？(qù nǎlǐ?, tu vas où ?) : ne détaille pas ton itinéraire, dis juste 出去走走 (chūqù zǒuzǒu, je sors faire un tour).\n- 下班了？(xiàbān le?, tu as fini le travail ?) : réponds simplement 對啊 (duì a, oui).\n- 最近怎麼樣？(zuìjìn zěnmeyàng?, comment ça va ces derniers temps ?) : réponds 還不錯 (hái búcuò, pas mal).",
         },
         {
           type: "example",
@@ -232,7 +232,7 @@ export const unit27: CourseUnit = {
         speaker: "小華",
         native: "這個週末我會帶你去吃早餐店，先吃蛋餅，然後喝豆漿。",
         romanization: "zhège zhōumò wǒ huì dài nǐ qù chī zǎocāndiàn, xiān chī dàn bǐng, ránhòu hē dòujiāng.",
-        french: "Ce week-end je t'emmènerai manger dans un petit-dej, d'abord des crêpes aux œufs, puis du lait de soja.",
+        french: "Ce week-end je t'emmènerai manger dans une boutique de petit-déjeuner, d'abord des crêpes aux œufs, puis du lait de soja.",
       },
     ],
   },

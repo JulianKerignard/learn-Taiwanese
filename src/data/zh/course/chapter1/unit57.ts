@@ -7,7 +7,7 @@ export const unit57: CourseUnit = {
   titleNative: "學校與教室",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire de l'école et de la classe, la structure 在+lieu+verbe, les expressions 上課/下課, et découvrir le système scolaire taïwanais",
+    "L'école et la salle de classe, la structure 在+lieu+verbe, les expressions 上課/下課, et le système scolaire taïwanais.",
   icon: "校",
 
   sections: [
@@ -34,7 +34,7 @@ export const unit57: CourseUnit = {
           romanization: "shū, bǐ, zhǐ",
           translation: "Livre, stylo, papier",
           content:
-            "Les trois fournitures scolaires de base. 書 (shū, livre) est l'un des caractères les plus importants — on le retrouve dans 書法 (shūfǎ, calligraphie), 書店 (shūdiàn, librairie), 讀書 (dúshū, lire/étudier). 筆 (bǐ, stylo/pinceau) est l'outil d'écriture, et 紙 (zhǐ, papier) est une des quatre grandes inventions chinoises.",
+            "Les trois fournitures scolaires de base. 書 (shū, livre) est l'un des caractères les plus importants : on le retrouve dans 書法 (shūfǎ, calligraphie), 書店 (shūdiàn, librairie), 讀書 (dúshū, lire/étudier). 筆 (bǐ, stylo/pinceau) est l'outil d'écriture, et 紙 (zhǐ, papier) est une des quatre grandes inventions chinoises.",
         },
         {
           type: "example",
@@ -50,17 +50,17 @@ export const unit57: CourseUnit = {
           romanization: "lǎoshī zài hēibǎn shàng xiě zì.",
           translation: "Le professeur écrit des caractères au tableau.",
           content:
-            "黑板 (hēibǎn) signifie littéralement « planche noire » — c'est le tableau noir. À Taïwan, beaucoup d'écoles utilisent encore des tableaux noirs traditionnels, bien que les tableaux blancs et les écrans numériques se répandent. 寫字 (xiě zì) = écrire des caractères.",
+            "黑板 (hēibǎn) signifie littéralement « planche noire » : c'est le tableau noir. À Taïwan, beaucoup d'écoles utilisent encore des tableaux noirs traditionnels, bien que les tableaux blancs et les écrans numériques se répandent. 寫字 (xiě zì) = écrire des caractères.",
         },
         {
           type: "text",
           content:
-            "Les termes liés aux activités scolaires sont essentiels : 上課 (shàngkè, aller en cours / commencer le cours), 下課 (xiàkè, finir le cours / avoir la pause), 考試 (kǎoshì, examen), 作業 (zuòyè, devoirs) et 功課 (gōngkè, travail scolaire / devoirs). 同學 (tóngxué) désigne les camarades de classe — littéralement « ceux qui étudient ensemble » (同 = ensemble, 學 = étudier).",
+            "Les mots de la vie de classe : 上課 (shàngkè, aller en cours / commencer le cours), 下課 (xiàkè, finir le cours / avoir la pause), 考試 (kǎoshì, examen), 作業 (zuòyè, devoirs) et 功課 (gōngkè, travail scolaire / devoirs). 同學 (tóngxué) désigne les camarades de classe, littéralement « ceux qui étudient ensemble » (同 = ensemble, 學 = étudier).",
         },
         {
           type: "tip",
           content:
-            "Ne confonds pas 作業 (zuòyè) et 功課 (gōngkè) : les deux peuvent signifier « devoirs », mais 功課 est plus général et peut aussi désigner le travail scolaire dans son ensemble. À Taïwan, on entend plus souvent 功課 dans le langage courant : 你的功課寫了沒？(Tu as fait tes devoirs ?) est une phrase que tous les enfants taïwanais connaissent !",
+            "Ne confonds pas 作業 (zuòyè) et 功課 (gōngkè) : les deux peuvent signifier « devoirs », mais 功課 est plus général et peut aussi désigner le travail scolaire dans son ensemble. À Taïwan, on entend plus souvent 功課 dans le langage courant : 你的功課寫了沒？(Tu as fait tes devoirs ?) est une phrase que tous les enfants taïwanais connaissent.",
         },
       ],
     },
@@ -71,7 +71,7 @@ export const unit57: CourseUnit = {
         {
           type: "text",
           content:
-            "En chinois, pour dire « faire quelque chose quelque part », on utilise la structure : sujet + 在 (zài) + lieu + verbe. C'est l'inverse du français ! En français, on dit « j'étudie à la bibliothèque » (verbe puis lieu), mais en chinois, le lieu vient AVANT le verbe : 我在圖書館讀書 (wǒ zài túshūguǎn dúshū). C'est une des structures les plus importantes du chinois.",
+            "En chinois, pour dire « faire quelque chose quelque part », on utilise la structure : sujet + 在 (zài) + lieu + verbe. C'est l'inverse du français. En français, on dit « j'étudie à la bibliothèque » (verbe puis lieu), mais en chinois, le lieu vient **avant** le verbe : 我在圖書館讀書 (wǒ zài túshūguǎn dúshū). C'est une des structures les plus importantes du chinois.",
         },
         {
           type: "example",
@@ -79,7 +79,7 @@ export const unit57: CourseUnit = {
           romanization: "wǒ zài jiàoshì shàngkè.",
           translation: "J'ai cours dans la salle de classe.",
           content:
-            "Structure : sujet (我) + 在 + lieu (教室) + verbe (上課). 在 indique l'endroit où l'action se déroule. Cette structure est obligatoire — on ne peut PAS dire 我上課在教室 (mettre le lieu après le verbe serait incorrect en chinois standard).",
+            "Structure : sujet (我) + 在 + lieu (教室) + verbe (上課). 在 indique l'endroit où l'action se déroule. Cette structure est obligatoire : on ne peut pas dire 我上課在教室 (mettre le lieu après le verbe serait incorrect en chinois standard).",
         },
         {
           type: "example",
@@ -87,7 +87,7 @@ export const unit57: CourseUnit = {
           romanization: "tā zài túshūguǎn dúshū.",
           translation: "Il étudie à la bibliothèque.",
           content:
-            "讀書 (dúshū) signifie « lire/étudier ». Attention : 讀書 peut aussi signifier « faire ses études » au sens large. 他在讀書 = il est en train d'étudier OU il fait des études (il est étudiant). Le contexte précise le sens.",
+            "讀書 (dúshū) signifie « lire/étudier ». Attention : 讀書 peut aussi signifier « faire ses études » au sens large. 他在讀書 = il est en train d'étudier ou il fait des études (il est étudiant). Le contexte précise le sens.",
         },
         {
           type: "example",
@@ -100,7 +100,7 @@ export const unit57: CourseUnit = {
         {
           type: "text",
           content:
-            "上課 (shàngkè) et 下課 (xiàkè) sont deux expressions indispensables. 上 (shàng, monter/commencer) et 下 (xià, descendre/finir) forment une paire d'opposés très productive en chinois. On retrouve cette paire dans : 上班/下班 (commencer/finir le travail), 上車/下車 (monter/descendre d'un véhicule), 上網/下線 (se connecter/se déconnecter).",
+            "上課 (shàngkè) et 下課 (xiàkè) marquent le début et la fin d'un cours. 上 (shàng, monter/commencer) et 下 (xià, descendre/finir) forment une paire d'opposés très productive en chinois. On retrouve cette paire dans : 上班/下班 (commencer/finir le travail), 上車/下車 (monter/descendre d'un véhicule), 上網/下線 (se connecter/se déconnecter).",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit57: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour retenir l'ordre « 在 + lieu + verbe », pense que le chinois donne d'abord le « décor » (où), puis l'« action » (quoi). C'est comme au cinéma : on montre d'abord le lieu, puis l'action qui s'y déroule. Ce principe s'applique aussi au temps : les expressions de temps viennent AVANT le verbe en chinois.",
+            "Pour retenir l'ordre « 在 + lieu + verbe », pense que le chinois donne d'abord le « décor » (où), puis l'« action » (quoi). C'est comme au cinéma : on montre d'abord le lieu, puis l'action qui s'y déroule. Ce principe s'applique aussi au temps : les expressions de temps viennent **avant** le verbe en chinois.",
         },
       ],
     },
@@ -137,7 +137,7 @@ export const unit57: CourseUnit = {
           romanization: "táiwān de xuéshēng hěn yònggōng.",
           translation: "Les étudiants taïwanais sont très studieux.",
           content:
-            "用功 (yònggōng) signifie « studieux, travailleur ». L'éducation est une valeur fondamentale dans la culture taïwanaise, héritée de la tradition confucéenne (儒家, rújiā). Les parents investissent énormément dans l'éducation de leurs enfants, et la réussite scolaire est une source de fierté familiale.",
+            "用功 (yònggōng) signifie « studieux, travailleur ». L'importance donnée à l'éducation dans la culture taïwanaise vient de la tradition confucéenne (儒家, rújiā). Les parents investissent beaucoup dans l'éducation de leurs enfants, et la réussite scolaire est une source de fierté familiale.",
         },
         {
           type: "example",
@@ -145,7 +145,7 @@ export const unit57: CourseUnit = {
           romanization: "hěn duō xuéshēng xiàkè hòu qù bǔxíbān.",
           translation: "Beaucoup d'élèves vont au cours de soutien après l'école.",
           content:
-            "Les 補習班 (bǔxíbān) sont omniprésents à Taïwan. Ce sont des cours supplémentaires privés (anglais, maths, sciences, musique) que la grande majorité des élèves fréquentent après l'école. Le quartier de Nanyang Street (南陽街) à Taipei est célèbre pour sa concentration de 補習班. C'est un phénomène culturel unique en Asie de l'Est.",
+            "Les 補習班 (bǔxíbān) sont partout à Taïwan. Ce sont des cours supplémentaires privés (anglais, maths, sciences, musique) que la grande majorité des élèves fréquentent après l'école. Le quartier de Nanyang Street (南陽街) à Taipei est célèbre pour sa concentration de 補習班. C'est un phénomène propre à l'Asie de l'Est.",
         },
         {
           type: "example",
@@ -163,7 +163,7 @@ export const unit57: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu échanges avec des étudiants taïwanais, un bon sujet de conversation est 你讀什麼？(nǐ dú shénme? Qu'est-ce que tu étudies ?) ou 你在哪裡上學？(nǐ zài nǎlǐ shàngxué? Où vas-tu à l'école ?). Les Taïwanais aiment parler de leurs études et sont souvent curieux du système scolaire français !",
+            "Si tu échanges avec des étudiants taïwanais, un bon sujet de conversation est 你讀什麼？(nǐ dú shénme? Qu'est-ce que tu étudies ?) ou 你在哪裡上學？(nǐ zài nǎlǐ shàngxué? Où vas-tu à l'école ?). Les Taïwanais aiment parler de leurs études et sont souvent curieux du système scolaire français.",
         },
       ],
     },
@@ -178,7 +178,7 @@ export const unit57: CourseUnit = {
         native: "下課了！你下一節課是什麼？",
         romanization: "xiàkè le! nǐ xià yí jié kè shì shénme?",
         french: "C'est la pause ! Tu as quoi comme prochain cours ?",
-        note: "節 (jié) est le classificateur pour les cours/périodes. 下一節 = le prochain.",
+        note: "節 (jié) est le classificateur pour les cours et les périodes. 下一節 = le prochain.",
       },
       {
         speaker: "Emma",
@@ -192,7 +192,7 @@ export const unit57: CourseUnit = {
         native: "我也是！我們是同學。你的功課寫了嗎？",
         romanization: "wǒ yě shì! wǒmen shì tóngxué. nǐ de gōngkè xiě le ma?",
         french: "Moi aussi ! Nous sommes camarades de classe. Tu as fait tes devoirs ?",
-        note: "寫了嗎 = as-tu écrit/fait ?",
+        note: "寫了嗎 = l'as-tu écrit ?",
       },
       {
         speaker: "Emma",
@@ -213,7 +213,7 @@ export const unit57: CourseUnit = {
         native: "好主意！圖書館幾點開門？",
         romanization: "hǎo zhǔyì! túshūguǎn jǐ diǎn kāimén?",
         french: "Bonne idée ! À quelle heure ouvre la bibliothèque ?",
-        note: "開門 (kāimén) = ouvrir la porte / ouvrir.",
+        note: "開門 (kāimén) = ouvrir la porte, ouvrir.",
       },
       {
         speaker: "Wei",
@@ -227,16 +227,16 @@ export const unit57: CourseUnit = {
         native: "太好了！桌子上的書和筆是你的嗎？上課了，快走吧！",
         romanization: "tài hǎo le! zhuōzi shàng de shū hé bǐ shì nǐ de ma? shàngkè le, kuài zǒu ba!",
         french: "Super ! Le livre et le stylo sur la table sont à toi ? Le cours commence, dépêchons-nous !",
-        note: "快走吧 = dépêchons-nous / allons-y vite !",
+        note: "快走吧 = dépêchons-nous, allons-y vite.",
       },
     ],
   },
 
   keyPoints: [
-    "Le vocabulaire de l'école : 學校 (école), 教室 (salle de classe), 書 (livre), 筆 (stylo), 黑板 (tableau), 圖書館 (bibliothèque)",
-    "Structure 在 + lieu + verbe : le lieu se place AVANT le verbe (我在學校上課, pas 我上課在學校)",
-    "上課 (commencer le cours) / 下課 (finir le cours) — la paire 上/下 est très productive en chinois",
-    "Le système scolaire taïwanais est très exigeant — les 補習班 (cours de soutien) sont omniprésents",
+    "Le vocabulaire de l'école : 學校 (école), 教室 (salle de classe), 書 (livre), 筆 (stylo), 黑板 (tableau), 圖書館 (bibliothèque).",
+    "Structure 在 + lieu + verbe : le lieu se place **avant** le verbe (我在學校上課, pas 我上課在學校).",
+    "上課 (commencer le cours) / 下課 (finir le cours) : la paire 上/下 est très productive en chinois.",
+    "Le système scolaire taïwanais est très exigeant : beaucoup d'élèves suivent des cours de soutien (補習班).",
   ],
 
   vocabulary: [
@@ -280,7 +280,7 @@ export const unit57: CourseUnit = {
       term: "筆",
       romanization: "bǐ",
       reading: "ㄅㄧˇ",
-      french: "Stylo / Pinceau",
+      french: "Stylo, pinceau",
       english: "Pen / Brush",
       example: {
         sentence: "你有筆嗎？",
@@ -304,7 +304,7 @@ export const unit57: CourseUnit = {
       term: "桌子",
       romanization: "zhuōzi",
       reading: "ㄓㄨㄛ ㄗˇ",
-      french: "Table / Bureau",
+      french: "Table, bureau",
       english: "Table / Desk",
       example: {
         sentence: "書在桌子上。",
@@ -340,7 +340,7 @@ export const unit57: CourseUnit = {
       term: "上課",
       romanization: "shàngkè",
       reading: "ㄕㄤˋ ㄎㄜˋ",
-      french: "Aller en cours / Commencer le cours",
+      french: "Aller en cours, commencer le cours",
       english: "To attend class / Class starts",
       example: {
         sentence: "我們八點上課。",
@@ -352,7 +352,7 @@ export const unit57: CourseUnit = {
       term: "下課",
       romanization: "xiàkè",
       reading: "ㄒㄧㄚˋ ㄎㄜˋ",
-      french: "Finir le cours / Avoir la pause",
+      french: "Finir le cours, avoir la pause",
       english: "Class ends / Break time",
       example: {
         sentence: "下課了，我們去吃飯吧！",
@@ -412,7 +412,7 @@ export const unit57: CourseUnit = {
       term: "功課",
       romanization: "gōngkè",
       reading: "ㄍㄨㄥ ㄎㄜˋ",
-      french: "Devoirs / Travail scolaire",
+      french: "Devoirs, travail scolaire",
       english: "Homework / Schoolwork",
       example: {
         sentence: "你的功課寫了沒？",
@@ -428,10 +428,10 @@ export const unit57: CourseUnit = {
       type: "comprehension",
       question:
         "Dans la structure 在 + lieu + verbe, où se place le lieu par rapport au verbe ?",
-      correctAnswer: "Le lieu se place AVANT le verbe",
+      correctAnswer: "Le lieu se place avant le verbe",
       options: [
-        "Le lieu se place AVANT le verbe",
-        "Le lieu se place APRÈS le verbe",
+        "Le lieu se place avant le verbe",
+        "Le lieu se place après le verbe",
         "Le lieu peut se placer avant ou après le verbe",
         "Le lieu se place à la fin de la phrase",
       ],

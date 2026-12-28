@@ -7,7 +7,7 @@ export const unit20: CourseUnit = {
   titleNative: "禮貌和語言風格",
   chapter: 4,
   description:
-    "Maîtrise les niveaux de politesse en chinois, apprends à t'excuser correctement et découvre le concept fondamental de 面子 (la face).",
+    "Les degrés de politesse en chinois, les façons de s'excuser, et la notion de 面子 (la face).",
   icon: "禮",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit20: CourseUnit = {
           romanization: "bù hǎo yìsi, qǐngwèn yíxià...",
           translation: "Excusez-moi, puis-je demander...",
           content:
-            "不好意思 est l'expression la plus courante à Taïwan. Ce n'est pas une vraie excuse : c'est « désolé de déranger ». Les Taïwanais le disent des dizaines de fois par jour, comme les Français disent « pardon » en bousculant quelqu'un.",
+            "不好意思 est l'expression la plus courante à Taïwan. C'est moins une excuse qu'un « désolé de déranger ». Les Taïwanais le disent des dizaines de fois par jour, comme les Français disent « pardon » en bousculant quelqu'un.",
         },
         {
           type: "example",
@@ -55,7 +55,7 @@ export const unit20: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparaison FR/ZH : Les Français disent « pardon » pour tout (bousculade, question, excuse). Les Taïwanais disent 不好意思 pour tout. 對不起 est réservé aux vraies excuses — un peu comme « je suis vraiment désolé » en français.",
+            "Comparaison FR/ZH : Les Français disent « pardon » pour tout (bousculade, question, excuse). Les Taïwanais disent 不好意思 pour tout. 對不起 est réservé aux vraies excuses, un peu comme « je suis vraiment désolé » en français.",
         },
         {
           type: "tip",
@@ -103,7 +103,7 @@ export const unit20: CourseUnit = {
           romanization: "xīnkǔ le! nǐ zuò de hěn hǎo.",
           translation: "Bon travail ! Tu as bien fait.",
           content:
-            "辛苦了 (litt. « tu as souffert ») est une expression essentielle. On la dit au livreur, au collègue qui a travaillé dur, au serveur. C'est un remerciement chaleureux pour l'effort fourni.",
+            "辛苦了 (litt. « tu as souffert ») se dit tous les jours : on le dit au livreur, au collègue qui a travaillé dur, au serveur. C'est un remerciement chaleureux pour l'effort fourni.",
         },
         {
           type: "tip",
@@ -119,32 +119,32 @@ export const unit20: CourseUnit = {
         {
           type: "text",
           content:
-            "La communication non-verbale à Taïwan suit des règles différentes de la France. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir — tout cela a ses propres codes. Comprendre ces codes est aussi important que de connaître les mots.",
+            "La communication non verbale à Taïwan suit des règles différentes de la France. Les gestes, la distance physique, le contact visuel, la façon de donner et recevoir : tout cela a ses propres codes. Ces codes comptent autant que les mots.",
         },
         {
           type: "text",
           content:
-            "POINTER — En France, on pointe du doigt sans y penser. À Taïwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilise la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointe avec la main ouverte plutôt qu'avec un seul doigt.",
+            "**Pointer.** En France, on pointe du doigt sans y penser. À Taïwan, pointer quelqu'un ou quelque chose avec l'index est considéré comme impoli, voire agressif. Pour indiquer une direction ou une personne, utilise la main ouverte, paume vers le haut, dans un geste d'invitation. Pour montrer un objet dans un magasin, pointe avec la main ouverte plutôt qu'avec un seul doigt.",
         },
         {
           type: "text",
           content:
-            "LA TÊTE — Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter absolument à Taïwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps. Même ébouriffer les cheveux d'un enfant en signe d'affection peut choquer certains Taïwanais. Si tu veux montrer de l'affection à un enfant, tapote-lui l'épaule ou le dos.",
+            "**La tête.** Toucher la tête de quelqu'un, même d'un enfant, est un geste à éviter à Taïwan. L'influence bouddhiste considère la tête comme la partie la plus sacrée du corps. Même ébouriffer les cheveux d'un enfant en signe d'affection peut choquer certains Taïwanais. Si tu veux montrer de l'affection à un enfant, tapote-lui l'épaule ou le dos.",
         },
         {
           type: "text",
           content:
-            "DONNER ET RECEVOIR — À Taïwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Pour l'argent, la même règle s'applique : tendre le billet à deux mains est plus poli. Dans les magasins modernes, tu peux poser l'argent dans le petit plateau prévu sur le comptoir.",
+            "**Donner et recevoir.** À Taïwan, donner ou recevoir un objet (carte de visite, argent, cadeau, document) se fait idéalement avec les deux mains. Ce geste exprime le respect et l'attention. Pour l'argent, la même règle s'applique : tendre le billet à deux mains est plus poli. Dans les magasins modernes, tu peux poser l'argent dans le petit plateau prévu sur le comptoir.",
         },
         {
           type: "text",
           content:
-            "LA SALUTATION PHYSIQUE — Oublie la bise. Oublie les accolades. À Taïwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel mais ce n'est pas le réflexe local. Une poignée de main ferme « à la française » peut être perçue comme agressive — la poignée de main taïwanaise est plus souple.",
+            "**La salutation physique.** Oublie la bise. Oublie les accolades. À Taïwan, on se salue d'un hochement de tête, parfois accompagné d'un léger sourire. Une poignée de main est acceptable dans un contexte professionnel mais ce n'est pas le réflexe local. Une poignée de main ferme « à la française » peut être perçue comme agressive : la poignée de main taïwanaise est plus souple.",
         },
         {
           type: "warning",
           content:
-            "Le contact physique entre personnes du même sexe est beaucoup plus décontracté à Taïwan qu'en France. Deux amies se tiennent par le bras, deux amis se tapotent l'épaule — aucune connotation romantique. Inversement, le contact physique entre personnes de sexes différents est plus réservé en public.",
+            "Le contact physique entre personnes du même sexe est beaucoup plus décontracté à Taïwan qu'en France. Deux amies se tiennent par le bras, deux amis se tapotent l'épaule : aucune connotation romantique. Inversement, le contact physique entre personnes de sexes différents est plus réservé en public.",
         },
         {
           type: "tip",
@@ -154,12 +154,12 @@ export const unit20: CourseUnit = {
         {
           type: "warning",
           content:
-            "Évite de parler fort en public, surtout dans le MRT. Les Taïwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux — même les téléphones sont en mode vibreur.",
+            "Évite de parler fort en public, surtout dans le MRT. Les Taïwanais sont discrets et considèrent les conversations bruyantes comme une nuisance. Les wagons du MRT sont souvent silencieux : même les téléphones sont en mode vibreur.",
         },
       ],
     },
     {
-      title: "面子 - Sauver la face",
+      title: "面子 : sauver la face",
       type: "culture",
       content: [
         {
@@ -170,7 +170,7 @@ export const unit20: CourseUnit = {
         {
           type: "warning",
           content:
-            "Règle d'or : ne JAMAIS critiquer quelqu'un directement en public. Même si ton collègue a fait une erreur, ne le corrige pas devant les autres. Attends d'être en privé. Sinon, tu lui fais perdre la face — et il ne te le pardonnera peut-être jamais.",
+            "Ne critique jamais quelqu'un directement en public. Même si ton collègue a fait une erreur, ne le corrige pas devant les autres. Attends d'être en privé. Sinon, tu lui fais perdre la face, et il ne te le pardonnera peut-être jamais.",
         },
         {
           type: "text",
@@ -211,12 +211,12 @@ export const unit20: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour toi, Français habitué à la franchise : apprends à lire entre les lignes. Un Taïwanais qui hésite, sourit gêné ou dit « peut-être » te dit probablement « non ». C'est sa façon de préserver ta face ET la sienne.",
+            "Pour toi, Français habitué à la franchise : apprends à lire entre les lignes. Un Taïwanais qui hésite, sourit gêné ou dit « peut-être » te dit probablement « non ». C'est sa façon de préserver ta face et la sienne.",
         },
         {
           type: "text",
           content:
-            "面子 (miànzi, la face) est peut-être LE concept le plus important pour comprendre la société taïwanaise. Ce n'est pas juste « la fierté » — c'est un système social complet qui régit les interactions quotidiennes.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collègue présente son idée en réunion, même si elle est mauvaise, tu dis d'abord quelque chose de positif AVANT de suggérer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idée n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit ta vraie pensée en douceur.\n\n丟臉 (diūliǎn, perdre la face) : être critiqué en public, faire une erreur visible, être embarrassé devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taïwanais. Un employé corrigé devant ses collègues par son manager ne sera pas motivé — il sera humilié et pourrait même démissionner. Un étudiant ridiculisé devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un à ne pas être embarrassé. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est raté au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe — on attend d'être en privé ou on change subtilement de sujet.\n\nPour un Français, ça signifie concrètement :\n- Ne JAMAIS critiquer quelqu'un directement devant d'autres personnes. Même si tu as raison. Même si c'est important.\n- Toujours offrir une porte de sortie : dis 可能是因為... (kěnéng shì yīnwèi..., c'est peut-être parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait perçu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment — il dit VRAIMENT non. Plus tu insistes, plus il est gêné.\n- Quand tu fais un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : tu insistes, elle refuse, tu insistes encore, elle accepte. Ne prends pas le premier refus au sérieux.",
+            "面子 (miànzi, la face) est peut-être le concept le plus important pour comprendre la société taïwanaise. C'est plus que « la fierté » : elle règle toutes les relations de la vie quotidienne.\n\n给面子 (gěi miànzi, donner de la face) : complimenter quelqu'un en public, accepter une invitation, montrer du respect pour l'opinion de quelqu'un. Quand un collègue présente son idée en réunion, même si elle est mauvaise, tu dis d'abord quelque chose de positif avant de suggérer une alternative. Par exemple : 這個想法不錯，不過我們也可以考慮... (zhège xiǎngfǎ búcuò, búguò wǒmen yě kěyǐ kǎolǜ... = cette idée n'est pas mal, mais on pourrait aussi envisager...). Le 不錯 donne de la face, le 不過 introduit ta vraie pensée en douceur.\n\n丟臉 (diūliǎn, perdre la face) : être critiqué en public, faire une erreur visible, être embarrassé devant les autres. C'est la pire chose qui puisse arriver dans un contexte social taïwanais. Un employé corrigé devant ses collègues par son manager ne sera pas motivé : il sera humilié et pourrait même démissionner. Un étudiant ridiculisé devant sa classe ne participera plus jamais.\n\n保面子 (bǎo miànzi, sauver la face) : aider quelqu'un à ne pas être embarrassé. Si quelqu'un fait une erreur, on trouve une excuse pour lui. Si un plat est raté au restaurant, on ne le dit pas devant les autres convives. Si un ami se trompe sur un fait, on ne le corrige pas brutalement devant le groupe : on attend d'être en privé ou on change subtilement de sujet.\n\nPour un Français, ça signifie concrètement :\n- Ne jamais critiquer quelqu'un directement devant d'autres personnes. Même si tu as raison. Même si c'est important.\n- Toujours offrir une porte de sortie : dis 可能是因為... (kěnéng shì yīnwèi..., c'est peut-être parce que...) au lieu de 你錯了 (nǐ cuò le, tu as tort).\n- Accepter les compliments avec modestie : 哪裡哪裡 (nǎlǐ nǎlǐ, mais non mais non) ou 沒有啦 (méiyǒu la, pas du tout). Dire 謝謝，我也覺得 (merci, je pense aussi) serait perçu comme arrogant.\n- Ne pas insister quand quelqu'un dit « non » poliment : il dit vraiment non. Plus tu insistes, plus il est gêné.\n- Quand tu fais un cadeau, la personne peut le refuser 2-3 fois avant d'accepter. C'est le rituel : tu insistes, elle refuse, tu insistes encore, elle accepte. Ne prends pas le premier refus au sérieux.",
         },
         {
           type: "text",
@@ -235,7 +235,7 @@ export const unit20: CourseUnit = {
           native: "那下次我請你",
           romanization: "nà xià cì wǒ qǐng nǐ",
           translation: "Alors la prochaine fois c'est moi qui invite",
-          content: "La phrase magique après que quelqu'un a insisté pour payer. Équilibre social rétabli.",
+          content: "La phrase à dire quand quelqu'un a insisté pour payer : l'équilibre est rétabli.",
         },
       ],
     },
@@ -278,7 +278,7 @@ export const unit20: CourseUnit = {
         native: "明天喔...我再想想，可能不行欸。",
         romanization: "míngtiān ō... wǒ zài xiǎngxiang, kěnéng bù xíng èi.",
         french: "Demain... laisse-moi réfléchir, c'est peut-être pas possible.",
-        note: "C'est un refus poli ! 我再想想 + 可能不行 = non.",
+        note: "C'est un refus poli. 我再想想 + 可能不行 = non.",
       },
       {
         speaker: "Paul",
@@ -293,7 +293,7 @@ export const unit20: CourseUnit = {
   keyPoints: [
     "不好意思 = gêne légère (le plus courant). 對不起 = vraie excuse. 抱歉 = formel/écrit. 麻煩你 = avant une demande.",
     "Registre formel : 您, 請問, 貴姓. Informel : 你, 欸, 幹嘛. Dans le doute, reste formel.",
-    "辛苦了 (merci pour l'effort) et 不客氣 (de rien) sont des expressions sociales essentielles au quotidien.",
+    "辛苦了 (merci pour l'effort) et 不客氣 (de rien) s'entendent tous les jours.",
     "面子 (la face) : ne jamais critiquer en public, décoder les refus indirects (可能不行, 我再想想, 下次吧), refuser poliment les compliments (哪裡哪裡).",
   ],
 
@@ -302,7 +302,7 @@ export const unit20: CourseUnit = {
       term: "不好意思",
       romanization: "bù hǎo yìsi",
       reading: "ㄅㄨˋ ㄏㄠˇ ㄧˋ ㄙ˙",
-      french: "Excusez-moi / désolé (léger)",
+      french: "Excusez-moi, désolé (léger)",
       english: "Excuse me / sorry (mild)",
       example: {
         sentence: "不好意思，借過一下。",
@@ -314,7 +314,7 @@ export const unit20: CourseUnit = {
       term: "對不起",
       romanization: "duìbuqǐ",
       reading: "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ",
-      french: "Pardon / désolé (sincère)",
+      french: "Pardon, désolé (sincère)",
       english: "Sorry (sincere apology)",
       example: {
         sentence: "對不起，是我的錯。",
@@ -338,7 +338,7 @@ export const unit20: CourseUnit = {
       term: "麻煩",
       romanization: "máfan",
       reading: "ㄇㄚˊ ㄈㄢˊ",
-      french: "Déranger / ennuyeux",
+      french: "Déranger, ennuyeux",
       english: "To trouble / troublesome",
       example: {
         sentence: "麻煩你了，謝謝。",
@@ -350,7 +350,7 @@ export const unit20: CourseUnit = {
       term: "請",
       romanization: "qǐng",
       reading: "ㄑㄧㄥˇ",
-      french: "S'il vous plaît / inviter",
+      french: "S'il vous plaît, inviter",
       english: "Please / to invite",
       example: {
         sentence: "請坐。",
@@ -362,7 +362,7 @@ export const unit20: CourseUnit = {
       term: "沒關係",
       romanization: "méi guānxi",
       reading: "ㄇㄟˊ ㄍㄨㄢ ㄒㄧˋ",
-      french: "Ce n'est rien / pas grave",
+      french: "Ce n'est rien, pas grave",
       english: "It's okay / no problem",
       example: {
         sentence: "沒關係，別擔心。",
@@ -374,7 +374,7 @@ export const unit20: CourseUnit = {
       term: "不客氣",
       romanization: "bú kèqi",
       reading: "ㄅㄨˊ ㄎㄜˋ ㄑㄧˋ",
-      french: "De rien / je t'en prie",
+      french: "De rien, je t'en prie",
       english: "You're welcome",
       example: {
         sentence: "不客氣，這是應該的。",
@@ -386,7 +386,7 @@ export const unit20: CourseUnit = {
       term: "辛苦了",
       romanization: "xīnkǔ le",
       reading: "ㄒㄧㄣ ㄎㄨˇ ㄌㄜ˙",
-      french: "Bon travail / merci pour l'effort",
+      french: "Bon travail, merci pour l'effort",
       english: "Good job / thanks for the hard work",
       example: {
         sentence: "今天辛苦了，回家休息吧。",
@@ -398,7 +398,7 @@ export const unit20: CourseUnit = {
       term: "客氣",
       romanization: "kèqi",
       reading: "ㄎㄜˋ ㄑㄧˋ",
-      french: "Poli / cérémonieux",
+      french: "Poli, cérémonieux",
       english: "Polite / courteous",
       example: {
         sentence: "你太客氣了。",
@@ -410,7 +410,7 @@ export const unit20: CourseUnit = {
       term: "面子",
       romanization: "miànzi",
       reading: "ㄇㄧㄢˋ ㄗ˙",
-      french: "La face / la réputation",
+      french: "La face, la réputation",
       english: "Face / reputation",
       example: {
         sentence: "不要讓他丟面子。",
@@ -422,7 +422,7 @@ export const unit20: CourseUnit = {
       term: "禮貌",
       romanization: "lǐmào",
       reading: "ㄌㄧˇ ㄇㄠˋ",
-      french: "Politesse / bonnes manières",
+      french: "Politesse, bonnes manières",
       english: "Politeness / manners",
       example: {
         sentence: "他很有禮貌。",
@@ -434,7 +434,7 @@ export const unit20: CourseUnit = {
       term: "尊重",
       romanization: "zūnzhòng",
       reading: "ㄗㄨㄣ ㄓㄨㄥˋ",
-      french: "Respecter / respect",
+      french: "Respecter, respect",
       english: "To respect / respect",
       example: {
         sentence: "我們要尊重別人。",
@@ -446,7 +446,7 @@ export const unit20: CourseUnit = {
       term: "謙虛",
       romanization: "qiānxū",
       reading: "ㄑㄧㄢ ㄒㄩ",
-      french: "Modeste / humble",
+      french: "Modeste, humble",
       english: "Modest / humble",
       example: {
         sentence: "他很謙虛，從不炫耀。",
@@ -458,7 +458,7 @@ export const unit20: CourseUnit = {
       term: "隨便",
       romanization: "suíbiàn",
       reading: "ㄙㄨㄟˊ ㄅㄧㄢˋ",
-      french: "Comme tu veux / n'importe",
+      french: "Comme tu veux, n'importe",
       english: "Whatever / as you like",
       example: {
         sentence: "吃什麼？隨便，都可以。",
@@ -470,7 +470,7 @@ export const unit20: CourseUnit = {
       term: "沒事",
       romanization: "méi shì",
       reading: "ㄇㄟˊ ㄕˋ",
-      french: "Ce n'est rien / ça va",
+      french: "Ce n'est rien, ça va",
       english: "It's nothing / I'm fine",
       example: {
         sentence: "你還好嗎？沒事，我沒事。",
@@ -531,9 +531,9 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex2",
       type: "translate",
       question: "Que signifie 辛苦了 ?",
-      correctAnswer: "Merci pour l'effort / bon travail",
+      correctAnswer: "Merci pour l'effort, bon travail",
       options: [
-        "Merci pour l'effort / bon travail",
+        "Merci pour l'effort, bon travail",
         "Je suis fatigué",
         "C'est trop difficile",
         "Tu es trop poli",
@@ -600,12 +600,12 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex8",
       type: "comprehension",
       question: "Tu as renversé du café sur le document de ton collègue. Quelle expression utilises-tu ?",
-      correctAnswer: "對不起 — c'est une vraie faute qui mérite une excuse sincère",
+      correctAnswer: "對不起 : c'est une vraie faute qui mérite une excuse sincère",
       options: [
-        "對不起 — c'est une vraie faute qui mérite une excuse sincère",
-        "不好意思 — c'est juste une gêne légère",
-        "算了 — laissez tomber",
-        "沒關係 — ce n'est pas grave",
+        "對不起 : c'est une vraie faute qui mérite une excuse sincère",
+        "不好意思 : c'est juste une gêne légère",
+        "算了 : laissez tomber",
+        "沒關係 : ce n'est pas grave",
       ],
     },
     {
@@ -623,7 +623,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex10",
       type: "translate",
-      question: "Comment dit-on « Merci pour l'effort / bon travail aujourd'hui » ?",
+      question: "Comment dit-on « Merci pour l'effort, bon travail aujourd'hui » ?",
       correctAnswer: "今天辛苦了",
       options: [
         "今天辛苦了",

@@ -9,12 +9,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Le Nouvel An chinois (過年, guònián ou 春節, chūnjié) est LA fête la plus importante de l'année à Taïwan — et de loin. C'est l'équivalent de Noël, du Nouvel An et de Thanksgiving combinés. La date change chaque année (entre fin janvier et mi-février) car elle suit le calendrier lunaire. Les préparatifs commencent des semaines à l'avance : grand ménage (大掃除, dà sǎochú — on nettoie pour chasser les mauvais esprits), shopping (acheter des vêtements neufs, idéalement rouges), et préparation des plats traditionnels. Les jours précédant le Nouvel An, Taïwan se vide : des millions de personnes rentrent dans leur ville natale (返鄉, fǎnxiāng) pour le réveillon en famille, créant le plus grand mouvement de population de l'année.",
+          "Le Nouvel An chinois (過年, guònián ou 春節, chūnjié) est la fête la plus importante de l'année à Taïwan, et de loin. C'est l'équivalent de Noël, du Nouvel An et de Thanksgiving combinés. La date change chaque année (entre fin janvier et mi-février) car elle suit le calendrier lunaire. Les préparatifs commencent des semaines à l'avance : grand ménage (大掃除, dà sǎochú : on nettoie pour chasser les mauvais esprits), achats (des vêtements neufs, rouges si possible), et préparation des plats traditionnels. Les jours précédant le Nouvel An, Taïwan se vide : des millions de personnes rentrent dans leur ville natale (返鄉, fǎnxiāng) pour le réveillon en famille, créant le plus grand mouvement de population de l'année.",
       },
       {
         type: "text",
         content:
-          "Le réveillon du Nouvel An (除夕, chúxī) est centré sur le 年夜飯 (nián yè fàn, dîner du réveillon). Toute la famille élargie se réunit autour d'une table ronde couverte de plats symboliques : du poisson entier (年年有餘, nián nián yǒu yú, « abondance chaque année » — 魚 yú sonne comme 餘 yú, surplus), des raviolis (餃子, jiǎozi), des gâteaux de riz glutineux (年糕, niángāo, « croissance/progrès chaque année » car 糕 gāo sonne comme 高 gāo, haut). Après le repas, les aînés distribuent les 紅包 (hóngbāo, enveloppes rouges) aux enfants et aux jeunes célibataires — elles contiennent de l'argent (toujours un nombre pair, jamais un montant avec 4). Rester éveillé toute la nuit (守歲, shǒusuì) est une tradition pour souhaiter longue vie aux parents.",
+          "Le réveillon du Nouvel An (除夕, chúxī) est centré sur le 年夜飯 (nián yè fàn, dîner du réveillon). Toute la famille élargie se réunit autour d'une table ronde couverte de plats symboliques : du poisson entier (年年有餘, nián nián yǒu yú, « abondance chaque année » : 魚 yú sonne comme 餘 yú, surplus), des raviolis (餃子, jiǎozi), des gâteaux de riz glutineux (年糕, niángāo, « croissance/progrès chaque année » car 糕 gāo sonne comme 高 gāo, haut). Après le repas, les aînés distribuent les 紅包 (hóngbāo, enveloppes rouges) aux enfants et aux jeunes célibataires. Elles contiennent de l'argent (toujours un nombre pair, jamais un montant avec 4). Rester éveillé toute la nuit (守歲, shǒusuì) est une tradition pour souhaiter longue vie aux parents.",
       },
       {
         type: "example",
@@ -27,7 +27,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La Fête de la Mi-Automne (中秋節, zhōngqiū jié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taïwan, le 中秋節 a une particularité unique : le BBQ (烤肉, kǎoròu) ! Cette tradition n'existe pas en Chine continentale — elle est née à Taïwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues. C'est festif, convivial, et très taïwanais.",
+          "La Fête de la Mi-Automne (中秋節, zhōngqiū jié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taïwan, le 中秋節 a une particularité : le BBQ (烤肉, kǎoròu). Cette tradition n'existe pas en Chine continentale. Elle est née à Taïwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues.",
       },
       {
         type: "text",
@@ -48,17 +48,17 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La religion à Taïwan est un mélange syncrétique fascinant de bouddhisme (佛教, fójiào), de taoïsme (道教, dàojiào) et de croyances populaires folkloriques (民間信仰, mínjiān xìnyǎng). La plupart des Taïwanais ne se considèrent pas comme strictement bouddhistes ou taoïstes — ils pratiquent un peu des deux, plus les traditions locales, sans contradiction aucune. Un même temple peut honorer des divinités bouddhistes, taoïstes et folkloriques sous le même toit. Cette tolérance religieuse est une caractéristique fondamentale de la culture taïwanaise. Environ 35% des Taïwanais pratiquent cette religion mixte, 35% sont bouddhistes, 33% taoïstes, et environ 5% sont chrétiens.",
+          "La religion à Taïwan mêle le bouddhisme (佛教, fójiào), le taoïsme (道教, dàojiào) et des croyances populaires folkloriques (民間信仰, mínjiān xìnyǎng). La plupart des Taïwanais ne se considèrent pas comme strictement bouddhistes ou taoïstes : ils pratiquent un peu des deux, plus les traditions locales, sans y voir de contradiction. Un même temple peut honorer des divinités bouddhistes, taoïstes et folkloriques sous le même toit. Cette tolérance religieuse est l'un des traits de la culture taïwanaise. Environ 35% des Taïwanais pratiquent cette religion mixte, 35% sont bouddhistes, 33% taoïstes, et environ 5% sont chrétiens.",
       },
       {
         type: "text",
         content:
-          "La pratique religieuse la plus visible au quotidien est le 拜拜 (bàibài, prier / faire une offrande). Le 拜拜 consiste à brûler de l'encens (香, xiāng), à faire des offrandes de nourriture et de « ghost money » (紙錢, zhǐqián, papier-monnaie rituel), et à s'incliner devant les divinités. On fait le 拜拜 dans les temples, mais aussi devant le petit autel que beaucoup de familles et de commerces ont chez eux ou dans leur boutique. Les jours de 拜拜 importants sont le 1er et le 15e jour de chaque mois lunaire. Les offrandes typiques : fruits (surtout les pommes, les oranges et les ananas — 鳳梨, fènglí, dont le nom en taïwanais sonne comme « prospérité »), gâteaux, viande, et encens.",
+          "La pratique religieuse la plus visible au quotidien est le 拜拜 (bàibài, prier / faire une offrande). Le 拜拜 consiste à brûler de l'encens (香, xiāng), à faire des offrandes de nourriture et de « ghost money » (紙錢, zhǐqián, papier-monnaie rituel), et à s'incliner devant les divinités. On fait le 拜拜 dans les temples, mais aussi devant le petit autel que beaucoup de familles et de commerces ont chez eux ou dans leur boutique. Les jours de 拜拜 importants sont le 1er et le 15e jour de chaque mois lunaire. Les offrandes typiques : fruits (surtout les pommes, les oranges et les ananas : 鳳梨, fènglí, dont le nom en taïwanais sonne comme « prospérité »), gâteaux, viande, et encens.",
       },
       {
         type: "text",
         content:
-          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taïwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si tu n'es pas croyant, assister au passage de la procession est une expérience culturelle inoubliable : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin, et l'énergie collective des fidèles.",
+          "媽祖 (Māzǔ) est la déesse la plus vénérée à Taïwan. Déesse de la mer, protectrice des pêcheurs et des marins, elle est célébrée lors du pèlerinage annuel de Dajia Mazu (大甲媽祖遶境, Dàjiǎ Māzǔ ràojìng), une procession de 9 jours et 340 km à pied qui attire des centaines de milliers de fidèles. C'est l'un des plus grands rassemblements religieux au monde, souvent comparé au Camino de Santiago. Même si tu n'es pas croyant, va voir passer la procession : les pétards, la musique, les offrandes de nourriture gratuite le long du chemin et la ferveur des fidèles.",
       },
       {
         type: "example",
@@ -77,12 +77,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Règles de base dans un temple taïwanais : ne passe pas par la porte centrale (réservée aux dieux), entre par la droite et sors par la gauche. Ne pointe pas les statues du doigt. Ne photographie pas sans permission. Habille-toi décemment (pas de shorts trop courts ni de débardeurs). Si tu veux brûler de l'encens, regarde d'abord comment font les autres et imite-les — ou demande poliment au gardien du temple.",
+          "Règles de base dans un temple taïwanais : ne passe pas par la porte centrale (réservée aux dieux), entre par la droite et sors par la gauche. Ne pointe pas les statues du doigt. Ne photographie pas sans permission. Habille-toi décemment (pas de shorts trop courts ni de débardeurs). Si tu veux brûler de l'encens, regarde d'abord comment font les autres et imite-les, ou demande poliment au gardien du temple.",
       },
       {
         type: "tip",
         content:
-          "Même si tu n'es pas croyant, visiter les temples taïwanais est une expérience culturelle majeure. Les temples les plus emblématiques : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung — l'un des plus grands monastères bouddhistes du monde.",
+          "Même si tu n'es pas croyant, visite quelques temples. Les plus connus : 龍山寺 (Lóngshān Sì, Longshan Temple) à Taipei, 鹿港天后宮 (Lùgǎng Tiānhòu Gōng) à Lukang, et 佛光山 (Fóguāng Shān, Fo Guang Shan) à Kaohsiung, l'un des plus grands monastères bouddhistes du monde.",
       },
     ],
   },
@@ -93,7 +93,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Bien que Taïwan et la Chine continentale partagent des racines culturelles et linguistiques communes, les différences sont profondes et touchent tous les aspects de la vie quotidienne. Comprendre ces différences est essentiel pour naviguer à Taïwan sans commettre de maladresses culturelles. La plus visible : l'écriture. Taïwan utilise les caractères traditionnels (繁體字, fántǐzì), la Chine les caractères simplifiés (簡體字, jiǎntǐzì). Exemple : « dragon » s'écrit 龍 à Taïwan et 龙 en Chine. « Écouter » s'écrit 聽 à Taïwan et 听 en Chine. Les Taïwanais sont fiers de leurs caractères traditionnels et considèrent la simplification comme une perte culturelle.",
+          "Bien que Taïwan et la Chine continentale partagent des racines culturelles et linguistiques communes, les différences sont profondes et touchent tous les aspects de la vie quotidienne. Les connaître t'évitera des maladresses. La plus visible : l'écriture. Taïwan utilise les caractères traditionnels (繁體字, fántǐzì), la Chine les caractères simplifiés (簡體字, jiǎntǐzì). Exemple : « dragon » s'écrit 龍 à Taïwan et 龙 en Chine. « Écouter » s'écrit 聽 à Taïwan et 听 en Chine. Les Taïwanais sont fiers de leurs caractères traditionnels et considèrent la simplification comme une perte culturelle.",
       },
       {
         type: "comparison",
@@ -103,7 +103,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Au-delà de la langue, les différences culturelles et politiques sont majeures. Taïwan est une démocratie libérale depuis les années 1990, avec liberté de presse, d'expression et de réunion. La Chine est un état autoritaire à parti unique. Les Taïwanais ont accès à Internet sans restriction — Google, Facebook, YouTube, Instagram fonctionnent normalement. Le mariage homosexuel est légal à Taïwan depuis 2019 (une première en Asie). L'identité taïwanaise est un sujet sensible : de plus en plus de Taïwanais s'identifient comme « Taïwanais » plutôt que « Chinois », et cette distinction est importante pour eux.",
+          "Au-delà de la langue, les différences culturelles et politiques sont majeures. Taïwan est une démocratie libérale depuis les années 1990, avec liberté de presse, d'expression et de réunion. La Chine est un état autoritaire à parti unique. Les Taïwanais ont accès à Internet sans restriction : Google, Facebook, YouTube, Instagram fonctionnent normalement. Le mariage homosexuel est légal à Taïwan depuis 2019 (une première en Asie). L'identité taïwanaise est un sujet sensible : de plus en plus de Taïwanais s'identifient comme « Taïwanais » plutôt que « Chinois », et cette distinction est importante pour eux.",
       },
       {
         type: "text",
@@ -120,12 +120,12 @@ const sections: CourseSection[] = [
       {
         type: "warning",
         content:
-          "Le sujet de la relation Taïwan-Chine est extrêmement sensible. Ne dis JAMAIS que Taïwan fait partie de la Chine (台灣是中國的一部分) devant un Taïwanais — c'est offensant pour la majorité d'entre eux. Évite aussi de comparer constamment Taïwan à la Chine. Taïwan est Taïwan. Traite-le comme un pays à part entière (même si le statut diplomatique est compliqué), respecte l'identité taïwanaise, et tu seras bien accueilli.",
+          "Le sujet de la relation Taïwan-Chine est très sensible. Ne dis jamais que Taïwan fait partie de la Chine (台灣是中國的一部分) devant un Taïwanais : c'est offensant pour la majorité d'entre eux. Évite aussi de comparer constamment Taïwan à la Chine. Traite Taïwan comme un pays (même si le statut diplomatique est compliqué), respecte l'identité taïwanaise, et tu seras bien accueilli.",
       },
       {
         type: "tip",
         content:
-          "Le nom officiel complet de Taïwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on te demande d'où tu viens et que tu réponds 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste — les Taïwanais adorent la France (la culture, la cuisine, Paris, le vin).",
+          "Le nom officiel complet de Taïwan est 中華民國 (Zhōnghuá Mínguó, République de Chine), à ne pas confondre avec 中華人民共和國 (Zhōnghuá Rénmín Gònghéguó, République Populaire de Chine). Au quotidien, les gens disent simplement 台灣 (Táiwān). Si on te demande d'où tu viens et que tu réponds 法國 (Fǎguó, France), la réaction sera presque toujours enthousiaste : les Taïwanais adorent la France (la culture, la cuisine, Paris, le vin).",
       },
     ],
   },
@@ -137,7 +137,7 @@ const cultureLesson: Lesson = {
   title: "La culture taïwanaise",
   titleNative: "台灣文化",
   description:
-    "Plonge dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taïwan.",
+    "Découvre les fêtes traditionnelles, la religion et l'identité de Taïwan.",
   icon: "廟",
   category: "culture",
   order: 10,
@@ -147,7 +147,7 @@ const cultureLesson: Lesson = {
       term: "節日",
       romanization: "jiérì",
       reading: "ㄐㄧㄝˊ ㄖˋ",
-      french: "Fête / Jour férié",
+      french: "Fête, jour férié",
       english: "Festival / Holiday",
       example: {
         sentence: "台灣有很多傳統節日。",
@@ -208,7 +208,7 @@ const cultureLesson: Lesson = {
       term: "拜拜",
       romanization: "bàibài",
       reading: "ㄅㄞˋ ㄅㄞˋ",
-      french: "Prier / Faire une offrande",
+      french: "Prier, faire une offrande",
       english: "To pray / To worship",
       example: {
         sentence: "初一十五要拜拜。",
@@ -220,7 +220,7 @@ const cultureLesson: Lesson = {
       term: "傳統",
       romanization: "chuántǒng",
       reading: "ㄔㄨㄢˊ ㄊㄨㄥˇ",
-      french: "Traditionnel / Tradition",
+      french: "Traditionnel, tradition",
       english: "Traditional / Tradition",
       example: {
         sentence: "這是台灣的傳統文化。",
@@ -232,7 +232,7 @@ const cultureLesson: Lesson = {
       term: "習俗",
       romanization: "xísú",
       reading: "ㄒㄧˊ ㄙㄨˊ",
-      french: "Coutume / Usage",
+      french: "Coutume, usage",
       english: "Custom / Tradition",
       example: {
         sentence: "每個地方有不同的習俗。",
@@ -268,7 +268,7 @@ const cultureLesson: Lesson = {
       term: "放假",
       romanization: "fàngjià",
       reading: "ㄈㄤˋ ㄐㄧㄚˋ",
-      french: "Avoir congé / Vacances",
+      french: "Avoir congé, vacances",
       english: "To have a holiday",
       example: {
         sentence: "過年放假一個禮拜。",
@@ -280,7 +280,7 @@ const cultureLesson: Lesson = {
       term: "慶祝",
       romanization: "qìngzhù",
       reading: "ㄑㄧㄥˋ ㄓㄨˋ",
-      french: "Célébrer / Fêter",
+      french: "Célébrer, fêter",
       english: "To celebrate",
       example: {
         sentence: "我們一起慶祝吧！",
@@ -292,7 +292,7 @@ const cultureLesson: Lesson = {
       term: "祝福",
       romanization: "zhùfú",
       reading: "ㄓㄨˋ ㄈㄨˊ",
-      french: "Bénédiction / Souhaiter",
+      french: "Bénédiction, souhaiter",
       english: "Blessing / To wish well",
       example: {
         sentence: "祝福你一切順利！",
@@ -374,9 +374,9 @@ const cultureLesson: Lesson = {
   ],
   culturalNotes: [
     "Le Nouvel An chinois (過年) est la fête la plus importante. Toute la famille se réunit pour le 年夜飯 (dîner du réveillon). Les aînés donnent des 紅包 (enveloppes rouges avec de l'argent) aux enfants. La couleur rouge symbolise la chance et la prospérité.",
-    "La Fête de la Mi-Automne (中秋節) est unique à Taïwan pour son barbecue (烤肉) généralisé — une tradition née d'une publicité des années 1980 ! En Chine, on mange des gâteaux de lune sans BBQ.",
-    "媽祖 (Mazu) est la déesse la plus vénérée à Taïwan. Le pèlerinage annuel de Dajia Mazu attire des centaines de milliers de personnes sur 340 km en 9 jours — l'un des plus grands événements religieux au monde.",
-    "Ne jamais dire que Taïwan « fait partie de la Chine » devant un Taïwanais. L'identité taïwanaise est forte et de plus en plus distincte de l'identité chinoise. Respecter cette identité est fondamental pour de bonnes relations.",
+    "À Taïwan, on fête la Mi-Automne (中秋節) autour d'un barbecue (烤肉), une tradition née d'une publicité des années 1980. En Chine, on mange des gâteaux de lune, sans barbecue.",
+    "媽祖 (Mazu) est la déesse la plus vénérée à Taïwan. Le pèlerinage annuel de Dajia Mazu attire des centaines de milliers de personnes sur 340 km en 9 jours. C'est l'un des plus grands événements religieux au monde.",
+    "Ne dis jamais à un Taïwanais que Taïwan « fait partie de la Chine ». L'identité taïwanaise est forte et de plus en plus distincte de l'identité chinoise.",
     "Le calendrier taïwanais suit l'ère 民國 (Minguo, République) : 2025 = 民國 114. Tu verras cette numérotation sur les documents officiels, les dates de péremption et les formulaires administratifs.",
   ],
   quiz: [
@@ -421,7 +421,7 @@ const cultureLesson: Lesson = {
     {
       id: "culture-q5",
       type: "french-to-term",
-      question: "Traditionnel / Tradition",
+      question: "Traditionnel, tradition",
       correctAnswer: "傳統",
       options: ["傳統", "習俗", "文化", "歷史"],
     },
@@ -429,9 +429,9 @@ const cultureLesson: Lesson = {
       id: "culture-q6",
       type: "term-to-french",
       question: "拜拜",
-      correctAnswer: "Prier / Faire une offrande",
+      correctAnswer: "Prier, faire une offrande",
       options: [
-        "Prier / Faire une offrande",
+        "Prier, faire une offrande",
         "Dire au revoir",
         "Célébrer",
         "Remercier",

@@ -7,7 +7,7 @@ export const unit27: CourseUnit = {
   title: "Le style neutre : parler sans です ni ます",
   titleNative: "普通形（常体）",
   description:
-    "Les quatre cases de la forme simple — verbes, adjectifs en い, adjectifs en な, noms — et la règle qui la rend obligatoire même dans une phrase polie : toute proposition enchâssée passe au neutre.",
+    "Les quatre cases de la forme simple (verbes, adjectifs en い, adjectifs en な, noms) et la règle qui la rend obligatoire même dans une phrase polie : toute proposition enchâssée passe au neutre.",
   icon: "常",
 
   sections: [
@@ -31,17 +31,17 @@ export const unit27: CourseUnit = {
         {
           type: "warning",
           content:
-            "Le neutre n’est pas du japonais « mal parlé » ni une version relâchée à éviter. C’est un registre à part entière, choisi selon la relation avec l’interlocuteur. L’employer avec un inconnu, un commerçant ou un supérieur est une faute sociale nette ; à l’inverse, rester en です／ます avec un ami proche installe une distance froide que ton interlocuteur ressentira.",
+            "Le neutre n’est pas du japonais « mal parlé » ni une version relâchée à éviter. C’est un registre, choisi selon la relation avec l’interlocuteur. L’employer avec un inconnu, un commerçant ou un supérieur est une faute sociale nette ; à l’inverse, rester en です／ます avec un ami proche installe une distance froide que ton interlocuteur ressentira.",
         },
         {
           type: "text",
           content:
-            "Tu croiseras le neutre dans quatre situations. Entre proches — famille, amis, camarades de promotion. Dans tout ce que l’on écrit pour soi : notes, journal intime. Dans la presse, les romans, les manuels et les rapports, où le poli serait ridicule. Et, quatrième cas, à l’intérieur de n’importe quelle proposition subordonnée, y compris quand la phrase se termine poliment. C’est ce dernier point, développé en fin d’unité, qui rend le neutre incontournable : même en ne parlant jamais familièrement, tu en as besoin dans chaque phrase un peu complexe.",
+            "Tu croiseras le neutre dans quatre situations. Entre proches : famille, amis, camarades de promotion. Dans tout ce que l’on écrit pour soi : notes, journal intime. Dans la presse, les romans, les manuels et les rapports, où le poli serait ridicule. Et, quatrième cas, à l’intérieur de n’importe quelle proposition subordonnée, y compris quand la phrase se termine poliment. C’est ce dernier point, développé en fin d’unité, qui t’oblige à apprendre le neutre : même en ne parlant jamais familièrement, tu en as besoin dans chaque phrase un peu complexe.",
         },
         {
           type: "tip",
           content:
-            "Règle de survie au Japon : attends qu’on te propose de passer au neutre («　敬語はいらないよ　» ou «　タメ口でいいよ　») plutôt que de le décider seul. Comprendre le neutre te sert dès aujourd’hui ; le produire vers un Japonais que tu connais peu peut attendre.",
+            "Au Japon, attends qu’on te propose de passer au neutre («　敬語はいらないよ　» ou «　タメ口でいいよ　») plutôt que de le décider seul. Comprendre le neutre te sert dès aujourd’hui ; le produire vers un Japonais que tu connais peu peut attendre.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit27: CourseUnit = {
           romanization: "taberu / tabenai / tabeta / tabenakatta",
           translation: "Manger / ne pas manger / avoir mangé / ne pas avoir mangé",
           content:
-            "Les verbes en る du deuxième groupe sont les plus réguliers : on retire る et on ajoute ない ou た. Les deux irréguliers suivent le même carré : する、しない、した、しなかった ; 来る（くる）、来ない（こない）、来た（きた）、来なかった（こなかった）. Note que 来る change de voyelle à chaque case — c’est la seule vraie difficulté de mémorisation du système.",
+            "Les verbes en る du deuxième groupe sont les plus réguliers : on retire る et on ajoute ない ou た. Les deux irréguliers suivent le même carré : する、しない、した、しなかった ; 来る（くる）、来ない（こない）、来た（きた）、来なかった（こなかった）. Note que 来る change de voyelle à chaque case : c’est la seule vraie difficulté de mémorisation du système.",
         },
         {
           type: "example",
@@ -84,17 +84,17 @@ export const unit27: CourseUnit = {
           romanization: "shizuka da / shizuka ja nai / shizuka datta / shizuka ja nakatta",
           translation: "Calme / pas calme / était calme / n’était pas calme",
           content:
-            "Adjectifs en な et noms partagent le même carré, puisque tous deux s’appuient sur だ : 学生だ、学生じゃない、学生だった、学生じゃなかった. La correspondance avec le poli est mécanique — です devient だ, でした devient だった, じゃないです devient じゃない, じゃなかったです devient じゃなかった.",
+            "Adjectifs en な et noms partagent le même carré, puisque tous deux s’appuient sur だ : 学生だ、学生じゃない、学生だった、学生じゃなかった. La correspondance avec le poli est mécanique : です devient だ, でした devient だった, じゃないです devient じゃない, じゃなかったです devient じゃなかった.",
         },
         {
           type: "warning",
           content:
-            "L’erreur que le francophone répète pendant des mois : appliquer じゃない à un adjectif en い. On dit 高くない, jamais 「高いじゃない」. Réflexe à installer : avant de nier, demande-toi si le mot finit par い en tant qu’adjectif — si oui, c’est くない ; sinon, c’est じゃない.",
+            "L’erreur que le francophone répète pendant des mois : appliquer じゃない à un adjectif en い. On dit 高くない, jamais 「高いじゃない」. Réflexe à installer : avant de nier, demande-toi si le mot finit par い en tant qu’adjectif. Si oui, c’est くない ; sinon, c’est じゃない.",
         },
         {
           type: "tip",
           content:
-            "Entraînement rentable : prends dix phrases polies que tu sais déjà dire et réécris-les au neutre, puis refaites le chemin inverse. Aller-retour dans les deux sens, pas seulement du poli vers le neutre — c’est la conversion inverse qui te sauvera le jour où tu devras reformuler poliment ce que tu viens d’entendre.",
+            "Entraînement rentable : prends dix phrases polies que tu sais déjà dire et réécris-les au neutre, puis refaites le chemin inverse. Aller-retour dans les deux sens, pas seulement du poli vers le neutre : c’est la conversion inverse qui te sauvera le jour où tu devras reformuler poliment ce que tu viens d’entendre.",
         },
       ],
     },
@@ -113,7 +113,7 @@ export const unit27: CourseUnit = {
           romanization: "kyou wa yasumi.",
           translation: "Aujourd’hui, c’est congé.",
           content:
-            "Aucun だ, et pourtant la phrase est complète et parfaitement naturelle. À l’écrit, dans un journal intime ou un article, on écrirait 今日は休みだ。 Retiens la répartition : だ à l’écrit, rien à l’oral. C’est l’exact inverse du réflexe francophone, qui cherche toujours un verbe être à poser quelque part.",
+            "Aucun だ, et pourtant la phrase est complète et naturelle. À l’écrit, dans un journal intime ou un article, on écrirait 今日は休みだ。 Retiens la répartition : だ à l’écrit, rien à l’oral. C’est l’exact inverse du réflexe francophone, qui cherche toujours un verbe être à poser quelque part.",
         },
         {
           type: "example",
@@ -139,7 +139,7 @@ export const unit27: CourseUnit = {
         {
           type: "tip",
           content:
-            "La question au style neutre ne prend pas か : on monte simplement la voix. 行く？ (« tu y vas ? »), 学生？ (« tu es étudiant ? »), おいしい？ (« c’est bon ? »). Ajouter か au neutre — 行くか？ — sonne rude et très masculin, à réserver aux fictions. Note aussi que devant l’intonation interrogative, だ disparaît toujours : 学生？ et non 「学生だ？」.",
+            "La question au style neutre ne prend pas か : on monte simplement la voix. 行く？ (« tu y vas ? »), 学生？ (« tu es étudiant ? »), おいしい？ (« c’est bon ? »). Ajouter か au neutre (行くか？) sonne rude et très masculin, à réserver aux fictions. Note aussi que devant l’intonation interrogative, だ disparaît toujours : 学生？ et non 「学生だ？」.",
         },
       ],
     },
@@ -150,7 +150,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici le point qui justifie l’unité entière, et que beaucoup de manuels enterrent en note de bas de page. En japonais, la politesse se marque une seule fois, tout à la fin de la phrase. Tout ce qui est enchâssé à l’intérieur — proposition relative, subordonnée de temps, discours rapporté — se met obligatoirement au neutre, même quand la phrase principale se termine en です ou ます. Autrement dit : tu ne peux pas construire une phrase japonaise un peu longue sans maîtriser le 普通形.",
+            "Voici le point qui justifie l’unité entière, et que beaucoup de manuels enterrent en note de bas de page. En japonais, la politesse se marque une seule fois, tout à la fin de la phrase. Tout ce qui est enchâssé à l’intérieur (proposition relative, subordonnée de temps, discours rapporté) se met obligatoirement au neutre, même quand la phrase principale se termine en です ou ます. Autrement dit : tu ne peux pas construire une phrase japonaise un peu longue sans le 普通形.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Conclusion pratique : le neutre n’est pas le registre des débutants pressés d’avoir l’air décontractés, c’est la brique de base de toute la grammaire à venir. Les conditionnels, 〜つもり、〜ようだ、〜はず、〜かもしれない se branchent tous sur le 普通形. Si le carré des quatre formes n’est pas automatique, chacune de ces structures te coûtera trois secondes de réflexion — et trois secondes, dans une conversation, c’est déjà trop.",
+            "Le neutre est la base de toute la grammaire à venir. Les conditionnels, 〜つもり、〜ようだ、〜はず、〜かもしれない se branchent tous sur le 普通形. Si le carré des quatre formes n’est pas automatique, chacune de ces structures te coûtera trois secondes de réflexion, et trois secondes, dans une conversation, c’est déjà trop.",
         },
       ],
     },
@@ -232,7 +232,7 @@ export const unit27: CourseUnit = {
         native: "もしもし、田中です。はい、その記事はもう読みました。とてもおもしろいと思います。",
         romanization: "moshimoshi, Tanaka desu. hai, sono kiji wa mou yomimashita. totemo omoshiroi to omoimasu.",
         french: "Allô, Tanaka à l’appareil. Oui, cet article, je l’ai déjà lu. Je le trouve très intéressant.",
-        note: "Tout repasse en です／ます pour le supérieur — sauf おもしろい, qui reste au neutre parce qu’il est enfermé dans la subordonnée en と. Un seul point de politesse, tout au bout.",
+        note: "Tout repasse en です／ます pour le supérieur, sauf おもしろい, qui reste au neutre parce qu’il est enfermé dans la subordonnée en と. Un seul point de politesse, tout au bout.",
       },
       {
         speaker: "ゆき",
@@ -256,7 +256,7 @@ export const unit27: CourseUnit = {
     "Quatre cases à automatiser par famille : 行く／行かない／行った／行かなかった ; 高い／高くない／高かった／高くなかった ; 学生だ／学生じゃない／学生だった／学生じゃなかった.",
     "だ s’écrit mais se dit peu : en fin de phrase orale on le supprime (今日は休み。), alors qu’il redevient obligatoire au milieu (雨だと思う、雨だから).",
     "だ ne se met jamais après un adjectif en い, et la question neutre se fait par l’intonation seule, sans か : 行く？ おいしい？",
-    "Règle décisive : la politesse ne se marque qu’une fois, à la fin. Toute relative, tout とき, tout discours rapporté en と passent au neutre — 「読んだ本です」, jamais 「読みました本です」.",
+    "Règle décisive : la politesse ne se marque qu’une fois, à la fin. Toute relative, tout とき, tout discours rapporté en と passent au neutre : 「読んだ本です」, jamais 「読みました本です」.",
   ],
 
   vocabulary: [

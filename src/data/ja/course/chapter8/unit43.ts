@@ -7,18 +7,18 @@ export const unit43: CourseUnit = {
   title: "Presse et documents officiels",
   titleNative: "新聞と公文書を読む",
   description:
-    "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
+    "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. Objectif : trouver l'information sans avoir tout compris.",
   icon: "報",
 
   sections: [
     {
-      title: "Le gros titre : une langue à part entière",
+      title: "Le gros titre : une grammaire à part",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Un titre de journal japonais n'est pas une phrase raccourcie, c'est un système d'écriture autonome. La colonne fait douze à quinze signes : le rédacteur supprime donc tout ce que le lecteur peut reconstituer seul, c'est-à-dire le verbe conjugué, les particules は et を, et les marques de temps. Il ne reste que des noms sino-japonais empilés et deux ou trois signes de service : la virgule 、, la particule へ, la particule か. Le francophone cherche un verbe, n'en trouve pas et conclut qu'il ne comprend rien — alors qu'il n'y a simplement rien à trouver.",
+            "Un titre de journal japonais suit un système d'écriture à lui, ce n'est pas une phrase raccourcie. La colonne fait douze à quinze signes : le rédacteur supprime donc tout ce que le lecteur peut reconstituer seul, c'est-à-dire le verbe conjugué, les particules は et を, et les marques de temps. Il ne reste que des noms sino-japonais empilés et deux ou trois signes de service : la virgule 、, la particule へ, la particule か. Le francophone cherche un verbe, n'en trouve pas et conclut qu'il ne comprend rien, alors qu'il n'y a simplement rien à trouver.",
         },
         {
           type: "example",
@@ -52,7 +52,7 @@ export const unit43: CourseUnit = {
         {
           type: "warning",
           content:
-            "Deux autres signes de service reviennent sans cesse. 〜も marque le franchissement d'un seuil ou l'ajout d'un élément aggravant : 死者、100人も. Et 〜との／〜と marque la parole rapportée : 首相、辞任の意向と — « le Premier ministre aurait l'intention de démissionner, selon nos informations ». Ne lis jamais ces particules avec leur valeur ordinaire.",
+            "Deux autres signes de service reviennent sans cesse. 〜も marque le franchissement d'un seuil ou l'ajout d'un élément aggravant : 死者、100人も. Et 〜との／〜と marque la parole rapportée : 首相、辞任の意向と, « le Premier ministre aurait l'intention de démissionner, selon nos informations ». Ne lis jamais ces particules avec leur valeur ordinaire.",
         },
         {
           type: "tip",
@@ -68,7 +68,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "La deuxième difficulté n'est pas grammaticale mais lexicale. La presse et l'administration fabriquent leurs mots en empilant des kanji lus en on'yomi, sans aucun okurigana : rien dans les kana ne vient t'aider. Ces composés se lisent selon une règle stable — le dernier bloc porte le sens principal, tout ce qui précède le modifie. On les décompose donc de droite à gauche, par paquets de deux kanji.",
+            "La deuxième difficulté n'est pas grammaticale mais lexicale. La presse et l'administration fabriquent leurs mots en empilant des kanji lus en on'yomi, sans aucun okurigana : rien dans les kana ne vient t'aider. Ces composés se lisent selon une règle stable. Le dernier bloc porte le sens principal, tout ce qui précède le modifie. On les décompose donc de droite à gauche, par paquets de deux kanji.",
         },
         {
           type: "example",
@@ -113,7 +113,7 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Les formulaires, règlements, contrats et avis affichés relèvent d'un registre appelé 公文書. Il obéit à trois règles simples : pas de です／ます, forme neutre partout ; pas de sujet exprimé quand il est évident ; et des tournures figées qui ont chacune une valeur juridique précise. Ce style n'est pas plus poli que le tien, il est impersonnel — personne ne parle, c'est le texte qui dispose.",
+            "Les formulaires, règlements, contrats et avis affichés relèvent d'un registre appelé 公文書. Il obéit à trois règles simples : pas de です／ます, forme neutre partout ; pas de sujet exprimé quand il est évident ; et des tournures figées qui ont chacune une valeur juridique précise. Ce style n'est pas plus poli que le tien, il est impersonnel. Personne ne parle, c'est le texte qui dispose.",
         },
         {
           type: "example",
@@ -134,7 +134,7 @@ export const unit43: CourseUnit = {
           romanization: "moushikomi wa, hitori ikkai ni kagiru.",
           translation: "Les candidatures sont limitées à une par personne.",
           content:
-            "〜に限る exprime une restriction stricte : rien au-delà. Sa forme adverbiale 〜に限り s'emploie en tête de phrase pour désigner le seul public concerné — 学生に限り、入館は無料とする (l'entrée est gratuite pour les étudiants uniquement). Ne le confonds pas avec 〜に限らず, qui dit exactement l'inverse : « sans se limiter à ».",
+            "〜に限る exprime une restriction stricte : rien au-delà. Sa forme adverbiale 〜に限り s'emploie en tête de phrase pour désigner le seul public concerné : 学生に限り、入館は無料とする (l'entrée est gratuite pour les étudiants uniquement). Ne le confonds pas avec 〜に限らず, qui dit exactement l'inverse : « sans se limiter à ».",
         },
         {
           type: "example",
@@ -142,7 +142,7 @@ export const unit43: CourseUnit = {
           romanization: "riyou ryoukin wa, maitsuki matsujitsu made ni shiharau mono to suru.",
           translation: "Les frais d'utilisation sont payables au plus tard le dernier jour de chaque mois.",
           content:
-            "〜ものとする est la formule des contrats. Elle ne décrit pas ce qui se passe, elle institue ce qui vaudra entre les parties : « il est convenu que », « sera réputé ». Tu ne l'emploieras presque jamais toi-même, mais tu la liras dans chaque bail, chaque contrat de travail et chaque conditions générales d'utilisation.",
+            "〜ものとする est la formule des contrats. Elle ne décrit pas ce qui se passe, elle institue ce qui vaudra entre les parties : « il est convenu que », « sera réputé ». Tu ne l'emploieras presque jamais toi-même, mais tu la liras dans tous les baux, les contrats de travail et les conditions générales d'utilisation.",
         },
         {
           type: "comparison",
@@ -152,12 +152,12 @@ export const unit43: CourseUnit = {
         {
           type: "tip",
           content:
-            "Apprends les mots-outils du registre, ils reviennent partout : および (et), または (ou), ただし (toutefois — introduit systématiquement l'exception qui te concerne), なお (par ailleurs), 直ちに (immédiatement), 速やかに (sans délai), 当該 (ledit). Lire le ただし d'un règlement avant tout le reste est un excellent réflexe.",
+            "Apprends les mots-outils du registre, ils reviennent partout : および (et), または (ou), ただし (toutefois : introduit systématiquement l'exception qui te concerne), なお (par ailleurs), 直ちに (immédiatement), 速やかに (sans délai), 当該 (ledit). Lire le ただし d'un règlement avant tout le reste est un excellent réflexe.",
         },
       ],
     },
     {
-      title: "Extraire l'information, pas la traduire",
+      title: "Trouver l'information sans tout traduire",
       type: "practice",
       content: [
         {
@@ -171,7 +171,7 @@ export const unit43: CourseUnit = {
           romanization: "kirokuteki ooame, kyuushuu de rokuman-nin ni hinan shiji",
           translation: "Pluies sans précédent : ordre d'évacuation pour 60 000 personnes à Kyūshū.",
           content:
-            "Le titre seul répond déjà à trois questions. Quoi : 大雨 et 避難指示. Où : 九州, grâce au で qui a survécu à la coupe parce qu'il est indispensable. Ampleur : 6万人. Manque le quand — c'est justement ce que le chapeau va donner.",
+            "Le titre seul répond déjà à trois questions. Quoi : 大雨 et 避難指示. Où : 九州, grâce au で qui a survécu à la coupe parce qu'il est indispensable. Ampleur : 6万人. Manque le quand. C'est justement ce que le chapeau va donner.",
         },
         {
           type: "example",
@@ -186,12 +186,12 @@ export const unit43: CourseUnit = {
         {
           type: "text",
           content:
-            "Quatre domaines produisent l'écrasante majorité des articles, et chacun a son lexique fermé. Politique : 政府、首相、国会、法案、可決. Économie : 景気、株価、増税、値上げ、失業率. Catastrophes naturelles : 台風、地震、被害、避難、警報. Santé publique : 感染、拡大、対策、医療. Deux cents mots bien choisis couvrent presque tout — c'est un investissement bien plus rentable qu'une liste de kanji rares.",
+            "Quatre domaines produisent l'écrasante majorité des articles, et chacun a son lexique fermé. Politique : 政府、首相、国会、法案、可決. Économie : 景気、株価、増税、値上げ、失業率. Catastrophes naturelles : 台風、地震、被害、避難、警報. Santé publique : 感染、拡大、対策、医療. Deux cents mots bien choisis couvrent presque tout. C'est un investissement bien plus rentable qu'une liste de kanji rares.",
         },
         {
           type: "warning",
           content:
-            "Le piège du dictionnaire : chercher chaque mot inconnu détruit la lecture. Tu perds le fil, tu oublies le début, et tu n'as au bout du compte extrait aucune information. Lis l'article entier une fois sans rien chercher, formule à voix haute ce que tu as compris, et seulement ensuite vérifie trois mots — pas plus.",
+            "Le piège du dictionnaire : chercher chaque mot inconnu détruit la lecture. Tu perds le fil, tu oublies le début, et tu n'as au bout du compte extrait aucune information. Lis l'article entier une fois sans rien chercher, formule à voix haute ce que tu as compris, et seulement ensuite vérifie trois mots, pas plus.",
         },
         {
           type: "tip",
@@ -261,7 +261,7 @@ export const unit43: CourseUnit = {
         native: "「社員に限る」ともありました。対象の限定ですね。",
         romanization: "\"shain ni kagiru\" to mo arimashita. taishou no gentei desu ne.",
         french: "Il y avait aussi 社員に限る. C'est bien une restriction du public concerné ?",
-        note: "対象 (たいしょう) = le public visé, les personnes concernées. Mot indispensable pour lire un avis.",
+        note: "対象 (たいしょう) = le public visé, les personnes concernées. Le mot revient dans tous les avis.",
       },
     ],
   },
@@ -271,7 +271,7 @@ export const unit43: CourseUnit = {
     "Trois signes de service portent tout le sens temporel du titre : 〜へ annonce un projet, 〜か signale une hypothèse non confirmée, 〜と introduit une parole rapportée.",
     "Les composés sino-japonais se décomposent de droite à gauche par paquets de deux kanji : dans 感染拡大防止対策, le noyau est 対策 et tout ce qui précède le modifie.",
     "Le style administratif se reconnaît à quatre tournures : 〜こと (consigne obligatoire), 〜場合 (cas prévu par le texte), 〜に限る (restriction stricte), 〜ものとする (clause contractuelle).",
-    "La compétence attendue au N2 est d'extraire qui, quoi, quand, où et quelle ampleur du titre et du chapeau — pas de traduire l'article mot à mot.",
+    "La compétence attendue au N2 est d'extraire qui, quoi, quand, où et quelle ampleur du titre et du chapeau, pas de traduire l'article mot à mot.",
   ],
 
   vocabulary: [

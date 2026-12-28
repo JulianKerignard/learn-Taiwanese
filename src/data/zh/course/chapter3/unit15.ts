@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit15: CourseUnit = {
   id: "unit-15",
   number: 15,
-  title: "La particule 了, partie 1 : action complétée",
+  title: "了 après le verbe : l'action accomplie",
   titleNative: "了的用法（一）：動作完成",
   chapter: 3,
   description:
-    "Maîtrise le premier usage de 了 : marquer l'accomplissement d'une action. Comprends pourquoi 了 n'est PAS un passé composé et apprends à le placer correctement dans tes phrases.",
+    "Le premier usage de 了 : marquer qu'une action est accomplie. Pourquoi 了 n'est pas un passé composé, et où le placer.",
   icon: "了",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "C'est l'ERREUR numéro 1 des débutants francophones : penser que 了 est l'équivalent du passé composé français. C'est faux. 了 marque l'ACCOMPLISSEMENT d'une action, c'est-à-dire le fait qu'une action est terminée et a produit un résultat. Ce n'est pas une question de temps (passé, présent, futur), mais d'aspect (accompli vs non-accompli).",
+            "Beaucoup de débutants francophones pensent que 了 est l'équivalent du passé composé français. C'est faux. 了 marque l'accomplissement d'une action, c'est-à-dire le fait qu'une action est terminée et a produit un résultat. Ce n'est pas une question de temps (passé, présent, futur), mais d'aspect (accompli vs non-accompli).",
         },
         {
           type: "text",
           content:
-            "En linguistique, on distingue le « temps » (quand ?) de l'« aspect » (comment l'action est perçue : en cours ? terminée ?). Le français mélange les deux dans ses conjugaisons. Le chinois, lui, n'a aucune conjugaison — il utilise des particules d'aspect. 了 est une particule d'aspect accompli.",
+            "En linguistique, on distingue le « temps » (quand ?) de l'« aspect » (comment l'action est perçue : en cours ? terminée ?). Le français mélange les deux dans ses conjugaisons. Le chinois, lui, n'a aucune conjugaison : il utilise des particules d'aspect. 了 est une particule d'aspect accompli.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit15: CourseUnit = {
           romanization: "nǐ chī le fàn zài qù",
           translation: "Mange d'abord, puis vas-y",
           content:
-            "Ici, 了 est utilisé pour une action FUTURE. L'action de manger n'a pas encore eu lieu, mais on la projette comme accomplie avant l'action suivante. Preuve que 了 ≠ passé.",
+            "Ici, 了 est utilisé pour une action future. L'action de manger n'a pas encore eu lieu, mais on la projette comme accomplie avant l'action suivante. Preuve que 了 ≠ passé.",
         },
         {
           type: "example",
@@ -52,12 +52,12 @@ export const unit15: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Comparaison FR/ZH : en français, « j'ai mangé » peut exprimer un passé composé (hier j'ai mangé) OU un accompli (j'ai mangé, je suis rassasié). En chinois, 我吃了飯 exprime UNIQUEMENT l'accompli — le fait que l'action est terminée avec un résultat — PEU IMPORTE le moment. Dès que tu penses « 了 = passé », tu fais fausse route.",
+            "Comparaison FR/ZH : en français, « j'ai mangé » peut exprimer un passé composé (hier j'ai mangé) ou un accompli (j'ai mangé, je suis rassasié). En chinois, 我吃了飯 exprime uniquement l'accompli (l'action est terminée, avec un résultat), peu importe le moment. Dès que tu penses « 了 = passé », tu fais fausse route.",
         },
         {
           type: "warning",
           content:
-            "Ne traduis JAMAIS 了 par « passé composé » dans ta tête. Pense plutôt : « action bouclée, résultat atteint ». Cela t'évitera des erreurs dès que 了 apparaît dans un contexte futur ou conditionnel.",
+            "Ne traduis jamais 了 par « passé composé » dans ta tête. Pense plutôt : « action bouclée, résultat atteint ». Cela t'évitera des erreurs dès que 了 apparaît dans un contexte futur ou conditionnel.",
         },
       ],
     },
@@ -68,7 +68,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "La règle de placement du 了 verbal (了₁) est simple et mécanique : 了 se place JUSTE APRÈS LE VERBE, AVANT le complément d'objet (s'il y en a un). C'est une règle fixe, sans exception.",
+            "La règle de placement du 了 verbal (了₁) est simple et mécanique : 了 se place **juste après le verbe**, avant le complément d'objet (s'il y en a un). C'est une règle fixe, sans exception.",
         },
         {
           type: "text",
@@ -96,7 +96,7 @@ export const unit15: CourseUnit = {
           native: "她喝了兩杯咖啡",
           romanization: "tā hē le liǎng bēi kāfēi",
           translation: "Elle a bu deux tasses de café",
-          content: "了 après 喝, avant 兩杯咖啡. Le pattern est systématique.",
+          content: "了 après 喝, avant 兩杯咖啡. La structure est systématique.",
         },
         {
           type: "example",
@@ -123,7 +123,7 @@ export const unit15: CourseUnit = {
           romanization: "tā zǒu le",
           translation: "Il est parti",
           content:
-            "了 après 走. Note que ce 了 est à la fois verbal et en fin de phrase — ce sera approfondi dans l'unité 21.",
+            "了 après 走. Note que ce 了 est à la fois verbal et en fin de phrase : on y revient dans l'unité 56.",
         },
         {
           type: "tip",
@@ -133,7 +133,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "Avec un verbe à objet intégré (離合詞 líhécí) comme 吃飯, 睡覺, 見面, le 了 se place ENTRE les deux caractères : 吃了飯, 睡了覺, 見了面. Le verbe et son objet se séparent pour accueillir 了.",
+            "Avec un verbe à objet intégré (離合詞 líhécí) comme 吃飯, 睡覺, 見面, le 了 se place **entre** les deux caractères : 吃了飯, 睡了覺, 見了面. Le verbe et son objet se séparent pour accueillir 了.",
         },
         {
           type: "example",
@@ -145,18 +145,18 @@ export const unit15: CourseUnit = {
       ],
     },
     {
-      title: "Quand NE PAS utiliser 了",
+      title: "Quand ne pas utiliser 了",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "Savoir quand ne PAS utiliser 了 est aussi important que savoir quand l'utiliser. Certains contextes excluent systématiquement le 了 verbal, et y mettre 了 serait une erreur.",
+            "Savoir quand ne pas utiliser 了 est aussi important que savoir quand l'utiliser. Certains contextes excluent systématiquement le 了 verbal, et y mettre 了 serait une erreur.",
         },
         {
           type: "text",
           content:
-            "HABITUDES ET ROUTINES : quand on décrit quelque chose d'habituel, de répétitif, pas de 了. L'action n'est pas un événement ponctuel accompli, mais un pattern récurrent.",
+            "Habitudes et routines : quand on décrit quelque chose d'habituel, de répétitif, pas de 了. L'action n'est pas un événement ponctuel accompli, mais une habitude.",
         },
         {
           type: "example",
@@ -176,7 +176,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "AVEC 是 : le verbe 是 (être) ne prend JAMAIS 了 au sens accompli. 是 exprime une identité ou une classification, pas une action qui s'accomplit.",
+            "Avec 是 : le verbe 是 (être) ne prend jamais 了 au sens accompli. 是 exprime une identité ou une classification, pas une action qui s'accomplit.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit15: CourseUnit = {
         {
           type: "text",
           content:
-            "AVEC LES VERBES D'ÉTAT ET D'OPINION : 喜歡 (aimer), 覺得 (trouver), 知道 (savoir), 認為 (penser) n'utilisent normalement pas 了 car ils décrivent des états, pas des actions ponctuelles. Exception : quand il y a un CHANGEMENT (ce sera le sujet de l'unité 21 sur 了₂).",
+            "Avec les verbes d'état et d'opinion : 喜歡 (aimer), 覺得 (trouver), 知道 (savoir), 認為 (penser) n'utilisent normalement pas 了 car ils décrivent des états, pas des actions ponctuelles. Exception : quand il y a un changement (c'est le sujet de l'unité 56, sur 了₂).",
         },
         {
           type: "example",
@@ -197,12 +197,12 @@ export const unit15: CourseUnit = {
           romanization: "wǒ xǐhuān Táiwān",
           translation: "J'aime Taïwan",
           content:
-            "État mental continu → pas de 了. (Si on dit 我喜歡台灣了, cela implique un changement : « maintenant j'aime Taïwan (alors qu'avant non) » — c'est un 了₂, traité en unité 21.)",
+            "État mental continu → pas de 了. (Si on dit 我喜歡台灣了, cela implique un changement : « maintenant j'aime Taïwan (alors qu'avant non) ». C'est un 了₂, que tu verras dans l'unité 56.)",
         },
         {
           type: "text",
           content:
-            "LA NÉGATION AU PASSÉ : pour nier une action passée, on utilise 沒(有) + verbe, SANS 了. La négation avec 沒 exclut automatiquement 了.",
+            "La négation au passé : pour nier une action passée, on utilise 沒(有) + verbe, sans 了. La négation avec 沒 exclut automatiquement 了.",
         },
         {
           type: "example",
@@ -210,7 +210,7 @@ export const unit15: CourseUnit = {
           romanization: "wǒ méi chī zǎocān",
           translation: "Je n'ai pas pris le petit-déjeuner",
           content:
-            "沒 + verbe, pas de 了. On ne dit JAMAIS *我沒吃了早餐.",
+            "沒 + verbe, pas de 了. On ne dit jamais *我沒吃了早餐.",
         },
         {
           type: "example",
@@ -222,12 +222,12 @@ export const unit15: CourseUnit = {
         {
           type: "warning",
           content:
-            "不...了 existe mais a un sens DIFFÉRENT : il signifie « ne plus... » (changement de situation, c'est un 了₂). Exemple : 我不吃了 = je ne mange plus (j'arrête). Ce n'est PAS la négation du passé. Pour nier le passé, c'est toujours 沒(有) + verbe.",
+            "不...了 existe mais a un sens différent : il signifie « ne plus... » (changement de situation, c'est un 了₂). Exemple : 我不吃了 = je ne mange plus (j'arrête). Ce n'est pas la négation du passé. Pour nier le passé, c'est toujours 沒(有) + verbe.",
         },
         {
           type: "tip",
           content:
-            "Résumé rapide : 了 est INTERDIT avec les habitudes (每天, 常常...), avec 是, et dans la négation au passé (沒/沒有 + verbe). 了 est CORRECT pour un événement spécifique et ponctuel qui a atteint son résultat.",
+            "Résumé rapide : 了 est interdit avec les habitudes (每天, 常常...), avec 是, et dans la négation au passé (沒/沒有 + verbe). 了 est correct pour un événement spécifique et ponctuel qui a atteint son résultat.",
         },
       ],
     },
@@ -245,7 +245,7 @@ export const unit15: CourseUnit = {
           native: "昨天我去了夜市 ✓ / 我每天去夜市 ✓",
           romanization: "zuótiān wǒ qù le yèshì / wǒ měitiān qù yèshì",
           translation:
-            "Hier je suis allé au marché de nuit / Je vais au marché de nuit tous les jours",
+            "Hier, je suis allé au marché de nuit. Je vais au marché de nuit tous les jours.",
           content:
             "Première phrase : événement spécifique (hier) → 了. Deuxième phrase : habitude (tous les jours) → pas de 了.",
         },
@@ -255,7 +255,7 @@ export const unit15: CourseUnit = {
           romanization:
             "tā mǎi le liǎng jiàn yīfu / tā méi mǎi yīfu",
           translation:
-            "Elle a acheté deux vêtements / Elle n'a pas acheté de vêtements",
+            "Elle a acheté deux vêtements. Elle n'a pas acheté de vêtements.",
           content:
             "Affirmatif avec événement spécifique → 了. Négatif au passé → 沒 + verbe, jamais 了.",
         },
@@ -264,7 +264,7 @@ export const unit15: CourseUnit = {
           native: "我寫了三封信 ✓ / 我是學生 ✓ (pas de 了)",
           romanization: "wǒ xiě le sān fēng xìn / wǒ shì xuéshēng",
           translation:
-            "J'ai écrit trois lettres / Je suis étudiant",
+            "J'ai écrit trois lettres. Je suis étudiant.",
           content:
             "Écrire des lettres = action accomplie → 了. Être étudiant = état avec 是 → jamais de 了.",
         },
@@ -342,11 +342,11 @@ export const unit15: CourseUnit = {
   },
 
   keyPoints: [
-    "了 n'est PAS un passé composé. C'est une particule d'aspect accompli : elle indique qu'une action est terminée et a produit un résultat, quel que soit le temps (passé, futur, conditionnel).",
-    "Placement : 了 se met JUSTE APRÈS LE VERBE, avant le complément. Structure : Sujet + Verbe + 了 + Complément. Sans complément : Verbe + 了.",
-    "了 est INTERDIT avec : les habitudes (每天, 常常...), le verbe 是, et les verbes d'état (喜歡, 覺得, 知道) sauf changement de situation.",
-    "Négation au passé : 沒(有) + verbe, SANS 了. On ne dit jamais *沒...了. 不...了 existe mais signifie « ne plus » (changement de situation, unité 21).",
-    "Test décisionnel : 1) Action ponctuelle avec résultat → 了. 2) Habitude/état → pas de 了. 3) Négation passée → 沒 + verbe.",
+    "了 n'est pas un passé composé. C'est une particule d'aspect accompli : elle indique qu'une action est terminée et a produit un résultat, quel que soit le temps (passé, futur, conditionnel).",
+    "Placement : 了 se met **juste après le verbe**, avant le complément. Structure : Sujet + Verbe + 了 + Complément. Sans complément : Verbe + 了.",
+    "了 est interdit avec : les habitudes (每天, 常常...), le verbe 是, et les verbes d'état (喜歡, 覺得, 知道) sauf changement de situation.",
+    "Négation au passé : 沒(有) + verbe, sans 了. On ne dit jamais *沒...了. 不...了 existe mais signifie « ne plus » (changement de situation, unité 56).",
+    "Pour décider : 1) Action ponctuelle avec résultat → 了. 2) Habitude/état → pas de 了. 3) Négation passée → 沒 + verbe.",
   ],
 
   vocabulary: [
@@ -402,7 +402,7 @@ export const unit15: CourseUnit = {
       term: "看了",
       romanization: "kàn le",
       reading: "ㄎㄢˋ ㄌㄜ˙",
-      french: "Avoir regardé/vu",
+      french: "Avoir regardé, avoir vu",
       english: "Watched/saw (completed action)",
       example: {
         sentence: "我們看了一部電影。",
@@ -426,7 +426,7 @@ export const unit15: CourseUnit = {
       term: "學了",
       romanization: "xué le",
       reading: "ㄒㄩㄝˊ ㄌㄜ˙",
-      french: "Avoir étudié/appris",
+      french: "Avoir étudié, avoir appris",
       english: "Studied/learned (completed action)",
       example: {
         sentence: "我學了兩年中文。",
@@ -544,7 +544,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex5",
       type: "comprehension",
-      question: "Quelle phrase est INCORRECTE ?",
+      question: "Quelle phrase est incorrecte ?",
       correctAnswer: "我沒去了學校",
       options: [
         "我沒去了學校",
@@ -577,12 +577,12 @@ export const unit15: CourseUnit = {
       type: "translate",
       question: "Que signifie « 我是法國人 » et pourquoi n'y a-t-il pas de 了 ?",
       correctAnswer:
-        "Je suis français — 是 exprime un état permanent, pas une action qui s'accomplit",
+        "Je suis français : 是 exprime un état permanent, pas une action qui s'accomplit",
       options: [
-        "Je suis français — 是 exprime un état permanent, pas une action qui s'accomplit",
-        "Je suis français — on a oublié le 了",
-        "J'étais français — c'est du passé sans 了",
-        "Je suis devenu français — le changement est implicite",
+        "Je suis français : 是 exprime un état permanent, pas une action qui s'accomplit",
+        "Je suis français : on a oublié le 了",
+        "J'étais français : c'est du passé sans 了",
+        "Je suis devenu français : le changement est implicite",
       ],
     },
     {
@@ -636,36 +636,36 @@ export const unit15: CourseUnit = {
       id: "unit-15-ex13",
       type: "comprehension",
       question: "La phrase « 我每天吃了早餐 » est-elle correcte ?",
-      correctAnswer: "Non — 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
+      correctAnswer: "Non : 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
       options: [
-        "Non — 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
+        "Non : 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
         "Oui, la phrase est correcte",
-        "Non — il faut utiliser 過 au lieu de 了",
-        "Non — il faut mettre 了 avant le verbe",
+        "Non : il faut utiliser 過 au lieu de 了",
+        "Non : il faut mettre 了 avant le verbe",
       ],
     },
     {
       id: "unit-15-ex14",
       type: "comprehension",
       question: "La phrase « 她喜歡了台灣 » est-elle correcte pour dire « elle aime Taïwan » ?",
-      correctAnswer: "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
+      correctAnswer: "Non : 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
       options: [
-        "Non — 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
+        "Non : 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
         "Oui, c'est parfaitement correct",
-        "Non — il faut dire 她是喜歡台灣",
-        "Non — il faut utiliser 過",
+        "Non : il faut dire 她是喜歡台灣",
+        "Non : il faut utiliser 過",
       ],
     },
     {
       id: "unit-15-ex15",
       type: "comprehension",
       question: "La phrase « 我沒有去了學校 » est-elle correcte ?",
-      correctAnswer: "Non — 沒有 et 了 s'excluent. Correct : 我沒有去學校",
+      correctAnswer: "Non : 沒有 et 了 s'excluent. Correct : 我沒有去學校",
       options: [
-        "Non — 沒有 et 了 s'excluent. Correct : 我沒有去學校",
+        "Non : 沒有 et 了 s'excluent. Correct : 我沒有去學校",
         "Oui, la phrase est correcte",
-        "Non — il faut dire 我不去了學校",
-        "Non — il faut mettre 了 avant 沒有",
+        "Non : il faut dire 我不去了學校",
+        "Non : il faut mettre 了 avant 沒有",
       ],
     },
   ],

@@ -7,7 +7,7 @@ export const unit21: CourseUnit = {
   titleNative: "て形：動作をつなぐ",
   chapter: 4,
   description:
-    "La charnière de toute la grammaire japonaise. Fabriquer la forme en て groupe par groupe, puis s'en servir immédiatement pour enchaîner des actions, demander quelque chose avec てください et décrire ce qui est en cours avec ています.",
+    "La forme en て, dont dépend une bonne partie de la grammaire : la fabriquer groupe par groupe, puis s'en servir immédiatement pour enchaîner des actions, demander quelque chose avec てください et décrire ce qui est en cours avec ています.",
   icon: "て",
 
   sections: [
@@ -26,7 +26,7 @@ export const unit21: CourseUnit = {
           romanization: "asa, okite, gohan o tabete, kaisha ni ikimasu.",
           translation: "Le matin, je me lève, je mange et je vais au bureau.",
           content:
-            "Trois actions, une seule phrase, et un seul ます — sur le dernier verbe. Les deux premiers verbes sont à la forme en て : ils n'expriment ni le temps ni la politesse, ils attendent le verbe final qui portera tout cela pour eux. C'est le principe à retenir avant même les règles de formation.",
+            "Trois actions, une seule phrase, et un seul ます, sur le dernier verbe. Les deux premiers verbes sont à la forme en て : ils n'expriment ni le temps ni la politesse, ils attendent le verbe final qui portera tout cela pour eux. C'est le principe à retenir avant même les règles de formation.",
         },
         {
           type: "text",
@@ -41,7 +41,7 @@ export const unit21: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le japonais courant utilise énormément de verbes en て. Un locuteur natif enchaîne facilement quatre ou cinq propositions avant de poser son ます. Tu n'as pas à aller jusque-là : deux ou trois suffisent à sortir du japonais de manuel.",
+            "Le japonais courant utilise beaucoup de verbes en て. Un locuteur natif enchaîne facilement quatre ou cinq propositions avant de poser son ます. Tu n'as pas à aller jusque-là : deux ou trois suffisent à sortir du japonais de manuel.",
         },
       ],
     },
@@ -60,7 +60,7 @@ export const unit21: CourseUnit = {
           romanization: "tabemasu → tabete / mimasu → mite / okimasu → okite",
           translation: "manger ; regarder ; se lever",
           content:
-            "Deuxième groupe : on retire ます et on colle て. Rien d'autre. C'est le cas le plus simple, et c'est pour cela qu'il faut savoir reconnaître ces verbes en premier — ils ne demandent aucun calcul.",
+            "Deuxième groupe : on retire ます et on colle て. Rien d'autre. C'est le cas le plus simple, et c'est pour cela qu'il faut savoir reconnaître ces verbes en premier : ils ne demandent aucun calcul.",
         },
         {
           type: "text",
@@ -73,12 +73,12 @@ export const unit21: CourseUnit = {
           romanization: "isogimasu → isoide / hatarakimasu → hataraite",
           translation: "se dépêcher ; travailler",
           content:
-            "Note la logique sonore : ぎ, sonore, entraîne un で sonore ; き, sourd, entraîne un て sourd. Même chose du côté de んで : み、び、に sont tous des sons nasals ou sonores, et ils imposent で. Cette cohérence n'est pas un hasard, elle vient d'une érosion phonétique ancienne — et elle t'évite d'apprendre les cinq cas comme une liste arbitraire.",
+            "Note la logique sonore : ぎ, sonore, entraîne un で sonore ; き, sourd, entraîne un て sourd. Même chose du côté de んで : み、び、に sont tous des sons nasaux ou sonores, et ils imposent で. Cette cohérence vient d'une érosion phonétique ancienne, et elle t'évite d'apprendre les cinq cas comme une liste arbitraire.",
         },
         {
           type: "warning",
           content:
-            "Deux pièges, et il n'y en a pas d'autres. Le premier : 行きます ne suit pas la règle du き, on dit 行って et jamais 「行いて」 — seule irrégularité vraiment fréquente du système, et elle frappe l'un des verbes les plus utilisés de la langue. Le second, plus sournois : 帰る (rentrer), 走る (courir), 入る (entrer), 切る (couper) se terminent en -eru ou -iru mais appartiennent au premier groupe. On dit donc 帰って、走って、入って、切って, surtout pas 「帰て」. Retiens cette liste comme fermée : elle est courte.",
+            "Deux pièges, et il n'y en a pas d'autres. Le premier : 行きます ne suit pas la règle du き, on dit 行って et jamais 「行いて」, seule irrégularité vraiment fréquente du système, et elle frappe l'un des verbes les plus utilisés de la langue. Le second, plus sournois : 帰る (rentrer), 走る (courir), 入る (entrer), 切る (couper) se terminent en -eru ou -iru mais appartiennent au premier groupe. On dit donc 帰って、走って、入って、切って, surtout pas 「帰て」. Retiens cette liste comme fermée : elle est courte.",
         },
         {
           type: "example",
@@ -102,7 +102,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Premier usage, le plus direct : 〜て、〜て、〜ます énumère des actions dans l'ordre où elles se produisent. L'ordre des propositions n'est pas libre, il est chronologique — inverser deux verbes change le sens de la phrase. Seul le dernier verbe porte le temps et la politesse, ce qui veut dire qu'une même chaîne se met au passé en changeant un seul mot.",
+            "Premier usage, le plus direct : 〜て、〜て、〜ます énumère des actions dans l'ordre où elles se produisent. L'ordre des propositions n'est pas libre, il est chronologique. Inverser deux verbes change le sens de la phrase. Seul le dernier verbe porte le temps et la politesse, ce qui veut dire qu'une même chaîne se met au passé en changeant un seul mot.",
         },
         {
           type: "example",
@@ -110,7 +110,7 @@ export const unit21: CourseUnit = {
           romanization: "kinou, tomodachi ni atte, eiga o mite, uchi ni kaerimashita.",
           translation: "Hier, j'ai retrouvé un ami, on a vu un film et je suis rentré.",
           content:
-            "会って et 見て ne sont pas au passé : c'est 帰りました qui met les trois actions au passé d'un seul coup. Compare avec le français, où chaque verbe doit être conjugué séparément. Ici, un seul verbe travaille pour toute la phrase — c'est plus économique, et c'est ce qui donne au japonais son rythme.",
+            "会って et 見て ne sont pas au passé : c'est 帰りました qui met les trois actions au passé d'un seul coup. Compare avec le français, où chaque verbe doit être conjugué séparément. Ici, un seul verbe travaille pour toute la phrase : c'est plus économique, et c'est ce qui donne au japonais son rythme.",
         },
         {
           type: "text",
@@ -128,7 +128,7 @@ export const unit21: CourseUnit = {
         {
           type: "warning",
           content:
-            "てください est poli mais reste une demande faite à quelqu'un, donc on ne l'adresse pas à un supérieur pour lui demander un service. Face à un patron ou à un client, on passe par 〜ていただけませんか, que tu verras plus tard. Entre collègues, dans un magasin, avec un chauffeur de taxi, てください est parfaitement approprié.",
+            "てください est poli mais reste une demande faite à quelqu'un, donc on ne l'adresse pas à un supérieur pour lui demander un service. Face à un patron ou à un client, on passe par 〜ていただけませんか, que tu verras plus tard. Entre collègues, dans un magasin, avec un chauffeur de taxi, てください convient.",
         },
         {
           type: "comparison",
@@ -150,9 +150,9 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "今、何をしていますか。— メールを書いています。",
           romanization: "ima, nani o shite imasu ka. — meeru o kaite imasu.",
-          translation: "Que faites-vous en ce moment ? — J'écris un mail.",
+          translation: "« Que faites-vous en ce moment ? » « J'écris un mail. »",
           content:
-            "La question passe-partout pour savoir ce que quelqu'un fait à l'instant. À l'oral, le い de います tombe très souvent : 何してますか、書いてます. Ce n'est pas du relâchement fautif, c'est la prononciation normale de la conversation. À l'écrit, garde います.",
+            "La question passe-partout pour savoir ce que quelqu'un fait à l'instant. À l'oral, le い de います tombe très souvent : 何してますか、書いてます. C'est la prononciation normale de la conversation. À l'écrit, garde います.",
         },
         {
           type: "text",
@@ -249,7 +249,7 @@ export const unit21: CourseUnit = {
     "Deuxième groupe : ます tombe, て s'ajoute (食べます → 食べて). Premier groupe, cinq cas : い・ち・り → って, み・び・に → んで, き → いて, ぎ → いで, し → して. Irréguliers : して et 来て.",
     "Deux pièges de formation : 行きます → 行って (jamais 行いて), et 帰る・走る・入る・切る sont du premier groupe malgré leur apparence, d'où 帰って et 走って.",
     "Trois usages immédiats : enchaîner (起きて、食べて、行きます), demander (ちょっと待ってください), décrire ce qui dure (今、食べています).",
-    "ています couvre deux valeurs : « en train de » avec les verbes d'activité, et l'état résultant avec les verbes de basculement — 結婚しています = être marié, 住んでいます = habiter, 知っています = savoir (négatif : 知りません).",
+    "ています couvre deux valeurs : « en train de » avec les verbes d'activité, et l'état résultant avec les verbes de basculement. 結婚しています = être marié, 住んでいます = habiter, 知っています = savoir (négatif : 知りません).",
   ],
 
   vocabulary: [

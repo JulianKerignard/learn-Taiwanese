@@ -7,18 +7,18 @@ export const unit41: CourseUnit = {
   title: "Le japonais tel qu'on le parle entre proches",
   titleNative: "話しことば：縮約形と終助詞",
   description:
-    "Les contractions (てる、とく、ちゃう、なきゃ、んだ) et les particules finales (よ、ね、な、さ、っけ) : le registre qu'on entend partout et qu'aucun manuel n'écrit. À comprendre d'abord, à employer ensuite — et seulement avec les bonnes personnes.",
+    "Les contractions (てる、とく、ちゃう、なきゃ、んだ) et les particules finales (よ、ね、な、さ、っけ) : le registre qu'on entend partout et que les manuels montrent peu. À comprendre d'abord, à employer ensuite, et seulement avec les bonnes personnes.",
   icon: "話",
 
   sections: [
     {
-      title: "Deux japonais, un seul apprenant",
+      title: "Le japonais des manuels et celui des proches",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Le japonais des manuels, celui en です/ます, n'est pas « le » japonais : c'est un registre, celui qu'on emploie avec un inconnu, un client, un supérieur. Entre amis, entre camarades de promotion, en famille, ce registre disparaît entièrement et la chaîne sonore se comprime. Ce n'est pas de la négligence : les contractions sont régulières, prévisibles, et un adulte japonais les emploie dans la quasi-totalité de ses conversations privées. Ne pas les connaître, c'est comprendre les annonces de gare et ne rien comprendre à une conversation de café.",
+            "Le japonais des manuels, celui en です/ます, est un registre parmi d'autres, celui qu'on emploie avec un inconnu, un client, un supérieur. Entre amis, entre camarades de promotion, en famille, ce registre disparaît entièrement et la chaîne sonore se comprime. Ce n'est pas de la négligence : les contractions sont régulières, prévisibles, et un adulte japonais les emploie dans la quasi-totalité de ses conversations privées. Ne pas les connaître, c'est comprendre les annonces de gare et ne rien comprendre à une conversation de café.",
         },
         {
           type: "example",
@@ -26,17 +26,17 @@ export const unit41: CourseUnit = {
           romanization: "ima, nani shiteru no?",
           translation: "Tu fais quoi, là ?",
           content:
-            "La version manuel serait 今、何をしていますか. Trois opérations distinctes ont eu lieu : を tombe, している se contracte en してる, のですか se réduit à の. Aucune des trois n'est facultative dans ce registre — remettre les を et les ます sonnerait aussi étrange qu'un francophone demandant « que fais-tu à présent ? » à un ami.",
+            "La version manuel serait 今、何をしていますか. Trois opérations distinctes ont eu lieu : を tombe, している se contracte en してる, のですか se réduit à の. Aucune des trois n'est facultative dans ce registre : remettre les を et les ます sonnerait aussi étrange qu'un francophone demandant « que fais-tu à présent ? » à un ami.",
         },
         {
           type: "comparison",
           content:
-            "Compare 「明日行きますか」 et 「明日行く？」. Même information, même verbe, deux relations différentes : la première pose une distance polie, la seconde suppose que la distance n'existe pas. Choisir le mauvais registre ne produit donc jamais une erreur de grammaire — cela produit une erreur sur la relation, ce qui est bien plus visible.",
+            "Compare 「明日行きますか」 et 「明日行く？」. Même information, même verbe, deux relations différentes : la première pose une distance polie, la seconde suppose que la distance n'existe pas. Choisir le mauvais registre produit donc une erreur sur la relation, bien plus visible qu'une erreur de grammaire.",
         },
         {
           type: "text",
           content:
-            "L'ordre d'apprentissage est volontairement asymétrique. Comprendre le familier est indispensable dès maintenant : c'est ce que tu entendras dans la rue, dans les séries, chez des amis. Le produire vient après, et se limite aux personnes avec qui la relation le permet. Un étranger qui comprend tout et répond en です/ます ne choque personne. L'inverse — comprendre mal et parler familier à un inconnu — se remarque immédiatement.",
+            "L'ordre d'apprentissage est volontairement asymétrique. Il faut comprendre le familier dès maintenant : c'est ce que tu entendras dans la rue, dans les séries, chez des amis. Le produire vient après, et se limite aux personnes avec qui la relation le permet. Un étranger qui comprend tout et répond en です/ます ne choque personne. L'inverse (comprendre mal et parler familier à un inconnu) se remarque immédiatement.",
         },
         {
           type: "tip",
@@ -46,13 +46,13 @@ export const unit41: CourseUnit = {
       ],
     },
     {
-      title: "Les cinq contractions qui font tout le travail",
+      title: "Cinq contractions à connaître",
       type: "grammar",
       content: [
         {
           type: "text",
           content:
-            "La première famille supprime le い de ている. 食べている devient 食べてる, 待っていた devient 待ってた, 分かっていない devient 分かってない. La règle vaut pour toute la série, y compris à la forme polie : 食べてます s'entend constamment, dans un registre à mi-chemin entre le familier et le poli — chez un collègue, chez un commerçant qu'on connaît. Retiens que la contraction ne touche jamais le sens : 待ってた dit exactement ce que dit 待っていた.",
+            "La première famille supprime le い de ている. 食べている devient 食べてる, 待っていた devient 待ってた, 分かっていない devient 分かってない. La règle vaut pour toute la série, y compris à la forme polie : 食べてます s'entend constamment, dans un registre à mi-chemin entre le familier et le poli, chez un collègue, chez un commerçant qu'on connaît. Retiens que la contraction ne touche jamais le sens : 待ってた dit exactement ce que dit 待っていた.",
         },
         {
           type: "example",
@@ -68,12 +68,12 @@ export const unit41: CourseUnit = {
           romanization: "mado, aketoite.",
           translation: "Laisse la fenêtre ouverte.",
           content:
-            "Deuxième famille : ておく se contracte en とく, et でおく en どく — 買っておく → 買っとく, 読んでおく → 読んどく, 片付けておく → 片付けとく. La forme en て suit le même chemin, d'où 開けておいて → 開けといて. La nuance de ておく reste décisive : on ne demande pas d'ouvrir la fenêtre pour le plaisir, mais de la laisser ainsi en prévision de la suite. Cette contraction est l'une des plus difficiles à entendre pour une oreille francophone, car elle ne dure qu'une more.",
+            "Deuxième famille : ておく se contracte en とく, et でおく en どく. 買っておく → 買っとく, 読んでおく → 読んどく, 片付けておく → 片付けとく. La forme en て suit le même chemin, d'où 開けておいて → 開けといて. La nuance de ておく reste décisive : on ne demande pas d'ouvrir la fenêtre pour le plaisir, mais de la laisser ainsi en prévision de la suite. Cette contraction est l'une des plus difficiles à entendre pour une oreille francophone, car elle ne dure qu'une more.",
         },
         {
           type: "warning",
           content:
-            "Troisième famille, et le piège numéro un : てしまう donne ちゃう, mais でしまう donne じゃう. Le choix ne dépend pas de ton goût, il dépend de la forme en て du verbe. 食べて → 食べちゃう, 行って → 行っちゃう, mais 読んで → 読んじゃう, 飲んで → 飲んじゃう, 死んで → 死んじゃう. 「読んちゃう」 n'existe pas. Vérifie toujours la forme en て avant de contracter.",
+            "Troisième famille, et le principal piège : てしまう donne ちゃう, mais でしまう donne じゃう. Le choix ne dépend pas de ton goût, il dépend de la forme en て du verbe. 食べて → 食べちゃう, 行って → 行っちゃう, mais 読んで → 読んじゃう, 飲んで → 飲んじゃう, 死んで → 死んじゃう. 「読んちゃう」 n'existe pas. Vérifie toujours la forme en て avant de contracter.",
         },
         {
           type: "example",
@@ -91,7 +91,7 @@ export const unit41: CourseUnit = {
         {
           type: "comparison",
           content:
-            "Cinquième famille, la plus discrète et la plus utile : のだ devient んだ, のです devient んです. Compare 「疲れた」 et 「疲れてるんだ」. Le premier annonce un fait. Le second le présente comme l'explication de ce que l'autre a sous les yeux — d'où le fait que la question 「どうしたの？」 appelle presque toujours une réponse en んだ. Attention en revanche à l'écrit : rapport, courriel professionnel, copie de JLPT n'acceptent ni 〜てる ni 〜んだ, sauf pour citer une parole.",
+            "Cinquième famille, la plus discrète et la plus utile : のだ devient んだ, のです devient んです. Compare 「疲れた」 et 「疲れてるんだ」. Le premier annonce un fait. Le second le présente comme l'explication de ce que l'autre a sous les yeux, d'où le fait que la question 「どうしたの？」 appelle presque toujours une réponse en んだ. Attention en revanche à l'écrit : rapport, courriel professionnel, copie de JLPT n'acceptent ni 〜てる ni 〜んだ, sauf pour citer une parole.",
         },
       ],
     },
@@ -130,7 +130,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "さ s'insère au milieu de la phrase pour marquer un temps de parole : 「昨日さ、駅でさ、先輩に会って…」. C'est l'équivalent de « tu vois », « en fait ». Il est très fréquent chez les jeunes locuteurs, et il devient vite irritant s'il revient à chaque syntagme — un locuteur non natif gagne à le reconnaître sans l'employer. っけ, lui, sert à demander qu'on te rappelle une information que tu as déjà eue : il se rattache à だ ou à た, d'où 何だっけ、行ったっけ、明日だったっけ.",
+            "さ s'insère au milieu de la phrase pour marquer un temps de parole : 「昨日さ、駅でさ、先輩に会って…」. C'est l'équivalent de « tu vois », « en fait ». Il est très fréquent chez les jeunes locuteurs, et il devient vite irritant s'il revient à chaque syntagme : un locuteur non natif gagne à le reconnaître sans l'employer. っけ, lui, sert à demander qu'on te rappelle une information que tu as déjà eue : il se rattache à だ ou à た, d'où 何だっけ、行ったっけ、明日だったっけ.",
         },
         {
           type: "example",
@@ -138,7 +138,7 @@ export const unit41: CourseUnit = {
           romanization: "kaigi, nanji kara dakke?",
           translation: "C'était à quelle heure la réunion, déjà ?",
           content:
-            "っけ ne pose pas une question neuve, il signale que l'information a déjà circulé et que tu l'as oubliée. Cette nuance est précieuse au travail : elle te dispense de faire semblant de découvrir. Avec un supérieur, la forme polie 「何時からでしたっけ」 fait exactement le même travail sans quitter le registre en です.",
+            "っけ ne pose pas une question neuve, il signale que l'information a déjà circulé et que tu l'as oubliée. Cette nuance est utile au travail : elle te dispense de faire semblant de découvrir. Avec un supérieur, la forme polie 「何時からでしたっけ」 fait exactement le même travail sans quitter le registre en です.",
         },
       ],
     },
@@ -154,7 +154,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "Ce qui reste observable tient surtout aux pronoms et au degré d'affirmation. 俺 est plus rude que 僕, lui-même plus relâché que 私 ; おまえ ne s'adresse qu'à un proche ou marque une agression. ぜ et ぞ existent bien, mais dans la bouche d'un adulte en conversation ordinaire ils sont rares — on les entend surtout comme encouragement à soi-même ou à un groupe, du type 「行くぞ」 avant de partir.",
+            "Ce qui reste observable tient surtout aux pronoms et au degré d'affirmation. 俺 est plus rude que 僕, lui-même plus relâché que 私 ; おまえ ne s'adresse qu'à un proche ou marque une agression. ぜ et ぞ existent bien, mais dans la bouche d'un adulte en conversation ordinaire ils sont rares : on les entend surtout comme encouragement à soi-même ou à un groupe, du type 「行くぞ」 avant de partir.",
         },
         {
           type: "example",
@@ -162,22 +162,22 @@ export const unit41: CourseUnit = {
           romanization: "mou kaeru wa.",
           translation: "Bon, je rentre.",
           content:
-            "La même phrase relève de deux systèmes selon la région. À Tokyo, avec une intonation montante, ce わ est perçu comme féminin et un peu daté. Dans le Kansai, prononcé sur un ton descendant, il est totalement neutre en genre et extrêmement fréquent : そうやわ、しんどいわ sortent aussi bien d'un homme que d'une femme. Conclusion pratique : avant d'attribuer une valeur de genre à une particule, identifie d'où vient le locuteur.",
+            "La même phrase relève de deux systèmes selon la région. À Tokyo, avec une intonation montante, ce わ est perçu comme féminin et un peu daté. Dans le Kansai, prononcé sur un ton descendant, il est totalement neutre en genre et très fréquent : そうやわ、しんどいわ sortent aussi bien d'un homme que d'une femme. Conclusion pratique : avant d'attribuer une valeur de genre à une particule, identifie d'où vient le locuteur.",
         },
         {
           type: "text",
           content:
-            "かしら, présenté comme l'équivalent féminin de かな, appartient aujourd'hui surtout aux locutrices âgées et à l'écrit littéraire. Une étudiante de vingt ans dira 「どうしようかな」, pas 「どうしようかしら」. Tu rencontreras donc ces formes en lecture et à l'écoute bien plus souvent que dans la bouche de tes interlocuteurs — raison de plus pour les traiter comme des faits d'usage à reconnaître, et non comme des règles à appliquer à soi-même.",
+            "かしら, présenté comme l'équivalent féminin de かな, appartient aujourd'hui surtout aux locutrices âgées et à l'écrit littéraire. Une étudiante de vingt ans dira 「どうしようかな」, pas 「どうしようかしら」. Tu rencontreras donc ces formes en lecture et à l'écoute bien plus souvent que dans la bouche de tes interlocuteurs : raison de plus pour les traiter comme des faits d'usage à reconnaître, et non comme des règles à appliquer à soi-même.",
         },
         {
           type: "warning",
           content:
-            "Le vrai risque n'est pas le genre, c'est le rang. Parler familier à quelqu'un qui n'est pas ton égal a un nom en japonais : ため口. Un だ, un 〜てる, un よ lancé à un 先輩, à un professeur, à un employé de guichet est immédiatement perçu comme un manque de respect, même si la grammaire est parfaite. La règle sûre pour un étranger : rester en です/ます par défaut, et ne passer au familier qu'après que l'autre l'a fait, ou t'y a explicitement invité par une formule du type 「敬語じゃなくていいよ」.",
+            "Le vrai risque tient au rang, pas au genre. Parler familier à quelqu'un qui n'est pas ton égal a un nom en japonais : ため口. Un だ, un 〜てる, un よ lancé à un 先輩, à un professeur, à un employé de guichet est immédiatement perçu comme un manque de respect, même si la grammaire est parfaite. La règle sûre pour un étranger : rester en です/ます par défaut, et ne passer au familier qu'après que l'autre l'a fait, ou t'y a explicitement invité par une formule du type 「敬語じゃなくていいよ」.",
         },
         {
           type: "tip",
           content:
-            "Entraînement efficace : prends cinq minutes d'une série ou d'un podcast entre amis, avec sous-titres japonais, et réécris chaque réplique en forme longue et polie. Tu verras apparaître les mêmes cinq contractions en boucle. Quand le dépliage devient instantané, fais l'exercice inverse — pars d'une phrase en です/ます et contracte-la — mais garde ces productions pour tes amis, pas pour ton premier échange avec un inconnu.",
+            "Entraînement efficace : prends cinq minutes d'une série ou d'un podcast entre amis, avec sous-titres japonais, et réécris chaque réplique en forme longue et polie. Tu verras apparaître les mêmes cinq contractions en boucle. Quand le dépliage devient instantané, fais l'exercice inverse (pars d'une phrase en です/ます et contracte-la), mais garde ces productions pour tes amis, pas pour ton premier échange avec un inconnu.",
         },
       ],
     },
@@ -185,7 +185,7 @@ export const unit41: CourseUnit = {
 
   dialogue: {
     context:
-      "Sakura et Ken sont de la même promotion et se tutoient depuis longtemps. Rien de ce qu'ils disent ne serait formulé ainsi devant un supérieur — c'est précisément ce que cette unité t'apprend à entendre.",
+      "Sakura et Ken sont de la même promotion et se tutoient depuis longtemps. Rien de ce qu'ils disent ne serait formulé ainsi devant un supérieur, et c'est cette différence que l'unité t'apprend à entendre.",
     lines: [
       {
         speaker: "さくら",
@@ -243,7 +243,7 @@ export const unit41: CourseUnit = {
     "Cinq équations couvrent l'essentiel de l'oral familier : ている → てる, ておく → とく, てしまう → ちゃう, なければ → なきゃ, のだ → んだ. Les déplier mentalement, c'est comprendre la conversation réelle.",
     "ちゃう et とく suivent la forme en て du verbe, jamais ton intuition : 食べて → 食べちゃう mais 読んで → 読んじゃう ; 買って → 買っとく mais 読んで → 読んどく. 「読んちゃう」 n'existe pas.",
     "よ transmet une information que l'autre n'a pas, ね cherche son accord, よね fait les deux dans cet ordre. En cas de doute, ね ou rien : un よ mal placé sonne péremptoire.",
-    "っけ demande de rappeler une information déjà donnée (何時だっけ) ; な est un ね tourné vers soi — mais après une forme neutre, 行くな est une interdiction, pas une particule finale.",
+    "っけ demande de rappeler une information déjà donnée (何時だっけ) ; な est un ね tourné vers soi. Mais après une forme neutre, 行くな est une interdiction, pas une particule finale.",
     "だぜ, わ à Tokyo et かしら relèvent surtout de la langue de rôle de la fiction. Le vrai risque est ailleurs : le ため口 adressé à un supérieur ou à un inconnu est une faute sociale immédiate. Défaut sûr : です/ます jusqu'à ce que l'autre change de registre.",
   ],
 

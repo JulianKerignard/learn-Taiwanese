@@ -18,7 +18,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "Le français a un seul « bonjour » qui couvre la journée entière. Le japonais en a trois, et le choix ne dépend pas de la personne en face de toi mais de l'heure qu'il est. おはようございます court du lever jusqu'au milieu de la matinée, こんにちは prend le relais jusqu'à la tombée du jour, こんばんは s'installe ensuite. Les seuils ne sont pas légiférés à la minute près, mais un Japonais les sent, et une erreur s'entend immédiatement.",
+            "Le français a un seul « bonjour » qui couvre la journée entière. Le japonais en a trois, et le choix ne dépend pas de la personne en face de toi mais de l'heure qu'il est. おはようございます court du lever jusqu'au milieu de la matinée, こんにちは prend le relais jusqu'à la tombée du jour, こんばんは s'installe ensuite. Les seuils ne sont pas fixés à la minute près, mais un Japonais les sent, et une erreur s'entend immédiatement.",
         },
         {
           type: "example",
@@ -34,7 +34,7 @@ export const unit08: CourseUnit = {
           romanization: "konnichiwa.",
           translation: "Bonjour. (dans la journée)",
           content:
-            "Regarde la fin du mot : il s'écrit は et se prononce « wa ». Ce n'est pas une fantaisie orthographique, c'est un reste de particule — la phrase complète, aujourd'hui tronquée, commençait par « quant à ce jour… ». On ne l'écrit donc jamais こんにちわ, et l'unité suivante montre que cette même particule は se prononce « wa » partout ailleurs.",
+            "Regarde la fin du mot : il s'écrit は et se prononce « wa ». C'est un reste de particule : la phrase complète, aujourd'hui tronquée, commençait par « quant à ce jour… ». On ne l'écrit donc jamais こんにちわ, et l'unité suivante montre que cette même particule は se prononce « wa » partout ailleurs.",
         },
         {
           type: "warning",
@@ -63,7 +63,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "En japonais, le degré de politesse se lit d'abord à la longueur de la formule. Pour remercier, la même racine s'étire par paliers : どうも, puis ありがとう, puis ありがとうございます, puis どうもありがとうございます. Chaque allongement ajoute de la déférence. Ce n'est pas une question de style ou d'élégance : c'est le mécanisme central de la politesse japonaise, et il se retrouve dans toutes les autres formules.",
+            "En japonais, le degré de politesse se lit d'abord à la longueur de la formule. Pour remercier, la même racine s'étire par paliers : どうも, puis ありがとう, puis ありがとうございます, puis どうもありがとうございます. Chaque allongement ajoute de la déférence. C'est le mécanisme central de la politesse japonaise, et il se retrouve dans toutes les autres formules.",
         },
         {
           type: "example",
@@ -71,12 +71,12 @@ export const unit08: CourseUnit = {
           romanization: "arigatou gozaimasu.",
           translation: "Merci beaucoup.",
           content:
-            "C'est la forme par défaut avec un inconnu, un commerçant, un collègue, un supérieur. Prends-la systématiquement tant que tu ne maîtrises pas les rangs : personne ne te reprochera d'être trop poli, alors qu'un ありがとう trop court envers un supérieur s'entend tout de suite.",
+            "C'est la forme par défaut avec un inconnu, un commerçant, un collègue, un supérieur. Prends-la systématiquement tant que tu ne connais pas les rangs : personne ne te reprochera d'être trop poli, alors qu'un ありがとう trop court envers un supérieur s'entend tout de suite.",
         },
         {
           type: "comparison",
           content:
-            "ありがとうございます remercie pour un service en cours ou immédiat ; ありがとうございました, au passé, remercie pour quelque chose de terminé — en sortant d'un taxi, à la fin d'un repas, en quittant un magasin. Les deux s'entendent des dizaines de fois par jour et le choix du temps n'est pas décoratif : il dit si l'action est close ou non.",
+            "ありがとうございます remercie pour un service en cours ou immédiat ; ありがとうございました, au passé, remercie pour quelque chose de terminé : en sortant d'un taxi, à la fin d'un repas, en quittant un magasin. Les deux s'entendent des dizaines de fois par jour et le choix du temps dit si l'action est close ou non.",
         },
         {
           type: "example",
@@ -94,7 +94,7 @@ export const unit08: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le remerciement s'accompagne d'un mouvement de tête vers l'avant. Prononcer les mots justes en restant parfaitement immobile, face à la personne, donne une impression d'échange inachevé. L'inclinaison n'a pas besoin d'être profonde : un signe de tête suffit dans la plupart des situations quotidiennes.",
+            "Le remerciement s'accompagne d'un mouvement de tête vers l'avant. Prononcer les mots justes en restant immobile, face à la personne, donne une impression d'échange inachevé. L'inclinaison n'a pas besoin d'être profonde : un signe de tête suffit dans la plupart des situations quotidiennes.",
         },
       ],
     },
@@ -105,7 +105,7 @@ export const unit08: CourseUnit = {
         {
           type: "text",
           content:
-            "すみません est le mot le plus utile du japonais quotidien, et le plus déroutant pour un francophone, parce qu'il sert à deux choses que le français sépare : s'excuser et interpeller quelqu'un. Le lien apparaît dès qu'on regarde le sens littéral — « cela ne se règle pas », c'est-à-dire « je reste en dette envers vous ». Que tu aies marché sur un pied ou que tu interrompes une personne occupée, tu crées la même dette. D'où un seul mot pour les deux.",
+            "すみません est le mot le plus utile du japonais quotidien, et le plus déroutant pour un francophone, parce qu'il sert à deux choses que le français sépare : s'excuser et interpeller quelqu'un. Le lien apparaît dès qu'on regarde le sens littéral : « cela ne se règle pas », c'est-à-dire « je reste en dette envers vous ». Que tu aies marché sur un pied ou que tu interrompes une personne occupée, tu crées la même dette. D'où un seul mot pour les deux.",
         },
         {
           type: "example",
@@ -113,7 +113,7 @@ export const unit08: CourseUnit = {
           romanization: "sumimasen, onegaishimasu.",
           translation: "Excusez-moi, s'il vous plaît.",
           content:
-            "Dans un restaurant, on lève la main et on lance すみません pour appeler le serveur. C'est la manière normale, attendue, et non une impolitesse : le personnel ne viendra pas de lui-même. Le francophone hésite à héler quelqu'un et attend en silence — au Japon, cette attente ne produit rien.",
+            "Dans un restaurant, on lève la main et on lance すみません pour appeler le serveur. C'est la manière normale, attendue, et non une impolitesse : le personnel ne viendra pas de lui-même. Le francophone hésite à héler quelqu'un et attend en silence : au Japon, cette attente ne produit rien.",
         },
         {
           type: "comparison",
@@ -126,7 +126,7 @@ export const unit08: CourseUnit = {
           romanization: "onegaishimasu.",
           translation: "S'il vous plaît. / Je vous le demande.",
           content:
-            "おねがいします n'est pas un « s'il vous plaît » qu'on colle en fin de phrase. C'est un acte à part entière : « je vous adresse une requête ». On le dit seul, en tendant un document au guichet, en désignant ce qu'on veut au comptoir. Il clôt une demande et la rend explicite, même sans aucun verbe.",
+            "おねがいします n'est pas un « s'il vous plaît » qu'on colle en fin de phrase. C'est une phrase complète : « je vous adresse une requête ». On le dit seul, en tendant un document au guichet, en désignant ce qu'on veut au comptoir. Il clôt une demande et la rend explicite, même sans aucun verbe.",
         },
         {
           type: "text",
@@ -136,18 +136,18 @@ export const unit08: CourseUnit = {
         {
           type: "tip",
           content:
-            "Trois formules suffisent à traverser une semaine au Japon : すみません pour aborder, おねがいします pour demander, ありがとうございます pour clore. La quasi-totalité des transactions — guichet, boutique, restaurant, gare — tient dans cette séquence de trois temps.",
+            "Trois formules suffisent à traverser une semaine au Japon : すみません pour aborder, おねがいします pour demander, ありがとうございます pour clore. La quasi-totalité des transactions (guichet, boutique, restaurant, gare) tient dans cette séquence de trois temps.",
         },
       ],
     },
     {
-      title: "Partir : le mythe de さようなら",
+      title: "Partir : さようなら se dit rarement",
       type: "culture",
       content: [
         {
           type: "text",
           content:
-            "Tous les manuels donnent さようなら pour « au revoir ». C'est exact et pourtant trompeur. Dans la vie réelle, さようなら marque une séparation longue ou définitive : un élève à son professeur en fin d'année, une personne qu'on ne reverra pas avant longtemps. Lancé à un collègue un mardi soir, il sonne solennel, presque comme un adieu — et tes interlocuteurs le remarqueront.",
+            "Tous les manuels donnent さようなら pour « au revoir ». C'est exact et pourtant trompeur. Dans la vie réelle, さようなら marque une séparation longue ou définitive : un élève à son professeur en fin d'année, une personne qu'on ne reverra pas avant longtemps. Lancé à un collègue un mardi soir, il sonne solennel, presque comme un adieu, et tes interlocuteurs le remarqueront.",
         },
         {
           type: "example",
@@ -155,7 +155,7 @@ export const unit08: CourseUnit = {
           romanization: "otsukaresama desu.",
           translation: "Merci pour votre travail.",
           content:
-            "Voici la vraie formule de départ au travail. Littéralement « vous êtes fatigué », comprends « vous avez fourni un effort et je le reconnais ». On la dit en partant, en croisant quelqu'un dans un couloir, en ouvrant un appel interne. La variante au passé, おつかれさまでした, clôt la journée. Attention : ごくろうさま a le même sens mais ne se dit que vers un subordonné — jamais à un supérieur.",
+            "Voici la vraie formule de départ au travail. Littéralement « vous êtes fatigué », comprends « vous avez fourni un effort et je le reconnais ». On la dit en partant, en croisant quelqu'un dans un couloir, en ouvrant un appel interne. La variante au passé, おつかれさまでした, clôt la journée. Attention : ごくろうさま a le même sens mais ne se dit que vers un subordonné, jamais à un supérieur.",
         },
         {
           type: "example",
@@ -189,7 +189,7 @@ export const unit08: CourseUnit = {
 
   dialogue: {
     context:
-      "Une journée de bureau à Tokyo, du matin au soir. Rien n'est dit ici qui ne se dise réellement dans une entreprise japonaise.",
+      "Une journée de bureau à Tokyo, du matin au soir. Ce sont les formules qu'on entend tous les jours dans une entreprise japonaise.",
     lines: [
       {
         speaker: "Toi",
@@ -208,7 +208,7 @@ export const unit08: CourseUnit = {
         speaker: "Toi",
         native: "すみません、おねがいします。",
         romanization: "sumimasen, onegaishimasu.",
-        french: "Excusez-moi — je vous le demande. (en tendant un document)",
+        french: "Excusez-moi, je vous le demande. (en tendant un document)",
         note: "すみません ouvre l'interruption, おねがいします porte la demande. Aucun verbe n'est nécessaire : le geste dit ce qui est demandé.",
       },
       {

@@ -18,13 +18,13 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "は ひ ふ へ ほ suit le schéma habituel, avec une case déviante : ふ. Le h japonais est plus léger que le « h » aspiré anglais ; devant い il se palatalise et ひ prend un frottement au niveau du palais, proche du « ch » allemand de « ich ». Retiens aussi, sans encore l'exploiter, que は et へ ont un second emploi comme particules grammaticales, où elles se lisent « wa » et « e » — nous y revenons à la dernière section.",
+            "は ひ ふ へ ほ suit le schéma habituel, avec une case déviante : ふ. Le h japonais est plus léger que le « h » aspiré anglais ; devant い il se palatalise et ひ prend un frottement au niveau du palais, proche du « ch » allemand de « ich ». Retiens aussi, sans encore l'exploiter, que は et へ ont un second emploi comme particules grammaticales, où elles se lisent « wa » et « e » : nous y revenons à la dernière section.",
         },
         {
           type: "example",
           native: "は ひ ふ へ ほ",
           romanization: "ha hi fu he ho",
-          translation: "ha — hi — fou — hé — ho",
+          translation: "ha, hi, fou, hé, ho",
           content:
             "Côté tracé, ほ n'est rien d'autre que は avec une barre horizontale supplémentaire : c'est la seule différence entre les deux, et elle disparaît vite dans une écriture rapide. へ est le kana le plus simple du syllabaire, un seul angle.",
         },
@@ -66,22 +66,22 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "ま み む め も",
           romanization: "ma mi mu me mo",
-          translation: "ma — mi — mou — mé — mo",
+          translation: "ma, mi, mou, mé, mo",
           content:
             "め et ぬ ont exactement le même départ ; ぬ se termine par une boucle croisée fermée, め s'arrête avant et laisse la courbe ouverte. Regarde toujours la fin du dernier trait pour trancher entre les deux.",
         },
         {
           type: "text",
           content:
-            "La ligne や ne compte que trois cases : や ゆ よ. Les mores « yi » et « ye » ont existé puis disparu du japonais moderne, et rien ne les a remplacées. Le y se combine en revanche avec d'autres consonnes sous forme de petits ゃ ゅ ょ — きゃ, しゅ, ちょ — mais ces combinaisons viennent plus tard, une fois les signes de base automatisés.",
+            "La ligne や ne compte que trois cases : や ゆ よ. Les mores « yi » et « ye » ont existé puis disparu du japonais moderne, et rien ne les a remplacées. Le y se combine en revanche avec d'autres consonnes sous forme de petits ゃ ゅ ょ (きゃ, しゅ, ちょ), mais ces combinaisons viennent plus tard, une fois les signes de base automatisés.",
         },
         {
           type: "example",
           native: "や ゆ よ",
           romanization: "ya yu yo",
-          translation: "ya — you — yo",
+          translation: "ya, you, yo",
           content:
-            "Trois signes seulement, donc trois cases vides dans le tableau : ne les cherche pas, elles n'existent pas. ゆ et ゅ sont le même dessin à deux tailles, et cette différence de taille change la lecture — un détail à repérer dès maintenant sur les enseignes.",
+            "Trois signes seulement, donc trois cases vides dans le tableau : ne les cherche pas, elles n'existent pas. ゆ et ゅ sont le même dessin à deux tailles, et cette différence de taille change la lecture : un détail à repérer dès maintenant sur les enseignes.",
         },
         {
           type: "tip",
@@ -97,7 +97,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la ligne qui décide de ton accent. Le r japonais n'a rien à voir avec le r français : il se produit à l'avant de la bouche, la pointe de la langue frappant une seule fois la crête située juste derrière les dents du haut. C'est un battement, très bref, articulatoirement bien plus proche du « l » ou du r simple espagnol de « pero » que de quoi que ce soit en français.",
+            "Voici la ligne qui décide de ton accent. Le r japonais n'a rien à voir avec le r français : il se produit à l'avant de la bouche, la pointe de la langue frappant une seule fois la crête située juste derrière les dents du haut. C'est un battement, très bref, bien plus proche du « l » ou du r simple espagnol de « pero » que de quoi que ce soit en français.",
         },
         {
           type: "warning",
@@ -108,14 +108,14 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "ら り る れ ろ",
           romanization: "ra ri ru re ro",
-          translation: "ra — ri — rou — ré — ro",
+          translation: "ra, ri, rou, ré, ro",
           content:
             "Prononce d'abord « la li lou lé lo » en français, puis raccourcis le contact de la langue jusqu'à ce qu'il ne reste qu'un choc instantané. Tu es alors dans la zone correcte : le japonais ne distingue pas r et l, et toute la plage entre les deux est acceptée.",
         },
         {
           type: "comparison",
           content:
-            "れ et ね se ressemblent trait pour trait sauf à la fin : ね boucle et ferme, れ repart vers la droite en un crochet ouvert. C'est la confusion annoncée à l'unité 2, et elle coûte cher parce que les deux kana sont extrêmement fréquents.",
+            "れ et ね se ressemblent trait pour trait sauf à la fin : ね boucle et ferme, れ repart vers la droite en un crochet ouvert. C'est la confusion annoncée à l'unité 2, et elle coûte cher parce que les deux kana sont très fréquents.",
         },
         {
           type: "example",
@@ -123,7 +123,7 @@ export const unit03: CourseUnit = {
           romanization: "sakura",
           translation: "Le cerisier",
           content:
-            "Trois mores sans chute de hauteur : tout reste au même niveau, y compris ce qui suit le mot. Le terme désigne l'arbre comme la fleur, et par extension toute la saison des floraisons — au printemps, il est partout, des bulletins météo aux emballages de gâteaux.",
+            "Trois mores sans chute de hauteur : tout reste au même niveau, y compris ce qui suit le mot. Le terme désigne l'arbre comme la fleur, et par extension toute la saison des floraisons. Au printemps, il est partout, des bulletins météo aux emballages de gâteaux.",
         },
         {
           type: "example",
@@ -131,7 +131,7 @@ export const unit03: CourseUnit = {
           romanization: "ringo",
           translation: "La pomme",
           content:
-            "Trois mores : り, ん et ご. Le petit signe à droite de こ s'appelle dakuten et transforme « ko » en « go » — c'est le sujet de l'unité suivante, contente-toi ici de lire le mot. Aucune chute de hauteur non plus.",
+            "Trois mores : り, ん et ご. Le petit signe à droite de こ s'appelle dakuten et transforme « ko » en « go ». C'est le sujet de l'unité suivante, contente-toi ici de lire le mot. Aucune chute de hauteur non plus.",
         },
         {
           type: "tip",
@@ -153,7 +153,7 @@ export const unit03: CourseUnit = {
           type: "example",
           native: "わ を ん",
           romanization: "wa o n",
-          translation: "wa — o — n",
+          translation: "wa, o, n",
           content:
             "を se lit « o », exactement comme お : en japonais standard moderne, personne ne prononce « wo ». La distinction est purement orthographique et elle sert à signaler une fonction grammaticale, pas un son.",
         },
@@ -173,7 +173,7 @@ export const unit03: CourseUnit = {
         {
           type: "text",
           content:
-            "ん est une more entière et occupe un temps plein, au même titre que か ou す. Sa réalisation s'adapte à ce qui suit : « n » devant t et d, « m » devant p et b, un son nasal proche du « ng » devant k et g. C'est automatique et il n'y a rien à apprendre par cœur — le salut du soir que l'on transcrit « konbanwa » se prononce ainsi naturellement « kombanwa ».",
+            "ん est une more entière et occupe un temps plein, au même titre que か ou す. Sa réalisation s'adapte à ce qui suit : « n » devant t et d, « m » devant p et b, un son nasal proche du « ng » devant k et g. C'est automatique et il n'y a rien à apprendre par cœur : le salut du soir que l'on transcrit « konbanwa » se prononce ainsi naturellement « kombanwa ».",
         },
         {
           type: "warning",
@@ -183,7 +183,7 @@ export const unit03: CourseUnit = {
         {
           type: "tip",
           content:
-            "Le syllabaire de base est complet : 46 signes. Tout ce qui suit n'est plus un nouveau dessin mais une modification de ces signes — le dakuten de l'unité 4, les voyelles longues, les combinaisons avec les petits kana. Verrouille donc ces 46 formes maintenant, elles ne changeront plus jamais.",
+            "Le syllabaire de base est complet : 46 signes. Tout ce qui suit n'est plus un nouveau dessin mais une modification de ces signes : le dakuten de l'unité 4, les voyelles longues, les combinaisons avec les petits kana. Verrouille donc ces 46 formes maintenant, elles ne changeront plus jamais.",
         },
       ],
     },
@@ -211,7 +211,7 @@ export const unit03: CourseUnit = {
         native: "あそこも さくら？",
         romanization: "asoko mo sakura?",
         french: "Là-bas aussi, des cerisiers ?",
-        note: "あそこ désigne un endroit éloigné des deux interlocuteurs, après ここ (ici) et そこ (là, près de vous).",
+        note: "あそこ désigne un endroit éloigné des deux interlocuteurs, après ここ (ici) et そこ (là, près de toi).",
       },
       {
         speaker: "Toi",

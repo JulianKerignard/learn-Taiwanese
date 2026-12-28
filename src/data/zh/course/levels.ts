@@ -10,10 +10,10 @@ export const levels: ProficiencyLevel[] = [
   {
     level: 1,
     slug: "hsk-1",
-    title: "Fondations & Survie",
+    title: "Les bases",
     titleNative: "基礎",
     secondaryLabel: "TOCFL Niveau 1 (入門級)",
-    description: "Prononciation, tons, grammaire de base et conversations essentielles pour le quotidien",
+    description: "Le premier niveau du HSK, l'examen officiel de chinois : la prononciation, les tons, les phrases de base et les conversations du quotidien.",
     chapterNumbers: [1, 2],
   },
   {
@@ -22,7 +22,7 @@ export const levels: ProficiencyLevel[] = [
     title: "Communication",
     titleNative: "初級",
     secondaryLabel: "TOCFL Niveau 2 (基礎級)",
-    description: "Construction de phrases, vie sociale, culture taïwanaise et grammaire intermédiaire",
+    description: "Le deuxième niveau du HSK : construire des phrases, parler de soi et des autres, comprendre la culture taïwanaise, avec une grammaire plus complète.",
     chapterNumbers: [3, 4, 5],
   },
   {
@@ -31,7 +31,7 @@ export const levels: ProficiencyLevel[] = [
     title: "Approfondissement",
     titleNative: "中級",
     secondaryLabel: "TOCFL Niveau 3 (進階級)",
-    description: "Grammaire avancée, pratique intensive et préparation aux certifications",
+    description: "Le troisième niveau du HSK : une grammaire plus avancée, beaucoup de pratique et la préparation des examens.",
     chapterNumbers: [6, 7, 8],
   },
   {
@@ -40,7 +40,7 @@ export const levels: ProficiencyLevel[] = [
     title: "Maîtrise",
     titleNative: "進階",
     secondaryLabel: "TOCFL Niveau 4 (高階級)",
-    description: "Expression complexe, lecture avancée et discussions abstraites",
+    description: "Le quatrième niveau du HSK : s'exprimer en détail, lire des textes plus difficiles et discuter de sujets abstraits.",
     chapterNumbers: [],
     comingSoon: true,
   },

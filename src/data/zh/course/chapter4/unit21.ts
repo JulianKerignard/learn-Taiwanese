@@ -3,11 +3,11 @@ import type { CourseUnit } from "@/types/course";
 export const unit21: CourseUnit = {
   id: "unit-21",
   number: 21,
-  title: "La particule 了, partie 2 : changement d'état",
+  title: "了 en fin de phrase : le changement",
   titleNative: "了的用法（二）：狀態改變",
   chapter: 4,
   description:
-    "Découvre le deuxième type de 了 : en fin de phrase, il signale un changement de situation. Maîtrise le pattern 太...了 et apprends à gérer les phrases avec deux 了.",
+    "Le deuxième 了, en fin de phrase, signale un changement de situation. Puis la structure 太...了, et les phrases qui ont deux 了.",
   icon: "了",
 
   sections: [
@@ -18,18 +18,18 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Dans l'unité 15, tu as appris le 了 verbal (了₁), placé juste après le verbe pour marquer l'accomplissement d'une action. Il existe un DEUXIÈME type de 了 (了₂), placé EN FIN DE PHRASE. Ce 了₂ ne marque pas l'accomplissement d'une action mais un CHANGEMENT DE SITUATION : quelque chose est différent de ce qu'il était avant.",
+            "Dans l'unité 42, tu as appris le 了 verbal (了₁), placé juste après le verbe pour marquer l'accomplissement d'une action. Il existe un deuxième type de 了 (了₂), placé **en fin de phrase**. Ce 了₂ ne marque pas l'accomplissement d'une action mais un changement de situation : quelque chose est différent de ce qu'il était avant.",
         },
         {
           type: "text",
           content:
-            "Le 了₂ de fin de phrase répond implicitement à la question : « Qu'est-ce qui est NOUVEAU ? Qu'est-ce qui a CHANGE ? » Il signale à l'interlocuteur que la situation actuelle est différente de la situation précédente. C'est une information fraîche, un état nouveau.",
+            "Le 了₂ de fin de phrase répond implicitement à la question : « Qu'est-ce qui est nouveau ? Qu'est-ce qui a changé ? » Il signale à l'interlocuteur que la situation actuelle est différente de la situation précédente. C'est une information fraîche, un état nouveau.",
         },
         {
           type: "example",
           native: "下雨了",
           romanization: "xiàyǔ le",
-          translation: "Il s'est mis à pleuvoir / Voilà qu'il pleut",
+          translation: "Voilà qu'il pleut",
           content:
             "Changement : avant il ne pleuvait pas → maintenant il pleut. Le 了 signale cette transition. Ce n'est pas « il a plu » (accompli), c'est « ça y est, il pleut » (nouvelle situation).",
         },
@@ -45,7 +45,7 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "他來了",
           romanization: "tā lái le",
-          translation: "Le voilà ! / Il est arrivé !",
+          translation: "Le voilà, il est arrivé !",
           content:
             "Changement : il n'était pas là → maintenant il est là. Annonce d'une situation nouvelle.",
         },
@@ -61,7 +61,7 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "我懂了",
           romanization: "wǒ dǒng le",
-          translation: "J'ai compris ! / Ça y est, je comprends !",
+          translation: "Ça y est, j'ai compris !",
           content:
             "Changement : avant je ne comprenais pas → maintenant oui. Transition vers un nouvel état de compréhension.",
         },
@@ -81,25 +81,25 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Le pattern 不...了 est extrêmement courant et signifie « ne plus... ». Il exprime toujours un changement : quelque chose qui était vrai ne l'est plus.",
+            "La structure 不...了 est très courant et signifie « ne plus... ». Il exprime toujours un changement : quelque chose qui était vrai ne l'est plus.",
         },
         {
           type: "example",
           native: "我不吃了",
           romanization: "wǒ bù chī le",
-          translation: "Je ne mange plus / J'arrête de manger",
+          translation: "Je ne mange plus, j'arrête de manger",
           content:
-            "ATTENTION : ce n'est PAS « je n'ai pas mangé » (qui serait 我沒吃). C'est « j'étais en train de manger / je comptais manger → maintenant j'arrête ».",
+            "Attention : ce n'est pas « je n'ai pas mangé » (qui serait 我沒吃). C'est « j'étais en train de manger / je comptais manger → maintenant j'arrête ».",
         },
         {
           type: "warning",
           content:
-            "Ne confonds JAMAIS 我沒吃 (je n'ai pas mangé — négation du passé) et 我不吃了 (je ne mange plus — changement de situation). C'est l'une des erreurs les plus fréquentes chez les apprenants.",
+            "Ne confonds jamais 我沒吃 (je n'ai pas mangé, négation du passé) et 我不吃了 (je ne mange plus, changement de situation). C'est l'une des erreurs les plus fréquentes chez les apprenants.",
         },
       ],
     },
     {
-      title: "太...了, la tournure la plus courante",
+      title: "La tournure 太...了",
       type: "grammar",
       content: [
         {
@@ -110,7 +110,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Nuance importante : 太...了 ne signifie pas toujours « trop » au sens négatif. Quand c'est positif, 太 signifie plutôt « vraiment, tellement ». 太好了 = super !, pas « trop bien ». Quand c'est négatif, 太 garde son sens de « trop » : 太貴了 = trop cher.",
+            "Nuance importante : 太...了 ne signifie pas toujours « trop » au sens négatif. Quand c'est positif, 太 signifie plutôt « vraiment, tellement ». 太好了 = « super ! », pas « trop bien ». Quand c'est négatif, 太 garde son sens de « trop » : 太貴了 = trop cher.",
         },
         {
           type: "example",
@@ -146,7 +146,7 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "太好吃了！",
           romanization: "tài hǎochī le!",
-          translation: "C'est trop bon ! / C'est délicieux !",
+          translation: "C'est trop bon !",
           content:
             "Compliment culinaire très naturel. Les Taïwanais adorent entendre un étranger dire 太好吃了 devant leur nourriture.",
         },
@@ -154,14 +154,14 @@ export const unit21: CourseUnit = {
           type: "example",
           native: "太謝謝你了！",
           romanization: "tài xièxie nǐ le!",
-          translation: "Merci infiniment ! / Mille mercis !",
+          translation: "Merci infiniment !",
           content: "太 + expression de gratitude + 了 = remerciement intensifié.",
         },
         {
           type: "example",
           native: "太可惜了",
           romanization: "tài kěxī le",
-          translation: "Trop dommage / Quel dommage",
+          translation: "Quel dommage",
           content: "Expression de regret. Très courant dans la conversation.",
         },
         {
@@ -189,7 +189,7 @@ export const unit21: CourseUnit = {
         {
           type: "tip",
           content:
-            "太...了 est ton couteau suisse expressif. À Taïwan, utilise-le généreusement : 太好吃了 devant la nourriture, 太好了 quand on t'annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
+            "À Taïwan, utilise 太...了 sans compter : 太好吃了 devant la nourriture, 太好了 quand on t'annonce quelque chose de bien, 太熱了 en sortant dans la rue en été. C'est naturel et chaleureux.",
         },
       ],
     },
@@ -200,7 +200,7 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "Oui, il est possible d'avoir DEUX 了 dans la même phrase : un 了₁ verbal (après le verbe) et un 了₂ de fin de phrase (changement de situation). Ce n'est pas une erreur, c'est une construction grammaticale à part entière qui exprime une durée ou une quantité qui se prolonge jusqu'au moment présent.",
+            "Oui, il est possible d'avoir deux 了 dans la même phrase : un 了₁ verbal (après le verbe) et un 了₂ de fin de phrase (changement de situation). Cette construction exprime une durée ou une quantité qui se prolonge jusqu'au moment présent.",
         },
         {
           type: "text",
@@ -221,7 +221,7 @@ export const unit21: CourseUnit = {
           romanization: "wǒ xué le sān ge yuè le",
           translation: "J'étudie depuis trois mois (et ça continue)",
           content:
-            "了₁ après 學 = action d'étudier accomplie sur cette durée. 了₂ en fin = la situation est toujours en cours. Trois mois se sont écoulés ET l'étude continue.",
+            "了₁ après 學 = action d'étudier accomplie sur cette durée. 了₂ en fin = la situation est toujours en cours. Trois mois se sont écoulés et l'étude continue.",
         },
         {
           type: "example",
@@ -229,7 +229,7 @@ export const unit21: CourseUnit = {
           romanization: "wǒ děng le nǐ bàn ge xiǎoshí le",
           translation: "Je t'attends depuis une demi-heure",
           content:
-            "了₁ après 等 = l'attente s'est accumulée. 了₂ = la situation est actuelle. Ton implicite : ça commence à faire long !",
+            "了₁ après 等 = l'attente s'est accumulée. 了₂ = la situation est actuelle. Ton implicite : ça commence à faire long.",
         },
         {
           type: "example",
@@ -250,12 +250,12 @@ export const unit21: CourseUnit = {
         {
           type: "warning",
           content:
-            "Ne panique pas devant les double 了. C'est un pattern naturel qui viendra avec la pratique. L'essentiel : si la phrase a une durée + deux 了, cela signifie « depuis [durée] et ça continue ». C'est l'équivalent du « present perfect continuous » anglais (I have been living here for 2 years).",
+            "Ne panique pas devant les double 了. C'est une structure naturelle, qui viendra avec la pratique. À retenir : si la phrase a une durée + deux 了, cela signifie « depuis [durée] et ça continue ». C'est l'équivalent du « present perfect continuous » anglais (I have been living here for 2 years).",
         },
         {
           type: "text",
           content:
-            "Compare : 我學了三個月 (j'ai étudié pendant trois mois — c'est fini, 了₁ seul) vs 我學了三個月了 (j'étudie depuis trois mois — c'est en cours, double 了). Le 了₂ final fait toute la différence.",
+            "Compare : 我學了三個月 (j'ai étudié pendant trois mois, c'est fini, 了₁ seul) vs 我學了三個月了 (j'étudie depuis trois mois, c'est en cours, double 了). Le 了₂ final fait toute la différence.",
         },
         {
           type: "example",
@@ -280,22 +280,22 @@ export const unit21: CourseUnit = {
         {
           type: "text",
           content:
-            "了₁ (verbal, complétif) : placé JUSTE APRÈS LE VERBE, avant le complément. Signale que l'action est accomplie. Test : si on enlève 了, la phrase perd son sens d'accomplissement mais garde sa structure de base.",
+            "了₁ (verbal, complétif) : placé **juste après le verbe**, avant le complément. Signale que l'action est accomplie. Test : si on enlève 了, la phrase perd son sens d'accomplissement mais garde sa structure de base.",
         },
         {
           type: "text",
           content:
-            "了₂ (fin de phrase, changement) : placé EN FIN DE PHRASE. Signale un changement de situation, une information nouvelle. Test : si on enlève 了, la phrase perd son sens de « changement » ou de « nouvelle situation ».",
+            "了₂ (fin de phrase, changement) : placé **en fin de phrase**. Signale un changement de situation, une information nouvelle. Test : si on enlève 了, la phrase perd son sens de « changement » ou de « nouvelle situation ».",
         },
         {
           type: "comparison",
           content:
-            "GUIDE DE DISCRIMINATION :\n\n• 我吃了飯 → 了₁ (après le verbe, avant le complément = action accomplie)\n• 下雨了 → 了₂ (fin de phrase = nouvelle situation : il pleut maintenant)\n• 我不想去了 → 了₂ (fin de phrase = changement : je ne veux plus)\n• 太好了 → 了₂ (fin de phrase dans le pattern 太...了)\n• 我吃了三碗飯了 → 了₁ ET 了₂ (double 了 = durée/quantité en cours)\n• 他走了 → ambigu ! Peut être 了₁ (il est parti, action accomplie) OU 了₂ (le voilà parti, changement). En pratique, souvent les deux à la fois.",
+            "Guide de discrimination :\n\n• 我吃了飯 → 了₁ (après le verbe, avant le complément = action accomplie)\n• 下雨了 → 了₂ (fin de phrase = nouvelle situation : il pleut maintenant)\n• 我不想去了 → 了₂ (fin de phrase = changement : je ne veux plus)\n• 太好了 → 了₂ (fin de phrase dans la structure 太...了)\n• 我吃了三碗飯了 → 了₁ et 了₂ (double 了 = durée/quantité en cours)\n• 他走了 → ambigu. Peut être 了₁ (il est parti, action accomplie) ou 了₂ (le voilà parti, changement). En pratique, souvent les deux à la fois.",
         },
         {
           type: "text",
           content:
-            "Astuce pratique pour les phrases ambiguës : quand le verbe est en fin de phrase (他走了, 我懂了), les deux sens se superposent et c'est normal. Ne cherche pas à trancher : le 了 est à la fois complétif et indicateur de changement. C'est la beauté de la langue chinoise — une seule particule porte les deux sens simultanément.",
+            "Pour les phrases ambiguës : quand le verbe est en fin de phrase (他走了, 我懂了), les deux sens se superposent et c'est normal. Ne cherche pas à trancher : le 了 est à la fois complétif et indicateur de changement. Une seule particule porte les deux sens à la fois.",
         },
         {
           type: "example",
@@ -371,17 +371,17 @@ export const unit21: CourseUnit = {
         romanization: "xièxie! kěshì wǒ bù xíguàn Táiwān de tiānqì, tài rè le!",
         french:
           "Merci ! Mais je ne suis pas habitué au climat taïwanais, il fait trop chaud !",
-        note: "太熱了 = 太...了 pattern exclamatif.",
+        note: "太熱了 = 太...了 (structure exclamative).",
       },
     ],
   },
 
   keyPoints: [
-    "了₂ en fin de phrase signale un CHANGEMENT DE SITUATION : quelque chose est nouveau ou différent. 下雨了 = il s'est mis à pleuvoir. 我不想去了 = je ne veux plus y aller.",
+    "了₂ en fin de phrase signale un changement de situation : quelque chose est nouveau ou différent. 下雨了 = il s'est mis à pleuvoir. 我不想去了 = je ne veux plus y aller.",
     "太 + adjectif + 了 = exclamation de degré. Positif : 太好了 (super). Négatif : 太貴了 (trop cher). C'est la structure exclamative la plus courante au quotidien.",
     "Double 了 (verbe + 了₁ + durée + 了₂) = depuis [durée] et ça continue. 我學了三個月了 = j'étudie depuis 3 mois. Sans le 了₂ final, l'action serait terminée.",
     "了₁ (après le verbe) = action accomplie. 了₂ (fin de phrase) = changement de situation. Quand le verbe est en fin de phrase, les deux sens se superposent naturellement.",
-    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. DIFFÉRENT de 我沒吃 = je n'ai pas mangé (négation du passé).",
+    "不...了 = ne plus... (changement). 我不吃了 = je ne mange plus. Différent de 我沒吃 = je n'ai pas mangé (négation du passé).",
   ],
 
   vocabulary: [
@@ -538,9 +538,9 @@ export const unit21: CourseUnit = {
       question:
         "Quelle est la différence entre 我沒吃 et 我不吃了 ?",
       correctAnswer:
-        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus / j'arrête (changement de situation)",
+        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus, j'arrête (changement de situation)",
       options: [
-        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus / j'arrête (changement de situation)",
+        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus, j'arrête (changement de situation)",
         "Les deux signifient la même chose",
         "我沒吃 est plus poli que 我不吃了",
         "我沒吃 = futur négatif, 我不吃了 = passé négatif",
@@ -561,9 +561,9 @@ export const unit21: CourseUnit = {
       id: "unit-21-ex3",
       type: "translate",
       question: "Que signifie 太好了 ?",
-      correctAnswer: "Super ! / Génial !",
+      correctAnswer: "Super ! Génial !",
       options: [
-        "Super ! / Génial !",
+        "Super ! Génial !",
         "Trop bien (négatif)",
         "C'est bien",
         "C'était bien",

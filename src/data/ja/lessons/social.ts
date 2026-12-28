@@ -6,7 +6,7 @@ export const social: Lesson = {
   title: "Vie sociale",
   titleNative: "ひととのつきあい",
   description:
-    "Parler de sa famille, échanger une carte de visite, accepter une invitation au izakaya et comprendre ce que cache un « ちょっと… ». Le japonais des relations.",
+    "Parler de sa famille, échanger une carte de visite, accepter une invitation à l'izakaya et comprendre ce que cache un « ちょっと… ». Le japonais des relations.",
   icon: "友",
   category: "social",
   order: 7,
@@ -389,7 +389,7 @@ export const social: Lesson = {
       french: "On irait boire un verre un de ces jours ?",
       english: "Shall we go for a drink sometime?",
       context:
-        "La forme négative ませんか est l'invitation polie par excellence : elle laisse toute latitude de refuser.",
+        "La question négative ませんか est l'invitation polie : elle laisse la liberté de refuser.",
     },
     {
       native: "今日は割り勘にしましょう。",
@@ -449,10 +449,10 @@ export const social: Lesson = {
   ],
 
   culturalNotes: [
-    "先輩 et 後輩 structurent presque tous les groupes japonais : club sportif, université, entreprise. Ce n'est pas une question d'âge mais d'ancienneté dans le groupe — un 後輩 plus âgé que son 先輩 reste un 後輩. Le rapport engage la langue (le cadet parle plus poliment), l'addition (l'aîné paie plus souvent) et l'ordre des tours de parole. En tant qu'étranger tu es hors de cette grille, mais la voir fonctionner explique beaucoup de comportements déroutants.",
-    "Le 飲み会 est un prolongement du travail, pas une parenthèse. On y parle plus librement qu'au bureau et cette liberté est admise, voire attendue — mais la hiérarchie ne disparaît pas : on sert à boire à son voisin, jamais à soi-même, et on tient son verre à deux mains quand un aîné te sert. La soirée enchaîne souvent sur un 二次会 au karaoké, où refuser de chanter est plus impoli que chanter faux.",
-    "L'échange de 名刺 est un rituel codifié : on la présente des deux mains, texte tourné vers l'autre, on lit celle qu'on reçoit avant de la poser sur la table devant soi, et on ne la range surtout pas dans sa poche arrière ni ne griffonne dessus. La carte représente la personne et sa fonction. Sans carte, dis simplement 名刺がなくて、すみません — l'excuse est courante et acceptée.",
-    "Un refus explicite est presque toujours évité. « ちょっと… », un silence, une aspiration entre les dents ou un « 考えておきます » (« je vais y réfléchir ») signifient non. Comprendre ces signaux évite d'insister — l'insistance met l'interlocuteur dans une position inconfortable dont il ne peut pas sortir poliment.",
+    "先輩 et 後輩 structurent presque tous les groupes japonais : club sportif, université, entreprise. Ce n'est pas une question d'âge mais d'ancienneté dans le groupe : un 後輩 plus âgé que son 先輩 reste un 後輩. Le rapport engage la langue (le cadet parle plus poliment), l'addition (l'aîné paie plus souvent) et l'ordre des tours de parole. En tant qu'étranger tu es hors de cette grille, mais la voir fonctionner explique beaucoup de comportements déroutants.",
+    "Le 飲み会 est un prolongement du travail, pas une parenthèse. On y parle plus librement qu'au bureau et cette liberté est admise, voire attendue, mais la hiérarchie ne disparaît pas : on sert à boire à son voisin, jamais à soi-même, et on tient son verre à deux mains quand un aîné te sert. La soirée enchaîne souvent sur un 二次会 au karaoké, où refuser de chanter est plus impoli que chanter faux.",
+    "L'échange de 名刺 est un rituel codifié : on la présente des deux mains, texte tourné vers l'autre, on lit celle qu'on reçoit avant de la poser sur la table devant soi, et on ne la range surtout pas dans sa poche arrière ni ne griffonne dessus. La carte représente la personne et sa fonction. Sans carte, dis simplement 名刺がなくて、すみません : l'excuse est courante et acceptée.",
+    "Un refus explicite est presque toujours évité. « ちょっと… », un silence, une aspiration entre les dents ou un « 考えておきます » (« je vais y réfléchir ») signifient non. Comprendre ces signaux évite d'insister : l'insistance met l'interlocuteur dans une position inconfortable dont il ne peut pas sortir poliment.",
     "L'addition se partage volontiers (割り勘), mais rarement au centime près : on arrondit, et le plus âgé ou le plus gradé met souvent davantage sans le dire. À l'inverse, si on t'invite explicitement, refuser de se laisser inviter n'est pas une politesse : on remercie, et on rend l'invitation la fois suivante.",
   ],
 

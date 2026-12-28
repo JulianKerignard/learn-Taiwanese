@@ -7,7 +7,7 @@ export const unit59: CourseUnit = {
   titleNative: "衣服",
   chapter: 1,
   description:
-    "Apprendre le vocabulaire des vêtements, les verbes 穿 et 戴, et les classificateurs pour les habits",
+    "Les vêtements, les deux verbes « porter » (穿 et 戴), et les classificateurs des habits.",
   icon: "衣",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit59: CourseUnit = {
         {
           type: "text",
           content:
-            "Les vêtements font partie du quotidien et connaître leur vocabulaire en chinois est essentiel pour faire du shopping, décrire ce que porte quelqu'un, ou simplement parler de la météo et de quoi s'habiller. En chinois, beaucoup de noms de vêtements se terminent par 子 (zi), un suffixe très courant pour les noms d'objets : 褲子 (pantalon), 裙子 (jupe), 鞋子 (chaussures), 帽子 (chapeau), 襪子 (chaussettes).",
+            "Le vocabulaire des vêtements sert à faire des achats, à décrire ce que porte quelqu'un ou à parler de la météo. En chinois, beaucoup de noms de vêtements se terminent par 子 (zi), un suffixe très courant pour les noms d'objets : 褲子 (pantalon), 裙子 (jupe), 鞋子 (chaussures), 帽子 (chapeau), 襪子 (chaussettes).",
         },
         {
           type: "example",
@@ -26,7 +26,7 @@ export const unit59: CourseUnit = {
           romanization: "yīfú, kùzi, qúnzi",
           translation: "Vêtement, pantalon, jupe",
           content:
-            "衣服 (yīfú) est le terme général pour « vêtement ». Il désigne surtout les hauts (t-shirts, chemises, etc.) mais peut aussi s'utiliser de façon générique. 褲子 (kùzi) désigne le pantalon — à Taïwan, on porte souvent des pantalons légers à cause de la chaleur. 裙子 (qúnzi) signifie « jupe » ou « robe » (quand elle est courte).",
+            "衣服 (yīfú) est le terme général pour « vêtement ». Il désigne surtout les hauts (t-shirts, chemises, etc.) mais peut aussi s'utiliser de façon générique. 褲子 (kùzi) désigne le pantalon : à Taïwan, on porte souvent des pantalons légers à cause de la chaleur. 裙子 (qúnzi) signifie « jupe » ou « robe » (quand elle est courte).",
         },
         {
           type: "example",
@@ -34,20 +34,20 @@ export const unit59: CourseUnit = {
           romanization: "xiézi, màozi, wàzi",
           translation: "Chaussures, chapeau, chaussettes",
           content:
-            "Ces trois mots partagent le suffixe 子. 鞋子 (xiézi) désigne les chaussures en général. 帽子 (màozi) désigne tout couvre-chef. 襪子 (wàzi) signifie « chaussettes ». À Taïwan, où il fait souvent chaud, les tongs (拖鞋, tuōxié) et les sandales sont très populaires. On voit des gens en 拖鞋 partout, même au restaurant !",
+            "Ces trois mots partagent le suffixe 子. 鞋子 (xiézi) désigne les chaussures en général. 帽子 (màozi) désigne tout couvre-chef. 襪子 (wàzi) signifie « chaussettes ». À Taïwan, où il fait souvent chaud, les tongs (拖鞋, tuōxié) et les sandales sont très populaires. On voit des gens en 拖鞋 partout, même au restaurant.",
         },
         {
           type: "example",
           native: "外套、襯衫、眼鏡",
           romanization: "wàitào, chènshān, yǎnjìng",
-          translation: "Veste/manteau, chemise, lunettes",
+          translation: "Veste, chemise, lunettes",
           content:
-            "外套 (wàitào) signifie littéralement « couche extérieure » — c'est un manteau ou une veste. 襯衫 (chènshān) est la chemise, un vêtement formel. 眼鏡 (yǎnjìng) signifie « lunettes » — littéralement « miroir des yeux ». Attention : on ne dit pas 戴眼鏡子 mais 戴眼鏡 (sans 子). Le taux de myopie est très élevé à Taïwan, donc 眼鏡 est un mot que tu entendras souvent.",
+            "外套 (wàitào) signifie littéralement « couche extérieure » : c'est un manteau ou une veste. 襯衫 (chènshān) est la chemise, un vêtement formel. 眼鏡 (yǎnjìng) signifie « lunettes », littéralement « miroir des yeux ». Attention : on ne dit pas 戴眼鏡子 mais 戴眼鏡 (sans 子). Le taux de myopie est très élevé à Taïwan, donc 眼鏡 est un mot que tu entendras souvent.",
         },
         {
           type: "tip",
           content:
-            "Le mot 包包 (bāobāo) désigne un sac à main ou un sac en général. La répétition du caractère 包 est un trait du chinois parlé taïwanais — c'est plus mignon et informel que 包 tout seul. Les Taïwanais adorent les sacs de marque et tu verras souvent des boutiques de 包包 dans les centres commerciaux.",
+            "Le mot 包包 (bāobāo) désigne un sac à main ou un sac en général. La répétition du caractère 包 est un trait du chinois parlé taïwanais : c'est plus mignon et informel que 包 tout seul. Les Taïwanais adorent les sacs de marque et tu verras souvent des boutiques de 包包 dans les centres commerciaux.",
         },
       ],
     },
@@ -58,7 +58,7 @@ export const unit59: CourseUnit = {
         {
           type: "text",
           content:
-            "En français, on utilise un seul verbe « porter » pour tous les vêtements et accessoires. En chinois, il y a deux verbes distincts : 穿 (chuān) pour les vêtements qu'on enfile (haut, pantalon, chaussures, chaussettes) et 戴 (dài) pour les accessoires qu'on place sur soi (chapeau, lunettes, bijoux, montre). Cette distinction est fondamentale et c'est une erreur fréquente chez les débutants.",
+            "En français, on utilise un seul verbe « porter » pour tous les vêtements et accessoires. En chinois, il y a deux verbes distincts : 穿 (chuān) pour les vêtements qu'on enfile (haut, pantalon, chaussures, chaussettes) et 戴 (dài) pour les accessoires qu'on place sur soi (chapeau, lunettes, bijoux, montre). Les confondre est une erreur fréquente chez les débutants.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit59: CourseUnit = {
           romanization: "wǒ yào mǎi yì tiáo kùzi hé liǎng shuāng xiézi.",
           translation: "Je veux acheter un pantalon et deux paires de chaussures.",
           content:
-            "Les classificateurs pour les vêtements sont essentiels. 件 (jiàn) pour les vêtements du haut et les robes/jupes. 條 (tiáo) pour les pantalons et les écharpes — les vêtements longs et étroits. 雙 (shuāng, paire) pour les chaussures, chaussettes, et tout ce qui va par deux. Ne confonds pas : 一件衣服, 一條褲子, 一雙鞋子.",
+            "Trois classificateurs pour les vêtements. 件 (jiàn) pour les vêtements du haut et les robes/jupes. 條 (tiáo) pour les pantalons et les écharpes, les vêtements longs et étroits. 雙 (shuāng, paire) pour les chaussures, chaussettes, et tout ce qui va par deux. Ne confonds pas : 一件衣服, 一條褲子, 一雙鞋子.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit59: CourseUnit = {
           romanization: "wǒ kěyǐ shìchuān ma?",
           translation: "Est-ce que je peux essayer (ce vêtement) ?",
           content:
-            "試穿 (shìchuān) signifie « essayer un vêtement » — littéralement « essayer-enfiler ». C'est la phrase la plus utile quand tu fais du shopping à Taïwan ! Dans les magasins, la cabine d'essayage s'appelle 試衣間 (shìyījiān). Les vendeurs te demanderont souvent ta taille : 你穿幾號的？(Quelle taille portez-vous ?)",
+            "試穿 (shìchuān) signifie « essayer un vêtement », littéralement « essayer-enfiler ». C'est la phrase la plus utile quand tu achètes des vêtements à Taïwan. Dans les magasins, la cabine d'essayage s'appelle 試衣間 (shìyījiān). Les vendeurs te demanderont souvent ta taille : 你穿幾號的？(Quelle taille portez-vous ?)",
         },
         {
           type: "comparison",
@@ -100,12 +100,12 @@ export const unit59: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les trois classificateurs à retenir pour les vêtements : 件 (jiàn) pour les hauts et vêtements entiers (一件衣服, 一件外套), 條 (tiáo) pour les vêtements longs (一條褲子, 一條圍巾), 雙 (shuāng) pour les paires (一雙鞋子, 一雙襪子). Se tromper de classificateur n'est pas dramatique — les Taïwanais te comprendront — mais utiliser le bon impressionne toujours !",
+            "Les trois classificateurs à retenir pour les vêtements : 件 (jiàn) pour les hauts et vêtements entiers (一件衣服, 一件外套), 條 (tiáo) pour les vêtements longs (一條褲子, 一條圍巾), 雙 (shuāng) pour les paires (一雙鞋子, 一雙襪子). Se tromper de classificateur n'est pas dramatique : les Taïwanais te comprendront. Mais utiliser le bon impressionne toujours.",
         },
       ],
     },
     {
-      title: "La mode et le dress code à Taïwan",
+      title: "La mode et les tenues à Taïwan",
       type: "culture",
       content: [
         {
@@ -127,17 +127,17 @@ export const unit59: CourseUnit = {
           romanization: "táiwānrén hěn xǐhuān rìběn hé hánguó de yīfú.",
           translation: "Les Taïwanais aiment beaucoup les vêtements japonais et coréens.",
           content:
-            "La mode taïwanaise est très influencée par le Japon et la Corée du Sud. Les quartiers comme 東區 (Dōngqū, East District) et 西門町 (Xīméndīng) à Taipei regorgent de boutiques de style japonais et coréen. Les marchés de nuit vendent aussi des vêtements tendance à prix abordable — c'est l'endroit idéal pour pratiquer ton chinois en faisant du shopping !",
+            "La mode taïwanaise est très influencée par le Japon et la Corée du Sud. Les quartiers comme 東區 (Dōngqū, East District) et 西門町 (Xīméndīng) à Taipei regorgent de boutiques de style japonais et coréen. Les marchés de nuit vendent aussi des vêtements tendance à prix abordable : c'est l'endroit idéal pour pratiquer ton chinois en faisant des achats.",
         },
         {
           type: "text",
           content:
-            "Fait intéressant : à Taïwan, beaucoup d'étudiants portent un uniforme scolaire (制服, zhìfú) du primaire au lycée. Chaque école a son propre uniforme, et les Taïwanais gardent souvent un attachement nostalgique à leur uniforme scolaire. Certains cafés thématiques proposent même de porter des uniformes d'école !",
+            "Fait intéressant : à Taïwan, beaucoup d'étudiants portent un uniforme scolaire (制服, zhìfú) du primaire au lycée. Chaque école a son propre uniforme, et les Taïwanais gardent souvent un attachement nostalgique à leur uniforme scolaire. Certains cafés thématiques proposent même de porter des uniformes d'école.",
         },
         {
           type: "tip",
           content:
-            "Pour faire du shopping à Taïwan, voici les phrases essentielles : 這件多少錢？(Combien coûte celui-ci ?), 有沒有大一點的？(Avez-vous une taille plus grande ?), 可以便宜一點嗎？(Pouvez-vous baisser le prix ?). Dans les marchés de nuit, le marchandage est courant, mais pas dans les magasins avec un prix affiché.",
+            "Pour faire des achats à Taïwan, apprends ces phrases : 這件多少錢？(Combien coûte celui-ci ?), 有沒有大一點的？(Avez-vous une taille plus grande ?), 可以便宜一點嗎？(Pouvez-vous baisser le prix ?). Dans les marchés de nuit, le marchandage est courant, mais pas dans les magasins avec un prix affiché.",
         },
       ],
     },
@@ -145,21 +145,21 @@ export const unit59: CourseUnit = {
 
   dialogue: {
     context:
-      "Lucas fait du shopping dans un magasin de vêtements à Xīméndīng (西門町), un quartier branché de Taipei. Une vendeuse (店員) l'aide à choisir.",
+      "Lucas fait des achats dans un magasin de vêtements à Xīméndīng (西門町), un quartier branché de Taipei. Une vendeuse (店員) l'aide à choisir.",
     lines: [
       {
         speaker: "店員",
         native: "你好！你要看什麼？",
         romanization: "nǐ hǎo! nǐ yào kàn shénme?",
         french: "Bonjour ! Qu'est-ce que vous cherchez ?",
-        note: "店員 (diànyuán) = vendeur/vendeuse en magasin.",
+        note: "店員 (diànyuán) = vendeur, vendeuse en magasin.",
       },
       {
         speaker: "Lucas",
         native: "我想買一件襯衫和一條褲子。",
         romanization: "wǒ xiǎng mǎi yí jiàn chènshān hé yì tiáo kùzi.",
         french: "Je voudrais acheter une chemise et un pantalon.",
-        note: "件 pour la chemise, 條 pour le pantalon — les bons classificateurs !",
+        note: "件 pour la chemise, 條 pour le pantalon : les bons classificateurs.",
       },
       {
         speaker: "店員",
@@ -179,21 +179,21 @@ export const unit59: CourseUnit = {
         native: "當然可以！試衣間在那邊。你穿幾號的？",
         romanization: "dāngrán kěyǐ! shìyījiān zài nàbiān. nǐ chuān jǐ hào de?",
         french: "Bien sûr ! La cabine d'essayage est là-bas. Quelle taille portez-vous ?",
-        note: "幾號 (jǐ hào) = quelle taille/quel numéro.",
+        note: "幾號 (jǐ hào) = quelle taille, quel numéro.",
       },
       {
         speaker: "Lucas",
         native: "我穿Ｍ號。對了，我也要買一雙鞋子。",
         romanization: "wǒ chuān M hào. duìle, wǒ yě yào mǎi yì shuāng xiézi.",
         french: "Je porte du M. Au fait, je voudrais aussi acheter une paire de chaussures.",
-        note: "雙 (shuāng) = paire — classificateur pour les chaussures.",
+        note: "雙 (shuāng) = paire : classificateur pour les chaussures.",
       },
       {
         speaker: "店員",
         native: "鞋子在那邊。你要不要也看看帽子和眼鏡？今天有打折！",
         romanization: "xiézi zài nàbiān. nǐ yào bú yào yě kànkàn màozi hé yǎnjìng? jīntiān yǒu dǎzhé!",
         french: "Les chaussures sont là-bas. Voulez-vous aussi regarder les chapeaux et les lunettes ? Aujourd'hui il y a des soldes !",
-        note: "打折 (dǎzhé) = soldes/remise.",
+        note: "打折 (dǎzhé) = soldes, remise.",
       },
       {
         speaker: "Lucas",
@@ -206,10 +206,10 @@ export const unit59: CourseUnit = {
   },
 
   keyPoints: [
-    "穿 (chuān) pour enfiler les vêtements, 戴 (dài) pour placer les accessoires",
-    "Trois classificateurs : 件 (hauts/robes), 條 (pantalons/écharpes), 雙 (paires de chaussures/chaussettes)",
-    "試穿 (shìchuān) = essayer un vêtement — phrase essentielle pour le shopping",
-    "Le style à Taïwan est décontracté, influencé par la mode japonaise et coréenne",
+    "穿 (chuān) pour enfiler les vêtements, 戴 (dài) pour placer les accessoires.",
+    "Trois classificateurs : 件 (hauts/robes), 條 (pantalons/écharpes), 雙 (paires de chaussures/chaussettes).",
+    "試穿 (shìchuān) = essayer un vêtement : le mot à connaître dans les magasins.",
+    "Le style à Taïwan est décontracté, influencé par la mode japonaise et coréenne.",
   ],
 
   vocabulary: [
@@ -265,7 +265,7 @@ export const unit59: CourseUnit = {
       term: "帽子",
       romanization: "màozi",
       reading: "ㄇㄠˋ ˙ㄗ",
-      french: "Chapeau / Casquette",
+      french: "Chapeau, casquette",
       english: "Hat / Cap",
       example: {
         sentence: "他戴一頂白色的帽子。",
@@ -277,7 +277,7 @@ export const unit59: CourseUnit = {
       term: "外套",
       romanization: "wàitào",
       reading: "ㄨㄞˋ ㄊㄠˋ",
-      french: "Veste / Manteau",
+      french: "Veste, manteau",
       english: "Jacket / Coat",
       example: {
         sentence: "今天很冷，你要穿外套。",
@@ -337,7 +337,7 @@ export const unit59: CourseUnit = {
       term: "穿",
       romanization: "chuān",
       reading: "ㄔㄨㄢ",
-      french: "Porter (vêtements) / Enfiler",
+      french: "Porter (vêtements), enfiler",
       english: "To wear (clothing)",
       example: {
         sentence: "她每天穿裙子。",

@@ -7,18 +7,18 @@ export const unit78: CourseUnit = {
   titleNative: "網路購物",
   chapter: 4,
   description:
-    "Commander sur 蝦皮 Shopee, PChome ou momo, payer, suivre son colis et retirer au conbini avec 超商取貨. Apprends aussi à lire les avis, profiter des promotions et résoudre un problème de commande.",
+    "Commander sur 蝦皮 Shopee, PChome ou momo, payer, suivre son colis et le retirer en supérette (超商取貨). Lire les avis, profiter des promotions et régler un problème de commande.",
   icon: "網",
 
   sections: [
     {
-      title: "Le shopping en ligne à Taïwan",
+      title: "Les achats en ligne à Taïwan",
       type: "theory",
       content: [
         {
           type: "text",
           content:
-            "Le e-commerce à Taïwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taïwanais est le 超商取貨 (chāoshāng qǔhuò, retrait à la supérette) — on se fait livrer au 7-Eleven ou FamilyMart le plus proche !",
+            "Le e-commerce à Taïwan est dominé par trois plateformes : 蝦皮 (xiāpí, Shopee), PChome 24h et momo購物網. Shopee est la plus populaire, surtout chez les jeunes. Le processus est simple : on met les articles dans le 購物車 (panier), on 下單 (passe commande), puis on choisit un mode de paiement et de livraison. Le mode de livraison préféré des Taïwanais est le 超商取貨 (chāoshāng qǔhuò, retrait à la supérette). On se fait livrer au 7-Eleven ou FamilyMart le plus proche.",
         },
         {
           type: "example",
@@ -40,7 +40,7 @@ export const unit78: CourseUnit = {
           type: "example",
           native: "我選超商取貨，比較方便。",
           romanization: "wǒ xuǎn chāoshāng qǔhuò, bǐjiào fāngbiàn.",
-          translation: "Je choisis le retrait au conbini, c'est plus pratique.",
+          translation: "Je choisis le retrait en supérette, c'est plus pratique.",
           content:
             "超商取貨 (chāoshāng qǔhuò) = retrait à la supérette. 超商 = abréviation de 超級商店.",
         },
@@ -63,7 +63,7 @@ export const unit78: CourseUnit = {
         {
           type: "tip",
           content:
-            "À Taïwan, le 貨到付款 (huòdào fùkuǎn, paiement à la livraison) est encore très utilisé. On peut payer en espèces au 7-Eleven en récupérant son colis. C'est pratique quand on n'a pas de carte bancaire taïwanaise !",
+            "À Taïwan, le 貨到付款 (huòdào fùkuǎn, paiement à la livraison) est encore très utilisé. On peut payer en espèces au 7-Eleven en récupérant son colis. C'est pratique quand on n'a pas de carte bancaire taïwanaise.",
         },
       ],
     },
@@ -74,7 +74,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Les Taïwanais attachent énormément d'importance aux 評價 (píngjià, avis/évaluations). Avant d'acheter, on vérifie toujours les avis des autres acheteurs — le nombre d'étoiles et les commentaires avec photos. Laisser un bon avis après achat est considéré comme une politesse envers le vendeur. Certains vendeurs offrent même un petit cadeau en échange d'un avis 5 étoiles.",
+            "Les Taïwanais attachent énormément d'importance aux 評價 (píngjià, avis/évaluations). Avant d'acheter, on vérifie toujours les avis des autres acheteurs, le nombre d'étoiles et les commentaires avec photos. Laisser un bon avis après achat est considéré comme une politesse envers le vendeur. Certains vendeurs offrent même un petit cadeau en échange d'un avis 5 étoiles.",
         },
         {
           type: "example",
@@ -90,7 +90,7 @@ export const unit78: CourseUnit = {
           romanization: "jīntiān yǒu zhékòu, dǎ bā zhé!",
           translation: "Aujourd'hui il y a une réduction, 20% de remise !",
           content:
-            "折扣 (zhékòu) = réduction. 打八折 = 80% du prix = 20% de réduction. ATTENTION : en chinois, 打折 indique le prix qu'on PAIE, pas ce qu'on économise.",
+            "折扣 (zhékòu) = réduction. 打八折 = 80% du prix = 20% de réduction. Attention : en chinois, 打折 indique le prix qu'on paie, pas ce qu'on économise.",
         },
         {
           type: "example",
@@ -103,7 +103,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Les grandes dates de promotions à Taïwan : 雙十一 (shuāng shíyī, 11 novembre — le plus gros), 雙十二 (12 décembre), 年中慶 (niánzhōng qìng, soldes de mi-année en juin/juillet) et les promotions mensuelles comme 蝦皮 3.3, 4.4, 5.5... Chaque mois a sa propre date de soldes !",
+            "Les grandes dates de promotions à Taïwan : 雙十一 (shuāng shíyī, 11 novembre : le plus gros), 雙十二 (12 décembre), 年中慶 (niánzhōng qìng, soldes de mi-année en juin/juillet) et les promotions mensuelles comme 蝦皮 3.3, 4.4, 5.5... Chaque mois a sa propre date de soldes.",
         },
         {
           type: "example",
@@ -116,7 +116,7 @@ export const unit78: CourseUnit = {
         {
           type: "tip",
           content:
-            "Sur 蝦皮, cherche les vendeurs avec le badge 蝦皮商城 (Shopee Mall) — ce sont des vendeurs vérifiés, avec une meilleure politique de retour. Les vendeurs ordinaires sont des particuliers, et la qualité peut varier.",
+            "Sur 蝦皮, cherche les vendeurs avec le badge 蝦皮商城 (Shopee Mall) : ce sont des vendeurs vérifiés, avec une meilleure politique de retour. Les vendeurs ordinaires sont des particuliers, et la qualité peut varier.",
         },
       ],
     },
@@ -127,7 +127,7 @@ export const unit78: CourseUnit = {
         {
           type: "text",
           content:
-            "Parfois, les achats en ligne ne se passent pas comme prévu : l'article est défectueux, la taille ne convient pas, ou on a reçu le mauvais produit. Voici les phrases essentielles pour 退貨 (retourner) ou 換貨 (échanger) un article.",
+            "Parfois, les achats en ligne ne se passent pas comme prévu : l'article est défectueux, la taille ne convient pas, ou on a reçu le mauvais produit. Voici comment 退貨 (retourner) ou 換貨 (échanger) un article.",
         },
         {
           type: "example",
@@ -164,7 +164,7 @@ export const unit78: CourseUnit = {
         {
           type: "warning",
           content:
-            "À Taïwan, la plupart des plateformes offrent un délai de retour de 7 jours (七天鑑賞期, qītiān jiànshǎng qī) pour les achats en ligne — c'est la loi ! Mais il faut que l'article soit dans son emballage d'origine.",
+            "À Taïwan, la plupart des plateformes offrent un délai de retour de 7 jours (七天鑑賞期, qītiān jiànshǎng qī) pour les achats en ligne : c'est la loi. Mais il faut que l'article soit dans son emballage d'origine.",
         },
         {
           type: "tip",
@@ -224,9 +224,9 @@ export const unit78: CourseUnit = {
 
   keyPoints: [
     "下單 (xiàdān) = passer commande. 付款 (fùkuǎn) = payer. 訂單 (dìngdān) = commande.",
-    "運費 = frais de livraison, 免運 = livraison gratuite. 超商取貨 = retrait au conbini.",
+    "運費 = frais de livraison, 免運 = livraison gratuite. 超商取貨 = retrait en supérette.",
     "退貨 = retourner, 換貨 = échanger. Délai légal de 7 jours à Taïwan.",
-    "折扣 = réduction. 打八折 = 20% de réduction (on PAIE 80%). 優惠券 = coupon.",
+    "折扣 = réduction. 打八折 = 20% de réduction (on paie 80%). 優惠券 = coupon.",
     "Les trois grandes plateformes : 蝦皮 (Shopee), PChome, momo. Toujours vérifier les 評價 (avis).",
   ],
 

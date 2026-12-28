@@ -886,7 +886,7 @@ const sources: ReadingSource[] = [
       { term: "驚く", reading: "おどろく", romanization: "odoroku", segments: [{ text: "驚", reading: "おどろ" }, { text: "く" }], pitch: 3, french: "Être surpris", english: "To be surprised", isNew: false },
     ],
     culturalNote:
-      "Trois mots résument la communication interne : 報告 (rendre compte), 連絡 (informer), 相談 (consulter). On les retient sous l'acronyme ホウレンソウ, qui est aussi le mot « épinard » : la blague est ancienne, mais tout salarié la connaît. Quant au 飲み会 d'après-travail, il n'est pas qu'un loisir : c'est la soupape d'une hiérarchie très codée pendant la journée.",
+      "Trois mots résument la communication interne : 報告 (rendre compte), 連絡 (informer), 相談 (consulter). On les retient sous l'acronyme ホウレンソウ, qui est aussi le mot « épinard » : la blague est ancienne, mais tout salarié la connaît. Quant au 飲み会 d'après-travail, il sert de soupape à une hiérarchie très codée pendant la journée.",
   },
 ];
 

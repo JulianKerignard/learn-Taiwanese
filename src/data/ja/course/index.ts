@@ -147,7 +147,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N5",
     secondaryLabel: "Kanji Kentei 10 級",
     description:
-      "Lire les deux syllabaires, environ 800 mots et 100 kanji. Comprendre des phrases simples du quotidien.",
+      "Le premier niveau du JLPT, l'examen officiel de japonais : lire les deux syllabaires, environ 800 mots et 100 kanji, et comprendre des phrases simples du quotidien.",
     chapterNumbers: [1, 2, 3],
   },
   {
@@ -157,7 +157,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N4",
     secondaryLabel: "Kanji Kentei 9–8 級",
     description:
-      "Environ 1 500 mots et 300 kanji. Tenir une conversation quotidienne et lire des textes courts.",
+      "Le deuxième niveau du JLPT : environ 1 500 mots et 300 kanji, pour tenir une conversation quotidienne et lire des textes courts.",
     chapterNumbers: [4, 5],
   },
   {
@@ -167,7 +167,7 @@ export const levels: ProficiencyLevel[] = [
     titleNative: "日本語能力試験 N3",
     secondaryLabel: "Kanji Kentei 7–5 級",
     description:
-      "Le palier charnière : environ 3 700 mots et 650 kanji, registres poli et familier maîtrisés.",
+      "Le troisième niveau du JLPT : environ 3 700 mots et 650 kanji, le registre poli et le registre familier.",
     chapterNumbers: [6, 7],
   },
   {
@@ -176,7 +176,7 @@ export const levels: ProficiencyLevel[] = [
     title: "JLPT N2",
     titleNative: "日本語能力試験 N2",
     secondaryLabel: "Kanji Kentei 4–3 級",
-    description: "Japonais de travail : presse, réunions, nuances de politesse (敬語).",
+    description: "Le quatrième niveau du JLPT : le japonais du travail, la presse, les réunions et les nuances de politesse (敬語).",
     chapterNumbers: [8],
   },
 ];

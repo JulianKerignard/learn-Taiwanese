@@ -7,7 +7,7 @@ export const unit12: CourseUnit = {
   titleNative: "緊急狀況和健康",
   chapter: 2,
   description:
-    "Apprends les phrases essentielles pour les urgences, consulte un médecin et découvre l'excellent système de santé taïwanais.",
+    "Les phrases à savoir en cas d'urgence, la visite chez le médecin et le système de santé taïwanais.",
   icon: "急",
 
   sections: [
@@ -18,12 +18,12 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "À Taïwan, deux numéros d'urgence à connaître absolument : 110 pour la police (警察 jǐngchá) et 119 pour les pompiers et les ambulances (消防 xiāofáng). Grave-les dans ta mémoire.",
+            "À Taïwan, deux numéros d'urgence à connaître : 110 pour la police (警察 jǐngchá) et 119 pour les pompiers et les ambulances (消防 xiāofáng). Apprends-les par cœur.",
         },
         {
           type: "warning",
           content:
-            "110 = police. 119 = pompiers/ambulance. C'est l'inverse de la France (17 police, 18 pompiers). Ne confonds pas !",
+            "110 = police. 119 = pompiers/ambulance. Ce ne sont pas les numéros de la France (17 police, 18 pompiers).",
         },
         {
           type: "example",
@@ -93,7 +93,7 @@ export const unit12: CourseUnit = {
           native: "我肚子痛",
           romanization: "wǒ dùzi tòng",
           translation: "J'ai mal au ventre",
-          content: "肚子 (dùzi) = ventre. Très fréquent après avoir trop mangé au marché de nuit !",
+          content: "肚子 (dùzi) = ventre. Très fréquent après avoir trop mangé au marché de nuit.",
         },
         {
           type: "example",
@@ -117,7 +117,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Pour signaler une allergie : **我對...過敏** (wǒ duì...guòmǐn) = je suis allergique à... Exemples : 我對花生過敏 (allergique aux cacahuètes), 我對海鮮過敏 (allergique aux fruits de mer). Phrase vitale à Taïwan où beaucoup de plats contiennent des cacahuètes ou des fruits de mer !",
+            "Pour signaler une allergie : **我對...過敏** (wǒ duì...guòmǐn) = je suis allergique à... Exemples : 我對花生過敏 (allergique aux cacahuètes), 我對海鮮過敏 (allergique aux fruits de mer). Apprends la phrase par cœur si tu es allergique : beaucoup de plats contiennent des cacahuètes ou des fruits de mer.",
         },
         {
           type: "example",
@@ -129,17 +129,17 @@ export const unit12: CourseUnit = {
         {
           type: "text",
           content:
-            "Les allergènes les plus courants dans la cuisine taïwanaise : cacahuètes (花生 huāshēng) — dans BEAUCOUP de plats et sauces, souvent cachées dans les sauces satay, les garnitures de nouilles et les desserts. Sésame (芝麻 zhīma) — huile et graines partout. Fruits de mer (海鮮 hǎixiān) — les crevettes séchées sont un condiment très courant, même dans des plats qui ne semblent pas contenir de fruits de mer. Soja (黃豆 huángdòu) — la sauce soja est omniprésente. Gluten (麩質 fúzhì) — difficile à éviter car la sauce soja contient du blé. Pour les intolérances moins sévères : 不要放味精 (bú yào fàng wèijīng — ne mettez pas de glutamate), 我不吃牛肉 (wǒ bù chī niúròu — je ne mange pas de bœuf — restriction courante chez certains bouddhistes taïwanais).",
+            "Les allergènes les plus courants dans la cuisine taïwanaise : cacahuètes (花生 huāshēng), dans beaucoup de plats et sauces, souvent cachées dans les sauces satay, les garnitures de nouilles et les desserts. Sésame (芝麻 zhīma) : huile et graines partout. Fruits de mer (海鮮 hǎixiān) : les crevettes séchées sont un condiment très courant, même dans des plats qui ne semblent pas contenir de fruits de mer. Soja (黃豆 huángdòu) : la sauce soja est omniprésente. Gluten (麩質 fúzhì) : difficile à éviter, car la sauce soja contient du blé. Pour les intolérances moins sévères : 不要放味精 (bú yào fàng wèijīng, ne mettez pas de glutamate), 我不吃牛肉 (wǒ bù chī niúròu, je ne mange pas de bœuf : une restriction courante chez certains bouddhistes taïwanais).",
         },
         {
           type: "text",
           content:
-            "Taïwan est un PARADIS pour les végétariens. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture — environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les supérettes proposent des bentos végétariens. MAIS attention : le végétarisme bouddhiste exclut aussi les « cinq pungents » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si tu dis 素食, on te servira sans viande NI ail NI oignon. Pour du végétarien « occidental » avec ail et oignon, précise : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
+            "Il est facile d'être végétarien à Taïwan. Le végétarisme bouddhiste (素食 sùshí) est profondément ancré dans la culture : environ 13% de la population est végétarienne, un des taux les plus élevés au monde. Il y a des restaurants 素食 partout, et même les supérettes proposent des bentos végétariens. Mais attention : le végétarisme bouddhiste exclut aussi les « cinq aliments âcres » (五辛 wǔxīn) : l'ail (蒜 suàn), l'oignon (洋蔥 yángcōng), le poireau (韭菜 jiǔcài), la ciboulette (蔥 cōng), et l'échalote. Si tu dis 素食, on te servira sans viande ni ail ni oignon. Pour du végétarien « occidental » avec ail et oignon, précise : 我吃蛋奶素但可以吃蔥蒜 (wǒ chī dàn nǎi sù dàn kěyǐ chī cōng suàn).",
         },
         {
           type: "text",
           content:
-            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, pas de cinq pungents. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherche ces symboles sur les emballages dans les supérettes.",
+            "Les niveaux de végétarisme sont officiellement classifiés par le gouvernement taïwanais et légalement obligatoires sur les emballages alimentaires. 全素 (quán sù) ou 純素 (chún sù) : végétalien strict, aucun produit animal, ni aucun des cinq aliments âcres. 蛋素 (dàn sù) : avec œufs. 奶素 (nǎi sù) : avec produits laitiers. 蛋奶素 (dàn nǎi sù) : lacto-ovo-végétarien. 鍋邊素 (guō biān sù) : cuit séparément mais dans la même cuisine que la viande. Cherche ces symboles sur les emballages dans les supérettes.",
         },
         {
           type: "example",
@@ -152,7 +152,7 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "L'eau du robinet n'est PAS potable à Taïwan. Ne bois jamais l'eau du robinet directement. Les restaurants fournissent généralement de l'eau bouillie (開水 kāishuǐ) ou du thé gratuitement. Les fontaines d'eau potable (飲水機 yǐnshuǐ jī) sont courantes dans les parcs, stations de MRT et bâtiments publics — elles distribuent de l'eau filtrée. Apporte toujours une gourde réutilisable.",
+            "L'eau du robinet n'est pas potable à Taïwan. Ne bois jamais l'eau du robinet directement. Les restaurants fournissent généralement de l'eau bouillie (開水 kāishuǐ) ou du thé gratuitement. Les fontaines d'eau potable (飲水機 yǐnshuǐ jī) sont courantes dans les parcs, stations de MRT et bâtiments publics : elles distribuent de l'eau filtrée. Apporte toujours une gourde réutilisable.",
         },
       ],
     },
@@ -192,22 +192,22 @@ export const unit12: CourseUnit = {
         {
           type: "tip",
           content:
-            "Conseil pratique : télécharge l'application « 健保快易通 » (NHI Express) qui te permet de trouver les cliniques et hôpitaux proches, de consulter les horaires et même de réserver en ligne. Disponible en anglais.",
+            "Télécharge l'application « 健保快易通 » (NHI Express) qui te permet de trouver les cliniques et hôpitaux proches, de consulter les horaires et même de réserver en ligne. Disponible en anglais.",
         },
         {
           type: "text",
           content:
-            "Le système de santé taïwanais est considéré comme l'un des meilleurs au monde. Voici tout ce qu'un étranger doit savoir :\n\n**全民健保 NHI (National Health Insurance)** :\n- Couvre 99.9% de la population taïwanaise\n- Si tu as un ARC (Alien Resident Certificate) et travaille à Taïwan, tu es AUTOMATIQUEMENT inscrit après 6 mois de résidence\n- Coût : ~750 NT$/mois (~19€), souvent partagé avec l'employeur\n- Couverture : consultations, hospitalisation, médicaments, urgences, dentaire, médecine traditionnelle chinoise\n- Copaiement : 50-420 NT$ par visite (moins de 10€ !)\n\n**Sans NHI** (touristes ou résidents < 6 mois) :\n- Tu peux quand même consulter, mais tu paies le plein tarif\n- Consultation en clinique : ~500-800 NT$ (12-20€)\n- Urgences à l'hôpital : ~1,000-3,000 NT$ (25-75€)\n- C'est toujours BEAUCOUP moins cher qu'en France ou aux USA\n\n**Où aller selon le problème** :\n- **Rhume, fièvre, petits problèmes** : 診所 (zhěnsuǒ, clinique de quartier). Il y en a littéralement à chaque coin de rue. Pas besoin de rendez-vous — prends un numéro et attends (rarement plus de 30 minutes).\n- **Problèmes plus sérieux** : 醫院 (yīyuàn, hôpital). Les grands hôpitaux ont des services d'urgence 24/7. Hôpitaux réputés à Taipei : 台大醫院 (NTU Hospital), 榮總 (Taipei Veterans General Hospital), 長庚 (Chang Gung).\n- **Médicaments simples** : 藥局 (yàojú, pharmacie). Les pharmaciens taïwanais sont très compétents et peuvent recommander des médicaments sans ordonnance pour les problèmes courants.",
+            "Le système de santé taïwanais est considéré comme l'un des meilleurs au monde. Ce qu'un étranger doit savoir :\n\n**全民健保 NHI (National Health Insurance)** :\n- Couvre 99,9% de la population taïwanaise\n- Si tu as un ARC (Alien Resident Certificate) et travaille à Taïwan, tu es automatiquement inscrit après 6 mois de résidence\n- Coût : ~750 NT$/mois (~19€), souvent partagé avec l'employeur\n- Couverture : consultations, hospitalisation, médicaments, urgences, dentaire, médecine traditionnelle chinoise\n- Copaiement : 50-420 NT$ par visite (moins de 10€)\n\n**Sans NHI** (touristes ou résidents < 6 mois) :\n- Tu peux quand même consulter, mais tu paies le plein tarif\n- Consultation en clinique : ~500-800 NT$ (12-20€)\n- Urgences à l'hôpital : ~1 000 à 3 000 NT$ (25-75€)\n- C'est toujours beaucoup moins cher qu'en France ou aux USA\n\n**Où aller selon le problème** :\n- **Rhume, fièvre, petits problèmes** : 診所 (zhěnsuǒ, clinique de quartier). Il y en a à chaque coin de rue. Pas besoin de rendez-vous. Prends un numéro et attends (rarement plus de 30 minutes).\n- **Problèmes plus sérieux** : 醫院 (yīyuàn, hôpital). Les grands hôpitaux ont des services d'urgence 24/7. Hôpitaux réputés à Taipei : 台大醫院 (NTU Hospital), 榮總 (Taipei Veterans General Hospital), 長庚 (Chang Gung).\n- **Médicaments simples** : 藥局 (yàojú, pharmacie). Les pharmaciens taïwanais sont très compétents et peuvent recommander des médicaments sans ordonnance pour les problèmes courants.",
         },
         {
           type: "text",
           content:
-            "Les phrases qui peuvent te sauver la vie :\n\n**Décrire la douleur** :\n- 我 + partie du corps + 痛 (j'ai mal au/à la...)\n- 我頭痛 (mal à la tête), 我肚子痛 (mal au ventre), 我牙齒痛 (mal aux dents)\n- 很痛 (très mal), 一點點痛 (un peu mal)\n- 從什麼時候開始？ (depuis quand ?) → 從昨天開始 (depuis hier)\n\n**Décrire les symptômes** :\n- 發燒 (fièvre) — le médecin prendra ta température : 幾度？(combien de degrés ?)\n- 咳嗽 (toux), 流鼻水 (nez qui coule), 喉嚨痛 (mal de gorge)\n- 拉肚子 (diarrhée) — courant les premières semaines à cause du changement d'alimentation\n- 過敏 (allergie) — 我對花生過敏 (allergique aux cacahuètes)\n- 我吐了 (j'ai vomi)\n\n**Au moment de payer** :\n- 有健保嗎？ (vous avez la NHI ?) → 有 ou 沒有\n- 掛號費 (frais d'inscription) : 50-150 NT$\n- 藥費 (frais de médicaments) : souvent inclus dans la NHI",
+            "Les phrases à savoir chez le médecin :\n\n**Décrire la douleur** :\n- 我 + partie du corps + 痛 (j'ai mal au/à la...)\n- 我頭痛 (mal à la tête), 我肚子痛 (mal au ventre), 我牙齒痛 (mal aux dents)\n- 很痛 (très mal), 一點點痛 (un peu mal)\n- 從什麼時候開始？ (depuis quand ?) → 從昨天開始 (depuis hier)\n\n**Décrire les symptômes** :\n- 發燒 (fièvre). Le médecin prendra ta température : 幾度？(combien de degrés ?)\n- 咳嗽 (toux), 流鼻水 (nez qui coule), 喉嚨痛 (mal de gorge)\n- 拉肚子 (diarrhée) : courant les premières semaines à cause du changement d'alimentation\n- 過敏 (allergie) : 我對花生過敏 (allergique aux cacahuètes)\n- 我吐了 (j'ai vomi)\n\n**Au moment de payer** :\n- 有健保嗎？ (vous avez la NHI ?) → 有 ou 沒有\n- 掛號費 (frais d'inscription) : 50-150 NT$\n- 藥費 (frais de médicaments) : souvent inclus dans la NHI",
         },
         {
           type: "tip",
           content:
-            "Particularités médicales taïwanaises que les Français ne connaissent pas :\n- **La médecine traditionnelle chinoise (中醫 zhōngyī)** est COUVERTE par la NHI. Tu peux consulter un médecin traditionnel pour de l'acupuncture (針灸), des massages thérapeutiques (推拿), ou des herbes (中藥) — tout est remboursé. Les Taïwanais combinent souvent médecine occidentale et traditionnelle.\n- **Les pharmacies de nuit** : contrairement à la France, beaucoup de pharmacies sont ouvertes tard (jusqu'à 22h-23h) et certaines 24/7 dans les quartiers animés.\n- **Le concept de 上火 (shànghuǒ)** : les Taïwanais croient que certains aliments sont 'chauds' (炸雞 poulet frit, 麻辣 épicé) et causent des inflammations. Si tu as des boutons ou mal à la gorge, un Taïwanais te dira 你上火了 et te recommandera de boire du thé d'orge (大麥茶) ou une soupe de haricots verts (綠豆湯).\n- **多喝水** (bois beaucoup d'eau) : c'est LE conseil médical universel à Taïwan. Quel que soit ton problème, un Taïwanais te dira 多喝水. C'est devenu un mème.",
+            "Particularités médicales taïwanaises que les Français ne connaissent pas :\n- **La médecine traditionnelle chinoise (中醫 zhōngyī)** est couverte par la NHI. Tu peux consulter un médecin traditionnel pour de l'acupuncture (針灸), des massages thérapeutiques (推拿), ou des herbes (中藥) : tout est remboursé. Les Taïwanais combinent souvent médecine occidentale et traditionnelle.\n- **Les pharmacies de nuit** : contrairement à la France, beaucoup de pharmacies sont ouvertes tard (jusqu'à 22h-23h) et certaines 24/7 dans les quartiers animés.\n- **Le concept de 上火 (shànghuǒ)** : les Taïwanais croient que certains aliments sont 'chauds' (炸雞 poulet frit, 麻辣 épicé) et causent des inflammations. Si tu as des boutons ou mal à la gorge, un Taïwanais te dira 你上火了 et te recommandera de boire du thé d'orge (大麥茶) ou une soupe de haricots verts (綠豆湯).\n- **多喝水** (bois beaucoup d'eau) : c'est le conseil médical universel à Taïwan. Quel que soit ton problème, un Taïwanais te dira 多喝水. C'est devenu un mème.",
         },
       ],
     },
@@ -260,9 +260,9 @@ export const unit12: CourseUnit = {
   },
 
   keyPoints: [
-    "Numéros d'urgence : 110 (police), 119 (pompiers/ambulance). L'inverse de la France !",
+    "Numéros d'urgence : 110 (police), 119 (pompiers/ambulance). Ce ne sont pas ceux de la France.",
     "我 + partie du corps + 痛 pour décrire une douleur. 我不舒服 pour « je ne me sens pas bien ».",
-    "三 types d'établissements : 醫院 (hôpital), 診所 (clinique), 藥局 (pharmacie).",
+    "Trois types d'établissements : 醫院 (hôpital), 診所 (clinique), 藥局 (pharmacie).",
     "La 全民健保 (NHI) couvre 99,9% des Taïwanais. Les soins sont de qualité et abordables, même sans assurance.",
   ],
 
@@ -307,7 +307,7 @@ export const unit12: CourseUnit = {
       term: "不舒服",
       romanization: "bù shūfu",
       reading: "ㄅㄨˋ ㄕㄨ ㄈㄨ˙",
-      french: "Ne pas se sentir bien / malade",
+      french: "Ne pas se sentir bien, malade",
       english: "Unwell / uncomfortable",
       example: {
         sentence: "我不舒服，想休息。",
@@ -391,7 +391,7 @@ export const unit12: CourseUnit = {
       term: "幫忙",
       romanization: "bāngmáng",
       reading: "ㄅㄤ ㄇㄤˊ",
-      french: "Aider / à l'aide",
+      french: "Aider, à l'aide",
       english: "Help / to help",
       example: {
         sentence: "可以幫忙嗎？",

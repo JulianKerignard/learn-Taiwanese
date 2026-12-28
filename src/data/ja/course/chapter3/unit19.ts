@@ -39,7 +39,7 @@ export const unit19: CourseUnit = {
         {
           type: "warning",
           content:
-            "L'erreur numéro un du francophone : 高いでした pour « c'était cher ». Comme 高い porte déjà le temps, ajouter でした le double — c'est aussi faux que « c'était étaité ». La forme correcte est 高かったです. Même logique à la négative : jamais 高いじゃないです, toujours 高くないです.",
+            "L'erreur la plus fréquente du francophone : 高いでした pour « c'était cher ». Comme 高い porte déjà le temps, ajouter でした le double. C'est aussi faux que « c'était étaité ». La forme correcte est 高かったです. Même logique à la négative : jamais 高いじゃないです, toujours 高くないです.",
         },
         {
           type: "comparison",
@@ -68,7 +68,7 @@ export const unit19: CourseUnit = {
           romanization: "shizuka na heya ga ii desu.",
           translation: "Je voudrais une chambre calme.",
           content:
-            "な soude l'adjectif au nom : sans lui, la phrase se casse. Mais dès que しずか passe en fin de phrase, le な disparaît : この部屋はしずかです. Le même mot, deux positions, deux formes — d'où l'intérêt de mémoriser le な avec le mot.",
+            "な soude l'adjectif au nom : sans lui, la phrase se casse. Mais dès que しずか passe en fin de phrase, le な disparaît : この部屋はしずかです. Le même mot, deux positions, deux formes, d'où l'intérêt de mémoriser le な avec le mot.",
         },
         {
           type: "example",
@@ -81,12 +81,12 @@ export const unit19: CourseUnit = {
         {
           type: "warning",
           content:
-            "Les faux amis en い sont le piège classique : きれい (beau, propre), 有名 — ゆうめい — (célèbre) et きらい (détester) se terminent par い mais sont des adjectifs en な. On dit きれいな部屋, 有名な店, et à la négative きれいじゃないです, jamais きれくないです. Indice utile : dans ces mots, le い fait partie de la lecture du kanji (綺麗, 有名), il n'est donc pas la terminaison adjectivale.",
+            "Les faux amis en い sont le piège classique : きれい (beau, propre), 有名 (ゆうめい, célèbre) et きらい (détester) se terminent par い mais sont des adjectifs en な. On dit きれいな部屋, 有名な店, et à la négative きれいじゃないです, jamais きれくないです. Indice utile : dans ces mots, le い fait partie de la lecture du kanji (綺麗, 有名), il n'est donc pas la terminaison adjectivale.",
         },
         {
           type: "tip",
           content:
-            "La classe est une propriété du mot, pas une règle à recalculer. Note-la dès la première rencontre, sous la forme しずか(な), 便利(な), 有名(な) — exactement comme un francophone apprend le genre d'un nom allemand avec son article. Cinq secondes au moment de la fiche, contre des années d'hésitation ensuite.",
+            "La classe est une propriété du mot, pas une règle à recalculer. Note-la dès la première rencontre, sous la forme しずか(な), 便利(な), 有名(な), exactement comme un francophone apprend le genre d'un nom allemand avec son article. Cinq secondes au moment de la fiche, contre des années d'hésitation ensuite.",
         },
         {
           type: "comparison",
@@ -102,7 +102,7 @@ export const unit19: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais n'a pas de comparatif : l'adjectif reste identique, qu'il y ait comparaison ou non. Tout se joue sur les particules. La structure est A は B より 〜です : より se colle après le terme de comparaison et signifie « par rapport à ». Il n'existe aucun mot pour « plus » dans cette construction — c'est より seul qui installe la comparaison.",
+            "Le japonais n'a pas de comparatif : l'adjectif reste identique, qu'il y ait comparaison ou non. Tout se joue sur les particules. La structure est A は B より 〜です : より se colle après le terme de comparaison et signifie « par rapport à ». Il n'existe aucun mot pour « plus » dans cette construction. C'est より seul qui installe la comparaison.",
         },
         {
           type: "example",
@@ -118,7 +118,7 @@ export const unit19: CourseUnit = {
           romanization: "kono heya wa ano heya yori yasui desu.",
           translation: "Cette chambre est moins chère que celle-là.",
           content:
-            "Point remarquable : le japonais n'a pas non plus de « moins ». Pour dire « moins cher », on retourne l'adjectif et on dit « meilleur marché » avec 安い. Prends l'habitude de chercher l'adjectif inverse plutôt que de construire une négation, qui sonnerait lourde et scolaire.",
+            "Le japonais n'a pas non plus de « moins ». Pour dire « moins cher », on retourne l'adjectif et on dit « meilleur marché » avec 安い. Prends l'habitude de chercher l'adjectif inverse plutôt que de construire une négation, qui sonnerait lourde et scolaire.",
         },
         {
           type: "example",
@@ -136,7 +136,7 @@ export const unit19: CourseUnit = {
       ],
     },
     {
-      title: "Décrire pour de vrai",
+      title: "Décrire avec plusieurs adjectifs",
       type: "practice",
       content: [
         {
@@ -155,7 +155,7 @@ export const unit19: CourseUnit = {
         {
           type: "tip",
           content:
-            "あまり suivi d'une négation signifie « pas très » : あまり高くないです, あまり便利じゃないです. Cet adverbe ne s'emploie jamais avec une forme affirmative — c'est un mot qui appelle obligatoirement une négation derrière lui, comme « guère » en français soutenu.",
+            "あまり suivi d'une négation signifie « pas très » : あまり高くないです, あまり便利じゃないです. Cet adverbe ne s'emploie jamais avec une forme affirmative. C'est un mot qui appelle obligatoirement une négation derrière lui, comme « guère » en français soutenu.",
         },
         {
           type: "warning",

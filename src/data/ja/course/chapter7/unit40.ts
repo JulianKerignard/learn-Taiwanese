@@ -7,7 +7,7 @@ export const unit40: CourseUnit = {
   titleNative: "オノマトペ：擬音語と擬態語",
   chapter: 7,
   description:
-    "擬音語 et 擬態語 : plusieurs milliers de mots qui n'ont aucun équivalent en français et sans lesquels on ne peut ni décrire une douleur chez le médecin ni un plat au restaurant. C'est ce qui sépare un japonais correct d'un japonais naturel.",
+    "擬音語 et 擬態語 : plusieurs milliers de mots, souvent sans équivalent en français, qu'on emploie pour décrire une douleur chez le médecin comme un plat au restaurant.",
   icon: "音",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Le japonais compte plusieurs milliers d'onomatopées, et elles se répartissent en deux familles. Les 擬音語 imitent un son réel : la pluie qui tambourine, une porte qui claque, un chien qui aboie. Les 擬態語 sont beaucoup plus nombreuses et beaucoup plus déroutantes pour un francophone : elles décrivent un état, une manière, une texture, une émotion — c'est-à-dire des choses qui ne font aucun bruit. Une lumière qui scintille, un ventre vide, une impatience joyeuse : chacune a son mot.",
+            "Le japonais compte plusieurs milliers d'onomatopées, et elles se répartissent en deux familles. Les 擬音語 imitent un son réel : la pluie qui tambourine, une porte qui claque, un chien qui aboie. Les 擬態語 sont beaucoup plus nombreuses et beaucoup plus déroutantes pour un francophone : elles décrivent un état, une manière, une texture, une émotion, c'est-à-dire des choses qui ne font aucun bruit. Une lumière qui scintille, un ventre vide, une impatience joyeuse : chacune a son mot.",
         },
         {
           type: "example",
@@ -39,7 +39,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Il ne s'agit pas d'un ornement enfantin. Un adulte japonais en emploie plusieurs dizaines par jour, au bureau comme chez le médecin, et la presse écrite en est pleine. Un apprenant qui les ignore parle un japonais parfaitement grammatical et curieusement plat : il dira 「たくさん雨が降りました」 là où tout le monde dit 「ざあざあ降りました」, et 「頭が痛いです」 là où le médecin attend une précision qu'il ne peut donner autrement.",
+            "Il ne s'agit pas d'un ornement enfantin. Un adulte japonais en emploie plusieurs dizaines par jour, au bureau comme chez le médecin, et la presse écrite en est pleine. Un apprenant qui les ignore parle un japonais grammatical et curieusement plat : il dira 「たくさん雨が降りました」 là où tout le monde dit 「ざあざあ降りました」, et 「頭が痛いです」 là où le médecin attend une précision qu'il ne peut donner autrement.",
         },
         {
           type: "comparison",
@@ -49,7 +49,7 @@ export const unit40: CourseUnit = {
         {
           type: "tip",
           content:
-            "N'apprends jamais une onomatopée par sa traduction seule : elle ne veut rien dire hors situation. Apprends-la toujours dans son couple habituel — おなかがぺこぺこ、頭がずきずき、ぐっすり寝る. C'est le collocatif qui la rend utilisable, pas la définition.",
+            "N'apprends jamais une onomatopée par sa traduction seule : elle ne veut rien dire hors situation. Apprends-la toujours dans son couple habituel : おなかがぺこぺこ、頭がずきずき、ぐっすり寝る. C'est le collocatif qui la rend utilisable, pas la définition.",
         },
       ],
     },
@@ -60,12 +60,12 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Trois moules produisent la quasi-totalité des onomatopées, et les reconnaître permet de deviner le fonctionnement d'un mot inconnu. Le premier est le redoublement d'une base de deux mores, de type ABAB : きらきら、わくわく、ずきずき、さくさく. Il exprime la répétition ou la continuité — quelque chose qui dure ou qui recommence.",
+            "Trois moules produisent la quasi-totalité des onomatopées, et les reconnaître permet de deviner le fonctionnement d'un mot inconnu. Le premier est le redoublement d'une base de deux mores, de type ABAB : きらきら、わくわく、ずきずき、さくさく. Il exprime la répétition ou la continuité : quelque chose qui dure ou qui recommence.",
         },
         {
           type: "text",
           content:
-            "Le deuxième moule ajoute っと à une base courte : はっと、ざっと、ぐっと. Il dit l'inverse du redoublement — un événement bref, unique, net. Le troisième se termine en 〜り, souvent avec un っ ou un ん à l'intérieur : ゆっくり、ぴったり、ぐっすり、さっぱり、ぼんやり. Il décrit un état atteint, un résultat installé, quelque chose de calme et d'accompli.",
+            "Le deuxième moule ajoute っと à une base courte : はっと、ざっと、ぐっと. Il dit l'inverse du redoublement : un événement bref, unique, net. Le troisième se termine en 〜り, souvent avec un っ ou un ん à l'intérieur : ゆっくり、ぴったり、ぐっすり、さっぱり、ぼんやり. Il décrit un état atteint, un résultat installé, quelque chose de calme et d'accompli.",
         },
         {
           type: "text",
@@ -107,7 +107,7 @@ export const unit40: CourseUnit = {
         {
           type: "text",
           content:
-            "Voici la démonstration la plus nette de leur nécessité. Un médecin japonais ne demande pas seulement où tu as mal, il demande どんな痛みですか — quel genre de douleur. Et il attend une onomatopée, parce que c'est le seul outil dont la langue dispose pour qualifier une sensation. Répondre 痛いです ne l'aide pas plus que « j'ai mal » ne suffit à un médecin français à qui l'on refuserait de préciser.",
+            "Voici la démonstration la plus nette de leur nécessité. Un médecin japonais ne demande pas seulement où tu as mal, il demande どんな痛みですか : quel genre de douleur. Et il attend une onomatopée, parce que c'est le seul outil dont la langue dispose pour qualifier une sensation. Répondre 痛いです ne l'aide pas plus que « j'ai mal » ne suffit à un médecin français à qui l'on refuserait de préciser.",
         },
         {
           type: "example",
@@ -123,7 +123,7 @@ export const unit40: CourseUnit = {
           romanization: "nodo ga hirihiri shimasu.",
           translation: "J'ai la gorge qui brûle.",
           content:
-            "ひりひり désigne une brûlure superficielle et cuisante : gorge irritée, coup de soleil, bouche après un plat pimenté. Le même mot sert donc à la pharmacie et au restaurant — ce recyclage d'une sensation d'un domaine à l'autre est très caractéristique des 擬態語.",
+            "ひりひり désigne une brûlure superficielle et cuisante : gorge irritée, coup de soleil, bouche après un plat pimenté. Le même mot sert donc à la pharmacie et au restaurant. Ce recyclage d'une sensation d'un domaine à l'autre est très caractéristique des 擬態語.",
         },
         {
           type: "text",
@@ -141,7 +141,7 @@ export const unit40: CourseUnit = {
         {
           type: "tip",
           content:
-            "Les deux axes du goût japonais se disent aussi par onomatopée : こってり pour un plat riche et gras — un ramen tonkotsu — et さっぱり pour un plat léger et rafraîchissant. Dans un restaurant de ramen, la question どちらがいいですか porte souvent sur ce couple, et il faut savoir répondre.",
+            "Les deux axes du goût japonais se disent aussi par onomatopée : こってり pour un plat riche et gras (un ramen tonkotsu), et さっぱり pour un plat léger et rafraîchissant. Dans un restaurant de ramen, la question どちらがいいですか porte souvent sur ce couple, et il faut savoir répondre.",
         },
       ],
     },
@@ -160,7 +160,7 @@ export const unit40: CourseUnit = {
           romanization: "kinou wa gussuri nemashita.",
           translation: "Hier j'ai dormi profondément.",
           content:
-            "ぐっすり ne se dit qu'avec le sommeil : c'est un collocatif fermé, on ne l'emploie avec rien d'autre. Note qu'il fonctionne ici en adverbe nu, sans と ni する — le montage le plus économique et le plus fréquent.",
+            "ぐっすり ne se dit qu'avec le sommeil : c'est un collocatif fermé, on ne l'emploie avec rien d'autre. Note qu'il fonctionne ici en adverbe nu, sans と ni する : c'est le montage le plus économique et le plus fréquent.",
         },
         {
           type: "example",
@@ -168,17 +168,17 @@ export const unit40: CourseUnit = {
           romanization: "nichiyoubi wa ichinichijuu daradara shite imashita.",
           translation: "Dimanche j'ai traîné toute la journée.",
           content:
-            "だらだら porte un léger reproche : perdre son temps sans rien faire de net. Le même mot décrit aussi un liquide qui coule lentement et sans arrêt — la sueur, le sang. Un seul schéma sensoriel, deux domaines d'application.",
+            "だらだら porte un léger reproche : perdre son temps sans rien faire de net. Le même mot décrit aussi un liquide qui coule lentement et sans arrêt : la sueur, le sang. Un seul schéma sensoriel, deux domaines d'application.",
         },
         {
           type: "text",
           content:
-            "Méthode qui fonctionne : choisis trois situations que tu vis tous les jours — le repas, le trajet, le coucher — et impose-toi une onomatopée par situation. Dis-la à voix haute même seul. Au bout d'une semaine le mot arrive sans effort, et c'est le seul critère qui compte : une onomatopée que tu dois chercher n'est pas encore acquise.",
+            "Méthode qui fonctionne : choisis trois situations que tu vis tous les jours (le repas, le trajet, le coucher) et impose-toi une onomatopée par situation. Dis-la à voix haute même seul. Au bout d'une semaine le mot arrive sans effort, et c'est le seul critère qui compte : une onomatopée que tu dois chercher n'est pas encore acquise.",
         },
         {
           type: "tip",
           content:
-            "Le manga et la publicité japonaise sont les meilleurs corpus, parce que l'onomatopée y est collée à l'image qui en donne le sens exact. Relèves-en trois par lecture, note le contexte et non la traduction, et vérifie toujours le mot qui les accompagne — c'est le couple qu'il faut mémoriser.",
+            "Le manga et la publicité japonaise sont les meilleurs corpus, parce que l'onomatopée y est collée à l'image qui en donne le sens exact. Relèves-en trois par lecture, note le contexte et non la traduction, et vérifie toujours le mot qui les accompagne : c'est le couple qu'il faut mémoriser.",
         },
         {
           type: "warning",
@@ -191,7 +191,7 @@ export const unit40: CourseUnit = {
 
   dialogue: {
     context:
-      "Cabinet médical à Tokyo. Le médecin ne demande pas seulement où tu as mal, il demande comment — et la réponse attendue est une onomatopée.",
+      "Cabinet médical à Tokyo. Le médecin demande où tu as mal, et comment : la réponse attendue est une onomatopée.",
     lines: [
       {
         speaker: "医者",
@@ -246,7 +246,7 @@ export const unit40: CourseUnit = {
   },
 
   keyPoints: [
-    "Deux familles : les 擬音語 imitent un son réel, les 擬態語 — bien plus nombreuses — décrivent un état, une texture, une manière ou une émotion, qui ne produisent aucun bruit.",
+    "Deux familles : les 擬音語 imitent un son réel, les 擬態語, bien plus nombreuses, décrivent un état, une texture, une manière ou une émotion, qui ne produisent aucun bruit.",
     "Trois moules de formation : redoublement ABAB pour ce qui dure ou se répète (きらきら), 〜っと pour l'événement bref (はっと), 〜り pour un état accompli (ぐっすり、ぴったり).",
     "Quatre montages : + する (どきどきする), + です (おなかがぺこぺこです), adverbe nu devant le verbe (ぐっすり寝る), + の devant un nom (もちもちのパン).",
     "Chez le médecin la question est どんな痛みですか : ずきずき、がんがん、ちくちく、ひりひり ne sont pas des synonymes, ils orientent le diagnostic. Au restaurant, さくさく、もちもち、こってり、さっぱり sont le seul vocabulaire des textures.",

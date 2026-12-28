@@ -7,7 +7,7 @@ export const unit63: CourseUnit = {
   titleNative: "身體部位",
   chapter: 2,
   description:
-    "Nommer les parties du corps, décrire des douleurs et des sensations physiques. Apprendre les structures 用+partie du corps+verbe et 我的+partie du corps+adjectif, et découvrir la médecine traditionnelle chinoise et la culture du massage à Taïwan.",
+    "Nommer les parties du corps et dire où l'on a mal, avec 用+partie du corps+verbe et 我的+partie du corps+adjectif. Puis la médecine traditionnelle et les massages à Taïwan.",
   icon: "身",
 
   sections: [
@@ -18,7 +18,7 @@ export const unit63: CourseUnit = {
         {
           type: "text",
           content:
-            "Connaître les parties du corps est essentiel dans la vie quotidienne, que ce soit pour aller chez le médecin, décrire une douleur, ou simplement parler de soi. En chinois, beaucoup de mots du corps sont composés de deux caractères, souvent avec une logique descriptive. Par exemple, 眼睛 (yeux) combine 眼 (œil) et 睛 (pupille). Cette logique t'aidera à mémoriser le vocabulaire.",
+            "Les parties du corps servent à aller chez le médecin, à décrire une douleur ou simplement à parler de soi. En chinois, beaucoup de mots du corps sont composés de deux caractères, souvent avec une logique descriptive. Par exemple, 眼睛 (yeux) combine 眼 (œil) et 睛 (pupille). Cette logique t'aidera à mémoriser le vocabulaire.",
         },
         {
           type: "example",
@@ -40,7 +40,7 @@ export const unit63: CourseUnit = {
           type: "example",
           native: "手、腳、肚子",
           romanization: "shǒu, jiǎo, dùzi",
-          translation: "Main, pied/jambe, ventre",
+          translation: "Main, pied, ventre",
           content:
             "手 (shǒu) = main. 腳 (jiǎo) = pied, mais aussi jambe en usage courant à Taïwan. 肚子 (dùzi) = ventre. Les expressions courantes incluent : 手很冷 (les mains sont froides), 腳很痠 (les pieds sont endoloris), 肚子餓 (avoir faim, littéralement « ventre affamé »).",
         },
@@ -66,7 +66,7 @@ export const unit63: CourseUnit = {
         {
           type: "text",
           content:
-            "Deux structures grammaticales sont essentielles pour parler du corps. La première, 用+partie du corps+verbe, permet de décrire comment on utilise une partie du corps pour faire quelque chose. La deuxième, 我的+partie du corps+adjectif, sert à décrire des sensations physiques, des douleurs ou des états.",
+            "Deux structures servent à parler du corps. La première, 用+partie du corps+verbe, permet de décrire comment on utilise une partie du corps pour faire quelque chose. La deuxième, 我的+partie du corps+adjectif, sert à décrire des sensations physiques, des douleurs ou des états.",
         },
         {
           type: "example",
@@ -82,7 +82,7 @@ export const unit63: CourseUnit = {
           romanization: "yòng jiǎo tī qiú.",
           translation: "Frapper le ballon avec le pied.",
           content:
-            "Autre exemple avec 用 : 用腳 = avec le pied. 踢 (tī) = donner un coup de pied. Cette structure est très utile pour décrire les actions physiques. On peut aussi dire 用嘴巴吃飯 (manger avec la bouche) — évident en français, mais utile en chinois pour pratiquer la structure.",
+            "Autre exemple avec 用 : 用腳 = avec le pied. 踢 (tī) = donner un coup de pied. Cette structure est très utile pour décrire les actions physiques. On peut aussi dire 用嘴巴吃飯 (manger avec la bouche) : évident en français, mais utile en chinois pour pratiquer la structure.",
         },
         {
           type: "example",
@@ -98,7 +98,7 @@ export const unit63: CourseUnit = {
           romanization: "wǒ de yǎnjīng hěn lèi.",
           translation: "Mes yeux sont très fatigués.",
           content:
-            "On ne parle pas que de douleur — on peut aussi décrire d'autres sensations : 累 (lèi, fatigué), 痠 (suān, endolori/courbaturé), 癢 (yǎng, qui démange). 我的腳很痠 = mes pieds sont endoloris. 我的手很癢 = ma main me démange.",
+            "On ne parle pas que de douleur. On peut aussi décrire d'autres sensations : 累 (lèi, fatigué), 痠 (suān, endolori/courbaturé), 癢 (yǎng, qui démange). 我的腳很痠 = mes pieds sont endoloris. 我的手很癢 = ma main me démange.",
         },
         {
           type: "example",
@@ -106,17 +106,17 @@ export const unit63: CourseUnit = {
           romanization: "wǒ de yáchǐ tòng, wǒ yào qù kàn yīshēng.",
           translation: "J'ai mal aux dents, je dois aller voir le médecin.",
           content:
-            "看醫生 (kàn yīshēng) signifie littéralement « voir le médecin » — c'est l'expression standard pour aller chez le médecin. 看牙醫 (kàn yáyī) = aller chez le dentiste. À Taïwan, les soins médicaux sont très accessibles grâce au système de santé national (健保, jiànbǎo).",
+            "看醫生 (kàn yīshēng) signifie littéralement « voir le médecin » : c'est l'expression standard pour aller chez le médecin. 看牙醫 (kàn yáyī) = aller chez le dentiste. À Taïwan, les soins médicaux sont très accessibles grâce au système de santé national (健保, jiànbǎo).",
         },
         {
           type: "comparison",
           content:
-            "Comparons : 用手寫字 (action : écrire avec la main) vs 我的手很痛 (sensation : ma main a mal). La structure avec 用 décrit ce qu'on FAIT avec une partie du corps, tandis que la structure avec 我的...很... décrit ce qu'on RESSENT dans une partie du corps.",
+            "Comparons : 用手寫字 (action : écrire avec la main) vs 我的手很痛 (sensation : ma main a mal). La structure avec 用 décrit ce qu'on fait avec une partie du corps, tandis que la structure avec 我的...很... décrit ce qu'on ressent dans une partie du corps.",
         },
         {
           type: "tip",
           content:
-            "Chez le médecin à Taïwan, tu entendras souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Réponds simplement : 我的 + partie du corps + 痛/不舒服. Cette phrase peut littéralement te sauver la vie !",
+            "Chez le médecin à Taïwan, tu entendras souvent 你哪裡不舒服？ (nǐ nǎlǐ bù shūfú? = Où avez-vous mal ? / Qu'est-ce qui ne va pas ?). Réponds simplement : 我的 + partie du corps + 痛/不舒服.",
         },
       ],
     },
@@ -144,7 +144,7 @@ export const unit63: CourseUnit = {
           romanization: "wǒ qù ànmó, jiānbǎng hěn suān.",
           translation: "Je vais me faire masser, mes épaules sont endolories.",
           content:
-            "按摩 (ànmó) = massage. La culture du massage est omniprésente à Taïwan. On trouve des salons de massage partout : massages des pieds (腳底按摩, jiǎodǐ ànmó), massages du corps entier, et même des massages en plein air dans les marchés de nuit. Les massages des pieds sont une spécialité taïwanaise — douloureux mais efficaces !",
+            "按摩 (ànmó) = massage. On trouve des salons de massage partout à Taïwan : massages des pieds (腳底按摩, jiǎodǐ ànmó), massages du corps entier, et même des massages en plein air dans les marchés de nuit. Les massages des pieds sont une spécialité taïwanaise : douloureux mais efficaces.",
         },
         {
           type: "text",
@@ -154,7 +154,7 @@ export const unit63: CourseUnit = {
         {
           type: "tip",
           content:
-            "Si tu visites Taïwan, essaie un massage des pieds (腳底按摩). C'est une expérience incontournable ! Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux — les Taïwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace) ! Prépare-toi à crier un peu.",
+            "Si tu visites Taïwan, essaie un massage des pieds (腳底按摩). Le masseur appuie sur des points de pression sous les pieds qui correspondent à différents organes. C'est souvent douloureux : les Taïwanais disent 痛才有效 (tòng cái yǒu xiào, c'est quand ça fait mal que c'est efficace). Prépare-toi à crier un peu.",
         },
       ],
     },
@@ -227,10 +227,10 @@ export const unit63: CourseUnit = {
   },
 
   keyPoints: [
-    "用 + partie du corps + verbe pour décrire une action — 用手寫字 (écrire avec la main)",
-    "我的 + partie du corps + 痛/不舒服 pour exprimer une douleur — 我的頭很痛 (j'ai mal à la tête)",
-    "Chez le médecin : 哪裡不舒服？ (qu'est-ce qui ne va pas ?) — la question essentielle à comprendre",
-    "La médecine traditionnelle (中醫) et le massage (按摩) font partie intégrante de la culture taïwanaise",
+    "用 + partie du corps + verbe pour décrire une action : 用手寫字 (écrire avec la main).",
+    "我的 + partie du corps + 痛/不舒服 pour exprimer une douleur : 我的頭很痛 (j'ai mal à la tête).",
+    "Chez le médecin, la question à reconnaître : 哪裡不舒服？ (qu'est-ce qui ne va pas ?)",
+    "La médecine traditionnelle (中醫) et le massage (按摩) font partie de la culture taïwanaise.",
   ],
 
   vocabulary: [
@@ -322,7 +322,7 @@ export const unit63: CourseUnit = {
       term: "腳",
       romanization: "jiǎo",
       reading: "ㄐㄧㄠˇ",
-      french: "Pied / Jambe",
+      french: "Pied, jambe",
       english: "Foot / Leg",
       example: {
         sentence: "我的腳很痠。",
@@ -438,15 +438,15 @@ export const unit63: CourseUnit = {
       options: ["用", "有", "在", "把"],
       optionsHint: ["yòng", "yǒu", "zài", "bǎ"],
       optionsReading: ["ㄩㄥˋ", "ㄧㄡˇ", "ㄗㄞˋ", "ㄅㄚˇ"],
-      hint: "Quel mot signifie « utiliser / avec » pour un instrument ?",
+      hint: "Quel mot signifie « utiliser, avec » pour un instrument ?",
     },
     {
       id: "unit-63-ex3",
       type: "translate",
       question: "Que signifie 你哪裡不舒服？",
-      correctAnswer: "Où avez-vous mal ? / Qu'est-ce qui ne va pas ?",
+      correctAnswer: "Où avez-vous mal ? Qu'est-ce qui ne va pas ?",
       options: [
-        "Où avez-vous mal ? / Qu'est-ce qui ne va pas ?",
+        "Où avez-vous mal ? Qu'est-ce qui ne va pas ?",
         "Où habitez-vous ?",
         "Qu'est-ce que vous faites ?",
         "Comment vous appelez-vous ?",
@@ -485,7 +485,7 @@ export const unit63: CourseUnit = {
       options: ["痛", "累", "大", "好"],
       optionsHint: ["tòng", "lèi", "dà", "hǎo"],
       optionsReading: ["ㄊㄨㄥˋ", "ㄌㄟˋ", "ㄉㄚˋ", "ㄏㄠˇ"],
-      hint: "Quel adjectif signifie « douloureux / avoir mal » ?",
+      hint: "Quel adjectif signifie « douloureux, avoir mal » ?",
     },
     {
       id: "unit-63-ex7",
