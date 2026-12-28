@@ -53,6 +53,12 @@ That is what kept the Mandarin edition's public URLs intact through the merge �
 assets now live at the domain root (`/_next`, `/api`, `/audio`) rather than under
 `/taiwan`, which the nginx vhost has to forward.
 
+An address an edition does not have (`[...missing]`, or `notFound()` in a page) gets
+`src/app/[lang]/not-found.tsx`, with the edition's navigation. Call `notFound()` in
+`generateMetadata` as well, or the tab keeps the edition's name alone. Such pages are rendered
+once and kept in memory only (`isrFlushToDisk: false`): on disk, anyone could fill the server
+with made-up addresses. A page's `title` is its own name; the layout adds the edition's.
+
 ### Data Layer (static, no CMS)
 
 **Two corpora live side by side**: `src/data/zh/` (Mandarin, 88 units) and `src/data/ja/`
@@ -88,8 +94,9 @@ All data is statically imported TypeScript — no database for content. SQLite (
 ### Kana reading course (Japanese only)
 
 `/japon/kana` teaches the learner to read hiragana and katakana before the course path
-asks them to read anything: kana table, lesson-by-lesson introduction (mnemonic + audio,
-then a quiz), drills and reading practice with words made only of signs already taught.
+asks them to read anything: kana table, lesson-by-lesson introduction (a model to go over,
+mnemonic + audio, then a quiz), drills and reading practice with words made only of signs
+already taught.
 Everything is gated on `language.readingCourse` (`{ slug: "kana", label: "Kana" }` for
 Japanese, `null` for Mandarin) — the route, the "Kana" tab of the Apprendre pages, the home
 page's first step and the first row of the course path. Never test for Japanese directly.
@@ -101,7 +108,8 @@ page's first step and the first row of the course path. Never test for Japanese 
 - **Mastery** is a Leitner box per sign (0–5, mastered from `MASTERED_BOX` = 3), stored under
   `KEYS.kanaProgress` keyed by `Kana.id`, synced as `kana_progress` (merged per sign, the
   later `lastSeen` wins — never the higher box, since a miss drops a box to 0).
-- **Daily session** (`DailySession.tsx`, the page's default tab): `planDailySession()` in
+- **Daily session** (`DailySession.tsx`, the page's default tab; its state and its steps in
+  `useDailySession.ts`): `planDailySession()` in
   `src/lib/kana.ts` sizes a 15- or 30-minute session — due reviews first (a box's due date is
   `lastSeen` + `REVIEW_INTERVAL_DAYS[box]`: 0, 1, 2, 4, 7, 14 days, minus 4 h of slack), then
   the next lessons in learning order (up to 2 or 3, none past `BACKLOG_LIMIT` due signs),
@@ -111,6 +119,10 @@ page's first step and the first row of the course path. Never test for Japanese 
   synced as `kana_daily` (days unioned, max per field); `dailyStreak()` counts finished days
   ending today or yesterday. Finishing a session also calls `updateStreak()` and
   `addStudyTime()`.
+- **Shared pieces**: `src/components/signs/` holds what the kana and the kanji courses have in
+  common: the sign whose ink follows its mastery (`Ink.tsx`), the quiz, the drill, the marked
+  copy, the lesson rows. A sitting is a view of the page, named in the URL's hash
+  (`useHashView()`): Back leaves the sitting, not the page.
 - **Rōmaji** is wāpuro-style Hepburn without macrons (コーヒー "koohii"), and the converter in
   `src/lib/kana.ts` is the grader. `npm run validate` (ja) recomputes every sign's and word's
   rōmaji with it, checks the table counts (46 basic, 25 dakuten, 33 yōon per script), that
@@ -122,7 +134,7 @@ page's first step and the first row of the course path. Never test for Japanese 
 `/japon/kanji` follows the kana course and the course path. Gated on `language.kanjiCourse`
 (`{ slug: "kanji", label: "Kanji" }`, `null` for Mandarin): the route (`generateStaticParams`
 only for editions that have it), the "Kanji" tab right after Kana, and the kana page's
-"Passe aux kanji" card once 75 % of the hiragana are mastered.
+"Passe aux kanji" row, from 75 % of the hiragana mastered until a first kanji is answered.
 
 - **Types** `src/types/kanji.ts`, **data** `src/data/ja/kanji.ts` (one entry per kanji the
   vocabulary writes: French meanings, on'yomi in katakana, kun'yomi in hiragana with okurigana
@@ -150,7 +162,7 @@ hiragana (`HIRAGANA_READY`), in an edition with a `readingCourse`, unless
 `settings.weanRomanization === false`. Client code reads it through `useDisplayMode()`.
 Furigana is gated on `usesFurigana(language)` (`kanjiCourse !== null`); `cardSegments()`
 falls back to an okurigana split for old cards without `segments`. The settings live in the
-"Réglages" card of `/progress`.
+"Réglages" tab of `/progress`.
 
 In an edition with a reading course, typed answers (no options, not reorder) go through
 `matchesTypedAnswer()` in `src/lib/kana.ts`: width and punctuation are folded, and a kana-only
