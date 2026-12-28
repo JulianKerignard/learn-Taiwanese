@@ -277,8 +277,11 @@ function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
           ) : (
             <>
               <button type="button" autoFocus onClick={() => goTo(firstEmpty)} className="btn-primary max-md:px-2">
-                Répondre à la <span className="max-md:hidden">question </span>
-                {firstEmpty + 1}
+                {/* One child: the button puts a gap between its children. */}
+                <span>
+                  Répondre à la <span className="max-md:hidden">question </span>
+                  {firstEmpty + 1}
+                </span>
               </button>
               <button type="button" onClick={handleSubmit} className="btn-secondary max-md:px-2">
                 Rendre ainsi

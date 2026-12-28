@@ -225,7 +225,7 @@ function Cell({
     <div
       className={cn(
         "relative my-0.5 flex rounded-md py-1.5 transition-colors md:my-1 md:py-2",
-        side === "left" ? "flex-col justify-center gap-0.5 pr-5 pl-2 max-md:-ml-2 md:flex-row md:items-center md:justify-start md:gap-4" : "items-center pr-2 pl-5",
+        side === "left" ? "-ml-2 flex-col justify-center gap-0.5 pr-5 pl-2 md:flex-row md:items-center md:justify-start md:gap-4" : "items-center pr-2 pl-5",
         LOOK[state]
       )}
       style={linkCell(side, row)}

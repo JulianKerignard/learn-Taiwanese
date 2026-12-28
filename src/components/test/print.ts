@@ -27,7 +27,7 @@ export function print({ type, question, hint }: Exercise): Printed {
     case "listen":
       // In French, the hint is the question; in pinyin, it spells out what is heard.
       return hint && /^\p{Lu}/u.test(hint)
-        ? { ask: hint }
+        ? { ask: inOnePiece(hint) }
         : { ask: "Écoute, puis choisis la bonne réponse.", routine: true, hint };
     case "translate":
       return { ask: "Choisis la bonne traduction.", routine: true, passage: question, hint };
@@ -38,8 +38,11 @@ export function print({ type, question, hint }: Exercise): Printed {
   const dash = question.lastIndexOf("\n— ");
   const [text, ask] = dash > 0 ? [question.slice(0, dash), question.slice(dash + 3)] : question.split("\n\n");
   if (!ask) return { ask: "Complète la phrase.", routine: true, passage: unquote(text), hint };
-  return { ask, passage: underline(unquote(text), ask), hint };
+  return { ask: inOnePiece(ask), passage: underline(unquote(text), ask), hint };
 }
+
+/** "va-t-il": a word joiner after each hyphen, where a line could otherwise break. */
+const inOnePiece = (ask: string) => ask.replace(/-(?=(?:t-)?(?:je|tu|ils?|elles?|on|nous|vous|ce)\b)/g, "-\u2060");
 
 /** Quotes around the whole passage: the paper already sets it apart. */
 const unquote = (text: string) => (/^「[^「」]*」$/.test(text) ? text.slice(1, -1) : text);

@@ -52,7 +52,9 @@ export default function Passage({
           ? "text-lg leading-[1.8]"
           : length > 60
             ? "text-lg leading-[1.9] md:text-xl md:leading-loose"
-            : "text-2xl leading-[1.8] md:text-[2.125rem]"
+            : length > 16
+              ? "text-xl leading-[1.8] md:text-[2.125rem]"
+              : "text-2xl leading-[1.8] md:text-[2.125rem]"
       )}
     >
       {passage.split(/(<[^>]+>|___)/).map((part, i) =>
