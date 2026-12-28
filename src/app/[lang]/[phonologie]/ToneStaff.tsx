@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Fragment, type CSSProperties } from "react";
 import { cn } from "@/lib/cn";
 
 /* Tones drawn on the five levels of the textbooks, 5 the top of the voice and 1
@@ -98,7 +98,8 @@ export default function ToneStaff({
                 <path
                   d={contour(said, w, !written && i < tones.length - 1)}
                   pathLength={1}
-                  className={cn(fresh && "drawn [animation-duration:500ms] [stroke-dasharray:1_2]!", fresh && i > 0 && "motion-safe:[animation-delay:500ms]")}
+                  className={cn(fresh && "drawn [animation-duration:400ms] [stroke-dasharray:1_2]! motion-safe:[animation-delay:var(--at)]")}
+                  style={fresh ? ({ "--at": `${i * 400}ms` } as CSSProperties) : undefined}
                 />
               </Fragment>
             )}

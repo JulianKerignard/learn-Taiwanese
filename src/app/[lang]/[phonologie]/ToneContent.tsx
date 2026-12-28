@@ -50,6 +50,11 @@ export default function ToneContent({
   const [started, setStarted] = useState(false);
   const pair = tonePairs.find((p) => hash?.startsWith(p.id));
 
+  function showPairs() {
+    setView("pairs");
+    document.getElementById("tab-pairs")?.focus();
+  }
+
   function practise(id: string) {
     setStarted(true);
     open(id);
@@ -89,7 +94,7 @@ export default function ToneContent({
   return (
     <>
       <PageHead lang={lang} title="Les tons" sign="phonology">
-        <p>« ma » veut dire mère, chanvre, cheval ou gronder : seule la mélodie change.</p>
+        <p className="text-balance">« ma » veut dire mère, chanvre, cheval ou gronder : seule la mélodie change.</p>
         <button type="button" onClick={() => practise(SITTING)} className="btn-primary mt-5">
           S’exercer sur {SITTING_LENGTH} mots
         </button>
@@ -97,7 +102,7 @@ export default function ToneContent({
       <div className="page">
         <Tabs items={VIEWS} value={view} onChange={setView} label="Les tons" />
         <div role="tabpanel" id={`panel-${view}`} aria-labelledby={`tab-${view}`} className="mt-8 md:mt-10">
-          {view === "tones" && <ToneScore />}
+          {view === "tones" && <ToneScore pairs={tonePairs.length} onPairs={showPairs} />}
           {view === "pairs" && <TonePairs pairs={tonePairs} progress={progress} onOpen={open} />}
           {view === "sandhi" && <ToneSandhi rules={sandhiRules} />}
         </div>

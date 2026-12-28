@@ -6,7 +6,7 @@ import { Choice, Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
 import Question from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
-import type { TonePair } from "@/data/zh/tone-pairs";
+import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
@@ -17,6 +17,8 @@ import { isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion }
 
 /** Slower than elsewhere: it is the melody that has to be followed. */
 const RATE = 0.7;
+
+const sung = (pair: TonePair, word: TonePairWord) => ({ text: word.native, reading: word.reading, tones: pairTones(pair) });
 
 /** Ten words, by ear or from their melody. Each answer is saved as it is given. */
 export default function ToneSitting({
@@ -167,7 +169,7 @@ function Ask({
             </p>
           )}
         </div>
-        <SungWord word={word} pair={pair} blankMelody={byEar && !answer} blankWord={!answer} fresh={byEar} />
+        <SungWord {...sung(pair, word)} blankMelody={byEar && !answer} blankWord={!answer} fresh={byEar} />
       </div>
     </Question>
   );
@@ -178,7 +180,7 @@ function Missed({ answer: { question, picked }, pairs }: { answer: Answer<ToneQu
   const chosen = pairs.find((p) => p.id === picked);
   return (
     <li className="flex items-center gap-4 py-4">
-      <SungWord word={word} pair={pair} className="w-28 shrink-0 md:w-32" />
+      <SungWord {...sung(pair, word)} className="w-28 shrink-0 md:w-32" />
       <div className="min-w-0 flex-1">
         <p className="text-lg font-bold">{word.romanization}</p>
         <p>{word.french}</p>
