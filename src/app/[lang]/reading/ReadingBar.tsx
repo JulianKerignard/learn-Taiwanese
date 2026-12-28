@@ -26,7 +26,7 @@ export default function ReadingBar({
   explaining: boolean;
   playing: boolean;
   failed: boolean;
-  /** What stands above the characters: "Furigana", "Pinyin". */
+  /** What stands around the characters: "pinyin", "zhuyin". */
   readings: string;
   showReadings: boolean;
   onListen: () => void;
@@ -55,7 +55,7 @@ export default function ReadingBar({
           ) : (
             <Speaker className="size-6" />
           )}
-          {playing ? "Arrêter" : explaining ? "La phrase" : <span>Écouter<span className="max-[359px]:sr-only"> le texte</span></span>}
+          {playing ? "Arrêter" : explaining ? "La phrase" : <span>Écouter<span className="max-md:sr-only"> le texte</span></span>}
         </button>
         <button
           type="button"
@@ -66,7 +66,7 @@ export default function ReadingBar({
         >
           {/* On and off as in the book: a square filled in, or not. */}
           <span className={cn("size-3.5 border-[1.5px] border-spot", showReadings && "bg-spot")} />
-          {readings}
+          <span className="first-letter:uppercase">{readings}</span>
         </button>
         {sentence !== null && (
           <p className="ml-auto text-sm whitespace-nowrap text-soft tabular-nums max-[359px]:sr-only">

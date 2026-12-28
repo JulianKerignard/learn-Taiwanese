@@ -1,5 +1,5 @@
-// Extracts the fields /dictionary displays — character, readings, translations,
-// HSK level, example, and where each word comes from — into src/data/dictionary.ts.
+// Extracts the fields /dictionary displays — word, readings, translation, level,
+// example, and where it comes from — into src/data/<lang>/dictionary.ts.
 //
 // /dictionary is a client component: importing @/data/course there shipped every
 // section, dialogue and exercise of the 88 units to the browser. This generated
@@ -24,6 +24,7 @@ const { allUnits, chapters, levels, getLevelForUnit } = await import(`${DIR}/cou
 const { lessons } = await import(`${DIR}/lessons.ts`);
 const { gradedTexts } = await import(`${DIR}/readings.ts`);
 const { cardSegments } = await import("../src/lib/display.ts");
+const { isKana, isKanji } = await import("../src/lib/japanese.ts");
 
 export const OUTPUT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -48,59 +49,67 @@ function neededSegments({ term, reading, segments }) {
 /** From the easiest: the levels are declared in that order, while the JLPT numbers them backwards. */
 const rank = (level) => levels.findIndex((l) => l.level === level);
 
+/** What a translation is about: "Le plus (superlatif) ; numéro un" gives plus, superlatif and numéro. */
+const LINKING = new Set("le la les l un une des du de d à au aux en et ou se s être".split(" "));
+const subjects = (french) => (french.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []).filter((word) => !LINKING.has(word));
+
 /**
- * One entry per character, course units first, then lessons, then readings —
- * the order decides which reading, translation and example win, and which
- * words carry an HSK level.
+ * The first units write in kana words that later ones write in kanji: がっこう,
+ * then 学校. The same reading and a subject in common make one word, filed
+ * under its kanji. はし (les baguettes) and 橋 (le pont) stay two.
+ */
+function kanjiForms(items) {
+  const written = items.filter(({ term }) => [...term].some(isKanji));
+  return new Map(
+    items
+      .filter(({ term }) => [...term].every(isKana))
+      .map(({ term, french }) => [
+        term,
+        written.find((other) => other.reading === term && subjects(other.french).some((word) => subjects(french).includes(word))),
+      ])
+      .filter(([, kanji]) => kanji)
+  );
+}
+
+/**
+ * One entry per word, course units first, then lessons, then readings — the
+ * order decides which reading, translation and example win, and which words
+ * carry a level.
  */
 export function collectDictionary() {
-  const entries = new Map();
-
-  const add = (item, source, level) => {
-    const existing = entries.get(item.term);
-
-    if (!existing) {
-      entries.set(item.term, {
-        term: item.term,
-        romanization: item.romanization,
-        reading: item.reading ?? "",
-        french: item.french,
-        english: item.english ?? "",
-        level,
-        example: item.example,
-        segments: neededSegments(item),
-        sources: [source],
-      });
-      return;
-    }
-
-    if (!existing.sources.some((s) => s.kind === source.kind && s.label === source.label)) {
-      existing.sources.push(source);
-    }
-    // A word taught in several units belongs to the easiest level that teaches it.
-    if (level !== undefined && (existing.level === undefined || rank(level) < rank(existing.level))) {
-      existing.level = level;
-    }
-  };
-
   // The number shown everywhere else is the position in the path, not the
   // authoring order (see unitPosition() in src/data/meta.ts).
   const order = chapters.flatMap((chapter) => chapter.unitIds);
+  const from = (vocabulary, kind, label, level) => vocabulary.map((item) => ({ item, source: { kind, label }, level }));
+  const taught = [
+    ...allUnits.flatMap((unit) => from(unit.vocabulary, "course", `Unité ${order.indexOf(unit.id) + 1}`, getLevelForUnit(unit)?.level)),
+    ...lessons.flatMap((lesson) => from(lesson.vocabulary, "lesson", lesson.title)),
+    ...gradedTexts.flatMap((text) => from(text.vocabulary, "reading", `Lecture: ${text.titleFr}`)),
+  ];
 
-  for (const unit of allUnits) {
-    const level = getLevelForUnit(unit)?.level;
-    const source = { kind: "course", label: `Unité ${order.indexOf(unit.id) + 1}` };
-    for (const item of unit.vocabulary) add(item, source, level);
-  }
+  const kanjiForm = kanjiForms(taught.map(({ item }) => item));
+  const entries = new Map();
+  for (const { item, source, level } of taught) {
+    const word = kanjiForm.get(item.term) ?? item;
+    if (!entries.has(word.term)) {
+      entries.set(word.term, {
+        term: word.term,
+        romanization: word.romanization,
+        reading: word.reading ?? "",
+        french: word.french,
+        level,
+        example: word.example,
+        segments: neededSegments(word),
+        sources: [],
+      });
+    }
 
-  for (const lesson of lessons) {
-    const source = { kind: "lesson", label: lesson.title };
-    for (const item of lesson.vocabulary) add(item, source, undefined);
-  }
-
-  for (const reading of gradedTexts) {
-    const source = { kind: "reading", label: `Lecture: ${reading.titleFr}` };
-    for (const item of reading.vocabulary) add(item, source, undefined);
+    const entry = entries.get(word.term);
+    if (word !== item) entry.kanaForm = item.term;
+    entry.example ??= item.example;
+    if (!entry.sources.some((s) => s.kind === source.kind && s.label === source.label)) entry.sources.push(source);
+    // A word taught in several units belongs to the easiest level that teaches it.
+    if (level !== undefined && (entry.level === undefined || rank(level) < rank(entry.level))) entry.level = level;
   }
 
   return [...entries.values()].sort((a, b) => PINYIN_COLLATOR.compare(a.romanization, b.romanization));
@@ -118,7 +127,6 @@ function renderEntry(entry) {
     `romanization: ${quote(entry.romanization)}`,
     `reading: ${quote(entry.reading)}`,
     `french: ${quote(entry.french)}`,
-    `english: ${quote(entry.english)}`,
   ];
 
   if (entry.level !== undefined) fields.push(`level: ${entry.level}`);
@@ -130,6 +138,7 @@ function renderEntry(entry) {
     );
   }
   if (entry.segments) fields.push(`segments: ${JSON.stringify(entry.segments)}`);
+  if (entry.kanaForm) fields.push(`kanaForm: ${quote(entry.kanaForm)}`);
   fields.push(`sources: [${entry.sources.map(renderSource).join(", ")}]`);
 
   return `  { ${fields.join(", ")} },`;
@@ -166,17 +175,18 @@ export interface DictionaryEntry {
   romanization: string;
   reading: string;
   french: string;
-  english: string;
-  /** Earliest HSK level that teaches the word; absent outside the course path. */
+  /** Easiest level that teaches the word; absent outside the course path. */
   level?: number;
   example?: { sentence: string; romanization: string; translation: string };
   /** Furigana split, only where the reading alone does not give it. */
   segments?: Segment[];
+  /** The kana the first units write this word in: a card may carry that form. */
+  kanaForm?: string;
   sources: DictionarySource[];
 }
 
 /**
- * ${entries.length} unique characters, sorted by pinyin — the page's default order.
+ * ${entries.length} words, sorted by transcription.
  * ${counts.course} come from the course, ${counts.lesson} from the lessons, ${counts.reading} from the readings.
  */
 export const dictionaryEntries: DictionaryEntry[] = [

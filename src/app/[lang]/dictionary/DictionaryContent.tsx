@@ -30,7 +30,7 @@ import {
 
 // Everything this component knows about the corpus arrives as props. It is a
 // client component: importing @/data/<lang>/dictionary here would ship *both*
-// dictionaries (304 kB + 212 kB) to the browser. The server page resolves the
+// dictionaries to the browser, some 270 kB each. The server page resolves the
 // edition's entries and passes them down — see ./page.tsx.
 
 /** Both dictionaries hold hundreds of entries; rendering them all blows up the HTML. */
@@ -73,11 +73,12 @@ export default function DictionaryContent({
   const [opened, setOpened] = useState<string | null>(null);
   const [limit, setLimit] = useState(PAGE_SIZE);
   const field = useRef<HTMLInputElement>(null);
+  const bar = useRef<HTMLDivElement>(null);
   const page = useRef<HTMLDivElement>(null);
   const displayMode = useDisplayMode();
   const [inCards, setInCards] = useStoredState(() => new Set(getCards().map((card) => card.front)), NO_CARDS);
 
-  const index = useMemo(() => indexEntries(entries, language), [entries, language]);
+  const index = useMemo(() => indexEntries(entries), [entries]);
   const sorted = useMemo(
     () =>
       sortEntries(
@@ -122,20 +123,40 @@ export default function DictionaryContent({
     if (window.matchMedia("(pointer: fine)").matches) field.current?.focus({ preventScroll: true });
   }, []);
 
+  /** How far the first word is from the bar, once this one is stuck to the top: under 0, it is behind it. */
+  function distanceToList() {
+    if (!bar.current || !page.current) return 0;
+    const stuckAt = parseFloat(getComputedStyle(bar.current).top) + bar.current.offsetHeight;
+    return page.current.getBoundingClientRect().top - stuckAt;
+  }
+
+  /** The keyboard takes half of a phone: the field goes up to the top, and what it finds follows. */
+  function makeRoom() {
+    if (window.matchMedia("(pointer: coarse)").matches) window.scrollBy(0, Math.max(0, distanceToList()));
+  }
+
+  /** Whatever the list holds next, it is read from its first word. */
+  const toFirstWord = () => window.scrollBy(0, Math.min(0, distanceToList()));
+
+  function search(value: string) {
+    setQuery(value);
+    toFirstWord();
+  }
+
   function clear() {
-    setQuery("");
+    search("");
     field.current?.focus();
   }
 
   function openSection(id: string) {
     setTab(id);
-    // Back up to the first word, under the index that stays on screen.
-    const top = page.current?.getBoundingClientRect().top ?? 0;
-    if (top < 0) page.current?.scrollIntoView();
+    toFirstWord();
   }
 
+  const hasCard = ({ term, kanaForm }: DictionaryEntry) => inCards.has(term) || (kanaForm !== undefined && inCards.has(kanaForm));
+
   function add(entry: DictionaryEntry) {
-    if (inCards.has(entry.term)) return;
+    if (hasCard(entry)) return;
     saveCard(entry);
     setInCards((prev) => new Set(prev).add(entry.term));
   }
@@ -165,43 +186,44 @@ export default function DictionaryContent({
   const initials = new Set(section?.entries.map((entry) => initialOf(entry, order)));
 
   return (
-    <div onKeyDown={onKeyDown}>
-      {/* A whole number of squares, the last line being the search field. */}
-      <div className="[&_.sheet-in]:min-h-[calc(var(--cell)*3)] lg:[&_.sheet-in]:min-h-[calc(var(--cell)*2)]">
-        <PageHead lang={lang} title="Dictionnaire" sign="dictionary" tabs={null}>
+    // Scroll anchoring would hold the list still when the index over it goes, and let the bar come down.
+    <div onKeyDown={onKeyDown} className="[overflow-anchor:none]">
+      <PageHead lang={lang} title="Dictionnaire" sign="dictionary" tabs={null} />
+
+      <div ref={bar} className="sheet sticky top-0 z-20 lg:top-14">
+        <div className="sheet-in lg:flex lg:items-end lg:justify-between">
           <SearchField
             value={query}
-            onChange={setQuery}
+            onChange={search}
             onClear={clear}
+            onFocus={makeRoom}
             placeholder={`${example.french.toLowerCase()}, ${example.romanization}, ${example.term}`}
             field={field}
           />
-        </PageHead>
+          {section && (
+            <Tabs
+              variant="head"
+              label="Index"
+              items={sections.map(({ id, label }) => ({
+                id,
+                label: (
+                  <span className={cn(order === "reading" && "chinese text-xl leading-none")} lang={order === "reading" ? contentLang : undefined}>
+                    {label}
+                  </span>
+                ),
+              }))}
+              value={section.id}
+              onChange={openSection}
+              className="max-md:px-1 lg:mx-0 lg:w-auto [&>button]:justify-center [&>button]:px-0 max-md:[&>button]:min-w-0 max-md:[&>button]:flex-1 max-md:[&>button]:text-sm max-[380px]:[&>button]:text-xs md:[&>button]:w-13"
+            />
+          )}
+        </div>
       </div>
 
-      {section && (
-        <div className="sheet sticky top-0 z-20 pt-2 lg:top-14">
-          <Tabs
-            variant="head"
-            label="Index"
-            items={sections.map(({ id, label }) => ({
-              id,
-              label: (
-                <span className={cn(order === "reading" && "chinese text-xl leading-none")} lang={order === "reading" ? contentLang : undefined}>
-                  {label}
-                </span>
-              ),
-            }))}
-            value={section.id}
-            onChange={openSection}
-            className="max-md:px-1 [&>button]:justify-center [&>button]:px-0 max-md:[&>button]:min-w-0 max-md:[&>button]:flex-1 max-md:[&>button]:text-sm md:[&>button]:w-(--cell)"
-          />
-        </div>
-      )}
-
+      {/* As tall as the window at least: a list that gets shorter while a word is typed must not bring the field down. */}
       <div
         ref={page}
-        className="page scroll-mt-12 pt-6 md:pt-8 lg:scroll-mt-26"
+        className="page min-h-lvh pt-5 md:pt-8"
         {...(section && { id: `panel-${section.id}`, role: "tabpanel", "aria-labelledby": `tab-${section.id}` })}
       >
         <p className="mb-4 text-soft md:mb-6">
@@ -220,13 +242,20 @@ export default function DictionaryContent({
                   ...levels.map((item) => ({ value: String(item), label: `Niveau ${levelName(language, item)}` })),
                 ]}
               />
-              , <Pick label="Provenance" value={source} onChange={setSource} options={PLACES} />, par ordre de{" "}
-              <Pick
-                label="Ordre"
-                value={order}
-                onChange={setOrder}
-                options={orders.map((item) => ({ value: item, label: orderLabels[item] }))}
-              />
+              , <Pick label="Provenance" value={source} onChange={setSource} options={PLACES} />
+              {searching ? (
+                found.length > 1 && ", les plus proches d’abord"
+              ) : (
+                <>
+                  , par ordre de{" "}
+                  <Pick
+                    label="Ordre"
+                    value={order}
+                    onChange={setOrder}
+                    options={orders.map((item) => ({ value: item, label: orderLabels[item] }))}
+                  />
+                </>
+              )}
             </>
           )}
         </p>
@@ -270,7 +299,7 @@ export default function DictionaryContent({
                   className={cn(
                     SKIP_OFFSCREEN,
                     // The tint runs past the text on both sides, the rule does not.
-                    "flex w-full cursor-pointer items-baseline gap-3 border-b border-rule py-2.5 text-left [--offscreen-size:4.6rem] hover:bg-wash hover:shadow-[-0.75rem_0_var(--wash),0.75rem_0_var(--wash)] md:col-start-1",
+                    "flex w-full scroll-mt-36 cursor-pointer items-baseline gap-3 border-b border-rule py-2.5 text-left [--offscreen-size:4.6rem] hover:bg-wash hover:shadow-[-0.75rem_0_var(--wash),0.75rem_0_var(--wash)] md:col-start-1",
                     isOpen && "max-md:border-0 max-md:bg-transparent max-md:shadow-none",
                     entry.term === current && "md:bg-wash md:shadow-[-0.75rem_0_var(--wash),0.75rem_0_var(--wash)]"
                   )}
@@ -301,8 +330,8 @@ export default function DictionaryContent({
                 </button>
                 {entry.term === current && (
                   <div className={cn("md:col-start-2 md:row-[1/-1]", isOpen ? "max-md:border-b max-md:border-rule max-md:pb-8" : "max-md:hidden")}>
-                    <div className="md:sticky md:top-20 lg:top-34">
-                      <Entry entry={entry} language={language} links={links} inCards={inCards.has(entry.term)} onAdd={() => add(entry)} />
+                    <div className="md:sticky md:top-36 lg:top-38">
+                      <Entry entry={entry} language={language} links={links} inCards={hasCard(entry)} onAdd={() => add(entry)} />
                     </div>
                   </div>
                 )}
@@ -335,7 +364,7 @@ function saveCard({ term, french, romanization, reading, segments }: DictionaryE
   );
 }
 
-/** A word of the sentence that can be changed: the browser's own list, under underlined text. */
+/** A word of the sentence that can be changed: the browser's own list, under the text and its arrow. */
 function Pick<T extends string>({
   label,
   value,
@@ -348,8 +377,11 @@ function Pick<T extends string>({
   options: { value: T; label: string }[];
 }) {
   return (
-    <span className="link relative inline-block rounded-sm has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-spot">
+    <span className="relative inline-flex items-center gap-1 rounded-sm font-semibold whitespace-nowrap text-spot hover:text-spot-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-spot">
       <span aria-hidden="true">{options.find((option) => option.value === value)?.label}</span>
+      <svg viewBox="4 7 16 10" className="mt-0.5 h-1.5" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="m6 9 6 6 6-6" />
+      </svg>
       <select
         aria-label={label}
         value={value}

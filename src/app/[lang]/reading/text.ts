@@ -1,5 +1,7 @@
-import { hasKanji } from "@/lib/japanese";
+import { hasKanji, splitMora } from "@/lib/japanese";
 import { pinyinSyllables } from "@/lib/pinyin";
+import { romajiPieces } from "@/lib/romaji";
+import { zhuyinSyllables } from "@/lib/zhuyin";
 import type { Segment } from "@/types";
 
 /**
@@ -15,6 +17,9 @@ export interface GradedText {
   vocabulary: ReadingWord[];
   culturalNote?: string;
 }
+
+/** "Niveau" is the HSK's or the JLPT's. A text is one of these. */
+export const DIFFICULTY = { 1: "Facile", 2: "Moyen", 3: "Difficile" } as const;
 
 export interface ReadingSentence {
   native: string;
@@ -38,6 +43,9 @@ export interface Block {
   before: string;
   text: string;
   after: string;
+  /** Pinyin or rōmaji. */
+  romanization?: string;
+  /** Zhuyin, or the furigana of a kanji. */
   reading?: string;
 }
 
@@ -50,22 +58,31 @@ export interface Run {
 const CLOSING = /[、。，！？；：」』）…・]/;
 const OPENING = /[「『（]/;
 
-function blocksOf({ native, romanization, segments }: ReadingSentence): Block[] {
-  const syllables = segments ? [] : (pinyinSyllables(native, romanization) ?? []);
-  let next = 0;
-  const pieces = (segments ?? [{ text: native }]).flatMap((piece): Segment[] =>
-    piece.reading
-      ? [piece]
-      : [...piece.text].map((text) => ({ text, reading: hasKanji(text) ? syllables[next++] : undefined }))
-  );
+type Piece = Pick<Block, "text" | "romanization" | "reading">;
+
+function hanPieces({ native, romanization }: ReadingSentence): Piece[] {
+  const pinyin = pinyinSyllables(native, romanization) ?? [];
+  const zhuyin = zhuyinSyllables(native, romanization) ?? [];
+  let next = -1;
+  return [...native].map((text) => (hasKanji(text) ? { text, romanization: pinyin[++next], reading: zhuyin[next] } : { text }));
+}
+
+function kanaPieces({ native, romanization, segments = [{ text: native }] }: ReadingSentence): Piece[] {
+  // しゃ is one sound, over two squares.
+  const pieces = segments.flatMap((piece): Segment[] => (piece.reading ? [piece] : splitMora(piece.text).map((text) => ({ text }))));
+  const romaji = romajiPieces(pieces.map(({ text, reading }) => reading ?? text), romanization);
+  return pieces.map((piece, i) => ({ ...piece, romanization: romaji?.[i] }));
+}
+
+function blocksOf(pieces: Piece[]): Block[] {
   const blocks: Block[] = [];
   let before = "";
-  for (const { text, reading } of pieces) {
+  for (const piece of pieces) {
     const last = blocks.at(-1);
-    if (OPENING.test(text)) before += text;
-    else if (last && !before && CLOSING.test(text)) last.after += text;
+    if (OPENING.test(piece.text)) before += piece.text;
+    else if (last && !before && CLOSING.test(piece.text)) last.after += piece.text;
     else {
-      blocks.push({ before, text, reading, after: "" });
+      blocks.push({ before, after: "", ...piece });
       before = "";
     }
   }
@@ -96,10 +113,10 @@ function wordAt(text: string, vocabulary: ReadingWord[]): { word: ReadingWord; l
   return found;
 }
 
-/** A sentence cut where a learner may ask what something means. */
-export function runsOf(sentence: ReadingSentence, vocabulary: ReadingWord[]): Run[] {
+/** A sentence cut where a learner may ask what something means. `furigana`: its kanji are read in kana, not each by one syllable. */
+export function runsOf(sentence: ReadingSentence, vocabulary: ReadingWord[], furigana: boolean): Run[] {
   const runs: Run[] = [];
-  const blocks = blocksOf(sentence);
+  const blocks = blocksOf(furigana ? kanaPieces(sentence) : hanPieces(sentence));
   let text = blocks.map((block) => block.text).join("");
   /** Characters of the current word still to be taken. */
   let left = 0;
@@ -118,6 +135,9 @@ export function runsOf(sentence: ReadingSentence, vocabulary: ReadingWord[]): Ru
   }
   return runs;
 }
+
+/** The words of a text this learner has yet to put in their cards. */
+export const newWords = ({ vocabulary }: GradedText, known: Set<string>) => vocabulary.filter(({ isNew, term }) => isNew && !known.has(term));
 
 /** One character for each text: the first of its title that no other title has. 一 alone would pass for a dash. */
 export function glyphOf(text: GradedText, texts: GradedText[]): string {

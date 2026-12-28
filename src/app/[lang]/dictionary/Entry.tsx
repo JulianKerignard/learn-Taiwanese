@@ -31,7 +31,7 @@ export default function Entry({
   onAdd: () => void;
 }) {
   const { contentLang } = language;
-  const { term, reading, romanization, french, english, level, example, sources } = entry;
+  const { term, reading, romanization, french, level, example, sources } = entry;
   const furigana = usesFurigana(language);
   const segments = furigana ? cardSegments({ front: term, reading, segments: entry.segments }) : null;
   return (
@@ -54,11 +54,6 @@ export default function Entry({
         <p className="mt-1 text-2xl leading-tight font-bold first-letter:uppercase">
           <Mixed>{french}</Mixed>
         </p>
-        {english && (
-          <p className="mt-1 text-soft first-letter:uppercase" lang="en">
-            {english}
-          </p>
-        )}
       </div>
 
       {/* Kept as a button once pressed: it holds the focus. */}

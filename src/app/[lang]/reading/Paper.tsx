@@ -1,8 +1,10 @@
-import type { KeyboardEvent, ReactNode } from "react";
+import type { CSSProperties, KeyboardEvent, ReactNode } from "react";
+import { SideReading } from "@/components/Squares";
 import { cn } from "@/lib/cn";
 import type { LanguageConfig } from "@/lib/language";
-import type { Block, GradedText, ReadingWord, Run } from "./text";
 import styles from "./paper.module.css";
+import type { Block, GradedText, ReadingWord, Run } from "./text";
+import type { Annotation } from "./useAnnotation";
 
 /** What the reader asked about: a sentence, or one word of it. */
 export interface Selection {
@@ -23,6 +25,7 @@ export default function Paper({
   text,
   lines,
   known,
+  annotation,
   showReadings,
   selection,
   heard,
@@ -35,6 +38,7 @@ export default function Paper({
   lines: Run[][];
   /** Words that are not new to this learner any more. */
   known: Set<string>;
+  annotation: Annotation;
   showReadings: boolean;
   selection: Selection | null;
   /** The sentence being read aloud. */
@@ -53,7 +57,12 @@ export default function Paper({
 
   return (
     <div className={styles.fit}>
-      <div className={styles.paper} data-readings={showReadings || undefined}>
+      <div
+        className={styles.paper}
+        data-readings={showReadings || undefined}
+        data-side={annotation.side || undefined}
+        style={{ "--rows": annotation.above.length } as CSSProperties}
+      >
         <h2
           ref={focusOnMount}
           tabIndex={-1}
@@ -99,11 +108,11 @@ export default function Paper({
                         className={cn(styles.word, word.isNew && !known.has(word.term) && "text-spot")}
                       >
                         {blocks.map((block, k) => (
-                          <Characters key={k} block={block} printed={!text.sentences[i].segments} gloss={k === 0 ? word.french : undefined} />
+                          <Characters key={k} block={block} annotation={annotation} gloss={k === 0 ? word.french : undefined} />
                         ))}
                       </span>
                     ) : (
-                      blocks.map((block, k) => <Characters key={`${j}-${k}`} block={block} printed={!text.sentences[i].segments} />)
+                      blocks.map((block, k) => <Characters key={`${j}-${k}`} block={block} annotation={annotation} />)
                     )
                   )}
                 </span>
@@ -117,49 +126,61 @@ export default function Paper({
   );
 }
 
-/** A block, its reading above it. */
+/** Not by hand: Latin letters. */
+const PRINTED = "font-sans font-normal [-webkit-text-stroke-width:0]";
+
+/** A block, its readings around it. */
 function Characters({
   block,
-  printed,
+  annotation,
   gloss,
 }: {
   block: Block;
-  /** Pinyin, not kana. */
-  printed?: boolean;
+  annotation?: Annotation;
   /** What the word means, on its first block. */
   gloss?: string;
 }) {
-  const { before, text, after, reading } = block;
+  const { before, text, after } = block;
   return (
     <span className={styles.block}>
-      {reading && (
-        <span
-          className={cn(styles.reading, "text-soft", printed && "font-sans font-normal [-webkit-text-stroke-width:0]")}
-          style={{ left: `calc(var(--cell) * ${before.length})`, width: `calc(var(--cell) * ${text.length})` }}
-        >
-          {reading}
-        </span>
+      {annotation?.above.map(
+        (reading, row) =>
+          block[reading] && (
+            <span
+              key={reading}
+              className={cn(styles.reading, styles.above, "text-soft", reading === "romanization" && PRINTED)}
+              style={{ "--row-at": row, "--from": before.length, "--over": text.length } as CSSProperties}
+            >
+              {block[reading]}
+            </span>
+          )
       )}
       {gloss && (
-        <span lang="fr" className={cn(styles.gloss, "bg-white pr-1.5 font-sans font-normal text-ink [-webkit-text-stroke-width:0]")}>
+        <span lang="fr" className={cn(styles.gloss, PRINTED, "bg-white pr-1.5 text-ink")}>
           {gloss}
         </span>
       )}
       <Squares text={before} mark />
-      <Squares text={text} />
+      <Squares text={text} zhuyin={annotation?.side ? block.reading : undefined} />
       <Squares text={after} mark />
     </span>
   );
 }
 
-function Squares({ text, mark }: { text: string; mark?: boolean }) {
+function Squares({ text, zhuyin, mark }: { text: string; /** Of its only character. */ zhuyin?: string; mark?: boolean }) {
   return [...text].map((char, i) => (
     <span key={i} className={cn(styles.cell, mark && [styles.mark, "text-ink"])}>
       {char}
+      {zhuyin && (
+        <span className={cn(styles.reading, styles.side, "text-soft")}>
+          {/* The dot of 亮 (˙ㄌㄧㄤ) is one mark more than its square is high. */}
+          <SideReading reading={zhuyin} className={cn(/^˙.{3}/.test(zhuyin) && "mb-[0.3em] tracking-[-0.15em]")} />
+        </span>
+      )}
     </span>
   ));
 }
 
 function Blank({ squares }: { squares: number }) {
-  return <span className={cn(styles.block, styles.indent)} style={{ width: `calc(var(--cell) * ${squares})` }} />;
+  return <span className={cn(styles.block, styles.indent)} style={{ width: `calc(var(--pitch) * ${squares})` }} />;
 }

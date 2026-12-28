@@ -10,10 +10,10 @@ import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { KEYS, storageGet, storageSet } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
-import { useHashView } from "@/lib/use-hash-view";
-import OpenText from "./OpenText";
-import { glyphOf, type GradedText } from "./text";
+import TextView from "./TextView";
+import { DIFFICULTY, glyphOf, newWords, type GradedText } from "./text";
 import { useKnownWords } from "./useKnownWords";
+import { useTextView } from "./useTextView";
 
 const LEVELS = [1, 2, 3] as const;
 const NONE_READ = new Set<string>();
@@ -29,18 +29,17 @@ function nextAfter(text: GradedText, texts: GradedText[], read: Set<string>): Gr
 
 /** The graded texts of one edition: their contents, or the one named in the URL. */
 export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSegment; gradedTexts: GradedText[] }) {
-  // In the URL: Back returns to the list, a refresh stays on the text.
-  const [id, open] = useHashView();
+  const { id, asking, open, ask, leave } = useTextView();
   const [read, setRead, ready] = useStoredState(() => new Set(storageGet<string[]>(KEYS.readingCompleted, [])), NONE_READ);
   const [known, add] = useKnownWords();
-  // Kept from one text to the next.
-  const [showReadings, setShowReadings] = useState(false);
+  // As the settings ask. Hidden in one text, they are in the next.
+  const [showReadings, setShowReadings] = useState(true);
   const { contentLang, marks } = LANGUAGES[lang];
 
   const text = gradedTexts.find((t) => t.id === id);
   if (text) {
     return (
-      <OpenText
+      <TextView
         // One instance per text: the sentence reached in a long text does not
         // exist in a shorter one, and crashed the page.
         key={text.id}
@@ -59,9 +58,12 @@ export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSe
           setRead(updated);
           storageSet(KEYS.readingCompleted, [...updated]);
         }}
+        textsRead={`${gradedTexts.filter((t) => read.has(t.id)).length} / ${gradedTexts.length}`}
         next={nextAfter(text, gradedTexts, read)}
+        asking={asking}
+        onAsk={ask}
+        onLeave={leave}
         onOpen={open}
-        onClose={() => open(null)}
       />
     );
   }
@@ -78,7 +80,7 @@ export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSe
   return (
     <>
       <PageHead lang={lang} title="Lecture" sign="reading">
-        {gradedTexts.length} textes en {LEVELS.length} niveaux. Chaque phrase s’écoute et se traduit, les mots nouveaux sont en couleur.
+        {gradedTexts.length} textes, de facile à difficile. Chaque phrase s’écoute et se traduit.
       </PageHead>
       <div className="page">
         {LEVELS.map((level) => {
@@ -87,7 +89,7 @@ export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSe
           return (
             <section key={level} className="mt-12 grid gap-x-12 gap-y-4 first:mt-0 md:grid-cols-[17rem_1fr]">
               <div className="md:sticky md:top-6 md:self-start lg:top-20">
-                <h2 className="text-xl md:text-2xl">Niveau {level}</h2>
+                <h2 className="text-xl md:text-2xl">{DIFFICULTY[level]}</h2>
                 <p className="mt-2 flex items-center gap-3 text-sm text-soft">
                   <Tally value={done} max={texts.length} />
                   {done > 0 ? `${done} / ${texts.length} lus` : count(texts.length, "texte")}
@@ -95,7 +97,7 @@ export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSe
               </div>
               <ol className="ruled">
                 {texts.map((t, i) => {
-                  const words = t.vocabulary.filter((word) => word.isNew && !known.has(word.term)).length;
+                  const words = newWords(t, known).length;
                   const isRead = read.has(t.id);
                   return (
                     <li

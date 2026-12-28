@@ -63,7 +63,7 @@ export function WordNote({ word, onSentence, ...shelf }: WordShelf & { word: Rea
 }
 
 export function SentenceNote({ sentence, words, ...shelf }: WordShelf & { sentence: ReadingSentence; words: ReadingWord[] }) {
-  // Pinyin already stands over the squares. Furigana do not say it all.
+  // Over the squares, pinyin says it all. Rōmaji goes sign by sign there: here, word by word.
   const romanized = useDisplayMode() !== "reading" && usesFurigana(shelf.language);
   return (
     <>

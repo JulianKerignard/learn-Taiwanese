@@ -1,6 +1,8 @@
 /* Squared manuscript paper (原稿用紙, 稿紙): one character per square and, above
-   each line, a narrower strip for its readings. The paper draws the squares, not
-   the characters: those left empty at the end of a line belong to it.
+   each line, a narrower strip for its readings. Zhuyin has a column of its own to
+   the right of each square, as in the exercise books of Taiwan. The paper draws
+   the squares, not the characters: those left empty at the end of a line belong
+   to it. Hiding the readings leaves them their place: nothing moves.
 
    On a phone each sentence starts on a new line, and its note opens under it. On
    a wider screen the sentences run on, and the note goes in the margin. */
@@ -13,8 +15,13 @@
 
 .paper {
   --cols: 10;
-  --cell: calc(100cqw / var(--cols));
-  --strip: 1rem;
+  /* What a character takes across: its square, and the column of its zhuyin. */
+  --pitch: calc(100cqw / var(--cols));
+  --cell: var(--pitch);
+  /* One line of readings. */
+  --row: 1rem;
+  --strip: calc(var(--row) * max(var(--rows), 0.375));
+  --columns: linear-gradient(to right, var(--rule) 1px, transparent 1px);
   --squares:
     linear-gradient(
       to bottom,
@@ -23,27 +30,43 @@
       transparent var(--strip) calc(100% - 1px),
       var(--rule) calc(100% - 1px)
     ),
-    linear-gradient(to right, var(--rule) 1px, transparent 1px);
+    var(--columns);
   position: relative;
   /* Nothing between two squares. */
   font-size: 0;
 }
 
+.paper[data-side] {
+  --cols: 6;
+  --cell: calc(var(--pitch) * 0.7);
+  --columns: linear-gradient(
+    to right,
+    var(--rule) 1px,
+    transparent 1px var(--cell),
+    var(--rule) var(--cell) calc(var(--cell) + 1px),
+    transparent calc(var(--cell) + 1px)
+  );
+}
+
 /* Whole pixels: rules and characters would drift apart. */
 @supports (width: round(down, 1px, 1px)) {
   .paper {
-    --cell: round(down, 100cqw / var(--cols), 1px);
+    --pitch: round(down, 100cqw / var(--cols), 1px);
+  }
+
+  .paper[data-side] {
+    --cell: round(down, var(--pitch) * 0.7, 1px);
   }
 }
 
 .title,
 .sentence {
   display: block;
-  width: calc(var(--cell) * var(--cols) + 1px);
+  width: calc(var(--pitch) * var(--cols) + 1px);
   background-image: var(--squares);
   background-size:
     100% calc(var(--cell) + var(--strip)),
-    var(--cell) 100%;
+    var(--pitch) 100%;
 }
 
 .block {
@@ -56,8 +79,9 @@
 }
 
 .cell {
+  position: relative;
   display: inline-block;
-  width: var(--cell);
+  width: var(--pitch);
   height: var(--cell);
   /* Coloured, a square stays inside its rules. */
   padding: 0 0 1px 1px;
@@ -65,22 +89,43 @@
   font-size: calc(var(--cell) * 0.74);
   line-height: calc(var(--cell) - 1px);
   text-align: center;
+  /* In the middle of its square, not of what its zhuyin takes as well. */
+  text-indent: calc(var(--cell) - var(--pitch));
   vertical-align: top;
   transition: background-color 150ms;
 }
 
+/* Coloured, it keeps the rule before its zhuyin. */
+.paper[data-side] .cell {
+  background-image: var(--columns);
+}
+
 .reading {
   position: absolute;
-  bottom: 100%;
   display: flex;
-  height: var(--strip);
   align-items: center;
   justify-content: center;
-  font-size: max(var(--cell) * 0.3, 0.72rem);
   line-height: 1;
+  text-indent: 0;
   white-space: nowrap;
   visibility: hidden;
   user-select: none;
+}
+
+.above {
+  bottom: calc(100% + var(--row) * var(--row-at));
+  left: calc(var(--pitch) * var(--from));
+  width: calc(var(--pitch) * var(--over));
+  height: var(--row);
+  font-size: max(var(--cell) * 0.3, 0.72rem);
+}
+
+.side {
+  top: 0;
+  left: var(--cell);
+  width: calc(var(--pitch) - var(--cell));
+  height: var(--cell);
+  font-size: calc(var(--cell) * 0.3);
 }
 
 .indent {
@@ -104,7 +149,8 @@
 
 .sentence:focus-visible .cell {
   background-color: var(--wash);
-  box-shadow: inset 0 -4px var(--spot);
+  /* No thicker: zhuyin comes down to it. */
+  box-shadow: inset 0 -3px var(--spot);
 }
 
 .paper[data-readings] .reading,
@@ -129,10 +175,10 @@
   top: 100%;
   left: 1px;
   display: none;
-  height: calc(var(--strip) - 1px);
+  height: calc(var(--row) - 1px);
   background: #fff;
   font-size: 0.9375rem;
-  line-height: calc(var(--strip) - 2px);
+  line-height: calc(var(--row) - 2px);
   white-space: nowrap;
   pointer-events: none;
 }
@@ -162,12 +208,18 @@
 
 @media (width >= 48rem) {
   .paper {
-    --strip: 1.375rem;
-    width: calc(var(--cell) * var(--cols) + 1px);
+    --row: 1.375rem;
+    /* The gloss of a word lies in it, even where no reading does. */
+    --strip: calc(var(--row) * max(var(--rows), 1));
+    width: calc(var(--pitch) * var(--cols) + 1px);
     background-image: var(--squares);
     background-size:
       100% calc(var(--cell) + var(--strip)),
-      var(--cell) 100%;
+      var(--pitch) 100%;
+  }
+
+  .paper[data-side] {
+    --cols: 7;
   }
 
   .title,
@@ -206,12 +258,20 @@
   .paper {
     --cols: 12;
   }
+
+  .paper[data-side] {
+    --cols: 8;
+  }
 }
 
 /* 48px squares, whose edge falls on a rule of the heading. */
 @media (width >= 74rem) {
   .paper {
     --cols: 14;
+  }
+
+  .paper[data-side] {
+    --cols: 10;
   }
 
   .title .indent {

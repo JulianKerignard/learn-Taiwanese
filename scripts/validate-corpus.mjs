@@ -966,6 +966,61 @@ if (kanjiCourse && kanjiLib) {
   }
 }
 
+// ── Zhuyin follows from the pinyin ────────────────────────────────────
+
+/**
+ * Sentences only carry their pinyin: `toZhuyin()` writes their zhuyin when the
+ * learner reads zhuyin. It has to give back the reading of every word, and a
+ * syllable for each character of a sentence.
+ */
+async function checkZhuyin() {
+  const { toZhuyin, zhuyinSyllables, isZhuyin } = await import("../src/lib/zhuyin.ts");
+
+  // The neutral tone's dot is written on either side of its syllable in the corpus.
+  const comparable = (zhuyin) =>
+    zhuyin.replace(/[，。！？]/g, "").trim().split(/\s+/).map((syllable) => syllable.replace(/^([^˙]+)˙$/, "˙$1")).join(" ");
+  const words = [
+    ...allUnits.flatMap((unit) => unit.vocabulary.map((item) => [unit.id, item])),
+    ...lessons.flatMap((lesson) => lesson.vocabulary.map((item) => [lesson.slug, item])),
+    ...gradedTexts.flatMap((text) => text.vocabulary.map((item) => [text.id, item])),
+    ...tonePairs.flatMap((pair) => pair.words.map((word) => [`tons ${pair.id}`, { ...word, term: word.native }])),
+  ];
+  for (const [source, { term, romanization, reading }] of words) {
+    const zhuyin = toZhuyin(romanization);
+    if (comparable(zhuyin) !== comparable(reading)) {
+      warn("zhuyin", `${term} (${source}) : ${romanization} se lit ${zhuyin}, le corpus écrit ${reading}`);
+    }
+  }
+
+  const sentences = new Map();
+  const collect = (value) => {
+    if (!value || typeof value !== "object") return;
+    if (value.native && value.romanization) sentences.set(value.romanization, value.native);
+    Object.values(value).forEach(collect);
+  };
+  collect([allUnits, lessons, gradedTexts]);
+  for (const [romanization, native] of sentences) {
+    const unread = (zhuyinSyllables(native, romanization) ?? []).filter((syllable) => !isZhuyin(syllable));
+    if (unread.length > 0) err("zhuyin", `« ${native} » : ${unread.join(", ")} ne se convertit pas en zhuyin`);
+  }
+  return `Zhuyin : ${words.length} mots et ${sentences.size} phrases convertis depuis le pinyin`;
+}
+const zhuyinSummary = isZh ? await checkZhuyin() : "";
+
+/** An open text shows its pinyin or its rōmaji sign by sign: each sentence has to say which is whose. */
+async function checkTextReadings() {
+  const { pinyinSyllables } = await import("../src/lib/pinyin.ts");
+  const { romajiPieces } = await import("../src/lib/romaji.ts");
+  for (const { id, sentences } of gradedTexts) {
+    for (const { native, romanization, segments } of sentences) {
+      const kana = (segments ?? [{ text: native }]).map(({ text, reading }) => reading ?? text);
+      const matched = isZh ? pinyinSyllables(native, romanization) : romajiPieces(kana, romanization);
+      if (!matched) err("readings", `${id} : « ${native} » et « ${romanization} » ne se suivent pas signe à signe`);
+    }
+  }
+}
+await checkTextReadings();
+
 // ── Report ────────────────────────────────────────────────────────────
 
 function report(title, entries) {
@@ -993,6 +1048,7 @@ console.log(
 );
 if (kanaSummary) console.log(kanaSummary);
 if (kanjiSummary) console.log(kanjiSummary);
+if (zhuyinSummary) console.log(zhuyinSummary);
 
 report("WARNINGS", warnings);
 report("ERREURS", errors);
