@@ -87,7 +87,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Taiwan et la Chine continentale — Les différences",
+    title: "Taiwan et la Chine continentale : les différences",
     type: "theory",
     content: [
       {

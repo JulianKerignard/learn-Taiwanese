@@ -12,7 +12,7 @@ export const unit77: CourseUnit = {
 
   sections: [
     {
-      title: "L'action en cours — 在/正在...呢",
+      title: "L'action en cours : 在/正在...呢",
       type: "grammar",
       content: [
         {
@@ -57,7 +57,7 @@ export const unit77: CourseUnit = {
       ],
     },
     {
-      title: "La durée — combien de temps",
+      title: "La durée : combien de temps",
       type: "grammar",
       content: [
         {

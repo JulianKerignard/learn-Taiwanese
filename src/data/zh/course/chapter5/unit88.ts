@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit88: CourseUnit = {
   id: "unit-88",
   number: 88,
-  title: "Checkpoint HSK 2 — Test final",
+  title: "Point d'étape HSK 2 : test final",
   titleNative: "HSK二級結業考試",
   chapter: 5,
   description:

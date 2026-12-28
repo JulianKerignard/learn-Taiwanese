@@ -12,7 +12,7 @@ export const unit60: CourseUnit = {
 
   sections: [
     {
-      title: "Les adjectifs courants — 常用形容詞 (chángyòng xíngróngcí)",
+      title: "Les adjectifs courants : 常用形容詞 (chángyòng xíngróngcí)",
       type: "theory",
       content: [
         {
@@ -76,7 +76,7 @@ export const unit60: CourseUnit = {
       ],
     },
     {
-      title: "Structures avec les adjectifs — 很+adj, 不+adj, 比+comparaison",
+      title: "Structures avec les adjectifs : 很+adj, 不+adj, 比+comparaison",
       type: "grammar",
       content: [
         {

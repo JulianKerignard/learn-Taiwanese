@@ -12,7 +12,7 @@ export const unit59: CourseUnit = {
 
   sections: [
     {
-      title: "Le vocabulaire des vêtements — 衣服 (yīfú)",
+      title: "Le vocabulaire des vêtements : 衣服 (yīfú)",
       type: "theory",
       content: [
         {
@@ -52,7 +52,7 @@ export const unit59: CourseUnit = {
       ],
     },
     {
-      title: "穿 et 戴 — Les verbes « porter » et les classificateurs",
+      title: "穿 et 戴 : les verbes « porter » et les classificateurs",
       type: "grammar",
       content: [
         {

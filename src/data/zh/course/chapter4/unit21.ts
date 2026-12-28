@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit21: CourseUnit = {
   id: "unit-21",
   number: 21,
-  title: "La particule 了 — Partie 2 : Changement d'état",
+  title: "La particule 了, partie 2 : changement d'état",
   titleNative: "了的用法（二）：狀態改變",
   chapter: 4,
   description:
@@ -99,7 +99,7 @@ export const unit21: CourseUnit = {
       ],
     },
     {
-      title: "太...了 — Le pattern le plus courant",
+      title: "太...了, la tournure la plus courante",
       type: "grammar",
       content: [
         {
@@ -269,7 +269,7 @@ export const unit21: CourseUnit = {
       ],
     },
     {
-      title: "了₁ vs 了₂ — Comment les distinguer",
+      title: "了₁ vs 了₂ : comment les distinguer",
       type: "practice",
       content: [
         {

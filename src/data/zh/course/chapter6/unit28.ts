@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit28: CourseUnit = {
   id: "unit-28",
   number: 28,
-  title: "Les classificateurs — Partie 3 : Maîtrise",
+  title: "Les classificateurs, partie 3 : maîtrise",
   titleNative: "量詞第三部分：精通",
   chapter: 6,
   description:

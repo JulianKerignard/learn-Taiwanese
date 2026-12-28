@@ -140,7 +140,7 @@ export const unit13: CourseUnit = {
       ],
     },
     {
-      title: "と, から, まで, も, の — et la phrase complète",
+      title: "と, から, まで, も, の et la phrase complète",
       type: "practice",
       content: [
         {

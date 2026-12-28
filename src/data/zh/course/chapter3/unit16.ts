@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit16: CourseUnit = {
   id: "unit-16",
   number: 16,
-  title: "過 et 會 — Expérience et futur",
+  title: "過 et 會 : expérience et futur",
   titleNative: "過和會——經驗與未來",
   chapter: 3,
   description:
@@ -12,7 +12,7 @@ export const unit16: CourseUnit = {
 
   sections: [
     {
-      title: "過 — L'expérience de vie",
+      title: "過 : l'expérience vécue",
       type: "grammar",
       content: [
         {
@@ -113,7 +113,7 @@ export const unit16: CourseUnit = {
       ],
     },
     {
-      title: "會 — Le futur et la capacité",
+      title: "會 : le futur et la capacité",
       type: "grammar",
       content: [
         {
@@ -214,7 +214,7 @@ export const unit16: CourseUnit = {
       ],
     },
     {
-      title: "了 vs 過 vs 會 — Le grand tableau",
+      title: "了 vs 過 vs 會 : le grand tableau",
       type: "grammar",
       content: [
         {

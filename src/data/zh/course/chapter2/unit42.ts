@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit42: CourseUnit = {
   id: "unit-42",
   number: 42,
-  title: "Les particules taiwanaises — Parler comme un local",
+  title: "Les particules taiwanaises : parler comme un local",
   titleNative: "台灣語氣詞——像本地人一樣說話",
   chapter: 2,
   description:
@@ -129,7 +129,7 @@ export const unit42: CourseUnit = {
       ],
     },
     {
-      title: "La particule 啦 — Le mot le plus taiwanais",
+      title: "La particule 啦, le mot le plus taiwanais",
       type: "culture",
       content: [
         {

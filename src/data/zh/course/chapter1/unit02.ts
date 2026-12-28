@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit02: CourseUnit = {
   id: "unit-02",
   number: 2,
-  title: "Les tons — L'arme secrète",
+  title: "Les tons : l'arme secrète",
   titleNative: "聲調——秘密武器",
   chapter: 1,
   description:

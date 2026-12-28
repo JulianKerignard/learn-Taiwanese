@@ -3,7 +3,7 @@ import type { CourseUnit } from "@/types/course";
 export const unit15: CourseUnit = {
   id: "unit-15",
   number: 15,
-  title: "La particule 了 — Partie 1 : Action complétée",
+  title: "La particule 了, partie 1 : action complétée",
   titleNative: "了的用法（一）：動作完成",
   chapter: 3,
   description:

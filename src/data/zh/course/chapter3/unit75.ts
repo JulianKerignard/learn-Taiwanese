@@ -12,7 +12,7 @@ export const unit75: CourseUnit = {
 
   sections: [
     {
-      title: "被 — la voix passive",
+      title: "被 : la voix passive",
       type: "grammar",
       content: [
         {
@@ -57,7 +57,7 @@ export const unit75: CourseUnit = {
       ],
     },
     {
-      title: "讓 et 叫 — faire faire",
+      title: "讓 et 叫 : faire faire",
       type: "grammar",
       content: [
         {
