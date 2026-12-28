@@ -6,15 +6,7 @@ import { getLanguage } from "@/lib/language";
 
 const TITLE = "Quiz éclair";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const { lang } = await params;
-  const language = getLanguage(lang);
-  return language ? { title: TITLE } : {};
-}
+export const metadata: Metadata = { title: TITLE };
 
 export default async function SpeedQuizPage({
   params,

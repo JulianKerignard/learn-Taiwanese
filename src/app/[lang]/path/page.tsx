@@ -3,14 +3,7 @@ import { notFound } from "next/navigation";
 import PathContent from "./PathContent";
 import { getLanguage } from "@/lib/language";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const language = getLanguage((await params).lang);
-  return language ? { title: `Parcours — ${language.name}` } : {};
-}
+export const metadata: Metadata = { title: "Parcours" };
 
 export default async function PathPage({
   params,

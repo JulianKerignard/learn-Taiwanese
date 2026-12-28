@@ -30,7 +30,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang } = await params;
   const language = getLanguage(lang);
-  return language ? { title: language.name, description: language.tagline, icons: ICONS[language.code] } : {};
+  if (!language) return {};
+  const { name, tagline, code } = language;
+  return { title: { template: `%s · ${name}`, default: name }, description: tagline, icons: ICONS[code] };
 }
 
 export default async function LanguageLayout({

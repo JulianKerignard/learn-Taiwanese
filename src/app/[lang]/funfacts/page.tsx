@@ -4,14 +4,7 @@ import FunFactsContent from "./FunFactsContent";
 import { funFactsData } from "@/data/server";
 import { getLanguage } from "@/lib/language";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ lang: string }>;
-}): Promise<Metadata> {
-  const language = getLanguage((await params).lang);
-  return language ? { title: `Anecdotes — ${language.name}` } : {};
-}
+export const metadata: Metadata = { title: "Anecdotes" };
 
 export default async function FunFactsPage({
   params,

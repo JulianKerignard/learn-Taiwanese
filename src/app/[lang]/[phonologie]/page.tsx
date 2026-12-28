@@ -14,11 +14,8 @@ import { LANGUAGE_SEGMENTS, getLanguage } from "@/lib/language";
  * The segment is dynamic because each edition keeps its own slug
  * (LANG.phonology.slug: /taiwan/tones, /japon/accent). Those are the URLs the
  * navigation and the edition tabs build, and /taiwan/tones is a public URL that
- * must not move. `dynamicParams = false` limits the segment to the two
- * pairs below, so it never acts as a catch-all.
+ * must not move. Any other word in its place is a missing page.
  */
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return LANGUAGE_SEGMENTS.map((segment) => ({
     lang: segment,
@@ -31,9 +28,9 @@ export async function generateMetadata({
 }: {
   params: Promise<{ lang: string; phonologie: string }>;
 }) {
-  const { lang } = await params;
+  const { lang, phonologie } = await params;
   const language = getLanguage(lang);
-  return language ? { title: `${language.phonology.label} — ${language.name}` } : {};
+  return phonologie === language?.phonology.slug ? { title: language.phonology.label } : {};
 }
 
 export default async function PhonologyPage({

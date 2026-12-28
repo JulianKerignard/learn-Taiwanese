@@ -6,6 +6,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
 
+  // Every page is prerendered: what is left to render on request is an address
+  // that leads nowhere. Its 404 stays in memory (capped), where Next would
+  // otherwise write 25 KB to the disk for each address a robot makes up.
+  experimental: { isrFlushToDisk: false },
+
   // Public files are served with `max-age=0` by default: every clip a learner
   // had already heard was revalidated on each visit, one round trip per tap.
   // A clip's name is the hash of its text, so a given URL always says the same
