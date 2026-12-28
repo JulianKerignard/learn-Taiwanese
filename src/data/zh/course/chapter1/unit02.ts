@@ -7,7 +7,7 @@ export const unit02: CourseUnit = {
   titleNative: "聲調——秘密武器",
   chapter: 1,
   description:
-    "Maîtrisez les quatre tons du mandarin et le ton neutre. Les tons changent le sens des mots : sans eux, vous parlez une autre langue.",
+    "Maîtrise les quatre tons du mandarin et le ton neutre. Les tons changent le sens des mots : sans eux, tu parles une autre langue.",
   icon: "聲",
 
   sections: [
@@ -207,7 +207,7 @@ export const unit02: CourseUnit = {
 
   dialogue: {
     context:
-      "Au 7-Eleven à Taipei. Vous essayez de commander, mais les tons vous jouent des tours.",
+      "Au 7-Eleven à Taipei. Tu essaies de commander, mais les tons te jouent des tours.",
     lines: [
       {
         speaker: "Vous",
@@ -479,7 +479,7 @@ export const unit02: CourseUnit = {
     {
       id: "unit-02-ex7",
       type: "listen",
-      question: "買 — Quel ton entendez-vous ?",
+      question: "買 — Quel ton entends-tu ?",
       correctAnswer: "Ton 3 (descendant puis remontant)",
       options: [
         "Ton 1 (haut et plat)",
@@ -492,7 +492,7 @@ export const unit02: CourseUnit = {
     {
       id: "unit-02-ex8",
       type: "listen",
-      question: "湯 — Quel ton entendez-vous ?",
+      question: "湯 — Quel ton entends-tu ?",
       correctAnswer: "Ton 1 (haut et plat)",
       options: [
         "Ton 1 (haut et plat)",
@@ -518,7 +518,7 @@ export const unit02: CourseUnit = {
     {
       id: "unit-02-ex10",
       type: "comprehension",
-      question: "Vous entendez « shuìjiào ». Que signifie ce mot ?",
+      question: "Tu entends « shuìjiào ». Que signifie ce mot ?",
       correctAnswer: "Dormir (睡覺, tons 4-4)",
       options: [
         "Dormir (睡覺, tons 4-4)",

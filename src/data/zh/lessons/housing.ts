@@ -148,7 +148,7 @@ const housingLesson: Lesson = {
   title: "Le logement",
   titleNative: "住房",
   description:
-    "Trouvez un appartement, gérez votre quotidien et communiquez avec votre propriétaire à Taïwan.",
+    "Trouve un appartement, gère ton quotidien et communique avec ton propriétaire à Taïwan.",
   icon: "住",
   category: "daily",
   order: 6,
@@ -380,7 +380,7 @@ const housingLesson: Lesson = {
       reading: "ㄌㄜˋ ㄙㄜˋ ㄔㄜ ㄐㄧˇ ㄉㄧㄢˇ ㄌㄞˊ",
       french: "À quelle heure passe le camion poubelle ?",
       english: "What time does the garbage truck come?",
-      context: "Question vitale à poser à vos voisins dès le premier jour.",
+      context: "Question vitale à poser à tes voisins dès le premier jour.",
     },
     {
       native: "我下個月要搬家。",

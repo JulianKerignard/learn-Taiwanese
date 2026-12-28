@@ -7,7 +7,7 @@ export const unit74: CourseUnit = {
   titleNative: "介詞",
   chapter: 3,
   description:
-    "Maîtrisez les prépositions chinoises : 從...到 (de...à), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (à/pour), 為 (pour), 替 (à la place de). Les prépositions se placent toujours AVANT le verbe en chinois.",
+    "Maîtrise les prépositions chinoises : 從...到 (de...à), 跟 (avec), 對 (envers), 往 (vers), 離 (loin de), 給 (à/pour), 為 (pour), 替 (à la place de). Les prépositions se placent toujours AVANT le verbe en chinois.",
   icon: "從",
 
   sections: [

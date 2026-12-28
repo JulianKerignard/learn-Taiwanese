@@ -7,7 +7,7 @@ export const unit19: CourseUnit = {
   titleNative: "手機和網路",
   chapter: 4,
   description:
-    "Maîtrisez le vocabulaire tech du quotidien, apprenez à acheter un forfait téléphone, et découvrez pourquoi LINE est l'application indispensable pour vivre à Taïwan.",
+    "Maîtrise le vocabulaire tech du quotidien, apprends à acheter un forfait téléphone, et découvre pourquoi LINE est l'application indispensable pour vivre à Taïwan.",
   icon: "機",
 
   sections: [
@@ -167,7 +167,7 @@ export const unit19: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous venez d'arriver à l'aéroport de Taoyuan et vous achetez une carte SIM au comptoir de 中華電信.",
+      "Tu viens d'arriver à l'aéroport de Taoyuan et tu achètes une carte SIM au comptoir de 中華電信.",
     lines: [
       {
         speaker: "店員",

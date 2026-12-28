@@ -347,7 +347,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex10",
       type: "translate",
       question:
-        "Traduisez en chinois : « Je trouve que le chinois est difficile mais intéressant. »",
+        "Traduis en chinois : « Je trouve que le chinois est difficile mais intéressant. »",
       correctAnswer: "我覺得中文很難但是很有趣。",
       options: [
         "我覺得中文很難但是很有趣。",
@@ -366,7 +366,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex11",
       type: "translate",
       question:
-        "Traduisez en chinois : « J'étudie le chinois depuis trois mois. »",
+        "Traduis en chinois : « J'étudie le chinois depuis trois mois. »",
       correctAnswer: "我學了三個月的中文了。",
       options: [
         "我學了三個月的中文了。",
@@ -385,7 +385,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex12",
       type: "translate",
       question:
-        "Traduisez en chinois : « Bien qu'il pleuve, je suis quand même allé au marché de nuit. »",
+        "Traduis en chinois : « Bien qu'il pleuve, je suis quand même allé au marché de nuit. »",
       correctAnswer: "雖然下雨了，但是我還是去了夜市。",
       options: [
         "雖然下雨了，但是我還是去了夜市。",
@@ -405,7 +405,7 @@ export const unit50: CourseUnit = {
     {
       id: "unit-50-ex13",
       type: "reorder",
-      question: "Remettez dans l'ordre : 讓 / 這首歌 / 難過 / 很 / 我",
+      question: "Remets dans l'ordre : 讓 / 這首歌 / 難過 / 很 / 我",
       correctAnswer: "這首歌讓我很難過",
       options: ["這首歌", "讓", "我", "很", "難過"],
       optionsHint: ["zhè shǒu gē", "ràng", "wǒ", "hěn", "nánguò"],
@@ -422,7 +422,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex14",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 中文 / 比 / 法文 / 難 / 我覺得",
+        "Remets dans l'ordre : 中文 / 比 / 法文 / 難 / 我覺得",
       correctAnswer: "我覺得中文比法文難",
       options: ["我覺得", "中文", "比", "法文", "難"],
       optionsHint: ["wǒ juéde", "Zhōngwén", "bǐ", "Fǎwén", "nán"],
@@ -439,7 +439,7 @@ export const unit50: CourseUnit = {
       id: "unit-50-ex15",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 就 / 如果 / 一起去 / 你有空 / 我們",
+        "Remets dans l'ordre : 就 / 如果 / 一起去 / 你有空 / 我們",
       correctAnswer: "如果你有空我們就一起去",
       options: ["如果", "你有空", "我們", "就", "一起去"],
       optionsHint: ["rúguǒ", "nǐ yǒu kòng", "wǒmen", "jiù", "yìqǐ qù"],

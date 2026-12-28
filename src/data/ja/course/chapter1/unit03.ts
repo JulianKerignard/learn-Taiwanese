@@ -7,7 +7,7 @@ export const unit03: CourseUnit = {
   titleNative: "ひらがな：は行・ま行・や行・ら行・わ行とん",
   chapter: 1,
   description:
-    "Les cinq dernières lignes du tableau, plus ん. À la fin de cette unité le syllabaire de base est complet : vous pouvez lire n'importe quel mot écrit en hiragana simple.",
+    "Les cinq dernières lignes du tableau, plus ん. À la fin de cette unité le syllabaire de base est complet : tu peux lire n'importe quel mot écrit en hiragana simple.",
   icon: "ん",
 
   sections: [
@@ -325,7 +325,7 @@ export const unit03: CourseUnit = {
     {
       id: "unit-03-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « ma chambre ».",
+      question: "Remets les éléments dans l'ordre : « ma chambre ».",
       correctAnswer: "わたしのへや",
       options: ["わたし", "の", "へや"],
       hint: "の relie le possesseur à l'objet possédé, dans cet ordre.",

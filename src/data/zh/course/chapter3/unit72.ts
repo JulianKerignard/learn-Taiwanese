@@ -7,7 +7,7 @@ export const unit72: CourseUnit = {
   titleNative: "結果補語",
   chapter: 3,
   description:
-    "Découvrez les compléments de résultat : comment le chinois exprime non seulement l'action, mais son résultat. 看到 (voir → apercevoir), 聽懂 (écouter → comprendre), 找到 (chercher → trouver). Puis les formes potentielles V得/V不 pour dire si on PEUT obtenir le résultat.",
+    "Découvre les compléments de résultat : comment le chinois exprime non seulement l'action, mais son résultat. 看到 (voir → apercevoir), 聽懂 (écouter → comprendre), 找到 (chercher → trouver). Puis les formes potentielles V得/V不 pour dire si on PEUT obtenir le résultat.",
   icon: "完",
 
   sections: [

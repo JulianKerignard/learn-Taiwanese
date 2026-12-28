@@ -7,7 +7,7 @@ export const unit73: CourseUnit = {
   titleNative: "趨向補語",
   chapter: 3,
   description:
-    "Apprenez les compléments directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figurés (想起來 = se souvenir). Le locuteur est toujours le point de référence.",
+    "Apprends les compléments directionnels : 來/去 pour indiquer le mouvement vers ou loin du locuteur, les combinaisons complexes (走進來, 跑出去), et les usages figurés (想起來 = se souvenir). Le locuteur est toujours le point de référence.",
   icon: "來",
 
   sections: [

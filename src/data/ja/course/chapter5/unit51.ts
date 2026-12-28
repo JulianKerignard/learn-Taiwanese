@@ -7,7 +7,7 @@ export const unit51: CourseUnit = {
   title: "Énumérer et conseiller : たり, し, ほうがいい",
   titleNative: "例示と助言：〜たり〜たり・〜し・〜ほうがいい",
   description:
-    "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne vous l'a pas demandé, sans avoir l'air de lui faire la leçon.",
+    "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
   icon: "例",
 
   sections: [
@@ -463,7 +463,7 @@ export const unit51: CourseUnit = {
     {
       id: "unit-51-ex8",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Et si vous en parliez au professeur ? »",
+      question: "Remets les éléments dans l'ordre : « Et si vous en parliez au professeur ? »",
       correctAnswer: "先生に相談したらどうですか。",
       options: ["先生に", "相談", "したら", "どうですか"],
       hint: "Une suggestion ouverte : 〜たらどうですか.",
@@ -471,7 +471,7 @@ export const unit51: CourseUnit = {
     {
       id: "unit-51-ex9",
       type: "translate",
-      question: "Traduisez : « C'est un restaurant très fréquenté, vous feriez mieux de réserver. »",
+      question: "Traduis : « C'est un restaurant très fréquenté, vous feriez mieux de réserver. »",
       correctAnswer: "人気の店なので、予約したほうがいいですよ。",
       options: [
         "人気の店なので、予約したほうがいいですよ。",
@@ -490,7 +490,7 @@ export const unit51: CourseUnit = {
     {
       id: "unit-51-ex10",
       type: "comprehension",
-      question: "Vous voulez suggérer à votre chef de partir plus tôt pour éviter les embouteillages. Quelle phrase est la plus appropriée ?",
+      question: "Tu veux suggérer à ton chef de partir plus tôt pour éviter les embouteillages. Quelle phrase est la plus appropriée ?",
       correctAnswer: "早めに出たほうがいいでしょうか。",
       options: ["早めに出たほうがいいでしょうか。", "早めに出たほうがいいですよ。", "早めに出てください。", "早めに出ないほうがいいです。"],
       optionsHint: [
@@ -499,7 +499,7 @@ export const unit51: CourseUnit = {
         "hayame ni dete kudasai.",
         "hayame ni denai hou ga ii desu.",
       ],
-      hint: "Face à un supérieur, soumettez l'idée sous forme de question.",
+      hint: "Face à un supérieur, soumets l'idée sous forme de question.",
     },
   ],
 

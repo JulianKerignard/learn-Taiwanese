@@ -7,7 +7,7 @@ export const unit20: CourseUnit = {
   titleNative: "禮貌和語言風格",
   chapter: 4,
   description:
-    "Maîtrisez les niveaux de politesse en chinois, apprenez à vous excuser correctement et découvrez le concept fondamental de 面子 (la face).",
+    "Maîtrise les niveaux de politesse en chinois, apprends à t'excuser correctement et découvre le concept fondamental de 面子 (la face).",
   icon: "禮",
 
   sections: [
@@ -521,7 +521,7 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex1",
       type: "comprehension",
       question:
-        "Quelle expression utiliseriez-vous pour demander votre chemin à un inconnu ?",
+        "Quelle expression utiliserais-tu pour demander ton chemin à un inconnu ?",
       correctAnswer: "不好意思",
       options: ["不好意思", "對不起", "抱歉", "幹嘛"],
       optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "gànma"],
@@ -554,7 +554,7 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex4",
       type: "comprehension",
       question:
-        "Un Taïwanais vous dit « 我再想想 » quand vous l'invitez. Que veut-il probablement dire ?",
+        "Un Taïwanais te dit « 我再想想 » quand tu l'invites. Que veut-il probablement dire ?",
       correctAnswer: "C'est un refus poli",
       options: [
         "C'est un refus poli",
@@ -566,7 +566,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex5",
       type: "translate",
-      question: "Comment répondre poliment à un compliment sur votre chinois ?",
+      question: "Comment répondre poliment à un compliment sur ton chinois ?",
       correctAnswer: "哪裡哪裡",
       options: ["哪裡哪裡", "謝謝", "對啊", "我知道"],
       optionsHint: ["nǎlǐ nǎlǐ", "xièxie", "duì a", "wǒ zhīdào"],
@@ -575,7 +575,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex6",
       type: "comprehension",
-      question: "Quel registre utiliser avec le patron de votre entreprise ?",
+      question: "Quel registre utiliser avec le patron de ton entreprise ?",
       correctAnswer: "Formel : 您, 請問",
       options: [
         "Formel : 您, 請問",
@@ -587,7 +587,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex7",
       type: "comprehension",
-      question: "Vous voulez demander les toilettes à un inconnu dans la rue. Quelle formule utilisez-vous ?",
+      question: "Tu veux demander les toilettes à un inconnu dans la rue. Quelle formule utilises-tu ?",
       correctAnswer: "不好意思，請問洗手間在哪裡？ (gêne légère + formule polie)",
       options: [
         "不好意思，請問洗手間在哪裡？ (gêne légère + formule polie)",
@@ -599,7 +599,7 @@ export const unit20: CourseUnit = {
     {
       id: "unit-20-ex8",
       type: "comprehension",
-      question: "Vous avez renversé du café sur le document de votre collègue. Quelle expression utilisez-vous ?",
+      question: "Tu as renversé du café sur le document de ton collègue. Quelle expression utilises-tu ?",
       correctAnswer: "對不起 — c'est une vraie faute qui mérite une excuse sincère",
       options: [
         "對不起 — c'est une vraie faute qui mérite une excuse sincère",

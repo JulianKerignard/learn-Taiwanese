@@ -7,7 +7,7 @@ export const unit37: CourseUnit = {
   title: "Langue écrite, langue parlée",
   titleNative: "書き言葉と話し言葉",
   description:
-    "Le style である des rapports et des mémoires, les connecteurs propres à l'écrit, et le lexique sino-japonais qui remplace le verbe courant. À la fin de l'unité vous lisez un texte informatif par sa structure avant d'en comprendre chaque mot.",
+    "Le style である des rapports et des mémoires, les connecteurs propres à l'écrit, et le lexique sino-japonais qui remplace le verbe courant. À la fin de l'unité tu lis un texte informatif par sa structure avant d'en comprendre chaque mot.",
   icon: "書",
 
   sections: [
@@ -237,7 +237,7 @@ export const unit37: CourseUnit = {
         romanization: "daigaku no repooto wa 'de aru tai' ga kihon desu. sore ni, 'demo' wa hanashikotoba desu yo. kaku toki wa 'shikashi' desu.",
         french:
           "À l'université, le devoir s'écrit en である par défaut. Et puis でも relève de la langue parlée : à l'écrit, c'est しかし.",
-        note: "Notez que l'enseignant, lui, parle en です・ます : le style である s'écrit, il ne se parle pas, même pour en parler.",
+        note: "Note que l'enseignant, lui, parle en です・ます : le style である s'écrit, il ne se parle pas, même pour en parler.",
       },
       {
         speaker: "リュカ",
@@ -506,7 +506,7 @@ export const unit37: CourseUnit = {
       correctAnswer: "したがって",
       options: ["したがって", "しかし", "また", "なお"],
       optionsHint: ["shitagatte", "shikashi", "mata", "nao"],
-      hint: "Cherchez celui qui annonce une conséquence logique, pas une opposition ni un ajout.",
+      hint: "Cherche celui qui annonce une conséquence logique, pas une opposition ni un ajout.",
     },
     {
       id: "unit-37-ex4",
@@ -534,7 +534,7 @@ export const unit37: CourseUnit = {
     {
       id: "unit-37-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Cependant, la cause n'est toujours pas connue. »",
+      question: "Remets les éléments dans l'ordre : « Cependant, la cause n'est toujours pas connue. »",
       correctAnswer: "しかし、原因はまだ分かっていない。",
       options: ["しかし", "原因", "は", "まだ", "分かって", "いない"],
       hint: "Le connecteur ouvre la phrase, le verbe la ferme — et l'écrit n'abrège pas ていない.",
@@ -555,7 +555,7 @@ export const unit37: CourseUnit = {
     {
       id: "unit-37-ex8",
       type: "translate",
-      question: "Écrivez en style である : « Cependant, ce résultat n'est pas suffisant. »",
+      question: "Écris en style である : « Cependant, ce résultat n'est pas suffisant. »",
       correctAnswer: "しかし、この結果は十分ではない。",
       options: [
         "しかし、この結果は十分ではない。",

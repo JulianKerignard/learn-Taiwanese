@@ -7,7 +7,7 @@ export const unit49: CourseUnit = {
   titleNative: "計劃與未來",
   chapter: 5,
   description:
-    "Parler de ses projets, de ses rêves et faire des plans pour l'avenir. Apprenez à utiliser 打算 pour les intentions, 希望 pour les souhaits, et la structure conditionnelle 如果...就... pour envisager des possibilités.",
+    "Parler de ses projets, de ses rêves et faire des plans pour l'avenir. Apprends à utiliser 打算 pour les intentions, 希望 pour les souhaits, et la structure conditionnelle 如果...就... pour envisager des possibilités.",
   icon: "想",
 
   sections: [
@@ -182,7 +182,7 @@ export const unit49: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous discutez avec votre ami 阿明 (Ā Míng) de vos projets d'avenir lors d'un repas dans un petit restaurant à Taipei.",
+      "Tu discutes avec ton ami 阿明 (Ā Míng) de tes projets d'avenir lors d'un repas dans un petit restaurant à Taipei.",
     lines: [
       {
         speaker: "阿明",
@@ -497,7 +497,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : 就 / 努力 / 如果 / 會 / 你 / 成功 / 一定",
+      question: "Remets dans l'ordre : 就 / 努力 / 如果 / 會 / 你 / 成功 / 一定",
       correctAnswer: "如果你努力就一定會成功",
       options: ["如果", "你", "努力", "就", "一定", "會", "成功"],
       optionsHint: ["rúguǒ", "nǐ", "nǔlì", "jiù", "yídìng", "huì", "chénggōng"],
@@ -508,7 +508,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex8",
       type: "reorder",
-      question: "Remettez dans l'ordre : 打算 / 以後 / 做 / 你 / 什麼",
+      question: "Remets dans l'ordre : 打算 / 以後 / 做 / 你 / 什麼",
       correctAnswer: "你以後打算做什麼",
       options: ["你", "以後", "打算", "做", "什麼"],
       optionsHint: ["nǐ", "yǐhòu", "dǎsuàn", "zuò", "shénme"],

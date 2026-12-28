@@ -7,7 +7,7 @@ export const unit08: CourseUnit = {
   titleNative: "問路",
   chapter: 2,
   description:
-    "Apprenez les directions, demandez où se trouvent les choses et naviguez dans le MRT de Taipei comme un local.",
+    "Apprends les directions, demande où se trouvent les choses et navigue dans le MRT de Taipei comme un local.",
   icon: "路",
 
   sections: [
@@ -306,7 +306,7 @@ export const unit08: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes perdu près de la gare de Taipei (台北車站). Vous demandez votre chemin à un passant.",
+      "Tu es perdu près de la gare de Taipei (台北車站). Tu demandes ton chemin à un passant.",
     lines: [
       {
         speaker: "A",

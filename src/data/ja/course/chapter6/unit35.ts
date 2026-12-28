@@ -217,7 +217,7 @@ export const unit35: CourseUnit = {
         native: "どうしましたか。",
         romanization: "dou shimashita ka.",
         french: "Qu'est-ce qui vous amène ?",
-        note: "La question d'ouverture, invariable. Variante plus déférente : どうされましたか. Répondez par des symptômes, pas par un diagnostic.",
+        note: "La question d'ouverture, invariable. Variante plus déférente : どうされましたか. Réponds par des symptômes, pas par un diagnostic.",
       },
       {
         speaker: "マルタン",
@@ -551,7 +551,7 @@ export const unit35: CourseUnit = {
         "D'une habitude saisonnière que le locuteur connaît.",
         "D'un souvenir de la pluie tombée la veille.",
       ],
-      hint: "Regardez la forme du verbe qui précède そう : forme neutre complète ou radical ?",
+      hint: "Regarde la forme du verbe qui précède そう : forme neutre complète ou radical ?",
     },
     {
       id: "unit-35-ex4",
@@ -579,7 +579,7 @@ export const unit35: CourseUnit = {
     {
       id: "unit-35-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Prenez ce médicament après les repas. »",
+      question: "Remets les éléments dans l'ordre : « Prenez ce médicament après les repas. »",
       correctAnswer: "この薬は食後に飲んでください。",
       options: ["この", "薬", "は", "食後に", "飲んで", "ください"],
       hint: "Le thème ouvre la phrase, la consigne la ferme.",
@@ -601,12 +601,12 @@ export const unit35: CourseUnit = {
         "setsumei shite kudasai.",
         "setsumei shite.",
       ],
-      hint: "Cherchez la forme qui empile le verbe humble, le potentiel et la question négative.",
+      hint: "Cherche la forme qui empile le verbe humble, le potentiel et la question négative.",
     },
     {
       id: "unit-35-ex8",
       type: "translate",
-      question: "Traduisez : « Je voudrais m'inscrire à l'assurance maladie nationale. »",
+      question: "Traduis : « Je voudrais m'inscrire à l'assurance maladie nationale. »",
       correctAnswer: "国民健康保険に入りたいです。",
       options: [
         "国民健康保険に入りたいです。",

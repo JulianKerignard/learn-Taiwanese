@@ -158,7 +158,7 @@ const healthLesson: Lesson = {
   title: "La santé",
   titleNative: "健康",
   description:
-    "Naviguez le système de santé taïwanais, décrivez vos symptômes et gérez les urgences.",
+    "Repère-toi dans le système de santé taïwanais, décris tes symptômes et gère les urgences.",
   icon: "醫",
   category: "survival",
   order: 9,
@@ -367,7 +367,7 @@ const healthLesson: Lesson = {
       reading: "ㄨㄛˇ ㄉㄨㄟˋ ___ ㄍㄨㄛˋ ㄇㄧㄣˇ",
       french: "Je suis allergique à ___.",
       english: "I'm allergic to ___.",
-      context: "Remplissez le blanc avec l'aliment ou le médicament.",
+      context: "Remplis le blanc avec l'aliment ou le médicament.",
     },
     {
       native: "最近的醫院在哪裡？",
@@ -382,7 +382,7 @@ const healthLesson: Lesson = {
       reading: "ㄑㄧㄥˇ ㄅㄤ ㄨㄛˇ ㄐㄧㄠˋ ㄐㄧㄡˋ ㄏㄨˋ ㄔㄜ",
       french: "Appelez une ambulance s'il vous plaît !",
       english: "Please call an ambulance!",
-      context: "En cas d'urgence, composez le 119.",
+      context: "En cas d'urgence, compose le 119.",
     },
     {
       native: "多喝水，多休息。",
@@ -390,7 +390,7 @@ const healthLesson: Lesson = {
       reading: "ㄉㄨㄛ ㄏㄜ ㄕㄨㄟˇ ㄉㄨㄛ ㄒㄧㄡ ㄒㄧˊ",
       french: "Bois beaucoup d'eau et repose-toi.",
       english: "Drink lots of water and rest well.",
-      context: "Le conseil médical universel taïwanais — vous l'entendrez souvent !",
+      context: "Le conseil médical universel taïwanais — tu l'entendras souvent !",
     },
     {
       native: "這個藥一天吃幾次？",

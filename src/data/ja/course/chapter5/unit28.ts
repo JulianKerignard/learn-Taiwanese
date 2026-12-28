@@ -522,11 +522,11 @@ export const unit28: CourseUnit = {
     {
       id: "unit-28-ex4",
       type: "fill-blank",
-      question: "Votre collègue vient de dire qu’il part à Kyoto. Vous répondez : 京都へ行く ___ 、新幹線が便利ですよ。",
+      question: "Ton collègue vient de dire qu’il part à Kyoto. Tu réponds : 京都へ行く ___ 、新幹線が便利ですよ。",
       correctAnswer: "なら",
       options: ["なら", "と", "たら", "ば"],
       optionsHint: ["nara", "to", "tara", "ba"],
-      hint: "Vous rebondissez sur une information que l’autre vient de donner.",
+      hint: "Tu rebondis sur une information que l’autre vient de donner.",
     },
     {
       id: "unit-28-ex5",
@@ -557,7 +557,7 @@ export const unit28: CourseUnit = {
     {
       id: "unit-28-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l’ordre : « Si on appuie sur le bouton, le billet sort. »",
+      question: "Remets les éléments dans l’ordre : « Si on appuie sur le bouton, le billet sort. »",
       correctAnswer: "ボタンを押すと、切符が出ます。",
       options: ["ボタン", "を", "押す", "と", "切符", "が", "出ます"],
       hint: "Devant と, le verbe reste à la forme du dictionnaire.",
@@ -565,7 +565,7 @@ export const unit28: CourseUnit = {
     {
       id: "unit-28-ex8",
       type: "translate",
-      question: "Traduisez : « Si c’est bon marché, j’achèterai. » (hypothèse générale, avec ば)",
+      question: "Traduis : « Si c’est bon marché, j’achèterai. » (hypothèse générale, avec ば)",
       correctAnswer: "安ければ、買います。",
       options: ["安ければ、買います。", "安いば、買います。", "安いければ、買います。", "安くば、買います。"],
       optionsHint: [

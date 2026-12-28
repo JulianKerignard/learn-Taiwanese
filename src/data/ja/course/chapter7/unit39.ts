@@ -12,7 +12,7 @@ export const unit39: CourseUnit = {
 
   sections: [
     {
-      title: "Deux そうだ : ce qu'on vous a dit, ce que vous voyez",
+      title: "Deux そうだ : ce qu'on t'a dit, ce que tu vois",
       type: "grammar",
       content: [
         {
@@ -201,7 +201,7 @@ export const unit39: CourseUnit = {
         native: "本当ですか。空を見ると、今にも降りそうですね。",
         romanization: "hontou desu ka. sora o miru to, ima ni mo furisou desu ne.",
         french: "Vraiment ? À voir le ciel, on dirait qu'il va pleuvoir d'une minute à l'autre.",
-        note: "降りそう, sur la base des ます : jugement visuel immédiat. Comparez avec 降るそうです de la réplique précédente — même そう, source opposée.",
+        note: "降りそう, sur la base des ます : jugement visuel immédiat. Compare avec 降るそうです de la réplique précédente — même そう, source opposée.",
       },
       {
         speaker: "佐藤",
@@ -222,7 +222,7 @@ export const unit39: CourseUnit = {
         native: "いや、まだのようです。さっき普通に準備していましたから。",
         romanization: "iya, mada no you desu. sakki futsuu ni junbi shite imashita kara.",
         french: "Non, apparemment pas encore. Il préparait tout normalement il y a un instant.",
-        note: "ようです s'appuie sur un indice observé, donné juste après avec から. Notez まだの + ようです : devant ようだ, un nom ou un adverbe nominalisé prend の.",
+        note: "ようです s'appuie sur un indice observé, donné juste après avec から. Note まだの + ようです : devant ようだ, un nom ou un adverbe nominalisé prend の.",
       },
       {
         speaker: "木村",
@@ -496,12 +496,12 @@ export const unit39: CourseUnit = {
         "Les deux disent la même chose, seul le registre de politesse change",
         "降りそうです est simplement la forme polie de 降るそうです",
       ],
-      hint: "Regardez la forme du verbe devant そう : complète ou amputée ?",
+      hint: "Regarde la forme du verbe devant そう : complète ou amputée ?",
     },
     {
       id: "unit-39-ex2",
       type: "fill-blank",
-      question: "Vous regardez un gâteau et vous jugez d'après son aspect. Complétez : 「このケーキ、___ ですね。」",
+      question: "Tu regardes un gâteau et tu juges d'après son aspect. Complète : 「このケーキ、___ ですね。」",
       correctAnswer: "おいしそう",
       options: ["おいしそう", "おいしいそう", "おいしそうな", "おいしいらしい"],
       optionsHint: ["oishisou", "oishii sou", "oishisou na", "oishii rashii"],
@@ -524,7 +524,7 @@ export const unit39: CourseUnit = {
     {
       id: "unit-39-ex4",
       type: "fill-blank",
-      question: "Complétez avec la forme qui exprime le devoir moral : 「学生はもっと本を読む___だ。」",
+      question: "Complète avec la forme qui exprime le devoir moral : 「学生はもっと本を読む___だ。」",
       correctAnswer: "べき",
       options: ["べき", "はず", "らしい", "そう"],
       optionsHint: ["beki", "hazu", "rashii", "sou"],
@@ -542,12 +542,12 @@ export const unit39: CourseUnit = {
         "Un typhon devrait logiquement arriver demain.",
         "La météo a annoncé qu'il ferait beau demain.",
       ],
-      hint: "Écoutez la source annoncée au début, puis la forme du verbe devant そう.",
+      hint: "Écoute la source annoncée au début, puis la forme du verbe devant そう.",
     },
     {
       id: "unit-39-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « On dirait que le train a du retard. »",
+      question: "Remets les éléments dans l'ordre : « On dirait que le train a du retard. »",
       correctAnswer: "電車が遅れているようです。",
       options: ["電車", "が", "遅れて", "いる", "ようです"],
       hint: "Le marqueur de déduction se place tout à la fin, après la forme neutre du verbe.",
@@ -563,12 +563,12 @@ export const unit39: CourseUnit = {
         "みたいだ est nettement plus formel que ようだ et s'emploie à l'écrit",
         "みたいだ ne peut s'employer qu'avec des adjectifs, jamais avec des noms",
       ],
-      hint: "Comparez 風邪のようです et 風邪みたいです.",
+      hint: "Compare 風邪のようです et 風邪みたいです.",
     },
     {
       id: "unit-39-ex8",
       type: "translate",
-      question: "Traduisez : « Il paraît que M. Tanaka a quitté l'entreprise. » (information entendue, rapportée telle quelle)",
+      question: "Traduis : « Il paraît que M. Tanaka a quitté l'entreprise. » (information entendue, rapportée telle quelle)",
       correctAnswer: "田中さんは会社をやめたそうです。",
       options: [
         "田中さんは会社をやめたそうです。",
@@ -588,7 +588,7 @@ export const unit39: CourseUnit = {
         "たなかさんはかいしゃをやめるそうです。",
         "たなかさんはかいしゃをやめるはずです。",
       ],
-      hint: "L'action est déjà accomplie, et l'information est rapportée : vérifiez le temps du verbe et la forme devant そう.",
+      hint: "L'action est déjà accomplie, et l'information est rapportée : vérifie le temps du verbe et la forme devant そう.",
     },
   ],
 

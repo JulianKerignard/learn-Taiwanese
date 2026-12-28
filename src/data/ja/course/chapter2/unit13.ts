@@ -7,7 +7,7 @@ export const unit13: CourseUnit = {
   titleNative: "基本の助詞",
   chapter: 2,
   description:
-    "Les particules qui structurent presque toutes les phrases japonaises, は et が en tête. À la fin de l'unité vous savez dire qui fait quoi, où, avec qui, et de quand à quand.",
+    "Les particules qui structurent presque toutes les phrases japonaises, は et が en tête. À la fin de l'unité tu sais dire qui fait quoi, où, avec qui, et de quand à quand.",
   icon: "は",
 
   sections: [
@@ -185,7 +185,7 @@ export const unit13: CourseUnit = {
 
   dialogue: {
     context:
-      "Vendredi soir, dans un bureau de Tokyo. Yuki propose une sortie à Tanaka. Les verbes sont à la forme polie en -ます, que le chapitre suivant détaille : ici, suivez uniquement les particules.",
+      "Vendredi soir, dans un bureau de Tokyo. Yuki propose une sortie à Tanaka. Les verbes sont à la forme polie en -ます, que le chapitre suivant détaille : ici, suis uniquement les particules.",
     lines: [
       {
         speaker: "Yuki",
@@ -294,7 +294,7 @@ export const unit13: CourseUnit = {
     {
       id: "unit-13-ex4",
       type: "comprehension",
-      question: "On vous demande だれが 行きますか。 Vous répondez « C'est moi qui y vais ». Quelle forme ?",
+      question: "On te demande だれが 行きますか。 Tu réponds « C'est moi qui y vais ». Quelle forme ?",
       correctAnswer: "わたしが行きます。",
       options: ["わたしが行きます。", "わたしは行きます。", "わたしも行きます。", "わたしを行きます。"],
       optionsReading: ["わたしがいきます。", "わたしはいきます。", "わたしもいきます。", "わたしをいきます。"],
@@ -303,7 +303,7 @@ export const unit13: CourseUnit = {
     {
       id: "unit-13-ex5",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Je regarde un film avec un ami. »",
+      question: "Remets dans l'ordre : « Je regarde un film avec un ami. »",
       correctAnswer: "ともだちとえいがを見ます。",
       options: ["ともだち", "と", "えいが", "を", "見ます"],
       optionsReading: ["ともだち", "と", "えいが", "を", "みます"],
@@ -334,7 +334,7 @@ export const unit13: CourseUnit = {
     {
       id: "unit-13-ex8",
       type: "translate",
-      question: "Traduisez : « Moi aussi, je vais à Shibuya. »",
+      question: "Traduis : « Moi aussi, je vais à Shibuya. »",
       correctAnswer: "わたしもしぶやに行きます。",
       options: [
         "わたしもしぶやに行きます。",

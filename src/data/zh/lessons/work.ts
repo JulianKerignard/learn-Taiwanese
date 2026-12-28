@@ -138,7 +138,7 @@ const workLesson: Lesson = {
   title: "Le travail",
   titleNative: "工作",
   description:
-    "Découvrez la culture du travail taïwanaise, la communication professionnelle et le vocabulaire du bureau.",
+    "Découvre la culture du travail taïwanaise, la communication professionnelle et le vocabulaire du bureau.",
   icon: "工",
   category: "daily",
   order: 8,
@@ -348,7 +348,7 @@ const workLesson: Lesson = {
       french: "Bon travail ! / Tu as bien bossé !",
       english: "Good job! / You've worked hard!",
       context:
-        "Expression universelle d'encouragement entre collègues. Utilisez-la souvent.",
+        "Expression universelle d'encouragement entre collègues. Utilise-la souvent.",
     },
     {
       native: "下班了！走吧！",

@@ -7,7 +7,7 @@ export const unit23: CourseUnit = {
   titleNative: "工作和學校",
   chapter: 5,
   description:
-    "Apprenez les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvrez la culture du travail à Taïwan.",
+    "Apprends les verbes modaux avancés, le vocabulaire du monde professionnel et scolaire, et découvre la culture du travail à Taïwan.",
   icon: "工",
 
   sections: [

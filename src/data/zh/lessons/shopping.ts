@@ -203,7 +203,7 @@ const shoppingLesson: Lesson = {
   title: "Faire du shopping",
   titleNative: "購物",
   description:
-    "Apprenez à négocier, payer et faire vos achats dans les marchés et magasins taïwanais.",
+    "Apprends à négocier, payer et faire tes achats dans les marchés et magasins taïwanais.",
   icon: "買",
   category: "daily",
   order: 5,
@@ -362,7 +362,7 @@ const shoppingLesson: Lesson = {
       french: "Je regarde juste.",
       english: "I'm just looking.",
       context:
-        "Phrase utile quand un vendeur vous approche et que vous n'êtes pas prêt à acheter.",
+        "Phrase utile quand un vendeur t'approche et que tu n'es pas prêt à acheter.",
     },
     {
       native: "可以用現金還是信用卡？",

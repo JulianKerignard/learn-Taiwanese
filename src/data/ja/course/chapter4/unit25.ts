@@ -541,7 +541,7 @@ export const unit25: CourseUnit = {
       id: "unit-25-ex4",
       type: "comprehension",
       question:
-        "Votre entreprise vient de vous affecter à une mission à Osaka la semaine prochaine. Quelle formulation convient ?",
+        "Ton entreprise vient de t'affecter à une mission à Osaka la semaine prochaine. Quelle formulation convient ?",
       correctAnswer: "来週、大阪へ出張する予定です。",
       options: [
         "来週、大阪へ出張する予定です。",
@@ -555,7 +555,7 @@ export const unit25: CourseUnit = {
         "raishuu, Oosaka e shucchou shiyou to omoimasu.",
         "raishuu, Oosaka e shucchou shitagatte imasu.",
       ],
-      hint: "La décision ne vient pas de vous : elle est inscrite au calendrier.",
+      hint: "La décision ne vient pas de toi : elle est inscrite au calendrier.",
     },
     {
       id: "unit-25-ex5",
@@ -568,12 +568,12 @@ export const unit25: CourseUnit = {
         "Ce week-end, mon ami veut aller aux sources chaudes.",
         "Le week-end dernier, j'ai réservé une auberge à source chaude.",
       ],
-      hint: "Repérez la forme volitive 行こう, puis と思います.",
+      hint: "Repère la forme volitive 行こう, puis と思います.",
     },
     {
       id: "unit-25-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « La semaine prochaine, j'ai l'intention d'aller à Kyoto. »",
+      question: "Remets les éléments dans l'ordre : « La semaine prochaine, j'ai l'intention d'aller à Kyoto. »",
       correctAnswer: "来週、京都へ行くつもりです。",
       options: ["来週", "京都", "へ", "行く", "つもり", "です"],
       hint: "Le repère temporel ouvre la phrase ; つもり suit la forme neutre.",
@@ -581,7 +581,7 @@ export const unit25: CourseUnit = {
     {
       id: "unit-25-ex7",
       type: "comprehension",
-      question: "Votre chef entre dans la salle de réunion. Comment lui proposez-vous un café ?",
+      question: "Ton chef entre dans la salle de réunion. Comment lui proposes-tu un café ?",
       correctAnswer: "コーヒーでもいかがですか。",
       options: [
         "コーヒーでもいかがですか。",
@@ -606,7 +606,7 @@ export const unit25: CourseUnit = {
     {
       id: "unit-25-ex8",
       type: "translate",
-      question: "Traduisez : « Je voudrais un nouvel ordinateur. »",
+      question: "Traduis : « Je voudrais un nouvel ordinateur. »",
       correctAnswer: "新しいパソコンが欲しいです。",
       options: [
         "新しいパソコンが欲しいです。",
@@ -626,7 +626,7 @@ export const unit25: CourseUnit = {
         "あたらしいパソコンがかいたいでした。",
         "あたらしいパソコンはほしいくないです。",
       ],
-      hint: "Il s'agit d'un objet, pas d'une action, et le sujet est vous.",
+      hint: "Il s'agit d'un objet, pas d'une action, et le sujet est toi.",
     },
   ],
 

@@ -7,7 +7,7 @@ export const unit07: CourseUnit = {
   titleNative: "問問題",
   chapter: 1,
   description:
-    "Maîtrisez les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taïwan.",
+    "Maîtrise les mots interrogatifs et les trois façons de poser une question en chinois. Indispensable pour survivre à Taïwan.",
   icon: "問",
 
   sections: [
@@ -188,7 +188,7 @@ export const unit07: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes perdu dans le quartier de Ximending (西門町) à Taipei et cherchez la station de MRT.",
+      "Tu es perdu dans le quartier de Ximending (西門町) à Taipei et cherches la station de métro.",
     lines: [
       {
         speaker: "Vous",

@@ -7,7 +7,7 @@ export const unit28: CourseUnit = {
   titleNative: "量詞第三部分：精通",
   chapter: 6,
   description:
-    "Maîtrisez 30+ classificateurs courants, apprenez à les utiliser dans des situations réelles à Taïwan, et testez vos connaissances.",
+    "Maîtrise plus de 30 classificateurs courants, apprends à les utiliser dans des situations réelles à Taïwan, et teste tes connaissances.",
   icon: "量",
 
   sections: [
@@ -437,7 +437,7 @@ export const unit28: CourseUnit = {
       id: "unit-28-ex5",
       type: "comprehension",
       question:
-        "Quel classificateur utiliser si vous ne connaissez pas le bon ?",
+        "Quel classificateur utiliser si tu ne connais pas le bon ?",
       correctAnswer: "個 — le classificateur universel",
       options: [
         "個 — le classificateur universel",

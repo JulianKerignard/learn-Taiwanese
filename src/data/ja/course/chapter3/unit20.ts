@@ -7,7 +7,7 @@ export const unit20: CourseUnit = {
   titleNative: "過去形：きのうのことを話す",
   chapter: 3,
   description:
-    "Mettre au passé les verbes, les adjectifs et です, puis enchaîner les étapes d'un récit avec まず、それから、さいごに. À la fin de l'unité vous racontez votre journée d'hier en cinq phrases.",
+    "Mettre au passé les verbes, les adjectifs et です, puis enchaîner les étapes d'un récit avec まず、それから、さいごに. À la fin de l'unité tu racontes ta journée d'hier en cinq phrases.",
   icon: "昨",
 
   sections: [
@@ -204,7 +204,7 @@ export const unit20: CourseUnit = {
         native: "どうでしたか。",
         romanization: "dou deshita ka.",
         french: "C'était comment ?",
-        note: "La question passe-partout pour demander un avis sur un événement passé. Au présent : どうですか. Apprenez les deux comme un couple.",
+        note: "La question passe-partout pour demander un avis sur un événement passé. Au présent : どうですか. Apprends les deux comme un couple.",
       },
       {
         speaker: "山田",
@@ -474,12 +474,12 @@ export const unit20: CourseUnit = {
         "Hier, il faisait beau.",
         "Demain, il va pleuvoir.",
       ],
-      hint: "Écoutez le marqueur temporel, puis la forme de です.",
+      hint: "Écoute le marqueur temporel, puis la forme de です.",
     },
     {
       id: "unit-20-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Hier, j'ai retrouvé un ami. »",
+      question: "Remets les éléments dans l'ordre : « Hier, j'ai retrouvé un ami. »",
       correctAnswer: "きのう、友だちに会いました。",
       options: ["きのう", "友だち", "に", "会いました"],
       hint: "Le repère temporel ouvre la phrase, le verbe la ferme.",
@@ -491,12 +491,12 @@ export const unit20: CourseUnit = {
       correctAnswer: "さいごに",
       options: ["さいごに", "まず", "それから", "そのあと"],
       optionsHint: ["saigo ni", "mazu", "sorekara", "sono ato"],
-      hint: "Celui qui signale que vous rendez la parole.",
+      hint: "Celui qui signale que tu rends la parole.",
     },
     {
       id: "unit-20-ex8",
       type: "translate",
-      question: "Traduisez : « La semaine dernière, je ne suis pas allé à l'école. »",
+      question: "Traduis : « La semaine dernière, je ne suis pas allé à l'école. »",
       correctAnswer: "先週、学校に行きませんでした。",
       options: [
         "先週、学校に行きませんでした。",
@@ -510,7 +510,7 @@ export const unit20: CourseUnit = {
         "senshuu, gakkou ni ikanai deshita.",
         "kinou, gakkou ni ikimasen deshita.",
       ],
-      hint: "Vérifiez le repère temporel et la négation passée.",
+      hint: "Vérifie le repère temporel et la négation passée.",
     },
   ],
 

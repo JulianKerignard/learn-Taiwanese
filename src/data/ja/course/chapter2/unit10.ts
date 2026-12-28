@@ -196,7 +196,7 @@ export const unit10: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une boutique de souvenirs. Vous demandez un prix, vous le trouvez élevé, la vendeuse vous propose autre chose. Tous les montants de la scène révisent les liaisons de l'unité.",
+      "Dans une boutique de souvenirs. Tu demandes un prix, tu le trouves élevé, la vendeuse te propose autre chose. Tous les montants de la scène révisent les liaisons de l'unité.",
     lines: [
       {
         speaker: "Vous",
@@ -210,7 +210,7 @@ export const unit10: CourseUnit = {
         native: "それは千八百円です。",
         romanization: "sore wa sen happyaku en desu.",
         french: "Cela fait 1 800 yens.",
-        note: "八百 se dit はっぴゃく, jamais はちひゃく. Notez aussi le それ : de son point de vue, l'objet est dans votre sphère.",
+        note: "八百 se dit はっぴゃく, jamais はちひゃく. Note aussi le それ : de son point de vue, l'objet est dans ta sphère.",
       },
       {
         speaker: "Vous",
@@ -224,7 +224,7 @@ export const unit10: CourseUnit = {
         native: "こちらは九百円です。",
         romanization: "kochira wa kyuuhyaku en desu.",
         french: "Celui-ci est à 900 yens.",
-        note: "Le personnel de vente dit こちら là où vous diriez これ : c'est la forme déférente du commerce.",
+        note: "Le personnel de vente dit こちら là où tu dirais これ : c'est la forme déférente du commerce.",
       },
       {
         speaker: "Vous",
@@ -303,7 +303,7 @@ export const unit10: CourseUnit = {
       options: ["じゅうごまんえん", "ひゃくごじゅうせんえん", "いちまんごせんえん", "ごじゅうまんえん"],
       optionsHint: ["juugoman en", "hyaku gojuu sen en", "ichiman gosen en", "gojuuman en"],
       optionsReading: ["じゅうごまんえん", "ひゃくごじゅうせんえん", "いちまんごせんえん", "ごじゅうまんえん"],
-      hint: "Coupez le nombre quatre chiffres avant la fin : 15 | 0000.",
+      hint: "Coupe le nombre quatre chiffres avant la fin : 15 | 0000.",
     },
     {
       id: "unit-10-ex4",
@@ -316,7 +316,7 @@ export const unit10: CourseUnit = {
         "Parce que しち ne s'emploie qu'après 十",
         "Parce que なな est la seule lecture correcte de 七",
       ],
-      hint: "Pensez au bruit d'un quai de gare.",
+      hint: "Pense au bruit d'un quai de gare.",
     },
     {
       id: "unit-10-ex5",
@@ -329,7 +329,7 @@ export const unit10: CourseUnit = {
     {
       id: "unit-10-ex6",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Ceci coûte 1 000 yens. »",
+      question: "Remets dans l'ordre : « Ceci coûte 1 000 yens. »",
       correctAnswer: "これは千円です。",
       options: ["これ", "は", "千円", "です"],
       hint: "Sujet, particule は, montant, です.",
@@ -337,7 +337,7 @@ export const unit10: CourseUnit = {
     {
       id: "unit-10-ex7",
       type: "translate",
-      question: "Traduisez : « Quel âge as-tu ? » (à un enfant)",
+      question: "Traduis : « Quel âge as-tu ? » (à un enfant)",
       correctAnswer: "なんさいですか。",
       options: ["なんさいですか。", "なんじですか。", "いくらですか。", "なんにんですか。"],
       optionsHint: ["quel âge", "quelle heure", "combien ça coûte", "combien de personnes"],

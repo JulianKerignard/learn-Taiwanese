@@ -7,7 +7,7 @@ export const unit71: CourseUnit = {
   titleNative: "HSK一級總複習完整版",
   chapter: 2,
   description:
-    "Examen final couvrant l'intégralité du niveau HSK 1 : compréhension orale, compréhension écrite et production. Réussissez ce test pour valider votre niveau et passer au HSK 2.",
+    "Examen final couvrant l'intégralité du niveau HSK 1 : compréhension orale, compréhension écrite et production. Réussis ce test pour valider ton niveau et passer au HSK 2.",
   icon: "複",
 
   sections: [
@@ -293,7 +293,7 @@ export const unit71: CourseUnit = {
     {
       id: "unit-71-ex11",
       type: "translate",
-      question: "Traduisez en chinois : « Parce qu'il fait froid aujourd'hui, je porte une veste et un chapeau. »",
+      question: "Traduis en chinois : « Parce qu'il fait froid aujourd'hui, je porte une veste et un chapeau. »",
       correctAnswer: "因為今天很冷，所以我穿了一件外套，戴了一頂帽子。",
       options: [
         "因為今天很冷，所以我穿了一件外套，戴了一頂帽子。",
@@ -311,7 +311,7 @@ export const unit71: CourseUnit = {
     {
       id: "unit-71-ex12",
       type: "translate",
-      question: "Traduisez en chinois : « Mon chat aime dormir sur la chaise, mon chien aime dormir sous la table. »",
+      question: "Traduis en chinois : « Mon chat aime dormir sur la chaise, mon chien aime dormir sous la table. »",
       correctAnswer: "我的貓喜歡在椅子上面睡覺，我的狗喜歡在桌子下面睡覺。",
       options: [
         "我的貓喜歡在椅子上面睡覺，我的狗喜歡在桌子下面睡覺。",
@@ -329,7 +329,7 @@ export const unit71: CourseUnit = {
     {
       id: "unit-71-ex13",
       type: "translate",
-      question: "Traduisez en chinois : « Demain matin à huit heures, on se retrouve devant l'école, d'accord ? »",
+      question: "Traduis en chinois : « Demain matin à huit heures, on se retrouve devant l'école, d'accord ? »",
       correctAnswer: "明天早上八點，我們在學校前面見面，好不好？",
       options: [
         "明天早上八點，我們在學校前面見面，好不好？",
@@ -349,7 +349,7 @@ export const unit71: CourseUnit = {
     {
       id: "unit-71-ex14",
       type: "reorder",
-      question: "Remettez dans l'ordre : 所以 / 下雨 / 不去 / 因為 / 公園 / 我們",
+      question: "Remets dans l'ordre : 所以 / 下雨 / 不去 / 因為 / 公園 / 我們",
       correctAnswer: "因為下雨所以我們不去公園",
       options: ["因為", "下雨", "所以", "我們", "不去", "公園"],
       optionsHint: ["yīnwèi", "xiàyǔ", "suǒyǐ", "wǒmen", "bú qù", "gōngyuán"],
@@ -366,7 +366,7 @@ export const unit71: CourseUnit = {
     {
       id: "unit-71-ex15",
       type: "reorder",
-      question: "Remettez dans l'ordre : 在 / 見面 / 我們 / 八點 / 學校 / 明天 / 前面",
+      question: "Remets dans l'ordre : 在 / 見面 / 我們 / 八點 / 學校 / 明天 / 前面",
       correctAnswer: "明天八點我們在學校前面見面",
       options: ["明天", "八點", "我們", "在", "學校", "前面", "見面"],
       optionsHint: ["míngtiān", "bā diǎn", "wǒmen", "zài", "xuéxiào", "qiánmiàn", "jiànmiàn"],

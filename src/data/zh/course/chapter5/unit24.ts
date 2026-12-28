@@ -7,7 +7,7 @@ export const unit24: CourseUnit = {
   titleNative: "天氣和季節",
   chapter: 5,
   description:
-    "Apprenez les structures conditionnelles, le vocabulaire météo, et découvrez le climat subtropical unique de Taïwan.",
+    "Apprends les structures conditionnelles, le vocabulaire météo, et découvre le climat subtropical unique de Taïwan.",
   icon: "季",
 
   sections: [

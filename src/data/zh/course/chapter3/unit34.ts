@@ -7,7 +7,7 @@ export const unit34: CourseUnit = {
   titleNative: "練習二——造句練習",
   chapter: 3,
   description:
-    "Unité de pratique intensive centrée sur la production. Vous allez traduire et construire des phrases avec 了/過/會, les comparaisons (比/更/最), et les connecteurs (因為/所以, 可是, 先/然後). Aucune nouvelle grammaire — que de l'entraînement.",
+    "Unité de pratique intensive centrée sur la production. Tu vas traduire et construire des phrases avec 了/過/會, les comparaisons (比/更/最), et les connecteurs (因為/所以, 可是, 先/然後). Aucune nouvelle grammaire — que de l'entraînement.",
   icon: "句",
 
   sections: [
@@ -271,7 +271,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex1",
       type: "translate",
-      question: "Traduisez : « J'ai déjà visité Taipei. »",
+      question: "Traduis : « J'ai déjà visité Taipei. »",
       correctAnswer: "我去過台北。",
       options: [
         "我去過台北。",
@@ -290,7 +290,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex2",
       type: "translate",
-      question: "Traduisez : « J'ai mangé ce matin. »",
+      question: "Traduis : « J'ai mangé ce matin. »",
       correctAnswer: "我早上吃了飯。",
       options: [
         "我早上吃了飯。",
@@ -309,7 +309,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex3",
       type: "translate",
-      question: "Traduisez : « Demain il va pleuvoir. »",
+      question: "Traduis : « Demain il va pleuvoir. »",
       correctAnswer: "明天會下雨。",
       options: [
         "明天會下雨。",
@@ -328,7 +328,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex4",
       type: "translate",
-      question: "Traduisez : « Je n'ai jamais mangé de tofu puant. »",
+      question: "Traduis : « Je n'ai jamais mangé de tofu puant. »",
       correctAnswer: "我沒吃過臭豆腐。",
       options: [
         "我沒吃過臭豆腐。",
@@ -347,7 +347,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex5",
       type: "translate",
-      question: "Traduisez : « Je pense que Taïwan est plus beau que la France. »",
+      question: "Traduis : « Je pense que Taïwan est plus beau que la France. »",
       correctAnswer: "我覺得台灣比法國漂亮。",
       options: [
         "我覺得台灣比法國漂亮。",
@@ -366,7 +366,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex6",
       type: "translate",
-      question: "Traduisez : « Le bubble tea est le plus délicieux. »",
+      question: "Traduis : « Le bubble tea est le plus délicieux. »",
       correctAnswer: "珍珠奶茶最好喝。",
       options: [
         "珍珠奶茶最好喝。",
@@ -385,7 +385,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex7",
       type: "translate",
-      question: "Traduisez : « Ce restaurant est encore moins cher. »",
+      question: "Traduis : « Ce restaurant est encore moins cher. »",
       correctAnswer: "這家餐廳更便宜。",
       options: [
         "這家餐廳更便宜。",
@@ -404,7 +404,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex8",
       type: "translate",
-      question: "Traduisez : « Parce qu'il pleut, je ne sors pas. »",
+      question: "Traduis : « Parce qu'il pleut, je ne sors pas. »",
       correctAnswer: "因為下雨，所以我不出門。",
       options: [
         "因為下雨，所以我不出門。",
@@ -423,7 +423,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex9",
       type: "translate",
-      question: "Traduisez : « Je veux y aller mais je n'ai pas d'argent. »",
+      question: "Traduis : « Je veux y aller mais je n'ai pas d'argent. »",
       correctAnswer: "我想去，可是我沒有錢。",
       options: [
         "我想去，可是我沒有錢。",
@@ -442,7 +442,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex10",
       type: "translate",
-      question: "Traduisez : « D'abord manger, ensuite aller voir un film. »",
+      question: "Traduis : « D'abord manger, ensuite aller voir un film. »",
       correctAnswer: "先吃飯，然後去看電影。",
       options: [
         "先吃飯，然後去看電影。",
@@ -461,7 +461,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex11",
       type: "reorder",
-      question: "Remettez dans l'ordre : 比 / 漂亮 / 覺得 / 法國 / 我 / 台灣",
+      question: "Remets dans l'ordre : 比 / 漂亮 / 覺得 / 法國 / 我 / 台灣",
       correctAnswer: "我覺得台灣比法國漂亮",
       options: ["我", "覺得", "台灣", "比", "法國", "漂亮"],
       hint: "Structure : Sujet + 覺得 + A + 比 + B + Adjectif",
@@ -471,7 +471,7 @@ export const unit34: CourseUnit = {
       id: "unit-34-ex12",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 然後 / 先 / 看電影 / 去 / 吃飯",
+        "Remets dans l'ordre : 然後 / 先 / 看電影 / 去 / 吃飯",
       correctAnswer: "先吃飯然後去看電影",
       options: ["先", "吃飯", "然後", "去", "看電影"],
       hint: "Structure : 先 + Action 1，然後 + Action 2",

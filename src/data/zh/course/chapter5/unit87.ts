@@ -238,7 +238,7 @@ export const unit87: CourseUnit = {
     {
       id: "unit-87-ex2",
       type: "translate",
-      question: "Corrigez cette phrase : *台灣比法國很熱。",
+      question: "Corrige cette phrase : *台灣比法國很熱。",
       correctAnswer: "台灣比法國熱",
       options: [
         "台灣比法國熱",
@@ -285,7 +285,7 @@ export const unit87: CourseUnit = {
     {
       id: "unit-87-ex5",
       type: "translate",
-      question: "Corrigez : *我昨天不去超市。",
+      question: "Corrige : *我昨天不去超市。",
       correctAnswer: "我昨天沒去超市",
       options: [
         "我昨天沒去超市",
@@ -309,7 +309,7 @@ export const unit87: CourseUnit = {
     {
       id: "unit-87-ex6",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Bien que je vienne d'arriver, j'ai déjà goûté beaucoup de plats. »",
+      question: "Remets dans l'ordre : « Bien que je vienne d'arriver, j'ai déjà goûté beaucoup de plats. »",
       correctAnswer: "雖然我剛來，但是我已經吃過很多菜了",
       options: [
         "雖然",
@@ -362,7 +362,7 @@ export const unit87: CourseUnit = {
     {
       id: "unit-87-ex9",
       type: "translate",
-      question: "Traduisez : « Du moment que tu étudies chaque jour, tu comprendras vite. »",
+      question: "Traduis : « Du moment que tu étudies chaque jour, tu comprendras vite. »",
       correctAnswer: "只要你每天學，就很快會懂",
       options: [
         "只要你每天學，就很快會懂",
@@ -386,7 +386,7 @@ export const unit87: CourseUnit = {
     {
       id: "unit-87-ex10",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Je viens de finir le travail, je suis sur le point de rentrer. »",
+      question: "Remets dans l'ordre : « Je viens de finir le travail, je suis sur le point de rentrer. »",
       correctAnswer: "我剛做完工作，快要回家了",
       options: [
         "我",

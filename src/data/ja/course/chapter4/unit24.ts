@@ -31,7 +31,7 @@ export const unit24: CourseUnit = {
           romanization: "kakimasu → kaku / nomimasu → nomu / machimasu → matsu",
           translation: "écrire / boire / attendre",
           content:
-            "La more finale glisse d'une ligne dans le tableau des reading: き→く, み→む, ち→つ. Le tableau des kana appris au chapitre 1 n'était donc pas un simple support de lecture : c'est l'outil de conjugaison du japonais. Un verbe du groupe 1 se conjugue en se déplaçant dans une colonne.",
+            "La more finale glisse d'une ligne dans le tableau des kana : き→く, み→む, ち→つ. Le tableau des kana appris au chapitre 1 n'était donc pas un simple support de lecture : c'est l'outil de conjugaison du japonais. Un verbe du groupe 1 se conjugue en se déplaçant dans une colonne.",
         },
         {
           type: "warning",
@@ -641,7 +641,7 @@ export const unit24: CourseUnit = {
     {
       id: "unit-24-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « J'ai déjà fait l'ascension du mont Fuji. »",
+      question: "Remets les éléments dans l'ordre : « J'ai déjà fait l'ascension du mont Fuji. »",
       correctAnswer: "富士山に登ったことがあります。",
       options: ["富士山", "に", "登った", "こと", "が", "あります"],
       hint: "L'expérience se dit avec la forme passée du verbe, suivie de ことがあります.",
@@ -649,7 +649,7 @@ export const unit24: CourseUnit = {
     {
       id: "unit-24-ex8",
       type: "translate",
-      question: "Traduisez : « Je n'ai jamais conduit au Japon. »",
+      question: "Traduis : « Je n'ai jamais conduit au Japon. »",
       correctAnswer: "日本で運転したことがありません。",
       options: [
         "日本で運転したことがありません。",

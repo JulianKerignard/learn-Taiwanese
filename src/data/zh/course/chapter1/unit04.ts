@@ -7,7 +7,7 @@ export const unit04: CourseUnit = {
   titleNative: "自我介紹",
   chapter: 1,
   description:
-    "Apprenez à vous présenter, dire votre nom, votre nationalité et poser des questions sur les autres.",
+    "Apprends à te présenter, dire ton nom, ta nationalité et poser des questions sur les autres.",
   icon: "我",
 
   sections: [
@@ -73,7 +73,7 @@ export const unit04: CourseUnit = {
       ],
     },
     {
-      title: "Votre première conversation : le script",
+      title: "Ta première conversation : le script",
       type: "practice",
       content: [
         {
@@ -213,7 +213,7 @@ export const unit04: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous emménagez dans une colocation à Taipei et rencontrez votre colocataire pour la première fois.",
+      "Tu emménages dans une colocation à Taipei et rencontre ton colocataire pour la première fois.",
     lines: [
       {
         speaker: "Coloc",

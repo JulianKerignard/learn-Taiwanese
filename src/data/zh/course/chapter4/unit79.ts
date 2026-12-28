@@ -7,7 +7,7 @@ export const unit79: CourseUnit = {
   titleNative: "環境與自然",
   chapter: 4,
   description:
-    "Découvrez la nature spectaculaire de Taïwan — ses montagnes, ses mers et ses parcs nationaux. Apprenez le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taïwan.",
+    "Découvre la nature spectaculaire de Taïwan — ses montagnes, ses mers et ses parcs nationaux. Apprends le vocabulaire de l'environnement, du recyclage et des animaux emblématiques comme l'ours noir de Taïwan.",
   icon: "山",
 
   sections: [
@@ -169,7 +169,7 @@ export const unit79: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous faites une randonnée à 陽明山 (Yangmingshan) avec votre ami(e) 小華 (Xiǎo Huá) et vous parlez de la nature taïwanaise.",
+      "Tu fais une randonnée à 陽明山 (Yangmingshan) avec ton ami(e) 小華 (Xiǎo Huá) et tu parles de la nature taïwanaise.",
     lines: [
       {
         speaker: "你",
@@ -492,7 +492,7 @@ export const unit79: CourseUnit = {
     {
       id: "unit-79-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 垃圾車來了！",
+      question: "Écoute et choisis la bonne traduction de : 垃圾車來了！",
       correctAnswer: "Le camion poubelle arrive !",
       options: [
         "Le camion poubelle arrive !",

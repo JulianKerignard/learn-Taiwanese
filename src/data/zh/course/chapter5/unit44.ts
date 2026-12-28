@@ -210,7 +210,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex6",
       type: "comprehension",
-      question: "Un Taïwanais vous dit « 可能不行 ». Que veut-il dire ?",
+      question: "Un Taïwanais te dit « 可能不行 ». Que veut-il dire ?",
       correctAnswer: "C'est un refus poli — il dit non sans le dire directement",
       options: [
         "C'est un refus poli — il dit non sans le dire directement",

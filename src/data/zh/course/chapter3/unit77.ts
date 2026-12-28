@@ -7,7 +7,7 @@ export const unit77: CourseUnit = {
   titleNative: "動態助詞與時間表達",
   chapter: 3,
   description:
-    "Approfondissez l'expression du temps en chinois : l'action en cours avec 在/正在...呢, la durée avec verbe + 了 + durée + 了, et les marqueurs temporels 快要...了 (sur le point de) et 剛/剛才 (vient de).",
+    "Approfondis l'expression du temps en chinois : l'action en cours avec 在/正在...呢, la durée avec verbe + 了 + durée + 了, et les marqueurs temporels 快要...了 (sur le point de) et 剛/剛才 (vient de).",
   icon: "著",
 
   sections: [

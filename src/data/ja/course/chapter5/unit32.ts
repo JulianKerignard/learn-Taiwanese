@@ -522,12 +522,12 @@ export const unit32: CourseUnit = {
         "Mon père a pris une photo.",
         "C'est mon père qui est sur la photo.",
       ],
-      hint: "Écoutez le が : il marque le sujet à l'intérieur du groupe.",
+      hint: "Écoute le が : il marque le sujet à l'intérieur du groupe.",
     },
     {
       id: "unit-32-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Le livre que j'ai acheté hier est intéressant. »",
+      question: "Remets les éléments dans l'ordre : « Le livre que j'ai acheté hier est intéressant. »",
       correctAnswer: "昨日買った本はおもしろいです。",
       options: ["昨日", "買った", "本", "は", "おもしろいです"],
       optionsHint: ["kinou", "katta", "hon", "wa", "omoshiroi desu"],
@@ -556,7 +556,7 @@ export const unit32: CourseUnit = {
     {
       id: "unit-32-ex8",
       type: "translate",
-      question: "Traduisez : « Le restaurant où nous avons mangé hier était cher. »",
+      question: "Traduis : « Le restaurant où nous avons mangé hier était cher. »",
       correctAnswer: "昨日食べたレストランは高かったです。",
       options: [
         "昨日食べたレストランは高かったです。",

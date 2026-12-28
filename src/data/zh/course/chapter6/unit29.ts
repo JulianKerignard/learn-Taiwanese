@@ -7,7 +7,7 @@ export const unit29: CourseUnit = {
   titleNative: "總複習和下一步",
   chapter: 7,
   description:
-    "Révisez toute la grammaire apprise en 20 unités, découvrez les ressources pour continuer, et apprenez les expressions taïwanaises (台語) les plus courantes.",
+    "Révise toute la grammaire apprise en 20 unités, découvre les ressources pour continuer, et apprends les expressions taïwanaises (台語) les plus courantes.",
   icon: "步",
 
   sections: [
@@ -431,7 +431,7 @@ export const unit29: CourseUnit = {
       id: "unit-29-ex5",
       type: "translate",
       question:
-        "Traduisez : 如果你每天練習，你的中文就會進步。",
+        "Traduis : 如果你每天練習，你的中文就會進步。",
       correctAnswer: "Si tu pratiques tous les jours, ton chinois progressera.",
       options: [
         "Si tu pratiques tous les jours, ton chinois progressera.",

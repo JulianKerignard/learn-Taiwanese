@@ -7,7 +7,7 @@ export const unit18: CourseUnit = {
   titleNative: "電車で行きます",
   chapter: 3,
   description:
-    "Acheter un billet, trouver son quai, changer de ligne et demander son chemin. À la fin de cette unité vous traversez une ville japonaise sans vous perdre, avec deux particules et trois questions.",
+    "Acheter un billet, trouver son quai, changer de ligne et demander son chemin. À la fin de cette unité tu traverses une ville japonaise sans te perdre, avec deux particules et trois questions.",
   icon: "駅",
 
   sections: [
@@ -180,7 +180,7 @@ export const unit18: CourseUnit = {
 
   dialogue: {
     context:
-      "À la gare d'Ueno, à Tokyo. Vous voulez rejoindre Asakusa et vous ne savez pas quelle ligne prendre. Vous vous adressez à un employé près du portillon.",
+      "À la gare d'Ueno, à Tokyo. Tu veux rejoindre Asakusa et tu ne sais pas quelle ligne prendre. Tu t'adresses à un employé près du portillon.",
     lines: [
       {
         speaker: "Vous",
@@ -194,7 +194,7 @@ export const unit18: CourseUnit = {
         native: "銀座線ですね。地下鉄です。",
         romanization: "Ginza-sen desu ne. chikatetsu desu.",
         french: "La ligne Ginza, alors. C'est le métro.",
-        note: "ですね cherche votre accord : l'employé reformule votre demande avant d'y répondre, une habitude très courante.",
+        note: "ですね cherche ton accord : l'employé reformule ta demande avant d'y répondre, une habitude très courante.",
       },
       {
         speaker: "Vous",
@@ -207,7 +207,7 @@ export const unit18: CourseUnit = {
         native: "二番線です。乗り換えはありません。",
         romanization: "nibansen desu. norikae wa arimasen.",
         french: "Voie 2. Il n'y a pas de changement.",
-        note: "乗り換えはありません : littéralement « quant au changement, il n'y en a pas ». C'est la réponse que vous espérez entendre.",
+        note: "乗り換えはありません : littéralement « quant au changement, il n'y en a pas ». C'est la réponse que tu espères entendre.",
       },
       {
         speaker: "Vous",
@@ -221,7 +221,7 @@ export const unit18: CourseUnit = {
         native: "はい、そうです。ICカードもいいですよ。",
         romanization: "hai, sou desu. IC kaado mo ii desu yo.",
         french: "Oui, c'est ça. Vous pouvez aussi payer avec une carte IC.",
-        note: "も = « aussi ». よ signale une information que votre interlocuteur suppose nouvelle pour vous.",
+        note: "も = « aussi ». よ signale une information que ton interlocuteur suppose nouvelle pour toi.",
       },
     ],
   },
@@ -422,7 +422,7 @@ export const unit18: CourseUnit = {
       id: "unit-18-ex4",
       type: "comprehension",
       question:
-        "À Tokyo, vous passez d'une ligne JR à une ligne de métro. Que se passe-t-il concrètement ?",
+        "À Tokyo, tu passes d'une ligne JR à une ligne de métro. Que se passe-t-il concrètement ?",
       correctAnswer: "Vous sortez par un 改札, en franchissez un autre, et payez un second trajet",
       options: [
         "Vous sortez par un 改札, en franchissez un autre, et payez un second trajet",
@@ -448,7 +448,7 @@ export const unit18: CourseUnit = {
     {
       id: "unit-18-ex6",
       type: "translate",
-      question: "Traduisez : « Je voudrais aller à Asakusa. »",
+      question: "Traduis : « Je voudrais aller à Asakusa. »",
       correctAnswer: "浅草へ行きたいです。",
       options: [
         "浅草へ行きたいです。",
@@ -467,7 +467,7 @@ export const unit18: CourseUnit = {
     {
       id: "unit-18-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Je vais à la gare en train. »",
+      question: "Remets dans l'ordre : « Je vais à la gare en train. »",
       correctAnswer: "電車で駅へ行きます。",
       options: ["電車", "で", "駅", "へ", "行きます"],
       hint: "Le moyen d'abord, la destination ensuite, le verbe toujours en dernier.",

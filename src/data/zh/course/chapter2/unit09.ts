@@ -7,7 +7,7 @@ export const unit09: CourseUnit = {
   titleNative: "餐廳和夜市",
   chapter: 2,
   description:
-    "Commandez à manger, découvrez la cuisine taïwanaise incontournable et survivez aux marchés de nuit.",
+    "Commande à manger, découvre la cuisine taïwanaise incontournable et survis aux marchés de nuit.",
   icon: "餐",
 
   sections: [
@@ -208,7 +208,7 @@ export const unit09: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes au marché de nuit de Shilin (士林夜市) et vous commandez à un stand de street food.",
+      "Tu es au marché de nuit de Shilin (士林夜市) et tu commandes à un stand de cuisine de rue.",
     lines: [
       {
         speaker: "Vendeur",

@@ -33,7 +33,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Un avantage majeur du reading: il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais votre cerveau fait l'association malgré vous. Le zhuyin utilise des symboles propres au mandarin — pas de confusion possible.",
+            "Un avantage majeur du zhuyin : il ne crée pas de « béquille » de prononciation basée sur les sons français ou anglais. Le pinyin utilise des lettres latines (b, p, m, f...) qui poussent inconsciemment à prononcer comme en français ou en anglais. Par exemple, le « x » du pinyin n'a rien à voir avec le « x » français, mais votre cerveau fait l'association malgré vous. Le zhuyin utilise des symboles propres au mandarin — pas de confusion possible.",
         },
         {
           type: "tip",
@@ -218,7 +218,7 @@ export const unit31: CourseUnit = {
         {
           type: "text",
           content:
-            "Les marques de ton en reading: Ton 1 → aucune marque (le ton 1 est le « défaut »). Ton 2 → ˊ (accent aigu en haut à droite). Ton 3 → ˇ (caron en haut à droite). Ton 4 → ˋ (accent grave en haut à droite). Ton léger (neutre) → ˙ (point en haut à gauche, devant la syllabe).",
+            "Les marques de ton en zhuyin : Ton 1 → aucune marque (le ton 1 est le « défaut »). Ton 2 → ˊ (accent aigu en haut à droite). Ton 3 → ˇ (caron en haut à droite). Ton 4 → ˋ (accent grave en haut à droite). Ton léger (neutre) → ˙ (point en haut à gauche, devant la syllabe).",
         },
         {
           type: "warning",
@@ -317,7 +317,7 @@ export const unit31: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous demandez à votre ami taïwanais 小明 (Xiǎo Míng) comment écrire un mot en zhuyin.",
+      "Tu demandes à ton ami taïwanais 小明 (Xiǎo Míng) comment écrire un mot en zhuyin.",
     lines: [
       {
         speaker: "Vous",
@@ -558,7 +558,7 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex4",
       type: "translate",
-      question: "Convertissez en romanization: ㄋㄧˇ ㄏㄠˇ",
+      question: "Convertis en pinyin : ㄋㄧˇ ㄏㄠˇ",
       correctAnswer: "nǐ hǎo (bonjour)",
       options: [
         "nǐ hǎo (bonjour)",
@@ -570,7 +570,7 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex5",
       type: "translate",
-      question: "Convertissez en romanization: ㄒㄧㄝˋ ˙ㄒㄧㄝ",
+      question: "Convertis en pinyin : ㄒㄧㄝˋ ˙ㄒㄧㄝ",
       correctAnswer: "xiè xie (merci)",
       options: [
         "xiè xie (merci)",
@@ -605,7 +605,7 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex8",
       type: "translate",
-      question: "Convertissez en reading: Táiwān (台灣)",
+      question: "Convertis en zhuyin : Táiwān (台灣)",
       correctAnswer: "ㄊㄞˊ ㄨㄢ",
       options: [
         "ㄊㄞˊ ㄨㄢ",

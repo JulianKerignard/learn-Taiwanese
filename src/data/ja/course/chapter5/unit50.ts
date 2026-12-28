@@ -465,7 +465,7 @@ export const unit50: CourseUnit = {
     {
       id: "unit-50-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Après le cours, j'ai posé une question au professeur. »",
+      question: "Remets les éléments dans l'ordre : « Après le cours, j'ai posé une question au professeur. »",
       correctAnswer: "授業のあとで、先生に質問しました。",
       options: ["授業の", "あとで", "先生に", "質問しました"],
       hint: "Nom + のあとで, puis l'action.",
@@ -473,7 +473,7 @@ export const unit50: CourseUnit = {
     {
       id: "unit-50-ex8",
       type: "translate",
-      question: "Traduisez : « J'ai acheté cet ordinateur la semaine dernière (il est encore tout neuf). »",
+      question: "Traduis : « J'ai acheté cet ordinateur la semaine dernière (il est encore tout neuf). »",
       correctAnswer: "このパソコンは先週買ったばかりです。",
       options: [
         "このパソコンは先週買ったばかりです。",
@@ -509,7 +509,7 @@ export const unit50: CourseUnit = {
         "Un plat qu'on commande seulement le soir.",
         "Une livraison gratuite offerte aux clients fidèles.",
       ],
-      hint: "Pensez à 今、出たところです.",
+      hint: "Pense à 今、出たところです.",
     },
   ],
 

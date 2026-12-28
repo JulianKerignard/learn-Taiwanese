@@ -7,7 +7,7 @@ export const unit12: CourseUnit = {
   titleNative: "緊急狀況和健康",
   chapter: 2,
   description:
-    "Apprenez les phrases essentielles pour les urgences, consultez un médecin et découvrez l'excellent système de santé taïwanais.",
+    "Apprends les phrases essentielles pour les urgences, consulte un médecin et découvre l'excellent système de santé taïwanais.",
   icon: "急",
 
   sections: [
@@ -215,7 +215,7 @@ export const unit12: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous avez attrapé un rhume et vous allez à la pharmacie (藥局) près de chez vous.",
+      "Tu as attrapé un rhume et tu vas à la pharmacie (藥局) près de chez toi.",
     lines: [
       {
         speaker: "Vous",

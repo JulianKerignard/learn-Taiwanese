@@ -7,7 +7,7 @@ export const unit27: CourseUnit = {
   titleNative: "說說你的一天",
   chapter: 5,
   description:
-    "Apprenez à raconter une séquence d'événements en combinant les particules d'aspect (了, 過, 會) et les connecteurs temporels. Découvrez la salutation culturelle 你吃了嗎？ et maîtrisez l'aspect progressif avec 正在.",
+    "Apprends à raconter une séquence d'événements en combinant les particules d'aspect (了, 過, 會) et les connecteurs temporels. Découvre la salutation culturelle 你吃了嗎？ et maîtrise l'aspect progressif avec 正在.",
   icon: "天",
 
   sections: [
@@ -187,7 +187,7 @@ export const unit27: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous racontez votre première semaine à Taïwan à votre ami 小華 (Xiǎo Hua) par message LINE.",
+      "Tu racontes ta première semaine à Taïwan à ton ami 小華 (Xiǎo Hua) par message LINE.",
     lines: [
       {
         speaker: "小華",
@@ -546,7 +546,7 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : 然後 / 先 / 吃飯 / 去 / 看電影",
+      question: "Remets dans l'ordre : 然後 / 先 / 吃飯 / 去 / 看電影",
       correctAnswer: "先吃飯然後去看電影",
       options: ["先", "吃飯", "然後", "去", "看電影"],
       optionsHint: ["xiān", "chīfàn", "ránhòu", "qù", "kàn diànyǐng"],
@@ -557,7 +557,7 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex8",
       type: "reorder",
-      question: "Remettez dans l'ordre : 正在 / 我 / 呢 / 看書",
+      question: "Remets dans l'ordre : 正在 / 我 / 呢 / 看書",
       correctAnswer: "我正在看書呢",
       options: ["我", "正在", "看書", "呢"],
       optionsHint: ["wǒ", "zhèngzài", "kànshū", "ne"],

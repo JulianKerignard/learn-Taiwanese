@@ -7,7 +7,7 @@ export const unit85: CourseUnit = {
   titleNative: "進階對話練習",
   chapter: 5,
   description:
-    "Huit situations de jeu de rôle couvrant la vie sociale, pratique et professionnelle à Taïwan. Pratiquez des dialogues réalistes pour inviter, refuser, complimenter, négocier, commander et vous présenter au travail.",
+    "Huit situations de jeu de rôle couvrant la vie sociale, pratique et professionnelle à Taïwan. Pratique des dialogues réalistes pour inviter, refuser, complimenter, négocier, commander et te présenter au travail.",
   icon: "談",
 
   sections: [
@@ -189,7 +189,7 @@ export const unit85: CourseUnit = {
     {
       id: "unit-85-ex2",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Désolé, ce week-end j'ai déjà quelque chose. »",
+      question: "Remets dans l'ordre : « Désolé, ce week-end j'ai déjà quelque chose. »",
       correctAnswer: "不好意思，這個週末我已經有事了",
       options: [
         "不好意思",
@@ -267,7 +267,7 @@ export const unit85: CourseUnit = {
     {
       id: "unit-85-ex5",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Si j'en prends deux, vous pouvez faire un prix ? »",
+      question: "Remets dans l'ordre : « Si j'en prends deux, vous pouvez faire un prix ? »",
       correctAnswer: "如果我買兩件，可不可以算便宜一點",
       options: [
         "如果",
@@ -315,7 +315,7 @@ export const unit85: CourseUnit = {
     {
       id: "unit-85-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : « J'espère que vous prendrez soin de moi à l'avenir ! »",
+      question: "Remets dans l'ordre : « J'espère que vous prendrez soin de moi à l'avenir ! »",
       correctAnswer: "以後請多多關照",
       options: [
         "以後",
@@ -387,7 +387,7 @@ export const unit85: CourseUnit = {
     {
       id: "unit-85-ex10",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Je finirai d'abord le travail en cours. »",
+      question: "Remets dans l'ordre : « Je finirai d'abord le travail en cours. »",
       correctAnswer: "我會把手上的工作先做完",
       options: [
         "我會",
@@ -438,7 +438,7 @@ export const unit85: CourseUnit = {
     {
       id: "unit-85-ex12",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Si je fais des erreurs, n'hésitez pas à me corriger. »",
+      question: "Remets dans l'ordre : « Si je fais des erreurs, n'hésitez pas à me corriger. »",
       correctAnswer: "如果我說錯了，請大家多多指教",
       options: [
         "如果",

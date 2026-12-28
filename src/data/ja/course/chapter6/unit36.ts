@@ -199,7 +199,7 @@ export const unit36: CourseUnit = {
         native: "では、この件について、何かご意見はありますか。",
         romanization: "dewa, kono ken ni tsuite, nanika go-iken wa arimasu ka.",
         french: "Bien. Quelqu'un a-t-il un avis sur ce point ?",
-        note: "ご意見 avec le préfixe honorifique ご : le chef parle de l'avis des autres, donc il le rehausse. Vous ne diriez jamais ご意見 pour parler du vôtre.",
+        note: "ご意見 avec le préfixe honorifique ご : le chef parle de l'avis des autres, donc il le rehausse. Tu ne dirais jamais ご意見 pour parler du tien.",
       },
       {
         speaker: "マルタン",
@@ -531,7 +531,7 @@ export const unit36: CourseUnit = {
         "Une promesse de réponse pour le lendemain.",
         "Une demande d'explications supplémentaires.",
       ],
-      hint: "Cherchez ce qui manque dans la phrase : une date, un nom, une étape suivante.",
+      hint: "Cherche ce qui manque dans la phrase : une date, un nom, une étape suivante.",
     },
     {
       id: "unit-36-ex2",
@@ -594,7 +594,7 @@ export const unit36: CourseUnit = {
     {
       id: "unit-36-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je pense que cette proposition est meilleure. »",
+      question: "Remets les éléments dans l'ordre : « Je pense que cette proposition est meilleure. »",
       correctAnswer: "この案のほうがいいと思います。",
       options: ["この", "案", "の", "ほうが", "いい", "と", "思います"],
       hint: "と introduit le contenu de la pensée, juste avant 思います.",
@@ -615,7 +615,7 @@ export const unit36: CourseUnit = {
     {
       id: "unit-36-ex8",
       type: "translate",
-      question: "Traduisez : « Il se peut qu'il ne vienne pas. »",
+      question: "Traduis : « Il se peut qu'il ne vienne pas. »",
       correctAnswer: "彼は来ないかもしれません。",
       options: [
         "彼は来ないかもしれません。",

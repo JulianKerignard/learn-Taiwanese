@@ -475,7 +475,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Ce restaurant est cher, mais c'est très bon. »",
+      question: "Remets les éléments dans l'ordre : « Ce restaurant est cher, mais c'est très bon. »",
       correctAnswer: "この店は高いですが、とてもおいしいです。",
       options: ["この店は", "高いですが", "とても", "おいしいです"],
       hint: "が se place après la forme polie de la première phrase.",
@@ -483,7 +483,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex8",
       type: "translate",
-      question: "Traduisez : « Même si c'est calme, je n'arrive pas à dormir. »",
+      question: "Traduis : « Même si c'est calme, je n'arrive pas à dormir. »",
       correctAnswer: "静かでも、眠れません。",
       options: ["静かでも、眠れません。", "静かなので、眠れません。", "静かくても、眠れません。", "静かだても、眠れません。"],
       optionsHint: ["shizuka de mo, nemuremasen.", "shizuka na node, nemuremasen.", "shizukakute mo, nemuremasen.", "shizuka date mo, nemuremasen."],
@@ -493,7 +493,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex9",
       type: "comprehension",
-      question: "Vous abordez un passant pour trouver la poste. Quelle phrase est la plus naturelle ?",
+      question: "Tu abordes un passant pour trouver la poste. Quelle phrase est la plus naturelle ?",
       correctAnswer: "すみません、この近くに郵便局があると聞いたんですけど…",
       options: [
         "すみません、この近くに郵便局があると聞いたんですけど…",
@@ -512,7 +512,7 @@ export const unit49: CourseUnit = {
     {
       id: "unit-49-ex10",
       type: "comprehension",
-      question: "Une heure après l'heure prévue, votre client n'est toujours pas là. Vous l'appelez : que dites-vous ?",
+      question: "Une heure après l'heure prévue, ton client n'est toujours pas là. Tu l'appelles : que dis-tu ?",
       correctAnswer: "三時のお約束だったと思うんですが…",
       options: [
         "三時のお約束だったと思うんですが…",
@@ -526,7 +526,7 @@ export const unit49: CourseUnit = {
         "sanji ni kite mo, daijoubu desu.",
         "sanji ni kita noni, osokatta desu.",
       ],
-      hint: "Face à un client, présentez le problème sans accuser.",
+      hint: "Face à un client, présente le problème sans accuser.",
     },
   ],
 

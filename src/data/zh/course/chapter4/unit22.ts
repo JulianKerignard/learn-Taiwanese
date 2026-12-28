@@ -195,7 +195,7 @@ export const unit22: CourseUnit = {
     {
       id: "unit-22-ex4",
       type: "translate",
-      question: "Traduisez : 我覺得台灣比法國熱。",
+      question: "Traduis : 我覺得台灣比法國熱。",
       correctAnswer: "Je trouve que Taïwan est plus chaud que la France.",
       options: [
         "Je trouve que Taïwan est plus chaud que la France.",
@@ -208,7 +208,7 @@ export const unit22: CourseUnit = {
       id: "unit-22-ex5",
       type: "comprehension",
       question:
-        "Quelle expression utiliseriez-vous pour demander un renseignement à un inconnu ?",
+        "Quelle expression utiliserais-tu pour demander un renseignement à un inconnu ?",
       correctAnswer: "不好意思",
       options: ["不好意思", "對不起", "抱歉", "算了"],
       optionsHint: ["bù hǎo yìsi", "duìbùqǐ", "bàoqiàn", "suàn le"],

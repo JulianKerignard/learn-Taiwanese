@@ -7,7 +7,7 @@ export const unit14: CourseUnit = {
   titleNative: "表達喜好和意見",
   chapter: 3,
   description:
-    "Apprenez à dire ce que vous aimez, ce que vous pensez, et à comparer les choses entre elles. Découvrez aussi pourquoi les Taïwanais préfèrent la communication indirecte.",
+    "Apprends à dire ce que tu aimes, ce que tu penses, et à comparer les choses entre elles. Découvre aussi pourquoi les Taïwanais préfèrent la communication indirecte.",
   icon: "喜",
 
   sections: [
@@ -262,7 +262,7 @@ export const unit14: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous discutez de restaurants et de lieux préférés avec votre ami taïwanais 小明 (Xiǎo Míng) après le déjeuner.",
+      "Tu discutes de restaurants et de lieux préférés avec ton ami taïwanais 小明 (Xiǎo Míng) après le déjeuner.",
     lines: [
       {
         speaker: "小明",
@@ -565,7 +565,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex3",
       type: "comprehension",
-      question: "Un ami taïwanais vous dit 還好 quand vous demandez son avis sur un restaurant. Que veut-il dire ?",
+      question: "Un ami taïwanais te dit 還好 quand tu demandes son avis sur un restaurant. Que veut-il dire ?",
       correctAnswer: "C'est moyen / ça va (réponse neutre et polie)",
       options: [
         "C'est moyen / ça va (réponse neutre et polie)",

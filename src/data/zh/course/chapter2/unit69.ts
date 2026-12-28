@@ -7,7 +7,7 @@ export const unit69: CourseUnit = {
   titleNative: "詞彙情境練習",
   chapter: 2,
   description:
-    "Réactivez et croisez le vocabulaire appris dans les unités précédentes : nourriture, météo, corps, vêtements, famille, adjectifs, couleurs. Pas de nouveau vocabulaire — l'objectif est d'ancrer les mots dans des situations concrètes et variées.",
+    "Réactive et croise le vocabulaire appris dans les unités précédentes : nourriture, météo, corps, vêtements, famille, adjectifs, couleurs. Pas de nouveau vocabulaire — l'objectif est d'ancrer les mots dans des situations concrètes et variées.",
   icon: "詞",
 
   sections: [
@@ -188,7 +188,7 @@ export const unit69: CourseUnit = {
     {
       id: "unit-69-ex2",
       type: "translate",
-      question: "Traduisez : « J'ai trop mangé, j'ai très mal à la tête. »",
+      question: "Traduis : « J'ai trop mangé, j'ai très mal à la tête. »",
       correctAnswer: "我吃太多了，頭很痛。",
       options: [
         "我吃太多了，頭很痛。",
@@ -213,7 +213,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex3",
       type: "comprehension",
       question:
-        "Votre ami dit : 「下雨了，你有沒有帶傘？」 Que vous demande-t-il ?",
+        "Ton ami dit : 「下雨了，你有沒有帶傘？」 Que te demande-t-il ?",
       correctAnswer: "Si vous avez apporté un parapluie",
       options: [
         "Si vous avez apporté un parapluie",
@@ -226,7 +226,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex4",
       type: "listen",
       question:
-        "Écoutez et choisissez la bonne traduction de : 有沒有大一點的？我要藍色的。",
+        "Écoute et choisis la bonne traduction de : 有沒有大一點的？我要藍色的。",
       correctAnswer: "Vous avez un peu plus grand ? Je veux le bleu.",
       options: [
         "Vous avez un peu plus grand ? Je veux le bleu.",
@@ -239,7 +239,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex5",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 好吃 / 那家 / 可是 / 便宜 / 比較 / 這家 / 比較",
+        "Remets dans l'ordre : 好吃 / 那家 / 可是 / 便宜 / 比較 / 這家 / 比較",
       correctAnswer: "這家比較便宜可是那家比較好吃",
       options: ["這家", "比較", "便宜", "可是", "那家", "比較", "好吃"],
       hint: "Structure : A + 比較 + Adj1 + 可是 + B + 比較 + Adj2",
@@ -260,7 +260,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex7",
       type: "translate",
       question:
-        "Traduisez : « Bonjour monsieur, madame, je suis l'ami de Xiao Ming. »",
+        "Traduis : « Bonjour monsieur, madame, je suis l'ami de Xiao Ming. »",
       correctAnswer: "叔叔阿姨好，我是小明的朋友。",
       options: [
         "叔叔阿姨好，我是小明的朋友。",
@@ -298,7 +298,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex9",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 走了 / 招待 / 先 / 你們的 / 我 / 謝謝",
+        "Remets dans l'ordre : 走了 / 招待 / 先 / 你們的 / 我 / 謝謝",
       correctAnswer: "謝謝你們的招待我先走了",
       options: ["謝謝", "你們的", "招待", "我", "先", "走了"],
       hint: "Structure : Remerciement + Complément + Sujet + 先走了",
@@ -308,7 +308,7 @@ export const unit69: CourseUnit = {
       id: "unit-69-ex10",
       type: "listen",
       question:
-        "Écoutez et choisissez la bonne traduction de : 他穿紅色的衣服，很高。",
+        "Écoute et choisis la bonne traduction de : 他穿紅色的衣服，很高。",
       correctAnswer: "Il porte des vêtements rouges, il est grand.",
       options: [
         "Il porte des vêtements rouges, il est grand.",
@@ -332,7 +332,7 @@ export const unit69: CourseUnit = {
     {
       id: "unit-69-ex12",
       type: "translate",
-      question: "Traduisez : « Merci pour votre accueil, je vais y aller, à la prochaine ! »",
+      question: "Traduis : « Merci pour votre accueil, je vais y aller, à la prochaine ! »",
       correctAnswer: "謝謝你們的招待，我先走了，下次再見！",
       options: [
         "謝謝你們的招待，我先走了，下次再見！",

@@ -7,7 +7,7 @@ export const unit06: CourseUnit = {
   titleNative: "カタカナ：後半と外来語",
   chapter: 1,
   description:
-    "Les dernières lignes du katakana, puis le système qui transforme un mot étranger en mot japonais. À la fin de cette unité vous lirez un menu, un panneau ou un emballage sans buter sur les katakana.",
+    "Les dernières lignes du katakana, puis le système qui transforme un mot étranger en mot japonais. À la fin de cette unité tu liras un menu, un panneau ou un emballage sans buter sur les katakana.",
   icon: "ン",
 
   sections: [
@@ -196,7 +196,7 @@ export const unit06: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans un café de Tokyo. Presque tout ce que vous commandez s'écrit en katakana, et le personnel répond par des formules figées qu'il faut simplement reconnaître.",
+      "Dans un café de Tokyo. Presque tout ce que tu commandes s'écrit en katakana, et le personnel répond par des formules figées qu'il faut simplement reconnaître.",
     lines: [
       {
         speaker: "Serveur",
@@ -237,7 +237,7 @@ export const unit06: CourseUnit = {
 
   keyPoints: [
     "Le tableau katakana est complet : ハ行, マ行, ヤ行, ラ行, ワ et ン ferment les quarante-six cases, identiques à celles des hiragana.",
-    "En katakana la voyelle longue s'écrit avec la barre ー, jamais en doublant le reading: ビール fait trois mores, ビル en fait deux, et ce sont deux mots différents.",
+    "En katakana la voyelle longue s'écrit avec la barre ー, jamais en doublant le kana : ビール fait trois mores, ビル en fait deux, et ce sont deux mots différents.",
     "Le japonais n'a pas de syllabe fermée : seules ン et ッ peuvent fermer une more. Toute autre consonne finale reçoit une voyelle — ウ en général, オ après t et d.",
     "Le l comme le r étranger passent par la ligne ラ, sans distinction : hotel donne ホテル, milk donne ミルク, light et right donnent tous deux ライト.",
     "Les emprunts longs sont tronqués, souvent à trois ou quatre mores : supermarket donne スーパー, personal computer donne パソコン.",
@@ -298,7 +298,7 @@ export const unit06: CourseUnit = {
       correctAnswer: "ビール",
       options: ["ビール", "ビル", "ヒール", "ベール"],
       optionsHint: ["biiru", "biru", "hiiru", "beeru"],
-      hint: "Comptez les mores : la barre ー en vaut une à elle seule.",
+      hint: "Compte les mores : la barre ー en vaut une à elle seule.",
     },
     {
       id: "unit-06-ex4",
@@ -320,7 +320,7 @@ export const unit06: CourseUnit = {
     {
       id: "unit-06-ex6",
       type: "reorder",
-      question: "Remettez les morceaux dans l'ordre pour écrire « McDonald's » en katakana.",
+      question: "Remets les morceaux dans l'ordre pour écrire « McDonald's » en katakana.",
       correctAnswer: "マクドナルド",
       options: ["マ", "クド", "ナ", "ルド"],
       hint: "Six mores : chaque consonne finale de l'anglais a reçu une voyelle.",

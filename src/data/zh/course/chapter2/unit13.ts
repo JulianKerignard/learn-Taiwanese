@@ -340,7 +340,7 @@ export const unit13: CourseUnit = {
     {
       id: "unit-13-ex9",
       type: "translate",
-      question: "Traduisez : « C'est trop cher ! »",
+      question: "Traduis : « C'est trop cher ! »",
       correctAnswer: "太貴了！",
       options: ["太貴了！", "很貴了！", "不貴了！", "是貴了！"],
       optionsHint: ["tài guì le!", "hěn guì le!", "bù guì le!", "shì guì le!"],
@@ -349,7 +349,7 @@ export const unit13: CourseUnit = {
     {
       id: "unit-13-ex10",
       type: "translate",
-      question: "Traduisez : « Tu veux ou tu ne veux pas boire du thé ? »",
+      question: "Traduis : « Tu veux ou tu ne veux pas boire du thé ? »",
       correctAnswer: "你要不要喝茶？",
       options: [
         "你要不要喝茶？",

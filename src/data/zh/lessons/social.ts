@@ -138,7 +138,7 @@ const socialLesson: Lesson = {
   title: "La vie sociale",
   titleNative: "社交生活",
   description:
-    "Faites des amis, découvrez les sorties populaires et maîtrisez les codes sociaux taïwanais.",
+    "Fais des amis, découvre les sorties populaires et maîtrise les codes sociaux taïwanais.",
   icon: "友",
   category: "social",
   order: 7,

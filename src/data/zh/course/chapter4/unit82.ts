@@ -7,7 +7,7 @@ export const unit82: CourseUnit = {
   titleNative: "家庭關係",
   chapter: 4,
   description:
-    "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taïwan et les 紅包. Apprenez aussi à parler de votre famille.",
+    "Le système complexe des termes familiaux en chinois — côté paternel vs maternel, les termes pour chaque membre de la famille, le mariage à Taïwan et les 紅包. Apprends aussi à parler de ta famille.",
   icon: "親",
 
   sections: [
@@ -169,7 +169,7 @@ export const unit82: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes à un dîner avec des amis taïwanais et on vous pose des questions sur votre famille.",
+      "Tu es à un dîner avec des amis taïwanais et on te pose des questions sur ta famille.",
     lines: [
       {
         speaker: "朋友",
@@ -502,7 +502,7 @@ export const unit82: CourseUnit = {
     {
       id: "unit-82-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 他們下個月要結婚了。",
+      question: "Écoute et choisis la bonne traduction de : 他們下個月要結婚了。",
       correctAnswer: "Ils vont se marier le mois prochain.",
       options: [
         "Ils vont se marier le mois prochain.",

@@ -7,7 +7,7 @@ export const unit78: CourseUnit = {
   titleNative: "網路購物",
   chapter: 4,
   description:
-    "Commander sur 蝦皮 Shopee, PChome ou momo, payer, suivre son colis et retirer au conbini avec 超商取貨. Apprenez aussi à lire les avis, profiter des promotions et résoudre un problème de commande.",
+    "Commander sur 蝦皮 Shopee, PChome ou momo, payer, suivre son colis et retirer au conbini avec 超商取貨. Apprends aussi à lire les avis, profiter des promotions et résoudre un problème de commande.",
   icon: "網",
 
   sections: [
@@ -177,7 +177,7 @@ export const unit78: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous discutez avec votre ami(e) 小美 (Xiǎo Měi) d'un achat en ligne qui ne s'est pas bien passé.",
+      "Tu discutes avec ton ami(e) 小美 (Xiǎo Měi) d'un achat en ligne qui ne s'est pas bien passé.",
     lines: [
       {
         speaker: "你",
@@ -501,7 +501,7 @@ export const unit78: CourseUnit = {
     {
       id: "unit-78-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 我還沒收貨，包裹在哪裡？",
+      question: "Écoute et choisis la bonne traduction de : 我還沒收貨，包裹在哪裡？",
       correctAnswer: "Je n'ai pas encore reçu ma livraison, où est le colis ?",
       options: [
         "Je n'ai pas encore reçu ma livraison, où est le colis ?",

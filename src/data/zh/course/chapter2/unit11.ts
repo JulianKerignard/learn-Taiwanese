@@ -7,7 +7,7 @@ export const unit11: CourseUnit = {
   titleNative: "交通工具",
   chapter: 2,
   description:
-    "Maîtrisez le MRT, le bus, le taxi jaune et le TGV taïwanais pour vous déplacer partout sur l'île.",
+    "Maîtrise le MRT, le bus, le taxi jaune et le TGV taïwanais pour te déplacer partout sur l'île.",
   icon: "車",
 
   sections: [
@@ -195,7 +195,7 @@ export const unit11: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous prenez le MRT pour aller à Taipei 101, puis vous attrapez un taxi pour rentrer.",
+      "Tu prends le MRT pour aller à Taipei 101, puis tu attrapes un taxi pour rentrer.",
     lines: [
       {
         speaker: "Vous",

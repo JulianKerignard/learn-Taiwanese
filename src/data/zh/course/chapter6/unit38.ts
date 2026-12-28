@@ -7,7 +7,7 @@ export const unit38: CourseUnit = {
   titleNative: "進階語法——把字句與補語",
   chapter: 6,
   description:
-    "Maîtrisez la structure 把, les compléments directionnels, les compléments de degré avec 得, et les résultatifs courants.",
+    "Maîtrise la structure 把, les compléments directionnels, les compléments de degré avec 得, et les résultatifs courants.",
   icon: "把",
 
   sections: [

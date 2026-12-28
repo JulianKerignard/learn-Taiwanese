@@ -558,7 +558,7 @@ export const unit45: CourseUnit = {
     {
       id: "unit-45-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Le bus s'est arrêté devant la gare. »",
+      question: "Remets les éléments dans l'ordre : « Le bus s'est arrêté devant la gare. »",
       correctAnswer: "バスが駅の前で止まりました。",
       options: ["バスが", "駅の", "前で", "止まりました"],
       hint: "止まる est intransitif : le bus est sujet, avec が.",
@@ -566,12 +566,12 @@ export const unit45: CourseUnit = {
     {
       id: "unit-45-ex8",
       type: "translate",
-      question: "Traduisez : « J'ai éteint la lumière. »",
+      question: "Traduis : « J'ai éteint la lumière. »",
       correctAnswer: "電気を消しました。",
       options: ["電気を消しました。", "電気が消えました。", "電気を消えました。", "電気が消しました。"],
       optionsHint: ["denki o keshimashita.", "denki ga kiemashita.", "denki o kiemashita.", "denki ga keshimashita."],
       optionsReading: ["でんきをけしました。", "でんきがきえました。", "でんきをきえました。", "でんきがけしました。"],
-      hint: "C'est vous qui agissez : verbe en す, donc transitif, et を.",
+      hint: "C'est toi qui agis : verbe en す, donc transitif, et を.",
     },
     {
       id: "unit-45-ex9",
@@ -586,7 +586,7 @@ export const unit45: CourseUnit = {
     {
       id: "unit-45-ex10",
       type: "comprehension",
-      question: "Vous avez cassé un verre chez des amis japonais. Quelle phrase est la plus polie ?",
+      question: "Tu as cassé un verre chez des amis japonais. Quelle phrase est la plus polie ?",
       correctAnswer: "すみません、コップを割りました。",
       options: [
         "すみません、コップを割りました。",
@@ -600,7 +600,7 @@ export const unit45: CourseUnit = {
         "koppu ga warete imasu ne.",
         "koppu ga waremashita yo.",
       ],
-      hint: "Quand la faute est la vôtre, le verbe qui l'assume est le plus poli.",
+      hint: "Quand la faute est la tienne, le verbe qui l'assume est le plus poli.",
     },
   ],
 

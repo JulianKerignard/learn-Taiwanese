@@ -7,7 +7,7 @@ export const unit47: CourseUnit = {
   title: "Changer et décider : ようになる, ようにする, ことにする",
   titleNative: "変化と決定：〜ようになる・〜ようにする・〜ことにする",
   description:
-    "Quatre tournures bâties sur deux verbes, なる et する, et une seule question : le changement arrive-t-il de lui-même, ou quelqu'un l'a-t-il voulu ? 〜ようになる pour ce qui devient possible ou habituel, 〜ようにする pour l'effort qu'on s'impose, 〜ことにする pour la décision prise, 〜ことになる pour celle qui vous tombe dessus.",
+    "Quatre tournures bâties sur deux verbes, なる et する, et une seule question : le changement arrive-t-il de lui-même, ou quelqu'un l'a-t-il voulu ? 〜ようになる pour ce qui devient possible ou habituel, 〜ようにする pour l'effort qu'on s'impose, 〜ことにする pour la décision prise, 〜ことになる pour celle qui te tombe dessus.",
   icon: "変",
 
   sections: [
@@ -432,7 +432,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex3",
       type: "comprehension",
-      question: "Votre entreprise vous mute à Osaka. Quelle phrase convient ?",
+      question: "Ton entreprise te mute à Osaka. Quelle phrase convient ?",
       correctAnswer: "大阪で働くことになりました。",
       options: ["大阪で働くことになりました。", "大阪で働くことにしました。", "大阪で働けるようにしました。", "大阪で働くようにしています。"],
       optionsHint: [
@@ -441,7 +441,7 @@ export const unit47: CourseUnit = {
         "Oosaka de hatarakeru you ni shimashita.",
         "Oosaka de hataraku you ni shite imasu.",
       ],
-      hint: "Ce n'est pas vous qui avez décidé.",
+      hint: "Ce n'est pas toi qui as décidé.",
     },
     {
       id: "unit-47-ex4",
@@ -481,7 +481,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Faites en sorte de ne pas oublier vos devoirs. »",
+      question: "Remets les éléments dans l'ordre : « Faites en sorte de ne pas oublier vos devoirs. »",
       correctAnswer: "宿題を忘れないようにしてください。",
       options: ["宿題を", "忘れない", "ように", "してください"],
       hint: "Forme en ない + ようにする, puis la demande en てください.",
@@ -489,7 +489,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex8",
       type: "translate",
-      question: "Traduisez : « Mon japonais s'est amélioré. »",
+      question: "Traduis : « Mon japonais s'est amélioré. »",
       correctAnswer: "日本語が上手になりました。",
       options: ["日本語が上手になりました。", "日本語が上手ようになりました。", "日本語を上手にしました。", "日本語が上手ことになりました。"],
       optionsHint: [
@@ -503,7 +503,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex9",
       type: "comprehension",
-      question: "Une collègue vous annonce : 「実は、今月で会社を辞めることになりました。」 Que répondez-vous ?",
+      question: "Une collègue t'annonce : 「実は、今月で会社を辞めることになりました。」 Que réponds-tu ?",
       correctAnswer: "寂しくなりますね。",
       options: ["寂しくなりますね。", "どうして辞めることにしたんですか。", "辞めないようにしてください。", "よく辞めるようになりましたね。"],
       optionsHint: [

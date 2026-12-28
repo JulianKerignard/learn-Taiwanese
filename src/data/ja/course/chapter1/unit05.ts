@@ -7,7 +7,7 @@ export const unit05: CourseUnit = {
   titleNative: "カタカナ：アからノまで",
   chapter: 1,
   description:
-    "Le second syllabaire, de ア à ノ, et surtout ce qu'il signale : emprunt, nom étranger, onomatopée, emphase. À la fin de cette unité vous lirez un menu de café et les mots les plus courants du quotidien japonais.",
+    "Le second syllabaire, de ア à ノ, et surtout ce qu'il signale : emprunt, nom étranger, onomatopée, emphase. À la fin de cette unité tu liras un menu de café et les mots les plus courants du quotidien japonais.",
   icon: "ア",
 
   sections: [
@@ -249,7 +249,7 @@ export const unit05: CourseUnit = {
         "À écrire les mots polis, par respect pour l'interlocuteur",
         "À remplacer les kanji trop difficiles pour les enfants",
       ],
-      hint: "Pensez au rôle de l'italique en français.",
+      hint: "Pense au rôle de l'italique en français.",
     },
     {
       id: "unit-05-ex2",
@@ -313,7 +313,7 @@ export const unit05: CourseUnit = {
     {
       id: "unit-05-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Un café, s'il vous plaît. »",
+      question: "Remets dans l'ordre : « Un café, s'il vous plaît. »",
       correctAnswer: "コーヒーをおねがいします。",
       options: ["コーヒー", "を", "おねがい", "します"],
       hint: "L'objet de la demande vient en premier, la formule de politesse ferme la phrase.",
@@ -321,7 +321,7 @@ export const unit05: CourseUnit = {
     {
       id: "unit-05-ex8",
       type: "translate",
-      question: "Traduisez en japonais : « un cahier ».",
+      question: "Traduis en japonais : « un cahier ».",
       correctAnswer: "ノート",
       options: ["ノート", "ソート", "ノトー", "ナイフ"],
       optionsHint: ["nooto", "sooto", "notoo", "naifu"],

@@ -7,7 +7,7 @@ export const unit17: CourseUnit = {
   titleNative: "找房子",
   chapter: 3,
   description:
-    "Apprenez le vocabulaire et les structures pour chercher un appartement, visiter un logement et comprendre les spécificités du marché locatif taïwanais.",
+    "Apprends le vocabulaire et les structures pour chercher un appartement, visiter un logement et comprendre les spécificités du marché locatif taïwanais.",
   icon: "租",
 
   sections: [
@@ -210,7 +210,7 @@ export const unit17: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous visitez un studio (套房) dans le quartier de Da'an à Taipei avec le propriétaire, 王先生 (Wáng xiānshēng).",
+      "Tu visites un studio (套房) dans le quartier de Da'an à Taipei avec le propriétaire, 王先生 (Wáng xiānshēng).",
     lines: [
       {
         speaker: "你",

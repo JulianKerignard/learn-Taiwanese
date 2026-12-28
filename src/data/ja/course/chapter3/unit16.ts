@@ -12,7 +12,7 @@ export const unit16: CourseUnit = {
 
   sections: [
     {
-      title: "Ce que vous entendrez, ce que vous direz",
+      title: "Ce que tu entendras, ce que tu diras",
       type: "theory",
       content: [
         {
@@ -186,14 +186,14 @@ export const unit16: CourseUnit = {
 
   dialogue: {
     context:
-      "Un petit restaurant de quartier à l'heure du déjeuner. Vous entrez seul, sans réservation, et vous ne connaissez pas la carte.",
+      "Un petit restaurant de quartier à l'heure du déjeuner. Tu entres seul, sans réservation, et tu ne connais pas la carte.",
     lines: [
       {
         speaker: "Serveur",
         native: "いらっしゃいませ。こちらへどうぞ。",
         romanization: "irasshaimase. kochira e douzo.",
         french: "Bienvenue. Par ici, je vous prie.",
-        note: "Aucune réponse verbale attendue : un hochement de tête, et vous suivez.",
+        note: "Aucune réponse verbale attendue : un hochement de tête, et tu suis.",
       },
       {
         speaker: "Vous",
@@ -388,7 +388,7 @@ export const unit16: CourseUnit = {
     {
       id: "unit-16-ex1",
       type: "comprehension",
-      question: "Le personnel lance いらっしゃいませ quand vous entrez. Que fait un client japonais ?",
+      question: "Le personnel lance いらっしゃいませ quand tu entres. Que fait un client japonais ?",
       correctAnswer: "Rien de verbal : un hochement de tête suffit",
       options: [
         "Rien de verbal : un hochement de tête suffit",
@@ -409,7 +409,7 @@ export const unit16: CourseUnit = {
         "ください ne s'emploie qu'à l'écrit, sur les commandes",
         "おねがいします ne s'utilise qu'au téléphone",
       ],
-      hint: "Pensez à la façon de demander l'addition, qui n'est pas un objet posé sur la carte.",
+      hint: "Pense à la façon de demander l'addition, qui n'est pas un objet posé sur la carte.",
     },
     {
       id: "unit-16-ex3",
@@ -432,7 +432,7 @@ export const unit16: CourseUnit = {
     {
       id: "unit-16-ex5",
       type: "reorder",
-      question: "Remettez dans l'ordre : « De l'eau, s'il vous plaît. »",
+      question: "Remets dans l'ordre : « De l'eau, s'il vous plaît. »",
       correctAnswer: "水をおねがいします。",
       options: ["水", "を", "おねがい", "します"],
       optionsReading: ["みず", "を", "おねがい", "します"],
@@ -473,7 +473,7 @@ export const unit16: CourseUnit = {
     {
       id: "unit-16-ex8",
       type: "comprehension",
-      question: "Vous avez fini de manger dans un restaurant de quartier. Que faites-vous ?",
+      question: "Tu as fini de manger dans un restaurant de quartier. Que fais-tu ?",
       correctAnswer: "Vous emportez l'addition à la caisse près de l'entrée et vous réglez là, sans pourboire",
       options: [
         "Vous emportez l'addition à la caisse près de l'entrée et vous réglez là, sans pourboire",

@@ -535,7 +535,7 @@ export const unit21: CourseUnit = {
     {
       id: "unit-21-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Asseyez-vous ici, s'il vous plaît. »",
+      question: "Remets les éléments dans l'ordre : « Asseyez-vous ici, s'il vous plaît. »",
       correctAnswer: "ここに座ってください。",
       options: ["ここ", "に", "座って", "ください"],
       hint: "Le lieu et sa particule d'abord, la demande à la fin.",
@@ -556,7 +556,7 @@ export const unit21: CourseUnit = {
     {
       id: "unit-21-ex8",
       type: "translate",
-      question: "Traduisez : « Hier, je suis allé à Kyoto et j'ai retrouvé un ami. »",
+      question: "Traduis : « Hier, je suis allé à Kyoto et j'ai retrouvé un ami. »",
       correctAnswer: "きのう、京都に行って、友だちに会いました。",
       options: [
         "きのう、京都に行って、友だちに会いました。",
@@ -570,7 +570,7 @@ export const unit21: CourseUnit = {
         "kinou, Kyouto ni ikite, tomodachi ni aimashita.",
         "kinou, Kyouto ni itte, tomodachi ni aimasu.",
       ],
-      hint: "Vérifiez la forme en て de 行く, puis le temps du dernier verbe.",
+      hint: "Vérifie la forme en て de 行く, puis le temps du dernier verbe.",
     },
   ],
 

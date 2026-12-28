@@ -177,7 +177,7 @@ export const unit17: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une boutique de vêtements, vous avez repéré un T-shirt sur un présentateur mais il vous paraît petit.",
+      "Dans une boutique de vêtements, tu as repéré un T-shirt sur un présentateur mais il te paraît petit.",
     lines: [
       {
         speaker: "Vous",
@@ -424,7 +424,7 @@ export const unit17: CourseUnit = {
     {
       id: "unit-17-ex5",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Vous en avez un plus grand ? »",
+      question: "Remets dans l'ordre : « Vous en avez un plus grand ? »",
       correctAnswer: "もっと大きいのはありますか。",
       options: ["もっと", "大きい", "の", "は", "ありますか"],
       optionsReading: ["もっと", "おおきい", "の", "は", "ありますか"],

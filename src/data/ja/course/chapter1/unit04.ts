@@ -7,7 +7,7 @@ export const unit04: CourseUnit = {
   titleNative: "だくてん・ようおん・そくおん・ちょうおん",
   chapter: 1,
   description:
-    "Quatre mécanismes qui, à partir des kana déjà connus, doublent le nombre de sons disponibles. À la fin de cette unité vous saurez lire n'importe quel mot écrit en hiragana et compter ses mores correctement.",
+    "Quatre mécanismes qui, à partir des kana déjà connus, doublent le nombre de sons disponibles. À la fin de cette unité tu sauras lire n'importe quel mot écrit en hiragana et compter ses mores correctement.",
   icon: "が",
 
   sections: [
@@ -195,7 +195,7 @@ export const unit04: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une supérette, vous achetez des timbres. Tout ce qui est dit tient dans les hiragana connus, dakuten, yōon, sokuon et voyelles longues compris.",
+      "Dans une supérette, tu achètes des timbres. Tout ce qui est dit tient dans les hiragana connus, dakuten, yōon, sokuon et voyelles longues compris.",
     lines: [
       {
         speaker: "Vous",
@@ -309,7 +309,7 @@ export const unit04: CourseUnit = {
       question: "きって",
       correctAnswer: "Le timbre",
       options: ["Le timbre", "Viens", "La clé", "Le magazine"],
-      hint: "Écoutez le temps de silence au milieu du mot.",
+      hint: "Écoute le temps de silence au milieu du mot.",
     },
     {
       id: "unit-04-ex6",
@@ -324,7 +324,7 @@ export const unit04: CourseUnit = {
     {
       id: "unit-04-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Deux timbres, s'il vous plaît. »",
+      question: "Remets dans l'ordre : « Deux timbres, s'il vous plaît. »",
       correctAnswer: "きってをにまいください。",
       options: ["きって", "を", "にまい", "ください"],
       hint: "L'objet et son compteur d'abord, la demande à la fin.",
@@ -332,7 +332,7 @@ export const unit04: CourseUnit = {
     {
       id: "unit-04-ex8",
       type: "translate",
-      question: "Traduisez en japonais : « aujourd'hui ».",
+      question: "Traduis en japonais : « aujourd'hui ».",
       correctAnswer: "きょう",
       options: ["きょう", "きよう", "きゅう", "こう"],
       optionsHint: ["kyou", "kiyou", "kyuu", "kou"],

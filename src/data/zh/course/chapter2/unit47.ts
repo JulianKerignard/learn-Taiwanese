@@ -278,7 +278,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex10",
       type: "translate",
-      question: "Traduisez en chinois : « Excusez-moi, combien ça coûte ? »",
+      question: "Traduis en chinois : « Excusez-moi, combien ça coûte ? »",
       correctAnswer: "請問，這個多少錢？",
       options: [
         "請問，這個多少錢？",
@@ -296,7 +296,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex11",
       type: "translate",
-      question: "Traduisez en chinois : « J'ai déjà mangé, et toi ? »",
+      question: "Traduis en chinois : « J'ai déjà mangé, et toi ? »",
       correctAnswer: "我已經吃了，你呢？",
       options: [
         "我已經吃了，你呢？",
@@ -315,7 +315,7 @@ export const unit47: CourseUnit = {
       id: "unit-47-ex12",
       type: "translate",
       question:
-        "Traduisez en chinois : « On se retrouve demain soir à sept heures, d'accord ? »",
+        "Traduis en chinois : « On se retrouve demain soir à sept heures, d'accord ? »",
       correctAnswer: "我們明天晚上七點見面，好不好？",
       options: [
         "我們明天晚上七點見面，好不好？",
@@ -335,7 +335,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex13",
       type: "reorder",
-      question: "Remettez dans l'ordre : 在 / 捷運站 / 哪裡 / 請問",
+      question: "Remets dans l'ordre : 在 / 捷運站 / 哪裡 / 請問",
       correctAnswer: "請問捷運站在哪裡",
       options: ["請問", "捷運站", "在", "哪裡"],
       optionsHint: ["qǐngwèn", "jiéyùn zhàn", "zài", "nǎlǐ"],
@@ -350,7 +350,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex14",
       type: "reorder",
-      question: "Remettez dans l'ordre : 一碗 / 我 / 不要辣 / 要 / 牛肉麵",
+      question: "Remets dans l'ordre : 一碗 / 我 / 不要辣 / 要 / 牛肉麵",
       correctAnswer: "我要一碗牛肉麵不要辣",
       options: ["我", "要", "一碗", "牛肉麵", "不要辣"],
       optionsHint: ["wǒ", "yào", "yì wǎn", "niúròu miàn", "bú yào là"],
@@ -366,7 +366,7 @@ export const unit47: CourseUnit = {
     {
       id: "unit-47-ex15",
       type: "reorder",
-      question: "Remettez dans l'ordre : 幾 / 你 / 有 / 個 / 家 / 人",
+      question: "Remets dans l'ordre : 幾 / 你 / 有 / 個 / 家 / 人",
       correctAnswer: "你家有幾個人",
       options: ["你", "家", "有", "幾", "個", "人"],
       optionsHint: ["nǐ", "jiā", "yǒu", "jǐ", "gè", "rén"],

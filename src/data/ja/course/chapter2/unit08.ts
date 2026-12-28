@@ -7,7 +7,7 @@ export const unit08: CourseUnit = {
   titleNative: "あいさつとありがとう",
   chapter: 2,
   description:
-    "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, vous saluez selon l'heure, vous remerciez au bon degré de politesse et vous abordez un inconnu sans hésiter.",
+    "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, tu salues selon l'heure, tu remercies au bon degré de politesse et tu abordes un inconnu sans hésiter.",
   icon: "礼",
 
   sections: [
@@ -396,7 +396,7 @@ export const unit08: CourseUnit = {
         "Le degré d'intimité avec l'interlocuteur",
         "La région du Japon où l'on se trouve",
       ],
-      hint: "Ce n'est pas la personne en face de vous qui décide.",
+      hint: "Ce n'est pas la personne en face de toi qui décide.",
     },
     {
       id: "unit-08-ex2",
@@ -447,7 +447,7 @@ export const unit08: CourseUnit = {
     {
       id: "unit-08-ex6",
       type: "reorder",
-      question: "Remettez dans l'ordre la formule complète d'une première rencontre.",
+      question: "Remets dans l'ordre la formule complète d'une première rencontre.",
       correctAnswer: "はじめまして、よろしくおねがいします。",
       options: ["はじめまして", "よろしく", "おねがい", "します"],
       hint: "L'ouverture d'abord, l'engagement pour la suite ensuite.",

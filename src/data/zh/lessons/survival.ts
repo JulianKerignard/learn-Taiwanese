@@ -413,7 +413,7 @@ const survivalLesson: Lesson = {
   title: "Survie quotidienne",
   titleNative: "日常生存",
   description:
-    "Apprenez à vous présenter, demander votre chemin et gérer les situations d'urgence à Taïwan.",
+    "Apprends à te présenter, demander ton chemin et gérer les situations d'urgence à Taïwan.",
   icon: "救",
   category: "survival",
   order: 2,
@@ -542,7 +542,7 @@ const survivalLesson: Lesson = {
       french: "Je m'appelle Julian, je viens de France.",
       english: "My name is Julian, I come from France.",
       context:
-        "Présentation de base. Remplacez le nom et le pays par les vôtres.",
+        "Présentation de base. Remplace le nom et le pays par les tiens.",
     },
     {
       native: "請問，捷運站在哪裡？",
@@ -573,7 +573,7 @@ const survivalLesson: Lesson = {
       french: "Parlez-vous anglais ?",
       english: "Do you speak English?",
       context:
-        "Utile quand vous êtes bloqué et avez besoin d'aide en anglais.",
+        "Utile quand tu es bloqué et as besoin d'aide en anglais.",
     },
     {
       native: "請問廁所在哪裡？",

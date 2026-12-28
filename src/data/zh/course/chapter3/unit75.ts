@@ -7,7 +7,7 @@ export const unit75: CourseUnit = {
   titleNative: "被動句與使役句",
   chapter: 3,
   description:
-    "Apprenez la voix passive avec 被 (souvent négative), les constructions causatives avec 讓 (laisser/permettre) et 叫 (ordonner/faire faire), et approfondissez la structure 把 avec des cas complexes.",
+    "Apprends la voix passive avec 被 (souvent négative), les constructions causatives avec 讓 (laisser/permettre) et 叫 (ordonner/faire faire), et approfondis la structure 把 avec des cas complexes.",
   icon: "被",
 
   sections: [

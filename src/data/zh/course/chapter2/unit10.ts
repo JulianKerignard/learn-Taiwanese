@@ -7,7 +7,7 @@ export const unit10: CourseUnit = {
   titleNative: "買東西",
   chapter: 2,
   description:
-    "Négociez les prix, payez de différentes manières et découvrez pourquoi les convenience stores sont le centre de la vie taïwanaise.",
+    "Négocie les prix, paie de différentes manières et découvre pourquoi les supérettes sont le centre de la vie taïwanaise.",
   icon: "買",
 
   sections: [
@@ -272,7 +272,7 @@ export const unit10: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous achetez un souvenir au marché puis vous passez au 7-Eleven.",
+      "Tu achètes un souvenir au marché puis tu passes au 7-Eleven.",
     lines: [
       {
         speaker: "Vous",

@@ -7,7 +7,7 @@ export const unit01: CourseUnit = {
   titleNative: "中文怎麼運作？",
   chapter: 1,
   description:
-    "Découvrez les bases du chinois mandarin : une langue sans conjugaison, sans alphabet, mais avec une logique imparable.",
+    "Découvre les bases du chinois mandarin : une langue sans conjugaison, sans alphabet, mais avec une logique imparable.",
   icon: "文",
 
   sections: [
@@ -191,7 +191,7 @@ export const unit01: CourseUnit = {
           type: "example",
           native: "你好",
           romanization: "nǐ hǎo",
-          translation: "Bonjour — En reading: ㄋㄧˇ ㄏㄠˇ",
+          translation: "Bonjour. En zhuyin : ㄋㄧˇ ㄏㄠˇ",
           content: "Le même mot en deux systèmes de transcription.",
         },
         {
@@ -257,7 +257,7 @@ export const unit01: CourseUnit = {
 
   dialogue: {
     context:
-      "Premier contact dans un café à Taipei. Vous vous asseyez à côté d'un Taïwanais curieux.",
+      "Premier contact dans un café à Taipei. Tu t'assieds à côté d'un Taïwanais curieux.",
     lines: [
       {
         speaker: "A",
@@ -270,7 +270,7 @@ export const unit01: CourseUnit = {
         native: "你好！你是法國人嗎？",
         romanization: "nǐ hǎo! nǐ shì Fǎguó rén ma?",
         french: "Bonjour ! Tu es français ?",
-        note: "Les Taïwanais devinent souvent votre nationalité et posent la question directement.",
+        note: "Les Taïwanais devinent souvent ta nationalité et posent la question directement.",
       },
       {
         speaker: "A",

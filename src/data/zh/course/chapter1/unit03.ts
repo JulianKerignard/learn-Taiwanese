@@ -431,7 +431,7 @@ export const unit03: CourseUnit = {
         native: "老闆，我要十個水餃。",
         romanization: "lǎobǎn, wǒ yào shí ge shuǐjiǎo.",
         french: "Patron, je veux dix raviolis.",
-        note: "Vous prononcez 水餃 (shuǐjiǎo) correctement.",
+        note: "Tu prononces 水餃 (shuǐjiǎo) correctement.",
       },
       {
         speaker: "Vendeur",
@@ -444,7 +444,7 @@ export const unit03: CourseUnit = {
         native: "我也要一碗湯。",
         romanization: "wǒ yě yào yì wǎn tāng.",
         french: "Je veux aussi un bol de soupe.",
-        note: "Vous dites accidentellement táng (sucre) au lieu de tāng (soupe).",
+        note: "Tu dis accidentellement táng (sucre) au lieu de tāng (soupe).",
       },
       {
         speaker: "Vendeur",
@@ -721,7 +721,7 @@ export const unit03: CourseUnit = {
       id: "unit-03-ex8",
       type: "fill-blank",
       question:
-        "Identifiez les tons : 學生 (xuéshēng) = ton ___ + ton ___",
+        "Identifie les tons : 學生 (xuéshēng) = ton ___ + ton ___",
       correctAnswer: "Ton 2 + Ton 1",
       options: [
         "Ton 2 + Ton 1",

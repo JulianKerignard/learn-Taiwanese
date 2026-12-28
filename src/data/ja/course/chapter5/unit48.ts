@@ -409,7 +409,7 @@ export const unit48: CourseUnit = {
       correctAnswer: "ために",
       options: ["ために", "ように", "ので", "のに"],
       optionsHint: ["tame ni", "you ni", "node", "noni"],
-      hint: "働く est une action que vous décidez, et c'est vous qui la visez.",
+      hint: "働く est une action que tu décides, et c'est toi qui la vises.",
     },
     {
       id: "unit-48-ex2",
@@ -445,7 +445,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex5",
       type: "comprehension",
-      question: "Vous êtes en retard au travail à cause du train. Quelle excuse est la plus appropriée ?",
+      question: "Tu es en retard au travail à cause du train. Quelle excuse est la plus appropriée ?",
       correctAnswer: "すみません、電車が遅れたので、遅くなりました。",
       options: [
         "すみません、電車が遅れたので、遅くなりました。",
@@ -477,7 +477,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je travaille tard pour ma famille. »",
+      question: "Remets les éléments dans l'ordre : « Je travaille tard pour ma famille. »",
       correctAnswer: "家族のために、遅くまで働いています。",
       options: ["家族の", "ために", "遅くまで", "働いています"],
       hint: "Nom + のために, puis l'action.",
@@ -485,7 +485,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex8",
       type: "translate",
-      question: "Traduisez : « Pourvu que je réussisse l'examen ! »",
+      question: "Traduis : « Pourvu que je réussisse l'examen ! »",
       correctAnswer: "試験に合格しますように。",
       options: ["試験に合格しますように。", "試験に合格するために。", "試験に合格したので。", "試験に合格しましょう。"],
       optionsHint: [
@@ -499,7 +499,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex9",
       type: "comprehension",
-      question: "Un collègue vous invite ; vous répondez 「すみません、明日はちょっと用事があるので…」. Qu'avez-vous fait ?",
+      question: "Un collègue t'invite ; tu réponds 「すみません、明日はちょっと用事があるので…」. Qu'as-tu fait ?",
       correctAnswer: "J'ai poliment refusé l'invitation.",
       options: [
         "J'ai poliment refusé l'invitation.",

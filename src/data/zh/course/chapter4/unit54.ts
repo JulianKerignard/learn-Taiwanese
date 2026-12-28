@@ -7,7 +7,7 @@ export const unit54: CourseUnit = {
   titleNative: "旅行與假期",
   chapter: 4,
   description:
-    "Planifier un voyage, réserver un hôtel et se déplacer à Taïwan. Apprenez à utiliser 先...再... pour séquencer des actions, 從A到B pour exprimer un trajet, et découvrez les incontournables du voyage à Taïwan : la haute vitesse ferroviaire, les plages de Kenting et le lac du Soleil et de la Lune.",
+    "Planifier un voyage, réserver un hôtel et se déplacer à Taïwan. Apprends à utiliser 先...再... pour séquencer des actions, 從A到B pour exprimer un trajet, et découvre les incontournables du voyage à Taïwan : la haute vitesse ferroviaire, les plages de Kenting et le lac du Soleil et de la Lune.",
   icon: "旅",
 
   sections: [
@@ -195,7 +195,7 @@ export const unit54: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous planifiez un voyage de week-end à 花蓮 (Hualien) avec votre ami(e) 小明 (Xiǎo Míng). Vous discutez de l'itinéraire et des préparatifs.",
+      "Tu planifies un voyage de week-end à 花蓮 (Hualien) avec ton ami(e) 小明 (Xiǎo Míng). Tu discutes de l'itinéraire et des préparatifs.",
     lines: [
       {
         speaker: "你",
@@ -480,7 +480,7 @@ export const unit54: CourseUnit = {
     {
       id: "unit-54-ex4",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 你的護照帶了嗎？",
+      question: "Écoute et choisis la bonne traduction de : 你的護照帶了嗎？",
       correctAnswer: "Tu as pris ton passeport ?",
       options: [
         "Tu as pris ton passeport ?",
@@ -524,7 +524,7 @@ export const unit54: CourseUnit = {
     {
       id: "unit-54-ex8",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 我想買一些紀念品回來。",
+      question: "Écoute et choisis la bonne traduction de : 我想買一些紀念品回來。",
       correctAnswer: "Je veux acheter des souvenirs à ramener",
       options: [
         "Je veux acheter des souvenirs à ramener",

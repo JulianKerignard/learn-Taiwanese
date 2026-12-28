@@ -416,7 +416,7 @@ export const transport: Lesson = {
       french: "Je voudrais déposer mes bagages.",
       english: "I'd like to leave my luggage.",
       context:
-        "Les casiers automatiques (コインロッカー) des grandes gares sont souvent pleins le matin : visez tôt.",
+        "Les casiers automatiques (コインロッカー) des grandes gares sont souvent pleins le matin : vise tôt.",
     },
     {
       native: "空港までどのくらいかかりますか。",

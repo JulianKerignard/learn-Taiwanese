@@ -7,7 +7,7 @@ export const unit80: CourseUnit = {
   titleNative: "媒體與娛樂",
   chapter: 4,
   description:
-    "Films, séries, musique et réseaux sociaux à Taïwan. Découvrez l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taïwanais, et apprenez à recommander un film ou parler de vos goûts.",
+    "Films, séries, musique et réseaux sociaux à Taïwan. Découvre l'univers du KTV, la culture des 網紅 (influenceurs), PTT le Reddit taïwanais, et apprends à recommander un film ou parler de tes goûts.",
   icon: "影",
 
   sections: [
@@ -180,7 +180,7 @@ export const unit80: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous discutez avec votre ami(e) 小志 (Xiǎo Zhì) de ce que vous aimez regarder et écouter.",
+      "Tu discutes avec ton ami(e) 小志 (Xiǎo Zhì) de ce que tu aimes regarder et écouter.",
     lines: [
       {
         speaker: "你",
@@ -513,7 +513,7 @@ export const unit80: CourseUnit = {
     {
       id: "unit-80-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 你有訂閱這個頻道嗎？",
+      question: "Écoute et choisis la bonne traduction de : 你有訂閱這個頻道嗎？",
       correctAnswer: "Tu es abonné à cette chaîne ?",
       options: [
         "Tu es abonné à cette chaîne ?",

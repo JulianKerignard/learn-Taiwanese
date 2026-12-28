@@ -410,7 +410,7 @@ export const unit32: CourseUnit = {
 
   dialogue: {
     context:
-      "À la librairie 誠品 (Chéngpǐn / Eslite), vous cherchez un cahier de pratique des caractères.",
+      "À la librairie 誠品 (Chéngpǐn / Eslite), tu cherches un cahier de pratique des caractères.",
     lines: [
       {
         speaker: "Vous",

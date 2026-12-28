@@ -7,7 +7,7 @@ export const unit21: CourseUnit = {
   titleNative: "了的用法（二）：狀態改變",
   chapter: 4,
   description:
-    "Découvrez le deuxième type de 了 : en fin de phrase, il signale un changement de situation. Maîtrisez le pattern 太...了 et apprenez à gérer les phrases avec deux 了.",
+    "Découvre le deuxième type de 了 : en fin de phrase, il signale un changement de situation. Maîtrise le pattern 太...了 et apprends à gérer les phrases avec deux 了.",
   icon: "了",
 
   sections: [
@@ -642,7 +642,7 @@ export const unit21: CourseUnit = {
       id: "unit-21-ex9",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 了 / 天氣 / 冷 / 越來越",
+        "Remets dans l'ordre : 了 / 天氣 / 冷 / 越來越",
       correctAnswer: "天氣越來越冷了",
       options: ["天氣", "越來越", "冷", "了"],
       optionsHint: ["tiānqì", "yuèláiyuè", "lěng", "le"],
@@ -654,7 +654,7 @@ export const unit21: CourseUnit = {
       id: "unit-21-ex10",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 不 / 我 / 了 / 想 / 去",
+        "Remets dans l'ordre : 不 / 我 / 了 / 想 / 去",
       correctAnswer: "我不想去了",
       options: ["我", "不", "想", "去", "了"],
       optionsHint: ["wǒ", "bù", "xiǎng", "qù", "le"],

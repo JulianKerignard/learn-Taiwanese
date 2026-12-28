@@ -7,7 +7,7 @@ export const unit15: CourseUnit = {
   titleNative: "了的用法（一）：動作完成",
   chapter: 3,
   description:
-    "Maîtrisez le premier usage de 了 : marquer l'accomplissement d'une action. Comprenez pourquoi 了 n'est PAS un passé composé et apprenez à le placer correctement dans vos phrases.",
+    "Maîtrise le premier usage de 了 : marquer l'accomplissement d'une action. Comprends pourquoi 了 n'est PAS un passé composé et apprends à le placer correctement dans tes phrases.",
   icon: "了",
 
   sections: [
@@ -589,7 +589,7 @@ export const unit15: CourseUnit = {
       id: "unit-15-ex8",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 了 / 三碗 / 飯 / 我 / 吃",
+        "Remets dans l'ordre : 了 / 三碗 / 飯 / 我 / 吃",
       correctAnswer: "我吃了三碗飯",
       options: ["我", "吃", "了", "三碗", "飯"],
       hint: "Structure : Sujet + Verbe + 了 + Quantité + Nom",
@@ -599,7 +599,7 @@ export const unit15: CourseUnit = {
       id: "unit-15-ex9",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 買 / 了 / 她 / 一件 / 衣服",
+        "Remets dans l'ordre : 買 / 了 / 她 / 一件 / 衣服",
       correctAnswer: "她買了一件衣服",
       options: ["她", "買", "了", "一件", "衣服"],
       hint: "Structure : Sujet + Verbe + 了 + Quantité + Nom",

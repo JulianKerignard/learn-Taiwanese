@@ -429,7 +429,7 @@ export const unit30: CourseUnit = {
     {
       id: "unit-30-ex10",
       type: "translate",
-      question: "Traduisez : 台灣的夜市比法國的市場更熱鬧。",
+      question: "Traduis : 台灣的夜市比法國的市場更熱鬧。",
       correctAnswer:
         "Les marchés de nuit de Taïwan sont encore plus animés que les marchés français.",
       options: [

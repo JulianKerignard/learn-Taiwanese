@@ -7,7 +7,7 @@ export const unit33: CourseUnit = {
   titleNative: "練習一——台灣情境模擬",
   chapter: 2,
   description:
-    "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduisez, remettez en ordre, et produisez des phrases dans trois situations concrètes de la vie quotidienne à Taïwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
+    "Pas de nouvelle grammaire ici : c'est de la pratique pure. Traduis, remets en ordre, et produis des phrases dans trois situations concrètes de la vie quotidienne à Taïwan : au 7-Eleven, au marché de nuit, et dans le MRT.",
   icon: "練",
 
   sections: [
@@ -188,7 +188,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex1",
       type: "translate",
-      question: "Traduisez : « Je voudrais ce bento, vous pouvez le réchauffer ? »",
+      question: "Traduis : « Je voudrais ce bento, vous pouvez le réchauffer ? »",
       correctAnswer: "我要這個便當，可以加熱嗎？",
       options: [
         "我要這個便當，可以加熱嗎？",
@@ -207,7 +207,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex2",
       type: "translate",
-      question: "Traduisez : « Vous avez des sacs ? »",
+      question: "Traduis : « Vous avez des sacs ? »",
       correctAnswer: "你們有袋子嗎？",
       options: [
         "你們有袋子嗎？",
@@ -226,7 +226,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex3",
       type: "translate",
-      question: "Traduisez : « Je voudrais recharger 500 dollars. »",
+      question: "Traduis : « Je voudrais recharger 500 dollars. »",
       correctAnswer: "我要加值五百塊。",
       options: [
         "我要加值五百塊。",
@@ -245,7 +245,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex4",
       type: "translate",
-      question: "Traduisez : « Je voudrais un bol de nouilles au bœuf, pas épicé. »",
+      question: "Traduis : « Je voudrais un bol de nouilles au bœuf, pas épicé. »",
       correctAnswer: "我要一碗牛肉麵，不辣。",
       options: [
         "我要一碗牛肉麵，不辣。",
@@ -264,7 +264,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex5",
       type: "translate",
-      question: "Traduisez : « C'est combien ? »",
+      question: "Traduis : « C'est combien ? »",
       correctAnswer: "多少錢？",
       options: [
         "多少錢？",
@@ -283,7 +283,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex6",
       type: "translate",
-      question: "Traduisez : « C'est délicieux ! »",
+      question: "Traduis : « C'est délicieux ! »",
       correctAnswer: "好吃！",
       options: ["好吃！", "很好！", "好喝！", "不錯！"],
       optionsHint: ["hǎochī!", "hěn hǎo!", "hǎohē!", "búcuò!"],
@@ -292,7 +292,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex7",
       type: "translate",
-      question: "Traduisez : « Excusez-moi, où sont les toilettes ? »",
+      question: "Traduis : « Excusez-moi, où sont les toilettes ? »",
       correctAnswer: "不好意思，廁所在哪裡？",
       options: [
         "不好意思，廁所在哪裡？",
@@ -311,7 +311,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex8",
       type: "reorder",
-      question: "Remettez dans l'ordre : 到 / 台北101 / 坐 / 要 / 我 / 捷運",
+      question: "Remets dans l'ordre : 到 / 台北101 / 坐 / 要 / 我 / 捷運",
       correctAnswer: "我要坐捷運到台北101",
       options: ["我", "要", "坐", "捷運", "到", "台北101"],
       hint: "Structure : Sujet + 要 + Verbe + Transport + 到 + Destination",
@@ -320,7 +320,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex9",
       type: "translate",
-      question: "Traduisez : « Quelle sortie pour Taipei 101 ? »",
+      question: "Traduis : « Quelle sortie pour Taipei 101 ? »",
       correctAnswer: "台北101是幾號出口？",
       options: [
         "台北101是幾號出口？",
@@ -339,7 +339,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex10",
       type: "reorder",
-      question: "Remettez dans l'ordre : 嗎 / 加熱 / 可以 / 便當 / 這個",
+      question: "Remets dans l'ordre : 嗎 / 加熱 / 可以 / 便當 / 這個",
       correctAnswer: "這個便當可以加熱嗎",
       options: ["這個", "便當", "可以", "加熱", "嗎"],
       hint: "Structure : Sujet + 可以 + Verbe + 嗎",
@@ -348,7 +348,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex11",
       type: "translate",
-      question: "Traduisez : « Il reste combien de stations ? »",
+      question: "Traduis : « Il reste combien de stations ? »",
       correctAnswer: "還有幾站？",
       options: [
         "還有幾站？",
@@ -367,7 +367,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex12",
       type: "reorder",
-      question: "Remettez dans l'ordre : 在 / 廁所 / 哪裡 / 不好意思",
+      question: "Remets dans l'ordre : 在 / 廁所 / 哪裡 / 不好意思",
       correctAnswer: "不好意思廁所在哪裡",
       options: ["不好意思", "廁所", "在", "哪裡"],
       hint: "Structure : Formule de politesse + Sujet + 在 + 哪裡",
@@ -376,7 +376,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex13",
       type: "translate",
-      question: "Traduisez : « Je veux prendre le MRT jusqu'à la gare de Taipei. »",
+      question: "Traduis : « Je veux prendre le MRT jusqu'à la gare de Taipei. »",
       correctAnswer: "我要坐捷運到台北車站。",
       options: [
         "我要坐捷運到台北車站。",
@@ -395,7 +395,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex14",
       type: "reorder",
-      question: "Remettez dans l'ordre : 牛肉麵 / 一碗 / 不辣 / 我 / 要",
+      question: "Remets dans l'ordre : 牛肉麵 / 一碗 / 不辣 / 我 / 要",
       correctAnswer: "我要一碗牛肉麵不辣",
       options: ["我", "要", "一碗", "牛肉麵", "不辣"],
       hint: "Structure : Sujet + 要 + Quantité + Nom + Spécification",
@@ -404,7 +404,7 @@ export const unit33: CourseUnit = {
     {
       id: "unit-33-ex15",
       type: "translate",
-      question: "Traduisez : « La EasyCard, c'est possible de recharger ici ? »",
+      question: "Traduis : « La EasyCard, c'est possible de recharger ici ? »",
       correctAnswer: "悠遊卡可以在這裡加值嗎？",
       options: [
         "悠遊卡可以在這裡加值嗎？",

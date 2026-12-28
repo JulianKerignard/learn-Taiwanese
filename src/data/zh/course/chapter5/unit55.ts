@@ -7,7 +7,7 @@ export const unit55: CourseUnit = {
   titleNative: "身體與健康",
   chapter: 5,
   description:
-    "Vocabulaire du corps humain, décrire des symptômes et consulter un médecin. Apprenez à utiliser 哪裡不舒服 pour demander ce qui ne va pas, 多久了 pour la durée d'un état, et 應該 pour donner des conseils. Découvrez le système de santé taïwanais, reconnu comme l'un des meilleurs au monde.",
+    "Vocabulaire du corps humain, décrire des symptômes et consulter un médecin. Apprends à utiliser 哪裡不舒服 pour demander ce qui ne va pas, 多久了 pour la durée d'un état, et 應該 pour donner des conseils. Découvre le système de santé taïwanais, reconnu comme l'un des meilleurs au monde.",
   icon: "健",
 
   sections: [
@@ -188,7 +188,7 @@ export const unit55: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous ne vous sentez pas bien et vous allez à la 診所 (clinique) de votre quartier à Taïwan. Le médecin (醫生) vous examine.",
+      "Tu ne te sens pas bien et tu vas à la 診所 (clinique) de ton quartier à Taïwan. Le médecin (醫生) t'examine.",
     lines: [
       {
         speaker: "醫生",
@@ -474,7 +474,7 @@ export const unit55: CourseUnit = {
     {
       id: "unit-55-ex4",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 這樣多久了？",
+      question: "Écoute et choisis la bonne traduction de : 這樣多久了？",
       correctAnswer: "C'est comme ça depuis combien de temps ?",
       options: [
         "C'est comme ça depuis combien de temps ?",
@@ -518,7 +518,7 @@ export const unit55: CourseUnit = {
     {
       id: "unit-55-ex8",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 記得飯後吃藥。",
+      question: "Écoute et choisis la bonne traduction de : 記得飯後吃藥。",
       correctAnswer: "N'oublie pas de prendre les médicaments après le repas",
       options: [
         "N'oublie pas de prendre les médicaments après le repas",

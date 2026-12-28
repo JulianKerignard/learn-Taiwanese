@@ -296,7 +296,7 @@ export const unit70: CourseUnit = {
     {
       id: "unit-70-ex10",
       type: "translate",
-      question: "Traduisez en chinois : « Ma maison a trois chambres et une cuisine. »",
+      question: "Traduis en chinois : « Ma maison a trois chambres et une cuisine. »",
       correctAnswer: "我家有三個房間和一個廚房。",
       options: [
         "我家有三個房間和一個廚房。",
@@ -314,7 +314,7 @@ export const unit70: CourseUnit = {
     {
       id: "unit-70-ex11",
       type: "translate",
-      question: "Traduisez en chinois : « Excusez-moi, est-ce que je peux payer par carte ? »",
+      question: "Traduis en chinois : « Excusez-moi, est-ce que je peux payer par carte ? »",
       correctAnswer: "請問，可以刷卡嗎？",
       options: [
         "請問，可以刷卡嗎？",
@@ -334,7 +334,7 @@ export const unit70: CourseUnit = {
     {
       id: "unit-70-ex12",
       type: "reorder",
-      question: "Remettez dans l'ordre : 先 / 然後 / 吃早餐 / 我 / 去上班",
+      question: "Remets dans l'ordre : 先 / 然後 / 吃早餐 / 我 / 去上班",
       correctAnswer: "我先吃早餐然後去上班",
       options: ["我", "先", "吃早餐", "然後", "去上班"],
       optionsHint: ["wǒ", "xiān", "chī zǎocān", "ránhòu", "qù shàngbān"],
@@ -350,7 +350,7 @@ export const unit70: CourseUnit = {
     {
       id: "unit-70-ex13",
       type: "reorder",
-      question: "Remettez dans l'ordre : 的 / 在 / 旁邊 / 銀行 / 超商",
+      question: "Remets dans l'ordre : 的 / 在 / 旁邊 / 銀行 / 超商",
       correctAnswer: "銀行在超商的旁邊",
       options: ["銀行", "在", "超商", "的", "旁邊"],
       optionsHint: ["yínháng", "zài", "chāoshāng", "de", "pángbiān"],

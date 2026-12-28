@@ -3,7 +3,7 @@ import type { CourseSection } from "@/types/course";
 
 const sections: CourseSection[] = [
   {
-    title: "Le MRT de Taipei, votre meilleur ami",
+    title: "Le MRT de Taipei, ton meilleur ami",
     type: "theory",
     content: [
       {
@@ -347,7 +347,7 @@ const transportLesson: Lesson = {
   title: "Se déplacer",
   titleNative: "交通",
   description:
-    "Maîtrisez le vocabulaire du MRT, bus, taxi et train pour vous déplacer facilement à Taïwan.",
+    "Maîtrise le vocabulaire du MRT, bus, taxi et train pour te déplacer facilement à Taïwan.",
   icon: "車",
   category: "daily",
   order: 4,
@@ -492,7 +492,7 @@ const transportLesson: Lesson = {
       french: "Je veux aller à cette adresse.",
       english: "I want to go to this address.",
       context:
-        "Montrez l'adresse sur votre téléphone au chauffeur de taxi.",
+        "Montre l'adresse sur ton téléphone au chauffeur de taxi.",
     },
     {
       native: "下一站是哪裡？",

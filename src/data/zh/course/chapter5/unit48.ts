@@ -7,7 +7,7 @@ export const unit48: CourseUnit = {
   titleNative: "情感與感受",
   chapter: 5,
   description:
-    "Exprimer ses émotions, comprendre les sentiments et réagir avec empathie. Apprenez à utiliser 覺得 pour exprimer un ressenti, 讓 pour décrire ce qui cause une émotion, et découvrez comment les Taïwanais expriment (ou retiennent) leurs émotions au quotidien.",
+    "Exprimer ses émotions, comprendre les sentiments et réagir avec empathie. Apprends à utiliser 覺得 pour exprimer un ressenti, 讓 pour décrire ce qui cause une émotion, et découvre comment les Taïwanais expriment (ou retiennent) leurs émotions au quotidien.",
   icon: "心",
 
   sections: [
@@ -205,7 +205,7 @@ export const unit48: CourseUnit = {
 
   dialogue: {
     context:
-      "Votre amie 小美 (Xiǎo Měi) semble préoccupée au café. Vous essayez de comprendre ce qui ne va pas et de la réconforter.",
+      "Ton amie 小美 (Xiǎo Měi) semble préoccupée au café. Tu essaies de comprendre ce qui ne va pas et de la réconforter.",
     lines: [
       {
         speaker: "你",
@@ -515,7 +515,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : 讓 / 這個消息 / 興奮 / 很 / 我",
+      question: "Remets dans l'ordre : 讓 / 這個消息 / 興奮 / 很 / 我",
       correctAnswer: "這個消息讓我很興奮",
       options: ["這個消息", "讓", "我", "很", "興奮"],
       optionsHint: ["zhège xiāoxi", "ràng", "wǒ", "hěn", "xīngfèn"],
@@ -526,7 +526,7 @@ export const unit48: CourseUnit = {
     {
       id: "unit-48-ex8",
       type: "reorder",
-      question: "Remettez dans l'ordre : 覺得 / 怎麼樣 / 你",
+      question: "Remets dans l'ordre : 覺得 / 怎麼樣 / 你",
       correctAnswer: "你覺得怎麼樣",
       options: ["你", "覺得", "怎麼樣"],
       optionsHint: ["nǐ", "juéde", "zěnmeyàng"],

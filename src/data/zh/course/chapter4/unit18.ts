@@ -7,7 +7,7 @@ export const unit18: CourseUnit = {
   titleNative: "認識新朋友",
   chapter: 4,
   description:
-    "Apprenez à parler de vous en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taïwan.",
+    "Apprends à parler de toi en détail, à poser des questions sur les centres d'intérêt, et à comprendre les codes des relations sociales à Taïwan.",
   icon: "友",
 
   sections: [
@@ -207,7 +207,7 @@ export const unit18: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous participez à un language exchange dans un café à Taipei. Vous rencontrez 美玲 (Měilíng).",
+      "Tu participes à un échange linguistique dans un café à Taipei. Tu rencontres 美玲 (Měilíng).",
     lines: [
       {
         speaker: "美玲",

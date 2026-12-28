@@ -7,7 +7,7 @@ export const unit88: CourseUnit = {
   titleNative: "HSK二級結業考試",
   chapter: 5,
   description:
-    "Test final du niveau HSK 2. Bilan de tout ce que vous maîtrisez : ~1000 mots, grammaire intermédiaire, lecture de textes simples, conversation quotidienne fluide. Ressources pour la suite et message de félicitations.",
+    "Test final du niveau HSK 2. Bilan de tout ce que tu maîtrises : ~1000 mots, grammaire intermédiaire, lecture de textes simples, conversation quotidienne fluide. Ressources pour la suite et message de félicitations.",
   icon: "考",
 
   sections: [
@@ -255,7 +255,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex1",
       type: "translate",
-      question: "Traduisez : « Je viens d'arriver à Taïwan, je ne comprends pas encore très bien le chinois. »",
+      question: "Traduis : « Je viens d'arriver à Taïwan, je ne comprends pas encore très bien le chinois. »",
       correctAnswer: "我剛到台灣，中文還聽不太懂",
       options: [
         "我剛到台灣，中文還聽不太懂",
@@ -279,7 +279,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex2",
       type: "translate",
-      question: "Traduisez : « Non seulement il sait parler chinois, mais en plus il sait écrire des caractères traditionnels. »",
+      question: "Traduis : « Non seulement il sait parler chinois, mais en plus il sait écrire des caractères traditionnels. »",
       correctAnswer: "他不但會說中文，而且還會寫繁體字",
       options: [
         "他不但會說中文，而且還會寫繁體字",
@@ -303,7 +303,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex3",
       type: "translate",
-      question: "Traduisez : « La soupe de bœuf de ce restaurant est la meilleure que j'aie jamais goûtée. »",
+      question: "Traduis : « La soupe de bœuf de ce restaurant est la meilleure que j'aie jamais goûtée. »",
       correctAnswer: "這家餐廳的牛肉麵是我吃過最好吃的",
       options: [
         "這家餐廳的牛肉麵是我吃過最好吃的",
@@ -327,7 +327,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex4",
       type: "translate",
-      question: "Traduisez : « Range ton téléphone dans ton sac, le professeur arrive. »",
+      question: "Traduis : « Range ton téléphone dans ton sac, le professeur arrive. »",
       correctAnswer: "把手機放進包包裡，老師快來了",
       options: [
         "把手機放進包包裡，老師快來了",
@@ -351,7 +351,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex5",
       type: "translate",
-      question: "Traduisez : « Du moment que tu persévères, tu réussiras. »",
+      question: "Traduis : « Du moment que tu persévères, tu réussiras. »",
       correctAnswer: "只要你堅持，就一定會成功",
       options: [
         "只要你堅持，就一定會成功",
@@ -468,7 +468,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex14",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Bien qu'apprendre le chinois soit difficile, je ne vais pas abandonner. »",
+      question: "Remets dans l'ordre : « Bien qu'apprendre le chinois soit difficile, je ne vais pas abandonner. »",
       correctAnswer: "雖然學中文很難，但是我不會放棄",
       options: [
         "雖然",
@@ -498,7 +498,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex15",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Félicitations, tu as terminé le HSK 2, continue tes efforts ! »",
+      question: "Remets dans l'ordre : « Félicitations, tu as terminé le HSK 2, continue tes efforts ! »",
       correctAnswer: "恭喜你HSK二級畢業了，繼續努力",
       options: [
         "恭喜你",
@@ -525,7 +525,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex16",
       type: "translate",
-      question: "Traduisez : « Mon objectif est de réussir le HSK 3 l'année prochaine. »",
+      question: "Traduis : « Mon objectif est de réussir le HSK 3 l'année prochaine. »",
       correctAnswer: "我的目標是明年通過HSK三級",
       options: [
         "我的目標是明年通過HSK三級",
@@ -549,7 +549,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex17",
       type: "translate",
-      question: "Traduisez : « Il faut avoir confiance en soi quand on parle chinois. »",
+      question: "Traduis : « Il faut avoir confiance en soi quand on parle chinois. »",
       correctAnswer: "說中文的時候要有自信",
       options: [
         "說中文的時候要有自信",
@@ -595,7 +595,7 @@ export const unit88: CourseUnit = {
     {
       id: "unit-88-ex20",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Chaque jour progresse un petit peu, tu réussiras forcément. »",
+      question: "Remets dans l'ordre : « Chaque jour progresse un petit peu, tu réussiras forcément. »",
       correctAnswer: "每天進步一點點，你一定會成功的",
       options: [
         "每天",

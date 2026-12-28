@@ -548,7 +548,7 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l’ordre : « Je pense qu’il pleuvra demain. »",
+      question: "Remets les éléments dans l’ordre : « Je pense qu’il pleuvra demain. »",
       correctAnswer: "明日は雨だと思う。",
       options: ["明日", "は", "雨", "だ", "と", "思う"],
       hint: "Le だ n’est pas en fin de phrase : il ne peut donc pas disparaître.",
@@ -569,7 +569,7 @@ export const unit27: CourseUnit = {
     {
       id: "unit-27-ex8",
       type: "translate",
-      question: "Traduisez : « Je pense que ce livre est intéressant. »",
+      question: "Traduis : « Je pense que ce livre est intéressant. »",
       correctAnswer: "この本はおもしろいと思います。",
       options: [
         "この本はおもしろいと思います。",

@@ -185,7 +185,7 @@ export const unit41: CourseUnit = {
 
   dialogue: {
     context:
-      "Sakura et Ken sont de la même promotion et se tutoient depuis longtemps. Rien de ce qu'ils disent ne serait formulé ainsi devant un supérieur — c'est précisément ce que cette unité vous apprend à entendre.",
+      "Sakura et Ken sont de la même promotion et se tutoient depuis longtemps. Rien de ce qu'ils disent ne serait formulé ainsi devant un supérieur — c'est précisément ce que cette unité t'apprend à entendre.",
     lines: [
       {
         speaker: "さくら",
@@ -531,7 +531,7 @@ export const unit41: CourseUnit = {
         "Des formes fautives qu'aucun locuteur natif n'emploie",
         "Des formes polies, utilisables avec un supérieur hiérarchique",
       ],
-      hint: "Pensez au 役割語, la langue qui sert à identifier un personnage.",
+      hint: "Pense au 役割語, la langue qui sert à identifier un personnage.",
     },
     {
       id: "unit-41-ex7",
@@ -544,12 +544,12 @@ export const unit41: CourseUnit = {
         "Je n'ai encore rien mangé.",
         "Tu peux le manger.",
       ],
-      hint: "Dépliez la contraction : 食べちゃった vient de 食べてしまった.",
+      hint: "Déplie la contraction : 食べちゃった vient de 食べてしまった.",
     },
     {
       id: "unit-41-ex8",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je l'aurai lu d'ici demain. »",
+      question: "Remets les éléments dans l'ordre : « Je l'aurai lu d'ici demain. »",
       correctAnswer: "明日までに読んどくね。",
       options: ["明日", "までに", "読ん", "どく", "ね"],
       hint: "読んでおく se contracte, et la particule qui cherche l'accord ferme la phrase.",

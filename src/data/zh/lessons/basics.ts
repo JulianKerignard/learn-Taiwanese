@@ -145,7 +145,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Le système de tons : ne le négligez pas",
+    title: "Le système de tons : ne le néglige pas",
     type: "grammar",
     content: [
       {
@@ -254,7 +254,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Pinyin et zhuyin, vos deux alliés",
+    title: "Pinyin et zhuyin, tes deux alliés",
     type: "theory",
     content: [
       {
@@ -300,7 +300,7 @@ const sections: CourseSection[] = [
     ],
   },
   {
-    title: "Votre première conversation",
+    title: "Ta première conversation",
     type: "practice",
     content: [
       {
@@ -395,7 +395,7 @@ const basicsLesson: Lesson = {
   title: "Les bases",
   titleNative: "基礎",
   description:
-    "Apprenez les salutations essentielles, les pronoms et les nombres en chinois mandarin taïwanais.",
+    "Apprends les salutations essentielles, les pronoms et les nombres en chinois mandarin taïwanais.",
   icon: "好",
   category: "basics",
   order: 1,

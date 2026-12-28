@@ -7,7 +7,7 @@ export const unit25: CourseUnit = {
   titleNative: "台灣文化和節日",
   chapter: 5,
   description:
-    "Apprenez à exprimer la fréquence et la participation, découvrez les grandes fêtes taïwanaises et l'univers des temples.",
+    "Apprends à exprimer la fréquence et la participation, découvre les grandes fêtes taïwanaises et l'univers des temples.",
   icon: "節",
 
   sections: [

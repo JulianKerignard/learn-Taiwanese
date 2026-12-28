@@ -7,7 +7,7 @@ export const unit19: CourseUnit = {
   titleNative: "い形容詞とな形容詞",
   chapter: 3,
   description:
-    "Le japonais possède deux classes d'adjectifs qui ne se comportent pas du tout de la même façon. À la fin de cette unité vous décrivez, niez, mettez au passé et comparez sans mélanger les deux mécaniques.",
+    "Le japonais possède deux classes d'adjectifs qui ne se comportent pas du tout de la même façon. À la fin de cette unité tu décris, nies, mets au passé et compares sans mélanger les deux mécaniques.",
   icon: "い",
 
   sections: [
@@ -173,7 +173,7 @@ export const unit19: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une agence immobilière, à Kyoto. Vous cherchez un logement et l'employé vous présente deux chambres.",
+      "Dans une agence immobilière, à Kyoto. Tu cherches un logement et l'employé te présente deux chambres.",
     lines: [
       {
         speaker: "Vous",
@@ -389,7 +389,7 @@ export const unit19: CourseUnit = {
       options: ["きれい", "大きい", "忙しい", "おいしい"],
       optionsHint: ["kirei", "ookii", "isogashii", "oishii"],
       optionsReading: ["きれい", "おおきい", "いそがしい", "おいしい"],
-      hint: "Appliquez le test de la négation : lequel refuse la forme en くない ?",
+      hint: "Applique le test de la négation : lequel refuse la forme en くない ?",
     },
     {
       id: "unit-19-ex2",
@@ -423,7 +423,7 @@ export const unit19: CourseUnit = {
     {
       id: "unit-19-ex5",
       type: "translate",
-      question: "Traduisez : « Cette chambre est plus calme que celle-là. »",
+      question: "Traduis : « Cette chambre est plus calme que celle-là. »",
       correctAnswer: "この部屋はあの部屋よりしずかです。",
       options: [
         "この部屋はあの部屋よりしずかです。",
@@ -450,12 +450,12 @@ export const unit19: CourseUnit = {
         "Ce magasin est très calme.",
         "Ce magasin est tout neuf.",
       ],
-      hint: "とても signifie « très ». Concentrez-vous sur l'adjectif qui suit.",
+      hint: "とても signifie « très ». Concentre-toi sur l'adjectif qui suit.",
     },
     {
       id: "unit-19-ex7",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Cette chambre n'est pas calme. »",
+      question: "Remets dans l'ordre : « Cette chambre n'est pas calme. »",
       correctAnswer: "この部屋はしずかじゃないです。",
       options: ["この", "部屋", "は", "しずか", "じゃないです"],
       hint: "Un adjectif en な se nie avec じゃないです, sans jamais changer de forme.",
@@ -472,7 +472,7 @@ export const unit19: CourseUnit = {
         "Ils changent de classe selon le niveau de politesse employé",
         "Ils prennent な devant un nom, mais se conjuguent comme un adjectif en い ailleurs",
       ],
-      hint: "Regardez la lecture du kanji : le い y est déjà inclus.",
+      hint: "Regarde la lecture du kanji : le い y est déjà inclus.",
     },
   ],
 

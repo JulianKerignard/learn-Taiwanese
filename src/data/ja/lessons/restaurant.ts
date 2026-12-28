@@ -314,7 +314,7 @@ export const restaurant: Lesson = {
       french: "Nous sommes deux, avez-vous de la place ?",
       english: "There are two of us, do you have a table?",
       context:
-        "À l'entrée, on vous demandera de toute façon 何名様ですか (« combien de personnes ? »). Lever les doigts fonctionne.",
+        "À l'entrée, on te demandera de toute façon 何名様ですか (« combien de personnes ? »). Lever les doigts fonctionne.",
     },
     {
       native: "予約していません。",

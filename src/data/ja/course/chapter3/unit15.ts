@@ -7,7 +7,7 @@ export const unit15: CourseUnit = {
   titleNative: "時間・曜日・日づけ",
   chapter: 3,
   description:
-    "Donner et demander l'heure avec 時 et 分, nommer les sept jours de la semaine et lire une date. À la fin de cette unité vous fixez un rendez-vous et vous comprenez un horaire de train japonais, annoncé à la minute près.",
+    "Donner et demander l'heure avec 時 et 分, nommer les sept jours de la semaine et lire une date. À la fin de cette unité tu fixes un rendez-vous et tu comprends un horaire de train japonais, annoncé à la minute près.",
   icon: "時",
 
   sections: [
@@ -177,7 +177,7 @@ export const unit15: CourseUnit = {
 
   dialogue: {
     context:
-      "Sur le quai d'une gare de banlieue, vous vérifiez l'heure du prochain train auprès d'un employé.",
+      "Sur le quai d'une gare de banlieue, tu vérifies l'heure du prochain train auprès d'un employé.",
     lines: [
       {
         speaker: "あなた",
@@ -422,7 +422,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex5",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Tous les jours, je mange à sept heures. »",
+      question: "Remets les éléments dans l'ordre : « Tous les jours, je mange à sept heures. »",
       correctAnswer: "毎日七時にごはんを食べます。",
       options: ["毎日", "七時", "に", "ごはんを", "食べます"],
       hint: "Le complément de temps ouvre la phrase, le verbe la ferme, et に suit l'heure chiffrée.",
@@ -430,7 +430,7 @@ export const unit15: CourseUnit = {
     {
       id: "unit-15-ex6",
       type: "translate",
-      question: "Traduisez : « Il est huit heures et demie. »",
+      question: "Traduis : « Il est huit heures et demie. »",
       correctAnswer: "八時半です。",
       options: ["八時半です。", "八半時です。", "半八時です。", "八時半分です。"],
       hint: "半 se place après l'heure, et ne se combine pas avec 分.",
@@ -446,7 +446,7 @@ export const unit15: CourseUnit = {
         "On est le combien ?",
         "À quelle heure venez-vous ?",
       ],
-      hint: "Écoutez le mot interrogatif : なんじ, なんようび ou なんにち ?",
+      hint: "Écoute le mot interrogatif : なんじ, なんようび ou なんにち ?",
     },
     {
       id: "unit-15-ex8",

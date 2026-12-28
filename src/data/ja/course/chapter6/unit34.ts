@@ -512,7 +512,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex1",
       type: "comprehension",
-      question: "Vous décrochez le téléphone de votre service. Par quoi commencez-vous ?",
+      question: "Tu décroches le téléphone de ton service. Par quoi commences-tu ?",
       correctAnswer: "はい、みどり商事でございます。",
       options: [
         "はい、みどり商事でございます。",
@@ -531,7 +531,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex2",
       type: "comprehension",
-      question: "Votre supérieur vient de vous confier une tâche. Que répondez-vous ?",
+      question: "Ton supérieur vient de te confier une tâche. Que réponds-tu ?",
       correctAnswer: "承知しました。",
       options: ["承知しました。", "わかりました。", "了解しました。", "知っています。"],
       optionsReading: ["しょうちしました。", "わかりました。", "りょうかいしました。", "しっています。"],
@@ -540,7 +540,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex3",
       type: "fill-blank",
-      question: "Vous répondez à un client : 「田中はただいま席を ___ 。」 « M. Tanaka s'est absenté. »",
+      question: "Tu réponds à un client : 「田中はただいま席を ___ 。」 « M. Tanaka s'est absenté. »",
       correctAnswer: "外しております",
       options: ["外しております", "外していらっしゃいます", "お外しになっています", "外していません"],
       optionsReading: [
@@ -549,7 +549,7 @@ export const unit34: CourseUnit = {
         "おはずしになっています",
         "はずしていません",
       ],
-      hint: "田中 appartient à votre entreprise : c'est le versant modeste qu'il faut, pas le respectueux.",
+      hint: "田中 appartient à ton entreprise : c'est le versant modeste qu'il faut, pas le respectueux.",
     },
     {
       id: "unit-34-ex4",
@@ -590,7 +590,7 @@ export const unit34: CourseUnit = {
       id: "unit-34-ex7",
       type: "reorder",
       question:
-        "Remettez les éléments dans l'ordre : « Excusez-moi de vous solliciter : pourriez-vous vérifier d'ici vendredi ? »",
+        "Remets les éléments dans l'ordre : « Excusez-moi de vous solliciter : pourriez-vous vérifier d'ici vendredi ? »",
       correctAnswer: "恐れ入りますが、金曜日までにご確認いただけますでしょうか。",
       options: ["恐れ入りますが", "金曜日までに", "ご確認", "いただけます", "でしょうか"],
       hint: "L'amortisseur d'abord, la date butoir ensuite, la requête à la fin.",
@@ -598,7 +598,7 @@ export const unit34: CourseUnit = {
     {
       id: "unit-34-ex8",
       type: "translate",
-      question: "Traduisez : « Je transmettrai à Tanaka. » (vous parlez à un client au téléphone)",
+      question: "Traduis : « Je transmettrai à Tanaka. » (tu parles à un client au téléphone)",
       correctAnswer: "田中に申し伝えます。",
       options: [
         "田中に申し伝えます。",
@@ -612,7 +612,7 @@ export const unit34: CourseUnit = {
         "たなかさまにつたえられます。",
         "たなかにおつたえください。",
       ],
-      hint: "田中 est de votre maison : ni さん, ni 様, ni 尊敬語 — et c'est vous qui agissez.",
+      hint: "田中 est de ta maison : ni さん, ni 様, ni 尊敬語 — et c'est toi qui agis.",
     },
   ],
 

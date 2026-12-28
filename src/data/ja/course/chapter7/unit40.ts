@@ -191,7 +191,7 @@ export const unit40: CourseUnit = {
 
   dialogue: {
     context:
-      "Cabinet médical à Tokyo. Le médecin ne demande pas seulement où vous avez mal, il demande comment — et la réponse attendue est une onomatopée.",
+      "Cabinet médical à Tokyo. Le médecin ne demande pas seulement où tu as mal, il demande comment — et la réponse attendue est une onomatopée.",
     lines: [
       {
         speaker: "医者",
@@ -524,12 +524,12 @@ export const unit40: CourseUnit = {
         "Cette tempura est trop grasse, ce n'est pas très bon.",
         "Cette tempura est déjà froide, mais c'est bon quand même.",
       ],
-      hint: "Concentrez-vous sur l'onomatopée de texture au milieu de la phrase.",
+      hint: "Concentre-toi sur l'onomatopée de texture au milieu de la phrase.",
     },
     {
       id: "unit-40-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Hier, j'ai dormi profondément. »",
+      question: "Remets les éléments dans l'ordre : « Hier, j'ai dormi profondément. »",
       correctAnswer: "昨日はぐっすり寝ました。",
       options: ["昨日", "は", "ぐっすり", "寝ました"],
       hint: "L'onomatopée fonctionne ici en adverbe nu : elle se place juste devant le verbe.",
@@ -550,7 +550,7 @@ export const unit40: CourseUnit = {
     {
       id: "unit-40-ex8",
       type: "translate",
-      question: "Traduisez : « Ce pantalon me va parfaitement. »",
+      question: "Traduis : « Ce pantalon me va parfaitement. »",
       correctAnswer: "このズボンはぴったりです。",
       options: [
         "このズボンはぴったりです。",

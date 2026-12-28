@@ -211,7 +211,7 @@ export const unit29: CourseUnit = {
         native: "ええ…。駅から歩いているときに、雨に降られました。",
         romanization: "ee... eki kara aruite iru toki ni, ame ni furaremashita.",
         french: "Oui… En marchant depuis la gare, je me suis fait surprendre par la pluie.",
-        note: "雨に降られました et non 雨が降りました : la seconde décrirait la météo, la première dit que vous l'avez subie.",
+        note: "雨に降られました et non 雨が降りました : la seconde décrirait la météo, la première dit que tu l'as subie.",
       },
       {
         speaker: "田中",
@@ -569,7 +569,7 @@ export const unit29: CourseUnit = {
       options: ["読まれる", "読められる", "読まされる", "読めれる"],
       optionsHint: ["yomareru", "yomerareru", "yomasareru", "yomereru"],
       optionsReading: ["よまれる", "よめられる", "よまされる", "よめれる"],
-      hint: "Godan : base en あ段, puis れる. Partez de 読まない.",
+      hint: "Godan : base en あ段, puis れる. Pars de 読まない.",
     },
     {
       id: "unit-29-ex2",
@@ -591,7 +591,7 @@ export const unit29: CourseUnit = {
         "Parce que を remplace が devant tous les verbes au passif.",
         "Parce que le sujet de la phrase est le voleur, resté implicite.",
       ],
-      hint: "Demandez-vous de qui parle réellement la phrase.",
+      hint: "Demande-toi de qui parle réellement la phrase.",
     },
     {
       id: "unit-29-ex4",
@@ -601,7 +601,7 @@ export const unit29: CourseUnit = {
       options: ["泣かれて", "泣いて", "泣かせて", "泣かれって"],
       optionsHint: ["nakarete", "naite", "nakasete", "nakarette"],
       optionsReading: ["なかれて", "ないて", "なかせて", "なかれって"],
-      hint: "Passif de préjudice : l'enfant pleure, c'est vous qui subissez.",
+      hint: "Passif de préjudice : l'enfant pleure, c'est toi qui subis.",
     },
     {
       id: "unit-29-ex5",
@@ -614,12 +614,12 @@ export const unit29: CourseUnit = {
         "J'ai oublié mon portefeuille dans le train.",
         "On a retrouvé mon portefeuille dans le train.",
       ],
-      hint: "Écoutez la terminaison du verbe : 盗みました ou 盗まれました ?",
+      hint: "Écoute la terminaison du verbe : 盗みました ou 盗まれました ?",
     },
     {
       id: "unit-29-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Hier, on m'a marché sur le pied dans le train. »",
+      question: "Remets les éléments dans l'ordre : « Hier, on m'a marché sur le pied dans le train. »",
       correctAnswer: "きのう電車の中で足を踏まれました。",
       options: ["きのう", "電車の中で", "足を", "踏まれました"],
       hint: "Le repère temporel ouvre, le lieu suit, l'objet possédé garde を.",
@@ -641,12 +641,12 @@ export const unit29: CourseUnit = {
         "ame ga furaremashita.",
         "ame o furasemashita.",
       ],
-      hint: "Cherchez l'agent en に et un verbe au passif sans complément d'objet.",
+      hint: "Cherche l'agent en に et un verbe au passif sans complément d'objet.",
     },
     {
       id: "unit-29-ex8",
       type: "translate",
-      question: "Traduisez : « Cette école a été construite il y a cent ans. »",
+      question: "Traduis : « Cette école a été construite il y a cent ans. »",
       correctAnswer: "この学校は百年前に建てられました。",
       options: [
         "この学校は百年前に建てられました。",

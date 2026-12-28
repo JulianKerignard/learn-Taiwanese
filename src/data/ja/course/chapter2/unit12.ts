@@ -7,7 +7,7 @@ export const unit12: CourseUnit = {
   titleNative: "あります・います と 場所のことば",
   chapter: 2,
   description:
-    "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité vous demandez et vous comprenez où se trouve quelque chose dans une gare japonaise.",
+    "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité tu demandes et tu comprends où se trouve quelque chose dans une gare japonaise.",
   icon: "所",
 
   sections: [
@@ -196,7 +196,7 @@ export const unit12: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une gare de Tokyo, à l'heure de pointe. Vous cherchez les toilettes, puis un konbini. L'employé répond vite : concentrez-vous sur la particule に et sur le mot de position qui la précède.",
+      "Dans une gare de Tokyo, à l'heure de pointe. Tu cherches les toilettes, puis un konbini. L'employé répond vite : concentre-toi sur la particule に et sur le mot de position qui la précède.",
     lines: [
       {
         speaker: "Vous",
@@ -276,7 +276,7 @@ export const unit12: CourseUnit = {
     {
       id: "unit-12-ex1",
       type: "comprehension",
-      question: "« Il y a un chat sous la table. » Quel verbe d'existence employez-vous ?",
+      question: "« Il y a un chat sous la table. » Quel verbe d'existence emploies-tu ?",
       correctAnswer: "います",
       options: ["います", "あります", "です", "ありません"],
       optionsHint: ["imasu", "arimasu", "desu", "arimasen"],
@@ -312,7 +312,7 @@ export const unit12: CourseUnit = {
     {
       id: "unit-12-ex5",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Les toilettes sont là-bas. »",
+      question: "Remets dans l'ordre : « Les toilettes sont là-bas. »",
       correctAnswer: "トイレはあそこにあります。",
       options: ["トイレ", "は", "あそこ", "に", "あります"],
       hint: "Le thème d'abord, le lieu ensuite, le verbe à la fin.",
@@ -328,7 +328,7 @@ export const unit12: CourseUnit = {
         "Le chien est dehors.",
         "Il n'y a pas de chat dehors.",
       ],
-      hint: "Écoutez le mot de position, puis la forme du verbe.",
+      hint: "Écoute le mot de position, puis la forme du verbe.",
     },
     {
       id: "unit-12-ex7",
@@ -346,7 +346,7 @@ export const unit12: CourseUnit = {
     {
       id: "unit-12-ex8",
       type: "translate",
-      question: "Traduisez : « Où est la sortie ? »",
+      question: "Traduis : « Où est la sortie ? »",
       correctAnswer: "出口はどこですか。",
       options: ["出口はどこですか。", "出口をどこですか。", "どこは出口ですか。", "出口にどこですか。"],
       optionsReading: ["でぐちはどこですか。", "でぐちをどこですか。", "どこはでぐちですか。", "でぐちにどこですか。"],

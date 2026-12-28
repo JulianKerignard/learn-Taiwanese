@@ -185,21 +185,21 @@ export const unit11: CourseUnit = {
 
   dialogue: {
     context:
-      "Dans une boutique de souvenirs. Trois objets sont placés à trois endroits différents : un dans vos mains, un derrière le comptoir, un sur une étagère haute. C'est exactement la situation qui oppose これ, それ et あれ.",
+      "Dans une boutique de souvenirs. Trois objets sont placés à trois endroits différents : un dans tes mains, un derrière le comptoir, un sur une étagère haute. C'est exactement la situation qui oppose これ, それ et あれ.",
     lines: [
       {
         speaker: "Vous",
         native: "すみません、これは何ですか。",
         romanization: "sumimasen, kore wa nan desu ka.",
         french: "Excusez-moi, qu'est-ce que c'est ?",
-        note: "L'objet est dans vos mains : これ. Et 何ですか se lit なんですか.",
+        note: "L'objet est dans tes mains : これ. Et 何ですか se lit なんですか.",
       },
       {
         speaker: "Vendeuse",
         native: "それは日本のおかしです。",
         romanization: "sore wa Nihon no okashi desu.",
         french: "Ce sont des gâteaux japonais.",
-        note: "Elle parle du même objet que vous, mais il est dans votre sphère : de sa bouche il sort それ.",
+        note: "Elle parle du même objet que toi, mais il est dans ta sphère : de sa bouche il sort それ.",
       },
       {
         speaker: "Vous",
@@ -220,7 +220,7 @@ export const unit11: CourseUnit = {
         native: "あのかさはいくらですか。",
         romanization: "ano kasa wa ikura desu ka.",
         french: "Combien coûte ce parapluie-là ?",
-        note: "Ici vous nommez l'objet, donc あの + かさ. ×あれかさ est impossible.",
+        note: "Ici tu nommes l'objet, donc あの + かさ. ×あれかさ est impossible.",
       },
       {
         speaker: "Vendeuse",
@@ -270,7 +270,7 @@ export const unit11: CourseUnit = {
     {
       id: "unit-11-ex1",
       type: "comprehension",
-      question: "Vous tenez un objet dans la main et vous en parlez. Quel démonstratif employez-vous ?",
+      question: "Tu tiens un objet dans la main et tu en parles. Quel démonstratif emploies-tu ?",
       correctAnswer: "これ",
       options: ["これ", "それ", "あれ", "どれ"],
       optionsHint: ["ma sphère", "la sphère de l'interlocuteur", "hors des deux sphères", "lequel ?"],
@@ -279,7 +279,7 @@ export const unit11: CourseUnit = {
     {
       id: "unit-11-ex2",
       type: "comprehension",
-      question: "Votre interlocuteur tient un livre dans les mains. Comment le désignez-vous ?",
+      question: "Ton interlocuteur tient un livre dans les mains. Comment le désignes-tu ?",
       correctAnswer: "それ",
       options: ["それ", "これ", "あれ", "この"],
       optionsHint: ["la sphère de l'interlocuteur", "ma sphère", "hors des deux sphères", "déterminant, exige un nom"],
@@ -314,7 +314,7 @@ export const unit11: CourseUnit = {
     {
       id: "unit-11-ex6",
       type: "reorder",
-      question: "Remettez dans l'ordre : « Combien coûte ce parapluie-là ? »",
+      question: "Remets dans l'ordre : « Combien coûte ce parapluie-là ? »",
       correctAnswer: "あのかさはいくらですか。",
       options: ["あの", "かさ", "は", "いくら", "ですか"],
       hint: "L'objet est nommé : déterminant + nom, puis は.",
@@ -322,11 +322,11 @@ export const unit11: CourseUnit = {
     {
       id: "unit-11-ex7",
       type: "translate",
-      question: "Traduisez : « Qu'est-ce que c'est ? » — l'objet est dans vos mains.",
+      question: "Traduis : « Qu'est-ce que c'est ? » — l'objet est dans tes mains.",
       correctAnswer: "これは何ですか。",
       options: ["これは何ですか。", "それは何ですか。", "あれは何ですか。", "どれですか。"],
       optionsHint: ["objet dans ma sphère", "objet chez l'interlocuteur", "objet hors des deux sphères", "lequel est-ce ?"],
-      hint: "Vous tenez l'objet vous-même.",
+      hint: "Tu tiens l'objet toi-même.",
     },
     {
       id: "unit-11-ex8",

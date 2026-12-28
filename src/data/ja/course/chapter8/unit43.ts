@@ -7,7 +7,7 @@ export const unit43: CourseUnit = {
   title: "Presse et documents officiels",
   titleNative: "新聞と公文書を読む",
   description:
-    "Lire ce qui n'a pas été écrit pour vous : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
+    "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
   icon: "報",
 
   sections: [
@@ -574,12 +574,12 @@ export const unit43: CourseUnit = {
         "Le nouveau dispositif du gouvernement a été suspendu le mois dernier.",
         "Le gouvernement a demandé au public son avis sur un nouveau dispositif.",
       ],
-      hint: "Repérez l'acteur, le repère temporel, puis le verbe final.",
+      hint: "Repère l'acteur, le repère temporel, puis le verbe final.",
     },
     {
       id: "unit-43-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Le gouvernement a annoncé de nouvelles mesures. »",
+      question: "Remets les éléments dans l'ordre : « Le gouvernement a annoncé de nouvelles mesures. »",
       correctAnswer: "政府は新しい対策を発表した。",
       options: ["政府", "は", "新しい", "対策", "を", "発表した"],
       hint: "C'est la version complète du titre 政府、新対策を発表.",
@@ -600,7 +600,7 @@ export const unit43: CourseUnit = {
     {
       id: "unit-43-ex8",
       type: "translate",
-      question: "Traduisez dans le style administratif : « En cas de perte, prévenir immédiatement le guichet. »",
+      question: "Traduis dans le style administratif : « En cas de perte, prévenir immédiatement le guichet. »",
       correctAnswer: "紛失した場合は、直ちに窓口に届け出ること。",
       options: [
         "紛失した場合は、直ちに窓口に届け出ること。",
@@ -620,7 +620,7 @@ export const unit43: CourseUnit = {
         "ふんしつしたばあいは、まどぐちにとどけでなくてもよい。",
         "ふんしつしないばあいは、ただちにまどぐちにとどけでること。",
       ],
-      hint: "Vérifiez la condition, puis la valeur de こと.",
+      hint: "Vérifie la condition, puis la valeur de こと.",
     },
   ],
 

@@ -552,7 +552,7 @@ export const unit38: CourseUnit = {
     {
       id: "unit-38-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Un mot est posé sur le bureau (on l'y a laissé exprès). »",
+      question: "Remets les éléments dans l'ordre : « Un mot est posé sur le bureau (on l'y a laissé exprès). »",
       correctAnswer: "机の上にメモが置いてある。",
       options: ["机", "の", "上", "に", "メモ", "が", "置いて", "ある"],
       hint: "Le lieu ouvre la phrase, et l'objet d'un てある se marque par が.",
@@ -573,7 +573,7 @@ export const unit38: CourseUnit = {
     {
       id: "unit-38-ex8",
       type: "translate",
-      question: "Traduisez, avec la nuance d'achèvement : « J'ai lu le livre en entier. »",
+      question: "Traduis, avec la nuance d'achèvement : « J'ai lu le livre en entier. »",
       correctAnswer: "本を全部読んでしまいました。",
       options: [
         "本を全部読んでしまいました。",

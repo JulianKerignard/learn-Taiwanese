@@ -474,7 +474,7 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex3",
       type: "comprehension",
-      question: "Vous proposez un dîner ; on vous répond 「明日はちょっと…」. Que signifie cette réponse ?",
+      question: "Tu proposes un dîner ; on te répond 「明日はちょっと…」. Que signifie cette réponse ?",
       correctAnswer: "C'est un refus poli : la personne décline",
       options: [
         "C'est un refus poli : la personne décline",
@@ -505,12 +505,12 @@ export const unit31: CourseUnit = {
         "J'aime autant le thé que le café.",
         "Je n'aime ni le thé ni le café.",
       ],
-      hint: "Écoutez où tombe のほうが.",
+      hint: "Écoute où tombe のほうが.",
     },
     {
       id: "unit-31-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « C'est ce magasin qui est le moins cher. »",
+      question: "Remets les éléments dans l'ordre : « C'est ce magasin qui est le moins cher. »",
       correctAnswer: "この店がいちばん安いです。",
       options: ["この店", "が", "いちばん", "安いです"],
       optionsHint: ["kono mise", "ga", "ichiban", "yasui desu"],
@@ -532,7 +532,7 @@ export const unit31: CourseUnit = {
     {
       id: "unit-31-ex8",
       type: "translate",
-      question: "Traduisez : « C'est un peu trop cher. »",
+      question: "Traduis : « C'est un peu trop cher. »",
       correctAnswer: "ちょっと高すぎます。",
       options: ["ちょっと高すぎます。", "ちょっと高いすぎます。", "ちょっと高くすぎます。", "あまり高すぎます。"],
       optionsHint: ["chotto takasugimasu.", "chotto takaisugimasu.", "chotto takakusugimasu.", "amari takasugimasu."],

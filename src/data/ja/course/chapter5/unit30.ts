@@ -567,7 +567,7 @@ export const unit30: CourseUnit = {
       options: ["行かせる", "行かれる", "行かさせる", "行けさせる"],
       optionsHint: ["ikaseru", "ikareru", "ikasaseru", "ikesaseru"],
       optionsReading: ["いかせる", "いかれる", "いかさせる", "いけさせる"],
-      hint: "Godan : base en あ段, puis せる. Partez de 行かない.",
+      hint: "Godan : base en あ段, puis せる. Pars de 行かない.",
     },
     {
       id: "unit-30-ex2",
@@ -586,7 +586,7 @@ export const unit30: CourseUnit = {
       options: ["待たされました", "待たせました", "待たれました", "待ちました"],
       optionsHint: ["matasaremashita", "matasemashita", "mataremashita", "machimashita"],
       optionsReading: ["またされました", "またせました", "またれました", "まちました"],
-      hint: "Causatif-passif : c'est vous qui subissez la contrainte. Les godan contractent せられる en される.",
+      hint: "Causatif-passif : c'est toi qui subis la contrainte. Les godan contractent せられる en される.",
     },
     {
       id: "unit-30-ex4",
@@ -599,7 +599,7 @@ export const unit30: CourseUnit = {
         "Parce que la personne à qui l'on fait faire prend toujours に au causatif.",
         "Parce que le sujet de la phrase est 母, ce qui interdit を ailleurs.",
       ],
-      hint: "Comparez avec 先生は学生を走らせました.",
+      hint: "Compare avec 先生は学生を走らせました.",
     },
     {
       id: "unit-30-ex5",
@@ -630,7 +630,7 @@ export const unit30: CourseUnit = {
     {
       id: "unit-30-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Ma mère m'a fait nettoyer ma chambre. »",
+      question: "Remets les éléments dans l'ordre : « Ma mère m'a fait nettoyer ma chambre. »",
       correctAnswer: "母は私に部屋を掃除させました。",
       options: ["母は", "私に", "部屋を", "掃除させました"],
       hint: "掃除する est transitif : la personne prend に, l'objet garde を.",
@@ -638,7 +638,7 @@ export const unit30: CourseUnit = {
     {
       id: "unit-30-ex8",
       type: "translate",
-      question: "Traduisez : « Laissez-moi expliquer, s'il vous plaît. »",
+      question: "Traduis : « Laissez-moi expliquer, s'il vous plaît. »",
       correctAnswer: "説明させてください。",
       options: [
         "説明させてください。",
@@ -652,7 +652,7 @@ export const unit30: CourseUnit = {
         "setsumei sarete kudasai.",
         "setsumei saserarete kudasai.",
       ],
-      hint: "C'est vous qui expliquez : vous demandez l'autorisation de le faire.",
+      hint: "C'est toi qui expliques : tu demandes l'autorisation de le faire.",
     },
   ],
 

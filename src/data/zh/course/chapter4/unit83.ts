@@ -7,7 +7,7 @@ export const unit83: CourseUnit = {
   titleNative: "科技",
   chapter: 4,
   description:
-    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprenez à décrire un problème technique et découvrez pourquoi Taïwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
+    "Le vocabulaire numérique essentiel : ordinateur, téléphone, mot de passe, WiFi. Apprends à décrire un problème technique et découvre pourquoi Taïwan est le cœur de l'industrie mondiale des semi-conducteurs avec TSMC.",
   icon: "電",
 
   sections: [
@@ -172,7 +172,7 @@ export const unit83: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous êtes dans un café avec votre ami(e) 小陳 (Xiǎo Chén) et vous avez des problèmes avec votre téléphone.",
+      "Tu es dans un café avec ton ami(e) 小陳 (Xiǎo Chén) et tu as des problèmes avec ton téléphone.",
     lines: [
       {
         speaker: "你",
@@ -506,7 +506,7 @@ export const unit83: CourseUnit = {
     {
       id: "unit-83-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 我忘記密碼了，怎麼辦？",
+      question: "Écoute et choisis la bonne traduction de : 我忘記密碼了，怎麼辦？",
       correctAnswer: "J'ai oublié mon mot de passe, comment faire ?",
       options: [
         "J'ai oublié mon mot de passe, comment faire ?",

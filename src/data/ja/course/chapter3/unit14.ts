@@ -7,7 +7,7 @@ export const unit14: CourseUnit = {
   titleNative: "動詞のます形",
   chapter: 3,
   description:
-    "La conjugaison polie du verbe : ます pour l'affirmatif, ません pour le négatif, か pour la question. À la fin de cette unité vous dites ce que vous faites, ce que vous ne faites pas, et vous le demandez à quelqu'un.",
+    "La conjugaison polie du verbe : ます pour l'affirmatif, ません pour le négatif, か pour la question. À la fin de cette unité tu dis ce que tu fais, ce que tu ne fais pas, et tu le demandes à quelqu'un.",
   icon: "行",
 
   sections: [
@@ -422,7 +422,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex5",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je bois du café. »",
+      question: "Remets les éléments dans l'ordre : « Je bois du café. »",
       correctAnswer: "わたしはコーヒーを飲みます。",
       options: ["わたし", "は", "コーヒー", "を", "飲みます"],
       hint: "Thème, puis objet marqué par を, puis le verbe en dernier.",
@@ -430,7 +430,7 @@ export const unit14: CourseUnit = {
     {
       id: "unit-14-ex6",
       type: "translate",
-      question: "Traduisez : « Est-ce que vous regardez la télévision ? »",
+      question: "Traduis : « Est-ce que vous regardez la télévision ? »",
       correctAnswer: "テレビを見ますか。",
       options: [
         "テレビを見ますか。",
@@ -451,7 +451,7 @@ export const unit14: CourseUnit = {
         "Vous mangez du pain ?",
         "Vous regardez la télévision ?",
       ],
-      hint: "Écoutez le verbe final : のみます ou かいます ?",
+      hint: "Écoute le verbe final : のみます ou かいます ?",
     },
     {
       id: "unit-14-ex8",

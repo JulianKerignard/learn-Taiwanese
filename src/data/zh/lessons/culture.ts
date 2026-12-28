@@ -137,7 +137,7 @@ const cultureLesson: Lesson = {
   title: "La culture taïwanaise",
   titleNative: "台灣文化",
   description:
-    "Plongez dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taïwan.",
+    "Plonge dans les fêtes traditionnelles, la religion et l'identité culturelle unique de Taïwan.",
   icon: "廟",
   category: "culture",
   order: 10,

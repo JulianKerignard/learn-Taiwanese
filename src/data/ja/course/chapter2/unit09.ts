@@ -7,7 +7,7 @@ export const unit09: CourseUnit = {
   titleNative: "じこしょうかい：わたしは〜です",
   chapter: 2,
   description:
-    "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, vous dites qui vous êtes, d'où vous venez et ce que vous faites, et vous savez le nier.",
+    "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
   icon: "私",
 
   sections: [
@@ -183,7 +183,7 @@ export const unit09: CourseUnit = {
 
   dialogue: {
     context:
-      "Premier jour dans une école de langue à Tokyo. Vous engagez la conversation avec une personne assise à côté de vous.",
+      "Premier jour dans une école de langue à Tokyo. Tu engages la conversation avec une personne assise à côté de toi.",
     lines: [
       {
         speaker: "Vous",
@@ -434,12 +434,12 @@ export const unit09: CourseUnit = {
         "Je ne suis pas professeur.",
         "Vous n'êtes pas étudiant.",
       ],
-      hint: "Écoutez le thème au début et la clôture à la fin.",
+      hint: "Écoute le thème au début et la clôture à la fin.",
     },
     {
       id: "unit-09-ex6",
       type: "reorder",
-      question: "Reconstituez la phrase : « Je suis professeur de japonais. »",
+      question: "Reconstitue la phrase : « Je suis professeur de japonais. »",
       correctAnswer: "わたしは日本語の先生です。",
       options: ["わたし", "は", "日本語", "の", "先生", "です"],
       hint: "Le déterminant passe avant le déterminé : 日本語 vient avant 先生.",

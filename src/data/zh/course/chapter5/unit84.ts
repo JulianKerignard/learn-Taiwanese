@@ -7,7 +7,7 @@ export const unit84: CourseUnit = {
   titleNative: "閱讀練習二——短文",
   chapter: 5,
   description:
-    "Pratiquez la lecture avec des textes courts et réalistes du quotidien taïwanais : messages LINE, annonces d'appartement et avis de restaurant. Chaque texte est suivi de questions de compréhension pour vérifier votre compréhension.",
+    "Pratique la lecture avec des textes courts et réalistes du quotidien taïwanais : messages LINE, annonces d'appartement et avis de restaurant. Chaque texte est suivi de questions de compréhension pour vérifier ta compréhension.",
   icon: "篇",
 
   sections: [

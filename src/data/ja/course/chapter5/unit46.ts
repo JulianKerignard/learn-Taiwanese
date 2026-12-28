@@ -448,16 +448,16 @@ export const unit46: CourseUnit = {
       options: ["着てみてもいいですか。", "着ていってもいいですか。", "着てきてもいいですか。", "見てもいいですか。"],
       optionsHint: ["kite mite mo ii desu ka.", "kite itte mo ii desu ka.", "kite kite mo ii desu ka.", "mite mo ii desu ka."],
       optionsReading: ["きてみてもいいですか。", "きていってもいいですか。", "きてきてもいいですか。", "みてもいいですか。"],
-      hint: "Vous voulez faire l'action pour voir ce que ça donne.",
+      hint: "Tu veux faire l'action pour voir ce que ça donne.",
     },
     {
       id: "unit-46-ex2",
       type: "fill-blank",
-      question: "明日のパーティーに、ケーキを持って ___ 。 (Vous parlez de chez vous : « J'apporterai un gâteau à la fête de demain. »)",
+      question: "明日のパーティーに、ケーキを持って ___ 。 (Tu parles de chez toi : « J'apporterai un gâteau à la fête de demain. »)",
       correctAnswer: "いきます",
       options: ["いきます", "きます", "みます", "います"],
       optionsHint: ["ikimasu", "kimasu", "mimasu", "imasu"],
-      hint: "Le gâteau quitte l'endroit où vous parlez.",
+      hint: "Le gâteau quitte l'endroit où tu parles.",
     },
     {
       id: "unit-46-ex3",
@@ -466,7 +466,7 @@ export const unit46: CourseUnit = {
       correctAnswer: "きます",
       options: ["きます", "いきます", "みます", "おきます"],
       optionsHint: ["kimasu", "ikimasu", "mimasu", "okimasu"],
-      hint: "Un aller-retour : vous revenez vers l'endroit où vous êtes.",
+      hint: "Un aller-retour : tu reviens vers l'endroit où tu es.",
     },
     {
       id: "unit-46-ex4",
@@ -484,7 +484,7 @@ export const unit46: CourseUnit = {
     {
       id: "unit-46-ex5",
       type: "comprehension",
-      question: "Vous allez au parc avec votre fils de cinq ans. Quel verbe employez-vous ?",
+      question: "Tu vas au parc avec ton fils de cinq ans. Quel verbe emploies-tu ?",
       correctAnswer: "連れていきます",
       options: ["連れていきます", "持っていきます", "持ってきます", "行ってみます"],
       optionsHint: ["tsurete ikimasu", "motte ikimasu", "motte kimasu", "itte mimasu"],
@@ -507,7 +507,7 @@ export const unit46: CourseUnit = {
     {
       id: "unit-46-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je m'habitue peu à peu à la vie au Japon. »",
+      question: "Remets les éléments dans l'ordre : « Je m'habitue peu à peu à la vie au Japon. »",
       correctAnswer: "日本の生活にだんだん慣れてきました。",
       options: ["日本の", "生活に", "だんだん", "慣れて", "きました"],
       hint: "慣れる se construit avec に ; だんだん se place devant le verbe.",
@@ -515,7 +515,7 @@ export const unit46: CourseUnit = {
     {
       id: "unit-46-ex8",
       type: "translate",
-      question: "Traduisez : « J'aimerais bien gravir le mont Fuji une fois. »",
+      question: "Traduis : « J'aimerais bien gravir le mont Fuji une fois. »",
       correctAnswer: "一度富士山に登ってみたいです。",
       options: [
         "一度富士山に登ってみたいです。",
@@ -534,11 +534,11 @@ export const unit46: CourseUnit = {
     {
       id: "unit-46-ex9",
       type: "comprehension",
-      question: "Vous rentrez chez votre famille d'accueil. Que dites-vous en franchissant la porte ?",
+      question: "Tu rentres chez ta famille d'accueil. Que dis-tu en franchissant la porte ?",
       correctAnswer: "ただいま。",
       options: ["ただいま。", "行ってきます。", "おかえりなさい。", "行ってらっしゃい。"],
       optionsHint: ["tadaima.", "itte kimasu.", "okaerinasai.", "itte rasshai."],
-      hint: "La famille vous répondra おかえりなさい.",
+      hint: "La famille te répondra おかえりなさい.",
     },
     {
       id: "unit-46-ex10",

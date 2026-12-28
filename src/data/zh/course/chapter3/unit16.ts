@@ -7,7 +7,7 @@ export const unit16: CourseUnit = {
   titleNative: "過和會——經驗與未來",
   chapter: 3,
   description:
-    "Après avoir maîtrisé 了 (action accomplie), distinguez maintenant 過 (expérience de vie) et 會 (futur/capacité). Apprenez à choisir la bonne particule selon votre intention.",
+    "Après avoir maîtrisé 了 (action accomplie), distingue maintenant 過 (expérience de vie) et 會 (futur/capacité). Apprends à choisir la bonne particule selon ton intention.",
   icon: "過",
 
   sections: [
@@ -692,7 +692,7 @@ export const unit16: CourseUnit = {
       id: "unit-16-ex9",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 過 / 你 / 嗎 / 去 / 日本",
+        "Remets dans l'ordre : 過 / 你 / 嗎 / 去 / 日本",
       correctAnswer: "你去過日本嗎",
       options: ["你", "去", "過", "日本", "嗎"],
       hint: "Structure : Sujet + Verbe + 過 + Complément + 嗎",
@@ -702,7 +702,7 @@ export const unit16: CourseUnit = {
       id: "unit-16-ex10",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 會 / 明天 / 下雨 / 我 / 不 / 覺得",
+        "Remets dans l'ordre : 會 / 明天 / 下雨 / 我 / 不 / 覺得",
       correctAnswer: "我覺得明天不會下雨",
       options: ["我", "覺得", "明天", "不", "會", "下雨"],
       hint: "Structure : Sujet + 覺得 + Temps + 不會 + Verbe",

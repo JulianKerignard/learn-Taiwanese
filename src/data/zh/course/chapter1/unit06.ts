@@ -7,7 +7,7 @@ export const unit06: CourseUnit = {
   titleNative: "量詞——第二部分",
   chapter: 1,
   description:
-    "Approfondissement des classificateurs avec 15+ mots de mesure organisés par catégorie. Comprenez la logique derrière chaque classificateur et utilisez-les naturellement.",
+    "Les classificateurs en détail : plus de 15 mots de mesure, rangés par catégorie. Comprends la logique derrière chaque classificateur et utilise-les naturellement.",
   icon: "個",
 
   sections: [
@@ -316,7 +316,7 @@ export const unit06: CourseUnit = {
 
   dialogue: {
     context:
-      "Au supermarché 全聯 (PX Mart) à Taipei. Vous faites vos courses et demandez de l'aide à un employé.",
+      "Au supermarché 全聯 (PX Mart) à Taipei. Tu fais tes courses et demandes de l'aide à un employé.",
     lines: [
       {
         speaker: "Vous",

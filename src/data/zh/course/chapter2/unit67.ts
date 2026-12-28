@@ -434,7 +434,7 @@ export const unit67: CourseUnit = {
       id: "unit-67-ex1",
       type: "comprehension",
       question:
-        "Un caissier vous demande 要不要加熱？. Que vous propose-t-il ?",
+        "Un caissier te demande 要不要加熱？. Que te propose-t-il ?",
       correctAnswer: "De réchauffer votre nourriture au micro-ondes",
       options: [
         "De réchauffer votre nourriture au micro-ondes",

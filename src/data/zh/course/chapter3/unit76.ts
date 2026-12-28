@@ -7,7 +7,7 @@ export const unit76: CourseUnit = {
   titleNative: "進階連詞",
   chapter: 3,
   description:
-    "Maîtrisez les conjonctions avancées du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et conséquence (由於...所以, 既然...就, 越...越).",
+    "Maîtrise les conjonctions avancées du chinois : addition et concession (不但...而且, 雖然...可是, 即使...也), condition (只要...就, 除非...否則, 無論...都), cause et conséquence (由於...所以, 既然...就, 越...越).",
   icon: "因",
 
   sections: [

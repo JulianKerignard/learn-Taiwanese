@@ -7,7 +7,7 @@ export const unit01: CourseUnit = {
   titleNative: "ひらがな：あ行とか行",
   chapter: 1,
   description:
-    "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité vous lirez de vrais mots.",
+    "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
   icon: "あ",
 
   sections: [
@@ -136,7 +136,7 @@ export const unit01: CourseUnit = {
   ],
 
   dialogue: {
-    context: "À la sortie du métro, vous cherchez la gare. Tout ce qui est dit ici s'écrit avec les dix kana de l'unité.",
+    context: "À la sortie du métro, tu cherches la gare. Tout ce qui est dit ici s'écrit avec les dix kana de l'unité.",
     lines: [
       {
         speaker: "Vous",
@@ -224,7 +224,7 @@ export const unit01: CourseUnit = {
       options: ["えき", "いえ", "えい", "きえ"],
       optionsHint: ["eki", "ie", "ei", "kie"],
       optionsReading: ["えき", "いえ", "えい", "きえ"],
-      hint: "Le mot que vous lirez sur tous les panneaux du Japon.",
+      hint: "Le mot que tu liras sur tous les panneaux du Japon.",
     },
     {
       id: "unit-01-ex4",

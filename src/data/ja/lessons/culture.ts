@@ -6,7 +6,7 @@ export const culture: Lesson = {
   title: "Culture et usages",
   titleNative: "文化とマナー",
   description:
-    "Les gestes qu'on ne vous expliquera jamais parce qu'ils vont de soi : quand se déchausser, ce qu'on dit en entrant, pourquoi on refuse deux fois avant d'accepter. Le vocabulaire qui accompagne ces situations.",
+    "Les gestes qu'on ne t'expliquera jamais parce qu'ils vont de soi : quand se déchausser, ce qu'on dit en entrant, pourquoi on refuse deux fois avant d'accepter. Le vocabulaire qui accompagne ces situations.",
   icon: "祭",
   category: "culture",
   order: 10,
@@ -333,7 +333,7 @@ export const culture: Lesson = {
       french: "Je compte sur vous. / Enchanté.",
       english: "Please treat me favourably.",
       context:
-        "Intraduisible et omniprésent. Il clôt une présentation, une demande, un courriel, un début de collaboration. Si vous ne deviez retenir qu'une formule de tout ce cours, ce serait celle-là.",
+        "Intraduisible et omniprésent. Il clôt une présentation, une demande, un courriel, un début de collaboration. Si tu ne devais retenir qu'une formule de tout ce cours, ce serait celle-là.",
     },
   ],
 

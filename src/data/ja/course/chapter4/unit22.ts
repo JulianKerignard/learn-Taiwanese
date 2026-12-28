@@ -219,7 +219,7 @@ export const unit22: CourseUnit = {
         native: "そうですか。家賃はいつ払わなければなりませんか。",
         romanization: "sou desu ka. yachin wa itsu harawanakereba narimasen ka.",
         french: "Je vois. Quand faut-il payer le loyer ?",
-        note: "La question se construit en ajoutant か à なりません. Notez 払わない avec わ : 「払あない」 n'existe pas.",
+        note: "La question se construit en ajoutant か à なりません. Note 払わない avec わ : 「払あない」 n'existe pas.",
       },
       {
         speaker: "不動産屋",
@@ -540,12 +540,12 @@ export const unit22: CourseUnit = {
         "Il faut entrer ici.",
         "Vous n'êtes pas obligé d'entrer ici.",
       ],
-      hint: "Repérez la terminaison qui suit la forme en て.",
+      hint: "Repère la terminaison qui suit la forme en て.",
     },
     {
       id: "unit-22-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Est-ce que je peux fumer ici ? »",
+      question: "Remets les éléments dans l'ordre : « Est-ce que je peux fumer ici ? »",
       correctAnswer: "ここでたばこを吸ってもいいですか。",
       options: ["ここ", "で", "たばこ", "を", "吸って", "も", "いい", "ですか"],
       hint: "Le lieu et son で, puis le complément et son を, puis la formule de permission.",
@@ -553,7 +553,7 @@ export const unit22: CourseUnit = {
     {
       id: "unit-22-ex8",
       type: "translate",
-      question: "Traduisez : « Vous devez payer le loyer tous les mois. »",
+      question: "Traduis : « Vous devez payer le loyer tous les mois. »",
       correctAnswer: "毎月、家賃を払わなければなりません。",
       options: [
         "毎月、家賃を払わなければなりません。",

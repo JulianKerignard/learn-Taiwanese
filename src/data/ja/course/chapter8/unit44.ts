@@ -584,7 +584,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je tiens à cet esprit de rencontre unique. »",
+      question: "Remets les éléments dans l'ordre : « Je tiens à cet esprit de rencontre unique. »",
       correctAnswer: "一期一会の気持ちを大切にします。",
       options: ["一期一会", "の", "気持ち", "を", "大切に", "します"],
       hint: "La locution en quatre kanji se relie au nom suivant par の.",
@@ -605,7 +605,7 @@ export const unit44: CourseUnit = {
     {
       id: "unit-44-ex8",
       type: "translate",
-      question: "Traduisez : « Là, c'est faire d'une pierre deux coups. »",
+      question: "Traduis : « Là, c'est faire d'une pierre deux coups. »",
       correctAnswer: "一石二鳥ですね。",
       options: ["一石二鳥ですね。", "一期一会ですね。", "自業自得ですね。", "十人十色ですね。"],
       optionsHint: ["isseki nichou desu ne.", "ichigo ichie desu ne.", "jigou jitoku desu ne.", "juunin toiro desu ne."],

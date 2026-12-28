@@ -7,7 +7,7 @@ export const unit02: CourseUnit = {
   titleNative: "ひらがな：さ行・た行・な行",
   chapter: 1,
   description:
-    "Quinze kana de plus, et les trois seules cases du tableau qui ne se lisent pas comme elles s'écrivent : し, ち et つ. À la fin de cette unité vous lisez la moitié du syllabaire et de vrais mots japonais.",
+    "Quinze kana de plus, et les trois seules cases du tableau qui ne se lisent pas comme elles s'écrivent : し, ち et つ. À la fin de cette unité tu lis la moitié du syllabaire et de vrais mots japonais.",
   icon: "さ",
 
   sections: [
@@ -208,7 +208,7 @@ export const unit02: CourseUnit = {
         native: "たかくない。",
         romanization: "takakunai.",
         french: "Ce n'est pas cher.",
-        note: "La négation d'un adjectif en -い se forme en -くない. Vous n'avez rien à retenir ici, seulement à lire.",
+        note: "La négation d'un adjectif en -い se forme en -くない. Tu n'as rien à retenir ici, seulement à lire.",
       },
       {
         speaker: "Vous",
@@ -221,7 +221,7 @@ export const unit02: CourseUnit = {
         native: "さかな。いか。たこ。",
         romanization: "sakana. ika. tako.",
         french: "Du poisson. Du calamar. Du poulpe.",
-        note: "いか et たこ s'écrivent couramment en hiragana sur les ardoises des restaurants : vous savez déjà lire une partie d'un menu.",
+        note: "いか et たこ s'écrivent couramment en hiragana sur les ardoises des restaurants : tu sais déjà lire une partie d'un menu.",
       },
     ],
   },
@@ -311,7 +311,7 @@ export const unit02: CourseUnit = {
     {
       id: "unit-02-ex6",
       type: "reorder",
-      question: "Remettez les kana dans l'ordre pour écrire « le métro ».",
+      question: "Remets les kana dans l'ordre pour écrire « le métro ».",
       correctAnswer: "ちかてつ",
       options: ["ち", "か", "て", "つ"],
       hint: "chikatetsu — quatre mores, la dernière est un « tsu ».",

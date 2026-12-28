@@ -444,12 +444,12 @@ export const unit52: CourseUnit = {
         "Le médecin ne boit pas d'alcool.",
         "Le médecin m'a demandé si je buvais de l'alcool.",
       ],
-      hint: "〜ように言う rapporte un ordre ; le passif montre que c'est vous qui l'avez reçu.",
+      hint: "〜ように言う rapporte un ordre ; le passif montre que c'est toi qui l'as reçu.",
     },
     {
       id: "unit-52-ex5",
       type: "comprehension",
-      question: "Comment demander le nom d'une fleur que vous ne connaissez pas ?",
+      question: "Comment demander le nom d'une fleur que tu ne connais pas ?",
       correctAnswer: "これは何という花ですか。",
       options: ["これは何という花ですか。", "これは何と言いましたか。", "これは花かどうかですか。", "これは何の花ように言いますか。"],
       optionsHint: [
@@ -471,12 +471,12 @@ export const unit52: CourseUnit = {
         "Demandez au chef s'il sera en retard.",
         "Le chef m'a demandé de ne pas être en retard.",
       ],
-      hint: "伝えてください : vous confiez un message à quelqu'un.",
+      hint: "伝えてください : tu confies un message à quelqu'un.",
     },
     {
       id: "unit-52-ex7",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je ne sais pas si cette histoire est vraie. »",
+      question: "Remets les éléments dans l'ordre : « Je ne sais pas si cette histoire est vraie. »",
       correctAnswer: "その話が本当かどうか分かりません。",
       options: ["その話が", "本当", "かどうか", "分かりません"],
       hint: "Après un nom, だ disparaît devant かどうか.",
@@ -484,7 +484,7 @@ export const unit52: CourseUnit = {
     {
       id: "unit-52-ex8",
       type: "translate",
-      question: "Traduisez : « Le professeur a dit aux étudiants de rendre leurs devoirs. »",
+      question: "Traduis : « Le professeur a dit aux étudiants de rendre leurs devoirs. »",
       correctAnswer: "先生は学生に宿題を出すように言いました。",
       options: [
         "先生は学生に宿題を出すように言いました。",
@@ -516,7 +516,7 @@ export const unit52: CourseUnit = {
     {
       id: "unit-52-ex10",
       type: "comprehension",
-      question: "Un client a appelé pendant l'absence de votre chef et rappellera à trois heures. Comment le lui rapportez-vous, de la façon la plus professionnelle ?",
+      question: "Un client a appelé pendant l'absence de ton chef et rappellera à trois heures. Comment le lui rapportes-tu, de la façon la plus professionnelle ?",
       correctAnswer: "三時にもう一度お電話くださるとのことです。",
       options: [
         "三時にもう一度お電話くださるとのことです。",

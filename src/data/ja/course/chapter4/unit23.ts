@@ -622,7 +622,7 @@ export const unit23: CourseUnit = {
     {
       id: "unit-23-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « Je fais mes devoirs en écoutant de la musique. »",
+      question: "Remets les éléments dans l'ordre : « Je fais mes devoirs en écoutant de la musique. »",
       correctAnswer: "音楽を聞きながら勉強します。",
       options: ["音楽", "を", "聞きながら", "勉強します"],
       hint: "L'action principale, celle qui porte la politesse, se place à la fin.",
@@ -643,7 +643,7 @@ export const unit23: CourseUnit = {
     {
       id: "unit-23-ex8",
       type: "translate",
-      question: "Traduisez : « De chez moi à la gare, il y a trois minutes à pied. »",
+      question: "Traduis : « De chez moi à la gare, il y a trois minutes à pied. »",
       correctAnswer: "うちから駅まで、徒歩三分です。",
       options: [
         "うちから駅まで、徒歩三分です。",

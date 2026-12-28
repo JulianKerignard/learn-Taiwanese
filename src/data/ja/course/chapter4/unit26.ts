@@ -12,7 +12,7 @@ export const unit26: CourseUnit = {
 
   sections: [
     {
-      title: "Trois verbes, un seul point de vue : le vôtre",
+      title: "Trois verbes, un seul point de vue : le tien",
       type: "grammar",
       content: [
         {
@@ -499,7 +499,7 @@ export const unit26: CourseUnit = {
         "Il manque la particule から après 田中さん",
         "あげる ne peut pas se mettre au passé",
       ],
-      hint: "Le mouvement va vers le centre — c'est-à-dire vers vous.",
+      hint: "Le mouvement va vers le centre — c'est-à-dire vers toi.",
     },
     {
       id: "unit-26-ex2",
@@ -532,7 +532,7 @@ export const unit26: CourseUnit = {
         "くれる est du passé, もらう du présent",
         "くれる s'emploie pour un objet, もらう pour une action",
       ],
-      hint: "Regardez qui porte la particule が et qui porte に.",
+      hint: "Regarde qui porte la particule が et qui porte に.",
     },
     {
       id: "unit-26-ex5",
@@ -550,7 +550,7 @@ export const unit26: CourseUnit = {
     {
       id: "unit-26-ex6",
       type: "reorder",
-      question: "Remettez les éléments dans l'ordre : « J'ai reçu un livre du professeur. »",
+      question: "Remets les éléments dans l'ordre : « J'ai reçu un livre du professeur. »",
       correctAnswer: "先生に本をいただきました。",
       options: ["先生", "に", "本", "を", "いただきました"],
       hint: "La source d'abord, l'objet ensuite, le verbe modeste à la fin.",
@@ -558,7 +558,7 @@ export const unit26: CourseUnit = {
     {
       id: "unit-26-ex7",
       type: "comprehension",
-      question: "Votre chef porte un carton lourd. Que lui dites-vous ?",
+      question: "Ton chef porte un carton lourd. Que lui dis-tu ?",
       correctAnswer: "お持ちしましょうか。",
       options: [
         "お持ちしましょうか。",
@@ -578,12 +578,12 @@ export const unit26: CourseUnit = {
         "もってもらいましょうか。",
         "もってくれませんか。",
       ],
-      hint: "Deux des propositions demandent au chef de porter, une troisième annonce votre générosité.",
+      hint: "Deux des propositions demandent au chef de porter, une troisième annonce ta générosité.",
     },
     {
       id: "unit-26-ex8",
       type: "translate",
-      question: "Traduisez : « J'ai reçu un cadeau de Mme Yamada. »",
+      question: "Traduis : « J'ai reçu un cadeau de Mme Yamada. »",
       correctAnswer: "山田さんにプレゼントをもらいました。",
       options: [
         "山田さんにプレゼントをもらいました。",

@@ -182,7 +182,7 @@ export const unit81: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous faites du shopping avec votre ami(e) 小玲 (Xiǎo Líng) au marché de 五分埔 à Taipei.",
+      "Tu fais du shopping avec ton ami(e) 小玲 (Xiǎo Líng) au marché de 五分埔 à Taipei.",
     lines: [
       {
         speaker: "你",
@@ -513,7 +513,7 @@ export const unit81: CourseUnit = {
     {
       id: "unit-81-ex7",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 他以前很瘦，現在比較胖了。",
+      question: "Écoute et choisis la bonne traduction de : 他以前很瘦，現在比較胖了。",
       correctAnswer: "Il était mince avant, maintenant il est un peu plus gros.",
       options: [
         "Il était mince avant, maintenant il est un peu plus gros.",

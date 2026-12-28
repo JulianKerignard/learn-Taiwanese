@@ -7,7 +7,7 @@ export const unit05: CourseUnit = {
   titleNative: "數字與時間",
   chapter: 1,
   description:
-    "Comptez de 1 à 100, découvrez les classificateurs et apprenez à parler de l'heure et des jours de la semaine.",
+    "Compte de 1 à 100, découvre les classificateurs et apprends à parler de l'heure et des jours de la semaine.",
   icon: "數",
 
   sections: [
@@ -142,7 +142,7 @@ export const unit05: CourseUnit = {
 
   dialogue: {
     context:
-      "Vous appelez un propriétaire pour visiter un appartement à Taipei.",
+      "Tu appelles un propriétaire pour visiter un appartement à Taipei.",
     lines: [
       {
         speaker: "Vous",

@@ -138,7 +138,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Hiragana : les voyelles et la ligne か",
     titleNative: "ひらがな：あ行とか行",
     description:
-      "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité vous lirez de vrais mots.",
+      "Les dix premiers hiragana, et surtout le principe qui gouverne toute l'écriture japonaise : une more, un signe. Dès la fin de cette unité tu liras de vrais mots.",
     icon: "あ",
     requiredScore: 0.6,
     prerequisites: [],
@@ -150,7 +150,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Hiragana : les lignes さ, た et な",
     titleNative: "ひらがな：さ行・た行・な行",
     description:
-      "Quinze kana de plus, et les trois seules cases du tableau qui ne se lisent pas comme elles s'écrivent : し, ち et つ. À la fin de cette unité vous lisez la moitié du syllabaire et de vrais mots japonais.",
+      "Quinze kana de plus, et les trois seules cases du tableau qui ne se lisent pas comme elles s'écrivent : し, ち et つ. À la fin de cette unité tu lis la moitié du syllabaire et de vrais mots japonais.",
     icon: "さ",
     requiredScore: 0.6,
     prerequisites: ["unit-01"],
@@ -162,7 +162,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Hiragana : de la ligne は jusqu'à ん",
     titleNative: "ひらがな：は行・ま行・や行・ら行・わ行とん",
     description:
-      "Les cinq dernières lignes du tableau, plus ん. À la fin de cette unité le syllabaire de base est complet : vous pouvez lire n'importe quel mot écrit en hiragana simple.",
+      "Les cinq dernières lignes du tableau, plus ん. À la fin de cette unité le syllabaire de base est complet : tu peux lire n'importe quel mot écrit en hiragana simple.",
     icon: "ん",
     requiredScore: 0.6,
     prerequisites: ["unit-02"],
@@ -174,7 +174,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les sons dérivés : dakuten, yōon, sokuon et voyelles longues",
     titleNative: "だくてん・ようおん・そくおん・ちょうおん",
     description:
-      "Quatre mécanismes qui, à partir des kana déjà connus, doublent le nombre de sons disponibles. À la fin de cette unité vous saurez lire n'importe quel mot écrit en hiragana et compter ses mores correctement.",
+      "Quatre mécanismes qui, à partir des kana déjà connus, doublent le nombre de sons disponibles. À la fin de cette unité tu sauras lire n'importe quel mot écrit en hiragana et compter ses mores correctement.",
     icon: "が",
     requiredScore: 0.6,
     prerequisites: ["unit-03"],
@@ -186,7 +186,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les katakana : le syllabaire des mots venus d'ailleurs",
     titleNative: "カタカナ：アからノまで",
     description:
-      "Le second syllabaire, de ア à ノ, et surtout ce qu'il signale : emprunt, nom étranger, onomatopée, emphase. À la fin de cette unité vous lirez un menu de café et les mots les plus courants du quotidien japonais.",
+      "Le second syllabaire, de ア à ノ, et surtout ce qu'il signale : emprunt, nom étranger, onomatopée, emphase. À la fin de cette unité tu liras un menu de café et les mots les plus courants du quotidien japonais.",
     icon: "ア",
     requiredScore: 0.6,
     prerequisites: ["unit-04"],
@@ -198,7 +198,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Katakana : la fin du tableau et la logique des emprunts",
     titleNative: "カタカナ：後半と外来語",
     description:
-      "Les dernières lignes du katakana, puis le système qui transforme un mot étranger en mot japonais. À la fin de cette unité vous lirez un menu, un panneau ou un emballage sans buter sur les katakana.",
+      "Les dernières lignes du katakana, puis le système qui transforme un mot étranger en mot japonais. À la fin de cette unité tu liras un menu, un panneau ou un emballage sans buter sur les katakana.",
     icon: "ン",
     requiredScore: 0.6,
     prerequisites: ["unit-05"],
@@ -222,7 +222,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Saluer, remercier, s'excuser",
     titleNative: "あいさつとありがとう",
     description:
-      "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, vous saluez selon l'heure, vous remerciez au bon degré de politesse et vous abordez un inconnu sans hésiter.",
+      "Les formules qui ouvrent et ferment chaque échange au Japon, et le moment précis où chacune s'emploie. À la fin de l'unité, tu salues selon l'heure, tu remercies au bon degré de politesse et tu abordes un inconnu sans hésiter.",
     icon: "礼",
     requiredScore: 0.6,
     prerequisites: ["unit-07"],
@@ -234,7 +234,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Se présenter : です, は et の",
     titleNative: "じこしょうかい：わたしは〜です",
     description:
-      "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, vous dites qui vous êtes, d'où vous venez et ce que vous faites, et vous savez le nier.",
+      "La phrase japonaise la plus fréquente — A は B です — et la particule の qui relie deux noms. À la fin de l'unité, tu dis qui tu es, d'où tu viens et ce que tu fais, et tu sais le nier.",
     icon: "私",
     requiredScore: 0.6,
     prerequisites: ["unit-08"],
@@ -270,7 +270,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Situer : あります, います et les mots de position",
     titleNative: "あります・います と 場所のことば",
     description:
-      "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité vous demandez et vous comprenez où se trouve quelque chose dans une gare japonaise.",
+      "Deux verbes d'existence là où le français n'en a qu'un, et tout le vocabulaire de la position. À la fin de l'unité tu demandes et tu comprends où se trouve quelque chose dans une gare japonaise.",
     icon: "所",
     requiredScore: 0.6,
     prerequisites: ["unit-11"],
@@ -282,7 +282,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les particules essentielles : は, が, を, に, で",
     titleNative: "基本の助詞",
     description:
-      "Les particules qui structurent presque toutes les phrases japonaises, は et が en tête. À la fin de l'unité vous savez dire qui fait quoi, où, avec qui, et de quand à quand.",
+      "Les particules qui structurent presque toutes les phrases japonaises, は et が en tête. À la fin de l'unité tu sais dire qui fait quoi, où, avec qui, et de quand à quand.",
     icon: "は",
     requiredScore: 0.6,
     prerequisites: ["unit-12"],
@@ -294,7 +294,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Les verbes à la forme polie en ます",
     titleNative: "動詞のます形",
     description:
-      "La conjugaison polie du verbe : ます pour l'affirmatif, ません pour le négatif, か pour la question. À la fin de cette unité vous dites ce que vous faites, ce que vous ne faites pas, et vous le demandez à quelqu'un.",
+      "La conjugaison polie du verbe : ます pour l'affirmatif, ません pour le négatif, か pour la question. À la fin de cette unité tu dis ce que tu fais, ce que tu ne fais pas, et tu le demandes à quelqu'un.",
     icon: "行",
     requiredScore: 0.6,
     prerequisites: ["unit-13"],
@@ -306,7 +306,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "L'heure, les jours et le calendrier",
     titleNative: "時間・曜日・日づけ",
     description:
-      "Donner et demander l'heure avec 時 et 分, nommer les sept jours de la semaine et lire une date. À la fin de cette unité vous fixez un rendez-vous et vous comprenez un horaire de train japonais, annoncé à la minute près.",
+      "Donner et demander l'heure avec 時 et 分, nommer les sept jours de la semaine et lire une date. À la fin de cette unité tu fixes un rendez-vous et tu comprends un horaire de train japonais, annoncé à la minute près.",
     icon: "時",
     requiredScore: 0.6,
     prerequisites: ["unit-14"],
@@ -342,7 +342,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Se déplacer : train, métro et bus",
     titleNative: "電車で行きます",
     description:
-      "Acheter un billet, trouver son quai, changer de ligne et demander son chemin. À la fin de cette unité vous traversez une ville japonaise sans vous perdre, avec deux particules et trois questions.",
+      "Acheter un billet, trouver son quai, changer de ligne et demander son chemin. À la fin de cette unité tu traverses une ville japonaise sans te perdre, avec deux particules et trois questions.",
     icon: "駅",
     requiredScore: 0.6,
     prerequisites: ["unit-17"],
@@ -354,7 +354,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Décrire : les deux familles d'adjectifs",
     titleNative: "い形容詞とな形容詞",
     description:
-      "Le japonais possède deux classes d'adjectifs qui ne se comportent pas du tout de la même façon. À la fin de cette unité vous décrivez, niez, mettez au passé et comparez sans mélanger les deux mécaniques.",
+      "Le japonais possède deux classes d'adjectifs qui ne se comportent pas du tout de la même façon. À la fin de cette unité tu décris, nies, mets au passé et compares sans mélanger les deux mécaniques.",
     icon: "い",
     requiredScore: 0.6,
     prerequisites: ["unit-18"],
@@ -366,7 +366,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Le passé : raconter sa journée",
     titleNative: "過去形：きのうのことを話す",
     description:
-      "Mettre au passé les verbes, les adjectifs et です, puis enchaîner les étapes d'un récit avec まず、それから、さいごに. À la fin de l'unité vous racontez votre journée d'hier en cinq phrases.",
+      "Mettre au passé les verbes, les adjectifs et です, puis enchaîner les étapes d'un récit avec まず、それから、さいごに. À la fin de l'unité tu racontes ta journée d'hier en cinq phrases.",
     icon: "昨",
     requiredScore: 0.6,
     prerequisites: ["unit-19"],
@@ -546,7 +546,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Changer et décider : ようになる, ようにする, ことにする",
     titleNative: "変化と決定：〜ようになる・〜ようにする・〜ことにする",
     description:
-      "Quatre tournures bâties sur deux verbes, なる et する, et une seule question : le changement arrive-t-il de lui-même, ou quelqu'un l'a-t-il voulu ? 〜ようになる pour ce qui devient possible ou habituel, 〜ようにする pour l'effort qu'on s'impose, 〜ことにする pour la décision prise, 〜ことになる pour celle qui vous tombe dessus.",
+      "Quatre tournures bâties sur deux verbes, なる et する, et une seule question : le changement arrive-t-il de lui-même, ou quelqu'un l'a-t-il voulu ? 〜ようになる pour ce qui devient possible ou habituel, 〜ようにする pour l'effort qu'on s'impose, 〜ことにする pour la décision prise, 〜ことになる pour celle qui te tombe dessus.",
     icon: "変",
     requiredScore: 0.6,
     prerequisites: ["unit-46"],
@@ -594,7 +594,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Énumérer et conseiller : たり, し, ほうがいい",
     titleNative: "例示と助言：〜たり〜たり・〜し・〜ほうがいい",
     description:
-      "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne vous l'a pas demandé, sans avoir l'air de lui faire la leçon.",
+      "Donner quelques exemples sans prétendre tout dire avec 〜たり〜たりする, empiler des raisons avec 〜し, puis conseiller — ou déconseiller — avec 〜たほうがいい et 〜ないほうがいい. Et comment donner un conseil à quelqu'un qui ne te l'a pas demandé, sans avoir l'air de lui faire la leçon.",
     icon: "例",
     requiredScore: 0.6,
     prerequisites: ["unit-50"],
@@ -666,7 +666,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Langue écrite, langue parlée",
     titleNative: "書き言葉と話し言葉",
     description:
-      "Le style である des rapports et des mémoires, les connecteurs propres à l'écrit, et le lexique sino-japonais qui remplace le verbe courant. À la fin de l'unité vous lisez un texte informatif par sa structure avant d'en comprendre chaque mot.",
+      "Le style である des rapports et des mémoires, les connecteurs propres à l'écrit, et le lexique sino-japonais qui remplace le verbe courant. À la fin de l'unité tu lis un texte informatif par sa structure avant d'en comprendre chaque mot.",
     icon: "書",
     requiredScore: 0.6,
     prerequisites: ["unit-36"],
@@ -738,7 +738,7 @@ export const allUnitMetas: CourseUnitMeta[] = [
     title: "Presse et documents officiels",
     titleNative: "新聞と公文書を読む",
     description:
-      "Lire ce qui n'a pas été écrit pour vous : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
+      "Lire ce qui n'a pas été écrit pour toi : la grammaire tronquée des gros titres, les blocs de kanji sino-japonais et le style figé de l'administration. L'objectif n'est pas de tout comprendre, c'est d'extraire l'information.",
     icon: "報",
     requiredScore: 0.6,
     prerequisites: ["unit-42"],

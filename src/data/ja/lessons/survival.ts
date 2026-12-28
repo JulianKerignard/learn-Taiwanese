@@ -425,7 +425,7 @@ export const survival: Lesson = {
       french: "J'ai oublié mon sac dans le train.",
       english: "I left my bag on the train.",
       context:
-        "À dire au guichet des objets trouvés (忘れ物センター). Précisez la ligne et l'heure : le taux de restitution est étonnamment élevé.",
+        "À dire au guichet des objets trouvés (忘れ物センター). Précise la ligne et l'heure : le taux de restitution est étonnamment élevé.",
     },
     {
       native: "一番近い駅はどこですか。",

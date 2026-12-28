@@ -97,7 +97,7 @@ const vocabularyExercises: Exercise[] = [
     question: "「わたしは <にほんご>を はなします。」\n— Comment s'écrit 「にほんご」 en kanji ?",
     correctAnswer: "日本語",
     options: ["日本語", "日木語", "目本語", "日本話"],
-    hint: "Trois propositions ne changent qu'un trait ou qu'un radical. Comparez caractère par caractère.",
+    hint: "Trois propositions ne changent qu'un trait ou qu'un radical. Compare caractère par caractère.",
   },
   {
     id: "n5-v-09",
@@ -326,7 +326,7 @@ const grammarExercises: Exercise[] = [
     id: "n5-g-10",
     type: "reorder",
     question:
-      "Remettez ces éléments dans l'ordre :\nわたし / は / 毎朝 / 七時に / 起きます",
+      "Remets ces éléments dans l'ordre :\nわたし / は / 毎朝 / 七時に / 起きます",
     correctAnswer: "わたしは 毎朝 七時に 起きます。",
     options: [
       "わたしは 毎朝 七時に 起きます。",
@@ -340,7 +340,7 @@ const grammarExercises: Exercise[] = [
     id: "n5-g-11",
     type: "reorder",
     question:
-      "Remettez ces éléments dans l'ordre :\nこの / 電車 / は / 東京 / へ / 行きます",
+      "Remets ces éléments dans l'ordre :\nこの / 電車 / は / 東京 / へ / 行きます",
     correctAnswer: "この 電車は 東京へ 行きます。",
     options: [
       "この 電車は 東京へ 行きます。",
@@ -354,7 +354,7 @@ const grammarExercises: Exercise[] = [
     id: "n5-g-12",
     type: "reorder",
     question:
-      "Remettez ces éléments dans l'ordre :\n昨日 / 友だち / と / 映画 / を / 見ました",
+      "Remets ces éléments dans l'ordre :\n昨日 / 友だち / と / 映画 / を / 見ました",
     correctAnswer: "昨日 友だちと 映画を 見ました。",
     options: [
       "昨日 友だちと 映画を 見ました。",
@@ -362,13 +362,13 @@ const grammarExercises: Exercise[] = [
       "昨日 友だちに 映画で 見ました。",
       "昨日 見ました 友だちと 映画を。",
     ],
-    hint: "と marque l'accompagnateur, を l'objet regardé. Ne les échangez pas.",
+    hint: "と marque l'accompagnateur, を l'objet regardé. Ne les échange pas.",
   },
   {
     id: "n5-g-13",
     type: "reorder",
     question:
-      "Remettez ces éléments dans l'ordre :\nすみません / トイレ / は / どこ / ですか",
+      "Remets ces éléments dans l'ordre :\nすみません / トイレ / は / どこ / ですか",
     correctAnswer: "すみません、トイレは どこですか。",
     options: [
       "すみません、トイレは どこですか。",

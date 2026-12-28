@@ -7,7 +7,7 @@ export const unit68: CourseUnit = {
   titleNative: "生存對話練習",
   chapter: 2,
   description:
-    "Entraînez-vous à survivre en taïwanais dans trois situations incontournables : commander au restaurant, vous débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
+    "Entraîne-toi à survivre en taïwanais dans trois situations incontournables : commander au restaurant, te débrouiller dans la rue, et passer un coup de fil. Pas de nouvelle grammaire — uniquement de la pratique en contexte réel.",
   icon: "話",
 
   sections: [
@@ -184,7 +184,7 @@ export const unit68: CourseUnit = {
     {
       id: "unit-68-ex1",
       type: "translate",
-      question: "Traduisez : « Je voudrais un riz sauté et un bol de soupe. »",
+      question: "Traduis : « Je voudrais un riz sauté et un bol de soupe. »",
       correctAnswer: "我要一個炒飯和一碗湯。",
       options: [
         "我要一個炒飯和一碗湯。",
@@ -209,7 +209,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex2",
       type: "comprehension",
       question:
-        "Vous êtes dans un restaurant et le serveur dit : 「你要吃什麼？」 Que vous demande-t-il ?",
+        "Tu es dans un restaurant et le serveur dit : 「你要吃什麼？」 Que te demande-t-il ?",
       correctAnswer: "Ce que vous voulez manger",
       options: [
         "Ce que vous voulez manger",
@@ -232,7 +232,7 @@ export const unit68: CourseUnit = {
     {
       id: "unit-68-ex4",
       type: "listen",
-      question: "Écoutez et choisissez la bonne traduction de : 買單，謝謝。",
+      question: "Écoute et choisis la bonne traduction de : 買單，謝謝。",
       correctAnswer: "L'addition, merci.",
       options: [
         "L'addition, merci.",
@@ -245,7 +245,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex5",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 走 / 赤崁樓 / 怎麼 / 請問 / 不好意思",
+        "Remets dans l'ordre : 走 / 赤崁樓 / 怎麼 / 請問 / 不好意思",
       correctAnswer: "不好意思請問赤崁樓怎麼走",
       options: ["不好意思", "請問", "赤崁樓", "怎麼", "走"],
       hint: "Structure : Politesse + 請問 + Lieu + 怎麼走",
@@ -254,7 +254,7 @@ export const unit68: CourseUnit = {
     {
       id: "unit-68-ex6",
       type: "translate",
-      question: "Traduisez : « Monsieur le chauffeur, je veux aller à la gare. »",
+      question: "Traduis : « Monsieur le chauffeur, je veux aller à la gare. »",
       correctAnswer: "司機先生，我要去火車站。",
       options: [
         "司機先生，我要去火車站。",
@@ -279,7 +279,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex7",
       type: "comprehension",
       question:
-        "Un vendeur de fruits vous dit : 「一斤五十塊。」 Que signifie cette phrase ?",
+        "Un vendeur de fruits te dit : 「一斤五十塊。」 Que signifie cette phrase ?",
       correctAnswer: "50 dollars le jin (600g)",
       options: [
         "50 dollars le jin (600g)",
@@ -304,7 +304,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex9",
       type: "translate",
       question:
-        "Traduisez : « Allô, tu es occupé ? On va prendre un café cet après-midi, d'accord ? »",
+        "Traduis : « Allô, tu es occupé ? On va prendre un café cet après-midi, d'accord ? »",
       correctAnswer: "喂，你在忙嗎？我們今天下午去喝咖啡好不好？",
       options: [
         "喂，你在忙嗎？我們今天下午去喝咖啡好不好？",
@@ -329,7 +329,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex10",
       type: "reorder",
       question:
-        "Remettez dans l'ordre : 電話 / 的時候 / 回 / 我 / 方便 / 你",
+        "Remets dans l'ordre : 電話 / 的時候 / 回 / 我 / 方便 / 你",
       correctAnswer: "你方便的時候回我電話",
       options: ["你", "方便", "的時候", "回", "我", "電話"],
       hint: "Structure : Sujet + Condition temporelle + Verbe + Complément",
@@ -339,7 +339,7 @@ export const unit68: CourseUnit = {
       id: "unit-68-ex11",
       type: "listen",
       question:
-        "Écoutez et choisissez la bonne traduction de : 這個芒果怎麼賣？",
+        "Écoute et choisis la bonne traduction de : 這個芒果怎麼賣？",
       correctAnswer: "Comment sont vendues ces mangues ?",
       options: [
         "Comment sont vendues ces mangues ?",
