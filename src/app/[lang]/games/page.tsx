@@ -53,15 +53,15 @@ export default async function GamesPage({
       </PageHead>
       <ul className="page py-0! md:py-0!">
         <Game href={langHref(segment, "/games/matching")} name="Associations" rule="Relie d’un trait chaque mot à sa traduction.">
-          <LinkBoard rows={3} pairs={[{ from: 0, to: 2 }, { from: 2, to: 1 }]} className="grid-cols-[4.5rem_1fr_auto] md:grid-cols-[6rem_1fr_auto]">
+          <LinkBoard rows={3} pairs={[{ from: 0, to: 2 }, { from: 2, to: 1 }]} className="grid-cols-[4.75rem_1fr_auto] md:grid-cols-[7rem_1fr_auto]">
             {link.map((w, row) => (
-              <span key={w.term} className="relative py-1.5 pr-6" style={linkCell("left", row)}>
+              <span key={w.term} className="relative py-1 pr-6 md:py-1.5" style={linkCell("left", row)}>
                 <Squares text={w.term} lang={contentLang} size="6rem" />
                 <Dot side="left" className={row === 1 ? "bg-white" : "bg-spot text-spot"} />
               </span>
             ))}
             {[link[1], link[2], link[0]].map((w, row) => (
-              <span key={w.term} className="relative flex items-center pl-6 font-semibold md:text-lg" style={linkCell("right", row)}>
+              <span key={w.term} className="relative flex items-center pl-6 font-semibold md:text-xl" style={linkCell("right", row)}>
                 <Dot side="right" className={row === 0 ? "bg-white" : "bg-spot text-spot"} />
                 {w.french}
               </span>
@@ -76,13 +76,13 @@ export default async function GamesPage({
           note={<SpeedRecord />}
         >
           <Countdown left={38} total={60} className="text-spot" />
-          <div className="mt-6 grid items-center gap-6 sm:grid-cols-[auto_1fr] md:gap-10">
-            <span className="w-52 md:w-64">
+          <div className="mt-4 grid items-center gap-4 sm:grid-cols-[auto_1fr] md:mt-6 md:gap-10">
+            <span className="w-44 md:w-64">
               <Squares text={asked.term} lang={contentLang} size="8rem" />
             </span>
             <span className="grid grid-cols-2 gap-2.5">
               {[others[0], asked, others[1], others[2]].map((w) => (
-                <span key={w.term} className="flex min-h-14 items-center rounded-md border-[1.5px] border-soft/50 px-4 font-semibold">
+                <span key={w.term} className="flex min-h-12 items-center rounded-md border-[1.5px] border-soft/50 px-4 font-semibold md:min-h-14">
                   {w.french}
                 </span>
               ))}
@@ -95,12 +95,12 @@ export default async function GamesPage({
           name="Le mot caché"
           rule={`Retrouve un mot ${code === "ja" ? "kana par kana" : "caractère par caractère"}. Chaque erreur ajoute un trait à 正, et la sixième termine la partie.`}
         >
-          <p className="mb-4 text-lg font-semibold md:text-xl">{hidden.french}</p>
-          <div className="flex flex-wrap items-end gap-x-10 gap-y-6">
-            <span className="w-full max-w-96 min-w-0">
+          <p className="mb-3 font-semibold md:mb-4 md:text-xl">{hidden.french}</p>
+          <div className="flex items-end gap-5 md:gap-10">
+            <span className="min-w-0 flex-1 md:max-w-96">
               <Squares text={units.map((unit, i) => (i === 1 ? "\u3000" : unit)).join("")} lang={contentLang} size="8rem" />
             </span>
-            <StrokeCount count={3} max={6} size="4.5rem" />
+            <StrokeCount count={3} max={6} size="clamp(3.25rem, 6vw, 4.5rem)" />
           </div>
         </Game>
       </ul>
@@ -124,16 +124,19 @@ function Game({
 }) {
   return (
     <li className="border-b border-rule last:border-0">
-      <IntentLink href={href} className="group grid items-center gap-x-16 gap-y-8 py-10 md:grid-cols-[19rem_1fr] md:py-16">
-        <div className="max-md:order-last">
-          <h2 className="text-2xl group-hover:text-spot md:text-3xl">{name}</h2>
-          <p className="mt-3">
+      <IntentLink
+        href={href}
+        className="group grid grid-cols-[1fr_auto] gap-x-4 py-7 md:grid-cols-[19rem_1fr] md:grid-rows-[1fr_auto_1fr] md:gap-x-16 md:py-14"
+      >
+        <h2 className="self-center text-2xl group-hover:text-spot md:self-end md:text-3xl">{name}</h2>
+        <div className="col-span-2 mt-1.5 md:col-span-1 md:mt-3">
+          <p>
             <Mixed>{rule}</Mixed>
           </p>
           {note}
-          <span className="btn-secondary mt-5 group-hover:bg-wash">Jouer</span>
         </div>
-        <div aria-hidden="true" className="min-w-0">
+        <span className="btn-secondary group-hover:bg-wash max-md:col-start-2 max-md:row-start-1 md:mt-5 md:place-self-start">Jouer</span>
+        <div aria-hidden="true" className="col-span-2 mt-5 min-w-0 md:col-span-1 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0 md:self-center">
           {children}
         </div>
       </IntentLink>
