@@ -243,7 +243,8 @@ question and the next), the kana discover step (this sign and the next), the rev
 1. Pre-generated MP3 from `public/audio/` (manifest.json lookup). `scripts/generate-audio.mjs`
    collects every text a button can say: vocabulary, sentences, dialogues, exercises, kana and
    kanji examples, tones, accents, anecdotes. A new kind of button needs its texts added there.
-2. Edge TTS API route (`/api/tts`, the edition's voice from `LANGUAGES[…].tts` — zh-TW-HsiaoChenNeural or ja-JP-NanamiNeural — server-side cache of 500 entries)
+2. Edge TTS API route (`/api/tts`, the edition's voice from `LANGUAGES[…].tts` — zh-TW-HsiaoChenNeural or ja-JP-NanamiNeural — server-side cache of 500 entries).
+   After a failure it answers 503 at once for ten minutes, so the browser's voice takes over without a wait
 3. Web Speech API browser fallback
 
 ### Auth

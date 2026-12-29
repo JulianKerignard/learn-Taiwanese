@@ -136,6 +136,21 @@ function hash(text) {
 
 // ── Main ──────────────────────────────────────────────────────────────
 
+/**
+ * edge-tts-universal never settles when its connection is refused, and Node
+ * then leaves quietly with a success. The timer keeps it here, and says so.
+ */
+const TIMEOUT_MS = 15000;
+const GIVE_UP_AFTER = 5;
+
+function withTimeout(work) {
+  let timer;
+  const expired = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error("no answer from Edge TTS")), TIMEOUT_MS);
+  });
+  return Promise.race([work, expired]).finally(() => clearTimeout(timer));
+}
+
 async function main() {
   mkdirSync(AUDIO_DIR, { recursive: true });
 
@@ -168,6 +183,7 @@ async function main() {
   let generated = 0;
   let skipped = 0;
   let failed = 0;
+  let inARow = 0;
 
   for (const text of texts) {
     const h = hash(text);
@@ -183,11 +199,12 @@ async function main() {
 
     try {
       const tts = new EdgeTTS(text, VOICE, { rate: RATE });
-      const result = await tts.synthesize();
+      const result = await withTimeout(tts.synthesize());
       const buffer = Buffer.from(await result.audio.arrayBuffer());
       writeFileSync(filepath, buffer);
       manifest[text] = filename;
       generated++;
+      inARow = 0;
       process.stdout.write(
         `\r  Generated: ${generated} | Cached: ${skipped} | Failed: ${failed} | Total: ${texts.length}`
       );
@@ -196,6 +213,10 @@ async function main() {
     } catch (err) {
       failed++;
       console.error(`\n  Failed: "${text}" — ${err.message}`);
+      if (++inARow === GIVE_UP_AFTER) {
+        console.error(`\n  ${GIVE_UP_AFTER} failures in a row: the voice service is refusing us, giving up.`);
+        break;
+      }
     }
   }
 
@@ -208,6 +229,8 @@ async function main() {
   console.log(`  Failed: ${failed}`);
   console.log(`  Total in manifest: ${Object.keys(manifest).length}`);
   console.log(`  Output: ${AUDIO_DIR}/`);
+  // Nothing at all could be voiced: the run must not pass for a success.
+  if (failed > 0 && generated === 0) process.exit(1);
 }
 
 main().catch((err) => {

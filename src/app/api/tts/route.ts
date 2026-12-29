@@ -10,7 +10,17 @@ const MAX_CACHE = 500;
  * refused connection left the request pending for good, and the learner's
  * button pulsing instead of falling back to the browser's voice.
  */
-const SYNTHESIS_TIMEOUT_MS = 8000;
+const SYNTHESIS_TIMEOUT_MS = 5000;
+
+/**
+ * When the service refuses us it refuses everyone, for hours: after a failure,
+ * answer no at once for a while, and the browser's own voice speaks without
+ * the learner waiting out the timeout at every tap.
+ */
+const PAUSE_AFTER_FAILURE_MS = 10 * 60 * 1000;
+let pausedUntil = 0;
+
+const unavailable = () => Response.json({ error: "TTS unavailable" }, { status: 503 });
 
 function withTimeout<T>(work: Promise<T>): Promise<T> {
   let timer: ReturnType<typeof setTimeout>;
@@ -52,6 +62,8 @@ export async function GET(request: NextRequest) {
     });
   }
 
+  if (Date.now() < pausedUntil) return unavailable();
+
   try {
     const ratePercent = Math.round((parseFloat(safeRate) - 1) * 100);
     const rateStr = ratePercent >= 0 ? `+${ratePercent}%` : `${ratePercent}%`;
@@ -73,7 +85,8 @@ export async function GET(request: NextRequest) {
       },
     });
   } catch (error) {
+    pausedUntil = Date.now() + PAUSE_AFTER_FAILURE_MS;
     console.error("Edge TTS error:", error);
-    return Response.json({ error: "TTS failed" }, { status: 500 });
+    return unavailable();
   }
 }
