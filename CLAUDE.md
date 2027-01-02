@@ -32,9 +32,12 @@ npm run generate-audio       # Pre-generate TTS files into public/audio/<lang>/ 
 npm run validate     # Corpus invariants, once per language (validate:zh, validate:ja)
                      #   A validator covering one corpus while the other ships
                      #   unchecked is worse than none: both runs must pass.
+npm test             # tests/*.test.ts with node:test, a few seconds
 ```
 
-No test framework is configured.
+`tests/` holds short tests on behaviour; `openBrowser()` (`tests/browser.ts`) gives them localStorage
+and an edition. None may depend on the time or the time zone of the machine. `check.yml` runs lint,
+types, tests and validate on every branch but main, where `deploy.yml` runs them before deploying.
 
 ## Architecture
 
@@ -171,8 +174,8 @@ the pinyin through `toZhuyin()` in `src/lib/zhuyin.ts`, the neutral dot before i
 hiragana (`HIRAGANA_READY`), in an edition with a `readingCourse`, unless
 `settings.weanRomanization === false`. Client code reads it through `useDisplayMode()`.
 Furigana is gated on `usesFurigana(language)` (`kanjiCourse !== null`); `cardSegments()`
-falls back to an okurigana split for old cards without `segments`. The settings live in the
-"Réglages" tab of `/progress`.
+works it out from the reading (`furigana()` in `src/lib/japanese.ts`) for old cards without
+`segments`. The settings live in the "Réglages" tab of `/progress`.
 
 In an edition with a reading course, typed answers (no options, not reorder) go through
 `matchesTypedAnswer()` in `src/lib/kana.ts`: width and punctuation are folded, and a kana-only
