@@ -3,7 +3,7 @@
 // Source: src/data/course (vocabulary of the 88 units) + src/data/lessons
 // + src/data/readings.
 // Regenerate with:
-//   node --experimental-strip-types --no-warnings --import ./scripts/register-loader.mjs scripts/generate-dictionary.mjs
+//   npm run generate-dictionary
 //
 // Only the fields /dictionary displays are kept, so the route never has to bundle
 // the sections, dialogues and exercises of the course.

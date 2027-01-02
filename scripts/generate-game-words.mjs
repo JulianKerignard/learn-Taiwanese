@@ -17,26 +17,10 @@
 //   npm run generate-game-words
 //   npm run generate-game-words -- --check   fails instead of writing when stale
 //
-// Re-run it after touching any unit or lesson vocabulary. `npm run validate`
-// imports collect() and render() from here and re-checks the file, so a stale
-// game-words.ts fails the build without anyone having to call --check by hand.
+// Re-run it after touching any unit or lesson vocabulary: `npm run validate`
+// fails on a stale file.
 
-import { readFileSync, writeFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import path from "node:path";
-
-// Which corpus to read. The merged repo holds two; a generator hardwired to one
-// of them silently compares the other against the wrong source.
-export const LANG = process.env.CORPUS_LANG ?? process.argv.find((a) => a === "zh" || a === "ja") ?? "zh";
-const DIR = `../src/data/${LANG}`;
-
-const { allUnits } = await import(`${DIR}/course/index.ts`);
-const { lessons } = await import(`${DIR}/lessons.ts`);
-
-export const OUTPUT = path.resolve(
-  path.dirname(fileURLToPath(import.meta.url)),
-  `../src/data/${LANG}/game-words.ts`
-);
+import { allUnits, isLaunched, lessons, publish } from "./corpus.mjs";
 
 /** « Particule d'évidence », « Bol (classificateur) », « Ans (compteur d'âge…) », but not « Deux (devant classificateur) ». */
 const DESCRIBES = /^(particule|classificateur|suffixe)|\((particule|classificateur|compteur)/i;
@@ -50,24 +34,22 @@ const withoutNotes = (french) =>
     .replace(/(,| —) [^,—]*$/, (note) => (NATIVE.test(note) ? "" : note));
 
 /** Course units first, then lessons; the first translation of a word wins. */
-export function collect() {
+export function collectGameWords() {
   const words = new Map();
 
-  for (const source of [allUnits, lessons]) {
-    for (const entry of source) {
-      for (const v of entry.vocabulary) {
-        if (words.has(v.term) || DESCRIBES.test(v.french)) continue;
-        const french = withoutNotes(v.french);
-        words.set(v.term, {
-          term: v.term,
-          reading: v.reading,
-          romanization: v.romanization,
-          french,
-          from: entry.id,
-          full: french === v.french ? undefined : v.french,
-          segments: v.segments,
-        });
-      }
+  for (const { id, vocabulary } of [...allUnits, ...lessons]) {
+    for (const v of vocabulary) {
+      if (words.has(v.term) || DESCRIBES.test(v.french)) continue;
+      const french = withoutNotes(v.french);
+      words.set(v.term, {
+        term: v.term,
+        reading: v.reading,
+        romanization: v.romanization,
+        french,
+        from: id,
+        full: french === v.french ? undefined : v.french,
+        segments: v.segments,
+      });
     }
   }
 
@@ -78,7 +60,7 @@ const quote = (value) => JSON.stringify(value ?? "");
 
 const optional = (name, value) => (value ? `, ${name}: ${JSON.stringify(value)}` : "");
 
-export function render(words) {
+export function renderGameWords(words) {
   const lines = words.map(
     (w) =>
       `  { term: ${quote(w.term)}, reading: ${quote(w.reading)}, romanization: ${quote(w.romanization)}, french: ${quote(w.french)}, from: ${quote(w.from)}${optional("full", w.full)}${optional("segments", w.segments)} },`
@@ -115,29 +97,7 @@ ${lines.join("\n")}
 `;
 }
 
-// CLI only: importing this module must stay side-effect free so the validator
-// can reuse collect() and render() without writing anything.
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const words = collect();
-  const output = render(words);
-
-  if (process.argv.includes("--check")) {
-    let current = "";
-    try {
-      current = readFileSync(OUTPUT, "utf8");
-    } catch {
-      console.error("game-words.ts est absent — lance le script sans --check.");
-      process.exit(1);
-    }
-    if (current !== output) {
-      console.error(
-        "game-words.ts est desynchronise du corpus — regenere-le (script sans --check)."
-      );
-      process.exit(1);
-    }
-    console.log(`game-words.ts a jour (${words.length} mots).`);
-  } else {
-    writeFileSync(OUTPUT, output, "utf8");
-    console.log(`game-words.ts ecrit : ${words.length} mots.`);
-  }
+if (isLaunched(import.meta.url)) {
+  const words = collectGameWords();
+  publish("game-words", renderGameWords(words), words.length);
 }
