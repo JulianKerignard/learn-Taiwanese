@@ -593,6 +593,10 @@ export function dueKana(kana: Kana[], progress: KanaProgress, now: number): Kana
     });
 }
 
+/** How many signs already met, kana or kanji, are to be reviewed now. */
+export const countDueSigns = (progress: KanaProgress, now: number): number =>
+  Object.values(progress).filter((m) => m.seen > 0 && dueAt(m) <= now).length;
+
 /** The next lessons, in learning order, that still hold a sign never answered. */
 export function upcomingLessons(lessons: KanaLesson[], progress: KanaProgress): KanaLesson[] {
   return lessons.filter((lesson) => lesson.kana.some((id) => !(progress[id]?.seen)));

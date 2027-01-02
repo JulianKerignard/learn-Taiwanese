@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { langHref, type LanguageSegment } from "@/lib/language";
-import { SETTLED } from "@/lib/storage";
+import { unsettled } from "@/lib/mistakes";
 import type { SM2Card } from "@/types";
 import type { Exercise } from "@/types/course";
 import type { Learner } from "./learner";
@@ -8,12 +8,6 @@ import type { CourseQuestion, QuestionIndex } from "./questions/route";
 
 /** What a sitting asks again at once: the most often missed. */
 export const PER_SITTING = 8;
-
-export function unsettled(mistakes: Record<string, number>): [answer: string, times: number][] {
-  return Object.entries(mistakes)
-    .filter(([answer, times]) => !answer.startsWith(SETTLED) && times > (mistakes[SETTLED + answer] ?? 0))
-    .sort(([, a], [, b]) => b - a);
-}
 
 /** A question the learner has missed. */
 export interface Missed {

@@ -44,6 +44,23 @@ export function isDue(card: SM2Card): boolean {
   return Number.isNaN(at) || at <= Date.now();
 }
 
+/** FSRS-6 default: how the memory curve flattens. The value of ts-fsrs, which stays out of this module. */
+const DECAY = 0.1542;
+const FACTOR = 0.9 ** (-1 / DECAY) - 1;
+
+/** The chance, 0 to 1, that the learner still knows this card: FSRS's forgetting curve. 0 for a card never graded. */
+export function recallChance(card: SM2Card, now = Date.now()): number {
+  const { stability = 0, last_review } = card.fsrs ?? { stability: card.interval, last_review: card.lastReview };
+  const last = Date.parse(last_review ?? "");
+  if (isNewCard(card) || !(stability > 0) || Number.isNaN(last)) return 0;
+  const days = Math.max(0, now - last) / 86_400_000;
+  return (1 + (FACTOR * days) / stability) ** -DECAY;
+}
+
+/** Forgotten this many times once known, a card needs another way in than one more repetition. */
+export const LEECH_LAPSES = 4;
+export const isLeech = (card: SM2Card): boolean => (card.fsrs?.lapses ?? 0) >= LEECH_LAPSES;
+
 /** Cards first graded today, whatever their state since. */
 export function countIntroducedToday(cards: SM2Card[]): number {
   const today = localDayKey(new Date());

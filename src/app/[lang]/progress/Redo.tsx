@@ -9,10 +9,10 @@ import SittingHead from "@/components/SittingHead";
 import { askExercise } from "@/lib/exercises";
 import { count } from "@/lib/french";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
-import { addMistake, getMistakes, settleMistake } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
+import { addMistake, getMistakes, settleMistake, unsettled } from "@/lib/mistakes";
 import { NOBODY, readLearner } from "./learner";
-import { PER_SITTING, unsettled, useMissed, type Missed } from "./mistakes";
+import { PER_SITTING, useMissed, type Missed } from "./mistakes";
 
 const TITLE = "Questions à reprendre";
 

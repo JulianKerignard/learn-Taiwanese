@@ -1,11 +1,12 @@
 import { cn } from "@/lib/cn";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import { unsettled } from "@/lib/mistakes";
 import Attendance from "./Attendance";
 import Corrections from "./Corrections";
 import FirstStamp from "./FirstStamp";
 import LastWeek from "./LastWeek";
 import type { Learner } from "./learner";
-import { unsettled, useMissed } from "./mistakes";
+import { useMissed } from "./mistakes";
 import Seals from "./Seals";
 import Subjects, { subjectsOf, type Course } from "./Subjects";
 

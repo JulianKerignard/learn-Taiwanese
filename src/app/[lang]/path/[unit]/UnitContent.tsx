@@ -15,9 +15,10 @@ import type { Answer, Asked } from "@/lib/exercises";
 import { checkAchievements, recordXpEvent } from "@/lib/gamification";
 import { LANGUAGES, langHref, levelName, type LanguageSegment } from "@/lib/language";
 import { EMPTY_PATH_PROGRESS, completeUnit, getPathProgress, isUnitUnlocked } from "@/lib/progress";
-import { addMistake, getGamification, saveGamification, settleMistake } from "@/lib/storage";
+import { getGamification, saveGamification } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
+import { addMistake, settleMistake } from "@/lib/mistakes";
 import type { Chapter, CourseUnit, PathProgress, ProficiencyLevel } from "@/types/course";
 import { useStudyTime } from "./use-study-time";
 
