@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
 import { getDb } from "@/lib/db";
-import { sessionCookieHeaders, isSameOrigin } from "@/lib/auth";
+import { assertSecret, sessionCookieHeaders, isSameOrigin } from "@/lib/auth";
 
 const MAX_USERNAME = 32;
 
@@ -9,6 +9,8 @@ export async function POST(request: NextRequest) {
     if (!isSameOrigin(request)) {
       return Response.json({ error: "Origine refusée" }, { status: 403 });
     }
+
+    assertSecret();
 
     // Malformed JSON, or a body that is not an object: a missing name, not a crash.
     const body = await request.json().catch(() => null);

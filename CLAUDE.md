@@ -363,6 +363,9 @@ older, laxer rules (a space, an apostrophe) can still sign in; the stricter rule
 A name nobody has gets a 404 with `unknown`, and an account only with `create: true`, once the
 learner has confirmed: a typo used to open a second, empty account.
 
+`better-sqlite3` only loads under the Node version it was compiled for: `deploy.yml` fetches the build of
+the server's own, then asks the login route for an answer and fails when there is none.
+
 API routes: `/api/auth/{login,logout,me}`, `/api/progress/{load,save}`.
 SQLite stores users and their synced data in `src/lib/db.ts`.
 

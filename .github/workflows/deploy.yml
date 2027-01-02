@@ -40,6 +40,20 @@ jobs:
           chmod 600 ~/.ssh/deploy_key
           ssh-keyscan -H 5.196.6.59 >> ~/.ssh/known_hosts
 
+      # better-sqlite3 is compiled for one version of Node. Built for the
+      # runner's, it does not load on a server that has another: every page is
+      # served, and nobody can sign in. Take the one of the Node that runs the app.
+      - name: Match the database module to the server's Node
+        run: |
+          VERSION=$(ssh -i ~/.ssh/deploy_key ubuntu@5.196.6.59 '
+            exe=$(readlink -f /proc/$(pm2 pid taiwan)/exe 2>/dev/null)
+            [ -x "$exe" ] && "$exe" --version || node --version')
+          echo "Node here: $(node --version), on the server: $VERSION"
+          [[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          cd node_modules/better-sqlite3
+          npx prebuild-install --runtime node --target "${VERSION#v}"
+          cp build/Release/better_sqlite3.node "$GITHUB_WORKSPACE/.next/standalone/node_modules/better-sqlite3/build/Release/"
+
       - name: Deploy standalone build
         run: |
           rsync -az --delete --exclude='data/' \
@@ -63,3 +77,23 @@ jobs:
       - name: Restart app
         run: |
           ssh -i ~/.ssh/deploy_key ubuntu@5.196.6.59 "pm2 restart taiwan"
+
+      # No new account can have a space in its name: the answer needs the
+      # database and the session key, and creates nothing.
+      - name: Check that accounts answer
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            sleep 5
+            STATUS=$(curl -s -m 10 -o answer.json -w '%{http_code}' -X POST https://juliankerignard.fr/api/auth/login \
+              -H 'Content-Type: application/json' -d '{"username":"deploy check"}' || true)
+            echo "Login answers $STATUS"
+            [ "$STATUS" = 400 ] && exit 0
+          done
+          cat answer.json
+          # Public log: what failed, never a value.
+          ssh -i ~/.ssh/deploy_key ubuntu@5.196.6.59 '
+            pid=$(pm2 pid taiwan); exe=$(readlink -f /proc/$pid/exe); cd /var/www/juliankerignard.fr/taiwan
+            tr "\0" "\n" < /proc/$pid/environ | grep -q "^SESSION_SECRET=." && echo "SESSION_SECRET set" || echo "SESSION_SECRET missing"
+            [ -w data ] && echo "data/ writable" || echo "data/ missing or not writable"
+            "$exe" -e "new (require(\"better-sqlite3\"))(\":memory:\"); console.log(\"database module loads\")" 2>&1 | grep -E "loads|Error|NODE_MODULE" | head -4'
+          exit 1

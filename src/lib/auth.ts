@@ -17,7 +17,8 @@ const SECRET =
   // In production a missing secret is a hard failure — see assertSecret below.
   randomBytes(32).toString("hex");
 
-function assertSecret() {
+/** Called before anything else at login: an unknown name must not hide that nobody can sign in. */
+export function assertSecret() {
   if (process.env.NODE_ENV === "production" && !process.env.SESSION_SECRET) {
     throw new Error(
       "SESSION_SECRET manquant\u00a0: les cookies de session ne peuvent pas être signés en production."
