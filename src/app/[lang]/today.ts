@@ -1,16 +1,11 @@
-// What a day holds, in the order it is best done. Pure: HomeContent reads the
-// store and draws.
+// What a day holds, in the order it is best done. Pure: home-store.ts reads the
+// store, steps.ts words each step, HomeContent draws.
 
-import { reviewMinutes } from "@/lib/cards";
-// The same threshold weans the rōmaji: the home page stops leading with "learn
-// to read" exactly when the cards stop showing it.
-import { HIRAGANA_READY } from "@/lib/display";
-import { count } from "@/lib/french";
-import { isMastered, kanaToRomaji, splitKana } from "@/lib/kana";
-import { langHref, type LanguageConfig, type Phrase } from "@/lib/language";
-import { composition, reviewTitle } from "@/lib/schedule";
+import type { LanguageConfig, Phrase } from "@/lib/language";
+import { shiftedDayKey } from "@/lib/utils";
 import type { PathProgress } from "@/types/course";
 import type { KanaDaily, KanaProgress } from "@/types/kana";
+import { kanaStep, kanjiStep, mistakesStep, readingStep, reviewStep, unitStep, wordsStep } from "./steps";
 
 /** What the home page needs of the corpora, reduced on the server. */
 export interface HomeCourse {
@@ -27,6 +22,8 @@ export interface HomeUnit {
   title: string;
   /** "JLPT N5". */
   level: string;
+  /** How many words it teaches. */
+  words: number;
   word?: Phrase;
 }
 
@@ -45,15 +42,31 @@ export interface Learner {
   fresh: number;
   /** The first of them that fits in the squares. */
   dueWord?: string;
+  /** Those already owed the day before yesterday: someone who comes every day has none. */
+  late: number;
   reviewedToday: number;
+  /** Days since the last one studied. 0 for someone who never has. */
+  away: number;
   path: PathProgress;
+  /** Units passed without one of their words in the cards, the last passed first. */
+  wordless: string[];
   kana: KanaProgress;
   kanaDaily: KanaDaily | null;
   /** Today's session was left halfway. */
   kanaPaused: boolean;
   /** Nothing asked in the reading course for a week. */
   kanaIdle: boolean;
+  kanji: DueKanji;
+  /** Questions of the exercises to ask again. */
+  mistakes: number;
   textsRead: string[];
+}
+
+export interface DueKanji {
+  due: number;
+  /** A few of them, to write in the squares. */
+  chars: string;
+  answeredToday: number;
 }
 
 /** The top of the page: the next thing to do, and a word of it to write. */
@@ -70,7 +83,7 @@ export interface Headline {
 
 /** One thing to do today. */
 export interface Step {
-  key: "review" | "kana" | "unit" | "reading";
+  key: "review" | "kana" | "words" | "kanji" | "mistakes" | "unit" | "reading";
   glyph: string;
   href: string;
   title: string;
@@ -86,132 +99,75 @@ export interface Step {
 export const LINE = 4;
 export const KANA_LINE = 5;
 
-const masteredIn = (ids: string[], progress: KanaProgress) => ids.filter((id) => isMastered(progress[id])).length;
+/** A day stays short, whatever there is to do. */
+const MOST = 4;
 
-/** The day's session of the reading course, while there is something left to read. */
-function kanaStep(language: LanguageConfig, course: HomeKana, learner: Learner, today: string, onPath: boolean): Step | null {
-  if (!language.readingCourse) return null;
-  const { kana, kanaDaily, kanaIdle, kanaPaused } = learner;
-  const hiragana = masteredIn(course.hiragana, kana);
-  const katakana = masteredIn(course.katakana, kana);
-  const started = Object.keys(kana).length > 0;
-  // Someone on the path who never opened the reading course reads already.
-  if (onPath && !started) return null;
-  if (hiragana >= HIRAGANA_READY && katakana >= HIRAGANA_READY) return null;
+/** Fewer kanji or questions than this wait for company: two of them are not worth the trip. */
+const WORTH_A_SITTING = 5;
 
-  const { ids, line } = course.lessons.find(({ ids }) => ids.some((id) => !isMastered(kana[id]))) ?? course.lessons[0];
-  const script = ids[0].startsWith("h") ? "hiragana" : "katakana";
-  const known = script === "hiragana" ? hiragana : katakana;
-  const total = course[script].length;
-  const minutes = `${kanaDaily?.minutes ?? 15} min`;
-  const href = langHref(language.segment, `/${language.readingCourse.slug}`);
-  // Someone who has gone on with the path without it is reminded, not held up.
-  const optional = onPath && kanaIdle && !kanaPaused;
-  const caption: Phrase = { term: line, reading: "", romanization: splitKana(line).map(kanaToRomaji).join(", "), french: "" };
-  return {
-    key: "kana",
-    glyph: language.signs.kana.text[0],
-    href,
-    title: "Séance de kana",
-    note: `${hiragana + katakana} signes acquis sur ${course.hiragana.length + course.katakana.length}`,
-    aside: optional ? "en plus" : kanaPaused ? "en pause" : minutes,
-    done: kanaDaily?.days?.[today]?.done,
-    optional,
-    headline: started
-      ? {
-          above: `Séance de kana, ${minutes}`,
-          title: kanaPaused ? "Reprends ta séance" : `Continue les ${script}`,
-          note: `Tu en as acquis ${known} sur ${total}.`,
-          href,
-          action: kanaPaused ? "Reprendre la séance" : "Commencer la séance",
-          word: line,
-          caption,
-        }
-      : {
-          above: "Pour commencer",
-          title: "Apprends d’abord à lire",
-          note: language.readingCourse.why,
-          href,
-          action: `Commencer par ${line[0]}`,
-          word: line,
-          caption,
-        },
-  };
+/**
+ * A quarter of an hour of cards. With that many late, new words cost more old
+ * ones than they bring; with that many answered, the pile has had its share of
+ * the day. At ten new words a day, it takes four or five days without a review.
+ */
+const CATCH_UP = 60;
+
+/** Away this many days, the first sitting is the whole programme. */
+const LONG_AWAY = 7;
+
+/** Days a passed unit's words are asked for. The review page goes on offering them. */
+const WORDS_DAYS = 3;
+
+/** How hard the day pushes. Anything but the usual, and what is known comes before what is new. */
+export interface Pace {
+  /** Returning after an absence. */
+  back: boolean;
+  /** More late cards than a sitting clears, or a late pile already worked on today. */
+  late: boolean;
+  /** Today's share of that pile is done. */
+  enough: boolean;
 }
 
-function reviewStep(language: LanguageConfig, { due, fresh, dueWord, reviewedToday }: Learner): Step | null {
-  const base = { key: "review", glyph: language.navGlyphs.review, title: "Révision" } as const;
-  if (due === 0) {
-    if (reviewedToday === 0) return null;
-    return { ...base, href: langHref(language.segment, "/revision"), note: `${count(reviewedToday, "carte revue", "cartes revues")}`, done: true };
-  }
-  const href = langHref(language.segment, "/revision/all");
-  const minutes = reviewMinutes(due, fresh);
-  return {
-    ...base,
-    href,
-    note: fresh > 0 && fresh < due ? `${count(due, "carte")}, dont ${count(fresh, "nouvelle")}` : count(due, fresh ? "carte nouvelle" : "carte", fresh ? "cartes nouvelles" : "cartes"),
-    aside: `${minutes} min`,
-    headline: {
-      title: reviewTitle(minutes),
-      note: composition(due - fresh, fresh),
-      href,
-      action: `Réviser ${count(due, "carte")}`,
-      word: dueWord ?? language.signs.revision.text,
-      caption: dueWord ? "Tu t’en souviens\u00a0?" : "",
-    },
-  };
+function paceOf({ away, due, fresh, late, reviewedToday }: Learner): Pace {
+  const enough = late > 0 && reviewedToday >= CATCH_UP;
+  return { back: away >= LONG_AWAY && due > fresh, late: late >= CATCH_UP || enough, enough };
 }
 
-function unitStep(language: LanguageConfig, { firstUnit, units }: HomeCourse, { path }: Learner, today: string, readFirst: boolean): Step | null {
-  const base = { key: "unit", glyph: language.navGlyphs.learn } as const;
-  const passed = Object.keys(path.completedOn ?? {}).findLast((id) => path.completedOn?.[id] === today && units[id]);
-  if (passed) {
-    const unit = units[passed];
-    return { ...base, href: langHref(language.segment, `/path/${passed}`), title: `Unité ${unit.position}`, note: unit.title, done: true };
-  }
-  const id = units[path.currentUnit] ? path.currentUnit : firstUnit;
-  if (path.completedUnits.includes(id)) return null;
-  const unit = units[id];
-  const href = langHref(language.segment, `/path/${id}`);
-  const onPath = path.completedUnits.length > 0;
-  return {
-    ...base,
-    href,
-    title: `Unité ${unit.position}`,
-    note: unit.title,
-    // The path supposes that the script can be read.
-    aside: readFirst ? "ensuite" : undefined,
-    optional: readFirst,
-    headline: {
-      above: onPath ? `Parcours, ${unit.level}` : "Pour commencer",
-      title: unit.title,
-      href,
-      action: onPath ? `Continuer l’unité ${unit.position}` : "Commencer la première unité",
-      word: unit.word?.term ?? language.nameNative,
-      caption: unit.word ?? "",
-    },
-  };
+/** The unit just passed whose words would never come back. */
+function unitToKeep({ units }: HomeCourse, { path, wordless }: Learner, today: string): string | undefined {
+  if (!today) return undefined;
+  const since = shiftedDayKey(1 - WORDS_DAYS, new Date(`${today}T12:00:00`));
+  return wordless.find((id) => units[id]?.words > 0 && (path.completedOn?.[id] ?? "") >= since);
 }
 
+/** What is being forgotten, then what was missed, then what is new. */
+const ORDER: Step["key"][] = ["review", "kana", "words", "kanji", "mistakes", "unit", "reading"];
+
+/** The steps of the day, done or not, the optional ones last. `today` is a localDayKey(). */
 export function planToday(language: LanguageConfig, course: HomeCourse, learner: Learner, today: string): Step[] {
-  const onPath = learner.path.completedUnits.length > 0;
+  const { path, kanji, mistakes } = learner;
+  const onPath = path.completedUnits.length > 0;
   const kana = course.kana && kanaStep(language, course.kana, learner, today, onPath);
-  const readFirst = kana !== null && !onPath;
-  const text = course.texts.find(({ id }) => !learner.textsRead.includes(id));
-  const steps: (Step | null | undefined)[] = [
-    reviewStep(language, learner),
+  const pace = paceOf(learner);
+  // Advised, never imposed: the unit stays in the list.
+  const easy = pace.back || pace.late;
+  const keep = unitToKeep(course, learner, today);
+
+  const main = [
+    reviewStep(language, learner, pace),
     kana,
-    unitStep(language, course, learner, today, readFirst),
-    text && {
-      key: "reading" as const,
-      glyph: language.signs.reading.text[0],
-      href: langHref(language.segment, `/reading#${text.id}`),
-      title: "Lecture",
-      note: text.title,
-      aside: "en plus",
-      optional: true,
-    },
-  ];
-  return steps.filter((step) => !!step).sort((a, b) => Number(a.optional ?? false) - Number(b.optional ?? false));
+    keep && wordsStep(language, course.units[keep], keep),
+    unitStep(language, course, learner, today, easy || (kana !== null && !onPath)),
+  ].filter((step) => !!step);
+  // The rest takes the room that is left.
+  const extra = [
+    language.kanjiCourse && Math.max(kanji.due, kanji.answeredToday) >= WORTH_A_SITTING
+      ? kanjiStep(language, kanji, kanji.due < WORTH_A_SITTING, easy)
+      : null,
+    mistakes >= WORTH_A_SITTING ? mistakesStep(language, mistakes, easy) : null,
+    readingStep(language, course, learner),
+  ].filter((step) => !!step);
+
+  const last = (step: Step) => (step.optional && !step.done ? ORDER.length : 0) + ORDER.indexOf(step.key);
+  return [...main, ...extra].slice(0, Math.max(MOST, main.length)).sort((a, b) => last(a) - last(b));
 }

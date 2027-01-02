@@ -8,6 +8,7 @@ import LastWeek from "./LastWeek";
 import type { Learner } from "./learner";
 import { useMissed } from "./mistakes";
 import Seals from "./Seals";
+import Words from "./Words";
 import Subjects, { subjectsOf, type Course } from "./Subjects";
 
 const COLUMN = "max-md:contents md:flex md:min-w-0 md:flex-col md:gap-14";
@@ -61,6 +62,7 @@ export default function Bulletin({
         {toRedo && (
           <Corrections lang={lang} missed={missed} expected={unsettled(learner.mistakes).length} onRedo={onRedo} className="max-md:order-1" />
         )}
+        <Words lang={lang} cards={learner.cards} className="max-md:order-2" />
         <Subjects lang={lang} subjects={subjects} points={gamification.totalXP} className="max-md:order-3" />
       </div>
     </div>
