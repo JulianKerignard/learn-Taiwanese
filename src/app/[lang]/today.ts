@@ -1,6 +1,7 @@
 // What a day holds, in the order it is best done. Pure: home-store.ts reads the
 // store, steps.ts words each step, HomeContent draws.
 
+import { SITTING } from "@/lib/cards";
 import type { LanguageConfig, Phrase } from "@/lib/language";
 import { shiftedDayKey } from "@/lib/utils";
 import type { PathProgress } from "@/types/course";
@@ -105,13 +106,6 @@ const MOST = 4;
 /** Fewer kanji or questions than this wait for company: two of them are not worth the trip. */
 const WORTH_A_SITTING = 5;
 
-/**
- * A quarter of an hour of cards. With that many late, new words cost more old
- * ones than they bring; with that many answered, the pile has had its share of
- * the day. At ten new words a day, it takes four or five days without a review.
- */
-const CATCH_UP = 60;
-
 /** Away this many days, the first sitting is the whole programme. */
 const LONG_AWAY = 7;
 
@@ -129,8 +123,8 @@ export interface Pace {
 }
 
 function paceOf({ away, due, fresh, late, reviewedToday }: Learner): Pace {
-  const enough = late > 0 && reviewedToday >= CATCH_UP;
-  return { back: away >= LONG_AWAY && due > fresh, late: late >= CATCH_UP || enough, enough };
+  const enough = late > 0 && reviewedToday >= SITTING;
+  return { back: away >= LONG_AWAY && due > fresh, late: late >= SITTING || enough, enough };
 }
 
 /** The unit just passed most of whose words would never come back: adding those missed in its exercises is not enough. */
