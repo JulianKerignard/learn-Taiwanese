@@ -2,9 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { speak, isSupported, warmSpeech } from "@/lib/tts";
+import { speak, warmSpeech } from "@/lib/tts";
 import { cn } from "@/lib/cn";
-import { useClientState } from "@/lib/use-client-state";
 
 interface AudioButtonProps {
   text: string;
@@ -33,7 +32,6 @@ export function Speaker({ playing, failed, className }: { playing?: boolean; fai
 export default function AudioButton({ text, rate = 0.85, size = "md", className }: AudioButtonProps) {
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
-  const [supported] = useClientState(isSupported, true);
 
   // A page with something to hear fetches the audio manifest while idle.
   useEffect(() => {
@@ -45,8 +43,6 @@ export default function AudioButton({ text, rate = 0.85, size = "md", className 
     const timer = setTimeout(() => setFailed(false), 4000);
     return () => clearTimeout(timer);
   }, [failed]);
-
-  if (!supported) return null;
 
   async function handleClick(e: React.MouseEvent) {
     // The button often sits on something clickable itself — a flashcard that

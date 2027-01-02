@@ -114,8 +114,8 @@ function fetchClip(url: string): Promise<ArrayBuffer | null> {
   return pending;
 }
 
-/** Plays decoded bytes through the shared context. False when Web Audio cannot. */
-async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean | "superseded"> {
+/** Plays a clip through the shared context. False when Web Audio cannot; a superseded clip counts as played. */
+async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean> {
   const ctx = audioContext();
   if (!ctx) return false;
   let buffer: AudioBuffer;
@@ -125,7 +125,7 @@ async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean | "sup
   } catch {
     return false;
   }
-  if (id !== requestId) return "superseded";
+  if (id !== requestId) return true;
   if (ctx.state !== "running") {
     try {
       await ctx.resume();
@@ -135,7 +135,7 @@ async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean | "sup
     // TypeScript keeps the narrowing from before the await; the state has moved.
     if ((ctx.state as AudioContextState) !== "running") return false;
   }
-  if (id !== requestId) return "superseded";
+  if (id !== requestId) return true;
 
   return new Promise((resolve) => {
     const source = ctx.createBufferSource();
@@ -186,9 +186,7 @@ async function playUrl(url: string, id: number): Promise<boolean> {
   // Nothing to play (404, server error, offline): move on to the next tier
   // rather than asking an <audio> element to fetch the same failure again.
   if (!bytes) return false;
-  const played = await playBytes(bytes, id);
-  if (played === "superseded" || played) return true;
-  return playElement(url, id);
+  return (await playBytes(bytes, id)) || playElement(url, id);
 }
 
 function stopCurrent(): void {
@@ -204,30 +202,25 @@ function stopCurrent(): void {
     currentElement.pause();
     currentElement = null;
   }
-  const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+  const synth = window.speechSynthesis;
   if (synth && (synth.speaking || synth.pending)) synth.cancel();
   settleCurrent?.();
 }
 
 // ── Pre-generated audio manifest ──────────────────────────────────────
 
-let audioManifest: Record<string, string> | null = null;
-let manifestLang: string | null = null;
-let manifestRequest: Promise<Record<string, string>> | null = null;
+/** File names by text, one request per edition and page load. Empty when it cannot be had: the next tier speaks. */
+const manifests = new Map<string, Promise<Record<string, string>>>();
 
 function getManifest(): Promise<Record<string, string>> {
   const lang = currentLanguageCode();
-  if (audioManifest && manifestLang === lang) return Promise.resolve(audioManifest);
-  if (manifestRequest && manifestLang === lang) return manifestRequest;
-  manifestLang = lang;
-  manifestRequest = fetch(`/audio/${lang}/manifest.json`)
+  const known = manifests.get(lang);
+  if (known) return known;
+  const request = fetch(`/audio/${lang}/manifest.json`)
     .then((res) => (res.ok ? res.json() : {}))
-    .catch(() => ({}))
-    .then((manifest: Record<string, string>) => {
-      if (manifestLang === lang) audioManifest = manifest;
-      return manifest;
-    });
-  return manifestRequest;
+    .catch(() => ({}));
+  manifests.set(lang, request);
+  return request;
 }
 
 /** The on-the-fly voice for a text. Prefetch and playback must build the same URL to share the cache. */
@@ -268,7 +261,7 @@ export function warmSpeech(): void {
   if (typeof window === "undefined" || warmed) return;
   warmed = true;
   whenIdle(() => {
-    getManifest().catch(() => {});
+    void getManifest();
     window.speechSynthesis?.getVoices();
   });
 }
@@ -283,15 +276,13 @@ export function prefetchSpeech(texts: string[], rate = 0.85): void {
   const wanted = [...new Set(texts.filter((t) => t && t.trim()))].slice(0, 6);
   if (wanted.length === 0) return;
   whenIdle(() => {
-    getManifest()
-      .then((manifest) => {
-        const lang = currentLanguageCode();
-        for (const text of wanted) {
-          const file = manifest[text];
-          fetchClip(file ? `/audio/${lang}/${file}` : apiUrl(text, rate));
-        }
-      })
-      .catch(() => {});
+    void getManifest().then((manifest) => {
+      const lang = currentLanguageCode();
+      for (const text of wanted) {
+        const file = manifest[text];
+        fetchClip(file ? `/audio/${lang}/${file}` : apiUrl(text, rate));
+      }
+    });
   });
 }
 
@@ -385,8 +376,4 @@ function speakFallback(text: string, rate: number, id: number): Promise<boolean>
     activeUtterance = utterance;
     window.speechSynthesis.speak(utterance);
   });
-}
-
-export function isSupported(): boolean {
-  return typeof window !== "undefined";
 }
