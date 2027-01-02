@@ -13,6 +13,8 @@ import { speak } from "@/lib/tts";
 export default function Listen({ text, rate, spelt }: { text: string; rate?: number; spelt: string }) {
   const [playing, setPlaying] = useState(true);
   const [silent, setSilent] = useState(false);
+  /** The browser lets no sound out before a tap: ask for it, and keep the answer. */
+  const [blocked, setBlocked] = useState(false);
   const request = useRef(0);
 
   const say = useCallback(() => {
@@ -23,6 +25,7 @@ export default function Listen({ text, rate, spelt }: { text: string; rate?: num
         if (id !== request.current) return;
         setPlaying(false);
         setSilent(!heard);
+        setBlocked(heard === "blocked");
       });
   }, [text, rate]);
 
@@ -42,6 +45,7 @@ export default function Listen({ text, rate, spelt }: { text: string; rate?: num
       >
         <Speaker playing={playing} failed={silent} className="size-14 md:size-16" />
       </button>
+      {blocked && <p role="status">Appuie sur le haut-parleur pour écouter.</p>}
       {silent && (
         <p role="alert">
           Son indisponible. Tu aurais entendu{" "}

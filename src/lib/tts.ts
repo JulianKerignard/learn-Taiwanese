@@ -70,18 +70,46 @@ function audioContext(): AudioContext | null {
 
 /**
  * A clip that plays on its own — a listening question as it appears — has no
- * tap of its own to resume the context in. So the very first tap or key press
- * anywhere on the page unlocks it, once, for every clip after.
+ * tap of its own to resume the context in, so any tap or key press on the page
+ * does it. On the release of the finger: browsers do not count its landing as
+ * a gesture. And for good, not once: a phone suspends the context again when it
+ * is locked or takes a call.
  */
+function unlock(): void {
+  const ctx = audioContext();
+  if (ctx && ctx.state !== "running") ctx.resume().catch(() => {});
+}
+
+const pause = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
+
+/** False for a context that says it runs while its clock stands still, as iOS leaves some: nothing would come out. */
+async function ticks(ctx: AudioContext): Promise<boolean> {
+  const from = ctx.currentTime;
+  for (let i = 0; i < 6; i++) {
+    await pause(50);
+    if (ctx.currentTime > from) return true;
+  }
+  return false;
+}
+
+/** Gives up a context that no longer plays: the next tap opens a new one. */
+function dropContext(ctx: AudioContext): void {
+  if (context !== ctx) return;
+  context = null;
+  ctx.close().catch(() => {});
+}
+
 if (typeof window !== "undefined") {
-  const unlock = () => {
-    const ctx = audioContext();
-    if (ctx && ctx.state !== "running") ctx.resume().catch(() => {});
-    window.removeEventListener("pointerdown", unlock, true);
-    window.removeEventListener("keydown", unlock, true);
-  };
-  window.addEventListener("pointerdown", unlock, true);
-  window.addEventListener("keydown", unlock, true);
+  for (const gesture of ["pointerup", "touchend", "click", "keydown"]) {
+    window.addEventListener(gesture, unlock, { capture: true, passive: true });
+  }
+  document.addEventListener("visibilitychange", () => {
+    const ctx = context;
+    if (document.visibilityState !== "visible" || ctx?.state !== "running") return;
+    void ticks(ctx).then((alive) => {
+      if (!alive) dropContext(ctx);
+    });
+  });
 }
 
 /**
@@ -114,6 +142,9 @@ function fetchClip(url: string): Promise<ArrayBuffer | null> {
   return pending;
 }
 
+/** Longer than any device takes to wake up, short enough for the learner not to give up. */
+const RESUME_MS = 800;
+
 /** Plays a clip through the shared context. False when Web Audio cannot; a superseded clip counts as played. */
 async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean> {
   const ctx = audioContext();
@@ -127,11 +158,8 @@ async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean> {
   }
   if (id !== requestId) return true;
   if (ctx.state !== "running") {
-    try {
-      await ctx.resume();
-    } catch {
-      return false;
-    }
+    // Refused outside a tap, the promise may stay pending for good.
+    await Promise.race([ctx.resume().catch(() => {}), pause(RESUME_MS)]);
     // TypeScript keeps the narrowing from before the await; the state has moved.
     if ((ctx.state as AudioContextState) !== "running") return false;
   }
@@ -147,14 +175,24 @@ async function playBytes(bytes: ArrayBuffer, id: number): Promise<boolean> {
     });
     source.onended = finish;
     currentSource = source;
+    void ticks(ctx).then((alive) => {
+      if (alive || currentSource !== source) return;
+      currentSource = null;
+      if (settleCurrent === finish) settleCurrent = null;
+      dropContext(ctx);
+      resolve(false);
+    });
     // A few milliseconds ahead, so the very first samples are not scheduled
     // in the past and dropped.
     source.start(ctx.currentTime + 0.02);
   });
 }
 
+/** True once over, false when nothing could be heard, "blocked" when the browser waits for a tap to let sound out. */
+type Heard = boolean | "blocked";
+
 /** The old path, kept for browsers without Web Audio or with a clip it cannot decode. */
-function playElement(url: string, id: number): Promise<boolean> {
+function playElement(url: string, id: number): Promise<Heard> {
   return new Promise((resolve) => {
     if (id !== requestId) return resolve(true);
     const audio = new Audio(url);
@@ -173,14 +211,14 @@ function playElement(url: string, id: number): Promise<boolean> {
       if (started) finish();
       else resolve(false);
     };
-    audio.play().catch(() => {
+    audio.play().catch((error: unknown) => {
       if (currentElement === audio) currentElement = null;
-      resolve(false);
+      resolve(error instanceof DOMException && error.name === "NotAllowedError" ? "blocked" : false);
     });
   });
 }
 
-async function playUrl(url: string, id: number): Promise<boolean> {
+async function playUrl(url: string, id: number): Promise<Heard> {
   const bytes = await fetchClip(url);
   if (id !== requestId) return true;
   // Nothing to play (404, server error, offline): move on to the next tier
@@ -291,9 +329,10 @@ export function prefetchSpeech(texts: string[], rate = 0.85): void {
 /**
  * Resolves once the clip is over. False when nothing could be heard — offline
  * with no voice installed, typically — so the caller can say so; a request
- * overtaken by a newer one counts as heard.
+ * overtaken by a newer one counts as heard. "blocked" is not a failure: the same
+ * text will be heard if asked for in a tap.
  */
-export async function speak(text: string, rate = 0.85): Promise<boolean> {
+export async function speak(text: string, rate = 0.85): Promise<Heard> {
   if (typeof window === "undefined") return true;
 
   // Everything up to the first await runs inside the tap that called us: that
@@ -307,11 +346,13 @@ export async function speak(text: string, rate = 0.85): Promise<boolean> {
   const manifest = await getManifest();
   if (id !== requestId) return true;
   const audioFile = manifest[text];
-  if (audioFile && (await playUrl(`/audio/${currentLanguageCode()}/${audioFile}`, id))) return true;
+  const heard = audioFile ? await playUrl(`/audio/${currentLanguageCode()}/${audioFile}`, id) : false;
+  if (heard) return heard;
   if (id !== requestId) return true;
 
   // 2. Edge TTS API (high quality, slight latency)
-  if (await playUrl(apiUrl(text, rate), id)) return true;
+  const voiced = await playUrl(apiUrl(text, rate), id);
+  if (voiced) return voiced;
   if (id !== requestId) return true;
 
   // 3. Web Speech API fallback

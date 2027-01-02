@@ -33,7 +33,7 @@ export function useReadAloud(sentences: string[]) {
     for (let i = from; i <= to; i += 1) {
       setHeard(i);
       if (i < to) prefetchSpeech([sentences[i + 1]], RATE);
-      const done = await speak(sentences[i], RATE).catch(() => false);
+      const done = (await speak(sentences[i], RATE).catch(() => false)) === true;
       if (run.current !== id) return;
       if (!done) {
         setFailed(true);

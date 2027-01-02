@@ -52,7 +52,7 @@ export default function AudioButton({ text, rate = 0.85, size = "md", className 
     setPlaying(true);
     setFailed(false);
     try {
-      setFailed(!(await speak(text, rate)));
+      setFailed((await speak(text, rate)) !== true);
     } catch {
       setFailed(true);
     } finally {

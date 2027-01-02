@@ -299,7 +299,8 @@ rest, so that what is acquired is still heard. Their tries are stored on the dev
 ### Audio (3-tier fallback)
 
 Handled by `src/lib/tts.ts`. Clips play through **one long-lived Web Audio context**, resumed
-inside the first tap (and inside every `speak()` call): a fresh `<audio>` per clip woke the
+on the release of every tap (and inside every `speak()` call), dropped when its clock stands still
+(iOS, after a lock): a fresh `<audio>` per clip woke the
 output device each time and clipped the first syllable, and iOS refuses `<audio>.play()` once a
 fetch has outlived the tap. Each `speak()` takes a request number; a clip that arrives after a
 newer request is dropped instead of cutting it off. Fetched clips are cached (LRU, 200). An

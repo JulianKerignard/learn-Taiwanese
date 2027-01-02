@@ -118,7 +118,7 @@ function useScene(lines: DialogueLine[]) {
     for (let i = 0; i < lines.length; i++) {
       setPlaying(i);
       if (lines[i + 1]) prefetchSpeech([lines[i + 1].native]);
-      const heard = await speak(lines[i].native).catch(() => false);
+      const heard = (await speak(lines[i].native).catch(() => false)) === true;
       if (run.current !== id) return;
       if (!heard) {
         setSilent(true);
