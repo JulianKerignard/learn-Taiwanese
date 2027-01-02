@@ -309,7 +309,9 @@ the cover of a test keeps its navigation.
 
 The home page is prerendered as a first visit. An inline script in the root layout sets
 `data-returning` on `<html>` when the edition has stored data, and `.until-ready` keeps the first
-visitor's texts invisible until the learner's own state has been read.
+visitor's texts invisible until the learner's own state has been read, and the footer with them.
+A text only a first visitor needs, which would push the page down when it appears (a locked unit),
+is prerendered with `.first-visit`, which a returning learner's page leaves no room for.
 
 `src/app/[lang]/today.ts` (pure) decides what the home page proposes: `planToday()` lists the
 day's steps in one fixed order (review, kana session, unit, a text to read "en plus") and the
@@ -339,11 +341,14 @@ In `src/types/`:
   never write a Tailwind palette colour (`stone-500`, `rose-600`).
 - Fonts: `--font-cjk` resolves to Iansui, and to Klee One under `[data-lang="ja"]`, which
   `src/app/[lang]/layout.tsx` stamps: shared characters are drawn differently in the two countries.
-  Both are cut by `scripts/generate-fonts.mjs` to the characters of their edition, in files of 60
+  Both are cut by `scripts/generate-fonts.mjs` to the characters of their edition, in files of 32
   that follow the pages (signs of the interface, titles, units' signs, common characters, the
-  rest): a first screen loads one to four of them. A character outside the data and the registry
+  rest): a first screen loads one to five of them, a unit some fifteen. A character outside the data and the registry
   goes in the script's `PAGES`. French, pinyin and rōmaji are set in Archivo, a 56 KB subset
   (`src/fonts/archivo.woff2`, regenerated as `src/app/layout.tsx` explains).
+  Next preloads on every page any font whose built name ends in `.p.woff2`, which a slice's hash
+  can do by chance. After `generate-fonts` and a build, `ls .next/static/media | grep '\.p\.woff2'`
+  must be empty; otherwise change `SLICE` by one.
 - Links in navigation and long lists are `IntentLink` (`src/components/IntentLink.tsx`), which
   prefetches when the reader reaches for it: every page is static, so `next/link` would download
   each visible destination whole. Keep `next/link` for a page's one obvious next step.
