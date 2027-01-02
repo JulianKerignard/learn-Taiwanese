@@ -45,7 +45,7 @@ export function isDue(card: SM2Card): boolean {
 }
 
 /** FSRS-6 default: how the memory curve flattens. The value of ts-fsrs, which stays out of this module. */
-const DECAY = 0.1542;
+export const DECAY = 0.1542;
 const FACTOR = 0.9 ** (-1 / DECAY) - 1;
 
 /** The chance, 0 to 1, that the learner still knows this card: FSRS's forgetting curve. 0 for a card never graded. */
@@ -67,29 +67,49 @@ export function countIntroducedToday(cards: SM2Card[]): number {
   return cards.filter((c) => c.introducedOn === today).length;
 }
 
+/** Cards already met that one sitting asks, at most: a quarter of an hour. Past it, the rest waits for the next one. */
+export const SITTING = 60;
+
 /**
- * New cards still allowed today. `allCards` is the whole store, never a topic:
- * counting inside one topic handed out a fresh quota per topic.
+ * New cards a day can take when it already has `load` cards to review. Up to
+ * twelve times the quota, or one sitting, all of them: a day or two missed cost
+ * nothing. Past that, one fewer for every eight cards, so that a backlog
+ * shrinks. Braking sooner costs more words than it saves arrears (simulated
+ * over 180 days, as the other figures of this module and of fsrs.ts).
  */
-export function newCardsLeftToday(allCards: SM2Card[], dailyNewCards: number): number {
-  return Math.max(0, dailyNewCards - countIntroducedToday(allCards));
+export function newCardsFor(load: number, dailyNewCards: number): number {
+  const over = Math.max(0, load - Math.max(12 * dailyNewCards, SITTING));
+  return Math.max(0, dailyNewCards - Math.ceil(over / 8));
 }
 
-/** What a session over `cards` would serve: the cards owed, plus the new ones the quota still allows. */
+/**
+ * New cards still allowed today. `allCards` is the whole store, never a topic:
+ * counting inside one topic handed out a fresh quota per topic. What was
+ * reviewed today still weighs on the day, or each sitting would let in more.
+ */
+export function newCardsLeftToday(allCards: SM2Card[], dailyNewCards: number): number {
+  const today = localDayKey(new Date());
+  const reviewed = (c: SM2Card) => !!c.lastReview && c.introducedOn !== today && localDayKey(new Date(c.lastReview)) === today;
+  const load = allCards.filter((c) => isDue(c) || reviewed(c)).length;
+  return Math.max(0, newCardsFor(load, dailyNewCards) - countIntroducedToday(allCards));
+}
+
+/** What a session over `cards` would serve: the cards owed, up to a sitting, plus the new ones the quota still allows. */
 export function countToReview(cards: SM2Card[], newLeft: number): number {
-  return cards.filter(isDue).length + Math.min(newLeft, cards.filter(isNewCard).length);
+  return Math.min(SITTING, cards.filter(isDue).length) + Math.min(newLeft, cards.filter(isNewCard).length);
 }
 
 /** How long a session takes: 14 s a card, grade included, and 8 s more to meet each new one. */
 export const reviewMinutes = (cards: number, fresh = 0): number => Math.max(1, Math.round((cards * 14 + fresh * 8) / 60));
 
-/** `due` is what today's session serves, so the count on a button matches the session it opens; `fresh`, the new ones in it. */
+/** `due` is what today's session serves, so the count on a button matches the session it opens; `fresh`, the new ones in it; `rest`, the cards owed it leaves for the next one. */
 export function getStats(cards: SM2Card[], dailyNewCards: number) {
   const fresh = Math.min(newCardsLeftToday(cards, dailyNewCards), cards.filter(isNewCard).length);
-  const due = cards.filter(isDue).length + fresh;
+  const due = countToReview(cards, fresh);
+  const rest = cards.filter(isDue).length + fresh - due;
   const learned = cards.filter((c) => c.repetitions > 0).length;
   const mature = cards.filter((c) => c.interval >= 21).length;
   const newCards = cards.filter((c) => c.repetitions === 0).length;
 
-  return { total: cards.length, due, fresh, learned, mature, newCards };
+  return { total: cards.length, due, fresh, rest, learned, mature, newCards };
 }

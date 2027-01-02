@@ -230,13 +230,22 @@ Implemented in `src/lib/fsrs.ts` using ts-fsrs. Creating and counting cards live
 Config: 90% retention target, 365-day max interval, one learning and one relearning step of ten
 minutes. Four review modes: recognize, recall, listening, writing. Includes SM-2 → FSRS
 migration path. `schedule(card)` gives the four outcomes of an answer, each with the card it
-leaves and the wait: what a button announces is what its press stores.
+leaves and the wait: what a button announces is what its press stores. ts-fsrs's own fuzz is off:
+of the days it would draw from, `schedule()` takes the one with the fewest cards. A card promised for
+a day is due from 4 a.m. local on, so that "demain" holds whatever the hour. A card forgotten four
+times (`isLeech()`) waits a week at least. `pace()` stretches every interval, by a quarter at most,
+for a learner who remembers better than the curve expects, after 100 answers; each card carries its
+part of that history in `tested`, so it syncs with it. These figures come from a simulation of 180
+days: measure again before changing one.
 
 `composeSession()` builds the queue for one sitting. `settings.dailyNewCards` is a quota
 for the **calendar day**, not for the sitting — cards carry `introducedOn` (local day) so
 three sessions in one evening still introduce one day's worth. New cards are interleaved
 through the due ones instead of queued last, and due cards are shuffled: they are all owed
 today, and a stable order lets position become a cue.
+A sitting asks `SITTING` (60) cards already met at most, the likeliest to be still known first: after
+an absence they are the ones a review saves. `getStats().rest` is what it leaves. `newCardsFor()` lets
+in fewer new cards when the day is heavy (past twelve times the quota, and never for less than a sitting).
 
 A card never graded is new, not due, whatever its `nextReview` says. The quota is counted over
 the whole store, never inside one topic, and the "à réviser" counts (`countToReview()`) are what
