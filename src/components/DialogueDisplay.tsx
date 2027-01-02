@@ -6,15 +6,13 @@ import Mixed from "./Mixed";
 import Native from "./Native";
 import { Inline, PROSE } from "./RichText";
 import { cn } from "@/lib/cn";
-import { isSupported, prefetchSpeech, speak, stopSpeech } from "@/lib/tts";
-import { useClientState } from "@/lib/use-client-state";
+import { prefetchSpeech, speak, stopSpeech } from "@/lib/tts";
 import type { Dialogue, DialogueLine } from "@/types/course";
 
 /** A scene to read, to hear from one end to the other, and to understand line by line. */
 export default function DialogueDisplay({ dialogue }: { dialogue: Dialogue }) {
   const { context, lines } = dialogue;
   const [translated, setTranslated] = useState(true);
-  const [supported] = useClientState(isSupported, true);
   const { playing, silent, play, stop } = useScene(lines);
 
   return (
@@ -23,12 +21,10 @@ export default function DialogueDisplay({ dialogue }: { dialogue: Dialogue }) {
         <Inline>{context}</Inline>
       </p>
       <div data-keep-playing className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
-        {supported && (
-          <button type="button" onClick={playing === null ? play : stop} className="btn-secondary">
-            <Speaker playing={playing !== null} className="size-6" />
-            {playing === null ? "Écouter le dialogue" : "Arrêter"}
-          </button>
-        )}
+        <button type="button" onClick={playing === null ? play : stop} className="btn-secondary">
+          <Speaker playing={playing !== null} className="size-6" />
+          {playing === null ? "Écouter le dialogue" : "Arrêter"}
+        </button>
         <button type="button" onClick={() => setTranslated(!translated)} className="link tap-target">
           {translated ? "Cacher la traduction" : "Montrer la traduction"}
         </button>

@@ -193,9 +193,17 @@
     display: none;
   }
 
-  /* See RETURNING in the root layout. */
-  :root[data-returning] .until-ready {
+  /* See RETURNING in the root layout. The footer waits too: under a page still
+     filling up, it would be seen moving down. */
+  :root[data-returning] .until-ready,
+  :root[data-returning]:has(.until-ready) .site-contents {
     visibility: hidden;
+  }
+
+  /* What the prerender tells a first visitor and most others need not read: no
+     room is kept for it until their own state is known. */
+  :root[data-returning] .first-visit {
+    display: none;
   }
 
   /* ── The page ─────────────────────────────────────────────── */
@@ -438,7 +446,7 @@
   }
 
   /* An item of a long list. Off screen, the browser skips its layout and, above
-     all, does not fetch the CJK font slices its characters need: 60-odd KB
+     all, does not fetch the CJK font slices its characters need: a dozen KB
      each, and half the font weight of a lesson. --offscreen-size stands in for
      the content's height until it has been laid out once, so set it near the
      real one. Goes on the element that draws the border: painting inside is
