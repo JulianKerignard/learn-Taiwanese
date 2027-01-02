@@ -305,6 +305,8 @@ output device each time and clipped the first syllable, and iOS refuses `<audio>
 fetch has outlived the tap. Each `speak()` takes a request number; a clip that arrives after a
 newer request is dropped instead of cutting it off. Fetched clips are cached (LRU, 200). An
 `<audio>` element remains the fallback where Web Audio cannot decode or play.
+On Safari the audio session is "ambient": the voices play over the music of another app, and the silent switch mutes
+them. `settings.mixWithMusic === false` makes it "playback": heard whatever the switch says, music stopped.
 
 Bandwidth and latency: `next.config.ts` serves `/audio/*.mp3` with a 30-day `Cache-Control`
 (a clip's name is the hash of its text, so a URL never changes meaning) and the manifest with

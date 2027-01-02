@@ -162,4 +162,6 @@ export interface UserSettings {
   weanRomanization?: boolean;
   dailyNewCards: number;
   autoPlayAudio: boolean;
+  /** Voices over the learner's own music instead of in its place. Absent, as in older settings: on. */
+  mixWithMusic?: boolean;
 }

@@ -22,6 +22,7 @@ import {
 import { typeset } from "@/lib/french";
 import type { LanguageConfig } from "@/lib/language";
 import { saveSettings } from "@/lib/storage";
+import { canMixWithMusic } from "@/lib/tts";
 import { useStoredState } from "@/lib/use-client-state";
 import type { UserSettings } from "@/types";
 import type { KanaProgress } from "@/types/kana";
@@ -33,13 +34,14 @@ export interface SampleWord {
   romanization: string;
 }
 
-const NOTHING_READ: { settings: UserSettings; kana: KanaProgress } = {
+const NOTHING_READ: { settings: UserSettings; kana: KanaProgress; canMix: boolean } = {
   settings: {
     displayMode: DEFAULT_DISPLAY_MODE,
     dailyNewCards: DEFAULT_DAILY_NEW_CARDS,
     autoPlayAudio: false,
   },
   kana: {},
+  canMix: false,
 };
 
 /**
@@ -47,8 +49,8 @@ const NOTHING_READ: { settings: UserSettings; kana: KanaProgress } = {
  * read, so the prerender never presents the defaults as the learner's choice.
  */
 export default function Settings({ language, sample }: { language: LanguageConfig; sample: SampleWord | null }) {
-  const [{ settings, kana }, setState, ready] = useStoredState(
-    () => ({ settings: readSettings(), kana: readKanaProgress(language) }),
+  const [{ settings, kana, canMix }, setState, ready] = useStoredState(
+    () => ({ settings: readSettings(), kana: readKanaProgress(language), canMix: canMixWithMusic() }),
     NOTHING_READ
   );
   const { copy, readingCourse } = language;
@@ -103,18 +105,12 @@ export default function Settings({ language, sample }: { language: LanguageConfi
           }
           className="max-md:grid-cols-[1fr_auto]"
         >
-          <span className="relative grid size-6">
-            <input
-              id="wean"
-              type="checkbox"
-              checked={settings.weanRomanization !== false}
-              disabled={!ready}
-              onChange={(e) => update({ weanRomanization: e.target.checked })}
-              aria-describedby="wean-help"
-              className="tap-target peer size-6 shrink-0 cursor-pointer appearance-none rounded-sm border-[1.5px] border-soft bg-white checked:border-spot checked:bg-spot disabled:cursor-default disabled:opacity-40"
-            />
-            <Tick className="pointer-events-none absolute inset-0.5 hidden size-5 text-white peer-checked:block" />
-          </span>
+          <Checkbox
+            id="wean"
+            checked={settings.weanRomanization !== false}
+            disabled={!ready}
+            onChange={(weanRomanization) => update({ weanRomanization })}
+          />
         </FormRow>
       )}
 
@@ -125,6 +121,18 @@ export default function Settings({ language, sample }: { language: LanguageConfi
       >
         <DailyNewCards value={settings.dailyNewCards} disabled={!ready} onChange={(dailyNewCards) => update({ dailyNewCards })} />
       </FormRow>
+
+      {/* Last: it appears once the browser is known. */}
+      {canMix && (
+        <FormRow
+          id="mix"
+          label="Garder ma musique pendant les voix"
+          help="Les voix se posent dessus au lieu de la couper, mais le mode silencieux du téléphone les rend muettes. Décoche pour les entendre même en silencieux."
+          className="max-md:grid-cols-[1fr_auto]"
+        >
+          <Checkbox id="mix" checked={settings.mixWithMusic !== false} onChange={(mixWithMusic) => update({ mixWithMusic })} />
+        </FormRow>
+      )}
     </div>
   );
 }
@@ -139,6 +147,24 @@ function Sample({ word, readings, lang }: { word: SampleWord; readings: DisplayM
       {readings.map((mode) => (
         <PinyinDisplay key={mode} romanization={word.romanization} reading={word.reading} mode={mode} />
       ))}
+    </span>
+  );
+}
+
+/** The box of a FormRow of the same `id`, which names and explains it. */
+function Checkbox({ id, checked, disabled, onChange }: { id: string; checked: boolean; disabled?: boolean; onChange: (checked: boolean) => void }) {
+  return (
+    <span className="relative grid size-6">
+      <input
+        id={id}
+        type="checkbox"
+        checked={checked}
+        disabled={disabled}
+        onChange={(e) => onChange(e.target.checked)}
+        aria-describedby={`${id}-help`}
+        className="tap-target peer size-6 shrink-0 cursor-pointer appearance-none rounded-sm border-[1.5px] border-soft bg-white checked:border-spot checked:bg-spot disabled:cursor-default disabled:opacity-40"
+      />
+      <Tick className="pointer-events-none absolute inset-0.5 hidden size-5 text-white peer-checked:block" />
     </span>
   );
 }

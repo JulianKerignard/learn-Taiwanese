@@ -13,6 +13,7 @@
 // latest one asked for.
 
 import { currentLanguage, currentLanguageCode } from "@/lib/language";
+import { getSettings } from "@/lib/storage";
 
 /**
  * Settles the promise of whatever is playing now. A stopped source or a paused
@@ -45,21 +46,31 @@ let context: AudioContext | null = null;
 let currentSource: AudioBufferSourceNode | null = null;
 let currentElement: HTMLAudioElement | null = null;
 
+/** Where the page can choose between its own sound and the music of another app: Safari, from 16.4. */
+export const canMixWithMusic = (): boolean => typeof navigator !== "undefined" && "audioSession" in navigator;
+
+/**
+ * "ambient", unless the learner chose otherwise, plays over the music of other
+ * apps, and the ring/silent switch mutes it; "playback" stops that music and is
+ * heard whatever the switch says. iOS has no type that does both. Set before each sound: the setting may have changed.
+ */
+function chooseSession(): void {
+  const session = (navigator as AudioSessionNavigator).audioSession;
+  const type = getSettings().mixWithMusic === false ? "playback" : "ambient";
+  if (!session || session.type === type) return;
+  try {
+    session.type = type;
+  } catch {
+    // read-only or unsupported: keep the default
+  }
+}
+
 function audioContext(): AudioContext | null {
+  chooseSession();
   if (context) return context;
   const Ctor: AudioContextCtor | undefined =
     window.AudioContext ?? (window as unknown as { webkitAudioContext?: AudioContextCtor }).webkitAudioContext;
   if (!Ctor) return null;
-  // iOS mutes Web Audio with the ring/silent switch unless the session says it
-  // is media playback, as an <audio> element is (Safari 16.4+).
-  const session = (navigator as AudioSessionNavigator).audioSession;
-  if (session) {
-    try {
-      session.type = "playback";
-    } catch {
-      // read-only or unsupported: keep the default
-    }
-  }
   try {
     context = new Ctor();
   } catch {
