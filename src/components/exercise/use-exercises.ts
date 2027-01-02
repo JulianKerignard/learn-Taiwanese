@@ -1,10 +1,12 @@
 "use client";
 
-import { isRight, type Answer, type Asked } from "@/lib/exercises";
+import { askAgain, isRight, type Answer, type Asked } from "@/lib/exercises";
 import { KEYS, stampDay, storageGet, storageSet } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
 
 interface Sitting {
+  /** In the order they are asked. */
+  questions: Asked[];
   answers: Answer[];
   /** The question it is open at, answered or not. */
   page: number;
@@ -12,21 +14,24 @@ interface Sitting {
   stamped: boolean;
 }
 
-const BLANK: Sitting = { answers: [], page: 0, stamped: false };
+const blank = (questions: Asked[]): Sitting => ({ questions, answers: [], page: 0, stamped: false });
 
-/** What the learner answered, by set of exercises, then by question. */
+/** What the learner answered, by set of exercises, then by question, in the order they were asked. */
 type Kept = Record<string, Record<string, string>>;
 
 const kept = () => storageGet<Kept>(KEYS.exercises, {});
 
 const mark = (asked: Asked, given: string): Answer => ({ asked, given, right: isRight(asked, given) });
 
-/** The sitting as it was left, up to its first open question. */
+/** The sitting as it was left: what was answered, then the questions still open. */
 function takeUp(questions: Asked[], id?: string): Sitting {
   const given = (id && kept()[id]) || {};
-  const open = questions.findIndex((asked) => given[asked.id] === undefined);
-  const answers = questions.slice(0, open < 0 ? questions.length : open).map((asked) => mark(asked, given[asked.id]));
-  return { ...BLANK, answers, page: answers.length };
+  const answers = Object.keys(given).flatMap((key) => {
+    const asked = questions.find((question) => question.id === key);
+    return asked ? [mark(asked, given[key])] : [];
+  });
+  const open = questions.filter((asked) => given[asked.id] === undefined);
+  return { ...blank([...answers.map(({ asked }) => asked), ...open]), answers, page: answers.length };
 }
 
 /**
@@ -35,7 +40,7 @@ function takeUp(questions: Asked[], id?: string): Sitting {
  * finds them again.
  */
 export function useExercises(
-  questions: Asked[],
+  list: Asked[],
   {
     id,
     onAnswer,
@@ -47,7 +52,7 @@ export function useExercises(
     onEnd?: (answers: Answer[]) => void;
   } = {}
 ) {
-  const [{ answers, page, stamped }, setSitting] = useClientState(() => takeUp(questions, id), BLANK);
+  const [{ questions, answers, page, stamped }, setSitting] = useClientState(() => takeUp(list, id), blank(list));
 
   function keep(all: Answer[]) {
     if (id) storageSet<Kept>(KEYS.exercises, { ...kept(), [id]: Object.fromEntries(all.map(({ asked, given }) => [asked.id, given])) });
@@ -66,7 +71,7 @@ export function useExercises(
       const last = all.length === questions.length;
       keep(all);
       onAnswer?.(answer);
-      setSitting({ answers: all, page, stamped: last && stampDay() });
+      setSitting({ questions, answers: all, page, stamped: last && stampDay() });
       if (last) onEnd?.(all);
     },
     turn() {
@@ -74,7 +79,7 @@ export function useExercises(
     },
     restart() {
       keep([]);
-      setSitting(BLANK);
+      setSitting(blank(askAgain(answers)));
     },
   };
 }

@@ -9,7 +9,7 @@ import IntentLink from "@/components/IntentLink";
 import PageHead from "@/components/PageHead";
 import { Inline } from "@/components/RichText";
 import Tabs from "@/components/Tabs";
-import Vocabulary from "@/components/Vocabulary";
+import Vocabulary, { type Cards } from "@/components/Vocabulary";
 import { cn } from "@/lib/cn";
 import type { Answer, Asked } from "@/lib/exercises";
 import { checkAchievements, recordXpEvent } from "@/lib/gamification";
@@ -18,7 +18,7 @@ import { EMPTY_PATH_PROGRESS, completeUnit, getPathProgress, isUnitUnlocked } fr
 import { getGamification, saveGamification } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
-import { addMistake, settleMistake } from "@/lib/mistakes";
+import { addMistake, markUnitRecalled, settleMistake } from "@/lib/mistakes";
 import type { Chapter, CourseUnit, PathProgress, ProficiencyLevel } from "@/types/course";
 import { useStudyTime } from "./use-study-time";
 
@@ -78,9 +78,18 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
   ];
   const view = tabs.find((tab) => tab.id === hash)?.id ?? "cours";
 
+  const words: Cards = {
+    words: unit.vocabulary,
+    prefix: `course-${unit.id}`,
+    lessonId: unit.id,
+    reviewHref: langHref(lang, `/revision/${unit.id}`),
+  };
+
   const scoreOf = (answers: Answer[]) => answers.filter((answer) => answer.right).length / questions.length;
 
   function grade(answers: Answer[]) {
+    // Done again whole, it need not be asked again soon.
+    if (done) markUnitRecalled(unit.id);
     const score = scoreOf(answers);
     if (score < unit.requiredScore) return;
     setProgress(completeUnit(unit.id, score, unit, chapters));
@@ -117,6 +126,7 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
             ? `Il faut ${needed} bonnes réponses sur ${questions.length} pour valider l’unité ${position}.`
             : `L’unité ${position} est validée${next ? `, l’unité ${next.position} est ouverte` : ""}.`
         }
+        words={words}
         figures={score >= unit.requiredScore ? [["Points", `+${pointsFor(score)}`]] : []}
         onward={(look) =>
           !done ? (
@@ -199,14 +209,7 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
           </CourseContent>
         )}
 
-        {view === "vocabulaire" && (
-          <Vocabulary
-            words={unit.vocabulary}
-            prefix={`course-${unit.id}`}
-            lessonId={unit.id}
-            reviewHref={langHref(lang, `/revision/${unit.id}`)}
-          />
-        )}
+        {view === "vocabulaire" && <Vocabulary {...words} />}
 
         {view === "exercices" && (
           <ExerciseCover exercises={exercises} title={`${questions.length} questions`}>

@@ -221,6 +221,21 @@ twenty minutes comes back at the end of the same sitting, three askings at most.
 come from `distractorsFor()`: never a card that shares the word, the sound or a sense. Every
 answer is stored as it is given, so leaving halfway loses nothing.
 
+### Mistakes and passed units
+
+`src/lib/mistakes.ts` decides when an exercise comes back. A question missed in a unit is asked
+again the next day, then 3 and 7 days after each right answer (`WAITS`), and is known after the
+third; a right answer before its day counts for nothing, a new miss starts again. A passed unit is asked again
+(two questions) after 7 days, then after as long again each time: 14, 28, 56… Both are served by
+one sitting, `/progress#refaire` (`Redo.tsx`), eight questions at most, mistakes first;
+`countToRedo()` says how many it holds now.
+
+Everything lives in `KEYS.mistakes`, one map text → number merged by the higher of each entry: an
+entry may only grow, and anything that is not an answer goes under the prefix `settled:`, which
+older versions skip. The words behind the mistakes of a unit or a theme (`missedWords()`) are
+offered as cards on the marked copy; a card that exists is never touched. Done again, exercises
+start with what was missed, in another order (`askAgain()`).
+
 ### Audio (3-tier fallback)
 
 Handled by `src/lib/tts.ts`. Clips play through **one long-lived Web Audio context**, resumed

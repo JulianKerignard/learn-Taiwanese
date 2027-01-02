@@ -1,12 +1,11 @@
 import { cn } from "@/lib/cn";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
-import { unsettled } from "@/lib/mistakes";
+import { unitsToRecall, unsettled } from "@/lib/mistakes";
 import Attendance from "./Attendance";
 import Corrections from "./Corrections";
 import FirstStamp from "./FirstStamp";
 import LastWeek from "./LastWeek";
 import type { Learner } from "./learner";
-import { useMissed } from "./mistakes";
 import Seals from "./Seals";
 import Subjects, { subjectsOf, type Course } from "./Subjects";
 
@@ -32,9 +31,8 @@ export default function Bulletin({
 }) {
   const language = LANGUAGES[lang];
   const { progress, gamification, days } = learner;
-  const missed = useMissed(lang, learner);
   const subjects = subjectsOf(lang, course, learner);
-  const toRedo = !missed || missed.length > 0;
+  const toRedo = unsettled(learner.mistakes).length > 0 || unitsToRecall(learner.path, learner.mistakes).length > 0;
   const attendance = <Attendance days={days} progress={progress} language={language} />;
 
   if (!toRedo && subjects.length === 0) {
@@ -58,9 +56,7 @@ export default function Bulletin({
         <Seals gamification={gamification} streak={progress.currentStreak} contentLang={language.contentLang} className="max-md:order-4" />
       </div>
       <div className={COLUMN}>
-        {toRedo && (
-          <Corrections lang={lang} missed={missed} expected={unsettled(learner.mistakes).length} onRedo={onRedo} className="max-md:order-1" />
-        )}
+        {toRedo && <Corrections lang={lang} learner={learner} onRedo={onRedo} className="max-md:order-1" />}
         <Subjects lang={lang} subjects={subjects} points={gamification.totalXP} className="max-md:order-3" />
       </div>
     </div>
