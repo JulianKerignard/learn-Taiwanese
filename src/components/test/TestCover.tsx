@@ -2,6 +2,7 @@
 
 import type { ReactNode, RefObject } from "react";
 import PageHead from "@/components/PageHead";
+import Rules from "@/components/Rules";
 import { count } from "@/lib/french";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
 import { getBestResult } from "@/lib/test-storage";
@@ -79,14 +80,7 @@ export default function TestCover({
           </dl>
           <section>
             <h2 className="mb-4 text-xl">Règles</h2>
-            <ol className="flex flex-col gap-3">
-              {RULES.map((rule, i) => (
-                <li key={rule} className="flex gap-4">
-                  <span className="w-3 shrink-0 font-bold text-spot tabular-nums">{i + 1}</span>
-                  {rule}
-                </li>
-              ))}
-            </ol>
+            <Rules rules={RULES} />
           </section>
         </div>
 
