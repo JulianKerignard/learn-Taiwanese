@@ -4,10 +4,10 @@ import type { ReactNode } from "react";
 import { useState } from "react";
 import Link from "next/link";
 import AudioButton from "@/components/AudioButton";
+import CardsButton from "@/components/CardsButton";
 import MarkedCopy from "@/components/MarkedCopy";
 import Mixed from "@/components/Mixed";
 import PinyinDisplay from "@/components/PinyinDisplay";
-import { Tick } from "@/components/RedPen";
 import { isDue, isNewCard } from "@/lib/cards";
 import { useDisplayMode } from "@/lib/display";
 import { count } from "@/lib/french";
@@ -85,19 +85,12 @@ function ToCards({ words }: { words: GameWord[] }) {
 
   return (
     <div className="mt-3 flex flex-col items-start gap-2">
-      {/* Kept as a button once pressed: it holds the focus. */}
       {fresh.length > 0 && (
-        <button
-          type="button"
-          aria-disabled={added}
-          onClick={() => !added && add()}
-          className={added ? "flex min-h-12 items-center gap-2 font-semibold" : "btn-secondary"}
-        >
-          {added && <Tick />}
+        <CardsButton done={added} onClick={add}>
           {added
             ? `${fresh.length > 1 ? "Ajoutés" : "Ajouté"} à tes cartes`
             : `Ajouter ${known > 0 ? count(fresh.length, "mot") : fresh.length > 1 ? `ces ${count(fresh.length, "mot")}` : "ce mot"} à tes cartes`}
-        </button>
+        </CardsButton>
       )}
       {known > 0 && <p>{whereabouts(cards, known, fresh.length > 0)}</p>}
     </div>

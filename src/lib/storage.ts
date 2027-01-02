@@ -37,6 +37,7 @@ export const KEYS = {
   testDraft: "test-draft",
   exercises: "exercises",
   toneDrillProgress: "tone-drill-progress",
+  accentDrillProgress: "accent-drill-progress",
   kanaProgress: "kana-progress",
   kanjiProgress: "kanji-progress",
   kanaDaily: "kana-daily",

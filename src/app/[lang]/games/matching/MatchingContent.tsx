@@ -3,33 +3,20 @@
 import { useState, type CSSProperties, type ReactNode } from "react";
 import AudioButton from "@/components/AudioButton";
 import Mixed from "@/components/Mixed";
-import PinyinDisplay from "@/components/PinyinDisplay";
 import SittingHead from "@/components/SittingHead";
 import { cn } from "@/lib/cn";
-import { useDisplayMode } from "@/lib/display";
 import { count } from "@/lib/french";
-import { getRandomWords, type GameWord } from "@/lib/game-data";
+import type { GameWord } from "@/lib/game-data";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { stampDay } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
-import { formatDuration, shuffleArray } from "@/lib/utils";
+import { formatDuration } from "@/lib/utils";
 import GameCopy from "../GameCopy";
 import ReadingSwitch from "../ReadingSwitch";
+import WordReading from "../WordReading";
 import { Dot, LinkBoard, linkCell, type Pair } from "../pieces";
+import { PAIR_COUNT, drawGame, type Game } from "./draw";
 import { opposite, useStroke, type End } from "./useStroke";
-
-const PAIR_COUNT = 6;
-/** Longer, and the six rows run past a phone's screen: a stroke has to see both its ends. */
-const LONGEST_WORD = 5;
-const LONGEST_TRANSLATION = 36;
-
-interface Game {
-  /** The left column, top to bottom. */
-  words: GameWord[];
-  /** The right column: the word that each row translates. */
-  order: number[];
-  startedAt: number;
-}
 
 /** Until the draw: empty squares where the words will be. */
 const NO_GAME: Game = {
@@ -38,22 +25,15 @@ const NO_GAME: Game = {
   startedAt: 0,
 };
 
-function newGame(pool: GameWord[]): Game {
-  const short = pool.filter(({ term, french }) => [...term].length <= LONGEST_WORD && french.length <= LONGEST_TRANSLATION);
-  const words = getRandomWords(short, PAIR_COUNT);
-  return { words, order: shuffleArray(words.map((_, i) => i)), startedAt: Date.now() };
-}
-
 /** Called from event handlers only; a module function keeps the render pure. */
 const secondsSince = (start: number) => Math.round((Date.now() - start) / 1000);
 
 // The word pool arrives as a prop: see ./page.tsx.
 export default function MatchingContent({ lang, title, words: pool }: { lang: LanguageSegment; title: string; words: GameWord[] }) {
   const { contentLang } = LANGUAGES[lang];
-  const mode = useDisplayMode();
 
   // The draw is random and the clock starts now: both wait for the client.
-  const [game, setGame] = useClientState(() => newGame(pool), NO_GAME);
+  const [game, setGame] = useClientState(() => drawGame(pool), NO_GAME);
   const { words, order, startedAt } = game;
   /** The dot the pen starts from, after a tap. */
   const [picked, setPicked] = useState<End | null>(null);
@@ -103,7 +83,7 @@ export default function MatchingContent({ lang, title, words: pool }: { lang: La
   }
 
   function replay() {
-    setGame(newGame(pool));
+    setGame(drawGame(pool));
     setPicked(null);
     setLinks([]);
     setWrong(null);
@@ -177,14 +157,7 @@ export default function MatchingContent({ lang, title, words: pool }: { lang: La
               <Term text={word.term} lang={contentLang} />
               <span className="flex min-h-6 items-center gap-1 md:gap-1.5">
                 {word.romanization && <AudioButton text={word.term} size="sm" className="pointer-events-auto z-10 -my-1 -ml-1" />}
-                {showReading && (
-                  <PinyinDisplay
-                    romanization={word.romanization}
-                    reading={word.reading === word.term ? undefined : word.reading}
-                    mode={mode === "reading" ? "reading" : "romanization"}
-                    className="leading-tight"
-                  />
-                )}
+                {showReading && <WordReading word={word} className="leading-tight" />}
               </span>
             </Cell>
           ))}

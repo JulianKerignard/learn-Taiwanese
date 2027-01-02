@@ -6,7 +6,9 @@ import PageHead from "@/components/PageHead";
 // Type-only: `import type` is erased at compile time, so the corpus module
 // itself never reaches the browser. The values arrive as props.
 import type { SandhiRule, TonePair } from "@/data/zh/tone-pairs";
+import { recordTry } from "@/lib/drills";
 import type { LanguageSegment } from "@/lib/language";
+import { KEYS } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
 import PageTop from "./PageTop";
@@ -15,7 +17,7 @@ import TonePairs from "./TonePairs";
 import ToneSandhi from "./ToneSandhi";
 import ToneScore from "./ToneScore";
 import ToneSitting from "./ToneSitting";
-import { SITTING_LENGTH, drawMixed, drawPair, readToneProgress, recordAnswer, type ToneProgress } from "./tones";
+import { SITTING_LENGTH, drawMixed, drawPair, readToneProgress, type ToneProgress } from "./tones";
 
 type View = "tones" | "pairs" | "sandhi";
 
@@ -71,7 +73,7 @@ export default function ToneContent({
         progress={progress}
         pairs={tonePairs}
         focus={pair}
-        onAnswer={(pairId, right) => setProgress(recordAnswer(pairId, right))}
+        onAnswer={(pairId, right) => setProgress(recordTry(KEYS.toneDrillProgress, pairId, right))}
         onExit={() => open(pair?.id ?? null)}
       />
     );

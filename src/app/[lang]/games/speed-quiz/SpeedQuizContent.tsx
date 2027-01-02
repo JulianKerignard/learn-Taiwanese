@@ -1,31 +1,28 @@
 "use client";
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { Choice, Choices } from "@/components/Choices";
+import { Choice, Choices, verdict } from "@/components/Choices";
 import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
-import PinyinDisplay from "@/components/PinyinDisplay";
 import Question from "@/components/Question";
 import { ScoreMark } from "@/components/RedPen";
+import Rules from "@/components/Rules";
 import SittingHead from "@/components/SittingHead";
 import Squares from "@/components/Squares";
 import { cn } from "@/lib/cn";
-import { useDisplayMode } from "@/lib/display";
-import { getRandomWords, type GameWord } from "@/lib/game-data";
+import { practiceOrder, type GameWord } from "@/lib/game-data";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { KEYS, stampDay, storageGet, storageSet } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
-import { shuffleArray } from "@/lib/utils";
 import GameCopy from "../GameCopy";
 import ReadingSwitch from "../ReadingSwitch";
+import WordReading from "../WordReading";
 import { Countdown } from "../pieces";
+import { NOTHING, ask, count, type Round } from "./score";
 
 const DURATION = 60;
 /** A translation past this many letters would run over two lines at the size of the others. */
 const LONG = 46;
-
-/** What a right answer brings after `series` others in a row. */
-const worth = (series: number) => 10 * Math.min(Math.floor(series / 3) + 1, 5);
 
 const RULES = [
   "Une bonne réponse vaut 10\u00a0points.",
@@ -33,34 +30,17 @@ const RULES = [
   "Une erreur ne retire rien, mais la série repart de zéro.",
 ];
 
-interface Round {
-  word: GameWord;
-  /** Translations, one of them right. */
-  options: string[];
-}
-
-interface Tally {
-  points: number;
-  /** Right answers in a row. */
-  series: number;
-  right: number;
-  missed: GameWord[];
-}
-
-const NOTHING: Tally = { points: 0, series: 0, right: 0, missed: [] };
-
 /** Called from event handlers and the timer only; a module function keeps the render pure. */
 const clock = () => Date.now();
 
 // The word pool arrives as a prop: see ./page.tsx.
 export default function SpeedQuizContent({ lang, title, words }: { lang: LanguageSegment; title: string; words: GameWord[] }) {
   const { contentLang } = LANGUAGES[lang];
-  const mode = useDisplayMode();
 
   const [phase, setPhase] = useState<"ready" | "playing" | "over">("ready");
   const [round, setRound] = useState<Round | null>(null);
   /** The option pressed: the round shows its answer. */
-  const [picked, setPicked] = useState<number | null>(null);
+  const [picked, setPicked] = useState<string>();
   const [tally, setTally] = useState(NOTHING);
   const [timeLeft, setTimeLeft] = useState(DURATION);
   const [stamped, setStamped] = useState(false);
@@ -74,11 +54,10 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
   const pause = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(pause.current), []);
 
-  function ask() {
-    if (deck.current.length === 0) deck.current = shuffleArray(words);
-    const word = deck.current.pop()!;
-    setRound({ word, options: shuffleArray([word, ...getRandomWords(words, 3, [word])]).map(({ french }) => french) });
-    setPicked(null);
+  function next() {
+    if (deck.current.length === 0) deck.current = practiceOrder(words);
+    setRound(ask(deck.current.shift()!, words));
+    setPicked(undefined);
   }
 
   function start() {
@@ -88,22 +67,17 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
     setPhase("playing");
     deck.current = [];
     endsAt.current = clock() + DURATION * 1000;
-    ask();
+    next();
     window.scrollTo(0, 0);
   }
 
-  function answer(index: number) {
-    if (!round || picked !== null) return;
-    const { word, options } = round;
-    const right = options[index] === word.french;
-    setPicked(index);
-    setTally(
-      right
-        ? { ...tally, points: tally.points + worth(tally.series), series: tally.series + 1, right: tally.right + 1 }
-        : { ...tally, series: 0, missed: [...tally.missed, word] }
-    );
+  function answer(option: string) {
+    if (!round || picked !== undefined) return;
+    const right = option === round.word.french;
+    setPicked(option);
+    setTally(count(tally, round.word, right));
     // A mistake stays long enough to read the right answer: that is what it costs.
-    pause.current = setTimeout(ask, right ? 250 : 900);
+    pause.current = setTimeout(next, right ? 250 : 900);
   }
 
   // Wall clock, not ticks: a background tab only ticks once a minute.
@@ -131,14 +105,7 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
           {record > 0 ? `Ton record\u00a0: ${record}\u00a0points.` : "Le plus de mots possible en 60\u00a0secondes."}
         </PageHead>
         <div className="page grid gap-x-16 gap-y-5 max-md:pt-5 md:grid-cols-2">
-          <ol className="flex flex-col gap-3">
-            {RULES.map((rule, i) => (
-              <li key={rule} className="flex gap-4">
-                <span className="w-3 shrink-0 font-bold text-spot tabular-nums">{i + 1}</span>
-                {rule}
-              </li>
-            ))}
-          </ol>
+          <Rules rules={RULES} />
           <div className="flex flex-col items-start gap-5">
             <ReadingSwitch checked={showReading} onChange={setShowReading} />
             <button type="button" onClick={start} className="btn-primary max-md:w-full">
@@ -202,8 +169,8 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
                     key={i}
                     digit={i + 1}
                     className="items-stretch"
-                    state={picked === null ? "idle" : option === round.word.french ? "right" : i === picked ? "wrong" : "rest"}
-                    onClick={() => answer(i)}
+                    state={verdict(option, round.word.french, picked)}
+                    onClick={() => answer(option)}
                   >
                     <span className={cn(option.length > LONG && "block text-sm leading-snug")}>
                       <Mixed>{option}</Mixed>
@@ -218,14 +185,7 @@ export default function SpeedQuizContent({ lang, title, words }: { lang: Languag
               <Squares text={round.word.term} lang={contentLang} size="var(--word)" />
             </div>
             <p className="h-7">
-              {showReading && (
-                <PinyinDisplay
-                  romanization={round.word.romanization}
-                  reading={round.word.reading === round.word.term ? undefined : round.word.reading}
-                  mode={mode === "reading" ? "reading" : "romanization"}
-                  size="lg"
-                />
-              )}
+              {showReading && <WordReading word={round.word} size="lg" />}
             </p>
           </Question>
         )}

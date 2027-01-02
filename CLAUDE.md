@@ -221,6 +221,15 @@ twenty minutes comes back at the end of the same sitting, three askings at most.
 come from `distractorsFor()`: never a card that shares the word, the sound or a sense. Every
 answer is stored as it is given, so leaving halfway loses nothing.
 
+### Games and ear drills
+
+What is played over and over leans on what the learner knows least, always with a share of chance.
+The three games take their words from `practiceOrder()` (`src/lib/game-data.ts`): about one in two is
+a card being forgotten or an answer missed in the exercises. The tone and accent sittings go through
+`drawDrill()` (`src/lib/drills.ts`): seven of the ten are the least well answered, three come from the
+rest, so that what is acquired is still heard. Their tries are stored on the device only, never synced:
+`KEYS.toneDrillProgress` by pair of tones, `KEYS.accentDrillProgress` by word.
+
 ### Audio (3-tier fallback)
 
 Handled by `src/lib/tts.ts`. Clips play through **one long-lived Web Audio context**, resumed

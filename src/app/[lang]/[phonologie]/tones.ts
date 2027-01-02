@@ -1,6 +1,7 @@
 import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
+import { drawDrill, isAcquired, type DrillProgress, type Tries } from "@/lib/drills";
 import { count } from "@/lib/french";
-import { KEYS, storageGet, storageSet } from "@/lib/storage";
+import { KEYS, storageGet } from "@/lib/storage";
 import { shuffleArray } from "@/lib/utils";
 
 /** The four tones, then the neutral one (0): the order of every table here. */
@@ -19,32 +20,15 @@ export const pairTones = ({ tone1, tone2 }: TonePair) => [tone1, tone2];
 
 // ── Progress ──────────────────────────────────────────────────────────
 
-export interface PairProgress {
-  correct: number;
-  total: number;
-}
-
 /** By TonePair.id. */
-export type ToneProgress = Record<string, PairProgress>;
+export type ToneProgress = DrillProgress;
 
 export const readToneProgress = () => storageGet<ToneProgress>(KEYS.toneDrillProgress, {});
 
-/** Counted from what is stored now: another tab may have answered since. */
-export function recordAnswer(pairId: string, right: boolean): ToneProgress {
-  const progress = readToneProgress();
-  const { correct, total } = progress[pairId] ?? { correct: 0, total: 0 };
-  const updated = { ...progress, [pairId]: { correct: correct + (right ? 1 : 0), total: total + 1 } };
-  storageSet(KEYS.toneDrillProgress, updated);
-  return updated;
-}
-
-export const ACQUIRED = { answers: 3, rate: 80 };
-
-export const isAcquired = (p: PairProgress | undefined) =>
-  !!p && p.correct >= ACQUIRED.answers && p.correct / p.total >= ACQUIRED.rate / 100;
+export { isAcquired };
 
 /** "2 bonnes réponses sur 5". */
-export const scoreOf = ({ correct, total }: PairProgress) => `${count(correct, "bonne réponse", "bonnes réponses")} sur ${total}`;
+export const scoreOf = ({ correct, total }: Tries) => `${count(correct, "bonne réponse", "bonnes réponses")} sur ${total}`;
 
 // ── Questions ─────────────────────────────────────────────────────────
 
@@ -79,14 +63,10 @@ function ask(pair: TonePair, word: TonePairWord, pairs: TonePair[], place: numbe
   };
 }
 
-/** A word from ten pairs, those with the fewest right answers first. */
+/** A word from ten pairs, most of them those with the fewest right answers. */
 export function drawMixed(pairs: TonePair[]): ToneQuestion[] {
   const progress = readToneProgress();
-  const known = (pair: TonePair) => (isAcquired(progress[pair.id]) ? Infinity : (progress[pair.id]?.correct ?? 0));
-  const weakest = shuffleArray(pairs)
-    .sort((a, b) => (known(a) === known(b) ? 0 : known(a) - known(b)))
-    .slice(0, SITTING_LENGTH);
-  return shuffleArray(weakest).map((pair, i) => ask(pair, anyWord(pair), pairs, i));
+  return drawDrill(pairs, ({ id }) => progress[id], SITTING_LENGTH).map((pair, i) => ask(pair, anyWord(pair), pairs, i));
 }
 
 /** One pair among those it is mistaken for: asked alone, its answer would be known in advance. */

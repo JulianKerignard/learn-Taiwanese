@@ -49,7 +49,7 @@ export default async function GamesPage({
   return (
     <>
       <PageHead lang={segment} title="Jeux" sign="games">
-        {gameWords.length} mots du parcours et des thèmes, tirés au hasard.
+        {gameWords.length} mots. Ceux que tu oublies sortent plus souvent.
       </PageHead>
       <ul className="page py-0! md:py-0!">
         <Game
