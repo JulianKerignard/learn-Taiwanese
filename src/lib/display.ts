@@ -36,9 +36,7 @@ export function readSettings(): UserSettings {
     ? clampDailyNewCards(stored.dailyNewCards as number)
     : DEFAULT_DAILY_NEW_CARDS;
   return {
-    showEnglish: true,
     autoPlayAudio: false,
-    theme: "light",
     ...stored,
     displayMode: DISPLAY_MODES.includes(stored.displayMode as DisplayMode)
       ? (stored.displayMode as DisplayMode)

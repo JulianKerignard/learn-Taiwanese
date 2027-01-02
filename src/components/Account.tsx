@@ -64,7 +64,7 @@ export default function Account({ lang }: { lang: LanguageSegment }) {
       setUser(u);
       setOpen(false);
       setName("");
-      await connectAccount(u.id, true);
+      await connectAccount(u.id);
       window.location.reload();
     } else if (free) {
       setUnknown(free);

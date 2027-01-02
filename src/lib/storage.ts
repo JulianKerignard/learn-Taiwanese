@@ -42,6 +42,8 @@ export const KEYS = {
   kanaDaily: "kana-daily",
   /** The session under way, on this device only. */
   kanaSession: "kana-session",
+  /** When the edition was last reset. See SYNCED_EDITIONS in merge.ts. */
+  resetAt: "reset-at",
 } as const;
 
 function isClient(): boolean {
@@ -61,7 +63,7 @@ function migrateLegacyKeys(): void {
   try {
     const legacy = localStorage.getItem(KEYS.toneDrillProgress);
     if (legacy === null) return;
-    const scoped = `${LANGUAGES[DEFAULT_LANGUAGE].storagePrefix}-${KEYS.toneDrillProgress}`;
+    const scoped = scopedKey(DEFAULT_LANGUAGE, KEYS.toneDrillProgress);
     if (localStorage.getItem(scoped) === null) localStorage.setItem(scoped, legacy);
     localStorage.removeItem(KEYS.toneDrillProgress);
   } catch {
@@ -69,54 +71,16 @@ function migrateLegacyKeys(): void {
   }
 }
 
-/** The localStorage key a logical name resolves to in the edition being viewed. */
+/** The localStorage key a logical name resolves to in this edition. */
+export function scopedKey(segment: LanguageSegment, name: string): string {
+  return `${LANGUAGES[segment].storagePrefix}-${name}`;
+}
+
+/** The same, in the edition being viewed. */
 export function storageKey(name: string): string {
   migrateLegacyKeys();
-  return `${currentLanguage().storagePrefix}-${name}`;
+  return scopedKey(currentLanguage().segment, name);
 }
-
-// ── Server-side sync naming ─────────────────────────────────────────
-
-/**
- * Logical name → column name, for the eleven keys reconciled with the server.
- *
- * The kana and kanji mastery maps are only ever written by an edition with a
- * reading course (or a kanji course); elsewhere they stay absent from
- * localStorage, and sync.ts sends only the keys that exist.
- */
-export const SYNCED_KEYS: { key: string; remote: string }[] = [
-  { key: KEYS.cards, remote: "cards" },
-  { key: KEYS.progress, remote: "progress" },
-  { key: KEYS.courseProgress, remote: "path_progress" },
-  { key: KEYS.gamification, remote: "gamification" },
-  { key: KEYS.settings, remote: "settings" },
-  { key: KEYS.speedRecord, remote: "speed_record" },
-  { key: KEYS.studyTime, remote: "study_time" },
-  { key: KEYS.mistakes, remote: "mistakes" },
-  { key: KEYS.kanaProgress, remote: "kana_progress" },
-  { key: KEYS.kanjiProgress, remote: "kanji_progress" },
-  { key: KEYS.kanaDaily, remote: "kana_daily" },
-];
-
-/**
- * Server-side name of a synced key, per edition.
- *
- * The rows an account already owns were written by the Mandarin edition before
- * the merge, under the bare names — so the Mandarin edition keeps them. A later
- * edition namespaces its own rather than overwriting a corpus it knows nothing
- * about: without this, logging in on /japon would push Japanese cards over the
- * Mandarin ones on the next save.
- */
-export function remoteSyncKey(segment: LanguageSegment, remote: string): string {
-  return segment === DEFAULT_LANGUAGE ? remote : `${LANGUAGES[segment].storagePrefix}-${remote}`;
-}
-
-/**
- * When an edition was last reset, in epoch ms: stored beside its keys on both
- * sides. Saves are merged, so without it the next device to save would bring
- * back everything the learner just erased. See sync.ts.
- */
-export const RESET_MARKER = { key: "reset-at", remote: "reset_at" } as const;
 
 // ── Raw access ──────────────────────────────────────────────────────
 
@@ -155,17 +119,18 @@ export function withDefaults<T extends object>(stored: T, defaults: T): T {
 
 function set<T>(key: string, value: T): void {
   if (!isClient()) return;
+  // Resolved now: by the time the save goes out the learner may have switched
+  // to the other edition.
+  const name = storageKey(key);
+  let stored = true;
   try {
-    // Resolved now: by the time the save goes out the learner may have switched
-    // to the other edition.
-    const name = storageKey(key);
     localStorage.setItem(name, JSON.stringify(value));
-    import("@/lib/sync")
-      .then(({ scheduleSync }) => scheduleSync(name))
-      .catch(() => {});
   } catch {
-    // localStorage full or unavailable
+    stored = false; // localStorage full or unavailable
   }
+  import("@/lib/sync")
+    .then(({ scheduleSync, reportFull }) => (stored ? scheduleSync(name) : reportFull()))
+    .catch(() => {});
 }
 
 /** Public wrappers for direct localStorage access from other modules. */
@@ -218,13 +183,11 @@ export function addNewCards(cards: SM2Card[]): SM2Card[] {
 /** Shape a page can render from before localStorage is read. */
 export const defaultProgress: UserProgress = {
   termsLearned: 0,
-  vocabularyMastered: 0,
   lessonsCompleted: [],
   currentStreak: 0,
   longestStreak: 0,
   lastStudyDate: "",
   totalStudyDays: 0,
-  dailyGoal: 10,
   todayNewCards: 0,
   todayReviewedCards: 0,
   level: 1,
@@ -288,13 +251,11 @@ export function stampDay(): boolean {
 const defaultSettings: UserSettings = {
   displayMode: "romanization",
   dailyNewCards: 10,
-  showEnglish: true,
   autoPlayAudio: false,
-  theme: "light",
 };
 
 export function getSettings(): UserSettings {
-  return get<UserSettings>(KEYS.settings, defaultSettings);
+  return withDefaults(get<UserSettings>(KEYS.settings, defaultSettings), defaultSettings);
 }
 
 export function saveSettings(settings: UserSettings): void {
@@ -323,10 +284,9 @@ export function addStudyTime(minutes: number): void {
   set(KEYS.studyTime, data);
 }
 
-/** Clears the edition being viewed. The other edition's data is left alone. */
-export function resetAllData(): void {
-  if (!isClient()) return;
+/** Clears one edition, but for the mark of its last reset. The other edition's data is left alone. */
+export function resetAllData(segment: LanguageSegment): void {
   for (const key of Object.values(KEYS)) {
-    localStorage.removeItem(storageKey(key));
+    if (key !== KEYS.resetAt) localStorage.removeItem(scopedKey(segment, key));
   }
 }

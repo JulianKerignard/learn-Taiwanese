@@ -12,7 +12,9 @@ export async function GET() {
       .get(id) as { id: number; username: string } | undefined;
 
     return Response.json({ user: row ? { id: row.id, username: row.username } : null });
-  } catch {
-    return Response.json({ user: null });
+  } catch (error) {
+    // Not "signed out": a browser told so stops saving for the whole visit.
+    console.error("Account error:", error);
+    return Response.json({ error: "Erreur serveur" }, { status: 500 });
   }
 }

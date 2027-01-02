@@ -137,25 +137,13 @@ export interface GamificationData {
   xpHistory: XPEvent[];
 }
 
-export interface SessionResult {
-  totalCards: number;
-  reviewed: number;
-  newLearned: number;
-  xpEarned: number;
-  accuracy: Record<ReviewMode, { correct: number; total: number }>;
-  timeSpent: number; // seconds
-  newAchievements: Achievement[];
-}
-
 export interface UserProgress {
   termsLearned: number;
-  vocabularyMastered: number;
   lessonsCompleted: string[];
   currentStreak: number;
   longestStreak: number;
   lastStudyDate: string;
   totalStudyDays: number;
-  dailyGoal: number;
   todayNewCards: number;
   todayReviewedCards: number;
   level: number;
@@ -171,7 +159,5 @@ export interface UserSettings {
    */
   weanRomanization?: boolean;
   dailyNewCards: number;
-  showEnglish: boolean;
   autoPlayAudio: boolean;
-  theme: "light" | "dark";
 }

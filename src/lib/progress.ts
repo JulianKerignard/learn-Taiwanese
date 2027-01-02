@@ -9,13 +9,6 @@ import { localDayKey } from "@/lib/utils";
 // parcours never share a progression.
 const STORAGE_KEY = KEYS.courseProgress;
 
-const defaultProgress: PathProgress = {
-  completedUnits: [],
-  unitScores: {},
-  currentUnit: "unit-01",
-  chapterProgress: {},
-};
-
 /**
  * Seed for the prerender, where localStorage does not exist yet: the state of a
  * visitor who has never started. Pages render the whole parcours from it and let
@@ -26,13 +19,11 @@ export const EMPTY_PATH_PROGRESS: PathProgress = {
   completedUnits: [],
   unitScores: {},
   currentUnit: "unit-01",
-  chapterProgress: {},
 };
 
 export function getPathProgress(): PathProgress {
-  // Copy: completeUnit() pushes into the object it is given, and the exported
-  // default doubles as the pre-hydration render seed.
-  const blank = { ...defaultProgress, completedUnits: [], unitScores: {}, chapterProgress: {} };
+  // Copy: completeUnit() pushes into the object it is given.
+  const blank = { ...EMPTY_PATH_PROGRESS, completedUnits: [], unitScores: {} };
   return withDefaults(storageGet<PathProgress>(STORAGE_KEY, blank), blank);
 }
 
@@ -90,11 +81,6 @@ export function completeUnit(
 
   savePathProgress(progress);
   return progress;
-}
-
-export function getChapterProgress(chapter: Chapter, progress: PathProgress): number {
-  const completed = chapter.unitIds.filter((id) => progress.completedUnits.includes(id)).length;
-  return chapter.unitIds.length > 0 ? completed / chapter.unitIds.length : 0;
 }
 
 // ── Proficiency level helpers ──────────────────────────────────────

@@ -1,7 +1,6 @@
 import Database from "better-sqlite3";
-import { join } from "path";
 import { mkdirSync } from "fs";
-import { dirname } from "path";
+import { dirname, join } from "path";
 
 const DB_PATH = process.env.DB_PATH || join(process.cwd(), "data", "taiwan.db");
 let db: Database.Database | null = null;

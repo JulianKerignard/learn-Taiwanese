@@ -37,9 +37,7 @@ const NOTHING_READ: { settings: UserSettings; kana: KanaProgress } = {
   settings: {
     displayMode: DEFAULT_DISPLAY_MODE,
     dailyNewCards: DEFAULT_DAILY_NEW_CARDS,
-    showEnglish: true,
     autoPlayAudio: false,
-    theme: "light",
   },
   kana: {},
 };

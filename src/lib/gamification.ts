@@ -25,40 +25,15 @@ export const MAX_XP_HISTORY = 2000;
 // Level thresholds: level N requires 100 * N XP (cumulative)
 const MAX_LEVEL = 60;
 
-export function xpForLevel(level: number): number {
-  return 100 * level;
-}
-
 export function totalXpForLevel(level: number): number {
   // Sum of 100*1 + 100*2 + ... + 100*level = 100 * level*(level+1)/2
   return 100 * (level * (level + 1)) / 2;
 }
 
-export function getLevelFromTotalXP(totalXP: number): { level: number; currentLevelXP: number; xpToNextLevel: number; progress: number } {
+export function getLevelFromTotalXP(totalXP: number): { level: number } {
   let level = 1;
-  let accum = 0;
-
-  while (level < MAX_LEVEL) {
-    const needed = xpForLevel(level);
-    if (accum + needed > totalXP) {
-      const currentLevelXP = totalXP - accum;
-      return {
-        level,
-        currentLevelXP,
-        xpToNextLevel: needed - currentLevelXP,
-        progress: currentLevelXP / needed,
-      };
-    }
-    accum += needed;
-    level++;
-  }
-
-  return {
-    level: MAX_LEVEL,
-    currentLevelXP: totalXP - totalXpForLevel(MAX_LEVEL - 1),
-    xpToNextLevel: 0,
-    progress: 1,
-  };
+  while (level < MAX_LEVEL && totalXP >= totalXpForLevel(level)) level++;
+  return { level };
 }
 
 export function getStreakMultiplier(streak: number): number {
@@ -164,4 +139,3 @@ export function getDefaultGamificationData(): GamificationData {
     xpHistory: [],
   };
 }
-

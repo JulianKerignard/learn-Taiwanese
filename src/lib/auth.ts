@@ -83,12 +83,17 @@ function cookieValues(header: string | null, name: string): string[] {
   return values;
 }
 
-/** Signed-in user id for the current request, or null. */
+/**
+ * Signed-in user id for the current request, or null. A request that names the
+ * account its data belongs to (X-Account, see sync.ts) is not signed in under
+ * any other: a tab left open across a change of account would mix the two.
+ */
 export async function getSessionUserId(): Promise<number | null> {
-  const cookieHeader = (await headers()).get("cookie");
-  for (const value of cookieValues(cookieHeader, COOKIE_NAME)) {
+  const sent = await headers();
+  const account = sent.get("x-account");
+  for (const value of cookieValues(sent.get("cookie"), COOKIE_NAME)) {
     const id = parseSession(value);
-    if (id !== null) return id;
+    if (id !== null) return account === null || account === String(id) ? id : null;
   }
   return null;
 }
