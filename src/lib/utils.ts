@@ -14,10 +14,8 @@ export function hasChinese(str: string): boolean {
 /**
  * Punctuation (full-width, and the half-width a Latin keyboard types) and
  * whitespace, ignored when comparing free-form answers.
- * Shared with scripts/validate-corpus.mjs: when the two disagreed, the validator
- * rejected a reorder the runtime graded correctly.
  */
-export const IGNORED_PUNCTUATION = /[，。？！、：；「」『』…,.?!:;\s]/g;
+const IGNORED_PUNCTUATION = /[，。？！、：；「」『』…,.?!:;\s]/g;
 
 export const stripPunctuation = (value: string) => value.replace(IGNORED_PUNCTUATION, "");
 

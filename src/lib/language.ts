@@ -292,29 +292,19 @@ export function currentLanguage(): LanguageConfig {
 
 export const currentLanguageCode = (): LanguageCode => currentLanguage().code;
 
-const BY_CODE: Record<LanguageCode, LanguageConfig> = {
-  zh: LANGUAGES.taiwan,
-  ja: LANGUAGES.japon,
-};
-
-export function getLanguageByCode(code: LanguageCode): LanguageConfig {
-  return BY_CODE[code];
-}
-
 /**
  * Short designation of a proficiency level: "HSK 1" counting up, "JLPT N5"
  * counting down. `levels.ascending` is what tells the two apart — never a sign
  * hardcoded at the call site.
  */
 export function levelName(language: LanguageConfig, level: number): string {
-  return language.levels.ascending
-    ? `${language.levels.code} ${level}`
-    : `${language.levels.code} N${level}`;
+  const { code, ascending } = language.levels;
+  return ascending ? `${code} ${level}` : `${code} N${level}`;
 }
 
 /** "HSK 1", "N5": where the page has already said which exam it is about. */
 export function levelShortName(language: LanguageConfig, level: number): string {
-  return language.levels.ascending ? `${language.levels.code} ${level}` : `N${level}`;
+  return language.levels.ascending ? levelName(language, level) : `N${level}`;
 }
 
 /**
