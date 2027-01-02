@@ -123,7 +123,7 @@ export default function Settings({ language, sample }: { language: LanguageConfi
       <FormRow
         id="daily-new-cards"
         label="Cartes nouvelles par jour"
-        help="Pour la journée entière, même si tu fais plusieurs séances."
+        help="Pour la journée entière, même si tu fais plusieurs séances. Tu en vois moins les jours où tu as beaucoup à revoir."
       >
         <DailyNewCards value={settings.dailyNewCards} disabled={!ready} onChange={(dailyNewCards) => update({ dailyNewCards })} />
       </FormRow>

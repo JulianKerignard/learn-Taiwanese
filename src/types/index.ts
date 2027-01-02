@@ -102,6 +102,8 @@ export interface SM2Card extends FlashcardData {
   fsrs?: FSRSCardState;
   /** Local calendar day the card was first graded, YYYY-MM-DD. Feeds the daily new-card quota. */
   introducedOn?: string;
+  /** What the reviews a day or more apart have shown: how many, how many recalls were expected of them, how many came. */
+  tested?: [answers: number, expected: number, recalled: number];
 }
 
 export type SM2Grade = 0 | 1 | 2 | 3 | 4 | 5;

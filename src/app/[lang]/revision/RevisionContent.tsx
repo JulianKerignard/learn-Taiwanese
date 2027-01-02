@@ -63,12 +63,12 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
     );
   }
 
-  const { due } = getStats(cards, dailyNewCards);
+  const { due, rest } = getStats(cards, dailyNewCards);
   const days = comingDays(cards, dailyNewCards, 7);
   const [today] = days;
   // Due later today: on the pile of the day, not in the sitting.
   const back = due - today.fresh;
-  const later = today.back - back;
+  const later = today.back - back - rest;
   const next = nextReturn(cards, dailyNewCards);
   const minutes = reviewMinutes(due, today.fresh);
 
@@ -78,6 +78,7 @@ export default function RevisionContent({ lang, lessons }: { lang: LanguageSegme
         <PageHead lang={lang} title={reviewTitle(minutes)} sign="revision">
           <p>
             {composition(back, today.fresh)}
+            {rest > 0 && ` ${count(rest, "autre")} ${rest > 1 ? "attendent" : "attend"} la séance suivante.`}
             {later > 0 && ` ${later > 1 ? `${later} autres reviennent` : "Une autre revient"} plus tard dans la journée.`}
             {minutes > LONG && " Arrête-toi quand tu veux, chaque réponse est enregistrée."}
           </p>
