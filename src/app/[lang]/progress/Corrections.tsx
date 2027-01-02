@@ -10,37 +10,48 @@ import { cn } from "@/lib/cn";
 import { BLANK, askExercise, fillings, isNative } from "@/lib/exercises";
 import { count } from "@/lib/french";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { PER_SITTING, type Missed } from "./mistakes";
+import { PER_SITTING, countToRedo, dueMistakes, unsettled } from "@/lib/mistakes";
+import type { Learner } from "./learner";
+import { missedToday, useQuestionIndex, type Missed } from "./mistakes";
 
 /** What was missed in the exercises, answered, and the sitting that asks it again: the list is what the button starts. */
 export default function Corrections({
   lang,
-  missed,
-  expected,
+  learner,
   onRedo,
   className,
 }: {
   lang: LanguageSegment;
-  /** null while the questions are on their way. */
-  missed: Missed[] | null;
-  /** How many there should be: they keep their room. */
-  expected: number;
+  learner: Learner;
   onRedo: () => void;
   className?: string;
 }) {
-  const all = missed?.length ?? expected;
+  const { mistakes, path } = learner;
+  const due = dueMistakes(mistakes).length;
+  const index = useQuestionIndex(lang, due > 0);
+  const missed = index && missedToday(index, learner);
+  // While the questions are on their way, they keep their room.
+  const all = missed?.length ?? due;
   const asked = Math.min(all, PER_SITTING);
+  const total = countToRedo(mistakes, path);
+  const later = unsettled(mistakes).length - due;
   return (
     <section className={className}>
       <h2 className="text-xl md:text-2xl">À reprendre</h2>
       <p className="mt-2 max-w-[62ch]">
-        {all > asked && `Les ${asked} questions que tu manques le plus, sur ${all}. `}
-        Un trait rouge par erreur. Une question réussie quitte la liste.
+        {due > 0
+          ? `${all > asked ? `Les ${asked} questions que tu manques le plus, sur ${all}. ` : ""}Un trait rouge par erreur. Une question réussie revient trois jours après, puis une semaine, avant de quitter la liste.`
+          : later > 0
+            ? `Aucune erreur à reprendre aujourd’hui. ${later > 1 ? `${later} questions reviendront` : "Une question reviendra"} dans les prochains jours.`
+            : "Aucune erreur à reprendre."}
+        {total > due && " Des questions de tes anciennes unités, pour ne pas les oublier."}
       </p>
-      <button type="button" onClick={onRedo} disabled={!missed} className="btn-primary mt-5 mb-7">
-        {asked > 1 ? `Refaire ces ${asked} questions` : "Refaire cette question"}
-      </button>
-      {missed ? (
+      {total > 0 && (
+        <button type="button" onClick={onRedo} disabled={due > 0 && !missed} className="btn-primary mt-5 mb-7">
+          {total > due ? `Répondre à ${total} questions` : asked > 1 ? `Refaire ces ${asked} questions` : "Refaire cette question"}
+        </button>
+      )}
+      {due === 0 ? null : missed ? (
         <ol className="ruled">
           {missed.slice(0, asked).map((question) => (
             <Row key={question.answer} lang={lang} question={question} />

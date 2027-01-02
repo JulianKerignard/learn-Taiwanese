@@ -9,8 +9,8 @@
 import { hasJapanese } from "@/lib/japanese";
 import { matchesTypedAnswer } from "@/lib/kana";
 import { currentLanguage } from "@/lib/language";
-import { hasChinese, splitListening, stripPunctuation } from "@/lib/utils";
-import type { QuizItem } from "@/types";
+import { hasChinese, shuffleArray, splitListening, stripPunctuation } from "@/lib/utils";
+import type { QuizItem, VocabularyItem } from "@/types";
 import type { Exercise } from "@/types/course";
 
 export interface AskedOption {
@@ -192,6 +192,30 @@ export function isRight({ kind, answer }: Asked, given: string): boolean {
   if (kind === "choice") return given === answer;
   if (kind === "typed" && currentLanguage().readingCourse) return matchesTypedAnswer(answer, given);
   return stripPunctuation(given) === stripPunctuation(answer);
+}
+
+/** A finished sitting, to do again: first what was missed, and not in the order just seen. */
+export function askAgain(answers: Answer[]): Asked[] {
+  return shuffleArray(answers)
+    .sort((a, b) => Number(a.right) - Number(b.right))
+    .map(({ asked }) => asked);
+}
+
+/**
+ * The words of a lesson that missed questions were about: the answer, what was
+ * asked, or a word of the sentence to write. A single character counts only
+ * alone, and 學生 not when 大學生 was missed.
+ */
+export function missedWords(missed: Asked[], vocabulary: VocabularyItem[]): VocabularyItem[] {
+  const isIn = (term: string, { answer, subject = "", spoken = "" }: Asked) =>
+    [answer, subject, spoken].some((text) => stripPunctuation(text) === term) || (term.length > 1 && stripPunctuation(answer).includes(term));
+  const wanted = new Set(
+    missed.flatMap((asked) => {
+      const terms = vocabulary.map(({ term }) => stripPunctuation(term)).filter((term) => term && isIn(term, asked));
+      return terms.filter((term) => !terms.some((other) => other !== term && other.includes(term)));
+    })
+  );
+  return vocabulary.filter(({ term }) => wanted.has(stripPunctuation(term)));
 }
 
 /**
