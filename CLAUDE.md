@@ -180,15 +180,25 @@ answer also accepts rōmaji.
 
 ### State & Persistence
 
-No external state library. All client state flows through React hooks + localStorage. The `src/lib/storage.ts` module defines a `KEYS` object mapping all storage keys (cards, progress, settings, gamification, favorites, study_time, mistakes). Authenticated users get server sync via `src/lib/sync.ts` (11 data keys synced, including the kana and kanji mastery maps and the daily kana sessions).
+No external state library. All client state flows through React hooks + localStorage. The `src/lib/storage.ts` module defines a `KEYS` object mapping all storage keys (cards, progress, settings, gamification, favorites, study_time, mistakes). Authenticated users get server sync for the keys declared in `src/lib/merge.ts`.
 
 `storageGet()` returns the fallback for a value of another shape than it; `withDefaults()` fills the missing fields of a record. Study days (streak, study time) are the learner's **local** days: `localDayKey()`, and `shiftedDayKey()` to step from one to another, never `toISOString()` nor a 24-hour subtraction.
 
-**Sync rules** (`src/lib/sync.ts`, shared by the client and the save route):
+**Sync rules**. `src/lib/merge.ts` (pure) declares what is synced, in one table, `SYNCED`: the local key, its
+server name, its merge rule. `src/lib/sync.ts` is the client's exchanges and their visible state;
+`src/lib/saved-progress.ts` the account's rows, behind the two `/api/progress` routes.
 
+- **A new synced key** is one line in `SYNCED`, plus a case in `tests/merge.test.ts`, whose `merge()` checks what every
+  rule owes: the same result in either order, and when merged again. Fields a rule does not know must survive it.
+- **A card held by both sides**: the copy with more lapses wins, then the later review. `lapses` never goes down, so the
+  other copy has not heard of that failure; the later one winning sent forgotten words away for months.
+- **Points add up**: both histories' events over the larger older total, not the larger total.
 - **Both directions merge.** `/api/progress/save` merges what it receives into the stored rows with the same per-key rules as `syncDown()`: two signed-in devices never overwrite each other. Blank values therefore erase nothing.
 - **Both editions travel together**: every pull covers `/taiwan` and `/japon`, whichever is being viewed. Only the keys written since the last save go up (3 s debounce, 20 s at most), or on the way out of the page. Saves are gzipped (the server caps the inflated size), except a last save under 60 KB, sent as it is because the page may not outlive the compression.
 - **When**: pulled at login, on every page load while signed in, and when a tab comes back after 5 minutes. `/api/progress/load` answers 304 on an unchanged ETag. A pull that changes something fires a `storage` event; read stored state shown as it stands through `useStoredState()` (`use-client-state.ts`) to follow it and the other tabs.
+- **One account per exchange**: requests carry `X-Account`, the owner of this browser's data, and the server refuses them
+  under another session. `sync-owner` is written once the first pull has succeeded: until then the data is anonymous, and a
+  past reset of the account does not erase it.
 - **Reset** goes through `resetEdition()`, the account first and nothing at all if it refuses: a per-edition marker (`<prefix>-reset-at`, `reset_at` on the server) tells the server, then the other devices, to drop what predates it. A save from before the marker gets a 409, which triggers a pull.
 - **Accounts sharing a browser**: `sync-owner` names the account the local data belongs to. It outlives the logout; signing in as someone else sets the previous account's keys aside under `account-<id>/…` instead of merging them. A key added to `KEYS` follows by itself.
 
@@ -258,9 +268,8 @@ Anyone who knows a username can sign in as that account: `POST /api/auth/login` 
 session for whatever name it is given. Signing the cookie (below) removed *cookie forgery*, not
 account takeover — an attacker no longer needs to craft `Cookie: taiwan-user=3`, they simply ask the
 login endpoint for a session. Treat synced progress as public-ish data: **never store anything
-sensitive in a user's synced keys.** `/api/users` therefore returns only the requesting account's
-own stats; the directory of usernames it used to expose was the other half of that takeover, and the
-comparison leaderboard that fed is gone on purpose.
+sensitive in a user's synced keys**, and never list the usernames: the directory `/api/users` used to
+expose was the other half of that takeover, and it is gone on purpose with the leaderboard it fed.
 
 Closing this properly requires a per-account secret (a generated code or a password), which
 contradicts the no-password design. That trade-off is open, not solved.
@@ -280,7 +289,7 @@ save compares against it and ignores request headers entirely. Without it the ch
 `x-forwarded-host` then `host` — which still works behind a proxy that rewrites `Host`, but is looser.
 
 Also enforced: `sameSite: "strict"` plus the Origin check above (login-CSRF), `/api/progress/save`
-caps each key at 2 MB (once merged) and the body at 4 MB measured in **bytes**, and
+caps each key at 2 MB (once merged; the other keys are saved all the same) and the body at 4 MB measured in **bytes**, and
 `db.pragma("foreign_keys = ON")` — off by default in SQLite, which made the `user_data` foreign key
 decorative.
 
@@ -289,7 +298,7 @@ older, laxer rules (a space, an apostrophe) can still sign in; the stricter rule
 A name nobody has gets a 404 with `unknown`, and an account only with `create: true`, once the
 learner has confirmed: a typo used to open a second, empty account.
 
-API routes: `/api/auth/{login,logout,me}`, `/api/progress/{load,save}`, `/api/users`.
+API routes: `/api/auth/{login,logout,me}`, `/api/progress/{load,save}`.
 SQLite stores users and their synced data in `src/lib/db.ts`.
 
 ### Gamification

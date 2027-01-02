@@ -169,7 +169,8 @@ src/
 │   ├── zhuyin.ts / pinyin.ts # Le zhuyin tiré du pinyin
 │   ├── storage.ts            # localStorage, clés préfixées par édition
 │   ├── use-client-state.ts   # État initialisé côté navigateur après l'hydratation
-│   ├── sync.ts               # Synchronisation serveur
+│   ├── sync.ts / merge.ts    # Échanges avec le compte, clés synchronisées et règles de fusion
+│   ├── saved-progress.ts     # Progression gardée par le serveur
 │   ├── auth.ts / db.ts       # Sessions signées, SQLite
 │   ├── revision.ts           # Recommandations thématiques
 │   ├── gamification.ts       # Points et tampons du bulletin
