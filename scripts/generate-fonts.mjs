@@ -6,7 +6,7 @@
 // outweighed the rest of the stylesheet. Here the cut follows the pages: what
 // every page shows, then the titles of the index pages, the signs of the units,
 // the characters found everywhere, and the rest as the course brings it. A page
-// loads the few files it needs, and its first screen one or two.
+// loads the few files it needs, and its first screen one to five.
 //
 //   npm run generate-fonts
 //
@@ -27,8 +27,11 @@ const FACES = {
   ja: { family: "Klee One", weight: 600, dir: "klee-one", query: "Klee+One:wght@600" },
 };
 
-/** Characters per file: smaller cuts fit a page more closely, and cost it more requests. */
-const SLICE = 60;
+/**
+ * Characters per file: smaller cuts fit a page more closely, and cost it more
+ * requests. From 60 to 32, a unit and the dictionary load a fifth less, in four more files.
+ */
+const SLICE = 32;
 /** Found in this share of the units and lessons, a character is everyone's. */
 const COMMON = 0.2;
 
