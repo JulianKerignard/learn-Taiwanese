@@ -363,10 +363,10 @@ export const unit86: CourseUnit = {
         "八點只要你到以前，進去就可以",
       ],
       optionsHint: [
-        "zhǐyào nǐ bā diǎn yǐqián dào, jiù kěyǐ jìn qù",
-        "nǐ bā diǎn yǐqián dào zhǐyào, kěyǐ jìn qù jiù",
-        "jiù kěyǐ jìn qù, zhǐyào bā diǎn yǐqián nǐ dào",
-        "bā diǎn zhǐyào nǐ dào yǐqián, jìn qù jiù kěyǐ",
+        "zhǐyào nǐ bā diǎn yǐqián dào, jiù kěyǐ jìnqù",
+        "nǐ bā diǎn yǐqián dào zhǐyào, kěyǐ jìnqù jiù",
+        "jiù kěyǐ jìnqù, zhǐyào bā diǎn yǐqián nǐ dào",
+        "bā diǎn zhǐyào nǐ dào yǐqián, jìnqù jiù kěyǐ",
       ],
       optionsReading: [
         "ㄓˇ ㄧㄠˋ ㄋㄧˇ ㄅㄚ ㄉㄧㄢˇ ㄧˇ ㄑㄧㄢˊ ㄉㄠˋ ㄐㄧㄡˋ ㄎㄜˇ ㄧˇ ㄐㄧㄣˋ ㄑㄩˋ",
@@ -435,10 +435,10 @@ export const unit86: CourseUnit = {
         "公車來了快要，一點你快",
       ],
       optionsHint: [
-        "gōngchē kuài yào lái le, nǐ kuài yìdiǎn",
-        "nǐ kuài yìdiǎn, lái le kuài yào gōngchē",
-        "kuài yào gōngchē lái le, kuài yìdiǎn nǐ",
-        "gōngchē lái le kuài yào, yìdiǎn nǐ kuài",
+        "gōngchē kuàiyào lái le, nǐ kuài yìdiǎn",
+        "nǐ kuài yìdiǎn, lái le kuàiyào gōngchē",
+        "kuàiyào gōngchē lái le, kuài yìdiǎn nǐ",
+        "gōngchē lái le kuàiyào, yìdiǎn nǐ kuài",
       ],
       optionsReading: [
         "ㄍㄨㄥ ㄔㄜ ㄎㄨㄞˋ ㄧㄠˋ ㄌㄞˊ ˙ㄌㄜ ㄋㄧˇ ㄎㄨㄞˋ ㄧˋ ㄉㄧㄢˇ",
@@ -483,10 +483,10 @@ export const unit86: CourseUnit = {
         "的時候下雨了，帶雨傘出門",
       ],
       optionsHint: [
-        "xià yǔ le, chūmén de shíhòu dài yǔsǎn",
-        "yǔsǎn dài chūmén, xià yǔ le de shíhòu",
-        "chūmén dài yǔsǎn le, xià yǔ de shíhòu",
-        "de shíhòu xià yǔ le, dài yǔsǎn chūmén",
+        "xiàyǔ le, chūmén de shíhòu dài yǔsǎn",
+        "yǔsǎn dài chūmén, xiàyǔ le de shíhòu",
+        "chūmén dài yǔsǎn le, xiàyǔ de shíhòu",
+        "de shíhòu xiàyǔ le, dài yǔsǎn chūmén",
       ],
       optionsReading: [
         "ㄒㄧㄚˋ ㄩˇ ˙ㄌㄜ ㄔㄨ ㄇㄣˊ ˙ㄉㄜ ㄕˊ ㄏㄡˋ ㄉㄞˋ ㄩˇ ㄙㄢˇ",

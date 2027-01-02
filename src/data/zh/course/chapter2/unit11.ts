@@ -158,7 +158,7 @@ export const unit11: CourseUnit = {
         {
           type: "text",
           content:
-            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est une carte rechargeable sans contact qui fonctionne partout à Taïwan : MRT, bus, YouBike (vélos en libre-service), supérettes, supermarchés, certains restaurants et même les distributeurs automatiques.",
+            "La 悠遊卡 (Yōuyóukǎ, EasyCard) est une carte rechargeable sans contact qui fonctionne partout à Taïwan : MRT, bus, YouBike (vélos en libre-service), supérettes, supermarchés, certains restaurants et même les distributeurs automatiques.",
         },
         {
           type: "text",
@@ -218,9 +218,9 @@ export const unit11: CourseUnit = {
       {
         speaker: "Passant",
         native: "不用，直接到。三站就到了。",
-        romanization: "búyòng, zhíjiē dào. sān zhàn jiù dào le.",
+        romanization: "bú yòng, zhíjiē dào. sān zhàn jiù dào le.",
         french: "Non, c'est direct. Trois stations et tu y es.",
-        note: "不用 (búyòng) = pas besoin. 直接 (zhíjiē) = directement.",
+        note: "不用 (bú yòng) = pas besoin. 直接 (zhíjiē) = directement.",
       },
       {
         speaker: "Toi",
@@ -356,13 +356,13 @@ export const unit11: CourseUnit = {
     },
     {
       term: "悠遊卡",
-      romanization: "Yōuyóu kǎ",
+      romanization: "Yōuyóukǎ",
       reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ",
       french: "EasyCard",
       english: "EasyCard",
       example: {
         sentence: "用悠遊卡比較便宜。",
-        romanization: "yòng Yōuyóu kǎ bǐjiào piányí.",
+        romanization: "yòng Yōuyóukǎ bǐjiào piányí.",
         translation: "C'est moins cher avec la EasyCard.",
       },
     },
@@ -440,9 +440,9 @@ export const unit11: CourseUnit = {
       id: "unit-11-ex2",
       type: "comprehension",
       question: "Que signifie 高鐵 ?",
-      correctAnswer: "Le train à grande vitesse (TGV taïwanais)",
+      correctAnswer: "Le train à grande vitesse",
       options: [
-        "Le train à grande vitesse (TGV taïwanais)",
+        "Le train à grande vitesse",
         "Le métro",
         "Le bus express",
         "L'avion",

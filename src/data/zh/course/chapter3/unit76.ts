@@ -23,7 +23,7 @@ export const unit76: CourseUnit = {
         {
           type: "example",
           native: "他不但會說中文，而且說得很好。",
-          romanization: "tā búdàn huì shuō zhōngwén, érqiě shuō de hěn hǎo.",
+          romanization: "tā búdàn huì shuō Zhōngwén, érqiě shuō de hěn hǎo.",
           translation: "Non seulement il parle chinois, mais en plus il le parle très bien.",
           content:
             "不但...而且 = non seulement...mais aussi. La deuxième partie ajoute quelque chose d'encore plus fort que la première.",
@@ -135,7 +135,7 @@ export const unit76: CourseUnit = {
         {
           type: "example",
           native: "除了中文以外，他還會說日文。",
-          romanization: "chúle zhōngwén yǐwài, tā hái huì shuō rìwén.",
+          romanization: "chúle Zhōngwén yǐwài, tā hái huì shuō Rìwén.",
           translation: "En plus du chinois, il parle aussi japonais.",
           content:
             "除了...以外 + 還/也 = en plus de. C'est l'addition, pas l'exclusion. 除了 + 以外 + 也/還 = « et aussi ». 除了 + 以外 + 都 = « sauf ».",
@@ -150,7 +150,7 @@ export const unit76: CourseUnit = {
       {
         speaker: "Professeur",
         native: "你的中文越來越好了！",
-        romanization: "nǐ de zhōngwén yuè lái yuè hǎo le!",
+        romanization: "nǐ de Zhōngwén yuè lái yuè hǎo le!",
         french: "Ton chinois est de mieux en mieux !",
       },
       {
@@ -168,13 +168,13 @@ export const unit76: CourseUnit = {
       {
         speaker: "Julian",
         native: "不但要學中文，而且想學台語。",
-        romanization: "búdàn yào xué zhōngwén, érqiě xiǎng xué táiyǔ.",
+        romanization: "búdàn yào xué Zhōngwén, érqiě xiǎng xué Táiyǔ.",
         french: "Non seulement je veux apprendre le chinois, mais aussi le taïwanais.",
       },
       {
         speaker: "Professeur",
         native: "既然你想學台語，就去夜市多跟老闆聊天吧！",
-        romanization: "jìrán nǐ xiǎng xué táiyǔ, jiù qù yèshì duō gēn lǎobǎn liáotiān ba!",
+        romanization: "jìrán nǐ xiǎng xué Táiyǔ, jiù qù yèshì duō gēn lǎobǎn liáotiān ba!",
         french: "Puisque tu veux apprendre le taïwanais, va au marché de nuit discuter avec les vendeurs !",
       },
       {

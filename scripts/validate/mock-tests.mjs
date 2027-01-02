@@ -4,6 +4,17 @@
 import { load } from "../corpus.mjs";
 import { err } from "./report.mjs";
 
+/** A section where the longest option is right more often than not can be passed without reading it. */
+function checkLengths(section, exercises) {
+  const longest = exercises.filter(
+    ({ options = [], correctAnswer }) =>
+      options.length > 1 && options.every((option) => option === correctAnswer || [...option].length < [...correctAnswer].length)
+  );
+  if (longest.length > exercises.length / 2) {
+    err("tests", `${section}: la bonne réponse est la plus longue dans ${longest.length} questions sur ${exercises.length}`);
+  }
+}
+
 export async function checkMockTests() {
   const { mockTests } = await load("tests/index");
   const flat = (text) => text.replace(/[\s「」『』<>]/g, "");
@@ -18,6 +29,7 @@ export async function checkMockTests() {
     if (new Set(questions.map((one) => one.id)).size !== questions.length) {
       err("tests", `${test.id}: un id sert à deux questions`);
     }
+    for (const { title, exercises } of test.sections) checkLengths(`${test.id}, ${title}`, exercises);
     // What is only heard is not printed.
     const printed = questions.map((one) => [one.type === "listen" ? "" : one.question, ...(one.options ?? [])]);
 

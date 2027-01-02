@@ -294,7 +294,7 @@ export const unit07: CourseUnit = {
       english: "Why",
       example: {
         sentence: "為什麼你學中文？",
-        romanization: "wèishénme nǐ xué zhōngwén?",
+        romanization: "wèishénme nǐ xué Zhōngwén?",
         translation: "Pourquoi tu apprends le chinois ?",
       },
     },
@@ -402,7 +402,7 @@ export const unit07: CourseUnit = {
       english: "Can (learned skill), will",
       example: {
         sentence: "你會說中文嗎？",
-        romanization: "nǐ huì shuō zhōngwén ma?",
+        romanization: "nǐ huì shuō Zhōngwén ma?",
         translation: "Tu sais parler chinois ?",
       },
     },

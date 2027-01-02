@@ -378,10 +378,10 @@ export const unit75: CourseUnit = {
         "媽媽把我出去。",
       ],
       optionsHint: [
-        "māma bú ràng wǒ chū qù.",
-        "māma bú jiào wǒ chū qù.",
-        "māma bèi wǒ chū qù.",
-        "māma bǎ wǒ chū qù.",
+        "māma bú ràng wǒ chūqù.",
+        "māma bú jiào wǒ chūqù.",
+        "māma bèi wǒ chūqù.",
+        "māma bǎ wǒ chūqù.",
       ],
       optionsReading: [
         "ㄇㄚ ˙ㄇㄚ ㄅㄨˊ ㄖㄤˋ ㄨㄛˇ ㄔㄨ ㄑㄩˋ。",
@@ -394,9 +394,9 @@ export const unit75: CourseUnit = {
       id: "unit-75-ex3",
       type: "comprehension",
       question: "Pourquoi le passif 被 est-il souvent négatif en chinois ?",
-      correctAnswer: "En chinois, le passif implique que le sujet subit quelque chose, ce qui est généralement désagréable",
+      correctAnswer: "Le sujet y subit quelque chose, en général de désagréable",
       options: [
-        "En chinois, le passif implique que le sujet subit quelque chose, ce qui est généralement désagréable",
+        "Le sujet y subit quelque chose, en général de désagréable",
         "C'est une règle arbitraire sans explication",
         "被 signifie littéralement « malheur »",
         "Le passif est toujours négatif dans toutes les langues",
@@ -452,9 +452,9 @@ export const unit75: CourseUnit = {
       id: "unit-75-ex6",
       type: "comprehension",
       question: "Quelle est la différence entre 讓 et 叫 dans une construction causative ?",
-      correctAnswer: "讓 = permettre, laisser (doux) ; 叫 = demander, ordonner (plus directif)",
+      correctAnswer: "讓 = permettre, 叫 = ordonner",
       options: [
-        "讓 = permettre, laisser (doux) ; 叫 = demander, ordonner (plus directif)",
+        "讓 = permettre, 叫 = ordonner",
         "Aucune différence, les deux sont synonymes",
         "讓 est formel, 叫 est familier",
         "叫 = permettre, 讓 = ordonner",
@@ -471,6 +471,7 @@ export const unit75: CourseUnit = {
         "ㄖㄤˋ formel， ㄐㄧㄠˋ familier",
         "ㄐㄧㄠˋ = permettre， ㄖㄤˋ = ordonner",
       ],
+      hint: "讓 est plus doux, 叫 plus directif.",
     },
     {
       id: "unit-75-ex7",

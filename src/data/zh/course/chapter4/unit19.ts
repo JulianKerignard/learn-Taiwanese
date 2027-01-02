@@ -424,13 +424,14 @@ export const unit19: CourseUnit = {
       id: "unit-19-ex3",
       type: "comprehension",
       question: "Que signifie 吃到飽 dans le contexte d'un forfait téléphone ?",
-      correctAnswer: "Données illimitées (littéralement : manger jusqu'à satiété)",
+      correctAnswer: "Données illimitées",
       options: [
-        "Données illimitées (littéralement : manger jusqu'à satiété)",
+        "Données illimitées",
         "Forfait restaurant inclus",
         "Recharge automatique",
         "Appels gratuits vers les restaurants",
       ],
+      hint: "Mot à mot : manger jusqu'à satiété.",
     },
     {
       id: "unit-19-ex4",
@@ -447,13 +448,14 @@ export const unit19: CourseUnit = {
       id: "unit-19-ex5",
       type: "comprehension",
       question: "Pourquoi LINE est-il indispensable à Taïwan ?",
-      correctAnswer: "Il remplace tout : messages, appels, paiement, et même la communication professionnelle",
+      correctAnswer: "Il sert à tout : messages, appels, paiement",
       options: [
-        "Il remplace tout : messages, appels, paiement, et même la communication professionnelle",
+        "Il sert à tout : messages, appels, paiement",
         "C'est le seul réseau social autorisé à Taïwan",
         "C'est gratuit alors que les SMS sont payants",
         "C'est obligatoire pour obtenir un visa",
       ],
+      hint: "Même au travail, on s'écrit sur LINE.",
     },
     {
       id: "unit-19-ex6",

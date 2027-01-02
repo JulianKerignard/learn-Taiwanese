@@ -442,7 +442,7 @@ export const unit38: CourseUnit = {
       english: "Degree complement particle",
       example: {
         sentence: "你中文說得真好！",
-        romanization: "nǐ zhōngwén shuō de zhēn hǎo!",
+        romanization: "nǐ Zhōngwén shuō de zhēn hǎo!",
         translation: "Tu parles vraiment bien chinois !",
       },
     },

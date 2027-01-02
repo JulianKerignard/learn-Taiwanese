@@ -32,19 +32,19 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Au restaurant avec formulaire",
         native: "請問，有英文菜單嗎？",
-        romanization: "Qǐngwèn, yǒu yīngwén càidān ma?",
+        romanization: "Qǐngwèn, yǒu Yīngwén càidān ma?",
         translation: "Excusez-moi, avez-vous un menu en anglais ?",
       },
       {
         type: "text",
         content:
-          "**Système 3 : supérette.** Les 7-Eleven et FamilyMart sont partout à Taïwan (il y en a plus de 13 000 sur l'île). On y achète des bentos (便當 biàndāng) frais, des onigiri et des sandwichs. Quand tu achètes un plat à réchauffer, le caissier te posera la question : 要加熱嗎？(yào jiārè ma? « voulez-vous qu'on réchauffe ? »). Réponds simplement 好 (hǎo, oui) ou 不用，謝謝 (bú yòng, xiè xiè : non merci). On peut aussi y payer ses factures, retirer de l'argent, imprimer des documents, acheter des billets de concert, et même poster des colis.",
+          "**Système 3 : supérette.** Les 7-Eleven et FamilyMart sont partout à Taïwan (il y en a plus de 13 000 sur l'île). On y achète des bentos (便當 biàndāng) frais, des onigiri et des sandwichs. Quand tu achètes un plat à réchauffer, le caissier te posera la question : 要加熱嗎？(yào jiārè ma? « voulez-vous qu'on réchauffe ? »). Réponds simplement 好 (hǎo, oui) ou 不用，謝謝 (bú yòng, xièxiè : non merci). On peut aussi y payer ses factures, retirer de l'argent, imprimer des documents, acheter des billets de concert, et même poster des colis.",
       },
       {
         type: "example",
         content: "À la supérette",
         native: "要加熱嗎？— 好，謝謝。",
-        romanization: "Yào jiārè ma? — Hǎo, xiè xiè.",
+        romanization: "Yào jiārè ma? — Hǎo, xièxiè.",
         translation: "« Voulez-vous le réchauffer ? » « Oui, merci. »",
       },
       {
@@ -199,7 +199,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Commander au marché de nuit",
         native: "我要兩份，謝謝。不要辣。",
-        romanization: "Wǒ yào liǎng fèn, xiè xiè. Bú yào là.",
+        romanization: "Wǒ yào liǎng fèn, xièxiè. Bú yào là.",
         translation: "J'en voudrais deux portions, merci. Pas épicé.",
       },
       {
@@ -431,14 +431,14 @@ const restaurantLesson: Lesson = {
     },
     {
       native: "不要辣，謝謝。",
-      romanization: "Bú yào là, xiè xiè.",
+      romanization: "Bú yào là, xièxiè.",
       reading: "ㄅㄨˊ ㄧㄠˋ ㄌㄚˋ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Pas épicé, merci.",
       english: "Not spicy, thank you.",
     },
     {
       native: "買單，謝謝。",
-      romanization: "Mǎidān, xiè xiè.",
+      romanization: "Mǎidān, xièxiè.",
       reading: "ㄇㄞˇ ㄉㄢ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "L'addition, s'il vous plaît.",
       english: "The bill, please.",
@@ -460,7 +460,7 @@ const restaurantLesson: Lesson = {
     },
     {
       native: "再來一杯，謝謝。",
-      romanization: "Zài lái yì bēi, xiè xiè.",
+      romanization: "Zài lái yì bēi, xièxiè.",
       reading: "ㄗㄞˋ ㄌㄞˊ ㄧˋ ㄅㄟ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Encore un verre, merci.",
       english: "One more glass, please.",

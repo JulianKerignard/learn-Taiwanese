@@ -235,7 +235,7 @@ export const unit53: CourseUnit = {
         speaker: "Lucas",
         native: "太好了！我每天都在學中文歌，可以練習一下。",
         romanization:
-          "tài hǎo le! wǒ měitiān dōu zài xué zhōngwén gē, kěyǐ liànxí yíxià.",
+          "tài hǎo le! wǒ měitiān dōu zài xué Zhōngwén gē, kěyǐ liànxí yíxià.",
         french:
           "Génial ! J'apprends des chansons chinoises tous les jours, je pourrai m'entraîner un peu.",
         note: "一下 (yíxià) = un peu : adoucit le verbe.",
@@ -355,7 +355,7 @@ export const unit53: CourseUnit = {
       english: "Hike / Climb a mountain",
       example: {
         sentence: "台灣人很喜歡爬山。",
-        romanization: "táiwān rén hěn xǐhuān páshān.",
+        romanization: "Táiwān rén hěn xǐhuān páshān.",
         translation: "Les Taïwanais adorent la randonnée.",
       },
     },
@@ -403,7 +403,7 @@ export const unit53: CourseUnit = {
       english: "Every day",
       example: {
         sentence: "我每天都學中文。",
-        romanization: "wǒ měitiān dōu xué zhōngwén.",
+        romanization: "wǒ měitiān dōu xué Zhōngwén.",
         translation: "J'étudie le chinois tous les jours.",
       },
     },

@@ -116,12 +116,12 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "La 悠遊卡 (Yōuyóu kǎ, EasyCard) est une carte rechargeable qui sert à tout : MRT, bus, supérettes, YouBike, certains restaurants. Tu t'en serviras tous les jours.",
+            "La 悠遊卡 (Yōuyóukǎ, EasyCard) est une carte rechargeable qui sert à tout : MRT, bus, supérettes, YouBike, certains restaurants. Tu t'en serviras tous les jours.",
         },
         {
           type: "example",
           native: "可以用悠遊卡嗎？",
-          romanization: "kěyǐ yòng Yōuyóu kǎ ma?",
+          romanization: "kěyǐ yòng Yōuyóukǎ ma?",
           translation: "On peut payer avec la EasyCard ?",
           content: "用 (yòng) = utiliser. 可以用...嗎？ = peut-on utiliser... ?",
         },
@@ -138,9 +138,9 @@ export const unit10: CourseUnit = {
         {
           type: "example",
           native: "不用袋子，謝謝",
-          romanization: "búyòng dàizi, xièxiè",
+          romanization: "bú yòng dàizi, xièxiè",
           translation: "Pas besoin de sac, merci",
-          content: "不用 (búyòng) = pas besoin. Plus poli que 不要 (bú yào) dans ce contexte.",
+          content: "不用 (bú yòng) = pas besoin. Plus poli que 不要 (bú yào) dans ce contexte.",
         },
       ],
     },
@@ -185,12 +185,12 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer : 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, un numéro fiscal d'entreprise ? Réponds 不用 búyòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo, oui) ou 不用 (búyòng, non merci). Ces deux mots suffisent à la caisse.",
+            "Au comptoir de la supérette, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer : 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, un numéro fiscal d'entreprise ? Réponds 不用 bú yòng si tu es un particulier). Pour toutes ces questions : 好 (hǎo, oui) ou 不用 (bú yòng, non merci). Ces deux mots suffisent à la caisse.",
         },
         {
           type: "example",
           native: "好，幫我加熱。不用袋子，謝謝。",
-          romanization: "Hǎo, bāng wǒ jiārè. Búyòng dàizi, xièxiè.",
+          romanization: "Hǎo, bāng wǒ jiārè. Bú yòng dàizi, xièxiè.",
           translation: "Oui, réchauffez-le. Pas besoin de sac, merci.",
           content: "好 ou 不用 : deux réponses suffisent au comptoir.",
         },
@@ -209,12 +209,12 @@ export const unit10: CourseUnit = {
         {
           type: "text",
           content:
-            "Taïwan a une des plus fortes densités de supérettes (便利商店 biànlì shāngdiàn) au monde : plus de 13 000 pour 23 millions d'habitants, soit 1 pour environ 1 700 personnes. Les deux géants : 7-Eleven (統一超商 Tǒngyī chāoshāng, plus de 7 000 magasins) et FamilyMart (全家 Quánjiā, plus de 4 000 magasins). On trouve aussi Hi-Life (萊爾富) et OK Mart en moindre nombre.\n\n**Ce qu'on peut y faire.** Acheter à manger (bento 便當 biàndāng, onigiri 飯糰 fàntuán, sandwichs, salades, boissons chaudes et froides), réchauffer sa nourriture gratuitement au micro-ondes du comptoir, payer ses factures d'eau, d'électricité, de gaz et de téléphone, retirer de l'argent aux distributeurs ATM (qui acceptent les cartes internationales), envoyer et recevoir des colis (寄件 jìjiàn / 取件 qǔjiàn, un service présent partout à Taïwan), imprimer et scanner des documents sur la borne ibon (7-Eleven) ou FamiPort (FamilyMart), acheter des tickets de concert, de train ou de spectacle, recharger sa EasyCard (悠遊卡 Yōuyóu kǎ) au comptoir ou à la borne, payer des amendes de stationnement ou de circulation, acheter des timbres et envoyer du courrier, commander des billets de bus longue distance (客運 kèyùn), et même réserver certains services. Le 7-Eleven est ouvert 24h/24, 7j/7, 365 jours par an. Pour un étranger qui vient d'arriver, c'est le premier endroit à connaître.",
+            "Taïwan a une des plus fortes densités de supérettes (便利商店 biànlì shāngdiàn) au monde : plus de 13 000 pour 23 millions d'habitants, soit 1 pour environ 1 700 personnes. Les deux géants : 7-Eleven (統一超商 Tǒngyī chāoshāng, plus de 7 000 magasins) et FamilyMart (全家 Quánjiā, plus de 4 000 magasins). On trouve aussi Hi-Life (萊爾富) et OK Mart en moindre nombre.\n\n**Ce qu'on peut y faire.** Acheter à manger (bento 便當 biàndāng, onigiri 飯糰 fàntuán, sandwichs, salades, boissons chaudes et froides), réchauffer sa nourriture gratuitement au micro-ondes du comptoir, payer ses factures d'eau, d'électricité, de gaz et de téléphone, retirer de l'argent aux distributeurs ATM (qui acceptent les cartes internationales), envoyer et recevoir des colis (寄件 jìjiàn / 取件 qǔjiàn, un service présent partout à Taïwan), imprimer et scanner des documents sur la borne ibon (7-Eleven) ou FamiPort (FamilyMart), acheter des tickets de concert, de train ou de spectacle, recharger sa EasyCard (悠遊卡 Yōuyóukǎ) au comptoir ou à la borne, payer des amendes de stationnement ou de circulation, acheter des timbres et envoyer du courrier, commander des billets de bus longue distance (客運 kèyùn), et même réserver certains services. Le 7-Eleven est ouvert 24h/24, 7j/7, 365 jours par an. Pour un étranger qui vient d'arriver, c'est le premier endroit à connaître.",
         },
         {
           type: "text",
           content:
-            "Les services des supérettes en détail.\n\n**Le café.** City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont partout. Achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.\n\n**Les colis.** Le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi envoyer des colis (寄件 jìjiàn) depuis une supérette, pratique pour envoyer des souvenirs en France.\n\n**La borne multifonction.** La borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes.\n\n**Les points.** Quand le caissier te demande 要集點嗎？(yào jídiǎn ma? « voulez-vous accumuler les points ? »), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (búyòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
+            "Les services des supérettes en détail.\n\n**Le café.** City Café chez 7-Eleven et Let's Café chez FamilyMart proposent du café fraîchement moulu de qualité correcte pour 45-65 NT$ (un americano medium). C'est moins cher qu'un Starbucks (120-180 NT$) et souvent meilleur que ce qu'on attend. Les promotions café (咖啡優惠 kāfēi yōuhuì) sont partout. Achètes-en deux et le deuxième est à moitié prix (第二杯半價 dì èr bēi bànjià), ou collectionne des autocollants pour un café gratuit.\n\n**Les colis.** Le système de livraison à Taïwan passe massivement par les supérettes. Quand tu commandes en ligne (sur Shopee 蝦皮, PChome, ou Momo), tu peux choisir la livraison en supérette (超商取貨 chāoshāng qǔhuò). Tu reçois un SMS quand le colis arrive, puis tu vas le chercher au comptoir en montrant le code barre. C'est gratuit ou presque (souvent 60 NT$ de frais de livraison). Tu peux aussi envoyer des colis (寄件 jìjiàn) depuis une supérette, pratique pour envoyer des souvenirs en France.\n\n**La borne multifonction.** La borne ibon (chez 7-Eleven) ou FamiPort (chez FamilyMart) est un ordinateur public qui permet d'imprimer des documents (depuis une clé USB, un email, ou le cloud), d'acheter des billets de concert, de train (TRA 台鐵 ou HSR 高鐵), de spectacle, de cinéma, et de payer toutes sortes de factures et amendes.\n\n**Les points.** Quand le caissier te demande 要集點嗎？(yào jídiǎn ma? « voulez-vous accumuler les points ? »), réponds 好 si tu as l'app Open Point (7-Eleven) ou FamilyMart App, ou 不用 (bú yòng, pas besoin) sinon. Les points permettent d'obtenir des cadeaux gratuits (peluches, ustensiles de cuisine, etc.) que les Taïwanais collectionnent avec passion.",
         },
         {
           type: "warning",

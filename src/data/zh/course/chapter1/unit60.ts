@@ -87,7 +87,7 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "台灣的天氣很熱。",
-          romanization: "táiwān de tiānqì hěn rè.",
+          romanization: "Táiwān de tiānqì hěn rè.",
           translation: "Le temps à Taïwan est chaud.",
           content:
             "La structure de base est : sujet + 很 + adjectif. 很 (hěn) est quasi obligatoire dans une phrase affirmative simple. Sans 很, dire 天氣熱 implique une comparaison implicite (plus chaud que quelque chose). Dans la conversation courante, 很 a souvent perdu son sens intensif de « très » et sert simplement de lien grammatical.",
@@ -103,7 +103,7 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "法國比台灣冷。",
-          romanization: "fǎguó bǐ táiwān lěng.",
+          romanization: "Fǎguó bǐ Táiwān lěng.",
           translation: "La France est plus froide que Taïwan.",
           content:
             "La comparaison de base utilise 比 (bǐ) : A + 比 + B + adjectif = A est plus [adj] que B. Cette structure est simple et très fréquente. Attention : on ne met pas 很 après 比. On dit 法國比台灣冷, et non 法國比台灣很冷.",
@@ -111,7 +111,7 @@ export const unit60: CourseUnit = {
         {
           type: "example",
           native: "台北的東西比台南貴。",
-          romanization: "táiběi de dōngxī bǐ táinán guì.",
+          romanization: "Táiběi de dōngxī bǐ Táinán guì.",
           translation: "Les choses à Taipei sont plus chères qu'à Tainan.",
           content:
             "Voici un autre exemple de comparaison avec 比. Les Taïwanais comparent souvent les différentes villes de l'île : Taipei est plus chère mais plus pratique, Tainan a la meilleure nourriture, Kaohsiung a le meilleur temps... Ces comparaisons sont un excellent sujet de conversation.",
@@ -190,7 +190,7 @@ export const unit60: CourseUnit = {
       {
         speaker: "小明",
         native: "Sophie，你覺得台灣的天氣怎麼樣？",
-        romanization: "Sophie, nǐ juéde táiwān de tiānqì zěnmeyàng?",
+        romanization: "Sophie, nǐ juéde Táiwān de tiānqì zěnmeyàng?",
         french: "Sophie, comment tu trouves le temps à Taïwan ?",
         note: "覺得 (juéde) = penser, trouver. 怎麼樣 (zěnmeyàng) = comment.",
       },
@@ -198,7 +198,7 @@ export const unit60: CourseUnit = {
         speaker: "Sophie",
         native: "很熱！法國比台灣冷很多。不過台灣的冬天不冷，我很喜歡。",
         romanization:
-          "hěn rè! fǎguó bǐ táiwān lěng hěn duō. búguò táiwān de dōngtiān bù lěng, wǒ hěn xǐhuān.",
+          "hěn rè! Fǎguó bǐ Táiwān lěng hěn duō. búguò Táiwān de dōngtiān bù lěng, wǒ hěn xǐhuān.",
         french:
           "Très chaud ! La France est beaucoup plus froide que Taïwan. Mais l'hiver à Taïwan n'est pas froid, j'aime bien.",
         note: "不過 (búguò) = mais, cependant. 冬天 (dōngtiān) = hiver.",
@@ -206,14 +206,14 @@ export const unit60: CourseUnit = {
       {
         speaker: "小明",
         native: "那法國的東西貴不貴？",
-        romanization: "nà fǎguó de dōngxī guì bú guì?",
+        romanization: "nà Fǎguó de dōngxī guì bú guì?",
         french: "Et les choses en France, c'est cher ?",
         note: "貴不貴 est la forme A-不-A pour poser une question.",
       },
       {
         speaker: "Sophie",
         native: "比台灣貴多了！台灣的吃的很便宜，而且很好吃。",
-        romanization: "bǐ táiwān guì duō le! táiwān de chī de hěn piányí, érqiě hěn hǎochī.",
+        romanization: "bǐ Táiwān guì duō le! Táiwān de chī de hěn piányí, érqiě hěn hǎochī.",
         french:
           "C'est bien plus cher qu'à Taïwan ! La nourriture à Taïwan est bon marché, et en plus c'est délicieux.",
         note: "而且 (érqiě) = de plus, et en plus.",
@@ -221,7 +221,7 @@ export const unit60: CourseUnit = {
       {
         speaker: "小明",
         native: "台灣的交通方便嗎？你覺得容易還是難？",
-        romanization: "táiwān de jiāotōng fāngbiàn ma? nǐ juéde róngyì háishì nán?",
+        romanization: "Táiwān de jiāotōng fāngbiàn ma? nǐ juéde róngyì háishì nán?",
         french:
           "Les transports à Taïwan sont pratiques ? Tu trouves ça facile ou difficile ?",
         note: "還是 (háishì) = ou bien (question à choix).",
@@ -230,7 +230,7 @@ export const unit60: CourseUnit = {
         speaker: "Sophie",
         native: "台北的捷運很方便，也很乾淨。比巴黎的地鐵乾淨多了！",
         romanization:
-          "táiběi de jiéyùn hěn fāngbiàn, yě hěn gānjìng. bǐ bālí de dìtiě gānjìng duō le!",
+          "Táiběi de jiéyùn hěn fāngbiàn, yě hěn gānjìng. bǐ bālí de dìtiě gānjìng duō le!",
         french:
           "Le MRT de Taipei est très pratique et très propre. Bien plus propre que le métro de Paris !",
         note: "捷運 (jiéyùn) = MRT (métro de Taipei), 地鐵 (dìtiě) = métro.",
@@ -245,7 +245,7 @@ export const unit60: CourseUnit = {
         speaker: "Sophie",
         native: "有一點髒……不過巴黎很漂亮，也很安全。我覺得台灣也很安全！",
         romanization:
-          "yǒu yìdiǎn zāng... búguò bālí hěn piàoliang, yě hěn ānquán. wǒ juéde táiwān yě hěn ānquán!",
+          "yǒu yìdiǎn zāng... búguò bālí hěn piàoliang, yě hěn ānquán. wǒ juéde Táiwān yě hěn ānquán!",
         french:
           "Un peu sale... Mais Paris est très joli et assez sûr. Je trouve que Taïwan est aussi très sûr !",
         note: "有一點 (yǒu yìdiǎn) = un peu : atténue l'adjectif négatif.",
@@ -318,7 +318,7 @@ export const unit60: CourseUnit = {
       english: "Hot",
       example: {
         sentence: "台灣的夏天很熱。",
-        romanization: "táiwān de xiàtiān hěn rè.",
+        romanization: "Táiwān de xiàtiān hěn rè.",
         translation: "L'été à Taïwan est très chaud.",
       },
     },
@@ -330,7 +330,7 @@ export const unit60: CourseUnit = {
       english: "Cold",
       example: {
         sentence: "冬天法國很冷。",
-        romanization: "dōngtiān fǎguó hěn lěng.",
+        romanization: "dōngtiān Fǎguó hěn lěng.",
         translation: "En hiver, la France est très froide.",
       },
     },
@@ -390,7 +390,7 @@ export const unit60: CourseUnit = {
       english: "Difficult / Hard",
       example: {
         sentence: "中文的聲調很難。",
-        romanization: "zhōngwén de shēngdiào hěn nán.",
+        romanization: "Zhōngwén de shēngdiào hěn nán.",
         translation: "Les tons du chinois sont très difficiles.",
       },
     },
@@ -414,7 +414,7 @@ export const unit60: CourseUnit = {
       english: "Clean",
       example: {
         sentence: "台北的捷運很乾淨。",
-        romanization: "táiběi de jiéyùn hěn gānjìng.",
+        romanization: "Táiběi de jiéyùn hěn gānjìng.",
         translation: "Le MRT de Taipei est très propre.",
       },
     },
@@ -438,7 +438,7 @@ export const unit60: CourseUnit = {
       english: "Safe / Secure",
       example: {
         sentence: "台灣很安全。",
-        romanization: "táiwān hěn ānquán.",
+        romanization: "Táiwān hěn ānquán.",
         translation: "Taïwan est très sûr.",
       },
     },

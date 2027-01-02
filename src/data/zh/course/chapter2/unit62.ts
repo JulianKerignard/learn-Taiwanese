@@ -280,7 +280,7 @@ export const unit62: CourseUnit = {
       english: "Hot",
       example: {
         sentence: "台北的夏天很熱。",
-        romanization: "táiběi de xiàtiān hěn rè.",
+        romanization: "Táiběi de xiàtiān hěn rè.",
         translation: "L'été à Taipei est très chaud.",
       },
     },
@@ -459,13 +459,14 @@ export const unit62: CourseUnit = {
       type: "comprehension",
       question: "Qu'est-ce que la 梅雨 (méiyǔ) ?",
       correctAnswer:
-        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taïwan",
+        "La saison de la pluie des prunes",
       options: [
-        "La saison de la pluie des prunes, une période de pluie continue en mai-juin à Taïwan",
+        "La saison de la pluie des prunes",
         "Un type de typhon très violent",
         "La neige en montagne pendant l'hiver",
         "Une boisson chaude taïwanaise pour les jours froids",
       ],
+      hint: "Il pleut alors sans arrêt, en mai et en juin.",
     },
     {
       id: "unit-62-ex6",

@@ -95,7 +95,7 @@ export const unit40: CourseUnit = {
         speaker: "小偉",
         native: "哇，你來台灣已經半年了！你把中文學得怎麼樣了？",
         romanization:
-          "wa, nǐ lái Táiwān yǐjīng bàn nián le! nǐ bǎ zhōngwén xué de zěnmeyàng le?",
+          "wa, nǐ lái Táiwān yǐjīng bàn nián le! nǐ bǎ Zhōngwén xué de zěnmeyàng le?",
         french:
           "Waouh, ça fait déjà 6 mois que tu es à Taïwan ! Comment va ton apprentissage du chinois ?",
         note: "了₂ (constat), 把 + complément de degré.",
@@ -223,7 +223,7 @@ export const unit40: CourseUnit = {
       english: "Great / awesome",
       example: {
         sentence: "你的中文真的很棒！",
-        romanization: "nǐ de zhōngwén zhēn de hěn bàng!",
+        romanization: "nǐ de Zhōngwén zhēn de hěn bàng!",
         translation: "Ton chinois est vraiment super !",
       },
     },
@@ -543,9 +543,9 @@ export const unit40: CourseUnit = {
       type: "listen",
       question:
         "Écoute : 「我把作業都寫完了，可以出去玩嗎？」— Que demande cette personne ?",
-      correctAnswer: "La permission de sortir jouer après avoir fini ses devoirs",
+      correctAnswer: "La permission de sortir jouer",
       options: [
-        "La permission de sortir jouer après avoir fini ses devoirs",
+        "La permission de sortir jouer",
         "De l'aide pour finir ses devoirs",
         "Où sont ses devoirs",
         "Si les devoirs sont difficiles",

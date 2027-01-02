@@ -521,13 +521,14 @@ export const unit31: CourseUnit = {
       question:
         "Pourquoi les Taïwanais utilisent-ils le zhuyin plutôt que le pinyin ?",
       correctAnswer:
-        "Le zhuyin est le système phonétique officiel de Taïwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
+        "C'est le système phonétique officiel de Taïwan",
       options: [
-        "Le zhuyin est le système phonétique officiel de Taïwan, utilisé dans l'éducation, les claviers et les livres depuis toujours",
+        "C'est le système phonétique officiel de Taïwan",
         "Le pinyin est interdit à Taïwan",
         "Le zhuyin est plus simple que le pinyin",
         "Le zhuyin est utilisé dans toute la Chine",
       ],
+      hint: "On s'en sert à l'école, sur les claviers et dans les livres pour enfants.",
     },
     {
       id: "unit-31-ex2",
@@ -546,9 +547,9 @@ export const unit31: CourseUnit = {
       type: "fill-blank",
       question:
         "En zhuyin, le ton 1 est indiqué par ___, contrairement au pinyin qui utilise le macron (ˉ).",
-      correctAnswer: "aucune marque (pas de symbole de ton)",
+      correctAnswer: "aucune marque",
       options: [
-        "aucune marque (pas de symbole de ton)",
+        "aucune marque",
         "un trait horizontal ˉ",
         "un point ˙",
         "un accent aigu ˊ",
@@ -585,9 +586,9 @@ export const unit31: CourseUnit = {
       question:
         "Quel est l'avantage du zhuyin par rapport au pinyin pour la prononciation ?",
       correctAnswer:
-        "Le zhuyin utilise des symboles propres au mandarin, donc pas de confusion avec les sons français ou anglais des lettres latines",
+        "Ses symboles évitent la confusion avec les sons français des lettres latines",
       options: [
-        "Le zhuyin utilise des symboles propres au mandarin, donc pas de confusion avec les sons français ou anglais des lettres latines",
+        "Ses symboles évitent la confusion avec les sons français des lettres latines",
         "Le zhuyin a plus de symboles donc il est plus précis",
         "Le zhuyin est plus rapide à écrire",
         "Le zhuyin n'a pas de tons",

@@ -134,7 +134,7 @@ export const unit57: CourseUnit = {
         {
           type: "example",
           native: "台灣的學生很用功。",
-          romanization: "táiwān de xuéshēng hěn yònggōng.",
+          romanization: "Táiwān de xuéshēng hěn yònggōng.",
           translation: "Les étudiants taïwanais sont très studieux.",
           content:
             "用功 (yònggōng) signifie « studieux, travailleur ». L'importance donnée à l'éducation dans la culture taïwanaise vient de la tradition confucéenne (儒家, rújiā). Les parents investissent beaucoup dans l'éducation de leurs enfants, et la réussite scolaire est une source de fierté familiale.",
@@ -183,9 +183,9 @@ export const unit57: CourseUnit = {
       {
         speaker: "Emma",
         native: "我下一節在教室上中文課。你呢？",
-        romanization: "wǒ xià yì jié zài jiàoshì shàng zhōngwén kè. nǐ ne?",
+        romanization: "wǒ xià yì jié zài jiàoshì shàng Zhōngwén kè. nǐ ne?",
         french: "Mon prochain cours est le cours de chinois, en salle de classe. Et toi ?",
-        note: "中文課 (zhōngwén kè) = cours de chinois.",
+        note: "中文課 (Zhōngwén kè) = cours de chinois.",
       },
       {
         speaker: "Wei",
@@ -197,7 +197,7 @@ export const unit57: CourseUnit = {
       {
         speaker: "Emma",
         native: "寫了！可是考試我很緊張。中文的考試難不難？",
-        romanization: "xiě le! kěshì kǎoshì wǒ hěn jǐnzhāng. zhōngwén de kǎoshì nán bù nán?",
+        romanization: "xiě le! kěshì kǎoshì wǒ hěn jǐnzhāng. Zhōngwén de kǎoshì nán bù nán?",
         french: "Oui ! Mais je suis nerveuse pour l'examen. L'examen de chinois est difficile ?",
         note: "緊張 (jǐnzhāng) = nerveux. 難不難 = difficile ou pas ?",
       },
@@ -248,7 +248,7 @@ export const unit57: CourseUnit = {
       english: "School",
       example: {
         sentence: "我的學校在台北。",
-        romanization: "wǒ de xuéxiào zài táiběi.",
+        romanization: "wǒ de xuéxiào zài Táiběi.",
         translation: "Mon école est à Taipei.",
       },
     },
@@ -475,13 +475,14 @@ export const unit57: CourseUnit = {
       type: "comprehension",
       question: "Qu'est-ce que les 補習班 (bǔxíbān) à Taïwan ?",
       correctAnswer:
-        "Des cours de soutien privés que la majorité des élèves fréquentent après l'école",
+        "Des cours privés suivis après l'école",
       options: [
-        "Des cours de soutien privés que la majorité des élèves fréquentent après l'école",
+        "Des cours privés suivis après l'école",
         "Des clubs de sport après l'école",
         "Des bibliothèques publiques pour étudiants",
         "Des écoles pour les enfants en difficulté scolaire",
       ],
+      hint: "La majorité des élèves les fréquentent.",
     },
     {
       id: "unit-57-ex6",

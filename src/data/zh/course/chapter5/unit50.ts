@@ -394,10 +394,10 @@ export const unit50: CourseUnit = {
         "不但下雨了，而且我去了夜市。",
       ],
       optionsHint: [
-        "suīrán xià yǔ le, dànshì wǒ háishì qù le yèshì.",
-        "yīnwèi xià yǔ le, suǒyǐ wǒ qù le yèshì.",
-        "rúguǒ xià yǔ le, wǒ jiù qù yèshì.",
-        "búdàn xià yǔ le, érqiě wǒ qù le yèshì.",
+        "suīrán xiàyǔ le, dànshì wǒ háishì qù le yèshì.",
+        "yīnwèi xiàyǔ le, suǒyǐ wǒ qù le yèshì.",
+        "rúguǒ xiàyǔ le, wǒ jiù qù yèshì.",
+        "búdàn xiàyǔ le, érqiě wǒ qù le yèshì.",
       ],
     },
 

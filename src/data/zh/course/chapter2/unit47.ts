@@ -23,7 +23,7 @@ export const unit47: CourseUnit = {
         {
           type: "text",
           content:
-            "**Sandhi tonal.** Règle 1 : deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). Règle 2 : 不 (bù, ton 4) → bú devant un ton 4 (不是 → búshì). Règle 3 : 一 (yī) → yí devant ton 4, yì devant ton 1/2/3.",
+            "**Sandhi tonal.** Règle 1 : deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). Règle 2 : 不 (bù, ton 4) → bú devant un ton 4 (不是 → bú shì). Règle 3 : 一 (yī) → yí devant ton 4, yì devant ton 1/2/3.",
         },
         {
           type: "example",

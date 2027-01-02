@@ -52,7 +52,7 @@ export const unit56: CourseUnit = {
         {
           type: "example",
           native: "台灣的山很高，海很美。",
-          romanization: "táiwān de shān hěn gāo, hǎi hěn měi.",
+          romanization: "Táiwān de shān hěn gāo, hǎi hěn měi.",
           translation: "Les montagnes de Taïwan sont hautes, la mer est belle.",
           content:
             "Taïwan est souvent surnommée « Formosa » (美麗島, měilì dǎo, « belle île ») par les Portugais qui l'ont découverte au XVIe siècle. L'île offre des paysages variés : montagnes, gorges (太魯閣, Tàilǔgé), plages, forêts tropicales et sources chaudes. La nature revient partout dans la culture taïwanaise.",
@@ -129,15 +129,15 @@ export const unit56: CourseUnit = {
         {
           type: "example",
           native: "台灣人很愛養寵物。",
-          romanization: "táiwān rén hěn ài yǎng chǒngwù.",
+          romanization: "Táiwān rén hěn ài yǎng chǒngwù.",
           translation: "Les Taïwanais adorent avoir des animaux de compagnie.",
           content:
-            "養 (yǎng) signifie « élever, nourrir » et 寵物 (chǒngwù) signifie « animal de compagnie ». On dit 養狗 (avoir un chien) ou 養貓 (avoir un chat). Les races de chiens les plus populaires à Taïwan sont les caniches, les golden retrievers et les chiens taïwanais (台灣土狗, táiwān tǔgǒu), une race locale très résistante.",
+            "養 (yǎng) signifie « élever, nourrir » et 寵物 (chǒngwù) signifie « animal de compagnie ». On dit 養狗 (avoir un chien) ou 養貓 (avoir un chat). Les races de chiens les plus populaires à Taïwan sont les caniches, les golden retrievers et les chiens taïwanais (台灣土狗, Táiwān tǔgǒu), une race locale très résistante.",
         },
         {
           type: "example",
           native: "台北市立動物園很有名。",
-          romanization: "táiběi shìlì dòngwùyuán hěn yǒumíng.",
+          romanization: "Táiběi shìlì dòngwùyuán hěn yǒumíng.",
           translation: "Le zoo de Taipei est très célèbre.",
           content:
             "Le zoo de Taipei (台北市立動物園) est l'un des plus grands zoos d'Asie. Sa star est le panda géant 圓仔 (Yuánzǎi). Le zoo est situé à Muzha (木柵) et est accessible en métro (ligne brune). C'est une sortie familiale très appréciée des Taïwanais le week-end.",
@@ -145,7 +145,7 @@ export const unit56: CourseUnit = {
         {
           type: "example",
           native: "台灣有很多美麗的山和海。",
-          romanization: "táiwān yǒu hěn duō měilì de shān hé hǎi.",
+          romanization: "Táiwān yǒu hěn duō měilì de shān hé hǎi.",
           translation: "Taïwan a beaucoup de belles montagnes et mers.",
           content:
             "La nature à Taïwan est très diverse pour une île de sa taille. On y trouve plus de 200 sommets de plus de 3 000 mètres, des gorges spectaculaires (太魯閣), des forêts de cyprès millénaires, des récifs coralliens (墾丁) et des sources chaudes volcaniques (北投). La randonnée en montagne (爬山, páshān) est le loisir préféré de beaucoup de Taïwanais.",
@@ -166,7 +166,7 @@ export const unit56: CourseUnit = {
       {
         speaker: "Mei-Ling",
         native: "歡迎來台北動物園！你喜歡動物嗎？",
-        romanization: "huānyíng lái táiběi dòngwùyuán! nǐ xǐhuān dòngwù ma?",
+        romanization: "huānyíng lái Táiběi dòngwùyuán! nǐ xǐhuān dòngwù ma?",
         french: "Bienvenue au zoo de Taipei ! Tu aimes les animaux ?",
         note: "動物園 (dòngwùyuán) = zoo, littéralement « jardin d'animaux ».",
       },
@@ -180,7 +180,7 @@ export const unit56: CourseUnit = {
       {
         speaker: "Mei-Ling",
         native: "那是台灣藍鵲！牠是台灣的特有鳥。很漂亮吧？",
-        romanization: "nà shì táiwān lán què! tā shì táiwān de tèyǒu niǎo. hěn piàoliang ba?",
+        romanization: "nà shì Táiwān lán què! tā shì Táiwān de tèyǒu niǎo. hěn piàoliang ba?",
         french: "C'est un Urocissa de Taïwan ! C'est un oiseau endémique de Taïwan. C'est joli, non ?",
         note: "牠 est le pronom « il/elle » pour les animaux (distinct de 他/她 pour les humains).",
       },
@@ -201,21 +201,21 @@ export const unit56: CourseUnit = {
       {
         speaker: "Lucas",
         native: "小熊貓好可愛！在法國，我家有一隻狗和兩條魚。",
-        romanization: "xiǎo xióngmāo hǎo kě'ài! zài fǎguó, wǒ jiā yǒu yì zhī gǒu hé liǎng tiáo yú.",
+        romanization: "xiǎo xióngmāo hǎo kě'ài! zài Fǎguó, wǒ jiā yǒu yì zhī gǒu hé liǎng tiáo yú.",
         french: "Le bébé panda est trop mignon ! En France, chez moi j'ai un chien et deux poissons.",
         note: "可愛 (kě'ài) = mignon. 條 est le classificateur pour les poissons.",
       },
       {
         speaker: "Mei-Ling",
         native: "我家養了三隻貓！台灣人很喜歡養貓。你看那邊，有牛和豬！",
-        romanization: "wǒ jiā yǎng le sān zhī māo! táiwān rén hěn xǐhuān yǎng māo. nǐ kàn nàbiān, yǒu niú hé zhū!",
+        romanization: "wǒ jiā yǎng le sān zhī māo! Táiwān rén hěn xǐhuān yǎng māo. nǐ kàn nàbiān, yǒu niú hé zhū!",
         french: "Chez moi on a trois chats ! Les Taïwanais aiment beaucoup avoir des chats. Regarde là-bas, il y a des bœufs et des cochons !",
         note: "養了 = on élève, on a (avec le résultat 了).",
       },
       {
         speaker: "Lucas",
         native: "台灣的山很多，動物也很多。我很喜歡台灣的自然！",
-        romanization: "táiwān de shān hěn duō, dòngwù yě hěn duō. wǒ hěn xǐhuān táiwān de zìrán!",
+        romanization: "Táiwān de shān hěn duō, dòngwù yě hěn duō. wǒ hěn xǐhuān Táiwān de zìrán!",
         french: "Taïwan a beaucoup de montagnes et beaucoup d'animaux. J'adore la nature à Taïwan !",
         note: "自然 (zìrán) = nature.",
       },
@@ -286,7 +286,7 @@ export const unit56: CourseUnit = {
       english: "Cow / Ox",
       example: {
         sentence: "台灣的牛肉麵很好吃。",
-        romanization: "táiwān de niúròumiàn hěn hǎochī.",
+        romanization: "Táiwān de niúròumiàn hěn hǎochī.",
         translation: "Les nouilles au bœuf de Taïwan sont délicieuses.",
       },
     },
@@ -370,7 +370,7 @@ export const unit56: CourseUnit = {
       english: "Sea",
       example: {
         sentence: "台灣的海很藍。",
-        romanization: "táiwān de hǎi hěn lán.",
+        romanization: "Táiwān de hǎi hěn lán.",
         translation: "La mer de Taïwan est très bleue.",
       },
     },
@@ -497,13 +497,14 @@ export const unit56: CourseUnit = {
       question:
         "Quel est le fait marquant concernant Taïwan et la protection animale en Asie ?",
       correctAnswer:
-        "Taïwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
+        "Taïwan a interdit l'abattage des animaux errants dans les refuges",
       options: [
-        "Taïwan est le premier pays d'Asie à avoir interdit l'abattage des animaux errants dans les refuges",
+        "Taïwan a interdit l'abattage des animaux errants dans les refuges",
         "Taïwan a le plus grand zoo du monde",
         "Taïwan interdit d'avoir des animaux de compagnie en appartement",
         "Taïwan n'a aucun animal sauvage sur son territoire",
       ],
+      hint: "C'est le premier pays d'Asie à l'avoir fait.",
     },
   ],
 

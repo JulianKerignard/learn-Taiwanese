@@ -80,7 +80,7 @@ export const unit25: CourseUnit = {
         {
           type: "example",
           native: "中秋節快樂！我們來烤肉吧！",
-          romanization: "zhōngqiū jié kuàilè! wǒmen lái kǎoròu ba!",
+          romanization: "Zhōngqiūjié kuàilè! wǒmen lái kǎoròu ba!",
           translation: "Joyeuse Fête de la Lune ! On fait un BBQ !",
           content:
             "中秋節 (Fête de la Lune, septembre) : on mange des 月餅 (gâteaux de lune), on regarde la pleine lune, et on fait un 烤肉 (barbecue), une spécialité taïwanaise. C'est devenu une tradition à Taïwan depuis les années 80.",
@@ -88,7 +88,7 @@ export const unit25: CourseUnit = {
         {
           type: "example",
           native: "端午節要吃粽子。",
-          romanization: "duānwǔ jié yào chī zòngzi.",
+          romanization: "Duānwǔjié yào chī zòngzi.",
           translation: "Pour le Festival des bateaux-dragons, on mange des zongzi.",
           content:
             "端午節 (Festival des bateaux-dragons, juin) : on mange des 粽子 (boulettes de riz gluant enveloppées dans des feuilles de bambou) et on assiste à des courses de bateaux-dragons.",
@@ -260,13 +260,13 @@ export const unit25: CourseUnit = {
     },
     {
       term: "中秋節",
-      romanization: "zhōngqiū jié",
+      romanization: "Zhōngqiūjié",
       reading: "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ",
       french: "Fête de la Lune, fête de la mi-automne",
       english: "Mid-Autumn Festival",
       example: {
         sentence: "中秋節要吃月餅。",
-        romanization: "zhōngqiū jié yào chī yuèbǐng.",
+        romanization: "Zhōngqiūjié yào chī yuèbǐng.",
         translation: "À la Fête de la Lune, on mange des gâteaux de lune.",
       },
     },
@@ -338,7 +338,7 @@ export const unit25: CourseUnit = {
       english: "Every day",
       example: {
         sentence: "我每天都學中文。",
-        romanization: "wǒ měitiān dōu xué zhōngwén.",
+        romanization: "wǒ měitiān dōu xué Zhōngwén.",
         translation: "J'étudie le chinois tous les jours.",
       },
     },

@@ -376,13 +376,14 @@ export const unit88: CourseUnit = {
       id: "unit-88-ex6",
       type: "comprehension",
       question: "Que signifie 加油 en chinois ?",
-      correctAnswer: "C'est un encouragement qui signifie « Courage ! Allez ! », littéralement « ajoute de l'huile »",
+      correctAnswer: "C'est un encouragement : « Courage ! »",
       options: [
-        "C'est un encouragement qui signifie « Courage ! Allez ! », littéralement « ajoute de l'huile »",
+        "C'est un encouragement : « Courage ! »",
         "C'est une expression pour dire « j'ai faim »",
         "C'est une façon de dire « au revoir »",
         "C'est un mot pour commander de l'essence",
       ],
+      hint: "Mot à mot : ajoute de l'huile.",
     },
     {
       id: "unit-88-ex7",

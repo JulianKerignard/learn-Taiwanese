@@ -28,7 +28,7 @@ export const unit87: CourseUnit = {
         {
           type: "example",
           native: "他已經走了。/ 下雨了！",
-          romanization: "tā yǐjīng zǒu le. / xià yǔ le!",
+          romanization: "tā yǐjīng zǒu le. / xiàyǔ le!",
           translation: "Il est déjà parti. Il pleut (maintenant) !",
           content: "Premier : 了₁ accompli. Deuxième : 了₂ changement d'état.",
         },
@@ -108,7 +108,7 @@ export const unit87: CourseUnit = {
         {
           type: "example",
           native: "我剛到台灣，快要開始上課了。",
-          romanization: "wǒ gāng dào Táiwān, kuài yào kāishǐ shàngkè le.",
+          romanization: "wǒ gāng dào Táiwān, kuàiyào kāishǐ shàngkè le.",
           translation: "Je viens d'arriver à Taïwan, je suis sur le point de commencer les cours.",
           content: "剛 = venir de. 快要...了 = être sur le point de.",
         },
@@ -203,7 +203,7 @@ export const unit87: CourseUnit = {
           type: "example",
           native: "只要你把功課做完，就可以出去玩，但是不要太晚回來，因為明天還要上班。",
           romanization:
-            "zhǐyào nǐ bǎ gōngkè zuò wán, jiù kěyǐ chūqù wán, dànshì búyào tài wǎn huílái, yīnwèi míngtiān hái yào shàngbān.",
+            "zhǐyào nǐ bǎ gōngkè zuò wán, jiù kěyǐ chūqù wán, dànshì bú yào tài wǎn huílái, yīnwèi míngtiān hái yào shàngbān.",
           translation:
             "Du moment que tu finis tes devoirs, tu peux sortir t'amuser, mais ne rentre pas trop tard, parce que demain il faut encore aller travailler.",
           content:
@@ -230,7 +230,7 @@ export const unit87: CourseUnit = {
       question: "我___看過這部電影，不用再看了。(J'ai déjà vu ce film, pas besoin de le revoir.)",
       correctAnswer: "已經",
       options: ["已經", "正在", "快要", "剛"],
-      optionsHint: ["yǐjīng", "zhèngzài", "kuài yào", "gāng"],
+      optionsHint: ["yǐjīng", "zhèngzài", "kuàiyào", "gāng"],
       optionsReading: ["ㄧˇ ㄐㄧㄥ", "ㄓㄥˋ ㄗㄞˋ", "ㄎㄨㄞˋ ㄧㄠˋ", "ㄍㄤ"],
       hint: "Quel mot signifie « déjà » et s'utilise avec 了 en fin de phrase ?",
       hintReading: "Quel mot signifie « déjà » et s'utilise avec 了 en fin de phrase ?",
@@ -263,13 +263,14 @@ export const unit87: CourseUnit = {
       id: "unit-87-ex3",
       type: "comprehension",
       question: "Quelle est la différence entre 我去了日本 et 我去過日本 ?",
-      correctAnswer: "了 indique une action passée précise (je suis allé au Japon [cette fois]), 過 indique une expérience (je suis déjà allé au Japon [dans ma vie])",
+      correctAnswer: "了 = une action passée précise, 過 = une expérience",
       options: [
-        "了 indique une action passée précise (je suis allé au Japon [cette fois]), 過 indique une expérience (je suis déjà allé au Japon [dans ma vie])",
+        "了 = une action passée précise, 過 = une expérience",
         "Aucune différence, les deux sont interchangeables",
         "了 est pour le futur, 過 est pour le passé",
         "了 est formel, 過 est familier",
       ],
+      hint: "Cette fois-là, ou un jour dans ma vie.",
     },
     {
       id: "unit-87-ex4",
@@ -351,13 +352,14 @@ export const unit87: CourseUnit = {
       id: "unit-87-ex8",
       type: "comprehension",
       question: "Pourquoi la phrase *請把門關 est-elle incorrecte ?",
-      correctAnswer: "Parce que le verbe après 把 doit obligatoirement avoir un complément (關上, 關了, 關起來, etc.)",
+      correctAnswer: "Parce que le verbe après 把 doit avoir un complément",
       options: [
-        "Parce que le verbe après 把 doit obligatoirement avoir un complément (關上, 關了, 關起來, etc.)",
+        "Parce que le verbe après 把 doit avoir un complément",
         "Parce que 把 ne peut pas s'utiliser avec 門",
         "Parce qu'il manque le sujet de la phrase",
         "Parce que 關 n'est pas un vrai verbe",
       ],
+      hint: "On dit 關上, 關了 ou 關起來.",
     },
     {
       id: "unit-87-ex9",
@@ -400,7 +402,7 @@ export const unit87: CourseUnit = {
         "wǒ",
         "gāng",
         "zuò wán gōngzuò",
-        "kuài yào",
+        "kuàiyào",
         "huí jiā",
         "le",
       ],

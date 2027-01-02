@@ -38,12 +38,12 @@ function checkUnitExercises() {
       }
 
       if (options.length === 0) {
-        // ExerciseRunner falls back to a free-text field, which is the right UX for a
-        // translation but meaningless for a multiple-choice question.
+        // Without options the learner types the answer: a free recall, wanted in a
+        // translation (unit 36) or a blank. One wording is right: the hint says which.
         if (exercise.type === "comprehension" || exercise.type === "listen") {
           err("exercises", `${label}: type "${exercise.type}" sans options — question à choix sans choix`);
-        } else {
-          warn("exercises", `${label}: type "${exercise.type}" sans options — réponse en saisie libre`);
+        } else if (!exercise.hint?.trim()) {
+          err("exercises", `${label}: réponse en saisie libre, sans indice sur la tournure attendue`);
         }
         continue;
       }

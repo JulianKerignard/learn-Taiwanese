@@ -68,7 +68,7 @@ export const unit77: CourseUnit = {
         {
           type: "example",
           native: "我學了三個月的中文。",
-          romanization: "wǒ xué le sān ge yuè de zhōngwén.",
+          romanization: "wǒ xué le sān ge yuè de Zhōngwén.",
           translation: "J'ai étudié le chinois pendant trois mois (c'est fini).",
           content:
             "Verbe + 了 + durée : l'action est terminée. J'ai étudié 3 mois, mais j'ai arrêté.",
@@ -116,7 +116,7 @@ export const unit77: CourseUnit = {
         {
           type: "example",
           native: "快要下雨了。",
-          romanization: "kuài yào xiàyǔ le.",
+          romanization: "kuàiyào xiàyǔ le.",
           translation: "Il va bientôt pleuvoir.",
           content:
             "快要 + verbe + 了 = sur le point de. L'action est imminente. Le 了 en fin de phrase indique le changement d'état à venir.",
@@ -174,7 +174,7 @@ export const unit77: CourseUnit = {
       {
         speaker: "Ami",
         native: "不好意思！我剛出門。快要到了！",
-        romanization: "bù hǎo yìsi! wǒ gāng chūmén. kuài yào dào le!",
+        romanization: "bù hǎo yìsi! wǒ gāng chūmén. kuàiyào dào le!",
         french: "Désolé ! Je viens de sortir de chez moi. J'arrive bientôt !",
       },
       {
@@ -250,13 +250,13 @@ export const unit77: CourseUnit = {
     },
     {
       term: "快要",
-      romanization: "kuài yào",
+      romanization: "kuàiyào",
       reading: "ㄎㄨㄞˋ ㄧㄠˋ",
       french: "sur le point de, bientôt",
       english: "about to, soon",
       example: {
         sentence: "快要下雨了。",
-        romanization: "kuài yào xiàyǔ le.",
+        romanization: "kuàiyào xiàyǔ le.",
         translation: "Il va bientôt pleuvoir.",
       },
     },
@@ -365,7 +365,7 @@ export const unit77: CourseUnit = {
       question: "我___吃飯___。(Je suis en train de manger.)",
       correctAnswer: "正在...呢",
       options: ["正在...呢", "已經...了", "快要...了", "剛...了"],
-      optionsHint: ["zhèngzài...ne", "yǐjīng...le", "kuài yào...le", "gāng...le"],
+      optionsHint: ["zhèngzài...ne", "yǐjīng...le", "kuàiyào...le", "gāng...le"],
       optionsReading: ["ㄓㄥˋ ㄗㄞˋ...˙ㄋㄜ", "ㄧˇ ㄐㄧㄥ...˙ㄌㄜ", "ㄎㄨㄞˋ ㄧㄠˋ...˙ㄌㄜ", "ㄍㄤ...˙ㄌㄜ"],
       hint: "Action en cours au moment où on parle.",
     },
@@ -405,7 +405,7 @@ export const unit77: CourseUnit = {
         "已經下雨了。",
       ],
       optionsHint: [
-        "kuài yào xiàyǔ le.",
+        "kuàiyào xiàyǔ le.",
         "gāng xiàyǔ le.",
         "zhèngzài xiàyǔ le.",
         "yǐjīng xiàyǔ le.",
@@ -423,7 +423,7 @@ export const unit77: CourseUnit = {
       question: "我___到，你不用等。(Je viens d'arriver, pas besoin d'attendre.)",
       correctAnswer: "剛",
       options: ["剛", "剛才", "快要", "已經"],
-      optionsHint: ["gāng", "gāngcái", "kuài yào", "yǐjīng"],
+      optionsHint: ["gāng", "gāngcái", "kuàiyào", "yǐjīng"],
       optionsReading: ["ㄍㄤ", "ㄍㄤ ㄘㄞˊ", "ㄎㄨㄞˋ ㄧㄠˋ", "ㄧˇ ㄐㄧㄥ"],
       hint: "Très récent, à l'instant même.",
     },
@@ -455,9 +455,9 @@ export const unit77: CourseUnit = {
       id: "unit-77-ex6",
       type: "comprehension",
       question: "Quelle est la différence entre 剛 et 剛才 ?",
-      correctAnswer: "剛 = à l'instant (très récent), 剛才 = tout à l'heure (un peu moins récent)",
+      correctAnswer: "剛 = à l'instant, 剛才 = tout à l'heure",
       options: [
-        "剛 = à l'instant (très récent), 剛才 = tout à l'heure (un peu moins récent)",
+        "剛 = à l'instant, 剛才 = tout à l'heure",
         "Aucune différence, les deux sont synonymes",
         "剛 est formel, 剛才 est familier",
         "剛才 = à l'instant, 剛 = tout à l'heure",
@@ -474,6 +474,7 @@ export const unit77: CourseUnit = {
         "ㄍㄤ formel， ㄍㄤ ㄘㄞˊ familier",
         "ㄍㄤ ㄘㄞˊ = instant, ㄍㄤ = tout a l'heure",
       ],
+      hint: "剛 est le plus récent des deux.",
     },
     {
       id: "unit-77-ex7",
@@ -500,7 +501,7 @@ export const unit77: CourseUnit = {
         "nǐ zhōngyú lái le!",
         "nǐ yǐjīng lái le!",
         "nǐ gāng lái le!",
-        "nǐ kuài yào lái le!",
+        "nǐ kuàiyào lái le!",
       ],
       optionsReading: [
         "ㄋㄧˇ ㄓㄨㄥ ㄩˊ ㄌㄞˊ ˙ㄌㄜ！",

@@ -23,7 +23,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "進來 vs 進去",
-          romanization: "jìn lái vs jìn qù",
+          romanization: "jìnlái vs jìnqù",
           translation: "entrer (vers ici) vs entrer (vers là-bas)",
           content:
             "進來 = entre ici (vers moi). 進去 = entre là-bas (loin de moi). La direction est la même (entrer), mais la perspective change.",
@@ -31,7 +31,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "出來 vs 出去",
-          romanization: "chū lái vs chū qù",
+          romanization: "chūlái vs chūqù",
           translation: "sortir (vers ici) vs sortir (vers là-bas)",
           content:
             "出來 = sors ici (vers moi). 出去 = sors (de chez moi, loin). « Sors de chez moi ! » = 出去！",
@@ -39,7 +39,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "上來 vs 上去",
-          romanization: "shàng lái vs shàng qù",
+          romanization: "shànglái vs shàngqù",
           translation: "monter (vers ici) vs monter (vers là-haut)",
           content:
             "上來 = monte ici (je suis en haut). 上去 = monte là-haut (je suis en bas).",
@@ -47,7 +47,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "下來 vs 下去",
-          romanization: "xià lái vs xià qù",
+          romanization: "xiàlái vs xiàqù",
           translation: "descendre (vers ici) vs descendre (vers en bas)",
           content:
             "下來 = descends ici (je suis en bas). 下去 = descends (je suis en haut).",
@@ -55,7 +55,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "回來 vs 回去",
-          romanization: "huí lái vs huí qù",
+          romanization: "huílái vs huíqù",
           translation: "revenir (vers ici) vs retourner (vers là-bas)",
           content:
             "回來 = revenir (vers le lieu où je suis). 回去 = retourner (vers un autre lieu). 你什麼時候回來？ (Tu reviens quand ?)",
@@ -63,7 +63,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "過來 vs 過去",
-          romanization: "guò lái vs guò qù",
+          romanization: "guòlái vs guòqù",
           translation: "venir (vers ici) vs aller (vers là-bas)",
           content:
             "過來 = viens ici (traverse vers moi). 過去 = va là-bas (traverse loin de moi). 你過來一下！ (Viens ici un instant !)",
@@ -87,7 +87,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "走進來",
-          romanization: "zǒu jìn lái",
+          romanization: "zǒu jìnlái",
           translation: "marcher pour entrer ici",
           content:
             "走 (marcher) + 進 (entrer) + 來 (vers moi). Quelqu'un marche et entre dans la pièce où je suis.",
@@ -95,7 +95,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "跑出去",
-          romanization: "pǎo chū qù",
+          romanization: "pǎo chūqù",
           translation: "courir pour sortir (loin de moi)",
           content:
             "跑 (courir) + 出 (sortir) + 去 (loin de moi). Quelqu'un court et sort de l'endroit où je suis.",
@@ -103,7 +103,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "拿上來",
-          romanization: "ná shàng lái",
+          romanization: "ná shànglái",
           translation: "prendre et monter (vers moi)",
           content:
             "拿 (prendre) + 上 (monter) + 來 (vers moi). Quelqu'un prend un objet et le monte jusqu'à moi (je suis en haut).",
@@ -111,7 +111,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "帶回去",
-          romanization: "dài huí qù",
+          romanization: "dài huíqù",
           translation: "emporter en repartant",
           content:
             "帶 (apporter) + 回 (retourner) + 去 (loin de moi). Emporter quelque chose en retournant là-bas.",
@@ -119,7 +119,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "搬進來",
-          romanization: "bān jìn lái",
+          romanization: "bān jìnlái",
           translation: "déménager pour entrer ici",
           content:
             "搬 (déménager/porter) + 進 (entrer) + 來 (vers moi). Porter quelque chose de lourd pour l'amener à l'intérieur.",
@@ -143,7 +143,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "想起來",
-          romanization: "xiǎng qǐ lái",
+          romanization: "xiǎng qǐlái",
           translation: "se souvenir soudain",
           content:
             "想 (penser) + 起來 (se lever). Image : un souvenir « se lève » dans l'esprit. 我想起來了！ (Ça y est, je me souviens !)",
@@ -151,7 +151,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "看出來",
-          romanization: "kàn chū lái",
+          romanization: "kàn chūlái",
           translation: "réaliser en regardant, deviner",
           content:
             "看 (regarder) + 出來 (sortir vers ici). Image : la vérité « sort » de ce qu'on regarde. 我看出來他不開心。 (J'ai remarqué qu'il n'est pas content.)",
@@ -159,7 +159,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "說下去",
-          romanization: "shuō xià qù",
+          romanization: "shuō xiàqù",
           translation: "continuer à parler",
           content:
             "說 (parler) + 下去 (descendre). Image : la parole « continue vers le bas », donc continue. 請你說下去。 (Continue, s'il te plaît.)",
@@ -167,7 +167,7 @@ export const unit73: CourseUnit = {
         {
           type: "example",
           native: "冷起來",
-          romanization: "lěng qǐ lái",
+          romanization: "lěng qǐlái",
           translation: "commencer à faire froid",
           content:
             "冷 (froid) + 起來 (se lever). 起來 avec un adjectif = commencer à devenir. 天氣冷起來了。 (Il commence à faire froid.)",
@@ -187,37 +187,37 @@ export const unit73: CourseUnit = {
       {
         speaker: "Ami",
         native: "這個箱子，搬上去還是搬下來？",
-        romanization: "zhège xiāngzi, bān shàng qù háishì bān xià lái?",
+        romanization: "zhège xiāngzi, bān shàngqù háishì bān xiàlái?",
         french: "Cette boîte, on la monte ou on la descend ?",
       },
       {
         speaker: "Julian",
         native: "搬上去，放在二樓的房間。",
-        romanization: "bān shàng qù, fàng zài èr lóu de fángjiān.",
+        romanization: "bān shàngqù, fàng zài èr lóu de fángjiān.",
         french: "Monte-la, pose-la dans la chambre au deuxième étage.",
       },
       {
         speaker: "Ami",
         native: "好。你的貓跑出去了！",
-        romanization: "hǎo. nǐ de māo pǎo chū qù le!",
+        romanization: "hǎo. nǐ de māo pǎo chūqù le!",
         french: "OK. Ton chat s'est enfui dehors !",
       },
       {
         speaker: "Julian",
         native: "啊！你可以把牠帶回來嗎？",
-        romanization: "a! nǐ kěyǐ bǎ tā dài huí lái ma?",
+        romanization: "a! nǐ kěyǐ bǎ tā dài huílái ma?",
         french: "Ah ! Tu peux le ramener ?",
       },
       {
         speaker: "Ami",
         native: "牠跑進去隔壁的院子了。我過去看看。",
-        romanization: "tā pǎo jìn qù gébì de yuànzi le. wǒ guò qù kànkan.",
+        romanization: "tā pǎo jìnqù gébì de yuànzi le. wǒ guòqù kànkan.",
         french: "Il a couru dans le jardin du voisin. J'y vais voir.",
       },
       {
         speaker: "Julian",
         native: "我想起來了，牠喜歡那邊的花園！",
-        romanization: "wǒ xiǎng qǐ lái le, tā xǐhuān nàbiān de huāyuán!",
+        romanization: "wǒ xiǎng qǐlái le, tā xǐhuān nàbiān de huāyuán!",
         french: "Ah oui, je me souviens, il aime le jardin là-bas !",
       },
     ],
@@ -233,145 +233,145 @@ export const unit73: CourseUnit = {
   vocabulary: [
     {
       term: "進來",
-      romanization: "jìn lái",
+      romanization: "jìnlái",
       reading: "ㄐㄧㄣˋ ㄌㄞˊ",
       french: "entrer (vers ici)",
       english: "to come in",
       example: {
         sentence: "請進來！",
-        romanization: "qǐng jìn lái!",
+        romanization: "qǐng jìnlái!",
         translation: "Entrez, s'il vous plaît !",
       },
     },
     {
       term: "出去",
-      romanization: "chū qù",
+      romanization: "chūqù",
       reading: "ㄔㄨ ㄑㄩˋ",
       french: "sortir (loin d'ici)",
       english: "to go out",
       example: {
         sentence: "我想出去走走。",
-        romanization: "wǒ xiǎng chū qù zǒuzou.",
+        romanization: "wǒ xiǎng chūqù zǒuzou.",
         translation: "Je voudrais sortir me promener.",
       },
     },
     {
       term: "上來",
-      romanization: "shàng lái",
+      romanization: "shànglái",
       reading: "ㄕㄤˋ ㄌㄞˊ",
       french: "monter (vers ici)",
       english: "to come up",
       example: {
         sentence: "你上來吧！",
-        romanization: "nǐ shàng lái ba!",
+        romanization: "nǐ shànglái ba!",
         translation: "Monte !",
       },
     },
     {
       term: "下去",
-      romanization: "xià qù",
+      romanization: "xiàqù",
       reading: "ㄒㄧㄚˋ ㄑㄩˋ",
       french: "descendre (loin d'ici), continuer",
       english: "to go down / to continue",
       example: {
         sentence: "請說下去。",
-        romanization: "qǐng shuō xià qù.",
+        romanization: "qǐng shuō xiàqù.",
         translation: "Continue, s'il te plaît.",
       },
     },
     {
       term: "回來",
-      romanization: "huí lái",
+      romanization: "huílái",
       reading: "ㄏㄨㄟˊ ㄌㄞˊ",
       french: "revenir (vers ici)",
       english: "to come back",
       example: {
         sentence: "你什麼時候回來？",
-        romanization: "nǐ shénme shíhòu huí lái?",
+        romanization: "nǐ shénme shíhòu huílái?",
         translation: "Tu reviens quand ?",
       },
     },
     {
       term: "過去",
-      romanization: "guò qù",
+      romanization: "guòqù",
       reading: "ㄍㄨㄛˋ ㄑㄩˋ",
       french: "aller (vers là-bas), le passé",
       english: "to go over / the past",
       example: {
         sentence: "我過去看看。",
-        romanization: "wǒ guò qù kànkan.",
+        romanization: "wǒ guòqù kànkan.",
         translation: "Je vais aller voir.",
       },
     },
     {
       term: "起來",
-      romanization: "qǐ lái",
+      romanization: "qǐlái",
       reading: "ㄑㄧˇ ㄌㄞˊ",
       french: "se lever, commencer à",
       english: "to get up / to start (doing)",
       example: {
         sentence: "他笑起來了。",
-        romanization: "tā xiào qǐ lái le.",
+        romanization: "tā xiào qǐlái le.",
         translation: "Il s'est mis à rire.",
       },
     },
     {
       term: "下來",
-      romanization: "xià lái",
+      romanization: "xiàlái",
       reading: "ㄒㄧㄚˋ ㄌㄞˊ",
       french: "descendre (vers ici)",
       english: "to come down",
       example: {
         sentence: "你可以下來嗎？",
-        romanization: "nǐ kěyǐ xià lái ma?",
+        romanization: "nǐ kěyǐ xiàlái ma?",
         translation: "Tu peux descendre ?",
       },
     },
     {
       term: "過來",
-      romanization: "guò lái",
+      romanization: "guòlái",
       reading: "ㄍㄨㄛˋ ㄌㄞˊ",
       french: "venir (vers ici)",
       english: "to come over",
       example: {
         sentence: "你過來一下！",
-        romanization: "nǐ guò lái yíxià!",
+        romanization: "nǐ guòlái yíxià!",
         translation: "Viens ici un instant !",
       },
     },
     {
       term: "回去",
-      romanization: "huí qù",
+      romanization: "huíqù",
       reading: "ㄏㄨㄟˊ ㄑㄩˋ",
       french: "retourner (loin d'ici)",
       english: "to go back",
       example: {
         sentence: "我要回去了。",
-        romanization: "wǒ yào huí qù le.",
+        romanization: "wǒ yào huíqù le.",
         translation: "Je dois rentrer.",
       },
     },
     {
       term: "出來",
-      romanization: "chū lái",
+      romanization: "chūlái",
       reading: "ㄔㄨ ㄌㄞˊ",
       french: "sortir (vers ici), apparaître",
       english: "to come out",
       example: {
         sentence: "太陽出來了！",
-        romanization: "tàiyáng chū lái le!",
+        romanization: "tàiyáng chūlái le!",
         translation: "Le soleil est sorti !",
       },
     },
     {
       term: "進去",
-      romanization: "jìn qù",
+      romanization: "jìnqù",
       reading: "ㄐㄧㄣˋ ㄑㄩˋ",
       french: "entrer (loin d'ici)",
       english: "to go in",
       example: {
         sentence: "他走進去了。",
-        romanization: "tā zǒu jìn qù le.",
+        romanization: "tā zǒu jìnqù le.",
         translation: "Il est entré (à l'intérieur).",
       },
     },
@@ -384,7 +384,7 @@ export const unit73: CourseUnit = {
       question: "請___！(Entrez, s'il vous plaît ! Je suis à l'intérieur.)",
       correctAnswer: "進來",
       options: ["進來", "進去", "出來", "出去"],
-      optionsHint: ["jìn lái", "jìn qù", "chū lái", "chū qù"],
+      optionsHint: ["jìnlái", "jìnqù", "chūlái", "chūqù"],
       optionsReading: ["ㄐㄧㄣˋ ㄌㄞˊ", "ㄐㄧㄣˋ ㄑㄩˋ", "ㄔㄨ ㄌㄞˊ", "ㄔㄨ ㄑㄩˋ"],
       hint: "Le locuteur est à l'intérieur, donc le mouvement va vers lui.",
     },
@@ -400,10 +400,10 @@ export const unit73: CourseUnit = {
         "下去 : descendre vers là-bas",
       ],
       optionsHint: [
-        "shàng lái : monter vers moi",
-        "shàng qù : monter vers là-haut",
-        "xià lái : descendre vers moi",
-        "xià qù : descendre vers là-bas",
+        "shànglái : monter vers moi",
+        "shàngqù : monter vers là-haut",
+        "xiàlái : descendre vers moi",
+        "xiàqù : descendre vers là-bas",
       ],
       optionsReading: [
         "ㄕㄤˋ ㄌㄞˊ： monter vers moi",
@@ -419,10 +419,10 @@ export const unit73: CourseUnit = {
       correctAnswer: "貓跑出去了。",
       options: ["貓跑出去了。", "貓跑出來了。", "貓跑進去了。", "貓出去跑了。"],
       optionsHint: [
-        "māo pǎo chū qù le.",
-        "māo pǎo chū lái le.",
-        "māo pǎo jìn qù le.",
-        "māo chū qù pǎo le.",
+        "māo pǎo chūqù le.",
+        "māo pǎo chūlái le.",
+        "māo pǎo jìnqù le.",
+        "māo chūqù pǎo le.",
       ],
       optionsReading: [
         "ㄇㄠ ㄆㄠˇ ㄔㄨ ㄑㄩˋ ˙ㄌㄜ。",
@@ -437,7 +437,7 @@ export const unit73: CourseUnit = {
       question: "我想___了，他叫王先生！(Ça y est, je me souviens !)",
       correctAnswer: "起來",
       options: ["起來", "出來", "下去", "回來"],
-      optionsHint: ["qǐ lái", "chū lái", "xià qù", "huí lái"],
+      optionsHint: ["qǐlái", "chūlái", "xiàqù", "huílái"],
       optionsReading: ["ㄑㄧˇ ㄌㄞˊ", "ㄔㄨ ㄌㄞˊ", "ㄒㄧㄚˋ ㄑㄩˋ", "ㄏㄨㄟˊ ㄌㄞˊ"],
       hint: "想 + ? = se souvenir soudain (sens figuré).",
     },
@@ -453,10 +453,10 @@ export const unit73: CourseUnit = {
         "你什麼時候出去？",
       ],
       optionsHint: [
-        "nǐ shénme shíhòu huí lái?",
-        "nǐ shénme shíhòu huí qù?",
-        "nǐ shénme shíhòu guò lái?",
-        "nǐ shénme shíhòu chū qù?",
+        "nǐ shénme shíhòu huílái?",
+        "nǐ shénme shíhòu huíqù?",
+        "nǐ shénme shíhòu guòlái?",
+        "nǐ shénme shíhòu chūqù?",
       ],
       optionsReading: [
         "ㄋㄧˇ ㄕㄣˊ ˙ㄇㄜ ㄕˊ ㄏㄡˋ ㄏㄨㄟˊ ㄌㄞˊ？",
@@ -469,18 +469,18 @@ export const unit73: CourseUnit = {
       id: "unit-73-ex6",
       type: "comprehension",
       question: "Que signifie 說下去 ?",
-      correctAnswer: "Continuer à parler (sens figuré de 下去)",
+      correctAnswer: "Continuer à parler",
       options: [
-        "Continuer à parler (sens figuré de 下去)",
+        "Continuer à parler",
         "Parler en descendant",
         "Arrêter de parler",
         "Parler plus bas",
       ],
       optionsHint: [
-        "shuō xià qù : continuer",
-        "shuō xià qù : descendre",
-        "shuō xià qù : arrêter",
-        "shuō xià qù : plus bas",
+        "shuō xiàqù : continuer",
+        "shuō xiàqù : descendre",
+        "shuō xiàqù : arrêter",
+        "shuō xiàqù : plus bas",
       ],
       optionsReading: [
         "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : continuer",
@@ -488,6 +488,7 @@ export const unit73: CourseUnit = {
         "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : arrêter",
         "ㄕㄨㄛ ㄒㄧㄚˋ ㄑㄩˋ : plus bas",
       ],
+      hint: "C'est un sens figuré de 下去.",
     },
     {
       id: "unit-73-ex7",
@@ -511,10 +512,10 @@ export const unit73: CourseUnit = {
         "天氣冷回來了。",
       ],
       optionsHint: [
-        "tiānqì lěng qǐ lái le.",
-        "tiānqì lěng xià qù le.",
-        "tiānqì lěng chū lái le.",
-        "tiānqì lěng huí lái le.",
+        "tiānqì lěng qǐlái le.",
+        "tiānqì lěng xiàqù le.",
+        "tiānqì lěng chūlái le.",
+        "tiānqì lěng huílái le.",
       ],
       optionsReading: [
         "ㄊㄧㄢ ㄑㄧˋ ㄌㄥˇ ㄑㄧˇ ㄌㄞˊ ˙ㄌㄜ。",

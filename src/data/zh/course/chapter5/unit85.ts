@@ -24,7 +24,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "阿明，這個週末你有空嗎？我想請你吃飯，上次你幫了我很多忙，我想謝謝你。你想吃什麼？日本料理還是火鍋？",
           romanization:
-            "āmíng, zhè ge zhōumò nǐ yǒu kòng ma? wǒ xiǎng qǐng nǐ chī fàn, shàng cì nǐ bāng le wǒ hěn duō máng, wǒ xiǎng xièxiè nǐ. nǐ xiǎng chī shénme? rìběn liàolǐ háishì huǒguō?",
+            "āmíng, zhè ge zhōumò nǐ yǒu kòng ma? wǒ xiǎng qǐng nǐ chī fàn, shàng cì nǐ bāng le wǒ hěn duō máng, wǒ xiǎng xièxiè nǐ. nǐ xiǎng chī shénme? Rìběn liàolǐ háishì huǒguō?",
           translation:
             "Aming, tu es libre ce week-end ? Je voudrais t'inviter à manger, la dernière fois tu m'as beaucoup aidé, je veux te remercier. Tu veux manger quoi ? Japonais ou hot pot ?",
           content:
@@ -105,7 +105,7 @@ export const unit85: CourseUnit = {
           type: "example",
           native: "我要一杯大杯的珍珠奶茶，半糖少冰。請問可以加椰果嗎？要多少錢？好的，用悠遊卡可以嗎？謝謝！",
           romanization:
-            "wǒ yào yì bēi dà bēi de zhēnzhū nǎichá, bàn táng shǎo bīng. qǐngwèn kěyǐ jiā yéguǒ ma? yào duōshǎo qián? hǎo de, yòng yōuyóu kǎ kěyǐ ma? xièxiè!",
+            "wǒ yào yì bēi dà bēi de zhēnzhū nǎichá, bàn táng shǎo bīng. qǐngwèn kěyǐ jiā yéguǒ ma? yào duōshǎo qián? hǎo de, yòng Yōuyóukǎ kěyǐ ma? xièxiè!",
           translation:
             "Je voudrais un grand bubble tea, mi-sucré avec peu de glace. Est-ce qu'on peut ajouter du nata de coco ? Combien ça fait ? D'accord, je peux payer avec la carte EasyCard ? Merci !",
           content:

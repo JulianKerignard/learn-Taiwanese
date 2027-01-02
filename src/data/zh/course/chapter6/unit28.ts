@@ -336,7 +336,7 @@ export const unit28: CourseUnit = {
       english: "Sentence (measure word)",
       example: {
         sentence: "請說一句中文。",
-        romanization: "qǐng shuō yí jù zhōngwén.",
+        romanization: "qǐng shuō yí jù Zhōngwén.",
         translation: "Dis une phrase en chinois, s'il te plaît.",
       },
     },
@@ -438,13 +438,14 @@ export const unit28: CourseUnit = {
       type: "comprehension",
       question:
         "Quel classificateur utiliser si tu ne connais pas le bon ?",
-      correctAnswer: "個 : le classificateur universel",
+      correctAnswer: "個",
       options: [
-        "個 : le classificateur universel",
-        "件 : pour les affaires",
-        "次 : pour les fois",
-        "位 : pour les personnes",
+        "個",
+        "件",
+        "次",
+        "位",
       ],
+      hint: "C'est le classificateur universel.",
     },
     {
       id: "unit-28-ex6",

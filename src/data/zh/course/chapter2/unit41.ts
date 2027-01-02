@@ -197,7 +197,7 @@ export const unit41: CourseUnit = {
         {
           type: "text",
           content:
-            "**Remercier.** 謝謝 (xiè xiè) est universel. Pour « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
+            "**Remercier.** 謝謝 (xièxiè) est universel. Pour « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). Chez les jeunes, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant. Quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien ») ou 不會 (bú huì, version très taïwanaise et décontractée).",
         },
         {
           type: "example",
@@ -282,7 +282,7 @@ export const unit41: CourseUnit = {
         {
           type: "example",
           native: "你會說英文嗎？",
-          romanization: "nǐ huì shuō yīngwén ma?",
+          romanization: "nǐ huì shuō Yīngwén ma?",
           translation: "Tu parles anglais ?",
           content:
             "Ta question de secours. À Taipei, beaucoup de jeunes parlent anglais. En dehors de Taipei, c'est plus rare. 會 = savoir faire, 說 = parler, 英文 = anglais.",
@@ -314,7 +314,7 @@ export const unit41: CourseUnit = {
         {
           type: "example",
           native: "我的中文不好",
-          romanization: "wǒ de zhōngwén bù hǎo",
+          romanization: "wǒ de Zhōngwén bù hǎo",
           translation: "Mon chinois n'est pas bon",
           content:
             "Phrase d'excuse préventive. Dis-la au début d'une conversation et les gens s'adapteront : ils parleront plus lentement, utiliseront des mots simples, ou passeront en anglais. C'est aussi un signe d'humilité que les Taïwanais apprécient.",
@@ -528,7 +528,7 @@ export const unit41: CourseUnit = {
       english: "What should we do?",
       example: {
         sentence: "下雨了，怎麼辦？",
-        romanization: "xià yǔ le, zěnme bàn?",
+        romanization: "xiàyǔ le, zěnme bàn?",
         translation: "Il pleut, on fait comment ?",
       },
     },
@@ -657,13 +657,14 @@ export const unit41: CourseUnit = {
       question:
         "Quelle est la différence entre 我知道 et 我知道了 ?",
       correctAnswer:
-        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) : le 了 marque le changement",
+        "我知道 = je sais déjà, 我知道了 = j'ai compris maintenant",
       options: [
-        "我知道 = je sais (déjà), 我知道了 = j'ai compris (maintenant) : le 了 marque le changement",
+        "我知道 = je sais déjà, 我知道了 = j'ai compris maintenant",
         "Ils sont identiques et interchangeables",
         "我知道了 est plus familier",
         "我知道 est pour le passé, 我知道了 pour le futur",
       ],
+      hint: "Le 了 marque le changement.",
     },
     {
       id: "unit-41-ex4",
@@ -714,13 +715,14 @@ export const unit41: CourseUnit = {
       id: "unit-41-ex8",
       type: "comprehension",
       question: "Tu entends 歡迎光臨 en entrant dans un magasin. Que dois-tu répondre ?",
-      correctAnswer: "Rien : c'est un rituel automatique, pas une question",
+      correctAnswer: "Rien",
       options: [
-        "Rien : c'est un rituel automatique, pas une question",
+        "Rien",
         "謝謝",
         "你好",
         "好的",
       ],
+      hint: "C'est un rituel automatique, pas une question.",
     },
     {
       id: "unit-41-ex9",

@@ -181,7 +181,7 @@ export const unit15: CourseUnit = {
         {
           type: "example",
           native: "我是法國人",
-          romanization: "wǒ shì Fǎguórén",
+          romanization: "wǒ shì Fǎguó rén",
           translation: "Je suis français",
           content:
             "是 = état permanent. On ne dit jamais *我是了法國人. 是 et 了 sont incompatibles.",
@@ -514,13 +514,14 @@ export const unit15: CourseUnit = {
       question:
         "Pourquoi la phrase « 你吃了飯再去 » utilise 了 alors qu'il s'agit du futur ?",
       correctAnswer:
-        "Parce que 了 marque l'accomplissement, pas le passé : l'action de manger est projetée comme terminée avant l'action suivante",
+        "Parce que 了 marque l'accomplissement, pas le passé",
       options: [
-        "Parce que 了 marque l'accomplissement, pas le passé : l'action de manger est projetée comme terminée avant l'action suivante",
+        "Parce que 了 marque l'accomplissement, pas le passé",
         "C'est une erreur de grammaire, il ne faut pas de 了",
         "Parce que 了 peut aussi marquer le futur",
         "Parce que la phrase parle en fait du passé",
       ],
+      hint: "Ici, l'action de manger sera terminée avant la suivante.",
     },
     {
       id: "unit-15-ex3",
@@ -636,25 +637,27 @@ export const unit15: CourseUnit = {
       id: "unit-15-ex13",
       type: "comprehension",
       question: "La phrase « 我每天吃了早餐 » est-elle correcte ?",
-      correctAnswer: "Non : 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
+      correctAnswer: "Non : pas de 了 pour une habitude",
       options: [
-        "Non : 每天 indique une habitude, donc pas de 了. Correct : 我每天吃早餐",
+        "Non : pas de 了 pour une habitude",
         "Oui, la phrase est correcte",
         "Non : il faut utiliser 過 au lieu de 了",
         "Non : il faut mettre 了 avant le verbe",
       ],
+      hint: "Regarde 每天. On dit 我每天吃早餐.",
     },
     {
       id: "unit-15-ex14",
       type: "comprehension",
       question: "La phrase « 她喜歡了台灣 » est-elle correcte pour dire « elle aime Taïwan » ?",
-      correctAnswer: "Non : 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
+      correctAnswer: "Non : 喜歡 est un verbe d'état",
       options: [
-        "Non : 喜歡 est un verbe d'état, pas de 了 sauf changement de situation",
+        "Non : 喜歡 est un verbe d'état",
         "Oui, c'est parfaitement correct",
         "Non : il faut dire 她是喜歡台灣",
         "Non : il faut utiliser 過",
       ],
+      hint: "Un verbe d'état ne prend 了 que pour un changement de situation.",
     },
     {
       id: "unit-15-ex15",

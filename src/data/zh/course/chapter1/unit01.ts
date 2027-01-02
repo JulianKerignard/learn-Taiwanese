@@ -126,7 +126,7 @@ export const unit01: CourseUnit = {
           type: "example",
           content: "Le radical de l'eau 水/氵 dans différents caractères",
           native: "河 海 湖 洗 游 泳 淚 漢",
-          romanization: "hé hǎi hú xǐ yóu yǒng lèi hàn",
+          romanization: "hé hǎi hú xǐ yóuyǒng lèi hàn",
           translation:
             "rivière, mer, lac, laver, nager, nager, larmes, Han (chinois). Tous contiennent le radical de l'eau",
         },
@@ -281,7 +281,7 @@ export const unit01: CourseUnit = {
       {
         speaker: "B",
         native: "歡迎來台灣！台灣好玩嗎？",
-        romanization: "huānyíng lái Táiwān! Táiwān hǎo wán ma?",
+        romanization: "huānyíng lái Táiwān! Táiwān hǎowán ma?",
         french: "Bienvenue à Taïwan ! Taïwan c'est sympa ?",
       },
       {

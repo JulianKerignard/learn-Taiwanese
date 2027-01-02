@@ -240,7 +240,7 @@ export const unit55: CourseUnit = {
       {
         speaker: "醫生",
         native: "你應該多休息，多喝水，這幾天不要吃太油的東西。吃完藥如果還沒好，再來看。",
-        romanization: "nǐ yīnggāi duō xiūxí, duō hē shuǐ, zhè jǐ tiān búyào chī tài yóu de dōngxī. chī wán yào rúguǒ hái méi hǎo, zài lái kàn.",
+        romanization: "nǐ yīnggāi duō xiūxí, duō hē shuǐ, zhè jǐ tiān bú yào chī tài yóu de dōngxī. chī wán yào rúguǒ hái méi hǎo, zài lái kàn.",
         french: "Vous devriez vous reposer davantage, boire beaucoup d'eau, et ne pas manger trop gras ces jours-ci. Si après les médicaments ça ne va pas mieux, revenez.",
         note: "應該 + conseils multiples. 如果...再... = si... alors...",
       },

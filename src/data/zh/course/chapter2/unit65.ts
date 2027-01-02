@@ -132,7 +132,7 @@ export const unit65: CourseUnit = {
         {
           type: "example",
           native: "台北市大安區忠孝東路三段100巷5弄12號3樓",
-          romanization: "táiběi shì dà'ān qū zhōngxiào dōng lù sān duàn yī bǎi xiàng wǔ nòng shí'èr hào sān lóu",
+          romanization: "Táiběi shì dà'ān qū zhōngxiào dōng lù sān duàn yī bǎi xiàng wǔ nòng shí'èr hào sān lóu",
           translation: "Taipei, district Da'an, route Zhongxiao Est, section 3, ruelle 100, sous-ruelle 5, n°12, 3e étage",
           content:
             "Voici une adresse typique. 路 (lù) = route/avenue principale. 街 (jiē) = rue (plus petite qu'une 路). 巷 (xiàng) = ruelle qui part d'une route. 弄 (nòng) = sous-ruelle encore plus petite. 號 (hào) = numéro de bâtiment. 樓 (lóu) = étage. Les grandes routes sont divisées en 段 (duàn, sections) numérotées.",
@@ -474,13 +474,14 @@ export const unit65: CourseUnit = {
       type: "comprehension",
       question: "Dans le système d'adresses taïwanais, que désigne 巷 (xiàng) ?",
       correctAnswer:
-        "Une ruelle qui part d'une route principale et qui figure dans les adresses",
+        "Une ruelle qui part d'une route principale",
       options: [
-        "Une ruelle qui part d'une route principale et qui figure dans les adresses",
+        "Une ruelle qui part d'une route principale",
         "Un grand boulevard avec plusieurs voies",
         "Un numéro d'étage dans un immeuble",
         "Le nom du quartier ou du district",
       ],
+      hint: "Elle figure dans les adresses.",
     },
     {
       id: "unit-65-ex6",

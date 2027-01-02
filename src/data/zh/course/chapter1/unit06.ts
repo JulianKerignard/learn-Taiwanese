@@ -476,7 +476,7 @@ export const unit06: CourseUnit = {
       english: "Time (occurrence)",
       example: {
         sentence: "這是我第一次來台灣。",
-        romanization: "zhè shì wǒ dì yī cì lái táiwān.",
+        romanization: "zhè shì wǒ dì yī cì lái Táiwān.",
         translation: "C'est la première fois que je viens à Taïwan.",
       },
     },
@@ -602,26 +602,28 @@ export const unit06: CourseUnit = {
       question:
         "Pourquoi utilise-t-on 條 pour un pantalon et un poisson ?",
       correctAnswer:
-        "Parce que les deux ont une forme allongée : 條 est pour les choses longues et fines",
+        "Parce que les deux ont une forme allongée",
       options: [
-        "Parce que les deux ont une forme allongée : 條 est pour les choses longues et fines",
+        "Parce que les deux ont une forme allongée",
         "Parce qu'ils sont de la même couleur",
         "C'est une règle arbitraire sans logique",
         "Parce qu'on les achète au même endroit",
       ],
+      hint: "條 compte les choses longues et fines.",
     },
     {
       id: "unit-06-ex6",
       type: "comprehension",
       question: "Quelle est la différence entre 個 et 位 pour les personnes ?",
       correctAnswer:
-        "個 est général, 位 est poli (pour des clients, des professeurs, etc.)",
+        "個 est général, 位 est poli",
       options: [
-        "個 est général, 位 est poli (pour des clients, des professeurs, etc.)",
+        "個 est général, 位 est poli",
         "個 est pour les femmes, 位 pour les hommes",
         "Ils sont interchangeables",
         "個 est pour les enfants, 位 pour les adultes",
       ],
+      hint: "On dit 位 pour des clients, des professeurs, des invités.",
     },
     {
       id: "unit-06-ex7",

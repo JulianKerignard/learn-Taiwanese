@@ -161,7 +161,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "我先用悠遊卡進站。",
-        romanization: "Wǒ xiān yòng yōuyóukǎ jìn zhàn.",
+        romanization: "Wǒ xiān yòng Yōuyóukǎ jìn zhàn.",
         french: "J'ai d'abord utilisé la carte EasyCard pour entrer dans la station.",
       },
       {
@@ -192,7 +192,7 @@ export const gradedTexts: GradedText[] = [
       { term: "上班", romanization: "shàngbān", reading: "ㄕㄤˋ ㄅㄢ", french: "aller au travail", isNew: true },
       { term: "先", romanization: "xiān", reading: "ㄒㄧㄢ", french: "d'abord", isNew: true },
       { term: "用", romanization: "yòng", reading: "ㄩㄥˋ", french: "utiliser", isNew: false },
-      { term: "悠遊卡", romanization: "yōuyóukǎ", reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ", french: "carte EasyCard", isNew: true },
+      { term: "悠遊卡", romanization: "Yōuyóukǎ", reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ", french: "carte EasyCard", isNew: true },
       { term: "進站", romanization: "jìn zhàn", reading: "ㄐㄧㄣˋ ㄓㄢˋ", french: "entrer dans la station", isNew: true },
       { term: "快", romanization: "kuài", reading: "ㄎㄨㄞˋ", french: "rapide", isNew: false },
       { term: "方便", romanization: "fāngbiàn", reading: "ㄈㄤ ㄅㄧㄢˋ", french: "pratique", isNew: true },
@@ -202,7 +202,7 @@ export const gradedTexts: GradedText[] = [
       { term: "座位", romanization: "zuòwèi", reading: "ㄗㄨㄛˋ ㄨㄟˋ", french: "place assise", isNew: true },
     ],
     culturalNote:
-      "La 悠遊卡 (yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taïwan. Elle sert aussi pour payer dans les supérettes (便利商店), les restaurants et même les taxis.",
+      "La 悠遊卡 (Yōuyóukǎ, EasyCard) est la carte de transport rechargeable de Taïwan. Elle sert aussi pour payer dans les supérettes (便利商店), les restaurants et même les taxis.",
   },
 
   // ──────────────── Niveau 3 ────────────────
@@ -220,7 +220,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "北部常常下雨，特別是冬天的時候。",
-        romanization: "Běibù chángcháng xià yǔ, tèbié shì dōngtiān de shíhòu.",
+        romanization: "Běibù chángcháng xiàyǔ, tèbié shì dōngtiān de shíhòu.",
         french: "Il pleut souvent dans le nord, surtout en hiver.",
       },
       {
@@ -250,7 +250,7 @@ export const gradedTexts: GradedText[] = [
       { term: "變化", romanization: "biànhuà", reading: "ㄅㄧㄢˋ ㄏㄨㄚˋ", french: "changement", isNew: true },
       { term: "北部", romanization: "běibù", reading: "ㄅㄟˇ ㄅㄨˋ", french: "le nord", isNew: true },
       { term: "常常", romanization: "chángcháng", reading: "ㄔㄤˊ ㄔㄤˊ", french: "souvent", isNew: false },
-      { term: "下雨", romanization: "xià yǔ", reading: "ㄒㄧㄚˋ ㄩˇ", french: "pleuvoir", isNew: true },
+      { term: "下雨", romanization: "xiàyǔ", reading: "ㄒㄧㄚˋ ㄩˇ", french: "pleuvoir", isNew: true },
       { term: "特別", romanization: "tèbié", reading: "ㄊㄜˋ ㄅㄧㄝˊ", french: "particulièrement", isNew: true },
       { term: "冬天", romanization: "dōngtiān", reading: "ㄉㄨㄥ ㄊㄧㄢ", french: "hiver", isNew: false },
       { term: "南部", romanization: "nánbù", reading: "ㄋㄢˊ ㄅㄨˋ", french: "le sud", isNew: true },
@@ -369,7 +369,7 @@ export const gradedTexts: GradedText[] = [
       },
       {
         native: "我用悠遊卡付錢。",
-        romanization: "Wǒ yòng yōuyóukǎ fù qián.",
+        romanization: "Wǒ yòng Yōuyóukǎ fùqián.",
         french: "Je paie avec la carte EasyCard.",
       },
       {
@@ -385,7 +385,7 @@ export const gradedTexts: GradedText[] = [
       { term: "飯糰", romanization: "fàntuán", reading: "ㄈㄢˋ ㄊㄨㄢˊ", french: "onigiri, boulette de riz", isNew: true },
       { term: "咖啡", romanization: "kāfēi", reading: "ㄎㄚ ㄈㄟ", french: "café", isNew: true },
       { term: "塊", romanization: "kuài", reading: "ㄎㄨㄞˋ", french: "dollar (Taïwan)", isNew: true },
-      { term: "付錢", romanization: "fù qián", reading: "ㄈㄨˋ ㄑㄧㄢˊ", french: "payer", isNew: true },
+      { term: "付錢", romanization: "fùqián", reading: "ㄈㄨˋ ㄑㄧㄢˊ", french: "payer", isNew: true },
       { term: "什麼", romanization: "shénme", reading: "ㄕㄣˊ ˙ㄇㄜ", french: "quoi, que", isNew: true },
     ],
     culturalNote:

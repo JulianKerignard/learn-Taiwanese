@@ -1,7 +1,10 @@
 // The words: complete, listed once per document, and read the same way everywhere.
+//
+// In pinyin a word is written in one piece (xièxiè, yóuyǒng, jìnlái), a name or a
+// language with a capital (Zhōngwén, Yōuyóukǎ), 不 apart from its verb (bú yào).
 
 import { allUnits, documents, lessons } from "../corpus.mjs";
-import { err, warn } from "./report.mjs";
+import { err } from "./report.mjs";
 
 /** Fields no vocabulary entry may omit, wherever it lives. */
 function checkVocabularyItem(check, label, item) {
@@ -44,7 +47,7 @@ export function checkVocabulary() {
   for (const [field, name] of [["romanization", "pinyin"], ["reading", "zhuyin"]]) {
     for (const [term, sources] of annotations[field]) {
       if (sources.size === 1) continue;
-      warn("annotations", `${term} : ${name} divergent — ${[...sources].map(([value, source]) => `${value} (${source})`).join(" vs ")}`);
+      err("annotations", `${term} : ${name} divergent — ${[...sources].map(([value, source]) => `${value} (${source})`).join(" vs ")}`);
     }
   }
 

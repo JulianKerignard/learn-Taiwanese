@@ -45,7 +45,7 @@ export const unit03: CourseUnit = {
         {
           type: "example",
           native: "中國 / 星期 / 生活",
-          romanization: "zhōngguó / xīngqí / shēnghuó",
+          romanization: "Zhōngguó / xīngqí / shēnghuó",
           translation: "Chine, semaine, vie",
           content: "Ton 1+2 : haut plat puis montée.",
         },
@@ -81,7 +81,7 @@ export const unit03: CourseUnit = {
         {
           type: "example",
           native: "台灣 / 明天 / 國家",
-          romanization: "táiwān / míngtiān / guójiā",
+          romanization: "Táiwān / míngtiān / guójiā",
           translation: "Taïwan, demain, pays",
           content: "Ton 2+1 : montée puis haut plat.",
         },
@@ -141,7 +141,7 @@ export const unit03: CourseUnit = {
         {
           type: "example",
           native: "法國 / 旅行 / 語言",
-          romanization: "fǎguó / lǚxíng / yǔyán",
+          romanization: "Fǎguó / lǚxíng / yǔyán",
           translation: "France, voyage, langue",
           content: "Ton 3+2 : demi-troisième ton puis montée.",
         },
@@ -202,7 +202,7 @@ export const unit03: CourseUnit = {
         {
           type: "example",
           native: "日本 / 下雨 / 漢語",
-          romanization: "rìběn / xiàyǔ / hànyǔ",
+          romanization: "Rìběn / xiàyǔ / Hànyǔ",
           translation: "Japon, pleuvoir, langue chinoise",
           content: "Ton 4+3 : chute puis descente-remontée.",
         },
@@ -281,7 +281,7 @@ export const unit03: CourseUnit = {
         {
           type: "example",
           native: "不是 / 不要 / 不對",
-          romanization: "búshì / búyào / búduì",
+          romanization: "bú shì / bú yào / búduì",
           translation: "ne pas être, ne pas vouloir, incorrect",
           content:
             "不 + ton 4 → 不 se prononce au ton 2. Ces trois mots sont parmi les plus fréquents du mandarin.",
@@ -455,7 +455,7 @@ export const unit03: CourseUnit = {
       {
         speaker: "Toi",
         native: "不是不是！湯！喝的湯！",
-        romanization: "búshì búshì! tāng! hē de tāng!",
+        romanization: "bú shì bú shì! tāng! hē de tāng!",
         french: "Non non ! De la soupe ! De la soupe à boire !",
       },
       {
@@ -490,13 +490,13 @@ export const unit03: CourseUnit = {
     },
     {
       term: "中文",
-      romanization: "zhōngwén",
+      romanization: "Zhōngwén",
       reading: "ㄓㄨㄥ ㄨㄣˊ",
       french: "Chinois (langue)",
       english: "Chinese (language)",
       example: {
         sentence: "我在學中文。",
-        romanization: "wǒ zài xué zhōngwén.",
+        romanization: "wǒ zài xué Zhōngwén.",
         translation: "J'apprends le chinois.",
       },
     },
@@ -550,13 +550,13 @@ export const unit03: CourseUnit = {
     },
     {
       term: "不要",
-      romanization: "búyào",
+      romanization: "bú yào",
       reading: "ㄅㄨˊ ㄧㄠˋ",
       french: "Ne pas vouloir",
       english: "Don't want",
       example: {
         sentence: "不要太辣。",
-        romanization: "búyào tài là.",
+        romanization: "bú yào tài là.",
         translation: "Pas trop pimenté.",
       },
     },
@@ -580,7 +580,7 @@ export const unit03: CourseUnit = {
       english: "Beautiful, pretty",
       example: {
         sentence: "台北很漂亮。",
-        romanization: "táiběi hěn piàoliang.",
+        romanization: "Táiběi hěn piàoliang.",
         translation: "Taipei est très joli.",
       },
     },
@@ -592,7 +592,7 @@ export const unit03: CourseUnit = {
       english: "To like",
       example: {
         sentence: "我喜歡台灣的食物。",
-        romanization: "wǒ xǐhuān táiwān de shíwù.",
+        romanization: "wǒ xǐhuān Táiwān de shíwù.",
         translation: "J'aime la nourriture de Taïwan.",
       },
     },
@@ -629,9 +629,9 @@ export const unit03: CourseUnit = {
       question:
         "Pourquoi deux tons 3 consécutifs déclenchent un sandhi tonal ?",
       correctAnswer:
-        "Deux baisses de voix consécutives sont physiquement difficiles, le premier ton 3 devient ton 2",
+        "Deux baisses de suite sont difficiles à dire, le premier ton 3 devient ton 2",
       options: [
-        "Deux baisses de voix consécutives sont physiquement difficiles, le premier ton 3 devient ton 2",
+        "Deux baisses de suite sont difficiles à dire, le premier ton 3 devient ton 2",
         "C'est une règle arbitraire sans explication",
         "Le deuxième ton 3 devient ton 2",
         "Les deux tons 3 deviennent ton 1",
@@ -654,7 +654,7 @@ export const unit03: CourseUnit = {
       id: "unit-03-ex3",
       type: "comprehension",
       question:
-        "Quelle est la combinaison de tons de 台灣 (táiwān) ?",
+        "Quelle est la combinaison de tons de 台灣 (Táiwān) ?",
       correctAnswer: "Ton 2 + Ton 1",
       options: [
         "Ton 2 + Ton 1",
@@ -709,13 +709,14 @@ export const unit03: CourseUnit = {
       type: "comprehension",
       question: "Qu'est-ce que le demi-troisième ton (半三聲) taïwanais ?",
       correctAnswer:
-        "Le ton 3 descend mais ne remonte pas vraiment : c'est la norme conversationnelle à Taïwan",
+        "Le ton 3 descend mais ne remonte pas vraiment",
       options: [
-        "Le ton 3 descend mais ne remonte pas vraiment : c'est la norme conversationnelle à Taïwan",
+        "Le ton 3 descend mais ne remonte pas vraiment",
         "Un ton spécial qui n'existe qu'en taïwanais (閩南語)",
         "Un ton 3 prononcé très fort",
         "Un ton 3 prononcé comme un ton 1",
       ],
+      hint: "C'est la norme dans la conversation à Taïwan.",
     },
     {
       id: "unit-03-ex8",
