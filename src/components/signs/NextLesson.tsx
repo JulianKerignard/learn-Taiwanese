@@ -2,9 +2,8 @@ import type { CSSProperties, ReactNode } from "react";
 import Mixed from "@/components/Mixed";
 import { cn } from "@/lib/cn";
 import { count } from "@/lib/french";
-import { isMastered } from "@/lib/kana";
+import { isMastered, type SignProgress } from "@/lib/mastery";
 import { EDGE_TO_EDGE, SignGrid, SignSquare } from "./Ink";
-import type { SignProgress } from "./quiz";
 
 interface StepProps {
   /** Where it stands: "Leçon 7". */

@@ -1,10 +1,12 @@
 // Pure helpers for the kanji page: its props, the order of the lessons, search
 // and quiz building. No React and no storage. The derivation of the lessons and
-// the mastery rules live in src/lib/kanji.ts (and src/lib/kana.ts).
+// the mastery rules live in src/lib/kanji.ts and src/lib/mastery.ts.
 
 import type { QuizItem, QuizOption, SignEntry } from "@/components/signs/quiz";
-import { romajiKanaReadings } from "@/lib/kana";
-import { buildKanjiOptions, isLessonMastered, kanjiReadings, pickKanjiDrillItems } from "@/lib/kanji";
+import { romajiKanaReadings, toHiragana } from "@/lib/kana-reading";
+import { buildKanjiOptions, kanjiReadings } from "@/lib/kanji";
+import { allMet, drawSigns, isMet } from "@/lib/mastery";
+import { shuffleArray } from "@/lib/utils";
 import type { Segment } from "@/types";
 import type { Kanji, KanjiLesson, KanjiProgress } from "@/types/kanji";
 
@@ -88,12 +90,12 @@ export function lessonGroups(lessons: PageLesson[]): { level: number | null; les
 }
 
 /**
- * The lesson to take now: the first not mastered up to the learner's current
- * unit, so a learner in unit 20 is not sent back to unit 8 once it is done, and
- * is not sent ahead; then the first not mastered at all.
+ * The lesson to take now: the first with a kanji never answered up to the
+ * learner's current unit, so as not to be sent ahead of it; then the first at
+ * all. Those of the lessons done come back through the review.
  */
 export function nextLesson(lessons: PageLesson[], progress: KanjiProgress, currentUnit: number): PageLesson | undefined {
-  const open = lessons.filter((lesson) => !isLessonMastered(lesson, progress));
+  const open = lessons.filter((lesson) => !allMet(lesson.kanji, progress));
   return open.find((lesson) => lesson.path && lesson.unitNumber <= currentUnit) ?? open[0];
 }
 
@@ -108,10 +110,6 @@ const spaced = (text: string) =>
     .replace(/œ/g, "oe")
     .replace(/[^a-z0-9]+/g, " ")
     .replace(/^ (?:l|les?|la|une?|des|du|se|s) (?=.)/, " ");
-
-/** Katakana sit 0x60 above hiragana: an on'yomi is found by a hiragana query. */
-const toHiragana = (text: string) =>
-  text.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 /**
  * A query understood three ways: the kanji itself, a French meaning, or a
@@ -150,15 +148,6 @@ interface QuizContext {
   words: KanjiWord[];
 }
 
-function shuffle<T>(items: T[], rand: () => number): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 const MIN_POOL = 8;
 
 const optionPool = ({ pool, all }: QuizContext): Kanji[] => (pool.length >= MIN_POOL ? pool : [...pool, ...all]);
@@ -170,16 +159,16 @@ const optionPool = ({ pool, all }: QuizContext): Kanji[] => (pool.length >= MIN_
 function readingOptions(word: KanjiWord, ctx: QuizContext, rand: () => number): KanjiWord[] {
   const length = [...word.reading].length;
   const distance = (w: KanjiWord) => Math.abs([...w.reading].length - length);
-  const near = shuffle(
+  const near = shuffleArray(
     ctx.pool.flatMap((k) => wordsOf(k, ctx.words)).filter((w) => w.reading !== word.reading),
     rand
   ).sort((a, b) => distance(a) - distance(b));
   const out = new Map([[word.reading, word]]);
-  for (const w of near.length >= 3 ? near : [...near, ...shuffle(ctx.words, rand)]) {
+  for (const w of near.length >= 3 ? near : [...near, ...shuffleArray(ctx.words, rand)]) {
     if (out.size >= 4) break;
     if (!out.has(w.reading)) out.set(w.reading, w);
   }
-  return shuffle([...out.values()], rand);
+  return shuffleArray([...out.values()], rand);
 }
 
 const VOICED: Record<string, string[]> = {
@@ -285,19 +274,9 @@ function buildQuestion(target: KanjiCard, mode: QuizMode, ctx: QuizContext, rand
   };
 }
 
-/** Draws `count` targets, repeating the pool when it is smaller, never twice in a row. */
-function drawTargets(pool: KanjiCard[], progress: KanjiProgress, count: number, rand: () => number): KanjiCard[] {
-  if (pool.length === 0) return [];
-  const out: KanjiCard[] = [];
-  while (out.length < count) {
-    const round = cardsOf(pool, pickKanjiDrillItems(pool, progress, count - out.length, rand).map((k) => k.char));
-    if (round.length > 1 && out.length > 0 && round[0].char === out[out.length - 1].char) {
-      [round[0], round[1]] = [round[1], round[0]];
-    }
-    out.push(...round);
-  }
-  return out.slice(0, count);
-}
+/** Draws `count` targets, the fragile ones more often. */
+const drawTargets = (pool: KanjiCard[], progress: KanjiProgress, count: number, rand: () => number): KanjiCard[] =>
+  cardsOf(pool, drawSigns(pool.map(({ char }) => char), progress, count, rand));
 
 /** `count` questions of one exercise on the kanji `ids`, the fragile ones more often. */
 export function drillQuestions(
@@ -319,6 +298,16 @@ export const redoQuestions = (ids: string[], course: KanjiCourse, progress: Kanj
     drillQuestions({ ids, seen: Object.keys(progress), mode, count: ids.length }, course, progress, rand)
   );
 
+/** One more question on a kanji given by mistake for another, if it has been met. */
+export const oneMore = (char: string, course: KanjiCourse, progress: KanjiProgress, rand: () => number): QuizItem | undefined =>
+  isMet(progress[char]) ? redoQuestions([char], course, progress, rand)[0] : undefined;
+
+/** One question per kanji to review, going round the three exercises from one review to the next. */
+export function reviewQuestions(chars: string[], { kanji, words }: KanjiCourse, progress: KanjiProgress, rand: () => number): QuizItem[] {
+  const ctx = { pool: cardsOf(kanji, Object.keys(progress)), all: kanji, words };
+  return shuffleArray(cardsOf(kanji, chars), rand).map((k) => buildQuestion(k, MODES[(progress[k.char]?.seen ?? 0) % MODES.length], ctx, rand));
+}
+
 const LESSON_QUIZ_MAX = 20;
 
 /**
@@ -336,12 +325,12 @@ export function buildLessonQuiz(
   const earlier = cardsOf(kanji, lessons.slice(0, lessons.indexOf(lesson)).flatMap((other) => other.kanji));
   const ctx = { pool: [...earlier, ...fresh], all: kanji, words };
 
-  const review = cardsOf(earlier, pickKanjiDrillItems(earlier, progress, Math.min(3, earlier.length), rand).map((k) => k.char));
+  const review = drawTargets(earlier, progress, Math.min(3, earlier.length), rand);
   const room = Math.max(3, LESSON_QUIZ_MAX - fresh.length - review.length);
-  const second = shuffle(fresh, rand).slice(0, room);
+  const second = shuffleArray(fresh, rand).slice(0, room);
 
-  const first = shuffle(fresh, rand).map((k) => buildQuestion(k, "meaning", ctx, rand));
-  const later = shuffle(
+  const first = shuffleArray(fresh, rand).map((k) => buildQuestion(k, "meaning", ctx, rand));
+  const later = shuffleArray(
     [
       ...second.map((k, i) => buildQuestion(k, i % 2 === 0 ? "reading" : "word", ctx, rand)),
       ...review.map((k) => buildQuestion(k, "meaning", ctx, rand)),

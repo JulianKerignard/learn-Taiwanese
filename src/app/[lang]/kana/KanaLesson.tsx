@@ -7,8 +7,9 @@ import SignQuiz from "@/components/signs/SignQuiz";
 import { useQuiz } from "@/components/signs/useQuiz";
 import WordReader from "@/components/signs/WordReader";
 import type { LanguageSegment } from "@/lib/language";
+import type { SignAnswer } from "@/lib/mastery";
 import type { KanaLesson as Lesson, KanaProgress } from "@/types/kana";
-import { NOUN, buildLessonQuiz, entryOf, knownThrough, redoQuestions, wordsWith, type KanaCourse } from "./kana-ui";
+import { NOUN, buildLessonQuiz, entryOf, knownThrough, oneMore, redoQuestions, wordsWith, type KanaCourse } from "./kana-ui";
 import KanaDiscover from "./KanaDiscover";
 
 const WORDS = 6;
@@ -29,7 +30,7 @@ export default function KanaLesson({
   number: number;
   course: KanaCourse;
   progress: KanaProgress;
-  onAnswer: (id: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
   onClose: () => void;
   onNext?: () => void;
 }) {
@@ -69,6 +70,7 @@ export default function KanaLesson({
           title={title}
           quiz={quiz}
           last={toRead ? "Lire de nouveaux mots" : "Voir ma copie"}
+          ask={(id) => oneMore(id, course, progress, Math.random)}
           onChange={change}
           onDone={() => setStep(toRead ? "read" : "done")}
           onExit={onClose}

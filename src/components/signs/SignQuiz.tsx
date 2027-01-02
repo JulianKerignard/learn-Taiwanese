@@ -10,8 +10,9 @@ import { Cross, Tick } from "@/components/RedPen";
 import SittingHead from "@/components/SittingHead";
 import Squares from "@/components/Squares";
 import { cn } from "@/lib/cn";
+import type { SignAnswer } from "@/lib/mastery";
 import { prefetchSpeech, speak } from "@/lib/tts";
-import { isRight, type Quiz, type QuizOption, type QuizResult, type QuizSubject } from "./quiz";
+import { answerQuiz, isRight, type Quiz, type QuizItem, type QuizOption, type QuizSubject } from "./quiz";
 import Stage from "./Stage";
 
 /**
@@ -25,6 +26,7 @@ export default function SignQuiz({
   title,
   quiz,
   last,
+  ask,
   onChange,
   onDone,
   onExit,
@@ -33,8 +35,10 @@ export default function SignQuiz({
   quiz: Quiz;
   /** What follows the last question. */
   last: string;
+  /** One more question, on a sign given by mistake for another. None if it has not been met. */
+  ask: (id: string) => QuizItem | undefined;
   /** `answered` when it is an answer that changes it. */
-  onChange: (quiz: Quiz, answered?: QuizResult) => void;
+  onChange: (quiz: Quiz, answered?: SignAnswer) => void;
   onDone: () => void;
   onExit: () => void;
 }) {
@@ -59,7 +63,7 @@ export default function SignQuiz({
 
   function give(value: string) {
     if (answered) return;
-    onChange({ ...quiz, answers: [...answers, value] }, { id: item.id, correct: isRight(item, value) });
+    onChange(...answerQuiz(quiz, value, ask));
     // Hearing the sign after answering ties the sound to the shape.
     if (item.show.kind !== "sound" && item.speech) speak(item.speech).catch(() => {});
   }

@@ -7,10 +7,10 @@ import Mixed from "@/components/Mixed";
 import Pick from "@/components/signs/Pick";
 import { cn } from "@/lib/cn";
 import { count } from "@/lib/french";
-import { readableWords } from "@/lib/kana";
+import { kanaIndex, readableWords } from "@/lib/kana";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import type { KanaProgress, KanaScript, KanaWord } from "@/types/kana";
-import { kanaIndex, seenIds, wordScript, type KanaCourse } from "./kana-ui";
+import { seenIds, wordScript, type KanaCourse } from "./kana-ui";
 
 type Filter = "all" | KanaScript;
 
