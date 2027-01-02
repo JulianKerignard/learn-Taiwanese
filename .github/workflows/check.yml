@@ -1,0 +1,40 @@
+name: Check
+
+# main runs the same checks before it deploys: see deploy.yml.
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+# A new push makes the previous run pointless.
+concurrency:
+  group: check-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # A branch of this repository has already been checked by its push.
+    if: github.event_name == 'push' || github.event.pull_request.head.repo.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run lint
+
+      # The routes' types and next-env.d.ts, which are not in the repository.
+      - run: npx next typegen && npx tsc --noEmit
+
+      - run: npm test
+
+      - run: npm run validate

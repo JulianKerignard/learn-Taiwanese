@@ -37,8 +37,8 @@ const PINYIN_COLLATOR = new Intl.Collator("en");
 
 /**
  * The furigana split of a word, when a flashcard cannot work it out from the
- * reading alone: 頭が上がらない came out as one あたまがあ over 頭が上. Left out
- * otherwise, to keep the list light; Mandarin words carry none.
+ * reading alone: 電話番号 would take one でんわばんごう over its four kanji. Left
+ * out otherwise, to keep the list light; Mandarin words carry none.
  */
 function neededSegments({ term, reading, segments }) {
   if (!segments) return undefined;

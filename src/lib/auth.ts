@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual, randomBytes } from "crypto";
 import { headers } from "next/headers";
-import { COOKIE_NAME } from "@/lib/constants";
+
+const COOKIE_NAME = "taiwan-user";
 
 // Sessions are a signed cookie, not a plain user id.
 //

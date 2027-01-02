@@ -1,19 +1,5 @@
+import { furigana } from "@/lib/japanese";
 import type { Segment } from "@/types";
-
-const KANJI = /([々〇一-鿿㐀-䶿]+)/;
-
-/**
- * Furigana for a word the corpus only gives a whole reading of. The kana it is
- * written with are found again in the reading, and what lies between them goes
- * to the kanji: 振り仮名, ふりがな. Null when they do not match, as for a kanji
- * with two readings.
- */
-function furigana(term: string, reading: string): Segment[] | null {
-  const parts = term.split(KANJI);
-  const found = reading.match(new RegExp(`^${parts.map((part, i) => (i % 2 ? "([^・]+?)" : part)).join("")}$`));
-  if (!found || parts.length === 1) return null;
-  return parts.map((text, i) => (i % 2 ? { text, reading: found[(i + 1) / 2] } : { text })).filter(({ text }) => text);
-}
 
 export interface FactWord {
   term: string;
