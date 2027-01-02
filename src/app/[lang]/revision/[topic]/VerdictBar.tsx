@@ -6,10 +6,8 @@ import { Cross, Tick } from "@/components/RedPen";
 import { cn } from "@/lib/cn";
 import { delay } from "@/lib/french";
 import { Rating, type Grade, type Schedule } from "@/lib/fsrs";
+import type { gradesFor, Verdict } from "@/lib/review";
 import type { SM2Card, SM2Grade } from "@/types";
-
-/** `shown`: the learner turned the card over, and is the only judge. */
-export type Verdict = "right" | "wrong" | "shown";
 
 /** `value`: the SM-2 grade the stored history is written in. */
 const GRADES: { grade: Grade; value: SM2Grade; label: string }[] = [
@@ -18,32 +16,31 @@ const GRADES: { grade: Grade; value: SM2Grade; label: string }[] = [
   { grade: Rating.Good, value: 3, label: "Correct" },
   { grade: Rating.Easy, value: 5, label: "Facile" },
 ];
-const [FORGOTTEN, , CORRECT] = GRADES;
 
 /** Ref callback: the first thing a revealed answer brings, read out and scrolled into view. */
 const focusOnMount = (el: HTMLElement | null) => el?.focus();
 
 /**
- * After an answer: what it was, then the way on. A wrong one is forgotten, there
- * is nothing to ask. Otherwise the learner says how it went, and each button how
- * long the word will wait. A word missed earlier only has to be found again.
+ * After an answer: what it was, then the way on. With one grade possible there is
+ * nothing to ask. Otherwise the learner says how it went, and each button how
+ * long the word will wait.
  */
 export default function VerdictBar({
   card,
   verdict,
   schedule,
-  again,
+  offered,
+  suggested,
   onGrade,
 }: {
   card: SM2Card;
   verdict: Verdict;
   schedule: Schedule;
-  again?: boolean;
   onGrade: (value: SM2Grade, outcome: Schedule[Grade]) => void;
-}) {
+} & ReturnType<typeof gradesFor>) {
   const contentLang = useContentLang();
-  const only = verdict === "wrong" ? FORGOTTEN : verdict === "right" && again ? CORRECT : null;
-  const offered = GRADES.filter(({ grade }) => (verdict === "shown" ? !again || grade === Rating.Again || grade === Rating.Good : grade !== Rating.Again));
+  const buttons = GRADES.filter(({ grade }) => offered.includes(grade));
+  const only = buttons.length === 1 ? buttons[0] : null;
   return (
     <Thumb>
       {verdict !== "shown" && (
@@ -72,20 +69,20 @@ export default function VerdictBar({
           >
             <strong>C’était comment&nbsp;?</strong>{" "}À revoir dans&nbsp;:
           </p>
-          <Choices className={cn("gap-2", { 2: "grid-cols-2", 3: "grid-cols-3", 4: "grid-cols-4" }[offered.length])}>
-            {offered.map(({ grade, value, label }) => {
-              const suggested = verdict === "right" && grade === Rating.Good;
+          <Choices className={cn("gap-2", buttons.length === 2 ? "grid-cols-2" : "grid-cols-4")}>
+            {buttons.map(({ grade, value, label }) => {
+              const proposed = grade === suggested;
               return (
                 <button
                   key={grade}
                   type="button"
                   data-choice=""
-                  data-next={suggested ? "" : undefined}
-                  autoFocus={suggested}
+                  data-next={proposed ? "" : undefined}
+                  autoFocus={proposed}
                   onClick={() => onGrade(value, schedule[grade])}
                   className={cn(
                     "flex min-h-14 cursor-pointer flex-col items-center justify-center rounded-md border-[1.5px] px-1 text-sm leading-tight font-bold transition-colors",
-                    suggested ? "border-spot bg-spot text-white hover:bg-spot-ink" : "border-soft/50 hover:border-spot"
+                    proposed ? "border-spot bg-spot text-white hover:bg-spot-ink" : "border-soft/50 hover:border-spot"
                   )}
                 >
                   {label}

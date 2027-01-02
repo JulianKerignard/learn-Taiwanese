@@ -1,15 +1,12 @@
 import Link from "next/link";
-import AudioButton from "@/components/AudioButton";
 import MarkedCopy from "@/components/MarkedCopy";
-import Mixed from "@/components/Mixed";
-import RubyText from "@/components/RubyText";
-import { cardSegments, readSettings, usesFurigana } from "@/lib/display";
+import { readSettings, usesFurigana } from "@/lib/display";
 import { count } from "@/lib/french";
-import { LANGUAGES, langHref, type LanguageConfig, type LanguageSegment } from "@/lib/language";
+import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
 import { nextReturn, returning, when } from "@/lib/schedule";
 import { getCards } from "@/lib/storage";
 import { formatDuration } from "@/lib/utils";
-import type { SM2Card } from "@/types";
+import WordRow from "./WordRow";
 import type { Review } from "./useReview";
 
 /** Waited three weeks or more: known for good, as far as a card can tell. */
@@ -58,34 +55,16 @@ export default function ReviewCopy({ lang, title, review }: { lang: LanguageSegm
           <h2 className="mb-3 text-xl md:text-2xl">{count(missed.length, "mot oublié", "mots oubliés")}</h2>
           <ul className="ruled">
             {missed.map((card) => (
-              <MissedWord key={card.id} card={outcomes[card.id].card} language={language} />
+              <WordRow
+                key={card.id}
+                card={outcomes[card.id].card}
+                furigana={usesFurigana(language)}
+                aside={<span className="text-sm text-soft">{when(new Date(outcomes[card.id].card.nextReview))}</span>}
+              />
             ))}
           </ul>
         </section>
       )}
     </MarkedCopy>
-  );
-}
-
-function MissedWord({ card, language }: { card: SM2Card; language: LanguageConfig }) {
-  return (
-    <li className="flex items-center gap-3 py-3">
-      <AudioButton text={card.front} className="-ml-1.5" />
-      <span className="min-w-0 flex-1">
-        <span className="chinese block text-2xl leading-relaxed">
-          <RubyText
-            native={card.front}
-            romanization={card.romanization}
-            segments={usesFurigana(language) ? cardSegments(card) : null}
-            showReading
-            readingSize="sm"
-          />
-        </span>
-        <span className="block">
-          <Mixed>{card.back}</Mixed>
-        </span>
-      </span>
-      <span className="shrink-0 text-right text-sm text-soft">{when(new Date(card.nextReview))}</span>
-    </li>
   );
 }

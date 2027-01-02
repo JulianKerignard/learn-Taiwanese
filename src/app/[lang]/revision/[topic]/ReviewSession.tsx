@@ -3,10 +3,11 @@
 import { useEffect, useMemo, useState } from "react";
 import SittingHead from "@/components/SittingHead";
 import Stage from "@/components/signs/Stage";
+import { isNewCard } from "@/lib/cards";
 import { usesFurigana } from "@/lib/display";
 import { Rating, schedule } from "@/lib/fsrs";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { distractorsFor } from "@/lib/review";
+import { distractorsFor, waysInto } from "@/lib/review";
 import { prefetchSpeech } from "@/lib/tts";
 import type { ReviewMode, SM2Card } from "@/types";
 import AskCard from "./AskCard";
@@ -74,6 +75,7 @@ export default function ReviewSession({
               card={step.card}
               furigana={furigana}
               first={met.size === 0}
+              ways={isNewCard(step.card) ? undefined : waysInto(step.card, pool)}
               onNext={review.pass}
               onKnown={() => review.grade(5, schedule(step.card)[Rating.Easy])}
             />
@@ -83,6 +85,7 @@ export default function ReviewSession({
               card={step.card}
               mode={askable(step.mode, muted, distractors.length)}
               again={step.again}
+              helped={met.has(step.card.id) && !isNewCard(step.card)}
               distractors={distractors}
               furigana={furigana}
               onGrade={review.grade}
