@@ -7,7 +7,7 @@
 // showing the Latin annotation (rōmaji) once the learner reads the basic
 // hiragana, so that the script is read instead of the transliteration.
 
-import { hasKanji, splitOkurigana, toSegments } from "@/lib/japanese";
+import { hasKanji, toSegments } from "@/lib/japanese";
 import { isMastered, kanaToRomaji } from "@/lib/kana";
 import { currentLanguage, type LanguageConfig } from "@/lib/language";
 import { KEYS, getSettings, storageGet } from "@/lib/storage";
@@ -135,19 +135,8 @@ export function useDisplayMode(): DisplayMode {
  */
 export const usesFurigana = (language: LanguageConfig): boolean => language.kanjiCourse !== null;
 
-/**
- * Ruby segments for a card's term, or null when it has no kanji to gloss.
- *
- * Cards carry `segments` since the call sites pass them. Cards created before
- * that fall back to toSegments' coarse rule — the whole reading over the whole
- * word — refined by splitOkurigana so 食べる reads た over 食 rather than たべる
- * over all three: trailing kana shared by term and reading need no furigana.
- */
-export function cardSegments(card: Pick<FlashcardData, "front" | "reading" | "segments">): Segment[] | null {
-  if (!hasKanji(card.front)) return null;
-  if (card.segments?.length) return card.segments;
-  const reading = card.reading?.trim();
-  if (!reading) return null;
-  const coarse = toSegments({ term: card.front, reading, segments: undefined });
-  return coarse.length === 1 && coarse[0].reading ? splitOkurigana(card.front, reading) : coarse;
+/** Ruby segments for a card's term, or null when it has no kanji, or no reading, to gloss. */
+export function cardSegments({ front, reading, segments }: Pick<FlashcardData, "front" | "reading" | "segments">): Segment[] | null {
+  if (!hasKanji(front) || !(segments?.length || reading?.trim())) return null;
+  return toSegments({ term: front, reading: reading?.trim(), segments });
 }

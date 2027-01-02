@@ -52,11 +52,11 @@ export const countMora = (kana: string) => splitMora(kana).length;
 
 export type PitchPattern = "heiban" | "atamadaka" | "nakadaka" | "odaka";
 
-export const PITCH_LABELS: Record<PitchPattern, { ja: string; fr: string; short: string }> = {
-  heiban: { ja: "平板", fr: "Plat", short: "──" },
-  atamadaka: { ja: "頭高", fr: "Aigu initial", short: "▔╲" },
-  nakadaka: { ja: "中高", fr: "Aigu médian", short: "╱▔╲" },
-  odaka: { ja: "尾高", fr: "Aigu final", short: "╱▔" },
+export const PITCH_LABELS: Record<PitchPattern, { ja: string; fr: string }> = {
+  heiban: { ja: "平板", fr: "Plat" },
+  atamadaka: { ja: "頭高", fr: "Aigu initial" },
+  nakadaka: { ja: "中高", fr: "Aigu médian" },
+  odaka: { ja: "尾高", fr: "Aigu final" },
 };
 
 /**
@@ -72,55 +72,34 @@ export function pitchPattern(downstep: number, moraCount: number): PitchPattern 
   return "nakadaka";
 }
 
-/** High/low value per mora, plus the following particle. Drives the contour graph. */
-export function pitchContour(kana: string, downstep: number): boolean[] {
-  const count = countMora(kana);
-  const levels: boolean[] = [];
-  for (let i = 1; i <= count; i += 1) {
-    if (downstep <= 0) {
-      // Heiban: low first mora, high for the rest, particle stays high.
-      levels.push(i > 1);
-    } else {
-      levels.push(i === 1 ? downstep === 1 : i > 1 && i <= downstep);
-    }
-  }
-  // The trailing particle: high only when the word has no downstep.
-  levels.push(downstep <= 0);
-  return levels;
-}
-
 // ── Furigana segmentation ─────────────────────────────────────────────
 
+const KANJI_RUN = /([々〇一-鿿㐀-䶿]+)/;
+
 /**
- * Resolves the ruby segments for a vocabulary item.
- *
- * Explicit segments always win. Without them the fallback is deliberately coarse:
- * the whole reading over the whole word. That is always correct, whereas guessing
- * a per-character split silently misplaces the reading on most words.
+ * Furigana for a word that only comes with its whole reading. The kana it is
+ * written with are found again in the reading, and what lies between them goes
+ * to the kanji: 振り仮名, ふりがな. Null when they do not match, as for a kanji
+ * with two readings (四, し・よん).
+ */
+export function furigana(term: string, reading: string): Segment[] | null {
+  const parts = term.split(KANJI_RUN);
+  if (parts.length === 1) return null;
+  const pattern = parts.map((part, i) => (i % 2 ? "([^・]+?)" : part.replace(/[\\^$.*+?()[\]{}|]/g, "\\$&"))).join("");
+  const found = reading.match(new RegExp(`^${pattern}$`));
+  return found && parts.map((text, i) => (i % 2 ? { text, reading: found[(i + 1) / 2] } : { text })).filter(({ text }) => text);
+}
+
+/**
+ * The ruby segments of a word. The corpus's own always win: they alone say where
+ * a reading falls inside a run of kanji. Without them each run takes its reading
+ * whole, or the whole word does when the two do not match. Never a guess per
+ * character, which would misplace most of them.
  */
 export function toSegments(item: Pick<VocabularyItem, "term" | "reading" | "segments">): Segment[] {
   if (item.segments?.length) return item.segments;
   if (!hasKanji(item.term)) return [{ text: item.term }];
-  return [{ text: item.term, reading: item.reading }];
-}
-
-/** Trailing kana shared by term and reading need no furigana (okurigana). */
-export function splitOkurigana(term: string, kana: string): Segment[] {
-  const chars = [...term];
-  let tail = 0;
-  while (
-    tail < chars.length - 1 &&
-    isKana(chars[chars.length - 1 - tail]) &&
-    chars[chars.length - 1 - tail] === [...kana][[...kana].length - 1 - tail]
-  ) {
-    tail += 1;
-  }
-  if (tail === 0) return [{ text: term, reading: kana }];
-
-  const stem = chars.slice(0, chars.length - tail).join("");
-  const okurigana = chars.slice(chars.length - tail).join("");
-  const stemReading = [...kana].slice(0, [...kana].length - tail).join("");
-  return [{ text: stem, reading: stemReading }, { text: okurigana }];
+  return furigana(item.term, item.reading) ?? [{ text: item.term, reading: item.reading }];
 }
 
 // ── Collation ─────────────────────────────────────────────────────────
