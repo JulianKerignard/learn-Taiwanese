@@ -97,7 +97,7 @@ export default function ReadingContent({ lang, gradedTexts }: { lang: LanguageSe
               </div>
               <ol className="ruled">
                 {texts.map((t, i) => {
-                  const words = newWords(t, known).length;
+                  const words = newWords(t.vocabulary, known).length;
                   const isRead = read.has(t.id);
                   return (
                     <li

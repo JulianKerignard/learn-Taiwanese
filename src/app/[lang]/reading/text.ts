@@ -137,7 +137,7 @@ export function runsOf(sentence: ReadingSentence, vocabulary: ReadingWord[], fur
 }
 
 /** The words of a text this learner has yet to put in their cards. */
-export const newWords = ({ vocabulary }: GradedText, known: Set<string>) => vocabulary.filter(({ isNew, term }) => isNew && !known.has(term));
+export const newWords = (vocabulary: ReadingWord[], known: Set<string>) => vocabulary.filter(({ isNew, term }) => isNew && !known.has(term));
 
 /** One character for each text: the first of its title that no other title has. 一 alone would pass for a dash. */
 export function glyphOf(text: GradedText, texts: GradedText[]): string {

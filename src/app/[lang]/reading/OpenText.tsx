@@ -1,26 +1,22 @@
 "use client";
 
-import { useEffect, useEffectEvent, useMemo, useRef, useState, type ComponentProps, type ReactNode, type Ref } from "react";
-import Mixed from "@/components/Mixed";
+import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 import PageHead from "@/components/PageHead";
-import { Stamp, Tick } from "@/components/RedPen";
-import { cn } from "@/lib/cn";
 import { usesFurigana } from "@/lib/display";
-import { count } from "@/lib/french";
-import { LANGUAGES, type LanguageConfig, type LanguageSegment } from "@/lib/language";
+import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import AfterText, { type EndProps } from "./AfterText";
 import { Note, SentenceNote, WordNote, type NotePlace } from "./Note";
 import Paper from "./Paper";
-import { QUESTIONS } from "./Questions";
 import ReadingBar from "./ReadingBar";
-import Words, { type WordShelf } from "./Words";
+import type { WordShelf } from "./Words";
 import { bringIntoView } from "./bringIntoView";
-import { DIFFICULTY, newWords, runsOf, type GradedText, type ReadingWord } from "./text";
+import { DIFFICULTY, runsOf, type GradedText, type ReadingWord } from "./text";
 import { useAnnotation } from "./useAnnotation";
 import { useReadAloud } from "./useReadAloud";
 
 const lineOf = (sentence: number) => document.querySelector<HTMLElement>(`[data-sentence="${sentence}"]`)!;
 
-/** A text open in front of the reader, and what comes after it. */
+/** A text open in front of the reader: the paper, the notes on it, and the voice. */
 export default function OpenText({
   lang,
   text,
@@ -29,26 +25,15 @@ export default function OpenText({
   add,
   showReadings,
   onReadings,
-  isRead,
-  onRead,
-  next,
-  onAsk,
   onOpen,
-}: Omit<WordShelf, "language"> & {
+  ...end
+}: Omit<WordShelf, "language"> & EndProps & {
   lang: LanguageSegment;
   text: GradedText;
   glyph: string;
   /** The readings of the settings, over the whole text. */
   showReadings: boolean;
   onReadings: () => void;
-  isRead: boolean;
-  onRead: (read: boolean) => void;
-  /** The text to read after this one, if one is left. */
-  next?: GradedText;
-  /** Opens the questions. */
-  onAsk: () => void;
-  /** Opens another text, or the list. */
-  onOpen: (id: string | null) => void;
 }) {
   const language = LANGUAGES[lang];
   const { sentences, vocabulary } = text;
@@ -132,10 +117,6 @@ export default function OpenText({
       )}
     </Note>
   );
-  const left = newWords(text, known);
-  const fresh = vocabulary.filter((word) => left.includes(word) || (word.isNew && added.includes(word.term)));
-  const others = vocabulary.filter((word) => !fresh.includes(word));
-
   return (
     <>
       <PageHead
@@ -196,131 +177,8 @@ export default function OpenText({
           />
         </div>
 
-        <Part
-          title={fresh.length ? count(fresh.length, "mot nouveau", "mots nouveaux") : "Aucun mot nouveau"}
-          aside={
-            fresh.length > 0 && (
-              <>
-                <p className="text-sm text-soft">
-                  En couleur dans le texte, tant {fresh.length > 1 ? "qu’ils ne sont" : "qu’il n’est"} pas dans tes cartes.
-                </p>
-                {/* Kept as a button once pressed: it holds the focus. */}
-                <button
-                  type="button"
-                  aria-disabled={!left.length}
-                  onClick={() => left.length && shelf.add(left)}
-                  className={cn("mt-4", left.length ? "btn-secondary" : "flex min-h-12 items-center gap-2 font-semibold")}
-                >
-                  {!left.length && <Tick />}
-                  {addLabel(left.length, fresh.length)}
-                </button>
-              </>
-            )
-          }
-        >
-          {fresh.length > 0 && <Words words={fresh} {...shelf} className="mb-4" />}
-          {others.length > 0 && (
-            <details className="group">
-              <summary className="link tap-target w-fit list-none [&::-webkit-details-marker]:hidden">
-                <span className="group-open:hidden">Voir</span>
-                <span className="hidden group-open:inline">Masquer</span>{" "}
-                {!fresh.length ? `les ${others.length} mots` : others.length > 1 ? `les ${others.length} autres mots` : "l’autre mot"} du texte
-              </summary>
-              <Words words={others} {...shelf} className="mt-4" />
-            </details>
-          )}
-        </Part>
-
-        {text.culturalNote && (
-          <Part title="Note culturelle">
-            <p className="max-w-[62ch]">
-              <Mixed>{text.culturalNote}</Mixed>
-            </p>
-          </Part>
-        )}
-
-        <End language={language} isRead={isRead} onRead={onRead} next={next} onAsk={onAsk} onOpen={onOpen} />
+        <AfterText text={text} added={added} shelf={shelf} onOpen={onOpen} {...end} />
       </div>
     </>
-  );
-}
-
-/** Whoever has added a word on its own adds the rest of them. */
-function addLabel(left: number, listed: number): string {
-  if (left === 0) return listed > 1 ? "Tous dans tes cartes" : "Dans tes cartes";
-  if (left === listed) return left > 1 ? `Ajouter ces ${count(left, "mot")}` : "Ajouter ce mot";
-  return left > 1 ? `Ajouter les ${left} autres` : "Ajouter le dernier";
-}
-
-/** The text is over: understood or not, read or not, and what comes next. */
-function End({
-  language,
-  isRead,
-  onRead,
-  next,
-  onAsk,
-  onOpen,
-}: Pick<ComponentProps<typeof OpenText>, "isRead" | "onRead" | "next" | "onAsk" | "onOpen"> & { language: LanguageConfig }) {
-  /** The stamp falls on the page under the reader's eyes. Found there on coming back, it is still. */
-  const [stamped, setStamped] = useState(false);
-  const part = useRef<HTMLElement>(null);
-
-  /** The button pressed gives way to another: the focus stays with them. */
-  function mark(read: boolean) {
-    setStamped(read);
-    onRead(read);
-    part.current?.focus({ preventScroll: true });
-  }
-
-  return (
-    <Part
-      ref={part}
-      title={isRead ? "Texte lu" : "As-tu compris\u00a0?"}
-      aside={
-        isRead ? (
-          <Stamp char={language.marks.stamp} lang={language.contentLang} size="4.5rem" fresh={stamped} className="mt-4" />
-        ) : (
-          <p className="text-sm text-soft">{QUESTIONS} phrases du texte à comprendre sans aide.</p>
-        )
-      }
-    >
-      <div className="flex flex-wrap gap-3">
-        {isRead && (
-          <button type="button" onClick={() => onOpen(next?.id ?? null)} className="btn-primary">
-            {next ? <Mixed>{`Lire «\u00a0${next.titleFr} »`}</Mixed> : "Revenir aux textes"}
-          </button>
-        )}
-        <button type="button" onClick={onAsk} className={isRead ? "btn-secondary" : "btn-primary"}>
-          Répondre aux questions
-        </button>
-        {!isRead && (
-          <button type="button" onClick={() => mark(true)} className="btn-secondary">
-            Marquer comme lu
-          </button>
-        )}
-      </div>
-      {isRead && (
-        <button type="button" onClick={() => mark(false)} className="link tap-target mt-6 text-sm">
-          Marquer comme non lu
-        </button>
-      )}
-    </Part>
-  );
-}
-
-/** What follows the text: its title on the left, as on the other pages. */
-function Part({ ref, title, aside, children }: { ref?: Ref<HTMLElement>; title: string; aside?: ReactNode; children: ReactNode }) {
-  return (
-    <section
-      ref={ref}
-      tabIndex={ref ? -1 : undefined}
-      className="mt-12 grid gap-x-12 gap-y-4 focus-visible:outline-none md:mt-14 md:grid-cols-[17rem_1fr]"
-    >
-      <div className="md:sticky md:top-6 md:self-start lg:top-20">
-        <h2 className="text-xl md:text-2xl">{title}</h2>
-        {aside && <div className="mt-2">{aside}</div>}
-      </div>
-      <div>{children}</div>
-    </section>
   );
 }

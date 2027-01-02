@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import AudioButton from "@/components/AudioButton";
-import { Choice, Choices } from "@/components/Choices";
+import { Choice, Choices, verdict } from "@/components/Choices";
 import { TO_REDO } from "@/components/MarkedCopy";
 import Mixed from "@/components/Mixed";
 import Question, { Thumb } from "@/components/Question";
@@ -124,24 +124,21 @@ export default function Questions({
           answer={
             <>
               <Choices>
-                {options.map((option, i) => {
-                  const isAnswer = option === sentence.french;
-                  return (
-                    <Choice
-                      key={option}
-                      digit={i + 1}
-                      disabled={answered}
-                      state={!answered ? "idle" : isAnswer ? "right" : option === picked ? "wrong" : "rest"}
-                      onClick={() => pick(option)}
-                      // The mark goes into a margin kept from the start: the verdict moves no answer.
-                      className="[&>[data-choice]]:pr-13 [&>[data-choice]>svg]:-mr-9"
-                    >
-                      <span ref={isAnswer ? right : undefined} className="block scroll-mt-20 scroll-mb-32">
-                        <Mixed>{option}</Mixed>
-                      </span>
-                    </Choice>
-                  );
-                })}
+                {options.map((option, i) => (
+                  <Choice
+                    key={option}
+                    digit={i + 1}
+                    disabled={answered}
+                    state={verdict(option, sentence.french, picked)}
+                    onClick={() => pick(option)}
+                    // The mark goes into a margin kept from the start: the verdict moves no answer.
+                    className="[&>[data-choice]]:pr-13 [&>[data-choice]>svg]:-mr-9"
+                  >
+                    <span ref={option === sentence.french ? right : undefined} className="block scroll-mt-20 scroll-mb-32">
+                      <Mixed>{option}</Mixed>
+                    </span>
+                  </Choice>
+                ))}
               </Choices>
               {answered && (
                 <Thumb>

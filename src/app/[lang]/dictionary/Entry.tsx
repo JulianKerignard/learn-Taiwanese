@@ -1,7 +1,7 @@
 import AudioButton from "@/components/AudioButton";
+import CardsButton from "@/components/CardsButton";
 import IntentLink from "@/components/IntentLink";
 import Mixed from "@/components/Mixed";
-import { Tick } from "@/components/RedPen";
 import RubyText from "@/components/RubyText";
 import Squares, { SQUARES_PER_LINE } from "@/components/Squares";
 import { cardSegments, usesFurigana } from "@/lib/display";
@@ -56,16 +56,9 @@ export default function Entry({
         </p>
       </div>
 
-      {/* Kept as a button once pressed: it holds the focus. */}
-      <button
-        type="button"
-        aria-disabled={inCards}
-        onClick={onAdd}
-        className={inCards ? "flex min-h-12 items-center gap-2 font-semibold" : "btn-primary"}
-      >
-        {inCards && <Tick />}
+      <CardsButton primary done={inCards} onClick={onAdd}>
         {inCards ? "Dans tes cartes" : "Ajouter à tes cartes"}
-      </button>
+      </CardsButton>
 
       {example && (
         <div className="flex w-full items-start gap-2 bg-wash py-4 pr-4 pl-2.5">
