@@ -3,7 +3,7 @@
  * course path asks the learner to read anything.
  *
  * Shared contract between the data (src/data/ja/kana.ts), the pure logic
- * (src/lib/kana.ts) and the page (src/app/[lang]/kana/).
+ * (src/lib/kana.ts and the modules it gathers) and the page (src/app/[lang]/kana/).
  */
 
 export type KanaScript = "hiragana" | "katakana";
@@ -57,12 +57,14 @@ export interface KanaWord {
 
 /** Per-sign mastery, stored under KEYS.kanaProgress keyed by Kana.id. */
 export interface KanaMastery {
-  /** Leitner box, 0 (new/failed) to 5 (mastered). */
+  /** Leitner box, from 0 (new or just missed): see src/lib/mastery.ts. */
   box: number;
   seen: number;
   correct: number;
   /** ms timestamp of the last answer. */
   lastSeen: number;
+  /** ms timestamp from which it is to be asked again. Absent from progress stored by an older version. */
+  due?: number;
 }
 
 export type KanaProgress = Record<string, KanaMastery>;

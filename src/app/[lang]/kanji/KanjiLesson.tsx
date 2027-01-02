@@ -7,8 +7,9 @@ import SignCopy from "@/components/signs/SignCopy";
 import SignQuiz from "@/components/signs/SignQuiz";
 import { useQuiz } from "@/components/signs/useQuiz";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import type { SignAnswer } from "@/lib/mastery";
 import type { KanjiProgress } from "@/types/kanji";
-import { NOUN, buildLessonQuiz, cardsOf, entryOf, lessonTitle, redoQuestions, type KanjiCourse, type PageLesson } from "./kanji-ui";
+import { NOUN, buildLessonQuiz, cardsOf, entryOf, lessonTitle, oneMore, redoQuestions, type KanjiCourse, type PageLesson } from "./kanji-ui";
 import KanjiNotes, { Meaning } from "./KanjiNotes";
 
 /** One lesson: its kanji one by one, a quiz, the copy. */
@@ -25,7 +26,7 @@ export default function KanjiLesson({
   lesson: PageLesson;
   course: KanjiCourse;
   progress: KanjiProgress;
-  onAnswer: (char: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
   onClose: () => void;
   onNext?: () => void;
 }) {
@@ -63,6 +64,7 @@ export default function KanjiLesson({
           title={title}
           quiz={quiz}
           last="Voir ma copie"
+          ask={(id) => oneMore(id, course, progress, Math.random)}
           onChange={change}
           onDone={() => setStep("done")}
           onExit={onClose}

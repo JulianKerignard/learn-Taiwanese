@@ -5,8 +5,9 @@ import InkCount from "@/components/signs/InkCount";
 import LessonRow from "@/components/signs/LessonRow";
 import NextLesson from "@/components/signs/NextLesson";
 import { cn } from "@/lib/cn";
-import { isLessonMastered } from "@/lib/kana";
+import { upcomingLessons } from "@/lib/kana";
 import { LANGUAGES, type LanguageSegment } from "@/lib/language";
+import { allMastered, type SignAnswer } from "@/lib/mastery";
 import { useHashView } from "@/lib/use-hash-view";
 import type { KanaLesson as Lesson, KanaProgress, KanaScript } from "@/types/kana";
 import { GROUP_TEXTS, NOUN, lessonGroups, lessonsOf, signsOf, type KanaCourse } from "./kana-ui";
@@ -26,7 +27,7 @@ export default function LessonPath({
   course: KanaCourse;
   progress: KanaProgress;
   ready: boolean;
-  onAnswer: (id: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   const { kana, lessons } = course;
   // In the URL: Back closes the lesson instead of leaving the page.
@@ -54,7 +55,7 @@ export default function LessonPath({
 
   const own = lessonsOf(lessons, script);
   const entriesOf = (lesson: Lesson) => signsOf(kana, lesson.kana).map(({ id, char }) => ({ id, text: char }));
-  const next = own.find((lesson) => !isLessonMastered(lesson, progress));
+  const next = upcomingLessons(own, progress).at(0);
   return (
     <div className="page grid gap-y-12 pt-8 md:pt-12">
       {/* The prerender holds a first visit: see .until-ready. */}
@@ -95,7 +96,7 @@ export default function LessonPath({
                 signs={entriesOf(lesson)}
                 progress={progress}
                 perLine={6}
-                done={ready && isLessonMastered(lesson, progress)}
+                done={ready && allMastered(lesson.kana, progress)}
                 language={LANGUAGES[lang]}
                 onOpen={() => open(lesson.id)}
               />

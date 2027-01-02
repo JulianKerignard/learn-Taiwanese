@@ -103,15 +103,23 @@ page's first step and the first row of the course path. Never test for Japanese 
 
 - **Types** `src/types/kana.ts` (the contract), **data** `src/data/ja/kana.ts` (signs,
   lessons, words — read by server pages through `kanaData()` in `src/data/server.ts`),
-  **logic** `src/lib/kana.ts` (pure: segmentation, rōmaji converter, Leitner boxes). Client
+  **logic** `src/lib/kana.ts` (pure; it re-exports `kana-reading.ts`, segmentation, rōmaji
+  converter and typed answers, `mastery.ts`, the Leitner boxes, and `kana-session.ts`, the day's session). Client
   components get the data as props; the home page receives only the basic-table ids.
-- **Mastery** is a Leitner box per sign (0–5, mastered from `MASTERED_BOX` = 3), stored under
+- **Mastery** (`src/lib/mastery.ts`, shared with the kanji) is a Leitner box per sign (0–7,
+  mastered from `MASTERED_BOX` = 3, waiting 0, 1, 2, 4, 7, 14, 30, 60 days), stored under
   `KEYS.kanaProgress` keyed by `Kana.id`, synced as `kana_progress` (merged per sign, the
-  later `lastSeen` wins — never the higher box, since a miss drops a box to 0).
+  later `lastSeen` wins — never the higher box, since a miss drops a box to 0). A right answer
+  moves a sign up **only once it is due**: repeated the same day it changes neither the box nor
+  `due`, so a sign is mastered on its third day at the earliest. `due` is absent from older
+  records: `dueAt()` then counts from `lastSeen`. A lesson is done, and the next one proposed,
+  once its signs have all been answered (`allMet()`), not once they are mastered.
+- **Signs mixed up**: `answerQuiz()` (`components/signs/quiz.ts`) brings a missed sign back three
+  questions later, with the sign given in its place, which loses one box (`mixedUp()`). A sitting
+  gains some ten questions at most.
 - **Daily session** (`DailySession.tsx`, the page's default tab; its state and its steps in
   `useDailySession.ts`): `planDailySession()` in
-  `src/lib/kana.ts` sizes a 15- or 30-minute session — due reviews first (a box's due date is
-  `lastSeen` + `REVIEW_INTERVAL_DAYS[box]`: 0, 1, 2, 4, 7, 14 days, minus 4 h of slack), then
+  `src/lib/kana.ts` sizes a 15- or 30-minute session — due reviews first (minus 4 h of slack), then
   the next lessons in learning order (up to 2 or 3, none past `BACKLOG_LIMIT` due signs),
   then consolidation capped at `PRACTICE_PER_SIGN` questions per known sign, then words to
   read. The plan is frozen at start; each step's questions are built as it begins. Days are
@@ -148,10 +156,12 @@ only for editions that have it), the "Kanji" tab right after Kana, and the kana 
 - **The server page** (`src/app/[lang]/kanji/page.tsx`) derives the lessons and up to four
   example words per kanji (`examplesFor()`, in the order of the path), and sends each word once with
   its furigana `segments`; kanji reference words by index. The client never sees a corpus.
-- **Mastery** reuses the kana Leitner boxes (`nextBox`, `MASTERED_BOX`) under
+- **Mastery** is that of the kana (`src/lib/mastery.ts`) under
   `KEYS.kanjiProgress`, keyed by the character, synced as `kanji_progress`. The recommended
-  lesson is the first not mastered up to the learner's current course unit
-  (`KEYS.courseProgress.currentUnit`), else the first not mastered.
+  lesson is the first with a kanji never answered up to the learner's current course unit
+  (`KEYS.courseProgress.currentUnit`), else the first at all.
+- **Review** (`KanjiReview.tsx`): while kanji are due, they take the place of the next lesson at
+  the top of the page, thirty at a time, one question each.
 - **Quiz** (`kanji-ui.ts`): kanji → meaning, reading of an example word, word → missing kanji.
   `buildKanjiOptions()` guarantees no two options share a meaning, or a reading when the
   reading is printed.

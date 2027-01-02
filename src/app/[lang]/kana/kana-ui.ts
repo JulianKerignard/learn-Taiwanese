@@ -1,6 +1,6 @@
 // Pure helpers for the kana page: chart layout, quiz building, word scripts.
 // No React and no storage, so they can be reasoned about on their own. The
-// spaced-mastery rules themselves live in src/lib/kana.ts.
+// spaced-mastery rules themselves live in src/lib/mastery.ts.
 
 import type { QuizItem, QuizOption, SignEntry } from "@/components/signs/quiz";
 import {
@@ -9,10 +9,11 @@ import {
   kanaIdsThrough,
   kanaIndex,
   kanaToRomaji,
-  pickDrillItems,
   readableWords,
   wordKanaIds,
 } from "@/lib/kana";
+import { drawSigns, isMet } from "@/lib/mastery";
+import { shuffleArray } from "@/lib/utils";
 import type { Kana, KanaGroup, KanaLesson, KanaProgress, KanaScript, KanaWord } from "@/types/kana";
 
 /** The corpus, as every part of the page takes it. */
@@ -142,7 +143,7 @@ export function knownThrough(lessons: KanaLesson[], lesson: KanaLesson): Set<str
 }
 
 export const seenIds = (progress: KanaProgress): Set<string> =>
-  new Set(Object.keys(progress).filter((id) => progress[id].seen > 0));
+  new Set(Object.keys(progress).filter((id) => isMet(progress[id])));
 
 type WordScript = KanaScript | "mixed";
 
@@ -164,15 +165,6 @@ export function wordsWith(course: KanaCourse, known: Set<string>, fresh: Set<str
 // ── Questions ─────────────────────────────────────────────────────────
 
 export type DrillMode = "kana-romaji" | "romaji-kana" | "type" | "listen";
-
-function shuffle<T>(items: T[], rand: () => number): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
 
 /** Signs already met. */
 interface Met {
@@ -211,7 +203,7 @@ function wordQuestion(target: Kana, { words, kana }: KanaCourse, known: Set<stri
     sign: target.char,
     title: "Comment se lit ce mot\u00a0?",
     show: { kind: "squares", text: word.term },
-    options: shuffle(readings, rand).map((label) => ({ id: label, label, native: false })),
+    options: shuffleArray(readings, rand).map((label) => ({ id: label, label, native: false })),
     right: word.romaji,
     speech: word.term,
     fact: `${word.term} se lit ${quote(word.romaji)} : ${word.french}.`,
@@ -278,19 +270,9 @@ function buildQuestion(
   };
 }
 
-/** Draws `count` targets, repeating the pool when it is smaller, never twice in a row. */
-export function drawTargets(pool: Kana[], progress: KanaProgress, count: number, rand: () => number): Kana[] {
-  if (pool.length === 0) return [];
-  const out: Kana[] = [];
-  while (out.length < count) {
-    const round = pickDrillItems(pool, progress, count - out.length, rand);
-    if (round.length > 1 && out.length > 0 && round[0].id === out[out.length - 1].id) {
-      [round[0], round[1]] = [round[1], round[0]];
-    }
-    out.push(...round);
-  }
-  return out.slice(0, count);
-}
+/** Draws `count` targets, the fragile ones more often. */
+export const drawTargets = (pool: Kana[], progress: KanaProgress, count: number, rand: () => number): Kana[] =>
+  signsOf(pool, drawSigns(pool.map(({ id }) => id), progress, count, rand));
 
 /** One question per target, going through `modes` in turn. */
 export function questionsFor(
@@ -311,9 +293,13 @@ export function redoQuestions(ids: string[], course: KanaCourse, progress: KanaP
   const known = seenIds(progress);
   const met = { pool: signsOf(course.kana, known), known };
   return (["kana-romaji", "romaji-kana"] as const).flatMap((mode) =>
-    questionsFor(shuffle(signs, rand), [mode], course, met, rand)
+    questionsFor(shuffleArray(signs, rand), [mode], course, met, rand)
   );
 }
+
+/** One more question on a sign given by mistake for another, if it has been met. */
+export const oneMore = (id: string, course: KanaCourse, progress: KanaProgress, rand: () => number): QuizItem | undefined =>
+  isMet(progress[id]) ? redoQuestions([id], course, progress, rand)[0] : undefined;
 
 /** `count` questions of one exercise on the signs `ids`, the fragile ones more often. */
 export function drillQuestions(
@@ -347,10 +333,8 @@ export function buildLessonQuiz(
   const earlier = pool.filter((k) => !lesson.kana.includes(k.id) && !isSpecial(k));
 
   const target = Math.max(10, fresh.length + 2);
-  const review = pickDrillItems(earlier, progress, Math.min(3, Math.max(2, target - fresh.length)), rand);
+  const review = drawTargets(earlier, progress, Math.min(3, Math.max(2, target - fresh.length)), rand);
   const extra = drawTargets(fresh.filter((k) => !isSpecial(k)), progress, Math.max(0, target - fresh.length - review.length), rand);
-  const targets = [...shuffle(fresh, rand), ...shuffle([...review, ...extra], rand)];
+  const targets = [...shuffleArray(fresh, rand), ...shuffleArray([...review, ...extra], rand)];
   return questionsFor(targets, ["kana-romaji", "kana-romaji", "romaji-kana"], course, { pool, known }, rand);
 }
-
-export { kanaIndex };

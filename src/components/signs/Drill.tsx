@@ -8,10 +8,10 @@ import { SKIP_OFFSCREEN } from "@/lib/offscreen";
 import { cn } from "@/lib/cn";
 import { count } from "@/lib/french";
 import { useHashView } from "@/lib/use-hash-view";
+import { isMastered, type SignAnswer, type SignProgress } from "@/lib/mastery";
 import Pick from "./Pick";
-import { resultsOf, type QuizItem, type SignEntry, type SignProgress } from "./quiz";
-import SignCopy from "./SignCopy";
-import SignQuiz from "./SignQuiz";
+import type { QuizItem, SignEntry } from "./quiz";
+import QuizSitting from "./QuizSitting";
 import TickBox from "./TickBox";
 import { useQuiz } from "./useQuiz";
 
@@ -25,11 +25,11 @@ const NONE = "aucun pour l’instant";
 
 type Source = "lessons" | "seen" | "weak";
 
-/** Signs answered at least once and not in ink yet, the most fragile first. */
+/** Signs missed before and not in ink yet, the most fragile first. */
 function weakSigns(signs: SignEntry[], progress: SignProgress, limit: number): SignEntry[] {
   const accuracy = ({ id }: SignEntry) => progress[id].correct / progress[id].seen;
   return signs
-    .filter(({ id }) => progress[id]?.seen > 0 && (progress[id].box ?? 0) <= 2)
+    .filter(({ id }) => progress[id]?.correct < progress[id]?.seen && !isMastered(progress[id]))
     .sort((a, b) => progress[a.id].box - progress[b.id].box || accuracy(a) - accuracy(b))
     .slice(0, limit);
 }
@@ -45,6 +45,7 @@ export default function Drill<Mode extends string>({
   weakLimit,
   noun,
   build,
+  ask,
   onAnswer,
 }: {
   lang: LanguageSegment;
@@ -59,11 +60,12 @@ export default function Drill<Mode extends string>({
   noun: [one: string, many: string];
   /** `count` questions of `mode` on the signs `ids`; `seen` have been met already. */
   build: (ids: string[], seen: string[], mode: Mode, count: number) => QuizItem[];
-  onAnswer: (id: string, correct: boolean) => void;
+  /** One question on a sign already met. */
+  ask: (id: string) => QuizItem | undefined;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   const [view, open] = useHashView();
-  const { quiz, stamped, start, change } = useQuiz(onAnswer);
-  const [done, setDone] = useState(false);
+  const sitting = useQuiz(onAnswer);
   const [mode, setMode] = useState(modes[0].id);
   // null: nothing picked by hand yet.
   const [source, setSource] = useState<Source | null>(null);
@@ -86,8 +88,7 @@ export default function Drill<Mode extends string>({
     : lessons.filter(({ id }) => ticked.has(id)).flatMap((lesson) => lesson.signs);
 
   function launch(ids: string[], questions: number) {
-    start(build(ids, seen.map(({ id }) => id), mode, questions));
-    setDone(false);
+    sitting.start(build(ids, seen.map(({ id }) => id), mode, questions));
     open(DRILL_VIEW);
   }
   const launchAll = () => launch(pool, QUESTIONS);
@@ -96,34 +97,24 @@ export default function Drill<Mode extends string>({
     setPicked(ticked.has(id) ? [...ticked].filter((other) => other !== id) : [...ticked, id]);
   }
 
-  if (quiz.items.length > 0 && view === DRILL_VIEW) {
-    if (done) {
-      return (
-        <SignCopy
-          lang={lang}
-          title="Quiz terminé"
-          head={head}
-          noun={noun}
-          results={resultsOf(quiz)}
-          signs={signs}
-          progress={progress}
-          stamped={stamped}
-          actions={() => [
-            { label: `Encore ${QUESTIONS} questions`, onClick: launchAll },
-            { label: "Changer les réglages", onClick: () => open(null) },
-          ]}
-          onRedo={(ids) => launch(ids, 2 * ids.length)}
-        />
-      );
-    }
+  if (sitting.quiz.items.length > 0 && view === DRILL_VIEW) {
     return (
-      <SignQuiz
+      <QuizSitting
+        sitting={sitting}
         title="Quiz"
-        quiz={quiz}
-        last="Voir ma copie"
-        onChange={change}
-        onDone={() => setDone(true)}
+        copyTitle="Quiz terminé"
+        ask={ask}
         onExit={() => open(null)}
+        lang={lang}
+        head={head}
+        noun={noun}
+        signs={signs}
+        progress={progress}
+        actions={() => [
+          { label: `Encore ${QUESTIONS} questions`, onClick: launchAll },
+          { label: "Changer les réglages", onClick: () => open(null) },
+        ]}
+        onRedo={(ids) => launch(ids, 2 * ids.length)}
       />
     );
   }

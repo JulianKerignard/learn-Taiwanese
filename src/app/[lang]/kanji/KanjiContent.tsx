@@ -1,26 +1,26 @@
 "use client";
 
-import { useCallback } from "react";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
 import { DRILL_VIEW } from "@/components/signs/Drill";
 import { NextStep } from "@/components/signs/NextLesson";
 import { WHILE_ON_STAGE } from "@/components/signs/Stage";
 import { sheetSign } from "@/components/signs/useSheetSign";
+import { useSignProgress } from "@/components/signs/useSignProgress";
 import Tabs from "@/components/Tabs";
 import { cn } from "@/lib/cn";
 import { readsBasicHiragana } from "@/lib/display";
-import { isMastered, nextBox } from "@/lib/kanji";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { KEYS, storageGet, storageSet } from "@/lib/storage";
+import { isMastered } from "@/lib/mastery";
+import { KEYS, storageGet } from "@/lib/storage";
 import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { currentHashView, useHashView } from "@/lib/use-hash-view";
 import type { PathProgress } from "@/types/course";
 import type { KanaProgress } from "@/types/kana";
-import type { KanjiProgress } from "@/types/kanji";
 import type { KanjiCourse } from "./kanji-ui";
 import KanjiDrill from "./KanjiDrill";
 import KanjiPath from "./KanjiPath";
+import { REVIEW_VIEW } from "./KanjiReview";
 import KanjiWall from "./KanjiWall";
 
 type Tab = "path" | "wall" | "drill";
@@ -31,8 +31,6 @@ const TABS: { id: Tab; label: string }[] = [
   { id: "drill", label: "Quiz" },
 ];
 
-const EMPTY: KanjiProgress = {};
-const readProgress = () => storageGet<KanjiProgress>(KEYS.kanjiProgress, EMPTY);
 const clock = () => Date.now();
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
@@ -73,24 +71,12 @@ export default function KanjiContent({
   const [view, open] = useHashView();
   /** The tab of the sitting named in the URL. */
   const tabOf = (id: string | null): Tab | null =>
-    id === DRILL_VIEW ? "drill" : course.lessons.some((lesson) => lesson.unitId === id) ? "path" : null;
+    id === DRILL_VIEW ? "drill" : id === REVIEW_VIEW || course.lessons.some((lesson) => lesson.unitId === id) ? "path" : null;
   const [picked, setTab] = useClientState<Tab>(() => tabOf(currentHashView()) ?? (sheetSign() ? "wall" : "path"), "path");
   // Back and Forward reach a sitting from whichever tab they find open.
   const tab = tabOf(view) ?? picked;
-  const [progress, setProgress, ready] = useStoredState(readProgress, EMPTY);
+  const { progress, ready, record } = useSignProgress(KEYS.kanjiProgress);
   const [{ currentUnit, kana, readsKana }] = useStoredState(readLearner, NEWCOMER);
-
-  const record = useCallback(
-    (char: string, correct: boolean) => {
-      // From the store, not from this tab's state: another tab or a sync may
-      // have written since, and its answers would be erased.
-      const stored = readProgress();
-      const next = { ...stored, [char]: nextBox(stored[char], correct, clock()) };
-      storageSet(KEYS.kanjiProgress, next);
-      setProgress(next);
-    },
-    [setProgress]
-  );
 
   function pickTab(id: Tab) {
     setTab(id);

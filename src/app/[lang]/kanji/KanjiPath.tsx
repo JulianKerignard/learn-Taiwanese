@@ -4,21 +4,26 @@ import type { ReactNode } from "react";
 import InkCount from "@/components/signs/InkCount";
 import LessonRow from "@/components/signs/LessonRow";
 import NextLesson from "@/components/signs/NextLesson";
+import { useQuiz } from "@/components/signs/useQuiz";
 import { cn } from "@/lib/cn";
-import { isLessonMastered } from "@/lib/kanji";
 import { LANGUAGES, levelName, type LanguageSegment } from "@/lib/language";
+import { allMastered, dueSigns, type SignAnswer } from "@/lib/mastery";
 import { SKIP_OFFSCREEN } from "@/lib/offscreen";
+import { useClientState } from "@/lib/use-client-state";
 import { useHashView } from "@/lib/use-hash-view";
 import type { KanjiProgress } from "@/types/kanji";
 import { NOUN, lessonGroups, nextLesson, type KanjiCourse, type PageLesson } from "./kanji-ui";
 import KanjiLesson from "./KanjiLesson";
+import KanjiReview, { REVIEW_VIEW } from "./KanjiReview";
 
 /** Squares to a line in the list of lessons. */
 const PER_LINE = 10;
 
+const clock = () => Date.now();
+
 const signsOf = (lesson: PageLesson) => lesson.kanji.map((char) => ({ id: char, text: char }));
 
-/** The lesson to take now, or what comes `before` it, then all of them, by level. An open one takes the page over. */
+/** The kanji to review, the lesson to take now or what comes `before` it, then all of them, by level. An open one takes the page over. */
 export default function KanjiPath({
   lang,
   course,
@@ -35,12 +40,14 @@ export default function KanjiPath({
   progress: KanjiProgress;
   ready: boolean;
   before: ReactNode;
-  onAnswer: (char: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   const { lessons } = course;
   const language = LANGUAGES[lang];
   // In the URL: Back closes the lesson instead of leaving the page.
   const [openId, open] = useHashView();
+  const [now] = useClientState(clock, 0);
+  const review = useQuiz(onAnswer);
 
   const at = lessons.findIndex((lesson) => lesson.unitId === openId);
   if (at >= 0) {
@@ -61,10 +68,18 @@ export default function KanjiPath({
 
   const isCurrent = (lesson: PageLesson) => lesson.path && lesson.unitNumber === currentUnit;
   const next = nextLesson(lessons, progress, currentUnit);
+  const taught = new Set(lessons.flatMap((lesson) => lesson.kanji));
+  const due = dueSigns(progress, now).filter((char) => taught.has(char));
+  const reviewing = openId === REVIEW_VIEW && review.quiz.items.length > 0;
+  const toReview = (reviewing || due.length > 0) && (
+    <KanjiReview {...{ lang, course, progress, due, next, open }} sitting={review} onStage={reviewing} />
+  );
+  if (reviewing) return toReview;
   return (
     <div className="page grid gap-y-14 pt-8 md:gap-y-20 md:pt-12">
       {/* The prerender holds a first visit: see .until-ready. */}
-      {before ||
+      {toReview ||
+        before ||
         (next && (
           <NextLesson
             above={`Leçon ${next.number}`}
@@ -103,7 +118,7 @@ export default function KanjiPath({
                   signs={signsOf(lesson)}
                   progress={progress}
                   perLine={PER_LINE}
-                  done={ready && isLessonMastered(lesson, progress)}
+                  done={ready && allMastered(lesson.kanji, progress)}
                   language={language}
                   onOpen={() => open(lesson.unitId)}
                   className={cn(
