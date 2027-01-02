@@ -275,7 +275,7 @@ const mergeKanaDaily = records((local, remote) => ({
   )(local.days, remote.days),
 }));
 
-const mergeTones = perEntry(highest(({ total, correct }) => [count(total), count(correct)]));
+const mergeTries = perEntry(highest(({ total, correct }) => [count(total), count(correct)]));
 
 const mergeTestResults = unionBy(({ testId, date }) => `${testId}|${date}`, keepLocal);
 
@@ -298,7 +298,8 @@ const SYNCED: [key: string, remote: string, merge: MergeFn][] = [
   [KEYS.kanaProgress, "kana_progress", mergeMastery],
   [KEYS.kanjiProgress, "kanji_progress", mergeMastery],
   [KEYS.kanaDaily, "kana_daily", mergeKanaDaily],
-  [KEYS.toneDrillProgress, "tone_drill", mergeTones],
+  [KEYS.toneDrillProgress, "tone_drill", mergeTries],
+  [KEYS.accentDrillProgress, "accent_drill", mergeTries],
   [KEYS.readingKnownWords, "reading_known_words", unionStrings],
   [KEYS.testResults, "test_results", mergeTestResults],
 ];

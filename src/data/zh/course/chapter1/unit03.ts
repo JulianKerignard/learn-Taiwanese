@@ -104,7 +104,7 @@ export const unit03: CourseUnit = {
         },
         {
           type: "example",
-          native: "蘋果 / 遊泳 / 男友",
+          native: "蘋果 / 游泳 / 男友",
           romanization: "píngguǒ / yóuyǒng / nányǒu",
           translation: "pomme, nager, petit ami",
           content: "Ton 2+3 : montée puis descente-remontée.",

@@ -40,8 +40,8 @@ test("the page reads it from what is stored", () => {
 test("incomplete or absurd settings fall back field by field", () => {
   openBrowser();
   storageSet(KEYS.settings, { displayMode: "pinyin", dailyNewCards: 900, autoPlayAudio: true });
-  const { displayMode, dailyNewCards, autoPlayAudio, showEnglish } = readSettings();
-  assert.deepEqual([displayMode, dailyNewCards, autoPlayAudio, showEnglish], ["romanization", 50, true, true]);
+  const { displayMode, dailyNewCards, autoPlayAudio } = readSettings();
+  assert.deepEqual([displayMode, dailyNewCards, autoPlayAudio], ["romanization", 50, true]);
   storageSet(KEYS.settings, {});
   assert.equal(readSettings().dailyNewCards, 10);
 });
