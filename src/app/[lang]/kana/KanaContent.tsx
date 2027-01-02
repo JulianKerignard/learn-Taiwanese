@@ -1,17 +1,18 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useState } from "react";
 import ContentsRow from "@/components/ContentsRow";
 import PageHead from "@/components/PageHead";
 import { DRILL_VIEW } from "@/components/signs/Drill";
 import Pick from "@/components/signs/Pick";
 import { WHILE_ON_STAGE } from "@/components/signs/Stage";
 import { sheetSign } from "@/components/signs/useSheetSign";
+import { useSignProgress } from "@/components/signs/useSignProgress";
 import Tabs from "@/components/Tabs";
 import { cn } from "@/lib/cn";
-import { isMastered, nextBox } from "@/lib/kana";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
-import { KEYS, storageGet, storageSet } from "@/lib/storage";
+import { isMastered } from "@/lib/mastery";
+import { KEYS, storageGet } from "@/lib/storage";
 import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { currentHashView, useHashView } from "@/lib/use-hash-view";
 import type { KanaProgress, KanaScript } from "@/types/kana";
@@ -37,12 +38,9 @@ const SCRIPTS: { id: KanaScript; label: string }[] = [
   { id: "katakana", label: "Katakana" },
 ];
 
-const EMPTY: KanaProgress = {};
 /** Share of the hiragana mastered from which the kanji are suggested. */
 const KANJI_READY = 0.75;
-const readProgress = () => storageGet<KanaProgress>(KEYS.kanaProgress, EMPTY);
 const hasKanji = () => Object.keys(storageGet(KEYS.kanjiProgress, {})).length > 0;
-const clock = () => Date.now();
 
 /**
  * The kana reading course: a daily session, the lessons it is made of, the
@@ -64,21 +62,9 @@ export default function KanaContent({ lang, course }: { lang: LanguageSegment; c
   );
   // Back and Forward reach a sitting from whichever tab they find open.
   const tab = tabOf(view) ?? picked;
-  const [progress, setProgress, ready] = useStoredState(readProgress, EMPTY);
+  const { progress, ready, record } = useSignProgress(KEYS.kanaProgress);
   /** Whether the chart prints what the signs say. */
   const [spelt, setSpelt] = useState(true);
-
-  const record = useCallback(
-    (id: string, correct: boolean) => {
-      // From the store, not from this tab's state: another tab or a sync may
-      // have written since, and its answers would be erased.
-      const stored = readProgress();
-      const next = { ...stored, [id]: nextBox(stored[id], correct, clock()) };
-      storageSet(KEYS.kanaProgress, next);
-      setProgress(next);
-    },
-    [setProgress]
-  );
 
   function pickTab(id: Tab) {
     setTab(id);

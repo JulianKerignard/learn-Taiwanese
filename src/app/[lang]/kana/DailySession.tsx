@@ -12,10 +12,11 @@ import { cn } from "@/lib/cn";
 import { count, duration, longDay, shortWeekday } from "@/lib/french";
 import { dailyStreak, dayKey, dueKana, type DailyPlan } from "@/lib/kana";
 import { LANGUAGES, type LanguageConfig, type LanguageSegment } from "@/lib/language";
+import type { SignAnswer } from "@/lib/mastery";
 import { useHashView } from "@/lib/use-hash-view";
 import { shiftedDayKey } from "@/lib/utils";
 import type { Kana, KanaDaily, KanaProgress } from "@/types/kana";
-import { NOUN, entryOf, signsOf, type KanaCourse } from "./kana-ui";
+import { NOUN, entryOf, oneMore, signsOf, type KanaCourse } from "./kana-ui";
 import KanaDiscover from "./KanaDiscover";
 import { BONUS_QUESTIONS, isOver, sessionResults, useDailySession, type Session } from "./useDailySession";
 
@@ -39,7 +40,7 @@ export default function DailySession({
   ready: boolean;
   /** False while another tab of the page is shown: the session waits, clock stopped. */
   active: boolean;
-  onAnswer: (id: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   const [view, open] = useHashView();
   const onStage = active && view === SESSION_VIEW;
@@ -84,7 +85,7 @@ export default function DailySession({
         signs={kana.map(entryOf)}
         progress={progress}
         stamped={stamped}
-        note={tomorrow(kana, progress, now, toRedo(results, progress).size)}
+        note={tomorrow(kana, progress, now, toRedo(results).size)}
         figures={fresh > 0 ? [["Signes nouveaux", String(fresh)], time] : [time]}
         actions={(passed) => (passed ? [leave, more] : [more, leave])}
         onRedo={(ids) => start(true, ids)}
@@ -129,6 +130,7 @@ export default function DailySession({
           title={title}
           quiz={step.quiz}
           last={last ? "Finir la séance" : "Passer à la suite"}
+          ask={(id) => oneMore(id, course, progress, Math.random)}
           onChange={daily.answer}
           onDone={daily.next}
           onExit={exit}

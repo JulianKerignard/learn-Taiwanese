@@ -5,7 +5,7 @@ import Mixed from "@/components/Mixed";
 import { Stamp } from "@/components/RedPen";
 import { cn } from "@/lib/cn";
 import type { LanguageConfig } from "@/lib/language";
-import type { KanaMastery } from "@/types/kana";
+import type { SignProgress } from "@/lib/mastery";
 import { SignGrid, SignSquare } from "./Ink";
 
 /**
@@ -31,7 +31,7 @@ export default function LessonRow({
   title: string;
   note?: string;
   signs: { id: string; text: string }[];
-  progress: Record<string, KanaMastery>;
+  progress: SignProgress;
   /** Squares to a line. On a wide screen the squares of all the rows line up. */
   perLine: 6 | 10;
   /** Every sign mastered. */

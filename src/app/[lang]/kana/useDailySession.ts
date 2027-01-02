@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useEffectEvent, useMemo, useRef } from "react";
-import { newQuiz, resultsOf, type Quiz, type QuizResult } from "@/components/signs/quiz";
+import { newQuiz, resultsOf, type Quiz } from "@/components/signs/quiz";
 import { checkAchievements } from "@/lib/gamification";
 import { dayKey, pausedSession, planDailySession, type DailyGoal, type DailyPlan } from "@/lib/kana";
+import { isMet, type SignAnswer } from "@/lib/mastery";
 import { KEYS, addStudyTime, getGamification, saveGamification, stampDay, storageGet, storageKey, storageSet } from "@/lib/storage";
 import { useClientState, useStoredState } from "@/lib/use-client-state";
 import { shuffleArray } from "@/lib/utils";
@@ -106,7 +107,7 @@ export function useDailySession({
   progress: KanaProgress;
   /** The session is on screen: its clock runs. */
   onStage: boolean;
-  onAnswer: (id: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   const { kana, lessons } = course;
   const [daily, setDaily] = useStoredState(readDaily, EMPTY_DAILY);
@@ -237,10 +238,10 @@ export function useDailySession({
     next: () => session && enter({ ...session, at: session.at + 1 }),
     /** The sign or the word on screen, in the step under way. */
     show: (index: number) => session && keep(change(session, { index })),
-    answer(quiz: Quiz, answered?: QuizResult) {
+    answer(quiz: Quiz, answered?: SignAnswer) {
       if (!session) return;
-      const isNew = answered && !progress[answered.id]?.seen;
-      if (answered) onAnswer(answered.id, answered.correct);
+      const isNew = answered && !isMet(progress[answered.id]);
+      if (answered) onAnswer(answered);
       keep(change(session, { quiz }), (day) =>
         answered ? { ...day, answers: day.answers + 1, learned: day.learned + (isNew ? 1 : 0) } : day
       );

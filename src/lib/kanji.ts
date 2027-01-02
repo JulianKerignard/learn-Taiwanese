@@ -1,23 +1,14 @@
-// The kanji course: which kanji a unit introduces, example words, drills.
+// The kanji course: which kanji a unit introduces, example words, choices.
 //
 // Pure functions only — no React, no storage — so the validator derives the
-// lessons exactly as the page does.
-//
-// Mastery reuses the kana course's Leitner scheme (src/lib/kana.ts) as is: the
-// stored record is the same type (KanjiMastery = KanaMastery), only the key
-// differs — the char here, Kana.id there.
+// lessons exactly as the page does. How well a kanji is known and when it comes
+// back is in src/lib/mastery.ts, keyed by the character.
 
 import { isKanji } from "@/lib/japanese";
-import {
-  isLessonMastered as isKanaLessonMastered,
-  lessonMastery as kanaLessonMastery,
-  pickDrillItems as pickKanaDrillItems,
-} from "@/lib/kana";
+import { toHiragana } from "@/lib/kana-reading";
+import { shuffleArray } from "@/lib/utils";
 import type { VocabularyItem } from "@/types";
-import type { Kana, KanaLesson } from "@/types/kana";
-import type { Kanji, KanjiExample, KanjiLesson, KanjiProgress } from "@/types/kanji";
-
-export { MASTERED_BOX, MAX_BOX, isMastered, nextBox } from "@/lib/kana";
+import type { Kanji, KanjiExample, KanjiLesson } from "@/types/kanji";
 
 /** What the derivation needs from a course unit — CourseUnit fits, and so does a lighter projection. */
 export interface KanjiSourceUnit {
@@ -96,46 +87,9 @@ export function examplesFor(char: string, units: KanjiSourceUnit[], limit: numbe
   return [...found.values()].slice(0, limit);
 }
 
-// ── Mastery ───────────────────────────────────────────────────────────
-//
-// The kana helpers below are typed on Kana / KanaLesson but read nothing from
-// them except the key (`id`) and the list of keys (`kana`). The adapters hand
-// them exactly that, so the weighting and the thresholds live in one place.
-
-const asKanaLesson = (lesson: KanjiLesson) => ({ kana: lesson.kanji }) as KanaLesson;
-
-/** 0..1, same rule as a kana lesson: each kanji counts up to the mastery threshold. */
-export const lessonMastery = (lesson: KanjiLesson, progress: KanjiProgress): number =>
-  kanaLessonMastery(asKanaLesson(lesson), progress);
-
-export const isLessonMastered = (lesson: KanjiLesson, progress: KanjiProgress): boolean =>
-  isKanaLessonMastered(asKanaLesson(lesson), progress);
-
-/** Weighted draw without replacement — low boxes and stale kanji first. See pickDrillItems in src/lib/kana.ts. */
-export function pickKanjiDrillItems(
-  pool: Kanji[],
-  progress: KanjiProgress,
-  count: number,
-  rand: () => number
-): Kanji[] {
-  const byChar = kanjiIndex(pool);
-  const keys = [...byChar.keys()].map((char) => ({ id: char }) as Kana);
-  return pickKanaDrillItems(keys, progress, count, rand).map((key) => byChar.get(key.id)!);
-}
-
 // ── Multiple choice ───────────────────────────────────────────────────
 
 export type KanjiQuizKind = "meaning" | "reading";
-
-/** Katakana ァ…ヶ sit 0x60 above hiragana: folds an on'yomi onto the kun'yomi alphabet. */
-function toHiragana(text: string): string {
-  let out = "";
-  for (const char of text) {
-    const code = char.codePointAt(0)!;
-    out += code >= 0x30a1 && code <= 0x30f6 ? String.fromCodePoint(code - 0x60) : char;
-  }
-  return out;
-}
 
 /** "た.べる" → "たべる", "ジッ" → "じっ": every reading as it would be heard. */
 export function kanjiReadings(k: Kanji): string[] {
@@ -158,15 +112,6 @@ function meaningKey(meaning: string): string {
       .replace(/^(se |s')/, "")
       .trim();
   return fold(meaning.replace(/\(.*?\)/g, "").trim()) || fold(meaning);
-}
-
-function shuffle<T>(items: T[], rand: () => number): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(rand() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
 }
 
 /**
@@ -194,12 +139,12 @@ export function buildKanjiOptions(
 
   const chosen: Kanji[] = [target];
   const taken = new Set(answers(target));
-  for (const k of tiers.flatMap((tier) => shuffle(tier, rand))) {
+  for (const k of tiers.flatMap((tier) => shuffleArray(tier, rand))) {
     if (chosen.length >= count) break;
     const own = answers(k);
     if (own.length === 0 || own.some((a) => taken.has(a))) continue;
     chosen.push(k);
     own.forEach((a) => taken.add(a));
   }
-  return shuffle(chosen, rand);
+  return shuffleArray(chosen, rand);
 }

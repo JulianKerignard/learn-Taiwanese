@@ -4,7 +4,7 @@ import { memo, type CSSProperties, type ReactNode } from "react";
 import { useContentLang } from "@/components/ContentLanguage";
 import { Cross } from "@/components/RedPen";
 import { cn } from "@/lib/cn";
-import { isMastered } from "@/lib/kana";
+import { isMastered } from "@/lib/mastery";
 import type { KanaMastery } from "@/types/kana";
 
 type Mastery = KanaMastery | undefined;
@@ -12,7 +12,7 @@ type Mastery = KanaMastery | undefined;
 /** The grey of a model to go over: 3:1 on white, which is why the squares stay white on a tinted row. */
 export const TRACED = "color-mix(in oklab, var(--spot) 62%, white)";
 
-/** How far the pen has gone after one right answer in a row, then two. A character leaves a margin in its square. */
+/** How far the pen has gone once a sign has been found on one day, then on two. A character leaves a margin in its square. */
 const PEN_AT = ["", "38%", "62%"];
 
 /** Answered, and wrong the last time. */
@@ -81,7 +81,7 @@ interface SquareProps {
 
 /**
  * A sign written as far as it is known: only traced until it has been read, a
- * third in ink per right answer in a row, black once mastered.
+ * third in ink per day it was found on, black once mastered.
  */
 function Written({ text, mastery, caption }: SquareProps) {
   const lang = useContentLang();

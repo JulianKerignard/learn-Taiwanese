@@ -2,8 +2,9 @@
 
 import Drill from "@/components/signs/Drill";
 import type { LanguageSegment } from "@/lib/language";
+import type { SignAnswer } from "@/lib/mastery";
 import type { KanjiProgress } from "@/types/kanji";
-import { NOUN, drillQuestions, entryOf, type DrillMode, type KanjiCourse } from "./kanji-ui";
+import { NOUN, drillQuestions, entryOf, oneMore, type DrillMode, type KanjiCourse } from "./kanji-ui";
 
 const MODES: { id: DrillMode; label: string; note: string }[] = [
   { id: "meaning", label: "Le sens", note: "Un kanji, quatre sens" },
@@ -23,7 +24,7 @@ export default function KanjiDrill({
   lang: LanguageSegment;
   course: KanjiCourse;
   progress: KanjiProgress;
-  onAnswer: (char: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   return (
     <Drill
@@ -36,6 +37,7 @@ export default function KanjiDrill({
       weakLimit={WEAK_LIMIT}
       noun={NOUN}
       build={(ids, seen, mode, count) => drillQuestions({ ids, seen, mode, count }, course, progress, Math.random)}
+      ask={(id) => oneMore(id, course, progress, Math.random)}
       onAnswer={onAnswer}
     />
   );

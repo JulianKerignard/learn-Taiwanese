@@ -1,8 +1,7 @@
 import Tally from "@/components/Tally";
 import { cn } from "@/lib/cn";
 import { count } from "@/lib/french";
-import { isMastered } from "@/lib/kana";
-import type { SignProgress } from "./quiz";
+import { isMastered, type SignProgress } from "@/lib/mastery";
 
 /** How many of these signs are in ink: "31 / 46 acquis", under as many squares filled in with `squares`. */
 export default function InkCount({

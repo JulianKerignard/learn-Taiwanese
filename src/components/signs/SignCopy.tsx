@@ -4,8 +4,9 @@ import MarkedCopy, { TO_REDO } from "@/components/MarkedCopy";
 import Mixed from "@/components/Mixed";
 import Squares from "@/components/Squares";
 import { LANGUAGES, type LanguageSegment, type SignKey } from "@/lib/language";
+import type { SignAnswer, SignProgress } from "@/lib/mastery";
 import { SignGrid, SignSquare } from "./Ink";
-import { toRedo, type QuizResult, type SignEntry, type SignProgress } from "./quiz";
+import { toRedo, type SignEntry } from "./quiz";
 
 interface Action {
   label: string;
@@ -25,7 +26,7 @@ export default function SignCopy({
   signs,
   progress,
   stamped,
-  note = "Chaque bonne réponse d’affilée met un signe un peu plus à l’encre. À trois, il est acquis.",
+  note = "Un signe prend de l’encre chaque fois que tu le retrouves un autre jour. À la troisième, il est acquis.",
   figures,
   actions,
   onRedo,
@@ -37,7 +38,7 @@ export default function SignCopy({
   head: SignKey;
   /** What the signs are called: one, several. */
   noun: [one: string, many: string];
-  results: QuizResult[];
+  results: SignAnswer[];
   /** The ones asked are picked out. */
   signs: SignEntry[];
   progress: SignProgress;
@@ -54,7 +55,7 @@ export default function SignCopy({
   const { contentLang } = LANGUAGES[lang];
   const right = results.filter(({ correct }) => correct).length;
   const asked = new Set(results.map(({ id }) => id));
-  const missed = toRedo(results, progress);
+  const missed = toRedo(results);
   const again = signs.filter(({ id }) => missed.has(id));
   const known = signs.filter(({ id }) => asked.has(id) && !missed.has(id));
   return (

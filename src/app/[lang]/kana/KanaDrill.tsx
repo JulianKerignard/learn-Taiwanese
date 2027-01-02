@@ -2,8 +2,9 @@
 
 import Drill from "@/components/signs/Drill";
 import type { LanguageSegment } from "@/lib/language";
+import type { SignAnswer } from "@/lib/mastery";
 import type { KanaProgress, KanaScript } from "@/types/kana";
-import { NOUN, drillQuestions, entryOf, lessonsOf, type DrillMode, type KanaCourse } from "./kana-ui";
+import { NOUN, drillQuestions, entryOf, lessonsOf, oneMore, type DrillMode, type KanaCourse } from "./kana-ui";
 
 const MODES: { id: DrillMode; label: string; note: string }[] = [
   { id: "kana-romaji", label: "Lire", note: "Un signe, quatre lectures" },
@@ -26,7 +27,7 @@ export default function KanaDrill({
   script: KanaScript;
   course: KanaCourse;
   progress: KanaProgress;
-  onAnswer: (id: string, correct: boolean) => void;
+  onAnswer: (answer: SignAnswer) => void;
 }) {
   return (
     <Drill
@@ -39,6 +40,7 @@ export default function KanaDrill({
       weakLimit={WEAK_LIMIT}
       noun={NOUN}
       build={(ids, seen, mode, count) => drillQuestions({ ids, seen, mode, count }, course, progress, Math.random)}
+      ask={(id) => oneMore(id, course, progress, Math.random)}
       onAnswer={onAnswer}
     />
   );
