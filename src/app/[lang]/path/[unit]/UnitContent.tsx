@@ -68,7 +68,8 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
   const needed = Math.ceil(unit.requiredScore * questions.length);
   const done = progress.completedUnits.includes(unit.id);
   const best = progress.unitScores[unit.id];
-  const locked = ready && !isUnitUnlocked(unit.id, unit, progress);
+  // Prerendered as a first visitor reads it, so that nothing moves when the page comes to life.
+  const locked = !isUnitUnlocked(unit.id, unit, progress);
   const current = { id: progress.currentUnit, position: chapters.flatMap((c) => c.unitIds).indexOf(progress.currentUnit) + 1 };
 
   const tabs = [
@@ -145,7 +146,7 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
             ? `Ta meilleure note\u00a0: ${Math.round(best * 100)} %`
             : undefined
       }
-      locked={locked}
+      locked={ready && locked}
       onOpen={() => open("questions")}
     >
       {done && next && (
@@ -180,7 +181,7 @@ export default function UnitContent({ lang, unit, questions, position, chapters,
           <Inline>{unit.description}</Inline>
         </p>
         {locked && prerequisite && (
-          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className={cn("mt-5 flex flex-wrap items-center gap-x-6 gap-y-3", !ready && "first-visit")}>
             <p>
               Cette unité s’ouvrira quand tu auras réussi l’unité {prerequisite.position}.
               {current.position !== prerequisite.position && ` Tu en es à l’unité ${current.position}.`}

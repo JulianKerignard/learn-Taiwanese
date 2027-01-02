@@ -112,8 +112,8 @@ export default function HomeContent({
         <Hero lang={lang} headline={goodbye(language, course, learner, nextReturn(cards, dailyNewCards))} quiet className={wait} />
       )}
 
-      <div className="page grid gap-x-16 gap-y-14 lg:grid-cols-[1.35fr_1fr]">
-        <section className={wait}>
+      <div className={cn("page grid gap-x-16 gap-y-14 lg:grid-cols-[1.35fr_1fr]", wait)}>
+        <section>
           {started ? (
             <>
               <h2 className="mb-3 text-xl md:text-2xl">Aujourd’hui</h2>
@@ -130,7 +130,7 @@ export default function HomeContent({
 
         <section>
           <div className="mb-3 flex items-baseline justify-between gap-4">
-            <h2 className={cn("text-xl md:text-2xl", wait)}>{streak > 1 ? `${streak} jours d’affilée` : "Un tampon par jour"}</h2>
+            <h2 className="text-xl md:text-2xl">{streak > 1 ? `${streak} jours d’affilée` : "Un tampon par jour"}</h2>
             <IntentLink href={langHref(lang, "/progress")} className="link tap-target text-sm">
               Progression
             </IntentLink>
