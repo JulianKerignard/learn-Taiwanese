@@ -12,7 +12,7 @@ import PageHead from "@/components/PageHead";
 import RichText, { Inline, PROSE } from "@/components/RichText";
 import { Glyph } from "@/components/Squares";
 import Tabs from "@/components/Tabs";
-import Vocabulary from "@/components/Vocabulary";
+import Vocabulary, { type Cards } from "@/components/Vocabulary";
 import { cn } from "@/lib/cn";
 import type { Asked } from "@/lib/exercises";
 import { LANGUAGES, langHref, type LanguageSegment } from "@/lib/language";
@@ -48,6 +48,18 @@ export default function LessonContent({ lang, lesson, questions }: Props) {
   const first = tabs[0].id;
   const view = tabs.find((tab) => tab.id === hash)?.id ?? first;
 
+  const words: Cards = {
+    words: lesson.vocabulary,
+    prefix: lesson.id,
+    lessonId: lesson.id,
+    reviewHref: langHref(lang, `/revision/${lesson.slug}`),
+    onAdd: (cards) => {
+      const progress = getProgress();
+      progress.termsLearned = Math.max(progress.termsLearned, cards.filter((card) => card.repetitions > 0).length);
+      saveProgress(progress);
+    },
+  };
+
   function complete() {
     const progress = getProgress();
     if (!progress.lessonsCompleted.includes(lesson.id)) {
@@ -79,6 +91,7 @@ export default function LessonContent({ lang, lesson, questions }: Props) {
           </button>
         }
         sign={{ text: lesson.icon, readings: [] }}
+        words={words}
         onward={(look) =>
           done ? (
             another(look)
@@ -136,19 +149,7 @@ export default function LessonContent({ lang, lesson, questions }: Props) {
       <div id={`panel-${view}`} role="tabpanel" aria-labelledby={`tab-${view}`} className="page">
         {view === "cours" && <CourseContent sections={sections}>{invitation}</CourseContent>}
 
-        {view === "vocabulaire" && (
-          <Vocabulary
-            words={lesson.vocabulary}
-            prefix={lesson.id}
-            lessonId={lesson.id}
-            reviewHref={langHref(lang, `/revision/${lesson.slug}`)}
-            onAdd={(cards) => {
-              const progress = getProgress();
-              progress.termsLearned = Math.max(progress.termsLearned, cards.filter((card) => card.repetitions > 0).length);
-              saveProgress(progress);
-            }}
-          />
-        )}
+        {view === "vocabulaire" && <Vocabulary {...words} />}
 
         {view === "phrases" && (
           <div className="grid gap-x-16 gap-y-14 lg:grid-cols-[1fr_22rem]">

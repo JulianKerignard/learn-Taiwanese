@@ -14,7 +14,7 @@ import { addNewCards, getCards } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import type { SM2Card, VocabularyItem } from "@/types";
 
-interface Cards {
+export interface Cards {
   words: VocabularyItem[];
   /** A card is `${prefix}-${term}`: the learner's reviews are filed under these ids. */
   prefix: string;
@@ -102,7 +102,8 @@ function Word({ word }: { word: VocabularyItem }) {
   );
 }
 
-function AddWords({ words, prefix, lessonId, reviewHref, onAdd }: Cards) {
+/** The button that turns words into review cards, then the way to review them. */
+export function AddWords({ words, prefix, lessonId, reviewHref, onAdd, look = "btn-primary" }: Cards & { look?: string }) {
   const idOf = (word: VocabularyItem) => `${prefix}-${word.term}`;
   const [known, setKnown, ready] = useStoredState(() => {
     const ids = new Set(getCards().map((card) => card.id));
@@ -138,7 +139,7 @@ function AddWords({ words, prefix, lessonId, reviewHref, onAdd }: Cards) {
     <div ref={panel} tabIndex={-1} className={cn("focus-visible:outline-none", !ready && "until-ready")}>
       {missing > 0 ? (
         <>
-          <button type="button" onClick={add} className="btn-primary max-md:w-full">
+          <button type="button" onClick={add} className={cn(look, "max-md:w-full")}>
             {known > 0
               ? `Ajouter ${missing > 1 ? `les ${missing} mots qui manquent` : "le mot qui manque"}`
               : plural
@@ -148,7 +149,7 @@ function AddWords({ words, prefix, lessonId, reviewHref, onAdd }: Cards) {
           <p className="mt-3 text-sm text-soft">
             {known > 0
               ? `${known > 1 ? `${known} sont déjà` : "Un est déjà"} dans tes cartes de révision.`
-              : "Tes cartes de révision les ramèneront chacun au moment où tu allais l’oublier."}
+              : `Tes cartes de révision ${plural ? "les ramèneront chacun" : "le ramèneront"} au moment où tu allais l’oublier.`}
           </p>
         </>
       ) : (
