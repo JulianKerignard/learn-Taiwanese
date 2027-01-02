@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { isNewCard } from "@/lib/cards";
 import { readSettings } from "@/lib/display";
 import { composeSession, type Grade, type Schedule } from "@/lib/fsrs";
-import { distractorPool, planSitting, recordAnswer, type Step } from "@/lib/review";
+import { bringBack, distractorPool, planSitting, recordAnswer, type Step } from "@/lib/review";
 import { getCards } from "@/lib/storage";
 import { useClientState } from "@/lib/use-client-state";
 import type { Achievement, SM2Card, SM2Grade } from "@/types";
@@ -24,7 +24,7 @@ interface Sitting {
   cards: SM2Card[];
   /** The whole deck, due or not. */
   deck: SM2Card[];
-  /** Where wrong answers are taken from. */
+  /** Every card, shuffled, those of the deck first: where wrong answers are taken from. */
   pool: SM2Card[];
 }
 
@@ -66,25 +66,26 @@ export function useReview(filter?: (cards: SM2Card[]) => SM2Card[]) {
     const right = value >= 2;
     const tries = steps.slice(0, at + 1).filter((s) => s.kind === "ask" && s.card.id === card.id).length;
     const back = wait < SOON && tries < MAX_TRIES;
+    const known = Object.values(outcomes).flatMap((o) => (o.known ? [o.card] : []));
     // A word known on sight is not asked later.
-    const rest = steps.slice(at + 1).filter((s) => s.card.id !== card.id);
-    if (back) rest.push({ kind: "ask", card: next, mode, again: true });
+    const plan = back
+      ? bringBack(steps, at, next, !right, known)
+      : steps.filter((s, i) => i <= at || s.card.id !== card.id);
 
     const now = Date.now();
     const elapsed = (now - since.current) / 1000;
     since.current = now;
     const done: Outcome = { card: next, right: again ? outcomes[card.id].right : right, known: right && !back };
     const result = recordAnswer({
-      card,
       next,
       grade: value,
       mode,
       again,
       seconds: elapsed,
-      perfect: rest.length === 0 && done.right && Object.values(outcomes).every((o) => o.right),
+      perfect: plan.length === at + 1 && done.right && Object.values(outcomes).every((o) => o.right),
     });
 
-    setSitting((prev) => ({ ...prev, steps: [...prev.steps.slice(0, at + 1), ...rest] }));
+    setSitting((prev) => ({ ...prev, steps: plan }));
     setOutcomes({ ...outcomes, [card.id]: done });
     setSeconds(seconds + elapsed);
     setStamped(stamped || result.stamped);

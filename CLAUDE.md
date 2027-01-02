@@ -216,10 +216,23 @@ those counts into words (the week ahead, "5 minutes de révision", "17 cartes, d
 so the home page, the review page and the end of a sitting never disagree.
 
 A sitting (`revision/[topic]/`, its plan in `src/lib/review.ts`, pure but for `recordAnswer()`):
-`planSitting()` shows a new word before asking it, four screens later. A card owed again within
-twenty minutes comes back at the end of the same sitting, three askings at most. Wrong answers
-come from `distractorsFor()`: never a card that shares the word, the sound or a sense. Every
-answer is stored as it is given, so leaving halfway loses nothing.
+`planSitting()` shows a new word before asking it, four screens later.
+
+- **The question follows the card's stability** (`modeFor()`, nothing stored): recognise under a day,
+  listen under 5, say under 30, then say and trace in turn. Known each time, a word climbs one rung
+  per review; forgotten, it falls about one. The sound is only given when the word is to be traced.
+- **Order** (`bringBack()`, `keepApart()`): a card owed again within twenty minutes comes back at the
+  end of the same sitting, one rung easier if missed, three askings at most; near the end, words
+  already found are asked again in front of it, so that three screens go by. Two words easily
+  confused never follow each other while another can go between.
+- **Often forgotten** (`isLeech()`) and still under 5 days, a word is shown again before its question,
+  with the learner's other cards that share its characters, and a sentence (`waysInto()`).
+- **Wrong answers** (`distractorsFor()`) are drawn among the six cards nearest in characters or in
+  sound, tones aside; never one that shares the word, the sound or a sense.
+- **Grades** (`gradesFor()`): a right choice among four is never "Facile", and "Difficile" is the one
+  proposed after a hesitation or right after the word was shown.
+
+Every answer is stored as it is given, so leaving halfway loses nothing.
 
 ### Audio (3-tier fallback)
 

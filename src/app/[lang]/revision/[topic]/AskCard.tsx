@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Choice, Choices, type ChoiceState } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
 import Listen from "@/components/Listen";
@@ -8,18 +8,21 @@ import Mixed from "@/components/Mixed";
 import PinyinDisplay from "@/components/PinyinDisplay";
 import Question from "@/components/Question";
 import Term, { Spoken, annotate, showsReading } from "./Term";
-import VerdictBar, { type Verdict } from "./VerdictBar";
+import VerdictBar from "./VerdictBar";
 import WritingPad from "./WritingPad";
 import { useDisplayMode } from "@/lib/display";
 import { schedule, type Grade, type Schedule } from "@/lib/fsrs";
+import { gradesFor, type Verdict } from "@/lib/review";
 import { shuffleArray } from "@/lib/utils";
 import type { ReviewMode, SM2Card, SM2Grade } from "@/types";
 
 interface AskCardProps {
   card: SM2Card;
   mode: ReviewMode;
-  /** Missed earlier in this sitting. */
+  /** Already asked in this sitting. */
   again?: boolean;
+  /** Often forgotten, and shown again just before. */
+  helped: boolean;
   /** Cards whose word and meaning are wrong for this one. */
   distractors: SM2Card[];
   /** The edition glosses its kanji (usesFurigana). */
@@ -34,15 +37,22 @@ interface AskCardProps {
  * word heard), two by the learner once the answer is shown (how it is written).
  * Everything it holds belongs to one question: the caller remounts it for each.
  */
-export default function AskCard({ card, mode, again, distractors, furigana, onGrade, onMute }: AskCardProps) {
+export default function AskCard({ card, mode, again, helped, distractors, furigana, onGrade, onMute }: AskCardProps) {
   const contentLang = useContentLang();
   const displayMode = useDisplayMode();
-  const [answer, setAnswer] = useState<{ verdict: Verdict; schedule: Schedule } | null>(null);
+  const [answer, setAnswer] = useState<({ verdict: Verdict; schedule: Schedule } & ReturnType<typeof gradesFor>) | null>(null);
   const answered = answer !== null;
   const annotation = annotate(card, furigana, displayMode);
 
-  const settle = (verdict: Verdict) => setAnswer({ verdict, schedule: schedule(card) });
-  const verdict = answer && <VerdictBar card={card} again={again} onGrade={onGrade} {...answer} />;
+  const asked = useRef(0);
+  useEffect(() => {
+    asked.current = Date.now();
+  }, []);
+  const settle = (verdict: Verdict) => {
+    const seconds = (Date.now() - asked.current) / 1000;
+    setAnswer({ verdict, schedule: schedule(card), ...gradesFor(verdict, { card, seconds, again, helped }) });
+  };
+  const verdict = answer && <VerdictBar card={card} onGrade={onGrade} {...answer} />;
   const phrase = card.type === "phrase";
 
   switch (mode) {
@@ -87,16 +97,17 @@ export default function AskCard({ card, mode, again, distractors, furigana, onGr
     case "recall":
       return (
         <Question
-          title={phrase ? "Comment se dit cette phrase\u00a0?" : "Comment s’écrit ce mot\u00a0?"}
+          title={phrase ? "Comment se dit cette phrase\u00a0?" : "Comment se dit ce mot\u00a0?"}
           answer={
             <>
               <Term card={card} annotation={annotation} showReading blank={!answered} />
-              {answered ? <Spoken card={card} line={null} /> : <Reveal onClick={() => settle("shown")}>Voir la réponse</Reveal>}
+              {answered ? <Spoken card={card} line={annotation.line} /> : <Reveal onClick={() => settle("shown")}>Voir la réponse</Reveal>}
               {verdict}
             </>
           }
         >
-          <Meaning card={card} displayMode={displayMode} />
+          {/* The sound is half of the answer: it comes with it. */}
+          <Meaning card={card} />
         </Question>
       );
     case "writing":
@@ -108,14 +119,14 @@ export default function AskCard({ card, mode, again, distractors, furigana, onGr
   }
 }
 
-/** What a card gives when the word itself is the answer. */
-function Meaning({ card, displayMode }: { card: SM2Card; displayMode: Parameters<typeof PinyinDisplay>[0]["mode"] }) {
+/** What a card gives when the word itself is the answer: its meaning, and its sound in this `displayMode`. */
+function Meaning({ card, displayMode }: { card: SM2Card; displayMode?: Parameters<typeof PinyinDisplay>[0]["mode"] }) {
   return (
     <div>
       <p className="text-2xl leading-tight font-bold wrap-break-word md:text-3xl">
         <Mixed>{card.back}</Mixed>
       </p>
-      <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="mt-2 block md:text-lg" />
+      {displayMode && <PinyinDisplay romanization={card.romanization} reading={card.reading} mode={displayMode} size="lg" className="mt-2 block md:text-lg" />}
     </div>
   );
 }
