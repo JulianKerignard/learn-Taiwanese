@@ -1,7 +1,7 @@
 import { getStats, isDue, isNewCard } from "@/lib/cards";
 import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
-import { countDueSigns, dueAt, pausedSession } from "@/lib/kana";
-import { countDueMistakes } from "@/lib/mistakes";
+import { dueSigns, pausedSession } from "@/lib/kana";
+import { countToRedo } from "@/lib/mistakes";
 import { EMPTY_PATH_PROGRESS, getPathProgress } from "@/lib/progress";
 import { KEYS, getCards, getProgress, storageGet } from "@/lib/storage";
 import { readStudyDays } from "@/lib/study-days";
@@ -10,7 +10,7 @@ import type { SM2Card } from "@/types";
 import type { KanaDaily, KanaProgress } from "@/types/kana";
 import type { KanjiProgress } from "@/types/kanji";
 import { LINE, type DueKanji, type Learner } from "./today";
-import { wordlessUnits } from "./unit-words";
+import { cardsByUnit } from "./unit-words";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -23,7 +23,7 @@ export const FIRST_VISIT = {
     reviewedToday: 0,
     away: 0,
     path: EMPTY_PATH_PROGRESS,
-    wordless: [],
+    unitCards: {},
     kana: {},
     kanaDaily: null,
     kanaPaused: false,
@@ -50,11 +50,9 @@ const daysBetween = (from: string, to: string) => Math.max(0, Math.round((Date.p
 
 function readKanji(now: number, today: string): DueKanji {
   const progress = storageGet<KanjiProgress>(KEYS.kanjiProgress, {});
-  const due = Object.keys(progress)
-    .filter((char) => progress[char].seen > 0 && dueAt(progress[char]) <= now)
-    .sort((a, b) => dueAt(progress[a]) - dueAt(progress[b]));
+  const due = dueSigns(progress, now);
   return {
-    due: countDueSigns(progress, now),
+    due: due.length,
     chars: due.slice(0, LINE).join(""),
     answeredToday: Object.values(progress).filter(({ lastSeen }) => localDayKey(new Date(lastSeen)) === today).length,
   };
@@ -80,13 +78,13 @@ export function readStore(): typeof FIRST_VISIT {
       reviewedToday: progress.todayReviewedCards,
       away: daysBetween(progress.lastStudyDate, today),
       path,
-      wordless: wordlessUnits(path, cards),
+      unitCards: cardsByUnit(cards),
       kana,
       kanaDaily: storageGet<KanaDaily | null>(KEYS.kanaDaily, null),
       kanaPaused: pausedSession(storageGet<{ day: string } | null>(KEYS.kanaSession, null), now) !== null,
       kanaIdle: Object.values(kana).every(({ lastSeen }) => lastSeen < now - 7 * DAY_MS),
       kanji: readKanji(now, today),
-      mistakes: countDueMistakes(),
+      mistakes: countToRedo(),
       textsRead: storageGet<string[]>(KEYS.readingCompleted, []),
     },
     cards,

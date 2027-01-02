@@ -48,8 +48,8 @@ export interface Learner {
   /** Days since the last one studied. 0 for someone who never has. */
   away: number;
   path: PathProgress;
-  /** Units passed without one of their words in the cards, the last passed first. */
-  wordless: string[];
+  /** How many words of each unit are in the cards. */
+  unitCards: Record<string, number>;
   kana: KanaProgress;
   kanaDaily: KanaDaily | null;
   /** Today's session was left halfway. */
@@ -57,7 +57,7 @@ export interface Learner {
   /** Nothing asked in the reading course for a week. */
   kanaIdle: boolean;
   kanji: DueKanji;
-  /** Questions of the exercises to ask again. */
+  /** Questions of the exercises to ask again: what was missed, then passed units. */
   mistakes: number;
   textsRead: string[];
 }
@@ -133,11 +133,13 @@ function paceOf({ away, due, fresh, late, reviewedToday }: Learner): Pace {
   return { back: away >= LONG_AWAY && due > fresh, late: late >= CATCH_UP || enough, enough };
 }
 
-/** The unit just passed whose words would never come back. */
-function unitToKeep({ units }: HomeCourse, { path, wordless }: Learner, today: string): string | undefined {
+/** The unit just passed most of whose words would never come back: adding those missed in its exercises is not enough. */
+function unitToKeep({ units }: HomeCourse, { path, unitCards }: Learner, today: string): string | undefined {
   if (!today) return undefined;
   const since = shiftedDayKey(1 - WORDS_DAYS, new Date(`${today}T12:00:00`));
-  return wordless.find((id) => units[id]?.words > 0 && (path.completedOn?.[id] ?? "") >= since);
+  return path.completedUnits.findLast(
+    (id) => (path.completedOn?.[id] ?? "") >= since && (unitCards[id] ?? 0) < (units[id]?.words ?? 0) / 2
+  );
 }
 
 /** What is being forgotten, then what was missed, then what is new. */
@@ -156,7 +158,7 @@ export function planToday(language: LanguageConfig, course: HomeCourse, learner:
   const main = [
     reviewStep(language, learner, pace),
     kana,
-    keep && wordsStep(language, course.units[keep], keep),
+    keep && wordsStep(language, course.units[keep], keep, learner.unitCards[keep] ?? 0),
     unitStep(language, course, learner, today, easy || (kana !== null && !onPath)),
   ].filter((step) => !!step);
   // The rest takes the room that is left.

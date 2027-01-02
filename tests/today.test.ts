@@ -52,13 +52,21 @@ test("first day: the unit in Mandarin, the kana in Japanese", () => {
   assert.equal(told(day("japon", {})), "kana | unit, reading");
 });
 
+test("the kana session announces signs never seen, before those not yet mastered", () => {
+  const met = (ids: string[]): KanaProgress => Object.fromEntries(ids.map((id) => [id, { box: 1, seen: 1, correct: 1, lastSeen: Date.now() }]));
+  assert.equal(day("japon", { kana: met(hiragana) })[0].headline?.word, "アイウエオ");
+  assert.equal(day("japon", { kana: met([...hiragana, ...katakana]) })[0].headline?.word, "あいうえお");
+});
+
 test("a unit has just been passed: its words come next, for three days", () => {
-  const passed = (on: string) => ({ path: { ...onUnit2, completedOn: { "unit-01": on } }, wordless: ["unit-01"] });
+  const passed = (on: string) => ({ path: { ...onUnit2, completedOn: { "unit-01": on } }, unitCards: { "unit-01": 2 } });
   const steps = day("taiwan", passed(today));
   assert.equal(told(steps), "words, unit* | reading");
+  assert.match(steps[0].note, /^10.mots/);
   assert.equal(steps[0].href, "/taiwan/path/unit-01#vocabulaire");
   assert.equal(told(day("taiwan", passed(shiftedDayKey(-2)))), "words, unit | reading");
   assert.equal(told(day("taiwan", passed(shiftedDayKey(-3)))), "unit | reading");
+  assert.equal(told(day("taiwan", { ...passed(today), unitCards: { "unit-01": 12 } })), "unit* | reading");
 });
 
 test("a regular learner: cards, what was missed, the unit", () => {

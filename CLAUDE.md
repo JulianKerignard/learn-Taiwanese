@@ -338,9 +338,9 @@ visitor's texts invisible until the learner's own state has been read.
 
 `src/app/[lang]/today.ts` (pure) decides what the home page proposes, `steps.ts` words each step
 and `home-store.ts` reads the store. `planToday()` lists the day's steps in one fixed order
-(review, kana session, words of the unit just passed, kanji, mistakes, unit, a text to read "en
+(review, kana session, words of the unit just passed, kanji, past questions, unit, a text to read "en
 plus") and the first one left makes the headline, with the page's only primary button. Four steps
-at most; kanji and mistakes only from five to ask. With 60 cards late by more than a day
+at most; kanji and past questions (`countToRedo()`) only from five to ask. With 60 cards late by more than a day
 (`CATCH_UP`), or after a week away, everything new is moved to "ensuite", never locked; once 60
 cards are answered the day is done, whatever is left of the pile. Words are never added to the
 cards on their own: `wordlessUnits()` finds the passed units without any, and the home page (three

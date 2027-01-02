@@ -25,7 +25,11 @@ export function kanaStep(language: LanguageConfig, course: HomeKana, learner: Le
   if (onPath && !started) return null;
   if (hiragana >= HIRAGANA_READY && katakana >= HIRAGANA_READY) return null;
 
-  const { ids, line } = course.lessons.find(({ ids }) => ids.some((id) => !isMastered(kana[id]))) ?? course.lessons[0];
+  // What the session teaches next: a sign takes days to be mastered, and the last lesson would lead every one of them.
+  const { ids, line } =
+    course.lessons.find(({ ids }) => ids.some((id) => !kana[id]?.seen)) ??
+    course.lessons.find(({ ids }) => ids.some((id) => !isMastered(kana[id]))) ??
+    course.lessons[0];
   const script = ids[0].startsWith("h") ? "hiragana" : "katakana";
   const known = script === "hiragana" ? hiragana : katakana;
   const total = course[script].length;
@@ -102,20 +106,21 @@ export function reviewStep(language: LanguageConfig, { due, fresh, dueWord, revi
 }
 
 /** One tap away from the button that adds them: cards are never made behind the learner's back. */
-export function wordsStep(language: LanguageConfig, unit: HomeUnit, id: string): Step {
+export function wordsStep(language: LanguageConfig, unit: HomeUnit, id: string, added: number): Step {
+  const missing = unit.words - added;
   const href = langHref(language.segment, `/path/${id}#vocabulaire`);
   return {
     key: "words",
     glyph: language.navGlyphs.dictionary,
     href,
     title: `Mots de l’unité ${unit.position}`,
-    note: `${count(unit.words, "mot")} à ajouter à tes cartes`,
+    note: `${count(missing, "mot")} à ajouter à tes cartes`,
     headline: {
       above: `Unité ${unit.position}, réussie`,
       title: "Garde les mots que tu viens d’apprendre",
       note: "Ajoutés à tes cartes, ils reviendront juste avant que tu les oublies.",
       href,
-      action: `Voir ${unit.words > 1 ? `les ${unit.words} mots` : "le mot"}`,
+      action: `Voir ${missing > 1 ? `les ${missing} mots` : "le mot"}`,
       word: unit.word?.term ?? language.signs.revision.text,
       caption: unit.word ?? "",
     },
@@ -154,16 +159,16 @@ export function mistakesStep(language: LanguageConfig, mistakes: number, optiona
     key: "mistakes",
     glyph: language.navGlyphs.progress,
     href,
-    title: "Erreurs à reprendre",
-    note: `${count(mistakes, "question manquée", "questions manquées")} dans les exercices`,
+    title: "Questions à reprendre",
+    note: `${count(mistakes, "question")} de tes unités passées`,
     aside: optional ? "en plus" : "2 min",
     optional,
     headline: {
       above: "Exercices",
-      title: "Reprends tes erreurs",
-      note: "Des questions que tu as manquées. Une bonne réponse, et elles quittent la liste.",
+      title: "Reprends des questions passées",
+      note: "Celles que tu as manquées d’abord, puis d’anciennes unités, pour ne pas les oublier.",
       href,
-      action: "Refaire ces questions",
+      action: `Répondre à ${count(mistakes, "question")}`,
       word: language.signs.progress.text,
       caption: "",
     },
