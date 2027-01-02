@@ -51,15 +51,19 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
     return level ? levelName(language, level.level) : "";
   };
   const units: HomeCourse["units"] = Object.fromEntries(
-    allUnitMetas.map((unit) => [
-      unit.id,
-      {
-        position: order.indexOf(unit.id) + 1,
-        title: unit.title,
-        level: levelLabel(unit.chapter),
-        word: sheetWord(getUnitById(unit.id)?.vocabulary ?? []),
-      },
-    ])
+    allUnitMetas.map((unit) => {
+      const vocabulary = getUnitById(unit.id)?.vocabulary ?? [];
+      return [
+        unit.id,
+        {
+          position: order.indexOf(unit.id) + 1,
+          title: unit.title,
+          level: levelLabel(unit.chapter),
+          words: vocabulary.length,
+          word: sheetWord(vocabulary),
+        },
+      ];
+    })
   );
 
   // The signs the reading course teaches, in its order: the module itself, with

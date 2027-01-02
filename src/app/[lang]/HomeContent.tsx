@@ -5,22 +5,15 @@ import IntentLink from "@/components/IntentLink";
 import Mixed from "@/components/Mixed";
 import { Glyph } from "@/components/Squares";
 import StampCard from "@/components/StampCard";
-import { getStats, isDue, isNewCard } from "@/lib/cards";
 import { cn } from "@/lib/cn";
-import { DEFAULT_DAILY_NEW_CARDS, readSettings } from "@/lib/display";
-import { pausedSession } from "@/lib/kana";
 import { LANGUAGES, langHref, type LanguageConfig, type LanguageSegment } from "@/lib/language";
-import { EMPTY_PATH_PROGRESS, getPathProgress } from "@/lib/progress";
 import { nextReturn, returning } from "@/lib/schedule";
-import { KEYS, getCards, getProgress, storageGet } from "@/lib/storage";
-import { readStudyDays } from "@/lib/study-days";
 import { useStoredState } from "@/lib/use-client-state";
 import { localDayKey } from "@/lib/utils";
-import type { SM2Card } from "@/types";
-import type { KanaDaily, KanaProgress } from "@/types/kana";
 import CourseContents, { type CourseChapter } from "./CourseContents";
 import Hero from "./Hero";
-import { LINE, planToday, type Headline, type HomeCourse, type Learner, type Step } from "./today";
+import { FIRST_VISIT, readStore } from "./home-store";
+import { planToday, type Headline, type HomeCourse, type Learner, type Step } from "./today";
 
 export interface HomeTheme {
   id: string;
@@ -29,56 +22,6 @@ export interface HomeTheme {
   titleNative: string;
   glyph: string;
   words: number;
-}
-
-const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
-
-const FIRST_VISIT = {
-  learner: {
-    due: 0,
-    fresh: 0,
-    reviewedToday: 0,
-    path: EMPTY_PATH_PROGRESS,
-    kana: {},
-    kanaDaily: null,
-    kanaPaused: false,
-    kanaIdle: false,
-    textsRead: [],
-  } as Learner,
-  cards: [] as SM2Card[],
-  dailyNewCards: DEFAULT_DAILY_NEW_CARDS,
-  streak: 0,
-  lessonsCompleted: [] as string[],
-  days: null as Set<string> | null,
-};
-
-function readStore(): typeof FIRST_VISIT {
-  const cards = getCards();
-  const { dailyNewCards } = readSettings();
-  const progress = getProgress();
-  const { due, fresh } = getStats(cards, dailyNewCards);
-  const kana = storageGet<KanaProgress>(KEYS.kanaProgress, {});
-  const weekAgo = Date.now() - WEEK_MS;
-  const fits = ({ front }: SM2Card) => [...front].length <= LINE;
-  return {
-    learner: {
-      due,
-      fresh,
-      dueWord: (cards.find((card) => isDue(card) && fits(card)) ?? cards.find((card) => isNewCard(card) && fits(card)))?.front,
-      reviewedToday: progress.todayReviewedCards,
-      path: getPathProgress(),
-      kana,
-      kanaDaily: storageGet<KanaDaily | null>(KEYS.kanaDaily, null),
-      kanaPaused: pausedSession(storageGet<{ day: string } | null>(KEYS.kanaSession, null), Date.now()) !== null,
-      kanaIdle: Object.values(kana).every(({ lastSeen }) => lastSeen < weekAgo),
-      textsRead: storageGet<string[]>(KEYS.readingCompleted, []),
-    },
-    cards,
-    dailyNewCards,
-    streak: progress.currentStreak,
-    lessonsCompleted: progress.lessonsCompleted,
-    days: readStudyDays(),
-  };
 }
 
 export default function HomeContent({
@@ -109,7 +52,7 @@ export default function HomeContent({
       {next?.headline ? (
         <Hero lang={lang} headline={next.headline} className={wait} />
       ) : (
-        <Hero lang={lang} headline={goodbye(language, course, learner, nextReturn(cards, dailyNewCards))} quiet className={wait} />
+        <Hero lang={lang} headline={goodbye(language, course, learner, steps, nextReturn(cards, dailyNewCards))} quiet className={wait} />
       )}
 
       <div className={cn("page grid gap-x-16 gap-y-14 lg:grid-cols-[1.35fr_1fr]", wait)}>
@@ -170,8 +113,13 @@ function goodbye(
   { segment, farewell }: LanguageConfig,
   { units, firstUnit }: HomeCourse,
   { path }: Learner,
+  steps: Step[],
   back: ReturnType<typeof nextReturn>
 ): Headline {
+  const signOff = { title: "C’est fini pour aujourd’hui", word: farewell.term, caption: farewell };
+  const pile = steps.find(({ key, done }) => key === "review" && !done);
+  if (pile) return { ...signOff, note: "Le reste de tes cartes peut attendre demain.", href: pile.href, action: "Réviser encore" };
+
   const id = units[path.currentUnit] ? path.currentUnit : firstUnit;
   const more = path.completedUnits.includes(id)
     ? { href: langHref(segment, "/reading"), action: "Lire un texte" }
@@ -179,7 +127,7 @@ function goodbye(
         href: langHref(segment, `/path/${id}`),
         action: `${path.completedUnits.length > 0 ? "Continuer" : "Ouvrir"} l’unité ${units[id].position}`,
       };
-  return { title: "C’est fini pour aujourd’hui", note: back ? returning(back) : undefined, ...more, word: farewell.term, caption: farewell };
+  return { ...signOff, note: back ? returning(back) : undefined, ...more };
 }
 
 function StepRow({ step, contentLang }: { step: Step; contentLang: string }) {

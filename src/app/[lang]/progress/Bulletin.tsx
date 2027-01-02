@@ -7,6 +7,7 @@ import FirstStamp from "./FirstStamp";
 import LastWeek from "./LastWeek";
 import type { Learner } from "./learner";
 import Seals from "./Seals";
+import Words from "./Words";
 import Subjects, { subjectsOf, type Course } from "./Subjects";
 
 const COLUMN = "max-md:contents md:flex md:min-w-0 md:flex-col md:gap-14";
@@ -57,6 +58,7 @@ export default function Bulletin({
       </div>
       <div className={COLUMN}>
         {toRedo && <Corrections lang={lang} learner={learner} onRedo={onRedo} className="max-md:order-1" />}
+        <Words lang={lang} cards={learner.cards} className="max-md:order-2" />
         <Subjects lang={lang} subjects={subjects} points={gamification.totalXP} className="max-md:order-3" />
       </div>
     </div>
