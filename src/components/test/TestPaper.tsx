@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type RefObject } from "react";
+import { useEffect, useEffectEvent, type RefObject } from "react";
 import { Choice, Choices } from "@/components/Choices";
 import Listen from "@/components/Listen";
 import Mixed from "@/components/Mixed";
@@ -36,24 +36,15 @@ export default function TestPaper({
   const current = questions[currentIndex];
 
   // The digits pick an answer; the arrows turn the page.
+  const onKey = useEffectEvent((event: KeyboardEvent) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+    if (!step || sheetOpen || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    if (questions[currentIndex + step]) goTo(currentIndex + step);
+  });
   useEffect(() => {
-    function onKey(event: KeyboardEvent) {
-      const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
-      if (
-        !step ||
-        sheetOpen ||
-        event.ctrlKey ||
-        event.metaKey ||
-        event.altKey ||
-        event.shiftKey ||
-        !questions[currentIndex + step]
-      )
-        return;
-      goTo(currentIndex + step);
-    }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [currentIndex, goTo, questions, sheetOpen]);
+  }, []);
 
   // What is about to be heard is fetched while this question is being answered.
   const upcoming = questions[currentIndex + 1];
@@ -239,7 +230,7 @@ function TurnPage({ attempt: { questions, currentIndex, answers, goTo, openSheet
 
 /** The answer sheet on its own: a last look before handing in. */
 function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
-  const { questions, currentIndex, answers, goTo, handleSubmit } = attempt;
+  const { questions, currentIndex, answers, goTo, handIn } = attempt;
   const firstEmpty = questions.findIndex((ex) => !answers.has(ex.id));
   const unanswered = questions.filter((ex) => !answers.has(ex.id)).length;
 
@@ -262,7 +253,7 @@ function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
       <Thumb className="md:mt-10">
         <div className="flex gap-2.5 max-md:*:flex-1">
           {unanswered === 0 ? (
-            <button type="button" autoFocus onClick={handleSubmit} className="btn-primary">
+            <button type="button" autoFocus onClick={handIn} className="btn-primary">
               Rendre la copie
             </button>
           ) : (
@@ -274,7 +265,7 @@ function HandIn({ test, attempt }: { test: MockTest; attempt: Attempt }) {
                   {firstEmpty + 1}
                 </span>
               </button>
-              <button type="button" onClick={handleSubmit} className="btn-secondary max-md:px-2">
+              <button type="button" onClick={handIn} className="btn-secondary max-md:px-2">
                 Rendre ainsi
               </button>
             </>

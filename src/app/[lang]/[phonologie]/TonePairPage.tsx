@@ -7,10 +7,11 @@ import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
 import Squares from "@/components/Squares";
 import type { TonePair } from "@/data/zh/tone-pairs";
+import type { Tries } from "@/lib/drills";
 import type { LanguageSegment } from "@/lib/language";
 import { Arrival } from "./ear";
 import ToneStaff from "./ToneStaff";
-import { isAcquired, pairName, pairTones, scoreOf, type PairProgress } from "./tones";
+import { isAcquired, pairName, pairTones, scoreOf } from "./tones";
 
 /** What the drawing shows that the numbers of the tones do not say. */
 function remarks({ tone1, tone2 }: TonePair): string[] {
@@ -34,7 +35,7 @@ export default function TonePairPage({
 }: {
   lang: LanguageSegment;
   pair: TonePair;
-  progress?: PairProgress;
+  progress?: Tries;
   onBack: () => void;
   onPractise: () => void;
 }) {

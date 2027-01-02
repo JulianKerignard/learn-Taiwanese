@@ -3,29 +3,29 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Mixed from "@/components/Mixed";
 import PageHead from "@/components/PageHead";
-import PinyinDisplay from "@/components/PinyinDisplay";
 import Tabs from "@/components/Tabs";
 import { createCard } from "@/lib/cards";
 import { cn } from "@/lib/cn";
-import { useDisplayMode } from "@/lib/display";
 import { count } from "@/lib/french";
-import { LANGUAGES, levelName, levelShortName, type LanguageSegment } from "@/lib/language";
-import { SKIP_OFFSCREEN } from "@/lib/offscreen";
+import { LANGUAGES, type LanguageSegment } from "@/lib/language";
 import { getCards, upsertCard } from "@/lib/storage";
 import { useStoredState } from "@/lib/use-client-state";
 import Entry from "./Entry";
 import Nothing from "./Nothing";
+import { LevelPick, OrderPick, PlacePick } from "./Picks";
+import Row from "./Row";
 import SearchField from "./SearchField";
 import {
   indexEntries,
   initialOf,
+  narrowEntries,
   ordersOf,
   searchEntries,
   sectionsOf,
   sortEntries,
   type DictionaryEntry,
   type Order,
-  type SourceKind,
+  type Place,
 } from "./search";
 
 // Everything this component knows about the corpus arrives as props. It is a
@@ -41,13 +41,6 @@ const NO_CARDS = new Set<string>();
 /** The list and the open entry; at full width, the entry starts on the heading's fifth square. */
 const TWO_PAGES = "md:grid md:grid-cols-[minmax(18rem,2fr)_3fr] md:gap-x-10 lg:grid-cols-[25rem_1fr] lg:gap-x-12";
 
-const PLACES: { value: SourceKind | "all"; label: string }[] = [
-  { value: "all", label: "partout" },
-  { value: "course", label: "dans le parcours" },
-  { value: "lesson", label: "dans les thèmes" },
-  { value: "reading", label: "dans les lectures" },
-];
-
 export default function DictionaryContent({
   lang,
   entries,
@@ -62,12 +55,12 @@ export default function DictionaryContent({
   links: Record<string, string>;
 }) {
   const language = LANGUAGES[lang];
-  const { contentLang, copy } = language;
+  const { contentLang } = language;
   const orders = ordersOf(language);
 
   const [query, setQuery] = useState("");
   const [order, setOrder] = useState<Order>(orders[0]);
-  const [source, setSource] = useState<SourceKind | "all">("all");
+  const [source, setSource] = useState<Place>("all");
   const [level, setLevel] = useState<number | null>(null);
   const [tab, setTab] = useState<string | null>(null);
   const [opened, setOpened] = useState<string | null>(null);
@@ -75,21 +68,11 @@ export default function DictionaryContent({
   const field = useRef<HTMLInputElement>(null);
   const bar = useRef<HTMLDivElement>(null);
   const page = useRef<HTMLDivElement>(null);
-  const displayMode = useDisplayMode();
   const [inCards, setInCards] = useStoredState(() => new Set(getCards().map((card) => card.front)), NO_CARDS);
 
   const index = useMemo(() => indexEntries(entries), [entries]);
   const sorted = useMemo(
-    () =>
-      sortEntries(
-        entries.filter(
-          (entry) =>
-            (level === null || entry.level === level) &&
-            (source === "all" || entry.sources.some(({ kind }) => kind === source))
-        ),
-        order,
-        language
-      ),
+    () => sortEntries(narrowEntries(entries, level, source), order, language),
     [entries, level, source, order, language]
   );
   const searching = query.trim() !== "";
@@ -175,12 +158,6 @@ export default function DictionaryContent({
     setOpened(row.dataset.row!);
   }
 
-  const orderLabels: Record<Order, string> = {
-    reading: copy.readingSecondary,
-    romanization: copy.readingPrimary,
-    strokes: "nombre de traits",
-    level: "niveau",
-  };
   const example = entries.find(({ term, french }) => french === "Boire" && [...term].length <= 2) ?? entries[0];
   const current = opened ?? visible[0]?.term;
   const initials = new Set(section?.entries.map((entry) => initialOf(entry, order)));
@@ -233,27 +210,13 @@ export default function DictionaryContent({
           {/* Nothing to change when nothing narrows the search. */}
           {(found.length > 0 || narrowed) && (
             <>
-              <Pick
-                label="Niveau"
-                value={String(level ?? "")}
-                onChange={(value) => setLevel(value ? Number(value) : null)}
-                options={[
-                  { value: "", label: "Tous les niveaux" },
-                  ...levels.map((item) => ({ value: String(item), label: `Niveau ${levelName(language, item)}` })),
-                ]}
-              />
-              , <Pick label="Provenance" value={source} onChange={setSource} options={PLACES} />
+              <LevelPick language={language} levels={levels} value={level} onChange={setLevel} />
+              , <PlacePick value={source} onChange={setSource} />
               {searching ? (
                 found.length > 1 && ", les plus proches d’abord"
               ) : (
                 <>
-                  , par ordre de{" "}
-                  <Pick
-                    label="Ordre"
-                    value={order}
-                    onChange={setOrder}
-                    options={orders.map((item) => ({ value: item, label: orderLabels[item] }))}
-                  />
+                  , par ordre de <OrderPick language={language} value={order} onChange={setOrder} />
                 </>
               )}
             </>
@@ -291,43 +254,13 @@ export default function DictionaryContent({
                     {initial}
                   </h2>
                 )}
-                <button
-                  type="button"
-                  data-row={entry.term}
-                  aria-expanded={isOpen}
+                <Row
+                  entry={entry}
+                  language={language}
+                  isOpen={isOpen}
+                  isCurrent={entry.term === current}
                   onClick={() => setOpened(isOpen ? null : entry.term)}
-                  className={cn(
-                    SKIP_OFFSCREEN,
-                    // The tint runs past the text on both sides, the rule does not.
-                    "flex w-full scroll-mt-36 cursor-pointer items-baseline gap-3 border-b border-rule py-2.5 text-left [--offscreen-size:4.6rem] hover:bg-wash hover:shadow-[-0.75rem_0_var(--wash),0.75rem_0_var(--wash)] md:col-start-1",
-                    isOpen && "max-md:border-0 max-md:bg-transparent max-md:shadow-none",
-                    entry.term === current && "md:bg-wash md:shadow-[-0.75rem_0_var(--wash),0.75rem_0_var(--wash)]"
-                  )}
-                >
-                  {/* On a phone the open entry takes the place of its row. */}
-                  {isOpen && (
-                    <span className="flex flex-1 items-center justify-end gap-1.5 text-sm font-semibold text-spot md:hidden">
-                      Fermer
-                      <svg viewBox="0 0 24 24" className="size-5" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
-                        <path d="m6 6 12 12M18 6 6 18" />
-                      </svg>
-                    </span>
-                  )}
-                  <span className={cn("min-w-0 flex-1", isOpen && "max-md:hidden")}>
-                    <span className="flex flex-wrap items-baseline gap-x-3">
-                      <span className="chinese text-xl leading-snug" lang={contentLang}>
-                        {entry.term}
-                      </span>
-                      <PinyinDisplay romanization={entry.romanization} reading={entry.reading} mode={displayMode} />
-                    </span>
-                    <span className="block truncate first-letter:uppercase">
-                      <Mixed>{entry.french}</Mixed>
-                    </span>
-                  </span>
-                  {entry.level && (
-                    <span className={cn("shrink-0 text-sm text-soft", isOpen && "max-md:hidden")}>{levelShortName(language, entry.level)}</span>
-                  )}
-                </button>
+                />
                 {entry.term === current && (
                   <div className={cn("md:col-start-2 md:row-[1/-1]", isOpen ? "max-md:border-b max-md:border-rule max-md:pb-8" : "max-md:hidden")}>
                     <div className="md:sticky md:top-36 lg:top-38">
@@ -361,39 +294,5 @@ export default function DictionaryContent({
 function saveCard({ term, french, romanization, reading, segments }: DictionaryEntry) {
   upsertCard(
     createCard({ id: `dict-${term}-${Date.now()}`, front: term, back: french, romanization, reading, segments, type: "vocabulary" })
-  );
-}
-
-/** A word of the sentence that can be changed: the browser's own list, under the text and its arrow. */
-function Pick<T extends string>({
-  label,
-  value,
-  onChange,
-  options,
-}: {
-  label: string;
-  value: T;
-  onChange: (value: T) => void;
-  options: { value: T; label: string }[];
-}) {
-  return (
-    <span className="relative inline-flex items-center gap-1 rounded-sm font-semibold whitespace-nowrap text-spot hover:text-spot-ink has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-spot">
-      <span aria-hidden="true">{options.find((option) => option.value === value)?.label}</span>
-      <svg viewBox="4 7 16 10" className="mt-0.5 h-1.5" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="m6 9 6 6 6-6" />
-      </svg>
-      <select
-        aria-label={label}
-        value={value}
-        onChange={(event) => onChange(event.target.value as T)}
-        className="absolute -inset-x-1 -inset-y-2.5 cursor-pointer text-base text-ink opacity-0"
-      >
-        {options.map((option) => (
-          <option key={option.value} value={option.value}>
-            {option.label}
-          </option>
-        ))}
-      </select>
-    </span>
   );
 }

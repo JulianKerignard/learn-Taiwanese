@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
 import type { MockTest } from "@/types/test";
 import { stampDay } from "@/lib/storage";
 import {
@@ -28,7 +28,7 @@ export function useMockTest(test: MockTest) {
   const [testing, setTesting] = useState(false);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Map<string, string>>(new Map());
-  const [timeRemaining, setTimeRemaining] = useState(test.timeLimitMinutes * 60);
+  const [timeRemaining, setTimeRemaining] = useState(0);
   /** What the options of this attempt are shuffled with. */
   const [seed, setSeed] = useState(0);
   /** The attempt left unfinished on an earlier visit, offered on the cover. */
@@ -41,28 +41,17 @@ export function useMockTest(test: MockTest) {
   const [sheetOpen, setSheetOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
 
-  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   // Wall clock, not ticks: a background tab only ticks once a minute.
   const startedAt = useRef(0);
-  // The countdown submits from an interval set up when the test started, so it
-  // reads the answers through a ref, synced after each commit rather than mid-render.
-  const answersRef = useRef(answers);
-  useEffect(() => {
-    answersRef.current = answers;
-  }, [answers]);
 
   const questions = test.sections.flatMap((section) => section.exercises);
+  const limit = test.timeLimitMinutes * 60;
   const phase = testing ? "testing" : view === COPY_VIEW && copy ? "copy" : "cover";
 
-  const handleSubmit = useCallback(() => {
-    // The timer lives exactly as long as the attempt: without it, already submitted.
-    if (!timerRef.current) return;
-    clearInterval(timerRef.current);
-    timerRef.current = null;
-
-    const limit = test.timeLimitMinutes * 60;
+  function handIn() {
+    if (!testing) return;
     const handedIn: TestCopy = {
-      answers: [...answersRef.current],
+      answers: [...answers],
       timeUsedSeconds: Math.min(limit, Math.round((clock() - startedAt.current) / 1000)),
       date: new Date(clock()).toISOString(),
     };
@@ -70,7 +59,7 @@ export function useMockTest(test: MockTest) {
       testId: test.id,
       date: handedIn.date,
       timeUsedSeconds: handedIn.timeUsedSeconds,
-      ...markCopy(test, answersRef.current),
+      ...markCopy(test, answers),
     });
     saveTestCopy(test.id, handedIn);
     setCopy(handedIn);
@@ -79,10 +68,9 @@ export function useMockTest(test: MockTest) {
     setSheetOpen(false);
     setTesting(false);
     showView(COPY_VIEW);
-  }, [test, setCopy, setDraft, showView]);
+  }
 
   function startTest(from: TestDraft | null = null) {
-    const limit = test.timeLimitMinutes * 60;
     const available = from?.timeRemaining ?? limit;
     // The test may have been corrected since: an answer it no longer offers is asked again.
     const given = from?.answers.filter(([id, option]) => questions.find((ex) => ex.id === id)?.options?.includes(option));
@@ -93,18 +81,18 @@ export function useMockTest(test: MockTest) {
     setTimeRemaining(available);
     // A resumed test started that long ago: the pause does not count.
     startedAt.current = clock() - (limit - available) * 1000;
-    timerRef.current = setInterval(() => {
-      const left = Math.max(0, limit - Math.floor((clock() - startedAt.current) / 1000));
-      setTimeRemaining(left);
-      if (left === 0) handleSubmit();
-    }, 1000);
   }
 
+  const tick = useEffectEvent(() => {
+    const left = Math.max(0, limit - Math.floor((clock() - startedAt.current) / 1000));
+    setTimeRemaining(left);
+    if (left === 0) handIn();
+  });
   useEffect(() => {
-    return () => {
-      if (timerRef.current) clearInterval(timerRef.current);
-    };
-  }, []);
+    if (!testing) return;
+    const timer = setInterval(() => tick(), 1000);
+    return () => clearInterval(timer);
+  }, [testing]);
 
   // Kept as the test goes: Back, a refresh or a closed tab only pauses it. From
   // the first answer on: until then, the attempt paused before is still there.
@@ -160,7 +148,7 @@ export function useMockTest(test: MockTest) {
     answer,
     goTo,
     openSheet,
-    handleSubmit,
+    handIn,
     openCopy,
     closeCopy: () => showView(null),
   };

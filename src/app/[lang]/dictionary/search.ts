@@ -20,6 +20,14 @@ export interface DictionaryEntry {
   sources: { kind: SourceKind; label: string }[];
 }
 
+/** Where a word is looked for. */
+export type Place = SourceKind | "all";
+
+export const narrowEntries = (entries: DictionaryEntry[], level: number | null, place: Place): DictionaryEntry[] =>
+  entries.filter(
+    (entry) => (level === null || entry.level === level) && (place === "all" || entry.sources.some(({ kind }) => kind === place))
+  );
+
 // ── Searching ─────────────────────────────────────────────────────────
 
 /** Syllables may or may not be spaced ("ni hao", "xi'an"), and kana typed in either script. */
@@ -204,7 +212,7 @@ export function initialOf(entry: DictionaryEntry, order: Order): string | null {
   return null;
 }
 
-export interface Section {
+interface Section {
   id: string;
   label: string;
   entries: DictionaryEntry[];

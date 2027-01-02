@@ -3,27 +3,29 @@
 import { useEffect } from "react";
 import Listen from "@/components/Listen";
 import AudioButton from "@/components/AudioButton";
-import { Choices, type ChoiceState } from "@/components/Choices";
+import { Choices, verdict } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
 import Mixed from "@/components/Mixed";
 import Question from "@/components/Question";
 import SittingHead from "@/components/SittingHead";
 import type { AccentGroup, AccentWord } from "@/data/ja/pitch-accent";
 import { cn } from "@/lib/cn";
+import { recordTry } from "@/lib/drills";
 import { splitMora } from "@/lib/japanese";
 import type { LanguageSegment } from "@/lib/language";
+import { KEYS } from "@/lib/storage";
 import { prefetchSpeech } from "@/lib/tts";
-import { PARTICLE, PATTERNS, drawAccent, melody, patternOf, spell, type AccentQuestion } from "./accent";
-import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
+import { PARTICLE, PATTERNS, askAgain, drawMixed, melody, patternOf, spell, type AccentQuestion } from "./accent";
+import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, scoreOn, useSitting, type Answer } from "./ear";
 import PatternName from "./PatternName";
 import PitchWord from "./PitchWord";
 
 const TITLE = "L’accent à l’oreille";
 
-/** Ten words heard alone: where does the voice fall? */
+/** Ten words heard alone: where does the voice fall? Each answer is saved as it is given. */
 export default function AccentSitting({ lang, groups, onExit }: { lang: LanguageSegment; groups: AccentGroup[]; onExit: () => void }) {
   const contentLang = useContentLang();
-  const draw = () => drawAccent(groups.flatMap((group) => group.words));
+  const draw = () => drawMixed(groups.flatMap((group) => group.words));
   const sitting = useSitting(draw);
   const { index, total, question, upcoming, answers } = sitting;
 
@@ -37,12 +39,12 @@ export default function AccentSitting({ lang, groups, onExit }: { lang: Language
         lang={lang}
         above={TITLE}
         sitting={sitting}
-        retry={(missed) => drawAccent(missed.map(({ word }) => word))}
+        retry={askAgain}
         draw={draw}
         figures={PATTERNS.flatMap((pattern) => {
           const asked = answers.filter((a) => patternOf(a.question.word) === pattern);
           return asked.length
-            ? [[<PatternName key={pattern} pattern={pattern} />, `${asked.filter((a) => a.right).length} / ${asked.length}`]]
+            ? [[<PatternName key={pattern} pattern={pattern} />, scoreOn(asked)]]
             : [];
         })}
         exit={{ label: "Retour à l’accent", onClick: onExit }}
@@ -67,7 +69,11 @@ export default function AccentSitting({ lang, groups, onExit }: { lang: Language
           lesson={groups.find((group) => group.id === patternOf(question.word))!.description}
           answer={sitting.answer}
           last={index === total - 1}
-          onPick={(place) => sitting.pick(String(place), place === question.heard)}
+          onPick={(place) => {
+            const right = place === question.heard;
+            sitting.pick(String(place), right);
+            recordTry(KEYS.accentDrillProgress, question.word.term, right);
+          }}
           onNext={sitting.next}
         />
       </Stage>
@@ -93,8 +99,6 @@ function Ask({
 }) {
   const contentLang = useContentLang();
   const alone = { reading: word.reading, downstep: heard };
-  const stateOf = (place: number): ChoiceState =>
-    !answer ? "idle" : place === heard ? "right" : String(place) === answer.picked ? "wrong" : "rest";
 
   return (
     <Question
@@ -110,7 +114,7 @@ function Ask({
                 key={place}
                 digit={i + 1}
                 disabled={!!answer}
-                state={stateOf(place)}
+                state={verdict(String(place), String(heard), answer?.picked)}
                 onClick={() => onPick(place)}
               >
                 <PitchWord reading={word.reading} downstep={place} plain className="[--cell:min(2.25rem,25cqw)]" />

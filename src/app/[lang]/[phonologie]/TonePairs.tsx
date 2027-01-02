@@ -1,8 +1,9 @@
 import Tally from "@/components/Tally";
 import type { TonePair } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
+import { ACQUIRED, type Tries } from "@/lib/drills";
 import ToneStaff from "./ToneStaff";
-import { ACQUIRED, TONES, TONE_TEXT, isAcquired, pairName, pairTones, scoreOf, toneName, type PairProgress, type ToneProgress } from "./tones";
+import { TONES, TONE_TEXT, isAcquired, pairName, pairTones, scoreOf, toneName, type ToneProgress } from "./tones";
 
 /** Every way two tones follow each other: a double-entry table that fills in as the pairs are learnt. */
 export default function TonePairs({
@@ -87,7 +88,7 @@ function PairCell({
   onOpen,
 }: {
   pair: TonePair;
-  progress?: PairProgress;
+  progress?: Tries;
   focused?: boolean;
   onOpen: (pairId: string) => void;
 }) {

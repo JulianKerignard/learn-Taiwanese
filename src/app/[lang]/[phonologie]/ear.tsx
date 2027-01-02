@@ -50,6 +50,9 @@ export function useSitting<Q>(draw: () => Q[]) {
   };
 }
 
+/** "3 / 5". */
+export const scoreOn = (answers: Answer<unknown>[]) => `${answers.filter(({ right }) => right).length} / ${answers.length}`;
+
 type Sitting<Q> = ReturnType<typeof useSitting<Q>>;
 
 /** A view that replaces another starts at its top, and takes the focus: the button that led here is gone. */

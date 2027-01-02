@@ -11,8 +11,11 @@
  * any unit or lesson vocabulary.
  */
 
-import { createCard } from "@/lib/cards";
+import { createCard, isLeech, isNewCard, recallChance } from "@/lib/cards";
+import { shuffleByNeed } from "@/lib/drills";
 import { senses } from "@/lib/french";
+import { getMistakes, unsettled } from "@/lib/mistakes";
+import { getCards } from "@/lib/storage";
 import { shuffleArray } from "@/lib/utils";
 import type { Segment, SM2Card } from "@/types";
 
@@ -33,16 +36,45 @@ export interface GameWord {
   segments?: Segment[];
 }
 
+/** Under this chance of having forgotten it, a word has just been seen: it can wait. */
+const FRESH = 0.05;
+
 /**
- * A shuffled draw from `words`, which is never mutated. No two share a term or a
- * sense, nor share one with `besides`: えき and 駅 are both « La gare », and a
- * game that showed the two would refuse a right answer.
+ * The words in the order a game takes them: at random, but one in two, for as
+ * long as there are some, is one the learner is losing. These are the cards
+ * most likely forgotten (more so the ones that keep being) and the answers
+ * missed in the exercises. Only half of them at a time, or a learner with few
+ * cards would play the same game over and over.
  */
-export function getRandomWords(words: readonly GameWord[], count: number, besides: readonly GameWord[] = []): GameWord[] {
+export function practiceOrder(words: readonly GameWord[]): GameWord[] {
+  const cards = new Map(getCards().map((card) => [card.front, card]));
+  const missed = new Set(unsettled(getMistakes()).map(([answer]) => answer));
+  const need = ({ term }: GameWord) => {
+    const card = cards.get(term);
+    const forgotten = card && !isNewCard(card) ? (1 - recallChance(card)) * (isLeech(card) ? 2 : 1) : 0;
+    return forgotten + (missed.has(term) ? 0.5 : 0);
+  };
+  const losing = shuffleByNeed(words.filter((word) => need(word) > FRESH), need);
+  const first = new Set(losing.slice(0, Math.ceil(losing.length / 2)));
+  const rest = shuffleArray(words.filter((word) => !first.has(word)));
+  const order: GameWord[] = [];
+  for (const word of first) {
+    while (rest.length > 0 && Math.random() < 0.5) order.push(rest.pop()!);
+    order.push(word);
+  }
+  return [...order, ...rest];
+}
+
+/**
+ * The first `count` of `words` that no two share a term or a sense, nor share
+ * one with `besides`: えき and 駅 are both « La gare », and a game that showed
+ * the two would refuse a right answer.
+ */
+export function distinctWords(words: readonly GameWord[], count: number, besides: readonly GameWord[] = []): GameWord[] {
   const keys = (word: GameWord) => [word.term, ...senses(word.french)];
   const taken = new Set(besides.flatMap(keys));
   const drawn: GameWord[] = [];
-  for (const word of shuffleArray([...words])) {
+  for (const word of words) {
     if (drawn.length === count) break;
     if (keys(word).some((key) => taken.has(key))) continue;
     keys(word).forEach((key) => taken.add(key));

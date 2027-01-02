@@ -1,6 +1,6 @@
 // The hidden word, without its board: what is drawn, and from which signs it is pieced together.
 
-import { getRandomWords, type GameWord } from "@/lib/game-data";
+import { distinctWords, practiceOrder, type GameWord } from "@/lib/game-data";
 import { splitMora } from "@/lib/japanese";
 import { shuffleArray } from "@/lib/utils";
 
@@ -37,7 +37,7 @@ export function drawRounds(pool: GameWord[], japanese: boolean): Round[] {
   });
   const signs = [...new Set(words.flatMap(unitsOf))];
 
-  return getRandomWords(words, ROUND_COUNT).map((word) => {
+  return distinctWords(practiceOrder(words), ROUND_COUNT).map((word) => {
     const units = unitsOf(word);
     const own = new Set(units);
     // The script of the word and no other: a hiragana says nothing about a word in katakana.

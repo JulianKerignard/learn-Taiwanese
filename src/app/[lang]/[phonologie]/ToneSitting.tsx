@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Listen from "@/components/Listen";
 import AudioButton from "@/components/AudioButton";
-import { Choice, Choices, type ChoiceState } from "@/components/Choices";
+import { Choice, Choices, verdict } from "@/components/Choices";
 import { useContentLang } from "@/components/ContentLanguage";
 import Mixed from "@/components/Mixed";
 import Question from "@/components/Question";
@@ -12,7 +12,7 @@ import type { TonePair, TonePairWord } from "@/data/zh/tone-pairs";
 import { cn } from "@/lib/cn";
 import type { LanguageSegment } from "@/lib/language";
 import { prefetchSpeech } from "@/lib/tts";
-import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, useSitting, type Answer } from "./ear";
+import { DrawnChoice, EarCopy, Next, SOUNDLESS, Stage, Struck, scoreOn, useSitting, type Answer } from "./ear";
 import SungWord from "./SungWord";
 import ToneStaff from "./ToneStaff";
 import { askAgain, isAcquired, pairName, pairTones, type ToneProgress, type ToneQuestion } from "./tones";
@@ -51,11 +51,11 @@ export default function ToneSitting({
   }, [question, upcoming]);
 
   if (!question) {
-    const count = (find: ToneQuestion["find"]) => {
+    /** A line of the copy, if the sitting had such questions. */
+    const score = (find: ToneQuestion["find"], label: string): [string, string][] => {
       const asked = answers.filter((a) => a.question.find === find);
-      return `${asked.filter((a) => a.right).length} / ${asked.length}`;
+      return asked.length ? [[label, scoreOn(asked)]] : [];
     };
-    const asked = (find: ToneQuestion["find"]) => answers.some((a) => a.question.find === find);
     return (
       <EarCopy
         lang={lang}
@@ -64,9 +64,9 @@ export default function ToneSitting({
         retry={askAgain}
         draw={draw}
         figures={[
-          ...(asked("melody") ? [["Du son à la mélodie", count("melody")] as [string, string]] : []),
-          ...(asked("word") ? [["De la mélodie au mot", count("word")] as [string, string]] : []),
-          ...(focus ? [["Cette paire", isAcquired(progress[focus.id]) ? "acquise" : "en cours"] as [string, string]] : []),
+          ...score("melody", "Du son à la mélodie"),
+          ...score("word", "De la mélodie au mot"),
+          ...(focus ? [["Cette paire", isAcquired(progress[focus.id]) ? "acquise" : "en cours"] satisfies [string, string]] : []),
           ["Paires acquises", `${pairs.filter((p) => isAcquired(progress[p.id])).length} / ${pairs.length}`],
         ]}
         exit={{ label: focus ? "Retour à la paire" : "Retour aux tons", onClick: onExit }}
@@ -117,8 +117,6 @@ function Ask({
 }) {
   const contentLang = useContentLang();
   const byEar = find === "melody";
-  const stateOf = (id: string): ChoiceState =>
-    !answer ? "idle" : id === pair.id ? "right" : id === answer.picked ? "wrong" : "rest";
 
   return (
     <Question
@@ -132,7 +130,7 @@ function Ask({
           <Choices className="grid-cols-2">
             {options.map((option, i) => {
               const { id } = option.pair;
-              const choice = { digit: i + 1, disabled: !!answer, state: stateOf(id), onClick: () => onPick(id) };
+              const choice = { digit: i + 1, disabled: !!answer, state: verdict(id, pair.id, answer?.picked), onClick: () => onPick(id) };
               return byEar ? (
                 <DrawnChoice key={id} {...choice}>
                   <ToneStaff tones={pairTones(option.pair)} weight={4} plain={!!answer} className="max-w-32" />

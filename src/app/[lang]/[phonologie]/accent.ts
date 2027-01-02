@@ -1,6 +1,8 @@
 import type { AccentWord } from "@/data/ja/pitch-accent";
+import { drawDrill, type DrillProgress } from "@/lib/drills";
 import { pitchPattern, splitMora, type PitchPattern } from "@/lib/japanese";
 import { kanaToRomaji } from "@/lib/kana";
+import { KEYS, storageGet } from "@/lib/storage";
 import { shuffleArray } from "@/lib/utils";
 
 /** By the place of the drop: after the first mora, inside the word, after its last one, nowhere. */
@@ -50,20 +52,26 @@ export interface AccentQuestion {
 
 export const SITTING_LENGTH = 10;
 
+/** Most are the words with the fewest right answers. */
+export function drawMixed(words: AccentWord[]): AccentQuestion[] {
+  const progress = storageGet<DrillProgress>(KEYS.accentDrillProgress, {});
+  return ask(drawDrill(words, ({ term }) => progress[term], SITTING_LENGTH));
+}
+
+/** The same words, in another order. */
+export const askAgain = (questions: AccentQuestion[]) => ask(shuffleArray(questions.map(({ word }) => word)));
+
 /**
  * A word is played alone, where a drop after its last mora cannot be heard: a
  * 尾高 word and a 平板 one have the same melody. So the places to choose from
  * stop before the last mora, and "nowhere" is the right answer for both.
  */
-export function drawAccent(words: AccentWord[]): AccentQuestion[] {
-  return shuffleArray(words)
-    .slice(0, SITTING_LENGTH)
-    .map((word) => {
-      const last = splitMora(word.reading).length;
-      return {
-        word,
-        heard: word.downstep < last ? word.downstep : 0,
-        options: [...Array.from({ length: last - 1 }, (_, i) => i + 1), 0],
-      };
-    });
-}
+const ask = (words: AccentWord[]): AccentQuestion[] =>
+  words.map((word) => {
+    const last = splitMora(word.reading).length;
+    return {
+      word,
+      heard: word.downstep < last ? word.downstep : 0,
+      options: [...Array.from({ length: last - 1 }, (_, i) => i + 1), 0],
+    };
+  });

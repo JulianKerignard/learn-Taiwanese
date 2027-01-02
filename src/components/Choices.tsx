@@ -31,6 +31,10 @@ export function Choices({ children, className, columns = 1 }: { children: ReactN
 
 export type ChoiceState = "idle" | "picked" | "right" | "wrong" | "rest";
 
+/** The state of an answer once `picked` is known, and before. */
+export const verdict = (option: string, right: string, picked: string | undefined): ChoiceState =>
+  picked === undefined ? "idle" : option === right ? "right" : option === picked ? "wrong" : "rest";
+
 const LOOK: Record<ChoiceState, string> = {
   idle: "border-soft/50 bg-white hover:border-spot",
   picked: "border-spot bg-wash ring-1 ring-spot ring-inset",
