@@ -49,7 +49,7 @@ export const unit33: CourseUnit = {
         {
           type: "text",
           content:
-            "Scénario 2 : Tu veux recharger ta carte EasyCard (悠遊卡 yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan. La EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
+            "Scénario 2 : Tu veux recharger ta carte EasyCard (悠遊卡 Yōuyóukǎ) au comptoir du 7-Eleven. C'est une opération très courante à Taïwan. La EasyCard sert pour le MRT, le bus, et même les achats en magasin.",
         },
         {
           type: "example",
@@ -413,10 +413,10 @@ export const unit33: CourseUnit = {
         "在這裡可以用悠遊卡嗎？",
       ],
       optionsHint: [
-        "Yōuyóu kǎ kěyǐ zài zhèlǐ jiāzhí ma?",
-        "zhèlǐ jiāzhí Yōuyóu kǎ ma?",
-        "wǒ de Yōuyóu kǎ yào jiāzhí.",
-        "zài zhèlǐ kěyǐ yòng Yōuyóu kǎ ma?",
+        "Yōuyóukǎ kěyǐ zài zhèlǐ jiāzhí ma?",
+        "zhèlǐ jiāzhí Yōuyóukǎ ma?",
+        "wǒ de Yōuyóukǎ yào jiāzhí.",
+        "zài zhèlǐ kěyǐ yòng Yōuyóukǎ ma?",
       ],
       optionsReading: ["ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄎㄜˇ ㄧˇ ㄗㄞˋ ㄓㄜˋ ㄌㄧˇ ㄐㄧㄚ ㄓˊ ˙ㄇㄚ?", "ㄓㄜˋ ㄌㄧˇ ㄐㄧㄚ ㄓˊ ㄧㄡ ㄧㄡˊ ㄎㄚˇ ˙ㄇㄚ?", "ㄨㄛˇ ˙ㄉㄜ ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄧㄠˋ ㄐㄧㄚ ㄓˊ.", "ㄗㄞˋ ㄓㄜˋ ㄌㄧˇ ㄎㄜˇ ㄧˇ ㄩㄥˋ ㄧㄡ ㄧㄡˊ ㄎㄚˇ ˙ㄇㄚ?"],
     },

@@ -86,7 +86,7 @@ const listeningExercises: Exercise[] = [
       "Il n'est pas japonais.",
       "Il ne parle pas chinois.",
     ],
-    hint: "tā bú shì zhōngguó rén.",
+    hint: "tā bú shì Zhōngguó rén.",
   },
   {
     id: "hsk1-l-07",
@@ -216,7 +216,7 @@ const listeningExercises: Exercise[] = [
       "Je ne suis pas chinois.",
       "Je n'aime pas le chinois.",
     ],
-    hint: "wǒ bú huì shuō zhōngwén.",
+    hint: "wǒ bú huì shuō Zhōngwén.",
   },
   {
     id: "hsk1-l-17",
@@ -347,7 +347,7 @@ const readingExercises: Exercise[] = [
       "「張老師教中文，她很喜歡她的學生。」\n— Qu'enseigne Mme Zhang ?",
     correctAnswer: "Le chinois.",
     options: ["Le chinois.", "L'anglais.", "Les maths.", "La musique."],
-    hint: "Zhāng lǎoshī jiāo zhōngwén.",
+    hint: "Zhāng lǎoshī jiāo Zhōngwén.",
   },
   {
     id: "hsk1-r-08",

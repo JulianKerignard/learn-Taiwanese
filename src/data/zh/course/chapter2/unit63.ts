@@ -469,13 +469,14 @@ export const unit63: CourseUnit = {
       type: "comprehension",
       question: "Qu'est-ce que 中醫 (zhōngyī) ?",
       correctAnswer:
-        "La médecine traditionnelle chinoise, qui utilise l'acupuncture, les plantes et le massage",
+        "La médecine traditionnelle chinoise",
       options: [
-        "La médecine traditionnelle chinoise, qui utilise l'acupuncture, les plantes et le massage",
+        "La médecine traditionnelle chinoise",
         "La médecine occidentale pratiquée à Taïwan",
         "Un type de gymnastique chinoise",
         "Un hôpital spécialisé pour les étrangers à Taïwan",
       ],
+      hint: "Elle utilise l'acupuncture, les plantes et le massage.",
     },
     {
       id: "unit-63-ex6",

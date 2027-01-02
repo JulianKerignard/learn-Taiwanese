@@ -19,13 +19,15 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { LANGUAGES } from "../src/lib/language.ts";
+import { LANG, allUnits, chapters, gradedTexts, isLaunched, isZh, lessons, levels, load } from "./corpus.mjs";
 
 const FONTS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../src/fonts");
 
-const FACES = {
+const FACE = {
   zh: { family: "Iansui", weight: 400, dir: "iansui", query: "Iansui" },
   ja: { family: "Klee One", weight: 600, dir: "klee-one", query: "Klee+One:wght@600" },
-};
+}[LANG];
+const STYLESHEET = path.join(FONTS, `${FACE.dir}.css`);
 
 /**
  * Characters per file: smaller cuts fit a page more closely, and cost it more
@@ -47,39 +49,38 @@ const PUNCTUATION = [..."。、，！？「」『』（）：；・〜"];
 const FIGURES = [..."0123456789/?!+-.,:%"];
 const LETTERS = [...range(0x21, 0x7e), ..."àâçèéêëîïôùûÀÉœ’—…"];
 /** Written by the pages themselves, outside the data and the registry: the quiz's seconds, the names of the accents. */
-const PAGES = { zh: "秒語習日得優", ja: "秒尾板語習日得優" };
+const PAGES = isZh ? "秒語習日得優" : "秒尾板語習日得優";
 
 /** The characters of an edition, in the groups the files are cut from. */
-export async function characterGroups(code) {
-  const load = async (name) => import(`../src/data/${code}/${name}.ts`);
-  const [{ allUnits, chapters, levels }, { lessons }, { gradedTexts }, { mockTests }, { funFacts, categories }] =
-    await Promise.all(["course/index", "lessons", "readings", "tests/index", "funfacts"].map(load));
-  const others = await Promise.all((code === "zh" ? ["tone-pairs"] : ["pitch-accent", "kana", "kanji"]).map(load));
-  const language = Object.values(LANGUAGES).find((l) => l.code === code);
+export async function characterGroups() {
+  const [{ mockTests }, { funFacts, categories }, ...others] = await Promise.all(
+    ["tests/index", "funfacts", ...(isZh ? ["tone-pairs"] : ["pitch-accent", "kana", "kanji"])].map(load)
+  );
+  const language = Object.values(LANGUAGES).find((l) => l.code === LANG);
 
-  const documents = [...allUnits, ...lessons];
+  const taught = [...allUnits, ...lessons];
   const spread = new Map();
-  for (const document of documents) for (const c of new Set(native(document))) spread.set(c, (spread.get(c) ?? 0) + 1);
-  const common = [...spread].filter(([, n]) => n >= COMMON * documents.length).sort((a, b) => b[1] - a[1]);
+  for (const document of taught) for (const c of new Set(native(document))) spread.set(c, (spread.get(c) ?? 0) + 1);
+  const common = [...spread].filter(([, n]) => n >= COMMON * taught.length).sort((a, b) => b[1] - a[1]);
 
   const { signs, navGlyphs, marks, nameNative, farewell } = language;
   const titles = [...lessons, ...gradedTexts, ...chapters, ...levels, ...mockTests].map(({ title, titleNative, icon }) => [title, titleNative, icon]);
   return [
-    [...native([signs, navGlyphs, marks, nameNative, farewell.term, Object.values(LANGUAGES).map((l) => l.glyph)]), ...PAGES[code], ...PUNCTUATION, ...(code === "zh" ? ZHUYIN : [])],
+    [...native([signs, navGlyphs, marks, nameNative, farewell.term, Object.values(LANGUAGES).map((l) => l.glyph)]), ...PAGES, ...PUNCTUATION, ...(isZh ? ZHUYIN : [])],
     FIGURES,
     LETTERS,
-    code === "ja" ? KANA : [],
+    isZh ? [] : KANA,
     native(titles),
     native(allUnits.map((unit) => unit.icon)),
     common.map(([c]) => c),
     native(allUnits.map((unit) => unit.titleNative)),
-    native([documents, gradedTexts, mockTests, funFacts, categories, others]),
+    native([taught, gradedTexts, mockTests, funFacts, categories, others]),
   ];
 }
 
 /** The characters the committed files of an edition hold. */
-export async function drawnCharacters(code) {
-  const css = await readFile(path.join(FONTS, `${FACES[code].dir}.css`), "utf8");
+export async function drawnCharacters() {
+  const css = await readFile(STYLESHEET, "utf8");
   return new Set(
     [...css.matchAll(/unicode-range: ([^;]+);/g)].flatMap(([, ranges]) =>
       ranges.split(", ").flatMap((r) => {
@@ -104,19 +105,18 @@ function unicodeRange(characters) {
 /** A browser's name in the request: Google picks the format by it, and hands an unknown client a TrueType file. */
 const BROWSER = { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" };
 
-async function fetchSlice({ query }, characters) {
-  const url = `https://fonts.googleapis.com/css2?family=${query}&text=${encodeURIComponent(characters.join(""))}`;
+async function fetchSlice(characters) {
+  const url = `https://fonts.googleapis.com/css2?family=${FACE.query}&text=${encodeURIComponent(characters.join(""))}`;
   const css = await (await fetch(url, { headers: BROWSER })).text();
   const file = css.match(/url\((https:[^)]+)\) format\('woff2'\)/)?.[1];
   if (!file) throw new Error(`Google Fonts n'a pas rendu de woff2 pour ${characters.join("")} : ${css.slice(0, 200)}`);
   return Buffer.from(await (await fetch(file)).arrayBuffer());
 }
 
-async function generate(code) {
-  const face = FACES[code];
+async function generate() {
   const seen = new Set();
   const slices = [];
-  for (const [i, group] of (await characterGroups(code)).entries()) {
+  for (const [i, group] of (await characterGroups()).entries()) {
     const fresh = [...new Set(group)].filter((c) => !seen.has(c));
     fresh.forEach((c) => seen.add(c));
     // The first four groups are read whole or not at all: one file each.
@@ -124,27 +124,26 @@ async function generate(code) {
     for (let at = 0; at < fresh.length; at += size) slices.push(fresh.slice(at, at + size));
   }
 
-  const dir = path.join(FONTS, face.dir);
+  const dir = path.join(FONTS, FACE.dir);
   await rm(dir, { recursive: true, force: true });
   await mkdir(dir, { recursive: true });
   const rules = [];
   let bytes = 0;
   for (const [i, characters] of slices.entries()) {
     const name = `${String(i + 1).padStart(2, "0")}.woff2`;
-    const file = await fetchSlice(face, characters);
+    const file = await fetchSlice(characters);
     bytes += file.length;
     await writeFile(path.join(dir, name), file);
     rules.push(`@font-face {
-  font-family: "${face.family}";
-  src: url("./${face.dir}/${name}") format("woff2");
-  font-weight: ${face.weight};
+  font-family: "${FACE.family}";
+  src: url("./${FACE.dir}/${name}") format("woff2");
+  font-weight: ${FACE.weight};
   font-display: swap;
   unicode-range: ${unicodeRange(characters)};
 }`);
   }
-  await writeFile(path.join(FONTS, `${face.dir}.css`), `/* GENERATED FILE: npm run generate-fonts */\n\n${rules.join("\n\n")}\n`);
-  console.log(`${face.family} : ${seen.size} caractères, ${slices.length} fichiers, ${Math.round(bytes / 1024)} Ko.`);
+  await writeFile(STYLESHEET, `/* GENERATED FILE: npm run generate-fonts */\n\n${rules.join("\n\n")}\n`);
+  console.log(`${FACE.family} : ${seen.size} caractères, ${slices.length} fichiers, ${Math.round(bytes / 1024)} Ko.`);
 }
 
-// CLI only: the validator imports the two readers above.
-if (process.argv[1] === fileURLToPath(import.meta.url)) for (const code of Object.keys(FACES)) await generate(code);
+if (isLaunched(import.meta.url)) await generate();

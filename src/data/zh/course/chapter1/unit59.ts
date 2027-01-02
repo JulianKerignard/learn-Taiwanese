@@ -116,7 +116,7 @@ export const unit59: CourseUnit = {
         {
           type: "example",
           native: "台灣很熱，大家穿短褲和拖鞋。",
-          romanization: "táiwān hěn rè, dàjiā chuān duǎnkù hé tuōxié.",
+          romanization: "Táiwān hěn rè, dàjiā chuān duǎnkù hé tuōxié.",
           translation: "Il fait chaud à Taïwan, tout le monde porte des shorts et des tongs.",
           content:
             "短褲 (duǎnkù) = short, 拖鞋 (tuōxié) = tongs/pantoufles. C'est la tenue standard à Taïwan pendant les 8 mois de chaleur. Même dans les centres commerciaux ou les restaurants décontractés, personne ne te jugera en shorts et tongs. En revanche, les temples et certains restaurants haut de gamme ont un dress code plus strict.",
@@ -124,7 +124,7 @@ export const unit59: CourseUnit = {
         {
           type: "example",
           native: "台灣人很喜歡日本和韓國的衣服。",
-          romanization: "táiwānrén hěn xǐhuān rìběn hé hánguó de yīfú.",
+          romanization: "Táiwān rén hěn xǐhuān Rìběn hé Hánguó de yīfú.",
           translation: "Les Taïwanais aiment beaucoup les vêtements japonais et coréens.",
           content:
             "La mode taïwanaise est très influencée par le Japon et la Corée du Sud. Les quartiers comme 東區 (Dōngqū, East District) et 西門町 (Xīméndīng) à Taipei regorgent de boutiques de style japonais et coréen. Les marchés de nuit vendent aussi des vêtements tendance à prix abordable : c'est l'endroit idéal pour pratiquer ton chinois en faisant des achats.",
@@ -402,13 +402,14 @@ export const unit59: CourseUnit = {
       question:
         "Quelle est la différence entre 穿 (chuān) et 戴 (dài) ?",
       correctAnswer:
-        "穿 est pour les vêtements qu'on enfile, 戴 est pour les accessoires qu'on place sur soi",
+        "穿 est pour les vêtements, 戴 est pour les accessoires",
       options: [
-        "穿 est pour les vêtements qu'on enfile, 戴 est pour les accessoires qu'on place sur soi",
+        "穿 est pour les vêtements, 戴 est pour les accessoires",
         "穿 est pour les hommes, 戴 est pour les femmes",
         "穿 est formel, 戴 est informel",
         "Il n'y a pas de différence, ce sont des synonymes",
       ],
+      hint: "On enfile les uns, on pose les autres sur soi.",
     },
     {
       id: "unit-59-ex2",
@@ -424,9 +425,9 @@ export const unit59: CourseUnit = {
       id: "unit-59-ex3",
       type: "translate",
       question: "Que signifie 我可以試穿嗎 ?",
-      correctAnswer: "Est-ce que je peux essayer (ce vêtement) ?",
+      correctAnswer: "Est-ce que je peux essayer ?",
       options: [
-        "Est-ce que je peux essayer (ce vêtement) ?",
+        "Est-ce que je peux essayer ?",
         "Est-ce que je peux acheter ?",
         "Est-ce que c'est ma taille ?",
         "Est-ce que c'est en solde ?",

@@ -531,9 +531,9 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex2",
       type: "translate",
       question: "Que signifie 辛苦了 ?",
-      correctAnswer: "Merci pour l'effort, bon travail",
+      correctAnswer: "Merci pour l'effort",
       options: [
-        "Merci pour l'effort, bon travail",
+        "Merci pour l'effort",
         "Je suis fatigué",
         "C'est trop difficile",
         "Tu es trop poli",
@@ -600,9 +600,9 @@ export const unit20: CourseUnit = {
       id: "unit-20-ex8",
       type: "comprehension",
       question: "Tu as renversé du café sur le document de ton collègue. Quelle expression utilises-tu ?",
-      correctAnswer: "對不起 : c'est une vraie faute qui mérite une excuse sincère",
+      correctAnswer: "對不起 : c'est une vraie faute",
       options: [
-        "對不起 : c'est une vraie faute qui mérite une excuse sincère",
+        "對不起 : c'est une vraie faute",
         "不好意思 : c'est juste une gêne légère",
         "算了 : laissez tomber",
         "沒關係 : ce n'est pas grave",

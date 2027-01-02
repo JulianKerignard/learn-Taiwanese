@@ -362,7 +362,7 @@ export const unit79: CourseUnit = {
       english: "Grass",
       example: {
         sentence: "請不要踩草地。",
-        romanization: "qǐng búyào cǎi cǎodì.",
+        romanization: "qǐng bú yào cǎi cǎodì.",
         translation: "Veuillez ne pas marcher sur la pelouse.",
       },
     },

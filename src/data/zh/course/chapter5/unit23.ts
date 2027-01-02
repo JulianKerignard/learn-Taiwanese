@@ -39,7 +39,7 @@ export const unit23: CourseUnit = {
         {
           type: "example",
           native: "我希望可以學好中文。",
-          romanization: "wǒ xīwàng kěyǐ xué hǎo zhōngwén.",
+          romanization: "wǒ xīwàng kěyǐ xué hǎo Zhōngwén.",
           translation: "J'espère pouvoir bien apprendre le chinois.",
           content:
             "希望 = espérer. Exprime un souhait. On peut dire 希望 + phrase complète, ou 希望 + 可以 + verbe.",
@@ -222,7 +222,7 @@ export const unit23: CourseUnit = {
       {
         speaker: "Paul",
         native: "王老師好！我希望可以學好中文。",
-        romanization: "Wáng lǎoshī hǎo! wǒ xīwàng kěyǐ xué hǎo zhōngwén.",
+        romanization: "Wáng lǎoshī hǎo! wǒ xīwàng kěyǐ xué hǎo Zhōngwén.",
         french: "Bonjour professeur Wang ! J'espère pouvoir bien apprendre le chinois.",
       },
       {
@@ -430,7 +430,7 @@ export const unit23: CourseUnit = {
       english: "To work hard / to strive",
       example: {
         sentence: "他很努力學中文。",
-        romanization: "tā hěn nǔlì xué zhōngwén.",
+        romanization: "tā hěn nǔlì xué Zhōngwén.",
         translation: "Il travaille dur pour apprendre le chinois.",
       },
     },
@@ -442,7 +442,7 @@ export const unit23: CourseUnit = {
       english: "To progress / progress",
       example: {
         sentence: "你的中文進步很多！",
-        romanization: "nǐ de zhōngwén jìnbù hěn duō!",
+        romanization: "nǐ de Zhōngwén jìnbù hěn duō!",
         translation: "Ton chinois a beaucoup progressé !",
       },
     },

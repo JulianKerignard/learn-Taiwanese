@@ -320,7 +320,7 @@ const workLesson: Lesson = {
       english: "Progress / To improve",
       example: {
         sentence: "你的中文進步很多！",
-        romanization: "Nǐ de zhōngwén jìnbù hěn duō!",
+        romanization: "Nǐ de Zhōngwén jìnbù hěn duō!",
         translation: "Ton chinois a beaucoup progressé !",
       },
     },

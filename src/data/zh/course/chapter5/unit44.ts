@@ -175,13 +175,14 @@ export const unit44: CourseUnit = {
       id: "unit-44-ex3",
       type: "comprehension",
       question: "Quelle est la différence entre « 我不吃了 » et « 我沒吃 » ?",
-      correctAnswer: "我不吃了 = je ne mange plus (changement). 我沒吃 = je n'ai pas mangé (négation du passé).",
+      correctAnswer: "我不吃了 = je ne mange plus. 我沒吃 = je n'ai pas mangé.",
       options: [
-        "我不吃了 = je ne mange plus (changement). 我沒吃 = je n'ai pas mangé (négation du passé).",
+        "我不吃了 = je ne mange plus. 我沒吃 = je n'ai pas mangé.",
         "Ils signifient la même chose",
         "我不吃了 = je ne mangerai pas. 我沒吃 = je ne mange pas.",
         "我不吃了 est poli, 我沒吃 est familier.",
       ],
+      hint: "了 marque un changement, 沒 nie un fait passé.",
     },
     {
       id: "unit-44-ex4",
@@ -248,13 +249,14 @@ export const unit44: CourseUnit = {
       id: "unit-44-ex9",
       type: "comprehension",
       question: "La phrase « 天氣冷了 » signifie :",
-      correctAnswer: "Le temps est devenu froid (changement de situation avec 了₂)",
+      correctAnswer: "Le temps est devenu froid",
       options: [
-        "Le temps est devenu froid (changement de situation avec 了₂)",
+        "Le temps est devenu froid",
         "Le temps était froid (passé)",
         "Le temps sera froid (futur)",
         "Le temps est froid (état permanent)",
       ],
+      hint: "Le 了 de fin de phrase marque un changement.",
     },
     {
       id: "unit-44-ex10",

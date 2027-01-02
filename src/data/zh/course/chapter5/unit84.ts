@@ -111,7 +111,7 @@ export const unit84: CourseUnit = {
       english: "Garbage truck",
       example: {
         sentence: "垃圾車快來了，快下去！",
-        romanization: "lèsè chē kuài lái le, kuài xià qù!",
+        romanization: "lèsè chē kuài lái le, kuài xiàqù!",
         translation: "Le camion poubelle arrive bientôt, descends vite !",
       },
     },
@@ -278,9 +278,9 @@ export const unit84: CourseUnit = {
       id: "unit-84-ex5",
       type: "comprehension",
       question: "Dans l'avis du restaurant, quel est le seul défaut mentionné par le client ?",
-      correctAnswer: "Il n'y a pas beaucoup de places et il faut faire la queue le midi",
+      correctAnswer: "Il y a peu de places et il faut faire la queue",
       options: [
-        "Il n'y a pas beaucoup de places et il faut faire la queue le midi",
+        "Il y a peu de places et il faut faire la queue",
         "La nourriture est trop chère",
         "Le service est lent et impoli",
         "Les nouilles ne sont pas bonnes",
@@ -302,9 +302,9 @@ export const unit84: CourseUnit = {
       id: "unit-84-ex7",
       type: "comprehension",
       question: "Que signifie Q彈 dans le contexte de la nourriture à Taïwan ?",
-      correctAnswer: "Une texture élastique et rebondissante, agréable en bouche",
+      correctAnswer: "Une texture élastique et rebondissante",
       options: [
-        "Une texture élastique et rebondissante, agréable en bouche",
+        "Une texture élastique et rebondissante",
         "Un goût très épicé et piquant",
         "Une cuisson très croustillante",
         "Un aliment très mou et fondant",

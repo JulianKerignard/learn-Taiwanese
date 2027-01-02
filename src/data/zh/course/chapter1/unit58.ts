@@ -124,7 +124,7 @@ export const unit58: CourseUnit = {
         {
           type: "example",
           native: "台灣的房子很小，但是很方便。",
-          romanization: "táiwān de fángzi hěn xiǎo, dànshì hěn fāngbiàn.",
+          romanization: "Táiwān de fángzi hěn xiǎo, dànshì hěn fāngbiàn.",
           translation: "Les logements à Taïwan sont petits, mais très pratiques.",
           content:
             "Les appartements taïwanais sont souvent plus petits que les logements français, surtout à Taipei. Un studio (套房) fait typiquement 8 à 15 坪 (píng, unité de surface taïwanaise, 1 坪 ≈ 3,3 m²). Malgré la taille réduite, les logements sont bien équipés et proches des transports en commun, des supérettes (便利商店) et des marchés.",
@@ -220,7 +220,7 @@ export const unit58: CourseUnit = {
       english: "Home / Family",
       example: {
         sentence: "我家在台北。",
-        romanization: "wǒ jiā zài táiběi.",
+        romanization: "wǒ jiā zài Táiběi.",
         translation: "Ma maison est à Taipei.",
       },
     },

@@ -195,7 +195,7 @@ export const unit45: CourseUnit = {
       {
         speaker: "小明",
         native: "你的爸爸媽媽住在法國嗎？",
-        romanization: "nǐ de bàba māma zhù zài fǎguó ma?",
+        romanization: "nǐ de bàba māma zhù zài Fǎguó ma?",
         french: "Tes parents habitent en France ?",
       },
       {
@@ -269,7 +269,7 @@ export const unit45: CourseUnit = {
       english: "Older sister",
       example: {
         sentence: "姐姐在台北工作。",
-        romanization: "jiějie zài táiběi gōngzuò.",
+        romanization: "jiějie zài Táiběi gōngzuò.",
         translation: "Ma grande sœur travaille à Taipei.",
       },
     },
@@ -329,7 +329,7 @@ export const unit45: CourseUnit = {
       english: "Husband / Mr.",
       example: {
         sentence: "我先生是法國人。",
-        romanization: "wǒ xiānshēng shì fǎguó rén.",
+        romanization: "wǒ xiānshēng shì Fǎguó rén.",
         translation: "Mon mari est français.",
       },
     },
@@ -341,7 +341,7 @@ export const unit45: CourseUnit = {
       english: "Wife / Mrs.",
       example: {
         sentence: "他太太是台灣人。",
-        romanization: "tā tàitai shì táiwān rén.",
+        romanization: "tā tàitai shì Táiwān rén.",
         translation: "Sa femme est taïwanaise.",
       },
     },
@@ -389,7 +389,7 @@ export const unit45: CourseUnit = {
       english: "Teacher",
       example: {
         sentence: "老師教我們中文。",
-        romanization: "lǎoshī jiāo wǒmen zhōngwén.",
+        romanization: "lǎoshī jiāo wǒmen Zhōngwén.",
         translation: "Le professeur nous enseigne le chinois.",
       },
     },
@@ -496,13 +496,14 @@ export const unit45: CourseUnit = {
       question:
         "Pourquoi un Taïwanais pourrait-il appeler un ami plus âgé 哥 ou 姐 ?",
       correctAnswer:
-        "C'est une marque de respect et de proximité : on utilise les termes familiaux même en dehors de la famille",
+        "C'est une marque de respect et de proximité",
       options: [
-        "C'est une marque de respect et de proximité : on utilise les termes familiaux même en dehors de la famille",
+        "C'est une marque de respect et de proximité",
         "Parce qu'il ne connaît pas son vrai nom",
         "C'est une erreur courante des Taïwanais",
         "Parce que tout le monde est considéré comme de la famille légalement",
       ],
+      hint: "Les termes familiaux s'emploient aussi en dehors de la famille.",
     },
   ],
 

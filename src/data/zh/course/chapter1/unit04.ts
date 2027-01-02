@@ -86,7 +86,7 @@ export const unit04: CourseUnit = {
           content: "Se présenter : nom et nationalité",
           native: "你好！我叫朱利安，我是法國人。我在學中文。你呢？",
           romanization:
-            "Nǐ hǎo! Wǒ jiào Zhūlì'ān, wǒ shì Fǎguó rén. Wǒ zài xué zhōngwén. Nǐ ne?",
+            "Nǐ hǎo! Wǒ jiào Zhūlì'ān, wǒ shì Fǎguó rén. Wǒ zài xué Zhōngwén. Nǐ ne?",
           translation:
             "Bonjour ! Je m'appelle Julian, je suis français. J'apprends le chinois. Et toi ?",
         },
@@ -331,7 +331,7 @@ export const unit04: CourseUnit = {
       english: "Teacher",
       example: {
         sentence: "她是中文老師。",
-        romanization: "tā shì zhōngwén lǎoshī.",
+        romanization: "tā shì Zhōngwén lǎoshī.",
         translation: "Elle est professeur de chinois.",
       },
     },
@@ -499,7 +499,7 @@ export const unit04: CourseUnit = {
       english: "Really, truly",
       example: {
         sentence: "你的中文真好！",
-        romanization: "nǐ de zhōngwén zhēn hǎo!",
+        romanization: "nǐ de Zhōngwén zhēn hǎo!",
         translation: "Ton chinois est vraiment bien !",
       },
     },
@@ -544,13 +544,14 @@ export const unit04: CourseUnit = {
       question:
         "Pourquoi ne met-on pas 嗎 à la fin de 你叫什麼名字？",
       correctAnswer:
-        "Parce que 什麼 est déjà un mot interrogatif : on ne double pas la marque de question",
+        "Parce que 什麼 est déjà un mot interrogatif",
       options: [
-        "Parce que 什麼 est déjà un mot interrogatif : on ne double pas la marque de question",
+        "Parce que 什麼 est déjà un mot interrogatif",
         "Parce que c'est une phrase négative",
         "Parce que 叫 est un verbe spécial",
         "Parce que 嗎 n'existe pas avec 你",
       ],
+      hint: "On ne marque pas la question deux fois.",
     },
     {
       id: "unit-04-ex5",

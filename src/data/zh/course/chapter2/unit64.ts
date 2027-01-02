@@ -338,7 +338,7 @@ export const unit64: CourseUnit = {
       english: "Welcome",
       example: {
         sentence: "歡迎來台灣！",
-        romanization: "huānyíng lái táiwān!",
+        romanization: "huānyíng lái Táiwān!",
         translation: "Bienvenue à Taïwan !",
       },
     },
@@ -456,13 +456,14 @@ export const unit64: CourseUnit = {
       id: "unit-64-ex3",
       type: "translate",
       question: "Que signifie 你吃飽了沒？ dans le contexte des salutations taïwanaises ?",
-      correctAnswer: "C'est une salutation qui signifie « Ça va ? » : on ne demande pas vraiment si la personne a mangé",
+      correctAnswer: "C'est une salutation qui signifie « Ça va ? »",
       options: [
-        "C'est une salutation qui signifie « Ça va ? » : on ne demande pas vraiment si la personne a mangé",
+        "C'est une salutation qui signifie « Ça va ? »",
         "C'est une invitation à aller manger ensemble",
         "C'est une question médicale sur l'appétit",
         "C'est une formule pour dire au revoir après un repas",
       ],
+      hint: "On ne demande pas vraiment si la personne a mangé.",
     },
     {
       id: "unit-64-ex4",
@@ -481,13 +482,14 @@ export const unit64: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 對不起 et 不好意思 ?",
       correctAnswer:
-        "對不起 exprime des excuses sincères ; 不好意思 est plus léger : pour déranger, attirer l'attention ou s'excuser légèrement",
+        "對不起 exprime des excuses sincères, 不好意思 est plus léger",
       options: [
-        "對不起 exprime des excuses sincères ; 不好意思 est plus léger : pour déranger, attirer l'attention ou s'excuser légèrement",
+        "對不起 exprime des excuses sincères, 不好意思 est plus léger",
         "Ce sont des synonymes parfaits, on peut toujours les interchanger",
         "對不起 est informel et 不好意思 est formel",
         "對不起 s'utilise uniquement à l'écrit et 不好意思 uniquement à l'oral",
       ],
+      hint: "不好意思 sert aussi à déranger quelqu'un ou à attirer l'attention.",
     },
     {
       id: "unit-64-ex6",

@@ -31,7 +31,7 @@ export const unit24: CourseUnit = {
         {
           type: "example",
           native: "如果下雨，我就不去了。",
-          romanization: "rúguǒ xià yǔ, wǒ jiù bú qù le.",
+          romanization: "rúguǒ xiàyǔ, wǒ jiù bú qù le.",
           translation: "S'il pleut, alors je n'irai pas.",
           content:
             "如果...就 = si...alors. 如果 introduit la condition, 就 introduit le résultat. 就 se place **avant** le verbe dans la deuxième partie.",
@@ -84,7 +84,7 @@ export const unit24: CourseUnit = {
         {
           type: "example",
           native: "外面下雨了，記得帶傘。",
-          romanization: "wàimiàn xià yǔ le, jìde dài sǎn.",
+          romanization: "wàimiàn xiàyǔ le, jìde dài sǎn.",
           translation: "Il pleut dehors, n'oublie pas ton parapluie.",
           content:
             "下雨 = pleuvoir. 下雪 = neiger (très rare à Taïwan, sauf en haute montagne). 帶傘 = prendre un parapluie.",
@@ -136,7 +136,7 @@ export const unit24: CourseUnit = {
         {
           type: "example",
           native: "梅雨季又來了，每天都下雨。",
-          romanization: "méiyǔ jì yòu lái le, měitiān dōu xià yǔ.",
+          romanization: "méiyǔ jì yòu lái le, měitiān dōu xiàyǔ.",
           translation:
             "La saison des pluies est de retour, il pleut tous les jours.",
           content:
@@ -194,14 +194,14 @@ export const unit24: CourseUnit = {
         speaker: "小美",
         native: "我看一下天氣預報...雖然星期六下雨，但是星期天會出太陽。",
         romanization:
-          "wǒ kàn yíxià tiānqì yùbào... suīrán xīngqíliù xià yǔ, dànshì xīngqítiān huì chū tàiyáng.",
+          "wǒ kàn yíxià tiānqì yùbào... suīrán xīngqíliù xiàyǔ, dànshì xīngqítiān huì chū tàiyáng.",
         french:
           "Je regarde la météo... Bien qu'il pleuve samedi, il fera soleil dimanche.",
       },
       {
         speaker: "Paul",
         native: "那我們星期天去吧。如果下雨，就改天。",
-        romanization: "nà wǒmen xīngqítiān qù ba. rúguǒ xià yǔ, jiù gǎitiān.",
+        romanization: "nà wǒmen xīngqítiān qù ba. rúguǒ xiàyǔ, jiù gǎitiān.",
         french: "Alors allons-y dimanche. S'il pleut, on repousse.",
         note: "改天 = un autre jour, repousser.",
       },
@@ -274,13 +274,13 @@ export const unit24: CourseUnit = {
     },
     {
       term: "下雨",
-      romanization: "xià yǔ",
+      romanization: "xiàyǔ",
       reading: "ㄒㄧㄚˋ ㄩˇ",
       french: "Pleuvoir",
       english: "To rain",
       example: {
         sentence: "外面在下雨。",
-        romanization: "wàimiàn zài xià yǔ.",
+        romanization: "wàimiàn zài xiàyǔ.",
         translation: "Il pleut dehors.",
       },
     },
@@ -446,9 +446,9 @@ export const unit24: CourseUnit = {
       id: "unit-24-ex3",
       type: "comprehension",
       question: "Qu'est-ce qu'un 颱風假 ?",
-      correctAnswer: "Un jour de congé déclaré à cause d'un typhon",
+      correctAnswer: "Un congé à cause d'un typhon",
       options: [
-        "Un jour de congé déclaré à cause d'un typhon",
+        "Un congé à cause d'un typhon",
         "Des vacances d'été",
         "Un jour férié traditionnel",
         "Un congé maladie",
@@ -460,7 +460,7 @@ export const unit24: CourseUnit = {
       question: "外面___了，帶傘吧。(Il pleut dehors, prends un parapluie.)",
       correctAnswer: "下雨",
       options: ["下雨", "下雪", "出太陽", "颱風"],
-      optionsHint: ["xià yǔ", "xià xuě", "chū tàiyáng", "táifēng"],
+      optionsHint: ["xiàyǔ", "xià xuě", "chū tàiyáng", "táifēng"],
       optionsReading: ["ㄒㄧㄚˋ ㄩˇ", "ㄒㄧㄚˋ ㄒㄩㄝˇ", "ㄔㄨ ㄊㄞˋ ㄧㄤˊ", "ㄊㄞˊ ㄈㄥ"],
       hint: "Quel verbe signifie « pleuvoir » ?",
       hintReading: "Quel verbe signifie « pleuvoir » ?",
@@ -470,13 +470,14 @@ export const unit24: CourseUnit = {
       type: "comprehension",
       question:
         "Pourquoi les Taïwanais utilisent-ils un parapluie par grand soleil ?",
-      correctAnswer: "Pour se protéger du soleil (ils ne veulent pas bronzer)",
+      correctAnswer: "Pour se protéger du soleil",
       options: [
-        "Pour se protéger du soleil (ils ne veulent pas bronzer)",
+        "Pour se protéger du soleil",
         "Parce qu'il va pleuvoir bientôt",
         "C'est une tradition religieuse",
         "Pour se protéger du vent",
       ],
+      hint: "Beaucoup ne veulent pas bronzer.",
     },
     {
       id: "unit-24-ex6",
@@ -489,7 +490,7 @@ export const unit24: CourseUnit = {
         "今天會下雨嗎？",
         "今天出太陽嗎？",
       ],
-      optionsHint: ["jīntiān tiānqì zěnmeyàng?", "jīntiān jǐ dù?", "jīntiān huì xià yǔ ma?", "jīntiān chū tàiyáng ma?"],
+      optionsHint: ["jīntiān tiānqì zěnmeyàng?", "jīntiān jǐ dù?", "jīntiān huì xiàyǔ ma?", "jīntiān chū tàiyáng ma?"],
       optionsReading: ["ㄐㄧㄣ ㄊㄧㄢ ㄊㄧㄢ ㄑㄧˋ ㄗㄣˇ ˙ㄇㄜ ㄧㄤˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄐㄧˇ ㄉㄨˋ？", "ㄐㄧㄣ ㄊㄧㄢ ㄏㄨㄟˋ ㄒㄧㄚˋ ㄩˇ ˙ㄇㄚ？", "ㄐㄧㄣ ㄊㄧㄢ ㄔㄨ ㄊㄞˋ ㄧㄤˊ ˙ㄇㄚ？"],
     },
   ],

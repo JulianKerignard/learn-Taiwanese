@@ -27,12 +27,12 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La Fête de la Mi-Automne (中秋節, zhōngqiū jié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taïwan, le 中秋節 a une particularité : le BBQ (烤肉, kǎoròu). Cette tradition n'existe pas en Chine continentale. Elle est née à Taïwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues.",
+          "La Fête de la Mi-Automne (中秋節, Zhōngqiūjié) tombe le 15e jour du 8e mois lunaire (généralement en septembre). Traditionnellement, c'est la fête de la pleine lune, de la réunion familiale et des 月餅 (yuèbǐng, gâteaux de lune). Mais à Taïwan, le 中秋節 a une particularité : le BBQ (烤肉, kǎoròu). Cette tradition n'existe pas en Chine continentale. Elle est née à Taïwan dans les années 1980 suite à une campagne publicitaire pour de la sauce barbecue. Aujourd'hui, le soir du 中秋節, toute l'île fait un barbecue en plein air : devant les maisons, dans les parcs, sur les trottoirs. L'odeur de viande grillée envahit les rues.",
       },
       {
         type: "text",
         content:
-          "La Fête des Bateaux-Dragons (端午節, duānwǔ jié) a lieu le 5e jour du 5e mois lunaire (mai-juin). Elle commémore la mort du poète Qu Yuan (屈原) qui se jeta dans une rivière. Pour empêcher les poissons de manger son corps, les villageois jetèrent des 粽子 (zòngzi, raviolis de riz glutineux enveloppés dans des feuilles de bambou) dans l'eau et naviguèrent en bateaux-dragons pour effrayer les poissons. Aujourd'hui, on mange des 粽子 (chaque famille a sa recette, et le débat nord vs sud du 粽子 est aussi passionné que le débat chocolatine vs pain au chocolat) et on regarde les courses de bateaux-dragons. La Fête des Lanternes (元宵節, yuánxiāo jié) clôt les festivités du Nouvel An avec des lanternes spectaculaires et des 湯圓 (tāngyuán, boulettes de riz glutineux sucrées).",
+          "La Fête des Bateaux-Dragons (端午節, Duānwǔjié) a lieu le 5e jour du 5e mois lunaire (mai-juin). Elle commémore la mort du poète Qu Yuan (屈原) qui se jeta dans une rivière. Pour empêcher les poissons de manger son corps, les villageois jetèrent des 粽子 (zòngzi, raviolis de riz glutineux enveloppés dans des feuilles de bambou) dans l'eau et naviguèrent en bateaux-dragons pour effrayer les poissons. Aujourd'hui, on mange des 粽子 (chaque famille a sa recette, et le débat nord vs sud du 粽子 est aussi passionné que le débat chocolatine vs pain au chocolat) et on regarde les courses de bateaux-dragons. La Fête des Lanternes (元宵節, yuánxiāo jié) clôt les festivités du Nouvel An avec des lanternes spectaculaires et des 湯圓 (tāngyuán, boulettes de riz glutineux sucrées).",
       },
       {
         type: "tip",
@@ -188,7 +188,7 @@ const cultureLesson: Lesson = {
       english: "Moon cake",
       example: {
         sentence: "中秋節要吃月餅。",
-        romanization: "Zhōngqiū jié yào chī yuèbǐng.",
+        romanization: "Zhōngqiūjié yào chī yuèbǐng.",
         translation: "À la Fête de la Mi-Automne, on mange des gâteaux de lune.",
       },
     },
@@ -344,7 +344,7 @@ const cultureLesson: Lesson = {
     },
     {
       native: "中秋節快樂！",
-      romanization: "Zhōngqiū jié kuàilè!",
+      romanization: "Zhōngqiūjié kuàilè!",
       reading: "ㄓㄨㄥ ㄑㄧㄡ ㄐㄧㄝˊ ㄎㄨㄞˋ ㄌㄜˋ",
       french: "Joyeuse Fête de la Mi-Automne !",
       english: "Happy Mid-Autumn Festival!",

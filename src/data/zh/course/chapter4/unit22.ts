@@ -132,7 +132,7 @@ export const unit22: CourseUnit = {
         {
           type: "text",
           content:
-            "Téléphone et communication :\n打電話 (passer un appel), 手機 (téléphone portable), 號碼 (numéro), 傳訊息 (envoyer un message), LINE (l'app la plus utilisée à Taïwan).\nPhrase-clé : 可以給我你的LINE嗎？ (Tu peux me donner ton LINE ?)",
+            "Téléphone et communication :\n打電話 (passer un appel), 手機 (téléphone portable), 號碼 (numéro), 傳訊息 (envoyer un message), LINE (l'app la plus utilisée à Taïwan).\nPhrase-clé : 可以給我你的LINE嗎？ (Tu demandes un contact pour vous envoyer des stickers.)",
         },
         {
           type: "text",
@@ -173,13 +173,14 @@ export const unit22: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 我去了日本 et 我去過日本 ?",
       correctAnswer:
-        "去了 = je suis allé (fait accompli) ; 去過 = j'y suis déjà allé (expérience)",
+        "去了 = fait accompli ; 去過 = expérience",
       options: [
-        "去了 = je suis allé (fait accompli) ; 去過 = j'y suis déjà allé (expérience)",
+        "去了 = fait accompli ; 去過 = expérience",
         "去了 = futur ; 去過 = passé",
         "Aucune différence",
         "去了 = expérience ; 去過 = fait accompli",
       ],
+      hint: "Je suis allé au Japon, ou j'y suis déjà allé.",
     },
     {
       id: "unit-22-ex3",
@@ -257,7 +258,7 @@ export const unit22: CourseUnit = {
         "這家餐廳___那家___好吃。(Ce restaurant est meilleur que celui-là.)",
       correctAnswer: "比...更",
       options: ["比...更", "和...一樣", "沒有...那麼", "不是...而是"],
-      optionsHint: ["bǐ...gèng", "hé...yíyàng", "méiyǒu...nàme", "búshì...érshì"],
+      optionsHint: ["bǐ...gèng", "hé...yíyàng", "méiyǒu...nàme", "bú shì...érshì"],
       optionsReading: ["ㄅㄧˇ...ㄍㄥˋ", "ㄏㄜˊ...ㄧˊ ㄧㄤˋ", "ㄇㄟˊ ㄧㄡˇ...ㄋㄚˋ ˙ㄇㄜ", "ㄅㄨˊ ㄕˋ...ㄦˊ ㄕˋ"],
       hint: "Comparaison renforcée.",
       hintReading: "Comparaison renforcée.",

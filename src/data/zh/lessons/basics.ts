@@ -357,7 +357,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Remercier et conclure",
         native: "謝謝！很高興認識你。",
-        romanization: "Xiè xiè! Hěn gāoxìng rènshì nǐ.",
+        romanization: "Xièxiè! Hěn gāoxìng rènshì nǐ.",
         translation: "Merci ! Enchanté(e) de te connaître.",
       },
       {
@@ -366,7 +366,7 @@ const sections: CourseSection[] = [
         native:
           "你好！我叫朱利安，我是法國人。我在學中文。你呢？",
         romanization:
-          "Nǐ hǎo! Wǒ jiào Zhūlì'ān, wǒ shì Fǎguó rén. Wǒ zài xué zhōngwén. Nǐ ne?",
+          "Nǐ hǎo! Wǒ jiào Zhūlì'ān, wǒ shì Fǎguó rén. Wǒ zài xué Zhōngwén. Nǐ ne?",
         translation:
           "Bonjour ! Je m'appelle Julian, je suis français. J'apprends le chinois. Et toi ?",
       },
@@ -415,13 +415,13 @@ const basicsLesson: Lesson = {
     },
     {
       term: "謝謝",
-      romanization: "xiè xiè",
+      romanization: "xièxiè",
       reading: "ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Merci",
       english: "Thank you",
       example: {
         sentence: "謝謝你的幫忙。",
-        romanization: "Xiè xiè nǐ de bāngmáng.",
+        romanization: "Xièxiè nǐ de bāngmáng.",
         translation: "Merci pour ton aide.",
       },
     },
@@ -591,7 +591,7 @@ const basicsLesson: Lesson = {
     },
     {
       native: "很好，謝謝！",
-      romanization: "Hěn hǎo, xiè xiè!",
+      romanization: "Hěn hǎo, xièxiè!",
       reading: "ㄏㄣˇ ㄏㄠˇ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Très bien, merci !",
       english: "Very good, thank you!",

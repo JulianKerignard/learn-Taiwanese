@@ -34,7 +34,7 @@ export const unit29: CourseUnit = {
           type: "example",
           native: "雖然我的中文還不太好，但是因為每天都練習，所以進步很多。",
           romanization:
-            "suīrán wǒ de zhōngwén hái bú tài hǎo, dànshì yīnwèi měitiān dōu liànxí, suǒyǐ jìnbù hěn duō.",
+            "suīrán wǒ de Zhōngwén hái bú tài hǎo, dànshì yīnwèi měitiān dōu liànxí, suǒyǐ jìnbù hěn duō.",
           translation:
             "Bien que mon chinois ne soit pas encore très bon, parce que je pratique tous les jours, j'ai beaucoup progressé.",
           content:
@@ -74,7 +74,7 @@ export const unit29: CourseUnit = {
         {
           type: "example",
           native: "我的目標是通過華語文能力測驗第二級。",
-          romanization: "wǒ de mùbiāo shì tōngguò huáyǔ wén nénglì cèyàn dì èr jí.",
+          romanization: "wǒ de mùbiāo shì tōngguò Huáyǔ wén nénglì cèyàn dì èr jí.",
           translation:
             "Mon objectif est de réussir le TOCFL niveau 2.",
           content:
@@ -94,7 +94,7 @@ export const unit29: CourseUnit = {
         {
           type: "text",
           content:
-            "Le taïwanais (台語 táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taïwan, parlée par environ 70% de la population. Même si tu apprends le mandarin, tu entendras ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
+            "Le taïwanais (台語 Táiyǔ, aussi appelé 閩南語 mǐnnányǔ) est la deuxième langue de Taïwan, parlée par environ 70% de la population. Même si tu apprends le mandarin, tu entendras ces mots 台語 mélangés au mandarin quotidien, surtout chez les jeunes.",
         },
         {
           type: "example",
@@ -159,7 +159,7 @@ export const unit29: CourseUnit = {
       {
         speaker: "小偉",
         native: "你的中文真的讚欸！比三個月前好太多了。",
-        romanization: "nǐ de zhōngwén zhēn de zàn ěi! bǐ sān ge yuè qián hǎo tài duō le.",
+        romanization: "nǐ de Zhōngwén zhēn de zàn ěi! bǐ sān ge yuè qián hǎo tài duō le.",
         french: "Ton chinois est vraiment top ! Bien meilleur qu'il y a 3 mois.",
         note: "讚 = expression taïwanaise. 比...好太多了 = tellement mieux que...",
       },
@@ -208,7 +208,7 @@ export const unit29: CourseUnit = {
       english: "To progress / progress",
       example: {
         sentence: "你的中文進步很多。",
-        romanization: "nǐ de zhōngwén jìnbù hěn duō.",
+        romanization: "nǐ de Zhōngwén jìnbù hěn duō.",
         translation: "Ton chinois a beaucoup progressé.",
       },
     },
@@ -256,7 +256,7 @@ export const unit29: CourseUnit = {
       english: "Goal / objective",
       example: {
         sentence: "我的目標是學好中文。",
-        romanization: "wǒ de mùbiāo shì xué hǎo zhōngwén.",
+        romanization: "wǒ de mùbiāo shì xué hǎo Zhōngwén.",
         translation: "Mon objectif est de bien apprendre le chinois.",
       },
     },
@@ -364,7 +364,7 @@ export const unit29: CourseUnit = {
       english: "Self-confidence",
       example: {
         sentence: "說中文要有自信。",
-        romanization: "shuō zhōngwén yào yǒu zìxìn.",
+        romanization: "shuō Zhōngwén yào yǒu zìxìn.",
         translation: "Pour parler chinois, il faut avoir confiance en soi.",
       },
     },

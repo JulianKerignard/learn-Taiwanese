@@ -30,7 +30,7 @@ const listeningSection = {
       correctAnswer: "Je voudrais un bubble tea",
       options: [
         "Je voudrais un bubble tea",
-        "Je n'aime pas le thé",
+        "Je voudrais un thé vert sans sucre",
         "Le thé est trop chaud",
         "Avez-vous du café ?",
       ],
@@ -42,7 +42,7 @@ const listeningSection = {
       correctAnswer: "C'est trop cher, pouvez-vous baisser le prix ?",
       options: [
         "C'est trop cher, pouvez-vous baisser le prix ?",
-        "C'est très bon marché",
+        "C'est trop grand, avez-vous une taille en dessous ?",
         "Je veux acheter ça",
         "Combien ça coûte ?",
       ],
@@ -54,7 +54,7 @@ const listeningSection = {
       correctAnswer: "Vous mangez sur place ou à emporter ?",
       options: [
         "Vous mangez sur place ou à emporter ?",
-        "Voulez-vous du sucre ?",
+        "Vous voulez votre boisson chaude ou glacée ?",
         "Quel est votre plat préféré ?",
         "Avez-vous réservé une table ?",
       ],
@@ -67,7 +67,7 @@ const listeningSection = {
       options: [
         "Je ne me sens pas bien, je veux voir un médecin",
         "Le médecin est très gentil",
-        "L'hôpital est loin d'ici",
+        "Je me sens mieux, je n'ai plus besoin de voir un médecin",
         "J'ai déjà pris mes médicaments",
       ],
     },
@@ -79,7 +79,7 @@ const listeningSection = {
       options: [
         "Tournez à gauche, puis allez tout droit 200 mètres",
         "Tournez à droite au feu rouge",
-        "C'est à cinq minutes à pied",
+        "Tournez à droite, puis allez tout droit 200 mètres",
         "Prenez le bus numéro 200",
       ],
     },
@@ -102,7 +102,7 @@ const listeningSection = {
       correctAnswer: "Le bus passe toutes les combien de minutes ?",
       options: [
         "Le bus passe toutes les combien de minutes ?",
-        "Le bus va à la gare ?",
+        "À quelle heure part le dernier bus ce soir ?",
         "Le bus est déjà parti ?",
         "Le billet de bus coûte combien ?",
       ],
@@ -114,7 +114,7 @@ const listeningSection = {
       correctAnswer: "J'ai un rhume, j'ai très mal à la tête",
       options: [
         "J'ai un rhume, j'ai très mal à la tête",
-        "J'ai faim, je veux manger",
+        "J'ai de la fièvre et j'ai très mal au ventre",
         "J'ai froid, ferme la fenêtre",
         "J'ai sommeil, je veux dormir",
       ],
@@ -138,7 +138,7 @@ const listeningSection = {
       correctAnswer: "Combien coûte un taxi environ ?",
       options: [
         "Combien coûte un taxi environ ?",
-        "Le taxi est déjà arrivé",
+        "Combien de temps faut-il en taxi ?",
         "Pouvez-vous appeler un taxi ?",
         "Le taxi va à l'aéroport ?",
       ],
@@ -151,7 +151,7 @@ const listeningSection = {
       options: [
         "Tu es libre ce week-end ? Allons au marché de nuit ensemble",
         "Le marché de nuit est fermé le week-end",
-        "Je n'aime pas les marchés de nuit",
+        "Tu es libre ce week-end ? Allons à la montagne ensemble",
         "Le week-end je dois travailler",
       ],
     },
@@ -162,7 +162,7 @@ const listeningSection = {
       correctAnswer: "Avez-vous ce vêtement en plus grand ?",
       options: [
         "Avez-vous ce vêtement en plus grand ?",
-        "Ce vêtement est trop cher",
+        "Avez-vous ce vêtement dans une autre couleur ?",
         "Ce vêtement est très joli",
         "Je ne veux pas ce vêtement",
       ],
@@ -186,7 +186,7 @@ const listeningSection = {
       correctAnswer: "J'ai déjà mangé, je n'ai pas faim",
       options: [
         "J'ai déjà mangé, je n'ai pas faim",
-        "Je n'ai pas encore mangé",
+        "Je n'ai pas encore mangé, j'ai très faim",
         "La nourriture n'est pas bonne",
         "Je veux manger au restaurant",
       ],
@@ -198,7 +198,7 @@ const listeningSection = {
       correctAnswer: "Pouvez-vous parler plus lentement ?",
       options: [
         "Pouvez-vous parler plus lentement ?",
-        "Pouvez-vous répéter ?",
+        "Pouvez-vous parler un peu plus fort ?",
         "Je ne comprends pas le chinois",
         "Parlez-vous français ?",
       ],
@@ -210,7 +210,7 @@ const listeningSection = {
       correctAnswer: "Quel temps fera-t-il demain ?",
       options: [
         "Quel temps fera-t-il demain ?",
-        "Aujourd'hui il fait beau",
+        "Qu'est-ce que tu fais demain après-midi ?",
         "J'aime le beau temps",
         "Demain je ne travaille pas",
       ],
@@ -234,7 +234,7 @@ const listeningSection = {
       correctAnswer: "Je voudrais changer pour une chambre plus calme",
       options: [
         "Je voudrais changer pour une chambre plus calme",
-        "Cette chambre est très propre",
+        "Je voudrais changer pour une chambre plus grande",
         "La chambre n'a pas de climatisation",
         "Combien coûte la chambre ?",
       ],
@@ -246,7 +246,7 @@ const listeningSection = {
       correctAnswer: "À quelle heure tu finis le travail ? Je viens te chercher",
       options: [
         "À quelle heure tu finis le travail ? Je viens te chercher",
-        "Tu travailles demain ?",
+        "À quelle heure tu commences le travail ? Je t'emmène",
         "Tu aimes ton travail ?",
         "Ton bureau est où ?",
       ],
@@ -270,7 +270,7 @@ const listeningSection = {
       correctAnswer: "Y a-t-il une supérette à proximité ?",
       options: [
         "Y a-t-il une supérette à proximité ?",
-        "La supérette est fermée",
+        "Y a-t-il une station de MRT à proximité ?",
         "Je vais à la supérette",
         "La supérette est très chère",
       ],
@@ -282,7 +282,7 @@ const listeningSection = {
       correctAnswer: "Il va courir au parc tous les matins",
       options: [
         "Il va courir au parc tous les matins",
-        "Il n'aime pas le sport",
+        "Il promène son chien au parc tous les soirs",
         "Le parc est très joli le soir",
         "Il va au travail le matin",
       ],
@@ -294,7 +294,7 @@ const listeningSection = {
       correctAnswer: "Mon téléphone n'a plus de batterie",
       options: [
         "Mon téléphone n'a plus de batterie",
-        "Mon téléphone est cassé",
+        "J'ai oublié mon téléphone à la maison",
         "J'ai un nouveau téléphone",
         "Mon téléphone est trop vieux",
       ],
@@ -306,7 +306,7 @@ const listeningSection = {
       correctAnswer: "Ce sera plus rapide si on prend le MRT",
       options: [
         "Ce sera plus rapide si on prend le MRT",
-        "Le MRT est en panne",
+        "Ce sera moins cher si on prend le bus",
         "Le MRT coûte trop cher",
         "Je préfère marcher",
       ],
@@ -342,7 +342,7 @@ const listeningSection = {
       correctAnswer: "Où sont les toilettes, s'il vous plaît ?",
       options: [
         "Où sont les toilettes, s'il vous plaît ?",
-        "Les toilettes sont occupées",
+        "Où est l'ascenseur, s'il vous plaît ?",
         "Les toilettes sont propres",
         "Il n'y a pas de toilettes",
       ],
@@ -354,7 +354,7 @@ const listeningSection = {
       correctAnswer: "As-tu apporté un parapluie ? Il pleut dehors",
       options: [
         "As-tu apporté un parapluie ? Il pleut dehors",
-        "J'aime la pluie",
+        "As-tu apporté de l'eau ? Il fait chaud dehors",
         "Il va pleuvoir demain",
         "Mon parapluie est cassé",
       ],
@@ -366,7 +366,7 @@ const listeningSection = {
       correctAnswer: "Le mois dernier, je suis allé voyager au Japon",
       options: [
         "Le mois dernier, je suis allé voyager au Japon",
-        "Le Japon est très loin",
+        "L'année dernière, je suis allé travailler au Japon",
         "Je veux aller au Japon l'année prochaine",
         "Mon ami est japonais",
       ],
@@ -392,7 +392,7 @@ const listeningSection = {
         "Je voudrais deux billets de train pour Kaohsiung",
         "Le train pour Kaohsiung est complet",
         "Kaohsiung est dans le sud de Taïwan",
-        "Le train est en retard",
+        "Je voudrais trois billets de train pour Tainan",
       ],
     },
     {
@@ -415,7 +415,7 @@ const listeningSection = {
       options: [
         "J'apprends le chinois depuis un an",
         "Le chinois est très difficile",
-        "Je ne parle pas chinois",
+        "J'apprends le japonais depuis trois ans",
         "J'ai un cours de chinois demain",
       ],
     },
@@ -427,7 +427,7 @@ const listeningSection = {
       options: [
         "Désolé, je suis en retard, il y avait des embouteillages",
         "Je suis arrivé en avance",
-        "La route est fermée",
+        "Désolé, je suis en retard, je me suis levé trop tard",
         "Je prends le bus tous les jours",
       ],
     },

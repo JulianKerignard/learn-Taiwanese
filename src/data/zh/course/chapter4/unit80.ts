@@ -420,13 +420,14 @@ export const unit80: CourseUnit = {
       id: "unit-80-ex1",
       type: "comprehension",
       question: "Qu'est-ce que le KTV à Taïwan ?",
-      correctAnswer: "Un karaoke en cabine privée, très populaire pour les sorties entre amis",
+      correctAnswer: "Un karaoké en cabine privée",
       options: [
-        "Un karaoke en cabine privée, très populaire pour les sorties entre amis",
+        "Un karaoké en cabine privée",
         "Une chaîne de télévision musicale",
         "Un concert en plein air",
         "Un service de streaming musical",
       ],
+      hint: "On y va entre amis.",
     },
     {
       id: "unit-80-ex2",

@@ -201,7 +201,7 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "La 悠遊卡 (yōuyóu kǎ, EasyCard) est une carte de transport qui sert aussi de portefeuille électronique. Lancée en 2002 pour le MRT, elle a peu à peu étendu ses usages. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les supérettes (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
+          "La 悠遊卡 (Yōuyóukǎ, EasyCard) est une carte de transport qui sert aussi de portefeuille électronique. Lancée en 2002 pour le MRT, elle a peu à peu étendu ses usages. Avec ton EasyCard, tu peux prendre le MRT, le bus, le YouBike, le train régional (台鐵), payer dans les supérettes (7-Eleven, FamilyMart, Hi-Life, OK Mart), utiliser des distributeurs automatiques, payer le parking, et même régler certains achats dans les grandes chaînes de restauration rapide et les supermarchés.",
       },
       {
         type: "text",
@@ -212,7 +212,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "Acheter une EasyCard",
         native: "我要買一張悠遊卡，然後加值五百塊。",
-        romanization: "Wǒ yào mǎi yì zhāng yōuyóu kǎ, ránhòu jiāzhí wǔbǎi kuài.",
+        romanization: "Wǒ yào mǎi yì zhāng Yōuyóukǎ, ránhòu jiāzhí wǔbǎi kuài.",
         translation:
           "Je voudrais acheter une EasyCard et la recharger de 500 dollars.",
       },
@@ -407,13 +407,13 @@ const transportLesson: Lesson = {
     },
     {
       term: "悠遊卡",
-      romanization: "yōuyóu kǎ",
+      romanization: "Yōuyóukǎ",
       reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ",
       french: "Carte EasyCard",
       english: "EasyCard",
       example: {
         sentence: "我要買一張悠遊卡。",
-        romanization: "Wǒ yào mǎi yì zhāng yōuyóu kǎ.",
+        romanization: "Wǒ yào mǎi yì zhāng Yōuyóukǎ.",
         translation: "Je voudrais acheter une EasyCard.",
       },
     },
@@ -470,7 +470,7 @@ const transportLesson: Lesson = {
     },
     {
       native: "我要買一張悠遊卡。",
-      romanization: "Wǒ yào mǎi yì zhāng yōuyóu kǎ.",
+      romanization: "Wǒ yào mǎi yì zhāng Yōuyóukǎ.",
       reading: "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄧˋ ㄓㄤ ㄧㄡ ㄧㄡˊ ㄎㄚˇ",
       french: "Je voudrais acheter une EasyCard.",
       english: "I'd like to buy an EasyCard.",
@@ -510,7 +510,7 @@ const transportLesson: Lesson = {
     },
     {
       native: "悠遊卡可以加值嗎？",
-      romanization: "Yōuyóu kǎ kěyǐ jiāzhí ma?",
+      romanization: "Yōuyóukǎ kěyǐ jiāzhí ma?",
       reading: "ㄧㄡ ㄧㄡˊ ㄎㄚˇ ㄎㄜˇ ㄧˇ ㄐㄧㄚ ㄓˊ ˙ㄇㄚ",
       french: "Puis-je recharger la EasyCard ?",
       english: "Can I top up the EasyCard?",

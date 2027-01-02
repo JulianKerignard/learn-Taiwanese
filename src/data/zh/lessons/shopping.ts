@@ -66,13 +66,13 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Au comptoir, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer. 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, vous avez un numéro fiscal d'entreprise ? Réponds 不用 búyòng si tu es un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo, oui) soit 不用 (búyòng, non merci). Ces deux mots suffisent à la caisse.",
+          "Au comptoir, les caissiers te poseront systématiquement une série de questions rapides. Les connaître à l'avance t'évitera de paniquer. 要加熱嗎？(yào jiārè ma, vous voulez qu'on le réchauffe ?), 要集點嗎？(yào jídiǎn ma, vous voulez les points fidélité ?), 要袋子嗎？(yào dàizi ma, vous voulez un sac ? Il coûte 1-2 NT$), 要統編嗎？(yào tǒngbiān ma, vous avez un numéro fiscal d'entreprise ? Réponds 不用 bú yòng si tu es un particulier). Pour toutes ces questions, la réponse simple est soit 好 (hǎo, oui) soit 不用 (bú yòng, non merci). Ces deux mots suffisent à la caisse.",
       },
       {
         type: "example",
         content: "Répondre aux questions au comptoir",
         native: "好，幫我加熱。不用袋子，謝謝。",
-        romanization: "Hǎo, bāng wǒ jiārè. Búyòng dàizi, xièxiè.",
+        romanization: "Hǎo, bāng wǒ jiārè. Bú yòng dàizi, xièxiè.",
         translation: "Oui, réchauffez-le. Pas besoin de sac, merci.",
       },
       {
@@ -381,7 +381,7 @@ const shoppingLesson: Lesson = {
     },
     {
       native: "我要買這個，謝謝。",
-      romanization: "Wǒ yào mǎi zhè ge, xiè xiè.",
+      romanization: "Wǒ yào mǎi zhè ge, xièxiè.",
       reading: "ㄨㄛˇ ㄧㄠˋ ㄇㄞˇ ㄓㄜˋ ˙ㄍㄜ ㄒㄧㄝˋ ㄒㄧㄝˋ",
       french: "Je vais acheter celui-ci, merci.",
       english: "I'll buy this one, thank you.",

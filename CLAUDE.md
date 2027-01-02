@@ -19,6 +19,7 @@ npm run dev          # Dev server; / reopens the edition last used (cookie), /ta
 npm run build        # Production build
 npm run start        # Start production server
 npm run lint         # ESLint
+npm test             # tests/**/*.test.ts, with node:test
 npm run generate-game-words  # Regenerate src/data/<lang>/game-words.ts (both languages)
 npm run generate-dictionary  # Regenerate src/data/<lang>/dictionary.ts (both languages)
 npm run generate-fonts       # Cut Iansui and Klee One to the characters the app writes, into
@@ -38,6 +39,10 @@ npm test             # tests/*.test.ts with node:test, a few seconds
 `tests/` holds short tests on behaviour; `openBrowser()` (`tests/browser.ts`) gives them localStorage
 and an edition. None may depend on the time or the time zone of the machine. `check.yml` runs lint,
 types, tests and validate on every branch but main, where `deploy.yml` runs them before deploying.
+
+`scripts/run.mjs <script> [zh|ja] [flags]` launches a script once per language; `scripts/corpus.mjs`
+gives it the corpus. The checks live in `scripts/validate/`, one file per subject: a new invariant
+goes in the file of its subject, as an error if the corpus already meets it.
 
 ## Architecture
 
@@ -173,7 +178,8 @@ only for editions that have it), the "Kanji" tab right after Kana, and the kana 
 
 The corpus writes the Mandarin of Taiwan, which is what the voice says: 東西 dōngxī, 朋友 péngyǒu,
 星期 xīngqí, 垃圾 lèsè, with a neutral tone only where Taiwan has one (漂亮 piàoliang, 覺得 juéde).
-不 and 一 are written with the tone they take in the sentence (bú yào, yí ge). Zhuyin follows from
+A word is written in one piece (xièxiè, yóuyǒng, jìnlái), a name or a language with a capital
+(Táiwān, Zhōngwén), and the validator fails on a word spelt two ways. 不 and 一 are written with the tone they take in the sentence (bú yào, yí ge). Zhuyin follows from
 the pinyin through `toZhuyin()` in `src/lib/zhuyin.ts`, the neutral dot before its syllable (˙ㄇㄚ);
 `npm run validate` fails on a word whose two readings disagree.
 

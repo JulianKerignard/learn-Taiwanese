@@ -495,9 +495,9 @@ export const unit48: CourseUnit = {
       id: "unit-48-ex5",
       type: "comprehension",
       question: "Dans la culture taïwanaise, comment un parent montre-t-il généralement son amour ?",
-      correctAnswer: "Par des actes concrets comme préparer un repas ou demander si l'enfant a mangé",
+      correctAnswer: "Par des actes concrets, comme préparer un repas",
       options: [
-        "Par des actes concrets comme préparer un repas ou demander si l'enfant a mangé",
+        "Par des actes concrets, comme préparer un repas",
         "En disant 我愛你 (je t'aime) très souvent",
         "En exprimant ses émotions de manière très directe",
         "En envoyant des messages sur les réseaux sociaux",

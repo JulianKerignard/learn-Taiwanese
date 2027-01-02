@@ -110,7 +110,7 @@ export const unit37: CourseUnit = {
           translation:
             "7-Eleven - Magasin Taipei Xinyi\n21/03/2026 14:30\n\nOnigiri (thon) ×1  35 NT$\nThé vert Chaliwang ×1  25 NT$\nTotal  60 NT$\n\nPaiement par EasyCard\nN° carte : ****1234\nSolde restant : 340 NT$\n\nFacture unifiée\nAB-12345678",
           content:
-            "悠遊卡 (yōuyóukǎ) = EasyCard, la carte rechargeable pour le transport et les achats. 餘額 = solde restant. 統一發票 = facture unifiée, qui sert de billet de loterie national (tirage tous les 2 mois).",
+            "悠遊卡 (Yōuyóukǎ) = EasyCard, la carte rechargeable pour le transport et les achats. 餘額 = solde restant. 統一發票 = facture unifiée, qui sert de billet de loterie national (tirage tous les 2 mois).",
         },
         {
           type: "tip",
@@ -271,13 +271,14 @@ export const unit37: CourseUnit = {
       type: "comprehension",
       question:
         "Dans l'annonce 591, combien de chambres a l'appartement ?",
-      correctAnswer: "2 chambres (2房1廳1衛)",
+      correctAnswer: "2 chambres",
       options: [
-        "2 chambres (2房1廳1衛)",
+        "2 chambres",
         "1 chambre",
         "3 chambres",
         "25 chambres",
       ],
+      hint: "L'annonce dit : 2房1廳1衛.",
     },
     {
       id: "unit-37-ex5",
@@ -296,26 +297,28 @@ export const unit37: CourseUnit = {
       type: "comprehension",
       question:
         "Combien faut-il payer au total pour emménager (loyer + caution) dans l'appartement 591 ?",
-      correctAnswer: "45 000 NT$ (15 000 de loyer + 30 000 de caution pour 2 mois)",
+      correctAnswer: "45 000 NT$",
       options: [
-        "45 000 NT$ (15 000 de loyer + 30 000 de caution pour 2 mois)",
+        "45 000 NT$",
         "15 000 NT$",
         "30 000 NT$",
         "60 000 NT$",
       ],
+      hint: "Le loyer, plus deux mois de caution.",
     },
     {
       id: "unit-37-ex7",
       type: "comprehension",
       question:
         "Combien de temps dure le trajet Taipei-Zuoying en 高鐵 ?",
-      correctAnswer: "Environ 1h36 (de 07:00 à 08:36)",
+      correctAnswer: "Environ 1h36",
       options: [
-        "Environ 1h36 (de 07:00 à 08:36)",
+        "Environ 1h36",
         "Environ 30 minutes",
         "Environ 3 heures",
         "Environ 2h30",
       ],
+      hint: "Départ à 07:00, arrivée à 08:36.",
     },
     {
       id: "unit-37-ex8",
@@ -323,38 +326,41 @@ export const unit37: CourseUnit = {
       question:
         "Que signifie 早鳥票65折 sur l'horaire du 高鐵 ?",
       correctAnswer:
-        "Billet early bird à 65% du prix (tu paies 969 NT$ au lieu de 1 490)",
+        "Billet early bird à 65 % du prix",
       options: [
-        "Billet early bird à 65% du prix (tu paies 969 NT$ au lieu de 1 490)",
+        "Billet early bird à 65 % du prix",
         "Réduction de 65% (tu paies 522 NT$)",
         "Le billet coûte 65 NT$",
         "Il reste 65 places disponibles",
       ],
+      hint: "65折 : on paie 65 %, pas 65 % de moins.",
     },
     {
       id: "unit-37-ex9",
       type: "comprehension",
       question: "Sur le reçu du 7-Eleven, combien a été payé au total ?",
-      correctAnswer: "60 NT$ (35 + 25)",
+      correctAnswer: "60 NT$",
       options: [
-        "60 NT$ (35 + 25)",
+        "60 NT$",
         "35 NT$",
         "25 NT$",
         "340 NT$",
       ],
+      hint: "Deux articles : 35 et 25.",
     },
     {
       id: "unit-37-ex10",
       type: "comprehension",
       question:
         "Comment le client a-t-il payé au 7-Eleven, et combien reste-t-il sur sa carte ?",
-      correctAnswer: "Par EasyCard (悠遊卡), solde restant : 340 NT$",
+      correctAnswer: "Par EasyCard, solde : 340 NT$",
       options: [
-        "Par EasyCard (悠遊卡), solde restant : 340 NT$",
+        "Par EasyCard, solde : 340 NT$",
         "En espèces, pas de monnaie",
         "Par carte de crédit",
         "Par LINE Pay, solde : 1 234 NT$",
       ],
+      hint: "Le reçu dit : 悠遊卡付款.",
     },
   ],
 

@@ -33,13 +33,13 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "**Remercier.** 謝謝 (xiè xiè) est universel et fonctionne partout. Mais à Taïwan, les gens ajoutent souvent un geste : un petit hochement de tête, ou les deux mains jointes en signe de gratitude. Pour dire « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). C'est plus formel et plus intense. Dans un contexte décontracté, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant chez les jeunes. Et quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien », littéralement « ne sois pas poli ») ou 不會 (bú huì, « c'est rien », version très taïwanaise et décontractée).",
+          "**Remercier.** 謝謝 (xièxiè) est universel et fonctionne partout. Mais à Taïwan, les gens ajoutent souvent un geste : un petit hochement de tête, ou les deux mains jointes en signe de gratitude. Pour dire « merci beaucoup », dis 非常感謝 (fēicháng gǎnxiè). C'est plus formel et plus intense. Dans un contexte décontracté, 3Q (prononcé « sān kyù », transcription taïwanaise de « thank you ») est courant chez les jeunes. Et quand quelqu'un te remercie, réponds 不客氣 (bú kèqì, « de rien », littéralement « ne sois pas poli ») ou 不會 (bú huì, « c'est rien », version très taïwanaise et décontractée).",
       },
       {
         type: "example",
         content: "Remercier : version standard",
         native: "謝謝你！",
-        romanization: "Xiè xiè nǐ!",
+        romanization: "Xièxiè nǐ!",
         translation: "Merci (à toi) !",
       },
       {
@@ -163,13 +163,13 @@ const sections: CourseSection[] = [
       {
         type: "text",
         content:
-          "Les panneaux du MRT de Taipei t'apprennent beaucoup de mots. 月台 (yuètái, quai) : littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) : quand tu dois changer de ligne. 悠遊卡 (yōuyóu kǎ, carte EasyCard) : la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les supérettes, et même certains taxis. 儲值 (chúzhí, recharger) : tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT est propre, ponctuel, climatisé et bon marché. Avec ces mots, tu circules partout en ville.",
+          "Les panneaux du MRT de Taipei t'apprennent beaucoup de mots. 月台 (yuètái, quai) : littéralement « terrasse de la lune », un terme hérité du vocabulaire ferroviaire classique. 轉乘 (zhuǎnchéng, correspondance) : quand tu dois changer de ligne. 悠遊卡 (Yōuyóukǎ, carte EasyCard) : la carte prépayée rechargeable qui fonctionne dans le métro, les bus, les supérettes, et même certains taxis. 儲值 (chúzhí, recharger) : tu verras ce mot sur les bornes de rechargement. 加值 (jiāzhí) est un synonyme aussi courant. 票 (piào, billet) et 售票 (shòupiào, vente de billets). Le MRT est propre, ponctuel, climatisé et bon marché. Avec ces mots, tu circules partout en ville.",
       },
       {
         type: "example",
         content: "Panneaux du MRT",
         native: "月台 / 轉乘 / 悠遊卡 / 儲值 / 售票機",
-        romanization: "yuètái / zhuǎnchéng / yōuyóu kǎ / chúzhí / shòupiào jī",
+        romanization: "yuètái / zhuǎnchéng / Yōuyóukǎ / chúzhí / shòupiào jī",
         translation:
           "quai, correspondance, carte EasyCard, recharger, distributeur de billets",
       },
@@ -345,7 +345,7 @@ const sections: CourseSection[] = [
         type: "example",
         content: "差不多 : à peu près",
         native: "A：你的中文好不好？B：差不多啦。",
-        romanization: "A: Nǐ de zhōngwén hǎo bù hǎo? B: Chàbuduō la.",
+        romanization: "A: Nǐ de Zhōngwén hǎo bù hǎo? B: Chàbuduō la.",
         translation: "A : Ton chinois est bon ? B : Plus ou moins, quoi.",
       },
       {
@@ -527,7 +527,7 @@ const survivalLesson: Lesson = {
     },
     {
       term: "我不會說中文",
-      romanization: "wǒ bú huì shuō zhōngwén",
+      romanization: "wǒ bú huì shuō Zhōngwén",
       reading: "ㄨㄛˇ ㄅㄨˊ ㄏㄨㄟˋ ㄕㄨㄛ ㄓㄨㄥ ㄨㄣˊ",
       french: "Je ne parle pas chinois",
       english: "I don't speak Chinese",
@@ -568,7 +568,7 @@ const survivalLesson: Lesson = {
     },
     {
       native: "你會說英文嗎？",
-      romanization: "Nǐ huì shuō yīngwén ma?",
+      romanization: "Nǐ huì shuō Yīngwén ma?",
       reading: "ㄋㄧˇ ㄏㄨㄟˋ ㄕㄨㄛ ㄧㄥ ㄨㄣˊ ˙ㄇㄚ",
       french: "Parlez-vous anglais ?",
       english: "Do you speak English?",

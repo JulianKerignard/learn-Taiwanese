@@ -113,7 +113,7 @@ export const unit18: CourseUnit = {
         {
           type: "text",
           content:
-            "Activités populaires à Taïwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (pá shān, faire de la randonnée/grimper une montagne). Les montagnes de Taïwan dépassent les 3000 mètres.",
+            "Activités populaires à Taïwan : 旅行 (lǚxíng, voyager), 拍照 (pāi zhào, prendre des photos), 爬山 (páshān, faire de la randonnée/grimper une montagne). Les montagnes de Taïwan dépassent les 3000 mètres.",
         },
         {
           type: "example",
@@ -125,7 +125,7 @@ export const unit18: CourseUnit = {
         {
           type: "example",
           native: "週末我常去爬山",
-          romanization: "zhōumò wǒ cháng qù pá shān",
+          romanization: "zhōumò wǒ cháng qù páshān",
           translation: "Le week-end, je vais souvent randonner",
           content: "常 (souvent) + verbe pour les habitudes.",
         },

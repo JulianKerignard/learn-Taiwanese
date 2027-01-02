@@ -190,7 +190,7 @@ export const unit66: CourseUnit = {
       {
         speaker: "Marc",
         native: "你去外面吃早餐嗎？在法國，我們都在家裡吃。",
-        romanization: "nǐ qù wàimiàn chī zǎocān ma? zài fǎguó, wǒmen dōu zài jiālǐ chī.",
+        romanization: "nǐ qù wàimiàn chī zǎocān ma? zài Fǎguó, wǒmen dōu zài jiālǐ chī.",
         french:
           "Tu vas manger le petit-déjeuner dehors ? En France, on mange tous à la maison.",
       },
@@ -198,7 +198,7 @@ export const unit66: CourseUnit = {
         speaker: "小美",
         native: "對啊，台灣人很多都去早餐店。又快又便宜！你幾點上班？",
         romanization:
-          "duì a, táiwān rén hěn duō dōu qù zǎocān diàn. yòu kuài yòu piányí! nǐ jǐ diǎn shàngbān?",
+          "duì a, Táiwān rén hěn duō dōu qù zǎocān diàn. yòu kuài yòu piányí! nǐ jǐ diǎn shàngbān?",
         french:
           "Oui, beaucoup de Taïwanais vont au restaurant de petit-déjeuner. C'est rapide et pas cher ! À quelle heure tu vas au travail ?",
         note: "又...又... = à la fois... et...",
@@ -230,7 +230,7 @@ export const unit66: CourseUnit = {
       {
         speaker: "小美",
         native: "很好！台灣的生活很舒服吧。你幾點睡覺？",
-        romanization: "hěn hǎo! táiwān de shēnghuó hěn shūfu ba. nǐ jǐ diǎn shuìjiào?",
+        romanization: "hěn hǎo! Táiwān de shēnghuó hěn shūfu ba. nǐ jǐ diǎn shuìjiào?",
         french:
           "Très bien ! La vie à Taïwan est agréable, non ? À quelle heure tu te couches ?",
         note: "吧 (ba) pour demander confirmation.",
@@ -398,7 +398,7 @@ export const unit66: CourseUnit = {
       english: "To be late",
       example: {
         sentence: "不要遲到！",
-        romanization: "búyào chídào!",
+        romanization: "bú yào chídào!",
         translation: "Ne sois pas en retard !",
       },
     },

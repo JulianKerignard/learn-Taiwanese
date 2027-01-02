@@ -79,18 +79,18 @@ export const unit67: CourseUnit = {
         {
           type: "example",
           native: "要不要加熱？",
-          romanization: "yào búyào jiārè?",
+          romanization: "yào bú yào jiārè?",
           translation: "Voulez-vous qu'on le réchauffe ?",
           content:
-            "要不要 (yào búyào) = veux-tu ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (búyòng, pas besoin).",
+            "要不要 (yào bú yào) = veux-tu ou non ? C'est la structure « verbe + 不 + verbe » pour poser une question oui/non. 要 = vouloir, 不要 = ne pas vouloir. On peut l'utiliser avec n'importe quoi : 要不要袋子？(tu veux un sac ?), 要不要發票？(tu veux le reçu ?). Pour répondre : 要 (oui) ou 不用 (bú yòng, pas besoin).",
         },
         {
           type: "example",
           native: "要不要集點？",
-          romanization: "yào búyào jí diǎn?",
+          romanization: "yào bú yào jí diǎn?",
           translation: "Voulez-vous accumuler des points ?",
           content:
-            "集點 : 集 (collecter) + 點 (points). Toutes les supérettes taïwanaises ont leur programme de fidélité. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (búyòng, xièxiè, non merci).",
+            "集點 : 集 (collecter) + 點 (points). Toutes les supérettes taïwanaises ont leur programme de fidélité. On te posera cette question à chaque achat. Si tu as la carte de fidélité, réponds 要 (yào, oui). Sinon, dis 不用，謝謝 (bú yòng, xièxiè, non merci).",
         },
         {
           type: "example",
@@ -196,7 +196,7 @@ export const unit67: CourseUnit = {
       {
         speaker: "店員",
         native: "好的。便當要不要加熱？",
-        romanization: "hǎo de. biàndāng yào búyào jiārè?",
+        romanization: "hǎo de. biàndāng yào bú yào jiārè?",
         french: "D'accord. Vous voulez qu'on réchauffe le bento ?",
         note: "要不要 pour proposer un service.",
       },
@@ -224,7 +224,7 @@ export const unit67: CourseUnit = {
         speaker: "店員",
         native: "便當加茶葉蛋，一共八十五元。要不要集點？",
         romanization:
-          "biàndāng jiā cháyè dàn, yígòng bāshíwǔ yuán. yào búyào jí diǎn?",
+          "biàndāng jiā cháyè dàn, yígòng bāshíwǔ yuán. yào bú yào jí diǎn?",
         french:
           "Le bento plus l'œuf au thé, 85 dollars au total. Vous voulez accumuler des points ?",
         note: "元 (yuán) = dollar taïwanais (NT$).",
@@ -255,7 +255,7 @@ export const unit67: CourseUnit = {
       english: "Convenience store",
       example: {
         sentence: "台灣的便利商店很多。",
-        romanization: "táiwān de biànlì shāngdiàn hěn duō.",
+        romanization: "Táiwān de biànlì shāngdiàn hěn duō.",
         translation: "Il y a beaucoup de supérettes à Taïwan.",
       },
     },
@@ -279,7 +279,7 @@ export const unit67: CourseUnit = {
       english: "Receipt / invoice",
       example: {
         sentence: "發票要不要？",
-        romanization: "fāpiào yào búyào?",
+        romanization: "fāpiào yào bú yào?",
         translation: "Vous voulez le reçu ?",
       },
     },
@@ -351,7 +351,7 @@ export const unit67: CourseUnit = {
       english: "Snacks",
       example: {
         sentence: "不要吃太多零食。",
-        romanization: "búyào chī tài duō língshí.",
+        romanization: "bú yào chī tài duō língshí.",
         translation: "Ne mange pas trop de snacks.",
       },
     },
@@ -423,7 +423,7 @@ export const unit67: CourseUnit = {
       english: "To collect loyalty points",
       example: {
         sentence: "要不要集點？",
-        romanization: "yào búyào jí diǎn?",
+        romanization: "yào bú yào jí diǎn?",
         translation: "Voulez-vous accumuler des points ?",
       },
     },
@@ -483,13 +483,14 @@ export const unit67: CourseUnit = {
       question:
         "Pourquoi les Taïwanais gardent-ils précieusement leurs 發票 (reçus) ?",
       correctAnswer:
-        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle : on peut gagner de l'argent",
+        "Parce que chaque reçu participe à une loterie",
       options: [
-        "Parce que chaque reçu porte un numéro qui participe à une loterie bimestrielle : on peut gagner de l'argent",
+        "Parce que chaque reçu participe à une loterie",
         "Parce que c'est obligatoire pour déclarer ses impôts",
         "Parce qu'on peut les échanger contre des points de fidélité",
         "Parce qu'il faut les montrer à la sortie du magasin",
       ],
+      hint: "Le tirage a lieu tous les deux mois, et on peut gagner de l'argent.",
     },
     {
       id: "unit-67-ex6",

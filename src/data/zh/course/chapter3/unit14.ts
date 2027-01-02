@@ -500,7 +500,7 @@ export const unit14: CourseUnit = {
       english: "Difficult",
       example: {
         sentence: "中文很難，但是很有意思。",
-        romanization: "zhōngwén hěn nán, dànshì hěn yǒu yìsi.",
+        romanization: "Zhōngwén hěn nán, dànshì hěn yǒu yìsi.",
         translation: "Le chinois est difficile, mais très intéressant.",
       },
     },

@@ -106,12 +106,12 @@ export const unit26: CourseUnit = {
         {
           type: "text",
           content:
-            "Cherche le ton de chaque mot avant de le prononcer :\n\n1+1 : 今天 (jīntiān), 咖啡 (kāfēi), 飛機 (fēijī), 開心 (kāixīn)\n1+2 : 中文 (zhōngwén), 星期 (xīngqí), 生活 (shēnghuó), 中國 (zhōngguó)\n1+4 : 工作 (gōngzuò), 天氣 (tiānqì)\n2+1 : 台灣 (Táiwān)",
+            "Cherche le ton de chaque mot avant de le prononcer :\n\n1+1 : 今天 (jīntiān), 咖啡 (kāfēi), 飛機 (fēijī), 開心 (kāixīn)\n1+2 : 中文 (Zhōngwén), 星期 (xīngqí), 生活 (shēnghuó), 中國 (Zhōngguó)\n1+4 : 工作 (gōngzuò), 天氣 (tiānqì)\n2+1 : 台灣 (Táiwān)",
         },
         {
           type: "text",
           content:
-            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 星期 xīngqí, 中國 zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學校 xuéxiào, 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn, 認識 rènshì\n4+neutre : 漂亮 piàoliang",
+            "D'autres mots, classés par paire de tons :\n\n1+1 : 今天 jīntiān, 飛機 fēijī, 咖啡 kāfēi\n1+2 : 生活 shēnghuó, 星期 xīngqí, 中國 Zhōngguó, 開學 kāixué\n1+4 : 工作 gōngzuò, 天氣 tiānqì (attention, 氣 est au ton 4)\n2+1 : 台灣 Táiwān, 學生 xuéshēng, 明天 míngtiān, 時間 shíjiān\n2+3 : 朋友 péngyǒu\n2+4 : 學校 xuéxiào, 學會 xuéhuì\n3+2 : 旅遊 lǚyóu\n3+3 : 你好 nǐhǎo (→ sandhi : níhǎo), 可以 kěyǐ\n4+1 : 上班 shàngbān\n4+2 : 問題 wèntí, 大學 dàxué\n4+4 : 再見 zàijiàn, 認識 rènshì\n4+neutre : 漂亮 piàoliang",
         },
         {
           type: "tip",
@@ -190,7 +190,7 @@ export const unit26: CourseUnit = {
   keyPoints: [
     "En phrase, les tons se compriment : le ton neutre apparaît sur 嗎, 的, 了, 吧 et la 2e syllabe des mots redoublés (媽媽, 謝謝).",
     "Erreurs francophones : ton 2 vs ton 3 (montée rapide vs descente-montée), ton 4 trop doux (doit être abrupt), demi-troisième ton en conversation rapide.",
-    "Le sandhi tonal : deux tons 3 de suite → le premier devient ton 2 (你好 → ní hǎo). 不 devant ton 4 → devient ton 2 (不是 → búshì).",
+    "Le sandhi tonal : deux tons 3 de suite → le premier devient ton 2 (你好 → ní hǎo). 不 devant ton 4 → devient ton 2 (不是 → bú shì).",
     "La meilleure méthode : écouter des natifs taïwanais (podcasts, YouTube, dramas) et imiter le rythme global plutôt que chaque ton isolément.",
   ],
 
@@ -275,7 +275,7 @@ export const unit26: CourseUnit = {
       english: "Complex / complicated",
       example: {
         sentence: "中文的聲調很複雜。",
-        romanization: "zhōngwén de shēngdiào hěn fùzá.",
+        romanization: "Zhōngwén de shēngdiào hěn fùzá.",
         translation: "Les tons du chinois sont complexes.",
       },
     },
@@ -336,39 +336,42 @@ export const unit26: CourseUnit = {
       type: "comprehension",
       question:
         "Quelle est l'erreur tonale la plus courante des francophones ?",
-      correctAnswer: "Confondre le ton 2 (montant) et le ton 3 (descendant-montant)",
+      correctAnswer: "Confondre le ton 2 et le ton 3",
       options: [
-        "Confondre le ton 2 (montant) et le ton 3 (descendant-montant)",
+        "Confondre le ton 2 et le ton 3",
         "Prononcer le ton 1 trop haut",
         "Oublier le ton neutre",
         "Confondre le ton 1 et le ton 4",
       ],
+      hint: "L'un monte, l'autre descend puis remonte.",
     },
     {
       id: "unit-26-ex3",
       type: "comprehension",
       question: "Dans 你好 (nǐhǎo), que se passe-t-il avec les tons ?",
       correctAnswer:
-        "Le premier ton 3 devient ton 2 (sandhi) → ní hǎo",
+        "Le premier ton 3 devient ton 2",
       options: [
-        "Le premier ton 3 devient ton 2 (sandhi) → ní hǎo",
+        "Le premier ton 3 devient ton 2",
         "Les deux restent ton 3",
         "Le deuxième devient ton 2",
         "Les deux deviennent ton 1",
       ],
+      hint: "C'est le sandhi : on dit ní hǎo.",
     },
     {
       id: "unit-26-ex4",
       type: "comprehension",
       question: "Pourquoi le ton 4 français sonne « trop doux » en chinois ?",
       correctAnswer:
-        "Le français n'a pas de descente abrupte ; les Français adoucissent la chute",
+        "Le français n'a pas de descente abrupte",
       options: [
-        "Le français n'a pas de descente abrupte ; les Français adoucissent la chute",
+        "Le français n'a pas de descente abrupte",
         "Le ton 4 français est plus haut",
         "Le français a trop de tons",
         "Les Français prononcent le ton 4 comme un ton 2",
       ],
+      hint: "On adoucit donc la chute.",
     },
     {
       id: "unit-26-ex5",
@@ -415,7 +418,7 @@ export const unit26: CourseUnit = {
       id: "unit-26-ex8",
       type: "comprehension",
       question:
-        "Quand on dit 不是 (búshì), pourquoi le 不 se prononce-t-il au ton 2 ?",
+        "Quand on dit 不是 (bú shì), pourquoi le 不 se prononce-t-il au ton 2 ?",
       correctAnswer:
         "不 change au ton 2 quand il est suivi d'un ton 4 (sandhi tonal)",
       options: [
@@ -444,13 +447,14 @@ export const unit26: CourseUnit = {
       question:
         "Dans une phrase longue de 10+ syllabes, que se passe-t-il avec les tons individuels ?",
       correctAnswer:
-        "Les tons se compriment, seul le dernier mot de chaque groupe rythmique garde son ton plein",
+        "Les tons se compriment",
       options: [
-        "Les tons se compriment, seul le dernier mot de chaque groupe rythmique garde son ton plein",
+        "Les tons se compriment",
         "Chaque ton reste parfaitement distinct",
         "Tous les tons deviennent neutres",
         "Seuls les tons 1 et 4 sont prononcés",
       ],
+      hint: "Seul le dernier mot de chaque groupe garde son ton plein.",
     },
   ],
 

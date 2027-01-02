@@ -5,31 +5,14 @@
 // section, dialogue and exercise of the 88 units to the browser. This generated
 // module keeps the route down to the word list itself.
 //
-//   node --experimental-strip-types --no-warnings --import ./scripts/register-loader.mjs scripts/generate-dictionary.mjs
-//   … same command with --check to fail instead of writing when the file is stale
+//   npm run generate-dictionary               npm run generate-dictionary -- --check
 //
 // Re-run it after touching any unit, lesson or reading vocabulary.
 // `npm run validate` compares the committed file to the corpus and fails on drift.
 
-import { readFileSync, writeFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
-import path from "node:path";
-
-// Which corpus to read. The merged repo holds two; a generator hardwired to one
-// of them silently compares the other against the wrong source.
-export const LANG = process.env.CORPUS_LANG ?? process.argv.find((a) => a === "zh" || a === "ja") ?? "zh";
-const DIR = `../src/data/${LANG}`;
-
-const { allUnits, chapters, levels, getLevelForUnit } = await import(`${DIR}/course/index.ts`);
-const { lessons } = await import(`${DIR}/lessons.ts`);
-const { gradedTexts } = await import(`${DIR}/readings.ts`);
-const { cardSegments } = await import("../src/lib/display.ts");
-const { isKana, isKanji } = await import("../src/lib/japanese.ts");
-
-export const OUTPUT = path.resolve(
-  path.dirname(fileURLToPath(import.meta.url)),
-  `../src/data/${LANG}/dictionary.ts`
-);
+import { cardSegments } from "../src/lib/display.ts";
+import { isKana, isKanji } from "../src/lib/japanese.ts";
+import { allUnits, chapters, getLevelForUnit, gradedTexts, isLaunched, lessons, levels, publish } from "./corpus.mjs";
 
 // Explicit locale: the sort runs here now, so it must not depend on the machine's
 // default locale, or --check would fail on someone else's laptop.
@@ -144,7 +127,7 @@ function renderEntry(entry) {
   return `  { ${fields.join(", ")} },`;
 }
 
-export function render(entries) {
+export function renderDictionary(entries) {
   const counts = { course: 0, lesson: 0, reading: 0 };
   for (const entry of entries) {
     for (const kind of new Set(entry.sources.map((s) => s.kind))) counts[kind] += 1;
@@ -155,7 +138,7 @@ export function render(entries) {
 // Source: src/data/course (vocabulary of the ${allUnits.length} units) + src/data/lessons
 // + src/data/readings.
 // Regenerate with:
-//   node --experimental-strip-types --no-warnings --import ./scripts/register-loader.mjs scripts/generate-dictionary.mjs
+//   npm run generate-dictionary
 //
 // Only the fields /dictionary displays are kept, so the route never has to bundle
 // the sections, dialogues and exercises of the course.
@@ -195,30 +178,7 @@ ${entries.map(renderEntry).join("\n")}
 `;
 }
 
-// Importable as a module — the validator reuses collectDictionary() and render()
-// so its check can never drift from what this script produces. The CLI below runs
-// only when the file is the entry point.
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+if (isLaunched(import.meta.url)) {
   const entries = collectDictionary();
-  const output = render(entries);
-
-  if (process.argv.includes("--check")) {
-    let current = "";
-    try {
-      current = readFileSync(OUTPUT, "utf8");
-    } catch {
-      console.error("dictionary.ts est absent — lance le script sans --check.");
-      process.exit(1);
-    }
-    if (current !== output) {
-      console.error(
-        "dictionary.ts est desynchronise du corpus — regenere-le (script sans --check)."
-      );
-      process.exit(1);
-    }
-    console.log(`dictionary.ts a jour (${entries.length} entrees).`);
-  } else {
-    writeFileSync(OUTPUT, output, "utf8");
-    console.log(`dictionary.ts ecrit : ${entries.length} entrees.`);
-  }
+  publish("dictionary", renderDictionary(entries), entries.length);
 }

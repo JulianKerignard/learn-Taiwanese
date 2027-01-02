@@ -538,13 +538,14 @@ export const unit21: CourseUnit = {
       question:
         "Quelle est la différence entre 我沒吃 et 我不吃了 ?",
       correctAnswer:
-        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus, j'arrête (changement de situation)",
+        "我沒吃 = je n'ai pas mangé, 我不吃了 = je ne mange plus",
       options: [
-        "我沒吃 = je n'ai pas mangé (négation du passé). 我不吃了 = je ne mange plus, j'arrête (changement de situation)",
+        "我沒吃 = je n'ai pas mangé, 我不吃了 = je ne mange plus",
         "Les deux signifient la même chose",
         "我沒吃 est plus poli que 我不吃了",
         "我沒吃 = futur négatif, 我不吃了 = passé négatif",
       ],
+      hint: "沒 nie un fait passé, 了 en fin de phrase marque un changement.",
     },
     {
       id: "unit-21-ex2",
@@ -575,13 +576,14 @@ export const unit21: CourseUnit = {
       question:
         "Dans 我學了三個月了, pourquoi y a-t-il deux 了 ?",
       correctAnswer:
-        "了₁ après le verbe marque l'action accomplie sur cette durée. 了₂ en fin signale que la situation est toujours en cours (j'étudie depuis 3 mois et je continue)",
+        "Le premier marque l'action accomplie, le second dit qu'elle dure encore",
       options: [
-        "了₁ après le verbe marque l'action accomplie sur cette durée. 了₂ en fin signale que la situation est toujours en cours (j'étudie depuis 3 mois et je continue)",
+        "Le premier marque l'action accomplie, le second dit qu'elle dure encore",
         "C'est une erreur, il ne faut qu'un seul 了",
         "Les deux 了 ont le même sens, c'est redondant",
         "了₁ = passé, 了₂ = futur",
       ],
+      hint: "J'étudie depuis trois mois et je continue.",
     },
     {
       id: "unit-21-ex5",
@@ -616,13 +618,14 @@ export const unit21: CourseUnit = {
       type: "comprehension",
       question: "Que signifie 天氣冷了 ?",
       correctAnswer:
-        "Il fait froid maintenant (changement : avant il ne faisait pas froid)",
+        "Il fait froid maintenant",
       options: [
-        "Il fait froid maintenant (changement : avant il ne faisait pas froid)",
+        "Il fait froid maintenant",
         "Il faisait froid (passé)",
         "Il fera froid (futur)",
         "Il fait toujours froid (habitude)",
       ],
+      hint: "Avant, il ne faisait pas froid : 了 marque le changement.",
     },
     {
       id: "unit-21-ex8",
@@ -630,13 +633,14 @@ export const unit21: CourseUnit = {
       question:
         "Quelle est la différence entre 我學了三個月 et 我學了三個月了 ?",
       correctAnswer:
-        "Sans 了₂ final : j'ai étudié pendant 3 mois (c'est fini). Avec 了₂ final : j'étudie depuis 3 mois (c'est en cours)",
+        "Sans 了 final, c'est fini ; avec 了 final, c'est en cours",
       options: [
-        "Sans 了₂ final : j'ai étudié pendant 3 mois (c'est fini). Avec 了₂ final : j'étudie depuis 3 mois (c'est en cours)",
+        "Sans 了 final, c'est fini ; avec 了 final, c'est en cours",
         "Les deux phrases ont le même sens",
         "La première est plus formelle que la deuxième",
         "La première est incorrecte",
       ],
+      hint: "J'ai étudié pendant trois mois, ou j'étudie depuis trois mois.",
     },
     {
       id: "unit-21-ex9",

@@ -170,7 +170,7 @@ export const unit30: CourseUnit = {
       {
         speaker: "小偉",
         native: "你以後會繼續學中文嗎？",
-        romanization: "nǐ yǐhòu huì jìxù xué zhōngwén ma?",
+        romanization: "nǐ yǐhòu huì jìxù xué Zhōngwén ma?",
         french: "Tu vas continuer à apprendre le chinois ?",
       },
       {
@@ -264,7 +264,7 @@ export const unit30: CourseUnit = {
       english: "To persist / to persevere",
       example: {
         sentence: "學中文要堅持。",
-        romanization: "xué zhōngwén yào jiānchí.",
+        romanization: "xué Zhōngwén yào jiānchí.",
         translation: "Pour apprendre le chinois, il faut persévérer.",
       },
     },
@@ -300,7 +300,7 @@ export const unit30: CourseUnit = {
       english: "Self-confidence",
       example: {
         sentence: "說中文要有自信！",
-        romanization: "shuō zhōngwén yào yǒu zìxìn!",
+        romanization: "shuō Zhōngwén yào yǒu zìxìn!",
         translation: "Il faut avoir confiance en soi pour parler chinois !",
       },
     },
@@ -382,13 +382,14 @@ export const unit30: CourseUnit = {
       type: "comprehension",
       question: "Quelle est la différence entre 了₁ et 了₂ ?",
       correctAnswer:
-        "了₁ (après le verbe) = action accomplie. 了₂ (fin de phrase) = changement d'état.",
+        "了₁ = action accomplie, 了₂ = changement d'état",
       options: [
-        "了₁ (après le verbe) = action accomplie. 了₂ (fin de phrase) = changement d'état.",
+        "了₁ = action accomplie, 了₂ = changement d'état",
         "了₁ = passé, 了₂ = futur",
         "了₁ = question, 了₂ = réponse",
         "Aucune différence, c'est le même 了",
       ],
+      hint: "Le premier suit le verbe, le second finit la phrase.",
     },
     {
       id: "unit-30-ex7",

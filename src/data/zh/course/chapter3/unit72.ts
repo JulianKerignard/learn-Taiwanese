@@ -197,7 +197,7 @@ export const unit72: CourseUnit = {
       {
         speaker: "Passant",
         native: "沒關係，你可以看照片。你聽得懂中文嗎？",
-        romanization: "méi guānxì, nǐ kěyǐ kàn zhàopiàn. nǐ tīng de dǒng zhōngwén ma?",
+        romanization: "méi guānxì, nǐ kěyǐ kàn zhàopiàn. nǐ tīng de dǒng Zhōngwén ma?",
         french: "Pas grave, tu peux regarder les photos. Tu comprends le chinois ?",
       },
       {
@@ -209,7 +209,7 @@ export const unit72: CourseUnit = {
       {
         speaker: "Passant",
         native: "你的中文學得很好！加油！",
-        romanization: "nǐ de zhōngwén xué de hěn hǎo! jiāyóu!",
+        romanization: "nǐ de Zhōngwén xué de hěn hǎo! jiāyóu!",
         french: "Tu as bien appris le chinois ! Courage !",
       },
     ],

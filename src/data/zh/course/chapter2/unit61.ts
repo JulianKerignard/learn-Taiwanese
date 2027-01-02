@@ -249,7 +249,7 @@ export const unit61: CourseUnit = {
       {
         speaker: "Sophie",
         native: "好便宜！在法國，早餐比這裡貴很多。",
-        romanization: "hǎo piányí! zài fǎguó, zǎocān bǐ zhèlǐ guì hěn duō.",
+        romanization: "hǎo piányí! zài Fǎguó, zǎocān bǐ zhèlǐ guì hěn duō.",
         french:
           "C'est si bon marché ! En France, le petit-déjeuner est bien plus cher qu'ici.",
         note: "好 + adjectif = tellement [adj] (exclamatif).",
@@ -274,7 +274,7 @@ export const unit61: CourseUnit = {
       english: "Rice (cooked)",
       example: {
         sentence: "台灣人每天都吃米飯。",
-        romanization: "táiwānrén měitiān dōu chī mǐfàn.",
+        romanization: "Táiwān rén měitiān dōu chī mǐfàn.",
         translation: "Les Taïwanais mangent du riz tous les jours.",
       },
     },
@@ -286,7 +286,7 @@ export const unit61: CourseUnit = {
       english: "Bread",
       example: {
         sentence: "台灣的麵包很好吃。",
-        romanization: "táiwān de miànbāo hěn hǎochī.",
+        romanization: "Táiwān de miànbāo hěn hǎochī.",
         translation: "Le pain taïwanais est délicieux.",
       },
     },
@@ -346,7 +346,7 @@ export const unit61: CourseUnit = {
       english: "Fruit",
       example: {
         sentence: "台灣的水果又甜又便宜。",
-        romanization: "táiwān de shuǐguǒ yòu tián yòu piányí.",
+        romanization: "Táiwān de shuǐguǒ yòu tián yòu piányí.",
         translation: "Les fruits de Taïwan sont sucrés et bon marché.",
       },
     },
@@ -489,9 +489,9 @@ export const unit61: CourseUnit = {
       question:
         "Qu'est-ce qu'une 早餐店 à Taïwan ?",
       correctAnswer:
-        "Une petite boutique de quartier spécialisée dans les petits-déjeuners bon marché",
+        "Une boutique de quartier pour les petits-déjeuners bon marché",
       options: [
-        "Une petite boutique de quartier spécialisée dans les petits-déjeuners bon marché",
+        "Une boutique de quartier pour les petits-déjeuners bon marché",
         "Un restaurant gastronomique qui sert des brunchs",
         "Une supérette ouverte 24h/24",
         "Un marché de nuit qui vend des snacks",
@@ -533,13 +533,14 @@ export const unit61: CourseUnit = {
       question:
         "Quels sont les quatre niveaux de sucre qu'on peut demander pour une boisson à Taïwan ?",
       correctAnswer:
-        "全糖 (100%), 半糖 (50%), 少糖 (peu), 無糖 (sans)",
+        "全糖, 半糖, 少糖, 無糖",
       options: [
-        "全糖 (100%), 半糖 (50%), 少糖 (peu), 無糖 (sans)",
+        "全糖, 半糖, 少糖, 無糖",
         "大糖, 中糖, 小糖, 沒糖",
         "一糖, 二糖, 三糖, 四糖",
         "多糖, 好糖, 不糖, 壞糖",
       ],
+      hint: "Du plein sucre au sans sucre.",
     },
     {
       id: "unit-61-ex8",

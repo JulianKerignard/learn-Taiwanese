@@ -630,13 +630,14 @@ export const unit32: CourseUnit = {
       question:
         "Quel est l'ordre correct pour écrire 十 (dix) ?",
       correctAnswer:
-        "Horizontal (一) d'abord, puis vertical (丨) : l'horizontal passe avant le vertical",
+        "Horizontal d'abord, puis vertical",
       options: [
-        "Horizontal (一) d'abord, puis vertical (丨) : l'horizontal passe avant le vertical",
+        "Horizontal d'abord, puis vertical",
         "Vertical d'abord, puis horizontal",
         "Les deux en même temps",
         "De droite à gauche",
       ],
+      hint: "L'horizontal 一 passe avant le vertical 丨.",
     },
     {
       id: "unit-32-ex3",
@@ -658,22 +659,23 @@ export const unit32: CourseUnit = {
       type: "comprehension",
       question:
         "Si un caractère inconnu contient le radical 氵, quel est probablement son domaine sémantique ?",
-      correctAnswer: "L'eau ou les liquides (氵 est la forme réduite de 水, eau)",
+      correctAnswer: "L'eau ou les liquides",
       options: [
-        "L'eau ou les liquides (氵 est la forme réduite de 水, eau)",
+        "L'eau ou les liquides",
         "Le feu et la chaleur",
         "Les personnes",
         "La parole et le langage",
       ],
+      hint: "氵 est la forme réduite de 水.",
     },
     {
       id: "unit-32-ex5",
       type: "comprehension",
       question:
         "Dans le caractère 說 (dire), quel est le radical et que signifie-t-il ?",
-      correctAnswer: "訁 (parole) : les caractères avec ce radical sont liés au langage",
+      correctAnswer: "訁 (parole) : lié au langage",
       options: [
-        "訁 (parole) : les caractères avec ce radical sont liés au langage",
+        "訁 (parole) : lié au langage",
         "口 (bouche) : lié à la parole",
         "言 (parler) : sans lien avec le sens",
         "兌 (échanger) : lié au commerce",
@@ -684,9 +686,9 @@ export const unit32: CourseUnit = {
       type: "fill-blank",
       question:
         "La règle d'ordre des traits pour 日 (soleil) est : extérieur d'abord, puis intérieur, et ___ en dernier.",
-      correctAnswer: "fermer le cadre (trait horizontal du bas)",
+      correctAnswer: "le trait horizontal du bas",
       options: [
-        "fermer le cadre (trait horizontal du bas)",
+        "le trait horizontal du bas",
         "le trait central",
         "le point",
         "le trait vertical",
@@ -698,9 +700,9 @@ export const unit32: CourseUnit = {
       type: "comprehension",
       question: "Pourquoi le caractère 永 (yǒng) est-il célèbre en calligraphie ?",
       correctAnswer:
-        "Il contient les 8 types de traits fondamentaux en un seul caractère",
+        "Il contient les 8 traits fondamentaux à lui seul",
       options: [
-        "Il contient les 8 types de traits fondamentaux en un seul caractère",
+        "Il contient les 8 traits fondamentaux à lui seul",
         "C'est le caractère le plus ancien",
         "C'est le caractère avec le plus de traits",
         "Il est le plus facile à écrire",

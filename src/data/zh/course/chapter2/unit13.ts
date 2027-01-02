@@ -86,7 +86,7 @@ export const unit13: CourseUnit = {
         {
           type: "example",
           native: "台灣的食物很好吃。",
-          romanization: "táiwān de shíwù hěn hǎochī.",
+          romanization: "Táiwān de shíwù hěn hǎochī.",
           translation: "La nourriture de Taïwan est délicieuse.",
           content: "很 + adjectif : structure standard pour décrire.",
         },
@@ -131,7 +131,7 @@ export const unit13: CourseUnit = {
         {
           type: "text",
           content:
-            "Rappel des règles de sandhi tonal : 1) Deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). 2) 不 (bù, ton 4) → bú devant un ton 4 (不是 → búshì). 3) 一 (yī, ton 1) → yí devant ton 4, yì devant ton 1/2/3.",
+            "Rappel des règles de sandhi tonal : 1) Deux tons 3 consécutifs → le premier devient ton 2 (你好 → ní hǎo). 2) 不 (bù, ton 4) → bú devant un ton 4 (不是 → bú shì). 3) 一 (yī, ton 1) → yí devant ton 4, yì devant ton 1/2/3.",
         },
         {
           type: "text",
@@ -141,7 +141,7 @@ export const unit13: CourseUnit = {
         {
           type: "example",
           native: "台灣",
-          romanization: "táiwān",
+          romanization: "Táiwān",
           translation: "Taïwan : ton 2 + ton 1",
           content: "台 (ton 2, montant) + 灣 (ton 1, haut plat).",
         },
@@ -312,13 +312,14 @@ export const unit13: CourseUnit = {
       type: "comprehension",
       question:
         "Comment se prononce 不要 (bùyào) à cause du sandhi ?",
-      correctAnswer: "búyào : 不 passe au ton 2 devant le ton 4 de 要",
+      correctAnswer: "bú yào : 不 passe au ton 2",
       options: [
-        "búyào : 不 passe au ton 2 devant le ton 4 de 要",
+        "bú yào : 不 passe au ton 2",
         "bùyào : aucun changement",
         "bǔyào : 不 passe au ton 3",
         "būyào : 不 passe au ton 1",
       ],
+      hint: "要 est au ton 4.",
     },
     {
       id: "unit-13-ex7",

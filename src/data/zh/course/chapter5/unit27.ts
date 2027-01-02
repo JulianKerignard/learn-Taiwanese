@@ -146,7 +146,7 @@ export const unit27: CourseUnit = {
         {
           type: "text",
           content:
-            "Pour raconter une histoire fluide en chinois, tu as besoin de connecteurs qui structurent le temps. Voici ceux qui complètent 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure sert à décrire le multitâche quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles : on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois, et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taïwan depuis 2 ans, et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taïwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours sans exception.",
+            "Pour raconter une histoire fluide en chinois, tu as besoin de connecteurs qui structurent le temps. Voici ceux qui complètent 先...然後...最後 :\n\nSimultanéité : 一邊...一邊 (yìbiān...yìbiān, en même temps)\n我一邊吃飯一邊看電視。(wǒ yìbiān chīfàn yìbiān kàn diànshì, je mange tout en regardant la télé.)\nCette structure sert à décrire le multitâche quotidien. 一邊走路一邊聽音樂 (marcher en écoutant de la musique), 一邊工作一邊喝咖啡 (travailler en buvant du café). Les deux actions doivent être simultanées et compatibles : on ne peut pas dire 一邊睡覺一邊跑步 (dormir en courant).\n\nDès que : 一...就 (yī...jiù, dès que)\n我一回家就洗澡。(wǒ yī huíjiā jiù xǐzǎo, dès que je rentre, je prends une douche.)\n下雨的時候，我就不出門。(xiàyǔ de shíhòu, wǒ jiù bù chūmén, quand il pleut, je ne sors pas.)\nCette structure exprime une réaction automatique. Le 一 se place juste avant le premier verbe, le 就 avant le second. C'est très courant pour décrire les habitudes : 我一起床就喝咖啡 (dès que je me lève, je bois du café).\n\nDurée continue : 了...了 (le...le, depuis... et ça continue)\n我學中文學了三個月了。(wǒ xué Zhōngwén xué le sān ge yuè le, j'apprends le chinois depuis 3 mois, et je continue.)\n他在台灣住了兩年了。(tā zài Táiwān zhù le liǎng nián le, il habite à Taïwan depuis 2 ans, et il y habite encore.)\nLe premier 了 est le 了 d'accomplissement (après le verbe), le second 了 est le 了 de changement de situation (en fin de phrase). Ensemble, ils créent le sens de « depuis... et ça continue encore ».\n\nFréquence : 每天/每次/每年 + 都 (měitiān/měicì/měinián + dōu, chaque jour/fois/an, toujours)\n我每天都喝珍珠奶茶。(wǒ měitiān dōu hē zhēnzhū nǎichá, je bois du bubble tea tous les jours.)\n她每次來台灣都去夜市。(tā měicì lái Táiwān dōu qù yèshì, à chaque fois qu'elle vient à Taïwan, elle va au marché de nuit.)\nLe 都 (dōu) renforce l'idée de « sans exception ». Sans 都, la phrase est moins forte : 我每天喝珍珠奶茶 = je bois du bubble tea tous les jours (en général). Avec 都 : tous les jours sans exception.",
         },
         {
           type: "example",
@@ -217,7 +217,7 @@ export const unit27: CourseUnit = {
       {
         speaker: "小華",
         native: "太好了！你聽懂台灣人說的中文嗎？",
-        romanization: "tài hǎo le! nǐ tīng dǒng Táiwānrén shuō de Zhōngwén ma?",
+        romanization: "tài hǎo le! nǐ tīng dǒng Táiwān rén shuō de Zhōngwén ma?",
         french: "Super ! Tu comprends le chinois que parlent les Taïwanais ?",
         note: "聽懂 est un complément résultatif : écouter + comprendre.",
       },
@@ -535,13 +535,14 @@ export const unit27: CourseUnit = {
       id: "unit-27-ex6",
       type: "comprehension",
       question: "Que signifie le complément résultatif 聽懂 ?",
-      correctAnswer: "Écouter et comprendre (le résultat de l'écoute est la compréhension)",
+      correctAnswer: "Écouter et comprendre",
       options: [
-        "Écouter et comprendre (le résultat de l'écoute est la compréhension)",
+        "Écouter et comprendre",
         "Écouter attentivement",
         "Entendre un bruit",
         "Écouter sans comprendre",
       ],
+      hint: "Le second verbe donne le résultat de l'écoute.",
     },
     {
       id: "unit-27-ex7",

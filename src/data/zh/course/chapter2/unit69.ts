@@ -54,10 +54,10 @@ export const unit69: CourseUnit = {
         {
           type: "example",
           native: "下雨了，我沒帶外套。",
-          romanization: "xià yǔ le, wǒ méi dài wàitào.",
+          romanization: "xiàyǔ le, wǒ méi dài wàitào.",
           translation: "Il pleut, je n'ai pas apporté de veste.",
           content:
-            "下雨 (xià yǔ) = pleuvoir. 外套 (wàitào) = veste / manteau. 沒帶 (méi dài) = ne pas avoir apporté. Météo + vêtements ensemble.",
+            "下雨 (xiàyǔ) = pleuvoir. 外套 (wàitào) = veste / manteau. 沒帶 (méi dài) = ne pas avoir apporté. Météo + vêtements ensemble.",
         },
       ],
     },

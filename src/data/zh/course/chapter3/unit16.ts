@@ -604,13 +604,14 @@ export const unit16: CourseUnit = {
       question:
         "Quelle est la différence entre 我吃了臭豆腐 et 我吃過臭豆腐 ?",
       correctAnswer:
-        "了 = action spécifique terminée (par ex. ce midi). 過 = expérience de vie (j'en ai déjà mangé, peu importe quand)",
+        "了 = une action précise terminée, 過 = une expérience de vie",
       options: [
-        "了 = action spécifique terminée (par ex. ce midi). 過 = expérience de vie (j'en ai déjà mangé, peu importe quand)",
+        "了 = une action précise terminée, 過 = une expérience de vie",
         "了 = passé récent, 過 = passé lointain",
         "了 et 過 signifient la même chose",
         "了 = une seule fois, 過 = plusieurs fois",
       ],
+      hint: "吃了, c'était par exemple ce midi. 吃過, peu importe quand.",
     },
     {
       id: "unit-16-ex3",

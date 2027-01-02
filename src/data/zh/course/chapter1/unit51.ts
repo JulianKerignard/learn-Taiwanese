@@ -73,7 +73,7 @@ export const unit51: CourseUnit = {
         {
           type: "example",
           native: "我不是日本人。",
-          romanization: "wǒ bú shì rìběn rén.",
+          romanization: "wǒ bú shì Rìběn rén.",
           translation: "Je ne suis pas japonais.",
           content: "不 + 是 = négation de « être ». Note le sandhi : bú devant shì (4e ton).",
         },
@@ -167,7 +167,7 @@ export const unit51: CourseUnit = {
         "N'aime pas les marchés de nuit",
         "Travaille dans un restaurant",
       ],
-      hint: "wǒ shì fǎguó rén, wǒ zài táiběi xué zhōngwén.",
+      hint: "wǒ shì Fǎguó rén, wǒ zài Táiběi xué Zhōngwén.",
     },
     {
       id: "unit-51-ex5",
@@ -228,7 +228,7 @@ export const unit51: CourseUnit = {
       question: "Je suis français, enchanté.",
       correctAnswer: "我是法國人，你好。",
       options: ["我是法國人，你好。", "法國很好。", "你是法國人嗎？", "我不是法國人。"],
-      hint: "wǒ shì fǎguó rén, nǐ hǎo.",
+      hint: "wǒ shì Fǎguó rén, nǐ hǎo.",
     },
     {
       id: "unit-51-ex12",

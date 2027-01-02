@@ -208,14 +208,14 @@ export const unit52: CourseUnit = {
       {
         speaker: "Sophie",
         native: "這是送給我台灣朋友的禮物。紅色好不好？",
-        romanization: "zhè shì sòng gěi wǒ táiwān péngyǒu de lǐwù. hóngsè hǎo bù hǎo?",
+        romanization: "zhè shì sòng gěi wǒ Táiwān péngyǒu de lǐwù. hóngsè hǎo bù hǎo?",
         french: "C'est un cadeau pour mon amie taïwanaise. Le rouge, c'est bien ?",
       },
       {
         speaker: "老闆",
         native: "紅色很好！在台灣，紅色代表好運。你的朋友一定很開心！",
         romanization:
-          "hóngsè hěn hǎo! zài táiwān, hóngsè dàibiǎo hǎoyùn. nǐ de péngyǒu yídìng hěn kāixīn!",
+          "hóngsè hěn hǎo! zài Táiwān, hóngsè dàibiǎo hǎoyùn. nǐ de péngyǒu yídìng hěn kāixīn!",
         french:
           "Le rouge, c'est très bien ! À Taïwan, le rouge symbolise la chance. Ton amie sera sûrement très contente !",
         note: "一定 (yídìng) = certainement, sûrement.",
@@ -359,7 +359,7 @@ export const unit52: CourseUnit = {
       english: "Tall / High",
       example: {
         sentence: "台北101很高。",
-        romanization: "táiběi yī líng yī hěn gāo.",
+        romanization: "Táiběi yī líng yī hěn gāo.",
         translation: "Taipei 101 est très haut.",
       },
     },

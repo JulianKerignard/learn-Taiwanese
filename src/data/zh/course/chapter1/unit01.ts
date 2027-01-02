@@ -281,7 +281,7 @@ export const unit01: CourseUnit = {
       {
         speaker: "B",
         native: "歡迎來台灣！台灣好玩嗎？",
-        romanization: "huānyíng lái Táiwān! Táiwān hǎo wán ma?",
+        romanization: "huānyíng lái Táiwān! Táiwān hǎowán ma?",
         french: "Bienvenue à Taïwan ! Taïwan c'est sympa ?",
       },
       {

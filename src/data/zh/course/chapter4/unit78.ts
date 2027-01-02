@@ -418,13 +418,14 @@ export const unit78: CourseUnit = {
       id: "unit-78-ex1",
       type: "comprehension",
       question: "Que signifie 超商取貨 ?",
-      correctAnswer: "Retirer son colis à la supérette (7-Eleven, FamilyMart...)",
+      correctAnswer: "Retirer son colis à la supérette",
       options: [
-        "Retirer son colis à la supérette (7-Eleven, FamilyMart...)",
+        "Retirer son colis à la supérette",
         "Acheter des articles au supermarché",
         "Se faire livrer à domicile",
         "Payer en espèces au magasin",
       ],
+      hint: "Au 7-Eleven ou au FamilyMart, par exemple.",
     },
     {
       id: "unit-78-ex2",
@@ -443,7 +444,7 @@ export const unit78: CourseUnit = {
       question: "Comment dit-on « Les frais de livraison sont gratuits » ?",
       correctAnswer: "運費免費",
       options: ["運費免費", "免運付款", "運費很貴", "不用寄"],
-      optionsHint: ["yùnfèi miǎnfèi", "miǎnyùn fùkuǎn", "yùnfèi hěn guì", "búyòng jì"],
+      optionsHint: ["yùnfèi miǎnfèi", "miǎnyùn fùkuǎn", "yùnfèi hěn guì", "bú yòng jì"],
       optionsReading: [
         "ㄩㄣˋ ㄈㄟˋ ㄇㄧㄢˇ ㄈㄟˋ",
         "ㄇㄧㄢˇ ㄩㄣˋ ㄈㄨˋ ㄎㄨㄢˇ",

@@ -197,7 +197,7 @@ export const unit83: CourseUnit = {
       {
         speaker: "小陳",
         native: "你先充電，再看看要不要更新。也許是軟體的問題。",
-        romanization: "nǐ xiān chōngdiàn, zài kànkan yào búyào gēngxīn. yěxǔ shì ruǎntǐ de wèntí.",
+        romanization: "nǐ xiān chōngdiàn, zài kànkan yào bú yào gēngxīn. yěxǔ shì ruǎntǐ de wèntí.",
         french: "D'abord charge-le, ensuite regarde s'il faut faire une mise à jour. C'est peut-être un problème logiciel.",
         note: "先...再... pour séquencer. 軟體 = logiciel (terme taïwanais). 也許 = peut-être.",
       },
@@ -210,7 +210,7 @@ export const unit83: CourseUnit = {
       {
         speaker: "小陳",
         native: "ASUS的，台灣品牌！很好用，而且不貴。你要不要去光華商場看看？",
-        romanization: "ASUS de, Táiwān pǐnpái! hěn hǎo yòng, érqiě bú guì. nǐ yào búyào qù Guānghuá shāngchǎng kànkan?",
+        romanization: "ASUS de, Táiwān pǐnpái! hěn hǎo yòng, érqiě bú guì. nǐ yào bú yào qù Guānghuá shāngchǎng kànkan?",
         french: "ASUS, une marque taïwanaise ! Très pratique et pas cher en plus. Tu veux aller jeter un œil au marché Guanghua ?",
         note: "好用 = pratique, facile à utiliser. 光華商場 = le marché de l'électronique de Taipei.",
       },
@@ -413,13 +413,14 @@ export const unit83: CourseUnit = {
       id: "unit-83-ex1",
       type: "comprehension",
       question: "Que signifie 當機 en chinois taïwanais ?",
-      correctAnswer: "Planter (un ordinateur ou un programme)",
+      correctAnswer: "Planter",
       options: [
-        "Planter (un ordinateur ou un programme)",
+        "Planter",
         "Allumer un ordinateur",
         "Éteindre un téléphone",
         "Mettre à jour un logiciel",
       ],
+      hint: "Cela arrive à un ordinateur ou à un programme.",
     },
     {
       id: "unit-83-ex2",

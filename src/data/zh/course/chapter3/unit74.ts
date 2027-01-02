@@ -384,9 +384,9 @@ export const unit74: CourseUnit = {
       id: "unit-74-ex3",
       type: "comprehension",
       question: "Quelle est la différence entre 給你買 et 替你買 ?",
-      correctAnswer: "給你買 = acheter pour toi (tu reçois), 替你買 = acheter à ta place (tu ne peux pas y aller)",
+      correctAnswer: "給你買 = acheter pour toi, 替你買 = acheter à ta place",
       options: [
-        "給你買 = acheter pour toi (tu reçois), 替你買 = acheter à ta place (tu ne peux pas y aller)",
+        "給你買 = acheter pour toi, 替你買 = acheter à ta place",
         "Aucune différence, les deux sont synonymes",
         "給你買 est poli, 替你買 est familier",
         "替你買 = acheter pour toi, 給你買 = acheter à ta place",
@@ -403,6 +403,7 @@ export const unit74: CourseUnit = {
         "ㄍㄟˇ poli, ㄊㄧˋ familier",
         "ㄊㄧˋ = pour toi, ㄍㄟˇ = a ta place",
       ],
+      hint: "替 : tu ne peux pas y aller toi-même.",
     },
     {
       id: "unit-74-ex4",
@@ -452,9 +453,9 @@ export const unit74: CourseUnit = {
       id: "unit-74-ex7",
       type: "comprehension",
       question: "Où se place la préposition dans une phrase chinoise ?",
-      correctAnswer: "Avant le verbe : en chinois, la préposition le précède toujours",
+      correctAnswer: "Avant le verbe",
       options: [
-        "Avant le verbe : en chinois, la préposition le précède toujours",
+        "Avant le verbe",
         "Après le verbe, comme en français",
         "Au début de la phrase uniquement",
         "À la fin de la phrase",
@@ -484,10 +485,10 @@ export const unit74: CourseUnit = {
         "明天從開始，我學中文。",
       ],
       optionsHint: [
-        "cóng míngtiān kāishǐ, wǒ xué zhōngwén.",
-        "dào míngtiān kāishǐ, wǒ xué zhōngwén.",
-        "lí míngtiān kāishǐ, wǒ xué zhōngwén.",
-        "míngtiān cóng kāishǐ, wǒ xué zhōngwén.",
+        "cóng míngtiān kāishǐ, wǒ xué Zhōngwén.",
+        "dào míngtiān kāishǐ, wǒ xué Zhōngwén.",
+        "lí míngtiān kāishǐ, wǒ xué Zhōngwén.",
+        "míngtiān cóng kāishǐ, wǒ xué Zhōngwén.",
       ],
       optionsReading: [
         "ㄘㄨㄥˊ ㄇㄧㄥˊ ㄊㄧㄢ ㄎㄞ ㄕˇ, ㄨㄛˇ ㄒㄩㄝˊ ㄓㄨㄥ ㄨㄣˊ。",
